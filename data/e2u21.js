@@ -26,6 +26,14 @@ ICA.addUnit({
      "Describe what Units 17 to 20 of this primer cover"
    ],
    learn:[
+    {h:"Measuring the Earth with a shadow", body:[
+      {lead:"Around 240 BCE, a scholar in Alexandria, in Egypt, worked out the size of the whole Earth from a shadow."},
+      "His name was Eratosthenes, and he was head of the great library of Alexandria. He is often credited as the first person to use the word *geography* for this kind of study.",
+      "According to a later account by the Greek writer Cleomedes, Eratosthenes knew that at noon on the longest day of the year, the sun was directly overhead at Syene, a town to the south (today’s Aswan). At the same moment in Alexandria, a pole cast a short shadow. Its angle was about one fiftieth of a full circle.",
+      "So, he reasoned, the distance from Syene to Alexandria must be about one fiftieth of the way around the Earth. That distance was thought to be about 5,000 stadia, so the whole Earth was about 250,000 stadia around.",
+      "No one knows exactly how long his stadion was, so we can’t say exactly how close he came. But his method was sound. He compared two places, used a distance and an angle, and answered a question about the whole planet.",
+      "Comparing places and asking why they differ is still the geographer’s habit, as this lesson shows."
+    ]},
     {h:"Where, and why there?", body:[
       {lead:"Think of a place you know well: a market, a bus stop, a river bank, a hospital."},
       "Why is the market at that crossroads, and not one street away? Why do people build houses on one side of the river but not the other? Why does one town have three hospitals while the next town has none? These are geography questions.",
@@ -46,12 +54,17 @@ ICA.addUnit({
       "The environment shapes what people can do. Rain, soil and temperature affect what farmers can grow. Rivers and coasts affect where ports and cities are built. Earthquake zones and flood plains affect how safe a place is.",
       "People also change the environment. They clear forests for farms, build dams on rivers, pave land for cities and burn fuels that change the climate. Some of these changes are small. Others reshape whole regions.",
       {ex:"In the 1960s, planners in the Soviet Union decided to take large amounts of water from two rivers, the Amu Darya and the Syr Darya. The water was used to grow cotton in Central Asia. These two rivers fed the Aral Sea, a large lake between today’s Kazakhstan and Uzbekistan.\n\n**Step 1 (people change the environment):** less river water reached the lake, so it began to shrink.\n**Step 2 (the environment changes people’s lives):** fishing towns were left far from the water, and dust and salt blew from the dry lake bed.\n**Step 3 (a geographer’s questions):** Where did the water go? Who decided, and who paid the costs? Which places gained, and which lost?\n\nOne case needs physical geography (rivers, evaporation, climate) and human geography (planning, farming, jobs, health) together. Unit 20 looks at water use in more depth.", label:"Example: the shrinking Aral Sea"},
-      "Notice step 3. Geographers do not only describe what happened. They also ask **who decided** and **who was affected**. When the record shows who made a decision, as it does here, a geographer names them."
+      "Notice step 3. Geographers do not only describe what happened. They also ask **who decided** and **who was affected**. When the record shows who made a decision, as it does here, a geographer names them.",
+      {h:"The Aral Sea after 1990"},
+      "The story did not end with the shrinking. By about 1990 the lake had split into a smaller northern part and a larger southern part. In 2005, the government of Kazakhstan, with a loan from the World Bank, finished the Kokaral dike. It holds the water of the Syr Darya in the northern part.",
+      {table:[["","Northern part (Kazakhstan)","Southern part"],["Main river","Syr Darya","Amu Darya"],["After 2005","The water rose. According to the World Bank and National Geographic, fish and fishing came back.","It kept shrinking. NASA satellite images showed that its eastern basin had dried up almost completely by 2014."]]},
+      "So a government decision changed the lake again, this time to save part of it. Geographers ask the same questions about the dike as about the cotton fields: who decided, which places gained, and which did not?"
     ]},
     {h:"Thinking spatially: patterns and connections", body:[
       "Geographers look for **patterns**: how things are spread across space. Are the shops in a town clustered in one street, or scattered? Are the people who get a disease grouped near one water source? A pattern on a map is often the first clue to a cause.",
       "They also look for **connections** between places. A storm in one ocean changes the price of rice in another country. A new road can bring customers to one village and take them away from the next. Money that workers send home links a city in the Gulf to a village in Kerala or the Philippines.",
       "Finally, geographers pay attention to **scale**: the size of the area they study. A question can be asked about one street, one city, one country or the whole world, and the answer may change with the scale. Lesson 6 explains this.",
+      "Eratosthenes, in the opening, worked at the largest scale of all, the whole Earth. But he started from a shadow in one town.",
       {ex:"Take a cup of tea, drunk anywhere in the world.\n\n**Where?** Much of the world’s tea is grown in a few countries, such as China, India, Kenya and Sri Lanka.\n**Why there?** Tea grows best with warm temperatures, plenty of rain through the year and soil that drains well, often on hillsides. Physical geography explains part of the pattern.\n**What else?** History and trade matter too. In India, Sri Lanka and Kenya, large tea estates were set up under British colonial rule to supply markets far away. Human geography explains the rest.\n**Connections:** the tea travels by road and ship to buyers on other continents, so a drought in one growing region can change prices in many countries.", label:"Example: one cup of tea, three geography questions"},
       {h:"Your turn 1"},
       "Pick one thing in your daily life, such as the food you ate today or the phone you use. In your notes, write one *where* question and one *why there* question about it."
@@ -63,6 +76,11 @@ ICA.addUnit({
       "You don’t need any math beyond percentages and simple multiplication. Every calculation is shown step by step. You don’t need to know any country’s geography before you start: examples come from every region, and each one is explained.",
       "Geography connects to the earlier primers. Sociology (Units 1–4) studies groups and inequality; geography asks where they are. International Relations (Units 5–8) studies states and borders; geography asks how those borders were drawn and how they are shown on maps. Economics (Units 9–12) studies trade; geography asks why it flows along some routes and not others."
     ]},
+    {h:"Where you’ll see this", body:[
+      "Geography questions are part of everyday digital life.",
+      {table:[["Where","The geography question in it"],["A map app’s route","Which way is fastest, and why? Roads, traffic and distance: **connections**."],["A weather app","Why is it raining here and not 50 km away? **Physical geography**."],["A delivery app","Which shops can reach you, and how far do riders travel? The **spatial perspective**."],["News about floods or droughts","Who is exposed, and who decided where to build? The **human–environment** relationship."],["The “made in” label on your phone","Where are its parts made, and why there? **Human geography**."]]},
+      "Free tools let anyone look at these patterns. OpenStreetMap, a world map made by volunteers, is one. Lesson 5 explains how it works."
+    ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Geography is about memorizing capitals and rivers.","Names help, but the subject is about explaining patterns: why things are where they are."],["Geography is only about nature.","Human geography studies people, cities, trade, culture and politics."],["Maps show the world as it is.","Every map is a simplified model, made by someone for a purpose. Lesson 5 explains this."],["The environment decides how people live.","The environment sets limits and offers chances. People’s choices, technology and rules matter too. Unit 20 discusses this old debate."]]}
     ]},
@@ -71,31 +89,31 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u21-l1-x1", after:0, type:"mcq", q:"Two researchers study the same street market. Which question shows a **geographer’s** spatial perspective most clearly?", options:[
+    {id:"e2u21-l1-x1", after:1, type:"mcq", q:"Two researchers study the same street market. Which question shows a **geographer’s** spatial perspective most clearly?", options:[
       {t:"How far do shoppers travel to the market, and along which roads?", ok:true, why:"Right. Distance, routes and connection between places are spatial questions."},
       {t:"How much profit does each stall make in a month, and how much tax does it pay?", why:"Profit is an economics question. It doesn’t ask about position, distance or connection."},
       {t:"What do sellers feel about their customers?", why:"Feelings and relationships are closer to sociology or psychology. Nothing here is about space."},
       {t:"When was the market first opened by the town?", why:"A date is a history question. A geographer could use it, but the question itself is not spatial."}]},
-    {id:"e2u21-l1-x2", after:1, type:"sort", q:"Sort each research question into the branch of geography it belongs to **mainly**.", buckets:["Physical geography","Human geography"], items:[
+    {id:"e2u21-l1-x2", after:2, type:"sort", q:"Sort each research question into the branch of geography it belongs to **mainly**.", buckets:["Physical geography","Human geography"], items:[
       {t:"Why is the Atacama Desert so dry?", b:0, why:"Rainfall and climate are physical topics."},
       {t:"Why do many young adults move from rural areas to Nairobi?", b:1, why:"Migration is a human topic."},
       {t:"How fast is a glacier in the Himalaya melting?", b:0, why:"Ice and its movement are physical topics."},
       {t:"Which neighborhoods of a city have no bus service?", b:1, why:"Transport and access are human topics."},
       {t:"How do waves wear away a cliff on a coast?", b:0, why:"Erosion of landforms is a physical topic."},
       {t:"Why are car factories in some countries and not others?", b:1, why:"The location of industry is a human topic."}]},
-    {id:"e2u21-l1-x3", after:2, type:"sort", q:"Which direction of the human–environment relationship does each example show?", buckets:["The environment shapes what people do","People change the environment"], items:[
+    {id:"e2u21-l1-x3", after:3, type:"sort", q:"Which direction of the human–environment relationship does each example show?", buckets:["The environment shapes what people do","People change the environment"], items:[
       {t:"Farmers grow rice where rain and flat land allow fields to be flooded", b:0, why:"Rain and land set what can be grown there."},
       {t:"A dam floods a valley and creates a lake", b:1, why:"Building the dam changes the river and the land."},
       {t:"A port city grows at the mouth of a large river", b:0, why:"The river mouth offers a good place to trade."},
       {t:"Water taken from rivers for cotton makes a lake shrink", b:1, why:"Decisions about water changed the lake, as in the Aral Sea case."},
       {t:"Houses in a hot, dry region have thick walls and small windows", b:0, why:"The climate shapes how people build."},
       {t:"A forest is cleared to make cattle pasture", b:1, why:"People’s land use changes the plants, soil and wildlife."}]},
-    {id:"e2u21-l1-x4", after:3, type:"mcq", q:"A map shows that most cases of an illness in a town are near one well. What should a geographer do **first** with this pattern?", options:[
+    {id:"e2u21-l1-x4", after:4, type:"mcq", q:"A map shows that most cases of an illness in a town are near one well. What should a geographer do **first** with this pattern?", options:[
       {t:"Declare that the well caused the illness and close the case", why:"A pattern is a clue, not proof. Other causes must be checked before the conclusion is drawn."},
       {t:"Treat it as a clue and test it, for example by checking who drank from the well", ok:true, why:"Right. A spatial pattern suggests a cause, which then needs to be tested with other evidence."},
       {t:"Ignore it, because maps can’t show causes", why:"Patterns on maps are often the first clue to a cause. They should be investigated, not ignored."},
       {t:"Look at a world map instead, because local maps are too small to show anything that matters for health", why:"The pattern is local, so the local scale is the right one to study first."}]},
-    {id:"e2u21-l1-x5", after:4, type:"spot", q:"A student wrote this description of the Geography primer. Tap each sentence that is **wrong**.", ask:"wrong", parts:[
+    {id:"e2u21-l1-x5", after:5, type:"spot", q:"A student wrote this description of the Geography primer. Tap each sentence that is **wrong**.", ask:"wrong", parts:[
       {t:"Geography studies where things are and why they are there.", flag:false, why:"Correct. This is the central question."},
       " ",
       {t:"Human geography is part of the natural sciences, like chemistry.", flag:true, why:"Wrong. Human geography is a social science. Physical geography is closer to the natural sciences."},
@@ -126,6 +144,14 @@ ICA.addUnit({
      "Estimate north–south distances from latitude (about 111 km per degree)"
    ],
    learn:[
+    {h:"Lost at sea, 1707", body:[
+      {lead:"On the night of October 22, 1707, a fleet of British warships was sailing home from the Mediterranean toward the English Channel."},
+      "In bad weather, the navigators believed the fleet was safely out at sea. In fact it was near the Isles of Scilly, rocky islands off the southwest tip of England.",
+      "Four ships hit the rocks and sank. Historians’ estimates of the dead range from about 1,400 to 2,000 sailors, among them the admiral, Sir Cloudesley Shovell.",
+      "Historians say several errors combined: poor charts, bad weather and mistakes in working out the fleet’s position. Sailors could find their latitude from the sun or the stars. But no one had a reliable way to find longitude at sea.",
+      "Disasters like this one pushed the British Parliament to act. In 1714 it offered a prize of up to £20,000 for a practical way to find longitude at sea.",
+      "This lesson explains the two numbers the navigators needed, and why the second one was so hard to find."
+    ]},
     {h:"An address for every point on Earth", body:[
       {lead:"A street address works only where there are streets with names and numbers."},
       "Many places have no street address: a well in a desert, a fishing spot at sea, a mountain hut, a village where houses are known by family names. Geographers and navigators need a way to name **any** point on Earth, in the same way everywhere.",
@@ -144,7 +170,12 @@ ICA.addUnit({
       "For east and west, there is no natural starting line like the equator. People had to choose one. Lines that run from the North Pole to the South Pole are called **meridians**. The starting meridian, with longitude **0°**, is called the [[prime-meridian|**prime meridian**]].",
       "**Longitude** measures how far east or west of the prime meridian a place is. It goes from 0° to **180° E** and from 0° to **180° W**. The 180° line is on the other side of the world from the prime meridian, in the Pacific Ocean. Lesson 11 shows why it matters for the date.",
       "Unlike parallels, meridians are not the same distance apart everywhere. They are widest apart at the equator and meet at the poles. So one degree of longitude is about 111 km at the equator, about 56 km at 60° N or S, and zero at the poles.",
-      {fig:"<svg viewBox='0 0 340 290'><rect class='d-panel' x='40' y='30' width='280' height='218' stroke-width='1.5'/><path class='d-soft' d='M40 68H320M40 104H320M40 176H320M40 212H320' stroke-width='1' fill='none'/><path class='d-soft' d='M87 30V248M133 30V248M227 30V248M273 30V248' stroke-width='1' fill='none'/><path class='d-ink' d='M40 140H320' stroke-width='2.5' fill='none'/><path class='d-ink' d='M180 30V248' stroke-width='2.5' fill='none' stroke-dasharray='6 4'/><text class='s' x='36' y='72' text-anchor='end'>60°N</text><text class='s' x='36' y='108' text-anchor='end'>30°N</text><text class='s' x='36' y='144' text-anchor='end'>0°</text><text class='s' x='36' y='180' text-anchor='end'>30°S</text><text class='s' x='36' y='216' text-anchor='end'>60°S</text><text class='s' x='87' y='264' text-anchor='middle'>120°W</text><text class='s' x='133' y='264' text-anchor='middle'>60°W</text><text class='s' x='180' y='264' text-anchor='middle'>0°</text><text class='s' x='227' y='264' text-anchor='middle'>60°E</text><text class='s' x='273' y='264' text-anchor='middle'>120°E</text><text x='300' y='134' text-anchor='end'>Equator</text><text x='186' y='22'>Prime meridian</text><circle class='d-rose' cx='227' cy='104' r='7' stroke-width='2'/><text x='238' y='92'>30°N, 60°E</text><text class='s' x='180' y='284' text-anchor='middle'>Longitude (east–west)</text></svg>", alt:"A rectangular grid. Horizontal lines are parallels of latitude, labeled 60°N, 30°N, 0° (the equator, drawn thick), 30°S and 60°S. Vertical lines are meridians of longitude labeled 120°W, 60°W, 0° (the prime meridian, dashed), 60°E and 120°E. A dot is marked at 30°N, 60°E.", cap:"Latitude is read up and down from the equator. Longitude is read left and right from the prime meridian. The dot is at 30° N, 60° E."}
+      {fig:"<svg viewBox='0 0 340 290'><rect class='d-panel' x='40' y='30' width='280' height='218' stroke-width='1.5'/><path class='d-soft' d='M40 68H320M40 104H320M40 176H320M40 212H320' stroke-width='1' fill='none'/><path class='d-soft' d='M87 30V248M133 30V248M227 30V248M273 30V248' stroke-width='1' fill='none'/><path class='d-ink' d='M40 140H320' stroke-width='2.5' fill='none'/><path class='d-ink' d='M180 30V248' stroke-width='2.5' fill='none' stroke-dasharray='6 4'/><text class='s' x='36' y='72' text-anchor='end'>60°N</text><text class='s' x='36' y='108' text-anchor='end'>30°N</text><text class='s' x='36' y='144' text-anchor='end'>0°</text><text class='s' x='36' y='180' text-anchor='end'>30°S</text><text class='s' x='36' y='216' text-anchor='end'>60°S</text><text class='s' x='87' y='264' text-anchor='middle'>120°W</text><text class='s' x='133' y='264' text-anchor='middle'>60°W</text><text class='s' x='180' y='264' text-anchor='middle'>0°</text><text class='s' x='227' y='264' text-anchor='middle'>60°E</text><text class='s' x='273' y='264' text-anchor='middle'>120°E</text><text x='300' y='134' text-anchor='end'>Equator</text><text x='186' y='22'>Prime meridian</text><circle class='d-rose' cx='227' cy='104' r='7' stroke-width='2'/><text x='238' y='92'>30°N, 60°E</text><text class='s' x='180' y='284' text-anchor='middle'>Longitude (east–west)</text></svg>", alt:"A rectangular grid. Horizontal lines are parallels of latitude, labeled 60°N, 30°N, 0° (the equator, drawn thick), 30°S and 60°S. Vertical lines are meridians of longitude labeled 120°W, 60°W, 0° (the prime meridian, dashed), 60°E and 120°E. A dot is marked at 30°N, 60°E.", cap:"Latitude is read up and down from the equator. Longitude is read left and right from the prime meridian. The dot is at 30° N, 60° E."},
+      {h:"How a clock solved longitude"},
+      "Why was longitude so hard for the sailors of 1707? Because longitude is really a question of **time**. The Earth turns 15° each hour (Lesson 11). If a navigator knows the time at the home port and the local time on the ship, the difference gives the longitude: one hour of difference means 15°.",
+      "Local time was easy to find from the sun. The hard part was carrying the home port’s time on a rolling ship, through heat and cold. Pendulum clocks failed at sea.",
+      {table:[["","John Harrison’s sea watch, “H4”"],["Who made it","John Harrison, an English carpenter who taught himself to make clocks"],["The test","A voyage from England to Jamaica in 1761–1762. His son William went with it."],["The result","According to Royal Museums Greenwich, it was only about 5 seconds off when the ship reached Jamaica."],["What that means","5 seconds is 1.25 minutes of longitude: about 2 km at the latitude of Jamaica"]]},
+      "Today, phones solve the same problem with very precise clocks in satellites (Lesson 9)."
     ]},
     {h:"Why Greenwich?", body:[
       "Before the 1880s, many countries used their own prime meridian, often through their own capital or observatory. Sailors and railway companies had to convert between them, which caused errors.",
@@ -165,31 +196,35 @@ ICA.addUnit({
       "**A note on Your turn 1.** To go back from decimals, multiply the decimal part by 60. For example, 0.5° is 30 minutes and 0.25° is 15 minutes.",
       {table:[["Misconception","Closer to the truth"],["Latitude lines and longitude lines are both evenly spaced on the ground.","Parallels of latitude are about 111 km apart everywhere. Meridians get closer together toward the poles."],["The prime meridian is at 0° because of nature.","It was chosen by countries at a conference in 1884. The equator, by contrast, follows from the Earth’s spin."],["Coordinates can be written in any order.","The usual order is latitude first, then longitude. A swap moves the point to a completely different place."],["Negative coordinates are errors.","In decimal degrees, a minus sign means south (for latitude) or west (for longitude)."]]}
     ]},
+    {h:"Where you’ll see this", body:[
+      "Coordinates are working in the background of many everyday tools.",
+      {table:[["Where","What the coordinates do"],["Your phone’s map","Shows the coordinates of any point when you press and hold it, usually in decimal degrees"],["Photos","Many phone cameras save the coordinates where a photo was taken inside the photo file. Check your camera’s location setting before you share photos online."],["Emergency calls","In many countries, a system called Advanced Mobile Location sends a phone’s position to emergency services automatically during an emergency call, according to the European Emergency Number Association."],["“Null Island”","When a database is missing a location, software sometimes fills in 0, 0. So map errors collect at 0° latitude, 0° longitude, in the Gulf of Guinea. Mapmakers jokingly call this spot “Null Island”."]]}
+    ]},
     {h:"Key terms", body:[
       {terms:["absolute-location","latitude","longitude","equator","prime-meridian"]}
     ]}
    ],
    try:[
-    {id:"e2u21-l2-x1", after:1, type:"mcq", q:"Which of these latitudes is **impossible**?", options:[
+    {id:"e2u21-l2-x1", after:2, type:"mcq", q:"Which of these latitudes is **impossible**?", options:[
       {t:"0°", why:"0° is the equator, a real latitude."},
       {t:"89° S", why:"89° S is very close to the South Pole, but it exists."},
       {t:"95° N", ok:true, why:"Right. Latitude stops at 90° N, the North Pole. There is nothing farther north."},
       {t:"45° N", why:"45° N is halfway between the equator and the North Pole."}]},
-    {id:"e2u21-l2-x2", after:1, type:"number", q:"A road runs due north from a town at **12° S** to a town at **6° N**, along the same meridian. About how far is it in a straight line, in kilometers? Use 111 km per degree.", answer:1998, tol:20, unit:"km", why:"One town is south of the equator and one is north, so add: 12 + 6 = 18 degrees. Then 18 × 111 = **1,998 km**.", wrongs:[{v:666, tol:10, why:"This subtracts (12 − 6 = 6 degrees). When the places are on opposite sides of the equator, add the latitudes."},{v:18, tol:0, why:"18 is the number of degrees. Multiply by 111 km to get the distance."}]},
-    {id:"e2u21-l2-x3", after:2, type:"sort", q:"Is each statement about **latitude** or about **longitude**?", buckets:["Latitude","Longitude"], items:[
+    {id:"e2u21-l2-x2", after:2, type:"number", q:"A road runs due north from a town at **12° S** to a town at **6° N**, along the same meridian. About how far is it in a straight line, in kilometers? Use 111 km per degree.", answer:1998, tol:20, unit:"km", why:"One town is south of the equator and one is north, so add: 12 + 6 = 18 degrees. Then 18 × 111 = **1,998 km**.", wrongs:[{v:666, tol:10, why:"This subtracts (12 − 6 = 6 degrees). When the places are on opposite sides of the equator, add the latitudes."},{v:18, tol:0, why:"18 is the number of degrees. Multiply by 111 km to get the distance."}]},
+    {id:"e2u21-l2-x3", after:3, type:"sort", q:"Is each statement about **latitude** or about **longitude**?", buckets:["Latitude","Longitude"], items:[
       {t:"Measured from the equator", b:0, why:"Latitude starts at 0° at the equator."},
       {t:"Measured from the prime meridian", b:1, why:"Longitude starts at 0° at the prime meridian."},
       {t:"Goes up to 180° E or W", b:1, why:"Longitude runs to 180° east and west."},
       {t:"Its lines are called parallels", b:0, why:"Parallels are lines of latitude."},
       {t:"One degree is about 111 km everywhere", b:0, why:"Parallels are evenly spaced, so a degree of latitude is always about 111 km."},
       {t:"One degree shrinks to zero at the poles", b:1, why:"Meridians meet at the poles, so a degree of longitude gets shorter."}]},
-    {id:"e2u21-l2-x4", after:3, type:"mcq", q:"Why is the prime meridian at Greenwich?", options:[
+    {id:"e2u21-l2-x4", after:4, type:"mcq", q:"Why is the prime meridian at Greenwich?", options:[
       {t:"Greenwich is at the exact center of the Earth’s land", why:"No such center decides it. The choice was made by people, not by the shape of the land."},
       {t:"The Earth’s spin makes 0° longitude pass through London", why:"The spin fixes the equator and the poles, but any meridian could have been the starting line."},
       {t:"It was decided by the United Nations in 1945", why:"The UN didn’t exist in 1884, when Greenwich was chosen."},
       {t:"Countries chose it at a conference in 1884", ok:true, why:"Right. It was a human decision at the International Meridian Conference."}]},
-    {id:"e2u21-l2-x5", after:4, type:"number", q:"A field notebook gives a spring’s latitude as **14°45′ N**. What is this in decimal degrees?", answer:14.75, tol:0.01, unit:"degrees", why:"45 minutes ÷ 60 = 0.75 of a degree. 14 + 0.75 = **14.75** (north, so positive).", wrongs:[{v:14.45, tol:0.001, why:"Minutes are sixtieths, not hundredths. 45′ is 45 ÷ 60 = 0.75°."},{v:-14.75, tol:0.001, why:"The number is right, but north latitudes are positive. Negative means south."}]},
-    {id:"e2u21-l2-x6", after:4, type:"mcq", q:"A phone map shows **−22.91, −43.17**. What do the signs tell you?", options:[
+    {id:"e2u21-l2-x5", after:5, type:"number", q:"A field notebook gives a spring’s latitude as **14°45′ N**. What is this in decimal degrees?", answer:14.75, tol:0.01, unit:"degrees", why:"45 minutes ÷ 60 = 0.75 of a degree. 14 + 0.75 = **14.75** (north, so positive).", wrongs:[{v:14.45, tol:0.001, why:"Minutes are sixtieths, not hundredths. 45′ is 45 ÷ 60 = 0.75°."},{v:-14.75, tol:0.001, why:"The number is right, but north latitudes are positive. Negative means south."}]},
+    {id:"e2u21-l2-x6", after:5, type:"mcq", q:"A phone map shows **−22.91, −43.17**. What do the signs tell you?", options:[
       {t:"The place is north of the equator and east of Greenwich", why:"Minus signs mean south and west, not north and east."},
       {t:"The place is south of the equator and west of Greenwich", ok:true, why:"Right. The minus on the latitude means south, and the minus on the longitude means west. This point is in Rio de Janeiro, Brazil."},
       {t:"The coordinates are wrong, because coordinates can’t be negative", why:"In decimal degrees, negative numbers are normal: they mean south or west."},
@@ -215,6 +250,13 @@ ICA.addUnit({
      "Describe what makes a place: its physical and human characteristics and the meanings people give it"
    ],
    learn:[
+    {h:"A canal moves the world", body:[
+      {lead:"On August 15, 1914, a cargo ship called the SS Ancon made the first official trip through the Panama Canal, from the Atlantic to the Pacific."},
+      "Before the canal, a ship from New York to San Francisco had to sail all the way around South America. The canal cut thousands of kilometers from that trip.",
+      "The United States built the canal after an earlier French attempt failed. Tens of thousands of workers did the hardest digging, many of them from Barbados, Jamaica and other Caribbean islands. According to official US records, more than 5,600 workers died from disease and accidents during the US construction years.",
+      "No port moved. But the canal changed how hundreds of ports were connected to each other. Some gained a route; others lost one.",
+      "Geographers call this a change of **situation**. This lesson explains situation, site and relative location, and comes back to the canal’s effects."
+    ]},
     {h:"Relative location: where, compared with what?", body:[
       {lead:"When you give a friend directions, you rarely use coordinates."},
       "You say: “The clinic is two streets past the market, next to the school.” This is a [[relative-location|relative location]]: a position described in relation to other places. Relative location uses direction (north of, next to), distance (two streets, 40 km) or travel time (an hour by bus).",
@@ -233,6 +275,10 @@ ICA.addUnit({
       "The second way is a place’s [[geographic-situation|situation]]: its position in relation to other places, routes and resources. Situation is relative location used to explain why a place grew, or why it declined.",
       "Singapore, in the hook, has a small site with few resources, but an excellent situation on a main sea route. Istanbul, in Türkiye, grew where land routes between Europe and Asia meet a sea route between the Black Sea and the Mediterranean. Panama’s cities grew beside a canal that links two oceans.",
       "Situations change when routes change. Timbuktu, in today’s Mali, was a rich trading city for centuries. It was on routes where camel caravans carried salt, gold and books across the Sahara. From the 1400s, European ships began to trade along the West African coast. Much of the trade moved to the sea, and Timbuktu’s situation became less central. A Moroccan army also captured and looted the city in 1591.",
+      {h:"Valparaíso: a port that lost its route"},
+      "Valparaíso, in Chile, shows the other side of the Panama Canal. In the 1800s, ships between the Atlantic and the Pacific had to pass the southern tip of South America. Many stopped at Valparaíso for coal, water and trade, and it became the most important port on the Pacific coast of South America.",
+      {table:[["","Before 1914","After 1914"],["Main sea route between the Atlantic and the Pacific","Around the southern tip of South America","Through the Panama Canal"],["Valparaíso’s situation","On the main route","Far from the main route"],["What happened","Merchants, banks and immigrants came, and the city grew up the hills above the harbor","Shipping and trade declined"]]},
+      "Its site did not change: the same bay and the same steep hills. Its situation did. Today it is still a working port, and its historic quarter has been a UNESCO World Heritage Site since 2003.",
       {ex:"**Site of New Orleans:** low, flat, wet land, partly below sea level. Poor for building.\n**Situation of New Orleans:** near the mouth of the Mississippi River, which links much of the interior of the United States to the Gulf of Mexico. Excellent for trade.\n\n**Conclusion:** the city grew, and still matters, because its situation outweighs the problems of its site. The companion textbook uses this same example.", label:"Example: a poor site, a strong situation"},
       {h:"Your turn 1"},
       "Choose any city you know or have read about. In your notes, write one feature of its site and one feature of its situation. Which one better explains why the city grew?"
@@ -251,6 +297,10 @@ ICA.addUnit({
       "The geographer Waldo Tobler put it in one sentence, often called the **first law of geography**. “Everything is related to everything else, but near things are more related than distant things.” Here “near” can mean distance, travel time or cost. A city with a direct flight can be “nearer” than a village across a mountain range.",
       "This is why relative location and situation matter so much. They describe how connected a place is, and connection shapes trade, ideas and movement."
     ]},
+    {h:"Where you’ll see this", body:[
+      "Apps describe places mostly by relative location and situation.",
+      {list:["**Travel time, not coordinates.** Map apps say “25 min by bus”, not a latitude. That is relative location, measured in time.","**“Near me” searches.** A search for a pharmacy “near me” ranks places by distance or travel time from your phone’s position.","**Housing ads.** Listings often say “a short walk from the station”. They are selling situation as well as the home itself.","**Reviews and photos.** Reviews of a park or a market often describe its sense of place: how it feels, not only where it is.","**Shipping news.** When a canal or a strait is blocked, news maps show ships taking longer routes. That is situation changing in real time."]}
+    ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Location and place mean the same thing.","Location is a position. Place is a location with physical and human characteristics, and meanings."],["Site and situation are the same.","Site is the land itself. Situation is how the place connects to other places."],["Shorter distance always means easier to reach.","Travel time and cost often matter more than kilometers."],["A good site is the main reason cities grow.","Many great cities have difficult sites but strong situations."]]}
     ]},
@@ -259,26 +309,26 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u21-l3-x1", after:0, type:"number", q:"A health worker can reach Clinic X by a 45 km paved road at **60 km/h**, or Clinic Y by a 15 km dirt track at **10 km/h**. How many **minutes** longer does the trip to Clinic Y take?", answer:45, tol:0, unit:"minutes", why:"Clinic X: 45 ÷ 60 = 0.75 hours = 45 minutes. Clinic Y: 15 ÷ 10 = 1.5 hours = 90 minutes. Difference: 90 − 45 = **45 minutes** longer.", wrongs:[{v:30, tol:0, why:"30 is the difference in kilometers (45 − 15), not in minutes. Work out each travel time first."},{v:-45, tol:0, why:"Clinic Y takes longer, not shorter, so the answer is a positive 45."},{v:90, tol:0, why:"90 minutes is the whole trip to Clinic Y. The question asks how much longer it is than the trip to Clinic X."}]},
-    {id:"e2u21-l3-x2", after:2, type:"sort", q:"Is each description about a town’s **site** or its **situation**?", buckets:["Site","Situation"], items:[
+    {id:"e2u21-l3-x1", after:1, type:"number", q:"A health worker can reach Clinic X by a 45 km paved road at **60 km/h**, or Clinic Y by a 15 km dirt track at **10 km/h**. How many **minutes** longer does the trip to Clinic Y take?", answer:45, tol:0, unit:"minutes", why:"Clinic X: 45 ÷ 60 = 0.75 hours = 45 minutes. Clinic Y: 15 ÷ 10 = 1.5 hours = 90 minutes. Difference: 90 − 45 = **45 minutes** longer.", wrongs:[{v:30, tol:0, why:"30 is the difference in kilometers (45 − 15), not in minutes. Work out each travel time first."},{v:-45, tol:0, why:"Clinic Y takes longer, not shorter, so the answer is a positive 45."},{v:90, tol:0, why:"90 minutes is the whole trip to Clinic Y. The question asks how much longer it is than the trip to Clinic X."}]},
+    {id:"e2u21-l3-x2", after:3, type:"sort", q:"Is each description about a town’s **site** or its **situation**?", buckets:["Site","Situation"], items:[
       {t:"It is built on a hill above a river", b:0, why:"The hill and river are features of the land itself."},
       {t:"It is where two trade routes cross", b:1, why:"Routes link it to other places, so this is situation."},
       {t:"Its soil is sandy and drains quickly", b:0, why:"Soil is a physical feature of the site."},
       {t:"It is a two-hour train ride from the capital", b:1, why:"Its connection to another place is situation."},
       {t:"It has a deep natural harbor", b:0, why:"The harbor is part of the physical site."},
       {t:"It is the nearest port for three inland countries", b:1, why:"Its position among other places is situation."}]},
-    {id:"e2u21-l3-x3", after:2, type:"mcq", q:"For centuries, a desert trading city was rich. Then trade moved to new sea routes along the coast, and the city became less important. What changed?", options:[
+    {id:"e2u21-l3-x3", after:3, type:"mcq", q:"For centuries, a desert trading city was rich. Then trade moved to new sea routes along the coast, and the city became less important. What changed?", options:[
       {t:"Its site, because the desert moved", why:"Nothing in the text says the land itself changed. The routes changed."},
       {t:"Its absolute location", why:"The city didn’t move, so its coordinates stayed the same."},
       {t:"Its situation, because its trade routes moved", ok:true, why:"Right. Situation depends on connections, and the main trade connections moved to the coast. This is what happened to Timbuktu."},
       {t:"Its sense of place, because people stopped liking the city and its old buildings", why:"Feelings may have changed too, but the cause described here is a change in routes."}]},
-    {id:"e2u21-l3-x4", after:3, type:"sort", q:"Is each feature of a place a **physical** or a **human** characteristic?", buckets:["Physical","Human"], items:[
+    {id:"e2u21-l3-x4", after:4, type:"sort", q:"Is each feature of a place a **physical** or a **human** characteristic?", buckets:["Physical","Human"], items:[
       {t:"A dry season from June to October", b:0, why:"Climate is physical."},
       {t:"Most people speak two languages", b:1, why:"Language is human."},
       {t:"Volcanic soil", b:0, why:"Soil is physical."},
       {t:"A weekly music festival", b:1, why:"Culture and events are human."},
       {t:"A railway station built in 1910", b:1, why:"Buildings and transport are human."}]},
-    {id:"e2u21-l3-x5", after:4, type:"spot", q:"A tourism website describes a town. Tap each sentence that **mixes up** the lesson’s ideas.", ask:"mixed up", parts:[
+    {id:"e2u21-l3-x5", after:5, type:"spot", q:"A tourism website describes a town. Tap each sentence that **mixes up** the lesson’s ideas.", ask:"mixed up", parts:[
       {t:"The town’s site is a sheltered bay with fresh springs.", flag:false, why:"Correct use: physical features of the land are its site."},
       " ",
       {t:"Its situation is its warm climate.", flag:true, why:"Climate is a feature of the site, not its connection to other places."},
@@ -309,6 +359,13 @@ ICA.addUnit({
      "Explain that regions are drawn by people for a purpose"
    ],
    learn:[
+    {h:"The night the lights went out", body:[
+      {lead:"Just after 4 p.m. on August 14, 2003, the power failed across a huge area of North America."},
+      "About 50 million people in eight US states and the Canadian province of Ontario lost electricity. New York, Detroit and Toronto went dark. Trains and traffic lights stopped, and many people walked home.",
+      "A joint US–Canada task force later investigated. It found that the failure started in northern Ohio. Power lines run by the company FirstEnergy sagged into trees that had not been cut back. An alarm system in the company’s control room had also failed, so operators did not see the problem in time.",
+      "The blackout did not follow any border on a political map. It followed the power grid: an area linked by wires to the same power stations.",
+      "Geographers call an area held together by links like these a **functional region**. This lesson explains it, and two other kinds of region."
+    ]},
     {h:"Why geographers divide the world", body:[
       {lead:"The world is too large and too varied to study all at once."},
       "So geographers divide it into **regions**. A [[region-geography|region]] is an area that has something in common, something that makes it a unit and sets it apart from the areas around it. The companion textbook calls it “an area that shares some sort of common characteristic that binds the area into a whole.”",
@@ -327,6 +384,7 @@ ICA.addUnit({
       "A [[functional-region|functional region]] is an area organized around a center, or **node**, by some activity. People, goods, signals or money flow between the node and the places around it. These regions are also called nodal regions.",
       {list:["**A city’s commuter area**: the towns from which people travel each day to work in the city, such as the towns around Johannesburg or São Paulo.","**A newspaper’s or radio station’s area**: where its papers are delivered or its signal reaches.","**A hospital’s catchment area**: the area whose patients it serves.","**An airline hub**: Dubai or Addis Ababa connects flights from many cities on several continents."]},
       "A functional region is defined by **connection**, not by sameness. The places inside it can be very different: a rich suburb and a poor village can both send workers to the same city. Its strength usually falls with distance from the node. Near the city, most people commute there; farther away, fewer do.",
+      "The 2003 blackout showed a functional region very clearly. People on both sides of the US–Canada border lost power together, because they were linked to the same grid.",
       {fig:"<svg viewBox='0 0 340 420'><text x='170' y='20' text-anchor='middle'>Three kinds of region</text><rect class='d-panel' x='8' y='30' width='324' height='118' rx='10' stroke-width='1.5'/><text x='20' y='52'>Formal</text><text class='s' x='20' y='72'>same feature</text><text class='s' x='20' y='88'>throughout</text><rect class='d-sage' x='170' y='44' width='150' height='90' rx='6' stroke-width='1.5'/><text class='s' x='245' y='86' text-anchor='middle'>rain under</text><text class='s' x='245' y='102' text-anchor='middle'>400 mm</text><rect class='d-panel' x='8' y='156' width='324' height='128' rx='10' stroke-width='1.5'/><text x='20' y='178'>Functional</text><text class='s' x='20' y='198'>linked to</text><text class='s' x='20' y='214'>a node</text><circle class='d-gold' cx='245' cy='220' r='16' stroke-width='2'/><text class='s' x='245' y='225' text-anchor='middle'>city</text><path class='d-ink' d='M185 176L231 210M305 176L259 210M185 264L231 230M305 264L259 230M245 166L245 202' stroke-width='1.5' fill='none'/><circle class='d-softf' cx='185' cy='176' r='6'/><circle class='d-softf' cx='305' cy='176' r='6'/><circle class='d-softf' cx='185' cy='264' r='6'/><circle class='d-softf' cx='305' cy='264' r='6'/><circle class='d-softf' cx='245' cy='166' r='6'/><rect class='d-panel' x='8' y='292' width='324' height='118' rx='10' stroke-width='1.5'/><text x='20' y='314'>Perceptual</text><text class='s' x='20' y='334'>edges differ from</text><text class='s' x='20' y='350'>person to person</text><path class='d-rose' d='M180 320C220 304 300 312 318 340C330 370 290 398 240 396C196 394 168 370 180 320Z' stroke-width='1.5' fill-opacity='0.3'/><path class='d-ink' d='M196 330C236 318 290 326 300 350C306 372 270 386 236 382C206 378 188 360 196 330Z' stroke-width='1.5' fill='none' stroke-dasharray='5 4'/><path class='d-ink' d='M170 340C200 300 310 300 326 336' stroke-width='1.5' fill='none' stroke-dasharray='2 4'/></svg>", alt:"Three panels. Formal: a solid shaded block labeled rain under 400 mm, the same feature throughout. Functional: a city in the middle with lines to five surrounding dots, linked to a node. Perceptual: several overlapping outlines drawn in different line styles, showing that the edges differ from person to person.", cap:"Formal regions share a feature. Functional regions share a connection to a node. Perceptual regions share a name, but people draw their edges differently."}
     ]},
     {h:"Perceptual regions: in people’s minds", body:[
@@ -334,6 +392,10 @@ ICA.addUnit({
       {list:["**“The Middle East”**, as in the hook. People and governments include different countries in it.","**“The Outback”** in Australia: the dry, thinly populated interior. Australians agree it exists but not where it starts.","**“The Global South”**: a name for poorer and middle-income countries. Many are in the Southern Hemisphere, but many are north of the equator."]},
       "Perceptual regions come from people’s [[mental-map|mental maps]]: the pictures of places that each person carries in their head. Lesson 10 looks at mental maps more closely.",
       "Many region names also carry a viewpoint. “Middle East” and “Far East” describe places by their distance from Europe. Some writers prefer “West Asia” or “Southwest Asia and North Africa”. Neither choice is simply right or wrong. Geographers note who uses each name, and why.",
+      {h:"Where the name “Middle East” came from"},
+      "The name in the hook has a history. Older uses exist, but historians often trace its spread to one magazine article.",
+      {table:[["",""],["Who","Alfred Thayer Mahan, a US naval officer who wrote about sea power"],["When and where","In September 1902, in an article titled “The Persian Gulf and International Relations”, in the London magazine *National Review*"],["What he meant","Roughly the lands around the Gulf between Arabia and Iran, which mattered for Britain’s sea route to India"],["What happened next","Newspapers and governments took up the name, and over the 1900s it came to cover more and more countries"]]},
+      "So the name began as one writer’s view from the outside, about ships and empires. That is typical of perceptual regions: someone names them for a purpose, and the name spreads.",
       {h:"Your turn 1"},
       "Think of a regional name that people use where you grew up or in the news, such as “the north”, “the coast” or “downtown”. In your notes, write where you think its edges are. Would everyone agree?"
     ]},
@@ -350,30 +412,34 @@ ICA.addUnit({
       "**A note on Your turn 2.** A large city often gives clear answers: its country or province (formal), its commuter area (functional) and a regional name such as “the coast” or “the south” (perceptual).",
       {table:[["Misconception","Closer to the truth"],["Regions are natural facts with fixed borders.","Regions are drawn by people, using a feature they chose. Different rules give different regions."],["Everything inside a functional region is similar.","Functional regions are defined by links to a node. The places inside can be very different."],["Perceptual regions are not real, so they don’t matter.","They shape how people think, travel, vote and invest, so they have real effects."],["A place belongs to only one region.","Every place belongs to many regions at the same time."]]}
     ]},
+    {h:"Where you’ll see this", body:[
+      "Apps and online services divide the world into regions all the time.",
+      {table:[["What you see","Kind of region"],["“This video is not available in your region”","**Formal**: usually a country, where one set of laws or licenses applies"],["A delivery app’s service area","**Functional**: the area a shop or its riders can reach from a center"],["A phone network’s coverage map","**Functional**: the area each tower’s signal reaches"],["Prices in an app store","**Formal**: set country by country, so the same app can cost different amounts"],["A weather warning for “the coast” or “the north”","Often a **formal** region set by the weather service, described with **perceptual** names"]]}
+    ]},
     {h:"Key terms", body:[
       {terms:["region-geography","formal-region","functional-region","perceptual-region","mental-map"]}
     ]}
    ],
    try:[
-    {id:"e2u21-l4-x1", after:1, type:"mcq", q:"Two researchers map a “grassland region” in the same country. One uses satellite images of plants; the other uses rainfall records. Their maps don’t match exactly. Why?", options:[
+    {id:"e2u21-l4-x1", after:2, type:"mcq", q:"Two researchers map a “grassland region” in the same country. One uses satellite images of plants; the other uses rainfall records. Their maps don’t match exactly. Why?", options:[
       {t:"One of them must have made a mistake", why:"Not necessarily. Different rules give different borders, even when both are done carefully."},
       {t:"Grassland regions can’t be mapped", why:"They can. They just have zones of change at their edges."},
       {t:"Different rules draw the border in different places", ok:true, why:"Right. A formal region’s border depends on the feature and the threshold chosen."},
       {t:"Only the government can define a region, so researchers’ maps never match each other", why:"Governments define political regions, but anyone can define a formal region with a clear rule."}]},
-    {id:"e2u21-l4-x2", after:3, type:"sort", q:"Sort each example into the **kind of region** it is.", buckets:["Formal","Functional","Perceptual"], items:[
+    {id:"e2u21-l4-x2", after:4, type:"sort", q:"Sort each example into the **kind of region** it is.", buckets:["Formal","Functional","Perceptual"], items:[
       {t:"The area where a pizza shop delivers", b:1, why:"It is organized around the shop, its node."},
       {t:"The area where average yearly rain is under 250 mm", b:0, why:"It is defined by one shared feature."},
       {t:"“The Outback” in Australia", b:2, why:"People agree it exists but draw its edges differently."},
       {t:"A province of Argentina", b:0, why:"Everyone inside shares the same provincial government."},
       {t:"The towns whose workers commute to Nairobi", b:1, why:"They are linked to the city by daily travel."},
       {t:"“The Far East”", b:2, why:"A name based on a viewpoint, with no agreed edges."}]},
-    {id:"e2u21-l4-x3", after:2, type:"number", q:"A planner surveys 2,400 workers in a town. **780** of them commute to a nearby city each day. What **percentage** commute to the city?", answer:32.5, tol:0.1, unit:"%", why:"780 ÷ 2,400 = 0.325. Multiply by 100: **32.5%**. A planner might use a share like this to decide whether the town is part of the city’s functional region.", wrongs:[{v:0.325, tol:0.001, why:"This is the share as a decimal. Multiply by 100 to get a percentage."},{v:307.7, tol:0.5, why:"This divides the wrong way (2,400 ÷ 780). Divide the part (780) by the whole (2,400)."}]},
-    {id:"e2u21-l4-x4", after:3, type:"mcq", q:"Why do some writers prefer “West Asia” to “Middle East”?", options:[
+    {id:"e2u21-l4-x3", after:3, type:"number", q:"A planner surveys 2,400 workers in a town. **780** of them commute to a nearby city each day. What **percentage** commute to the city?", answer:32.5, tol:0.1, unit:"%", why:"780 ÷ 2,400 = 0.325. Multiply by 100: **32.5%**. A planner might use a share like this to decide whether the town is part of the city’s functional region.", wrongs:[{v:0.325, tol:0.001, why:"This is the share as a decimal. Multiply by 100 to get a percentage."},{v:307.7, tol:0.5, why:"This divides the wrong way (2,400 ÷ 780). Divide the part (780) by the whole (2,400)."}]},
+    {id:"e2u21-l4-x4", after:4, type:"mcq", q:"Why do some writers prefer “West Asia” to “Middle East”?", options:[
       {t:"Because “Middle East” is a newer term", why:"“Middle East” has been used for more than a century. The objection is about viewpoint, not age."},
       {t:"Because the United Nations has banned “Middle East” in all of its official documents", why:"There is no such ban. Both names are widely used."},
       {t:"Because “West Asia” has an exact legal border", why:"“West Asia” is also drawn differently by different people."},
       {t:"It names the region from Europe’s viewpoint", ok:true, why:"Right. The region is “middle” and “east” only from a European viewpoint. “West Asia” names it by its own continent."}]},
-    {id:"e2u21-l4-x5", after:4, type:"match", q:"A fishing town on the coast of Ghana belongs to many regions. Match each region to its kind.", pairs:[
+    {id:"e2u21-l4-x5", after:5, type:"match", q:"A fishing town on the coast of Ghana belongs to many regions. Match each region to its kind.", pairs:[
       ["Ghana’s Central Region (a province)","Formal (political)","Everyone inside shares one regional government."],
       ["The area that sells its fish at one big city market","Functional","It is linked to the market, its node."],
       ["“West Africa”, as people use it in conversation","Perceptual","People share the name but not exact edges."],
@@ -399,12 +465,20 @@ ICA.addUnit({
      "Ask who made a map, when, from what data and for what purpose"
    ],
    learn:[
+    {h:"A map drawn like a circuit", body:[
+      {lead:"In 1931, Harry Beck, an engineering draftsman who had worked for the London Underground, sketched a new map of the network in his spare time."},
+      "Older maps drew the lines over a street map, at their true distances. In central London the stations were crowded together, and at the edges they were far apart.",
+      "Beck drew the network more like an electrical circuit. Lines ran only straight, at right angles or at 45°, and stations were evenly spaced.",
+      "According to the London Transport Museum, the Underground’s managers were unsure at first. In 1933 they printed a small trial run as a pocket map, and passengers liked it so much that it soon had to be reprinted.",
+      "Beck left out true distance on purpose, and the map became easier to read. Metro maps in many cities still follow his idea, as the hook described."
+    ]},
     {h:"Every map is a model", body:[
       {lead:"A map that showed everything would be as large as the world and just as confusing."},
       "A map is a **model** of part of the Earth: a small, simplified picture that keeps some things and leaves others out. A road map shows roads and towns but not every tree. A soil map shows soil types but not buildings. A metro map, a kind of [[schematic-map|schematic map]], shows stations and lines but not true distances.",
       "Mapmakers, called **cartographers**, make many choices. They **select** which features to show. They **simplify** shapes: a winding coast becomes a smoother line, a city becomes a dot. They **classify**: thousands of different buildings become one color for “urban area”. They choose **symbols**: blue for water, a cross for a hospital. Together, these choices are called [[cartographic-generalization|generalization]].",
       "Generalization also depends on scale. A map of a whole country can’t show every village, so it shows only the larger towns. A map of one district can show every village and even single buildings. When you move between maps of different scales, expect features to appear and disappear.",
       "Generalization is not lying. Without it, maps would be unreadable. But it means every map shows a point of view. The cartographer’s purpose shapes what you see and what you don’t.",
+      "Harry Beck’s map, in the opening, shows all four choices: he **selected** the lines and stations, **simplified** their shapes, **classified** them by line, and gave each line a color **symbol**.",
       {key:"A map is a simplified model made by someone for a purpose. It always leaves things out."}
     ]},
     {h:"Reference maps and thematic maps", body:[
@@ -432,7 +506,15 @@ ICA.addUnit({
       "Maps are made by governments, companies, researchers, campaigners and individuals. Each has a purpose. A tourist board’s map shows hotels and beaches; a mining company’s map shows mineral deposits; an emergency agency’s map shows flood zones and shelters.",
       "Because maps look scientific, people tend to trust them. That makes the cartographer’s choices powerful. A map can make a problem look large or small, a border look settled or disputed, a neighborhood look dangerous or safe. The geographer Mark Monmonier wrote a well-known book on this, *How to Lie with Maps* (first published in 1991). His point was not that maps are bad, but that readers should understand the choices behind them.",
       {ex:"A city’s official map and a map from a residents’ group both show the same neighborhood.\n\n**Official map:** shows main roads, the police station and the market. The informal settlement by the river is shown as empty land.\n**Residents’ map:** shows narrow paths, water taps, a clinic, a school and the houses by the river.\n\n**What does each leave out?** The official map leaves out the homes of many people. The residents’ map leaves out roads outside the neighborhood.\n**Why does it matter?** If planners use only the official map, the people by the river may be left out of plans for water, power and transport. Who makes the map affects who gets counted.", label:"Example: two maps of one neighborhood"},
-      "Many maps today are made by volunteers. In OpenStreetMap, a free world map, people add roads, buildings and paths themselves. After disasters, volunteers have used satellite images to map buildings and roads quickly for rescue teams. Open, shared mapping lets many more people decide what appears on the map."
+      "Many maps today are made by volunteers. In OpenStreetMap, a free world map, people add roads, buildings and paths themselves. After disasters, volunteers have used satellite images to map buildings and roads quickly for rescue teams. Open, shared mapping lets many more people decide what appears on the map.",
+      {h:"Mapping Haiti in 2010"},
+      "The best-known case came after a magnitude 7.0 earthquake struck Haiti on January 12, 2010.",
+      {list:["**The problem:** detailed maps of Port-au-Prince, the capital, were scarce, and many buildings and roads had been destroyed.","**What volunteers did:** according to the World Bank, hundreds of volunteers around the world traced roads, buildings and camps for displaced people from new satellite images into OpenStreetMap, within weeks.","**Who used it:** rescue teams, aid agencies and the United Nations used the map to find their way and to plan help.","**What came after:** the Humanitarian OpenStreetMap Team was set up to organize volunteer mapping after later disasters."]},
+      "The Haiti map showed things the older maps left out, such as camps and blocked roads. It is a clear case of who makes a map deciding what appears on it."
+    ]},
+    {h:"Where you’ll see this", body:[
+      "You read map models every day, often without noticing.",
+      {list:["**Map or satellite view.** Most map apps let you switch between a drawn map and satellite images. The drawn map is a generalized model. The satellite view shows what a camera saw on one day.","**Image dates.** Satellite and street photos in map apps can be years old. Some apps show the date an image was taken. Look for it before you trust a picture of a building or a road.","**Metro and bus maps.** Transit apps and station signs still use schematic maps like Beck’s.","**OpenStreetMap.** The OpenStreetMap website is free to use, and anyone who creates an account can add a missing path or building."]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["A good map shows everything.","A good map shows what its purpose needs, clearly. Leaving things out is part of making a map."],["North must be at the top.","North-up is a custom. A map can face any direction if it shows its orientation."],["If it is on a map, it is a fact.","Maps are models built from data and choices. Check the source, date and purpose."],["The legend is decoration.","Without a legend, colors and symbols can’t be read reliably."]]}
@@ -442,24 +524,24 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u21-l5-x1", after:0, type:"mcq", q:"A hiking map shows trails, streams and huts but not the shops in the nearby town. What does this show?", options:[
+    {id:"e2u21-l5-x1", after:1, type:"mcq", q:"A hiking map shows trails, streams and huts but not the shops in the nearby town. What does this show?", options:[
       {t:"The mapmaker selected features to fit the map’s purpose", ok:true, why:"Right. Selection is part of generalization: hikers need trails and huts, not shops."},
       {t:"The map is incomplete and should not be used by anyone for any purpose", why:"Leaving out shops fits the map’s purpose. It is still a good hiking map."},
       {t:"The town has no shops", why:"A feature missing from a map doesn’t mean it is missing from the world."},
       {t:"It is a thematic map of shops", why:"It shows trails, streams and huts for finding the way, so it works as a reference map."}]},
-    {id:"e2u21-l5-x2", after:1, type:"sort", q:"Is each map mainly a **reference map** or a **thematic map**?", buckets:["Reference map","Thematic map"], items:[
+    {id:"e2u21-l5-x2", after:2, type:"sort", q:"Is each map mainly a **reference map** or a **thematic map**?", buckets:["Reference map","Thematic map"], items:[
       {t:"A road atlas of Chile", b:0, why:"It shows where roads and towns are."},
       {t:"A map of average income by district in Indonesia", b:1, why:"It shows one theme across an area."},
       {t:"A map of where malaria cases were reported last year", b:1, why:"It shows the spread of one topic."},
       {t:"A topographic map with rivers, contours and villages", b:0, why:"It shows features and their positions."},
       {t:"A map of which languages are spoken in each region of Nigeria", b:1, why:"It shows one theme: language."}]},
-    {id:"e2u21-l5-x3", after:2, type:"match", q:"Match each question to the map element that answers it.", pairs:[
+    {id:"e2u21-l5-x3", after:3, type:"match", q:"Match each question to the map element that answers it.", pairs:[
       ["What do the blue dots mean?","Legend","The legend explains symbols and colors."],
       ["How far is it from the village to the clinic?","Scale","The scale converts map distance into real distance."],
       ["Is this information still up to date?","Date","The date tells you when the data were collected."],
       ["Can I check where these numbers came from?","Source","The source names the data’s origin."],
       ["Which way is north?","North arrow","The arrow or grid shows orientation."]]},
-    {id:"e2u21-l5-x4", after:3, type:"spot", q:"A teacher describes a map shared online. Tap each sentence that is a **real reason for caution**.", ask:"a reason for caution", parts:[
+    {id:"e2u21-l5-x4", after:4, type:"spot", q:"A teacher describes a map shared online. Tap each sentence that is a **real reason for caution**.", ask:"a reason for caution", parts:[
       {t:"The map has a clear title.", flag:false, why:"A clear title is good, not a problem."},
       " ",
       {t:"It does not say where its data came from.", flag:true, why:"Without a source, you can’t check the data."},
@@ -471,7 +553,7 @@ ICA.addUnit({
       {t:"The legend explains every color.", flag:false, why:"A full legend is good."},
       " ",
       {t:"It was made by a group campaigning on the issue it shows.", flag:true, why:"This doesn’t make it wrong, but its purpose may shape its choices, so check it against other sources."}]},
-    {id:"e2u21-l5-x5", after:4, type:"order", q:"Put the steps of making a thematic map in a sensible order.", items:[
+    {id:"e2u21-l5-x5", after:5, type:"order", q:"Put the steps of making a thematic map in a sensible order.", items:[
       {t:"Decide the map’s purpose and audience", why:"The purpose guides every later choice."},
       {t:"Collect and check the data", why:"You need reliable data before you can map it."},
       {t:"Choose the area, scale and projection", why:"These set the frame for the map."},
@@ -499,6 +581,13 @@ ICA.addUnit({
      "Tell map scale from geographic scale (local, national, global)"
    ],
    learn:[
+    {h:"Measuring Tibet in footsteps", body:[
+      {lead:"In 1865, a schoolteacher from the Himalaya set out to measure the road to Lhasa, in Tibet, by counting his own steps."},
+      "His name was Nain Singh. He worked for the Survey of India, the mapping agency of British-ruled India. Tibet’s rulers did not let Europeans in, so the Survey trained local men to travel in disguise, as traders or pilgrims. They were called “pundits”.",
+      {table:[["Tool","What Nain Singh used it for"],["Steps of the same length","Measuring distance: about 2,000 steps to a mile"],["Prayer beads with 100 beads, not the usual 108","Counting: one bead for every 100 steps"],["A prayer wheel","Hiding his notes on the route"],["A sextant and the stars","Finding latitude at night"],["A thermometer in boiling water","Finding height above sea level: water boils at a lower temperature higher up"]]},
+      "He reached Lhasa in January 1866 and recorded its position and height. In 1877 the Royal Geographical Society in London gave him one of its gold medals.",
+      "Every map starts from real distances like his. Scale is the rule that turns them into centimeters on paper."
+    ]},
     {h:"What scale means", body:[
       {lead:"Every map is smaller than the place it shows. Scale tells you how much smaller."},
       "[[map-scale|Map scale]] is the relationship between a distance on the map and the same distance on the ground. The companion textbook calls it “a ratio of the length or distance on the map versus the length or distance on the Earth.”",
@@ -517,6 +606,7 @@ ICA.addUnit({
       "Sometimes you know the real distance and want to know how long it will be on the map. Then you **divide** by the scale number.",
       {ex:"A new road will be **12 km** long. How long will it be on a map at **1:200,000**?\n\n**Step 1. Convert to centimeters:** 12 km × 100,000 = 1,200,000 cm.\n**Step 2. Divide by the scale number:** 1,200,000 ÷ 200,000 = **6 cm**.\n\nCheck: 6 cm × 200,000 = 1,200,000 cm = 12 km. Correct.", label:"Example: real distance to map distance"},
       "A **verbal scale** can be changed into a ratio in the same way. “1 cm to 5 km” means 1 cm to 5 × 100,000 = 500,000 cm. So the ratio is **1:500,000**.",
+      {ex:"Nain Singh counted about **2,000 steps** to a mile. Suppose he counted **10,000 steps** between two villages. How long would that road be on a map at **1:250,000**?\n\n**Step 1. Steps to miles:** 10,000 ÷ 2,000 = 5 miles.\n**Step 2. Miles to kilometers:** a mile is about 1.6 km, so 5 × 1.6 = 8 km.\n**Step 3. Kilometers to centimeters:** 8 × 100,000 = 800,000 cm.\n**Step 4. Divide by the scale number:** 800,000 ÷ 250,000 = **3.2 cm**.\n\nA long day’s walk becomes 3.2 cm on paper. (Invented numbers, to show the method.)", label:"Example: from footsteps to a map"},
       {fig:"<svg viewBox='0 0 340 300'><text x='170' y='22' text-anchor='middle'>Top: a bar scale. Below: two map views</text><path class='d-ink' d='M30 56H310' stroke-width='2'/><rect class='d-inkf' x='30' y='50' width='70' height='12'/><rect class='d-panel' x='100' y='50' width='70' height='12' stroke-width='1.5'/><rect class='d-inkf' x='170' y='50' width='70' height='12'/><rect class='d-panel' x='240' y='50' width='70' height='12' stroke-width='1.5'/><text class='s' x='30' y='80' text-anchor='middle'>0</text><text class='s' x='100' y='80' text-anchor='middle'>1</text><text class='s' x='170' y='80' text-anchor='middle'>2</text><text class='s' x='240' y='80' text-anchor='middle'>3</text><text class='s' x='310' y='80' text-anchor='middle'>4 km</text><rect class='d-sage' x='10' y='104' width='150' height='150' rx='6' stroke-width='1.5'/><path class='d-ink' d='M10 170H160M70 104V254' stroke-width='6' fill='none'/><rect class='d-gold' x='86' y='120' width='26' height='20' stroke-width='1'/><rect class='d-gold' x='120' y='120' width='26' height='20' stroke-width='1'/><rect class='d-gold' x='86' y='190' width='26' height='20' stroke-width='1'/><rect class='d-gold' x='20' y='190' width='36' height='24' stroke-width='1'/><text x='85' y='274' text-anchor='middle'>Large scale</text><text class='s' x='85' y='290' text-anchor='middle'>1:5,000 · small area</text><rect class='d-sage' x='180' y='104' width='150' height='150' rx='6' stroke-width='1.5'/><path class='d-lup' d='M190 120C230 160 260 180 320 240' stroke-width='3' fill='none'/><circle class='d-inkf' cx='220' cy='150' r='3'/><circle class='d-inkf' cx='290' cy='200' r='3'/><circle class='d-inkf' cx='250' cy='230' r='3'/><circle class='d-inkf' cx='300' cy='130' r='3'/><text x='255' y='274' text-anchor='middle'>Small scale</text><text class='s' x='255' y='290' text-anchor='middle'>1:5,000,000 · large area</text></svg>", alt:"At the top, an example bar scale from 0 to 4 km in alternating dark and light blocks. Below, two square map views. The left one, labeled large scale, 1:5,000 and small area, shows wide streets and individual buildings. The right one, labeled small scale, 1:5,000,000 and large area, shows a river as a thin line and towns as dots.", cap:"A bar scale stays correct when a map is enlarged or shrunk. Large-scale maps show a small area in detail; small-scale maps show a large area with little detail."}
     ]},
     {h:"Large scale and small scale", body:[
@@ -537,6 +627,10 @@ ICA.addUnit({
       "Be careful: the two meanings run in **opposite directions**. In everyday speech, a “large-scale” study or event covers a large area, such as large-scale flooding. In map scale, a “large-scale map” covers a small area. When you read “scale”, ask which meaning is used.",
       "Geographic scale matters because patterns can change with it. A country may have falling poverty overall, while poverty grows in some of its districts. A city may look evenly crowded on a national map but have empty and crowded neighborhoods on a local map. Good geographers check more than one scale."
     ]},
+    {h:"Where you’ll see this", body:[
+      "Scale shows up far beyond paper maps.",
+      {table:[["Where","Scale in action"],["Map apps","The scale bar changes as you zoom. Some apps also let you measure a distance by tapping two points."],["Floor plans","Architects often draw at 1:100 or 1:50, so 1 cm on the plan is 1 m or 50 cm in the building."],["Satellite images","The ground size of one pixel, the resolution, works like a scale (Lesson 9)."],["News about “large-scale” events","Here “large-scale” means geographic scale: a large area."]]}
+    ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["A large-scale map shows a large area.","A large-scale map shows a small area in large detail. 1:5,000 is larger scale than 1:5,000,000."],["The scale ratio is in kilometers.","The ratio has no units. Use the same unit on both sides, then convert."],["The ratio stays correct if a map is enlarged.","Enlarging changes the ratio. A bar scale grows with the map and stays correct."],["“Scale” always means the same thing.","Map scale and geographic scale are different ideas, and “large-scale” means opposite things in each."]]}
     ]},
@@ -545,26 +639,26 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u21-l6-x1", after:1, type:"number", q:"On a map at **1:250,000**, a river crossing and a town are **3.5 cm** apart. How far apart are they on the ground, in **kilometers**?", answer:8.75, tol:0.01, unit:"km", why:"3.5 × 250,000 = 875,000 cm. 875,000 ÷ 100,000 = **8.75 km**.", wrongs:[{v:875000, tol:0, why:"This is the distance in centimeters. Divide by 100,000 to get kilometers."},{v:87.5, tol:0.01, why:"This divides by 10,000. There are 100,000 cm in a kilometer."},{v:8750, tol:0, why:"This is the distance in meters. Divide by 1,000 again to get kilometers."}]},
-    {id:"e2u21-l6-x2", after:2, type:"number", q:"A hiking trail is **18 km** long. How long will it be on a map at **1:50,000**, in **centimeters**?", answer:36, tol:0.1, unit:"cm", why:"18 km × 100,000 = 1,800,000 cm. 1,800,000 ÷ 50,000 = **36 cm**.", wrongs:[{v:0.36, tol:0.001, why:"Check the conversion: 18 km is 1,800,000 cm, not 18,000 cm."},{v:3.6, tol:0.01, why:"This uses 1 km = 10,000 cm. There are 100,000 cm in a kilometer."}]},
-    {id:"e2u21-l6-x3", after:2, type:"mcq", q:"A map says “**1 cm to 2 km**”. Which ratio is the same scale?", options:[
+    {id:"e2u21-l6-x1", after:2, type:"number", q:"On a map at **1:250,000**, a river crossing and a town are **3.5 cm** apart. How far apart are they on the ground, in **kilometers**?", answer:8.75, tol:0.01, unit:"km", why:"3.5 × 250,000 = 875,000 cm. 875,000 ÷ 100,000 = **8.75 km**.", wrongs:[{v:875000, tol:0, why:"This is the distance in centimeters. Divide by 100,000 to get kilometers."},{v:87.5, tol:0.01, why:"This divides by 10,000. There are 100,000 cm in a kilometer."},{v:8750, tol:0, why:"This is the distance in meters. Divide by 1,000 again to get kilometers."}]},
+    {id:"e2u21-l6-x2", after:3, type:"number", q:"A hiking trail is **18 km** long. How long will it be on a map at **1:50,000**, in **centimeters**?", answer:36, tol:0.1, unit:"cm", why:"18 km × 100,000 = 1,800,000 cm. 1,800,000 ÷ 50,000 = **36 cm**.", wrongs:[{v:0.36, tol:0.001, why:"Check the conversion: 18 km is 1,800,000 cm, not 18,000 cm."},{v:3.6, tol:0.01, why:"This uses 1 km = 10,000 cm. There are 100,000 cm in a kilometer."}]},
+    {id:"e2u21-l6-x3", after:3, type:"mcq", q:"A map says “**1 cm to 2 km**”. Which ratio is the same scale?", options:[
       {t:"1:200,000", ok:true, why:"Right. 2 km = 2 × 100,000 cm = 200,000 cm, so the ratio is 1:200,000."},
       {t:"1:2", why:"This leaves out the unit change. 2 km is 200,000 cm, not 2 cm."},
       {t:"1:2,000", why:"This converts 2 km to meters (2,000 m), but the map side is in centimeters. Both sides need the same unit."},
       {t:"1:20,000,000", why:"This is 100 times too big. 2 km is 200,000 cm."}]},
-    {id:"e2u21-l6-x4", after:3, type:"sort", q:"Sort the maps into **larger scale** and **smaller scale** in each pair. Put the map with more detail of a smaller area in “Larger scale”.", buckets:["Larger scale","Smaller scale"], items:[
+    {id:"e2u21-l6-x4", after:4, type:"sort", q:"Sort the maps into **larger scale** and **smaller scale** in each pair. Put the map with more detail of a smaller area in “Larger scale”.", buckets:["Larger scale","Smaller scale"], items:[
       {t:"1:10,000 (from the pair 1:10,000 and 1:1,000,000)", b:0, why:"1/10,000 is a larger fraction than 1/1,000,000."},
       {t:"1:1,000,000 (from the same pair)", b:1, why:"It shows a larger area with less detail."},
       {t:"A plan of one hospital", b:0, why:"A small area in great detail."},
       {t:"A map of all of South America", b:1, why:"A very large area with little detail."},
       {t:"A phone map zoomed in on one street", b:0, why:"Zooming in moves to a larger scale."},
       {t:"A world map on a classroom wall", b:1, why:"The whole world on one sheet is very small scale."}]},
-    {id:"e2u21-l6-x5", after:3, type:"mcq", q:"Hana photocopies a map printed at 1:20,000 and enlarges it to twice the size. What happens?", options:[
+    {id:"e2u21-l6-x5", after:4, type:"mcq", q:"Hana photocopies a map printed at 1:20,000 and enlarges it to twice the size. What happens?", options:[
       {t:"The ratio 1:20,000 is still correct", why:"Enlarging changes the ratio, because the same ground distance now takes twice as much paper."},
       {t:"Both the bar and the ratio are now wrong, so the copy can’t be used to measure", why:"The bar is enlarged together with the map, so it still matches."},
       {t:"The bar still works; the printed ratio doesn’t", ok:true, why:"Right. The bar grows with the map, so it stays correct. The real scale is now 1:10,000, but the printed number still says 1:20,000."},
       {t:"The map now shows twice as much area", why:"It shows the same area, just drawn bigger."}]},
-    {id:"e2u21-l6-x6", after:4, type:"spot", q:"Tap each sentence where **“scale”** is used **incorrectly**.", ask:"incorrect", parts:[
+    {id:"e2u21-l6-x6", after:5, type:"spot", q:"Tap each sentence where **“scale”** is used **incorrectly**.", ask:"incorrect", parts:[
       {t:"The flood was a large-scale disaster that covered three provinces.", flag:false, why:"Correct everyday use: geographic scale, a large area."},
       " ",
       {t:"For walking in the old town, we need a small-scale map with every alley on it.", flag:true, why:"A map with every alley shows a small area in detail: that is a large-scale map."},
@@ -595,6 +689,13 @@ ICA.addUnit({
      "Describe the debate about Mercator maps fairly, using Greenland and Africa"
    ],
    learn:[
+    {h:"A new map in Boston’s classrooms", body:[
+      {lead:"In March 2017, the public schools of Boston, in the United States, began to put up a different world map in their social studies classrooms."},
+      "For years, many classrooms had used world maps on the Mercator projection. The school district added maps on the Gall–Peters projection, which shows countries at their true relative sizes.",
+      "According to news reports, students were surprised by how large Africa and South America looked, and how much smaller Europe and North America became.",
+      "District leaders said the change was meant to give students a less Europe-centered view of the world. Some cartographers welcomed the attention to Mercator’s problems but criticized the choice of Gall–Peters, because it stretches shapes so much.",
+      "Both reactions come back later in this lesson. The same debate has since reached the African Union and the United Nations."
+    ]},
     {h:"The orange-peel problem", body:[
       {lead:"Try to flatten the peel of an orange without tearing or stretching it. You can’t."},
       "The Earth is close to a sphere. A sphere’s surface curves in every direction, so it can’t be laid flat without stretching, squeezing or cutting it. This is a fact of geometry, not a weakness of mapmakers.",
@@ -610,6 +711,8 @@ ICA.addUnit({
     ]},
     {h:"Mercator: true angles, stretched areas", body:[
       "In **1569**, the Flemish mapmaker Gerardus Mercator published a world map for sailors. On the [[mercator-projection|Mercator projection]], a line of constant compass direction is a straight line. A navigator could draw a straight line between two ports, read its angle and steer by that compass bearing. For sea travel, this was a great advance.",
+      {h:"The 1569 map itself"},
+      {table:[["",""],["Maker","Gerardus Mercator, in the town of Duisburg, in today’s Germany"],["Title (in Latin, shortened)","“A new and enlarged description of the Earth, corrected for the use of sailors”"],["Size","Printed on 18 sheets. Put together, about 2 meters wide."],["Purpose","Sailing by compass: a straight line on the map is a line of constant compass bearing."],["What it could not show","The poles. Mercator drew the far north as a separate small map in one corner."]]},
       "To make this work, Mercator kept the meridians as straight, parallel lines. On a globe, meridians meet at the poles. So the map has to stretch places east–west more and more as they get farther from the equator. To keep shapes right, it stretches them north–south by the same amount. The result: shapes of small areas are right, but **areas grow larger and larger toward the poles**. The poles themselves can’t be shown at all.",
       {ex:"How much does Mercator enlarge areas? The stretch depends on latitude.\n\n- At the equator: about **1×** (no change).\n- At 30°: about **1.3×**.\n- At 60°: about **4×**.\n- At 70°: about **8.5×**.\n- At 80°: about **33×**.\n\nMuch of Greenland is between 60° N and 80° N, so it is drawn many times too large. All of Africa is within about 37° of the equator, so it is drawn only a little too large.\n\n**Real areas:** Greenland is about 2.17 million km². Africa is about 30.4 million km².\n**Ratio:** 30.4 ÷ 2.17 ≈ **14**. Africa is about 14 times larger, but on a Mercator map they look similar.", label:"Example: Greenland and Africa on a Mercator map"},
       "Mercator is still the right tool for some jobs. Sea charts use it. Most online street maps use a version of it, called **Web Mercator**. When you zoom in on a city, streets meet at their true angles and buildings keep their shapes. Within one city the size distortion is tiny. The problem appears when the same projection is used for a **whole-world** map that people use to compare sizes."
@@ -624,6 +727,7 @@ ICA.addUnit({
       "People have argued about world map projections for decades. Here are the main positions.",
       "**Critics of Mercator world maps** say the projection makes Europe and North America look too large. It makes Africa, South Asia and South America look too small. They argue that seeing such maps in schools for years can shape how people think about the importance of places. In February 2026, the Assembly of the African Union endorsed the “Correct the Map of Africa” initiative. It asks schools, media and organizations to use projections that show Africa’s true size, such as Equal Earth. On September 4, 2026, the UN General Assembly passed a resolution with the same aim, by 164 votes to 1, with 6 abstentions.",
       "**Many cartographers** agree that Mercator is a poor choice for world maps of size or of data. But they add three points. First, Mercator is still the best choice for navigation and zoomable street maps. Second, every alternative distorts something else. Third, rectangular equal-area maps such as Gall–Peters distort shapes heavily. Around 1990, leading North American cartographers, such as Arthur Robinson, argued against using **any** rectangular world map, Mercator or Gall–Peters, for general world maps.",
+      "Boston’s choice in 2017, in the opening, shows both sides at once. It answered the critics of Mercator, and it drew criticism from cartographers who dislike rectangular equal-area maps.",
       "What do these views share? Almost everyone agrees that a projection should **fit its purpose**, and that map readers should know which projection they are looking at. The disagreement is mostly about which projection should be the everyday “default” world map.",
       {h:"Your turn 1"},
       "Open the website thetruesize.com, or a similar tool. Drag one country from near the equator toward a pole. Then drag one from near a pole toward the equator. In your notes, write how their drawn size changes."
@@ -633,6 +737,10 @@ ICA.addUnit({
       {table:[["Purpose","A suitable kind of projection"],["Compare the sizes of countries or forests","Equal-area (e.g. Equal Earth)"],["Plan a sea route by compass","Mercator"],["Zoom in on city streets","Web Mercator"],["A general world map for a wall","Compromise (e.g. Winkel tripel, Robinson) or equal-area"],["A map of one small country","Almost any; distortion is small over small areas"]]},
       "Distortion matters most for **small-scale** maps of large areas, like the whole world. On a large-scale map of one city, every common projection looks almost the same."
     ]},
+    {h:"Where you’ll see this", body:[
+      "Projections are behind every world map on your screen.",
+      {list:["**Web Mercator in map apps.** Most street map apps use Web Mercator. In 2018, Google Maps on computers began to show the whole Earth as a globe when you zoom far out, so country sizes look right at that zoom level.","**Flight paths.** On a flat map, the shortest route between two distant cities usually looks curved. Flight-tracking websites draw routes this way. On a globe, the same route is the shortest line, called a **great circle**.","**Data maps.** Some news and data websites now use equal-area projections, such as Equal Earth, for world maps of data. Before you compare sizes, check which projection a map uses."]}
+    ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["There is one correct world map.","Every flat map distorts something. The right projection depends on the purpose."],["Mercator was designed to make some countries look important.","It was designed in 1569 for sailing by compass. Its size distortion follows from the geometry."],["Equal-area maps are perfect.","They keep areas true but distort shapes."],["Projection matters on every map equally.","It matters most for maps of large areas. For a city map, the difference is tiny."]]}
     ]},
@@ -641,18 +749,18 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u21-l7-x1", after:0, type:"mcq", q:"Why does every flat world map distort the Earth?", options:[
+    {id:"e2u21-l7-x1", after:1, type:"mcq", q:"Why does every flat world map distort the Earth?", options:[
       {t:"A curved surface can’t be flattened without stretching it", ok:true, why:"Right. Like an orange peel, a sphere can’t be flattened without distortion."},
       {t:"Because mapmakers in the past didn’t have accurate measurements", why:"Even perfect measurements can’t solve it. The problem is geometry, not data."},
       {t:"Because printers can’t print curves", why:"Printing is not the problem. Any flat surface, paper or screen, has the same issue."},
       {t:"Because the Earth is shaped like a cube", why:"The Earth is close to a sphere, which is exactly why it can’t be flattened."}]},
-    {id:"e2u21-l7-x2", after:1, type:"match", q:"Match each projection type to what it keeps true.", pairs:[
+    {id:"e2u21-l7-x2", after:2, type:"match", q:"Match each projection type to what it keeps true.", pairs:[
       ["Conformal","Angles and the shapes of small areas","Conformal maps keep local shapes and angles."],
       ["Equal-area","Relative sizes of regions","Equal-area maps keep areas in proportion."],
       ["Compromise","No single property exactly, but all distortions moderate","Compromise maps balance the errors."]]},
-    {id:"e2u21-l7-x3", after:2, type:"number", q:"On a Mercator map, areas at **60° latitude** are drawn about **4 times** too large compared with areas at the equator. A region at 60° N really covers **150,000 km²**. How large does it **look**, compared with equatorial regions, in km²?", answer:600000, tol:0, unit:"km²", why:"Multiply the real area by the stretch: 150,000 × 4 = **600,000 km²**. It looks as big as an equatorial region of 600,000 km².", wrongs:[{v:37500, tol:0, why:"This divides by 4. Mercator enlarges areas far from the equator, so multiply."},{v:300000, tol:0, why:"This doubles the area. The stretch at 60° is about 4 times, not 2."}]},
-    {id:"e2u21-l7-x4", after:2, type:"number", q:"Africa covers about **30.4 million km²** and Greenland about **2.17 million km²**. How many times larger is Africa? Round to the nearest whole number.", answer:14, tol:0.5, unit:"times", why:"30.4 ÷ 2.17 = 14.0. Africa is about **14 times** larger, even though the two can look similar on a Mercator map.", wrongs:[{v:28, tol:1, why:"This subtracts (30.4 − 2.17 ≈ 28). “How many times larger” needs division."},{v:0.07, tol:0.01, why:"This divides the wrong way (2.17 ÷ 30.4). Divide the larger area by the smaller."}]},
-    {id:"e2u21-l7-x5", after:4, type:"spot", q:"A blog post about map projections. Tap each sentence that is **not accurate or not fair**.", ask:"not accurate or fair", parts:[
+    {id:"e2u21-l7-x3", after:3, type:"number", q:"On a Mercator map, areas at **60° latitude** are drawn about **4 times** too large compared with areas at the equator. A region at 60° N really covers **150,000 km²**. How large does it **look**, compared with equatorial regions, in km²?", answer:600000, tol:0, unit:"km²", why:"Multiply the real area by the stretch: 150,000 × 4 = **600,000 km²**. It looks as big as an equatorial region of 600,000 km².", wrongs:[{v:37500, tol:0, why:"This divides by 4. Mercator enlarges areas far from the equator, so multiply."},{v:300000, tol:0, why:"This doubles the area. The stretch at 60° is about 4 times, not 2."}]},
+    {id:"e2u21-l7-x4", after:3, type:"number", q:"Africa covers about **30.4 million km²** and Greenland about **2.17 million km²**. How many times larger is Africa? Round to the nearest whole number.", answer:14, tol:0.5, unit:"times", why:"30.4 ÷ 2.17 = 14.0. Africa is about **14 times** larger, even though the two can look similar on a Mercator map.", wrongs:[{v:28, tol:1, why:"This subtracts (30.4 − 2.17 ≈ 28). “How many times larger” needs division."},{v:0.07, tol:0.01, why:"This divides the wrong way (2.17 ÷ 30.4). Divide the larger area by the smaller."}]},
+    {id:"e2u21-l7-x5", after:5, type:"spot", q:"A blog post about map projections. Tap each sentence that is **not accurate or not fair**.", ask:"not accurate or fair", parts:[
       {t:"Mercator made his map in 1569 to help sailors steer by compass.", flag:false, why:"Accurate."},
       " ",
       {t:"Mercator maps are useless and should never be used.", flag:true, why:"Too strong. Mercator still works well for navigation and for zoomable street maps."},
@@ -662,7 +770,7 @@ ICA.addUnit({
       {t:"Equal Earth shows sizes correctly with no distortion at all.", flag:true, why:"Equal Earth keeps areas true, but it still distorts shapes."},
       " ",
       {t:"In 2026, African Union leaders backed a plan that asks for maps showing Africa’s true size.", flag:false, why:"Accurate. African Union leaders backed the “Correct the Map” plan in February 2026."}]},
-    {id:"e2u21-l7-x6", after:5, type:"sort", q:"Which kind of projection suits each purpose best?", buckets:["Mercator","Equal-area"], items:[
+    {id:"e2u21-l7-x6", after:6, type:"sort", q:"Which kind of projection suits each purpose best?", buckets:["Mercator","Equal-area"], items:[
       {t:"Comparing the forest area of different countries", b:1, why:"Size comparisons need true areas."},
       {t:"Drawing a ship’s route by compass bearing", b:0, why:"Mercator makes compass lines straight."},
       {t:"A world map of population density", b:1, why:"Data maps of the world need true areas."},
@@ -689,6 +797,13 @@ ICA.addUnit({
      "Spot other ways a thematic map can mislead: class breaks, colors and large empty areas"
    ],
    learn:[
+    {h:"Charts and maps for Paris, 1900", body:[
+      {lead:"In 1900, visitors to the world’s fair in Paris could see a set of bright, hand-drawn charts and maps about Black life in the United States."},
+      "They were made by the sociologist W. E. B. Du Bois, with students and former students of Atlanta University, in the state of Georgia. Today the Library of Congress keeps them.",
+      "Some were thematic maps. One shaded each county of Georgia by its Black population in 1890. Others showed where Black Americans lived, what land they owned and what work they did.",
+      "According to historians, Du Bois wanted to show, with data, both the progress of Black Americans in the 35 years since the end of slavery and the barriers they still faced.",
+      "A thematic map turns numbers about places into a pattern you can see at once. That is its power, and the reason to read it carefully."
+    ]},
     {h:"Maps of one theme", body:[
       {lead:"A thematic map takes one topic and shows how it changes across space."},
       "Lesson 5 introduced the [[thematic-map|thematic map]]. Rainfall, income, voting, language, disease: almost anything that can be counted or measured in places can be mapped. Different kinds of data need different kinds of thematic map. Four kinds are used most often.",
@@ -711,6 +826,10 @@ ICA.addUnit({
       "A famous early dot map was made by the doctor John Snow during a cholera outbreak in the Soho district of London in 1854. He marked the deaths on a street map and showed that many were clustered around one public water pump on Broad Street. The map is often told as the story of how cholera was proved to spread through water. Historians add that Snow’s strongest evidence came from comparing the death rates of households supplied by two different water companies. The map helped show the pattern, and the comparison tested the cause.",
       "A [[proportional-symbol-map|proportional symbol map]] draws a symbol, usually a circle, at each place, sized by its value. A city of 10 million gets a large circle; a town of 50,000 gets a small one. Proportional symbols suit **counts** at points, such as city populations, cars at border crossings or tons of cargo at ports. Make sure the legend says whether the circle’s **area** or its **width** matches the value; readers judge area.",
       {ex:"A map shows two cities with circles. City X has 4 million people; City Y has 1 million.\n\n**If the circle’s area matches the population:** X’s circle has 4 times the area of Y’s. Its width is only 2 times as large, because area grows with the square of the width (2 × 2 = 4).\n**If the circle’s width matches the population:** X’s circle is 4 times as wide, so its area is 16 times as large (4 × 4). X looks 16 times bigger, not 4 times.\n\nReaders judge circles mostly by area. So the honest choice is to scale the **area** to the value. Good maps say so in the legend.", label:"Example: how big should the circle be?"},
+      {h:"A map millions checked every day"},
+      "In January 2020, Lauren Gardner, an engineering professor at Johns Hopkins University in the United States, and her graduate student Ensheng Dong built an online map of COVID-19 cases.",
+      {table:[["",""],["Launched","January 22, 2020"],["Map type","Mostly proportional symbols: a red circle for each country or area, sized by the number of reported cases"],["Data","Reports from governments and health agencies around the world, collected every day"],["Users","Millions of people, news organizations and governments"],["Ended","Johns Hopkins stopped collecting new data in March 2023"]]},
+      "The circles showed **counts**. So countries with many people, and with a lot of testing, had big circles. To compare the risk in two countries, readers needed **rates**, such as cases per 100,000 people.",
       {h:"Your turn 1"},
       "Find a choropleth map in a news story or a statistics office website. In your notes, write whether it shows counts or rates, and what its class breaks are."
     ]},
@@ -723,6 +842,10 @@ ICA.addUnit({
     {h:"Choosing the right map", body:[
       {table:[["You want to show…","Use…"],["The share of homes with clean water in each district","Choropleth (a percentage)"],["The number of people in each large city","Proportional symbols (counts at points)"],["Where small farms are clustered in a valley","Dot density"],["How height changes across a mountain range","Isolines (contours)"],["The number of cases by district, to compare risk","First change counts into rates, then a choropleth"]]}
     ]},
+    {h:"Where you’ll see this", body:[
+      "Thematic maps are some of the most common maps you meet online.",
+      {table:[["Where","Kind of map"],["Election night maps in the news","Choropleths of results by area. Remember that land area is not people."],["Weather apps","Temperature and pressure maps with isolines, and radar maps of rain"],["Health and statistics websites","Choropleths of rates, such as deaths per 100,000 people"],["Our World in Data","A free website with world choropleth maps on many topics. Many of its maps let you switch between totals and values per person."]]}
+    ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["The darkest area on a map has the biggest problem.","Check whether the map shows counts or rates. Counts often just show where many people live."],["Big colored areas mean many people.","Large areas can be nearly empty. Area and population are different."],["The colors and breaks are neutral.","Class breaks and palettes change the impression. Read the legend."],["John Snow’s map alone proved cholera spreads through water.","The map showed a pattern. His comparison of two water companies’ customers was the stronger test."]]}
     ]},
@@ -731,24 +854,24 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u21-l8-x1", after:0, type:"match", q:"Match each map to its type.", pairs:[
+    {id:"e2u21-l8-x1", after:1, type:"match", q:"Match each map to its type.", pairs:[
       ["Provinces shaded by the percentage of adults who can read","Choropleth","Areas are shaded by a rate."],
       ["One dot for every 500 goats","Dot density","Each dot stands for a set number."],
       ["Circles at each port, sized by tons of cargo","Proportional symbol","Symbol size shows a count at a point."],
       ["Lines joining places with the same yearly rainfall","Isoline","Lines join equal values."]]},
-    {id:"e2u21-l8-x2", after:1, type:"number", q:"A district has **8,000** people and **30** reported cases of a fever. What is the rate **per 1,000 people**?", answer:3.75, tol:0.01, unit:"per 1,000", why:"30 ÷ 8,000 = 0.00375. Multiply by 1,000: **3.75 per 1,000** people.", wrongs:[{v:0.00375, tol:0.00001, why:"This is the rate per person. Multiply by 1,000."},{v:266.67, tol:0.5, why:"This divides the wrong way (8,000 ÷ 30). Divide cases by population."},{v:375, tol:0, why:"This multiplies by 100,000. The question asks per 1,000 people."}]},
-    {id:"e2u21-l8-x3", after:1, type:"number", q:"City X has **120,000** people and **84** road deaths in a year. What is its road-death rate **per 100,000 people**?", answer:70, tol:0.1, unit:"per 100,000", why:"84 ÷ 120,000 = 0.0007. Multiply by 100,000: **70 per 100,000**.", wrongs:[{v:0.7, tol:0.01, why:"This is the rate per 1,000. The question asks per 100,000."},{v:7, tol:0.01, why:"Check the multiplication: 0.0007 × 100,000 = 70."}]},
-    {id:"e2u21-l8-x4", after:1, type:"mcq", q:"A news site shows a choropleth of the **number** of people without jobs in each province. The capital’s province is darkest. What is the best conclusion?", options:[
+    {id:"e2u21-l8-x2", after:2, type:"number", q:"A district has **8,000** people and **30** reported cases of a fever. What is the rate **per 1,000 people**?", answer:3.75, tol:0.01, unit:"per 1,000", why:"30 ÷ 8,000 = 0.00375. Multiply by 1,000: **3.75 per 1,000** people.", wrongs:[{v:0.00375, tol:0.00001, why:"This is the rate per person. Multiply by 1,000."},{v:266.67, tol:0.5, why:"This divides the wrong way (8,000 ÷ 30). Divide cases by population."},{v:375, tol:0, why:"This multiplies by 100,000. The question asks per 1,000 people."}]},
+    {id:"e2u21-l8-x3", after:2, type:"number", q:"City X has **120,000** people and **84** road deaths in a year. What is its road-death rate **per 100,000 people**?", answer:70, tol:0.1, unit:"per 100,000", why:"84 ÷ 120,000 = 0.0007. Multiply by 100,000: **70 per 100,000**.", wrongs:[{v:0.7, tol:0.01, why:"This is the rate per 1,000. The question asks per 100,000."},{v:7, tol:0.01, why:"Check the multiplication: 0.0007 × 100,000 = 70."}]},
+    {id:"e2u21-l8-x4", after:2, type:"mcq", q:"A news site shows a choropleth of the **number** of people without jobs in each province. The capital’s province is darkest. What is the best conclusion?", options:[
       {t:"Unemployment is worst in the capital, because it has the darkest color on the map", why:"Not yet. The capital probably has the most people, so it can have the most unemployed even with a low rate."},
       {t:"The colors must be wrong", why:"The colors may be right for counts. The problem is the choice of counts for a comparison."},
       {t:"Choropleths can’t show unemployment", why:"They can, using the unemployment rate."},
       {t:"It mostly shows where people live; map the rate instead", ok:true, why:"Right. To compare provinces, map the unemployment rate, not the count."}]},
-    {id:"e2u21-l8-x5", after:3, type:"mcq", q:"What do historians say about John Snow’s 1854 cholera map?", options:[
+    {id:"e2u21-l8-x5", after:4, type:"mcq", q:"What do historians say about John Snow’s 1854 cholera map?", options:[
       {t:"It was the only evidence he had", why:"He also compared the homes of two water companies’ customers. That was stronger evidence."},
       {t:"It was a choropleth of London’s boroughs", why:"Snow marked individual deaths on streets, like a dot map, not shaded areas."},
       {t:"It showed a cluster; a separate comparison tested the cause", ok:true, why:"Right. The map showed the pattern; the comparison tested the cause."},
       {t:"It showed that cholera spread through the air from the river and the sewers", why:"Snow argued the opposite: that it spread through water."}]},
-    {id:"e2u21-l8-x6", after:5, type:"sort", q:"Which map type suits each dataset best?", buckets:["Choropleth","Proportional symbol","Isoline"], items:[
+    {id:"e2u21-l8-x6", after:6, type:"sort", q:"Which map type suits each dataset best?", buckets:["Choropleth","Proportional symbol","Isoline"], items:[
       {t:"The percentage of children in school, by district", b:0, why:"A rate for areas suits a choropleth."},
       {t:"The population of the 20 largest cities in a country", b:1, why:"Counts at points suit proportional symbols."},
       {t:"Average January temperature across a continent", b:2, why:"Temperature changes smoothly, so isotherms suit it."},
@@ -776,6 +899,14 @@ ICA.addUnit({
      "Ask who collects location data, who is missing from the data, and who is responsible for its use"
    ],
    learn:[
+    {h:"A plane off course, 1983", body:[
+      {lead:"On September 1, 1983, Korean Air Lines Flight 007, flying from New York to Seoul by way of Anchorage, drifted far off its planned route."},
+      "The crew did not seem to notice. The plane flew hundreds of kilometers into Soviet airspace, over the Kamchatka Peninsula and near Sakhalin Island.",
+      "A Soviet fighter jet shot it down. All 269 people on board were killed.",
+      "According to an investigation by ICAO, the United Nations’ civil aviation agency, the plane’s autopilot had most likely been left on a fixed compass heading instead of following its planned route.",
+      "About two weeks later, the US government announced that GPS, a satellite navigation system it was building for its military, would be open to civilian aircraft once it was ready.",
+      "Today the same system, and others like it, is in almost every phone."
+    ]},
     {h:"Remote sensing: seeing from above", body:[
       {lead:"Geographers once had to walk the land to map it. Today much of the Earth is photographed every few days."},
       "[[remote-sensing|Remote sensing]] means collecting information about the Earth’s surface from a distance. The information usually comes from satellites, airplanes or drones. In the words of the companion textbook, it is data collected “from aerial platforms”.",
@@ -793,7 +924,10 @@ ICA.addUnit({
       "Each satellite carries very precise clocks and keeps sending a signal that says, in effect, “I am here, and the time is now this.” A receiver, such as a phone, notes when each signal arrives. Radio signals travel at the speed of light, about 300,000 km per second. So the delay tells the receiver how far away each satellite is.",
       {ex:"A signal from a satellite takes **0.068 seconds** to reach a phone. How far away is the satellite?\n\n**Distance = speed × time:** 300,000 km/s × 0.068 s = **20,400 km**.\n\nOne distance tells the phone only that it is somewhere on a huge sphere around that satellite. With distances to **four or more** satellites, it can work out its latitude, longitude and height, and correct its own less precise clock. This method of finding a position from distances is called trilateration.", label:"Example: distance from time"},
       "The satellites only send; they don’t receive anything from your phone. A phone becomes a tracking device only when an app or company stores and shares the position the phone has calculated. Phones also use Wi-Fi networks and mobile phone towers to find their position faster, especially indoors. Digital Foundations, Unit 5 explains [[location-services|location services]] and how to control them ({{location-privacy|location privacy}}).",
-      {tip:"Under open sky, phone positions are often accurate to a few meters. Tall buildings, trees and being indoors make them less accurate, because signals are blocked or bounce off surfaces."}
+      {tip:"Under open sky, phone positions are often accurate to a few meters. Tall buildings, trees and being indoors make them less accurate, because signals are blocked or bounce off surfaces."},
+      {h:"GPS for everyone"},
+      {table:[["When","What happened"],["1983","After the loss of Flight 007, the US government says that GPS will be open to civilian aircraft."],["1995","GPS is declared fully operational."],["Until 2000","The US military deliberately makes the public signal less accurate, a policy called Selective Availability. According to the US government’s GPS website, positions were then accurate only to about 100 meters."],["May 2000","President Bill Clinton ends Selective Availability. Ordinary receivers become several times more accurate almost at once."],["Today","Phones combine GPS with Galileo, GLONASS, BeiDou and other signals."]]},
+      "So the accuracy in your pocket comes from government decisions as well as from technology."
     ]},
     {h:"GIS: maps as layers of data", body:[
       "A [[gis|geographic information system (GIS)]] is computer software that stores, analyzes and displays data tied to locations. You can think of a GIS as a stack of transparent maps of the same area, each showing one kind of information. Each sheet is a [[map-layer|layer]].",
@@ -813,30 +947,34 @@ ICA.addUnit({
       "**A note on Your turn 1.** Large cities in wealthy countries are often mapped in more detail, because more companies, agencies and volunteers work there. This is changing as volunteer mapping grows.",
       {table:[["Misconception","Closer to the truth"],["GPS satellites track your phone.","Satellites only send signals. Your phone calculates its own position. Apps may then store or share it."],["A satellite image shows everything on the ground.","Pixel size, clouds and darkness limit what images show. Images also don’t explain causes or who owns the land."],["GIS is just a digital map.","A GIS stores data in layers and can analyze them together, for example by overlaying them."],["If a place isn’t on the map, nothing is there.","Some places are missing from data because nobody with the resources has mapped them yet."]]}
     ]},
+    {h:"Where you’ll see this", body:[
+      "Remote sensing, GNSS and GIS are part of many everyday apps.",
+      {list:["**The blue dot on your map**: GNSS signals, helped by Wi-Fi networks and phone towers.","**Ride-hailing and delivery apps**: they use your position to match you with a driver or rider, and they keep records of trips. Check what each app stores and for how long.","**Weather apps and TV forecasts**: satellite images of clouds, storms and smoke.","**Free satellite viewers**: NASA Worldview shows recent satellite images of the whole Earth, and the European Copernicus Browser shows images from Sentinel satellites. Both are free to use."]}
+    ]},
     {h:"Key terms", body:[
       {terms:["remote-sensing","gnss","gis","map-layer","location-services"]}
     ]}
    ],
    try:[
-    {id:"e2u21-l9-x1", after:0, type:"number", q:"A satellite image has pixels of **10 m × 10 m**. How many pixels cover a rectangle of land **6 km long and 3 km wide**?", answer:180000, tol:0, unit:"pixels", why:"6 km = 6,000 m, so 6,000 ÷ 10 = 600 pixels along the length. 3 km = 3,000 m, so 3,000 ÷ 10 = 300 pixels across. 600 × 300 = **180,000 pixels**.", wrongs:[{v:900, tol:0, why:"This adds 600 + 300. The pixels fill an area, so multiply."},{v:1800000, tol:0, why:"This multiplies 6,000 m by 300 pixels. Divide both sides by the pixel size first: 600 × 300."}]},
-    {id:"e2u21-l9-x2", after:1, type:"mcq", q:"A satellite image shows a large area of forest that was cleared last year. What can the image tell you on its own?", options:[
+    {id:"e2u21-l9-x1", after:1, type:"number", q:"A satellite image has pixels of **10 m × 10 m**. How many pixels cover a rectangle of land **6 km long and 3 km wide**?", answer:180000, tol:0, unit:"pixels", why:"6 km = 6,000 m, so 6,000 ÷ 10 = 600 pixels along the length. 3 km = 3,000 m, so 3,000 ÷ 10 = 300 pixels across. 600 × 300 = **180,000 pixels**.", wrongs:[{v:900, tol:0, why:"This adds 600 + 300. The pixels fill an area, so multiply."},{v:1800000, tol:0, why:"This multiplies 6,000 m by 300 pixels. Divide both sides by the pixel size first: 600 × 300."}]},
+    {id:"e2u21-l9-x2", after:2, type:"mcq", q:"A satellite image shows a large area of forest that was cleared last year. What can the image tell you on its own?", options:[
       {t:"Who cleared it and whether it was legal", why:"Images show the surface, not ownership or legality. Those need records and field checks."},
       {t:"Why the people involved made the decision", why:"Motives can’t be seen from space. They need interviews and documents."},
       {t:"Nothing, because satellites can’t see forests through the leaves and clouds", why:"Forests show clearly on satellite images, especially in infrared."},
       {t:"That trees were removed, where and roughly when", ok:true, why:"Right. Comparing images over time shows where and when the change happened."}]},
-    {id:"e2u21-l9-x3", after:2, type:"number", q:"A satellite signal takes **0.07 seconds** to reach a receiver. Using **300,000 km per second**, how far away is the satellite, in km?", answer:21000, tol:10, unit:"km", why:"Distance = speed × time = 300,000 × 0.07 = **21,000 km**.", wrongs:[{v:4285714, tol:1000, why:"This divides 300,000 by 0.07. Distance is speed multiplied by time."},{v:2100, tol:0, why:"Check the decimal: 300,000 × 0.07 = 21,000."}]},
-    {id:"e2u21-l9-x4", after:2, type:"mcq", q:"Fatima switches off her phone’s location services, but leaves a map open. Which statement is accurate?", options:[
+    {id:"e2u21-l9-x3", after:3, type:"number", q:"A satellite signal takes **0.07 seconds** to reach a receiver. Using **300,000 km per second**, how far away is the satellite, in km?", answer:21000, tol:10, unit:"km", why:"Distance = speed × time = 300,000 × 0.07 = **21,000 km**.", wrongs:[{v:4285714, tol:1000, why:"This divides 300,000 by 0.07. Distance is speed multiplied by time."},{v:2100, tol:0, why:"Check the decimal: 300,000 × 0.07 = 21,000."}]},
+    {id:"e2u21-l9-x4", after:3, type:"mcq", q:"Fatima switches off her phone’s location services, but leaves a map open. Which statement is accurate?", options:[
       {t:"GPS satellites will still track her", why:"Satellites only send signals and never receive anything from phones."},
       {t:"Her phone stops sharing its position with apps", ok:true, why:"Right. Location services control whether the phone calculates and shares its position with apps. Other data, such as her network connection, may still give a rough area."},
       {t:"The satellites will switch off", why:"Satellites serve everyone and don’t respond to one phone."},
       {t:"Her phone will now use more satellites to make up for the missing location services", why:"With location services off, it stops using satellite positioning for apps."}]},
-    {id:"e2u21-l9-x5", after:3, type:"order", q:"Put the steps of a GIS overlay to find a safe site for a school in order.", items:[
+    {id:"e2u21-l9-x5", after:4, type:"order", q:"Put the steps of a GIS overlay to find a safe site for a school in order.", items:[
       {t:"Define the question and the rules (near homes, near roads, outside flood zones)", why:"Every analysis starts with a clear question."},
       {t:"Collect layers: homes, roads, flood zones, existing schools", why:"You need the data for each rule."},
       {t:"Check that all layers are georeferenced to the same coordinates", why:"Layers must line up before they can be combined."},
       {t:"Overlay the layers and keep only places that meet every rule", why:"The overlay produces the possible sites."},
       {t:"Visit the possible sites and consult the community", why:"Ground truth and local views come before the final decision."}]},
-    {id:"e2u21-l9-x6", after:4, type:"spot", q:"A report about a city’s new digital map. Tap each sentence that is a **reason for concern**.", ask:"a reason for concern", parts:[
+    {id:"e2u21-l9-x6", after:5, type:"spot", q:"A report about a city’s new digital map. Tap each sentence that is a **reason for concern**.", ask:"a reason for concern", parts:[
       {t:"The map was built from satellite images and checked with field visits.", flag:false, why:"Checking images on the ground is good practice."},
       " ",
       {t:"Informal settlements were left off because they have no official addresses.", flag:true, why:"Leaving people off the map can leave them out of services and plans."},
@@ -867,6 +1005,14 @@ ICA.addUnit({
      "Explain, without taking sides, why maps of disputed areas differ between countries and publishers"
    ],
    learn:[
+    {h:"Two names for one rock", body:[
+      {lead:"On October 25, 2019, tourists climbed Uluru, the great rock in the center of Australia, for the last time. The next day, the climb closed for good."},
+      "For the Anangu, the Aboriginal people of the area, Uluru is a sacred place. They had long asked visitors not to climb it.",
+      "The date was chosen with care. On October 26, 1985, the Australian government had handed the title to the land back to the Anangu, who then leased it back to the national park.",
+      "The rock’s names tell the same story. In 1873, a surveyor, William Gosse, named it Ayers Rock, after Sir Henry Ayers, a leading politician of South Australia. The Anangu name, Uluru, is much older.",
+      "Since 1993 the rock has had two official names, and since 2002 the Anangu name has come first: Uluru / Ayers Rock.",
+      "Whose name goes on the map, and whose comes first? This lesson is about choices like these, in our heads and on paper."
+    ]},
     {h:"The maps in our heads", body:[
       {lead:"Without looking at a map, could you draw the way from your home to a shop?"},
       "Most people could draw something: a few streets, a corner, a landmark such as a mosque, a tree or a bus stop. This inner picture of places is a [[mental-map|mental map]]. Everyone carries mental maps of places they know and places they have only heard about.",
@@ -884,6 +1030,7 @@ ICA.addUnit({
       {fig:"<svg viewBox='0 0 340 260'><text x='170' y='22' text-anchor='middle'>One city, several names</text><circle class='d-sage' cx='170' cy='130' r='62' stroke-width='2'/><text x='170' y='126' text-anchor='middle'>Warszawa</text><text class='s' x='170' y='146' text-anchor='middle'>endonym (Polish)</text><rect class='d-gold' x='8' y='40' width='118' height='44' rx='8' stroke-width='1.5'/><text x='67' y='60' text-anchor='middle'>Warsaw</text><text class='s' x='67' y='76' text-anchor='middle'>English</text><rect class='d-gold' x='214' y='40' width='118' height='44' rx='8' stroke-width='1.5'/><text x='273' y='60' text-anchor='middle'>Varsovie</text><text class='s' x='273' y='76' text-anchor='middle'>French</text><rect class='d-gold' x='8' y='180' width='118' height='44' rx='8' stroke-width='1.5'/><text x='67' y='200' text-anchor='middle'>Varsovia</text><text class='s' x='67' y='216' text-anchor='middle'>Spanish</text><rect class='d-gold' x='214' y='180' width='118' height='44' rx='8' stroke-width='1.5'/><text x='273' y='200' text-anchor='middle'>Warschau</text><text class='s' x='273' y='216' text-anchor='middle'>German</text><text class='s' x='170' y='250' text-anchor='middle'>The outer names are exonyms</text></svg>", alt:"A circle in the middle reads Warszawa, endonym (Polish). Four boxes around it read Warsaw (English), Varsovie (French), Varsovia (Spanish) and Warschau (German). A note says the outer names are exonyms.", cap:"Most exonyms are not controversial: they are simply how other languages say a name."},
       "Names change. After independence, many places replaced colonial names with local ones. Rhodesia became **Zimbabwe** in 1980, and its capital Salisbury became **Harare** in 1982. Other changes bring a name closer to a local language: Bombay became **Mumbai** in 1995. Some countries ask others to use a new form of their name. Swaziland became **Eswatini** in 2018. In 2022, the United Nations began using **Türkiye** at that country’s request.",
       "Renaming can be welcomed by some people and opposed by others, and old maps keep the old names. When you read an old document, check whether a place had another name at the time.",
+      "Uluru, in the opening, shows another solution. The older name was not replaced. Instead, the two names stand side by side, with the Anangu name first.",
       {h:"Your turn 1"},
       "Find the name of one city in two languages you know, or look it up in two languages. In your notes, write which is the endonym and which is an exonym."
     ]},
@@ -892,6 +1039,10 @@ ICA.addUnit({
       "Many borders follow rivers or mountains. Many others were drawn by governments far away. In Africa, most of today’s borders come from the colonial period. In 1884–1885, representatives of 14 powers, mostly European, met at the **Berlin Conference**. No African rulers were invited. The conference set rules for how the powers could claim African territory. Most of the actual borders were then fixed over the following decades, in treaties between the colonial governments themselves.",
       "So the responsibility is clear. Colonial governments drew most of these lines to divide land among themselves. The main ones were Britain, France, Germany, Belgium and Portugal. They often did so without the consent of the people who lived there. Some borders cut across the lands of one people; others put rival kingdoms inside one colony. After independence, the Organization of African Unity, founded in 1963, agreed in 1964 to keep the colonial borders, to avoid wars over changing them.",
       "Similar stories exist elsewhere. During the First World War, in 1916, Britain and France made a secret agreement, the Sykes–Picot Agreement. It set out how to divide Ottoman lands in the Middle East between them. Later borders in that region were shaped by British and French rule. In South Asia, the border between India and Pakistan was drawn in 1947 by a British commission in a few weeks.",
+      {h:"Five weeks to draw a border"},
+      "The 1947 border in South Asia shows how such lines were made.",
+      {table:[["",""],["Who drew it","Cyril Radcliffe, a British lawyer, chairman of the two boundary commissions for Punjab and Bengal"],["His experience","According to most accounts, he had never been to India before"],["Time","He arrived in July 1947 and had about five weeks"],["Who set the deadline","The British government and the last viceroy, Lord Mountbatten, who brought independence forward to August 1947"],["Announced","August 17, 1947, two days after independence"],["What followed","Millions of people crossed the new borders in both directions, and violence killed hundreds of thousands or more. Historians’ estimates differ widely."]]},
+      "Radcliffe drew the line, but the British government set the timetable that left little time for a careful job. Naming who decided what is part of reading any border.",
       {ex:"Look at a political map of Africa and find a border that is a long straight line, for example between Egypt and Libya, or across the Sahara.\n\n**Step 1. Ask:** does it follow a river, a mountain range or a language border? Straight lines usually follow none of these.\n**Step 2. Ask:** who drew it, and when? Many straight lines in the Sahara were drawn by colonial governments along lines of latitude or longitude.\n**Step 3. Ask:** what did it change for people living there? Herders, traders and families found themselves split between two colonies, and later between two countries.", label:"Example: reading a straight border"}
     ]},
     {h:"Disputed borders: maps differ by country", body:[
@@ -899,6 +1050,10 @@ ICA.addUnit({
       {list:["Some countries have laws about how their borders must be shown on maps sold or published there.","The United Nations and other international bodies usually add a note to their maps. It says that the borders and names shown are not an official statement of support.","Google’s help pages say Google Maps shows disputed boundaries as dashed gray lines. A 2020 news report looked at countries with a local version of the service. There, some borders were shown according to local law. So the same border looked different depending on where you viewed it. Google said it remains neutral on disputed regions."]},
       "As a geographer, your job is to notice and describe these differences, not to settle the dispute. Ask: Who made this map? In which country? Does it say how it shows disputed areas? Compare maps from different publishers before you draw conclusions.",
       {warn:"This primer does not take sides on any disputed border or place name. When a map shows a disputed area, look for a note that explains its choice, and compare it with maps from other countries."}
+    ]},
+    {h:"Where you’ll see this", body:[
+      "Names and borders change on your screen too.",
+      {list:["**Language settings.** Map apps show many place names in the language you choose. Change the language and Warszawa may appear as Warsaw, Varsovie or Varsovia.","**Borders by country.** As this lesson explained, the same map service may draw a disputed border differently in different countries.","**Name changes.** When a country changes its name, as with Eswatini or Türkiye, map apps, weather apps and online forms update their lists, often at different speeds.","**Your own mental map.** Some studies suggest that people who always follow turn-by-turn directions build weaker mental maps than people who often find their own way."]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Every place has one correct name.","Places often have an endonym and several exonyms, and names change over time."],["Borders are natural lines.","Many borders were drawn by governments, often colonial ones. They often did not ask the people who lived there."],["If a map shows a border, it is agreed.","Some borders are disputed, and maps from different countries show them differently."],["Mental maps are just wrong maps.","Mental maps show how people know, use and feel about places. That is useful information."]]}
@@ -908,27 +1063,27 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u21-l10-x1", after:0, type:"mcq", q:"Tomás and his grandmother each draw a sketch map of their town. His map is full of bus routes and sports fields; hers shows the market, the church and the clinic. What does this show?", options:[
+    {id:"e2u21-l10-x1", after:1, type:"mcq", q:"Tomás and his grandmother each draw a sketch map of their town. His map is full of bus routes and sports fields; hers shows the market, the church and the clinic. What does this show?", options:[
       {t:"One of the maps must be wrong", why:"Both can be right. Each shows the places that person knows and uses."},
       {t:"Sketch maps are useless for research", why:"Researchers use sketch maps exactly because they show such differences."},
       {t:"The town must have changed between the two drawings, so one map is out of date", why:"They drew the same town at the same time. The difference is in their experience."},
       {t:"Each map shows the places that person uses", ok:true, why:"Right. Mental maps differ with age, habits and needs."}]},
-    {id:"e2u21-l10-x2", after:2, type:"sort", q:"For a **Spanish speaker in Spain**, is each name an **endonym** or an **exonym**?", buckets:["Endonym","Exonym"], items:[
+    {id:"e2u21-l10-x2", after:3, type:"sort", q:"For a **Spanish speaker in Spain**, is each name an **endonym** or an **exonym**?", buckets:["Endonym","Exonym"], items:[
       {t:"Sevilla (a city in Spain)", b:0, why:"Sevilla is the Spanish name of a Spanish city."},
       {t:"Londres (for London)", b:1, why:"It is the Spanish name for a city outside Spanish-speaking areas."},
       {t:"Pekín (for Beijing)", b:1, why:"It is the Spanish name for a city in China."},
       {t:"Toledo (a city in Spain)", b:0, why:"Toledo is the Spanish name of a city in Spain."},
       {t:"Alemania (for Deutschland)", b:1, why:"It is the Spanish name for Germany."}]},
-    {id:"e2u21-l10-x3", after:2, type:"match", q:"Match each renaming to the reason given in the lesson.", pairs:[
+    {id:"e2u21-l10-x3", after:3, type:"match", q:"Match each renaming to the reason given in the lesson.", pairs:[
       ["Salisbury → Harare (1982)","Replacing a colonial name after independence","Zimbabwe became independent in 1980."],
       ["Bombay → Mumbai (1995)","Bringing the name closer to a local language","Mumbai comes from a local name."],
       ["Turkey → Türkiye (UN, 2022)","A country asking others to use its preferred form","The UN changed at the country’s request."]]},
-    {id:"e2u21-l10-x4", after:3, type:"mcq", q:"Which statement about the Berlin Conference of 1884–1885 matches the evidence?", options:[
+    {id:"e2u21-l10-x4", after:4, type:"mcq", q:"Which statement about the Berlin Conference of 1884–1885 matches the evidence?", options:[
       {t:"It set rules for claims; most borders came in later treaties", ok:true, why:"Right. The conference made rules; the colonial powers drew most of the lines afterward."},
       {t:"African rulers attended and agreed the borders", why:"No African rulers were invited."},
       {t:"It drew every border in Africa on one map", why:"It set rules for claims. Most borders were fixed later, in treaties between colonial governments."},
       {t:"It had nothing to do with colonial borders", why:"Its rules shaped how the powers divided territory, even though most lines came later."}]},
-    {id:"e2u21-l10-x5", after:4, type:"spot", q:"A student wrote this about a map of a disputed area. Tap each sentence that **takes a side** or is **inaccurate**.", ask:"takes a side or is inaccurate", parts:[
+    {id:"e2u21-l10-x5", after:5, type:"spot", q:"A student wrote this about a map of a disputed area. Tap each sentence that **takes a side** or is **inaccurate**.", ask:"takes a side or is inaccurate", parts:[
       {t:"Maps of this area differ between countries.", flag:false, why:"An accurate, neutral description."},
       " ",
       {t:"The map from my country is the correct one, so the others are wrong.", flag:true, why:"This takes a side. A geographer describes the difference and who shows what."},
@@ -959,6 +1114,14 @@ ICA.addUnit({
      "Explain the International Date Line and work out the date when crossing it"
    ],
    learn:[
+    {h:"The day of two noons", body:[
+      {lead:"On Sunday, November 18, 1883, many towns in the United States and Canada had noon twice."},
+      "Until then, most towns kept their own local sun time, and the railroads used dozens of different times. Timetables were confusing, and so was changing trains.",
+      "The railroad companies agreed on a plan by William F. Allen, an editor of railroad timetables. North America would use a few standard time zones, each one hour apart.",
+      "On that Sunday, clocks were reset to the new standard time. In towns in the eastern part of a zone, the clocks went back by a few minutes, so they reached noon a second time.",
+      "It was the railroads’ decision, not a law. US time zones became law only in 1918.",
+      "A year after the day of two noons, the 1884 meeting in Washington (Lesson 2) chose Greenwich as the starting line for the world’s time."
+    ]},
     {h:"Why noon is not the same everywhere", body:[
       {lead:"When the sun is highest in the sky over Lagos, it has already set in parts of Asia."},
       "The Earth turns once on its axis about every 24 hours. As it turns, different places face the sun. A full turn is 360°, so in one hour the Earth turns 360 ÷ 24 = **15° of longitude**. Places 15° apart see the sun reach its highest point one hour apart.",
@@ -977,6 +1140,9 @@ ICA.addUnit({
     {h:"Time zones follow borders, not just meridians", body:[
       "In theory, each zone would be a 15° strip of longitude. In practice, governments choose their own time, so zones bend around borders. A country usually wants one time for all its offices, schools and trains, or a few zones that follow its internal borders.",
       {list:["**China** spans about 60° of longitude, which would be about four hours of sun time. But the whole country officially uses one time, UTC+8. In the far west, the sun can rise very late by the clock.","**India** uses one zone, UTC+5:30: a half-hour offset that is between the sun times of its east and west.","**Nepal** uses UTC+5:45, one of the few offsets with 45 minutes.","**Russia**, the largest country by area, uses many zones from west to east."]},
+      {h:"Spain: an hour ahead of the sun"},
+      "The railroads of 1883 chose time for practical reasons. Spain shows that time can also follow politics.",
+      {table:[["",""],["Longitude","Most of mainland Spain is west of the Greenwich meridian, like Great Britain and Portugal."],["Time zone","UTC+1 in winter: the same as France and Germany, and one hour ahead of Portugal and Great Britain"],["Since when","1940, when the government of the dictator Francisco Franco moved the clocks forward one hour, to match Germany"],["Effect","The sun rises and sets late by the clock. In Galicia, in the far west, the sun sets around 22:00 in midsummer."],["Debate","According to news reports, a Spanish parliamentary commission recommended a return to the time of Portugal and Great Britain in 2013, but the clocks have not been changed."]]},
       "Many places also use [[daylight-saving|daylight saving time]], moving clocks forward one hour in summer. Many countries, especially near the equator, do not. Those that do often change on different dates. So the difference between two cities can change during the year. Always check the current offset for the date you need.",
       {h:"Your turn 1"},
       "Choose two cities on different continents. Look up their current UTC offsets. In your notes, work out the time in the second city when it is 08:00 in the first, using UTC as a middle step."
@@ -993,6 +1159,10 @@ ICA.addUnit({
       {list:["**Kiribati**, a country of islands that spread across both sides of 180°, had two dates inside one country. At the end of 1994, its eastern islands moved to the west side of the line: they went straight from Friday, December 30, 1994 to Sunday, January 1, 1995. Kiribati’s Line Islands now use UTC+14, among the first places on Earth to start each day.","**Samoa**, and the territory of Tokelau, moved to the west side of the line at the end of 2011. They wanted to share working days with Australia and New Zealand, their main trading partners. They skipped Friday, December 30, 2011. Their neighbor American Samoa stayed on the east side. That is why, in the hook, the two Samoas have the same clock time but different dates."]},
       "These changes show again that lines on the map are human choices. Even the line that decides the date was moved by governments, for practical and economic reasons."
     ]},
+    {h:"Where you’ll see this", body:[
+      "Time zones are built into many of the tools you use.",
+      {list:["**Your phone’s clock** usually sets its time and time zone automatically, from the mobile network or the internet. It changes them when you travel.","**Online calendars** usually store meeting times in UTC and show each person their own local time.","**Flight tickets** show departure and arrival in local times, as in the Seoul–Honolulu example.","**Pilots and air traffic controllers** use UTC, which they often call “Zulu” time, so that everyone uses the same clock.","**Daylight saving changes**: when one country changes its clocks and another doesn’t, a regular meeting between them can move by an hour for a few weeks."]}
+    ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Time zones are exact 15° strips.","They follow borders and governments’ choices, so they bend and some offsets are half or quarter hours."],["Every country uses daylight saving time.","Many don’t, and those that do change on different dates."],["The date line is a treaty line along 180°.","It roughly follows 180° but bends around countries, and no treaty fixes it."],["Going west across the date line, you go back a day.","Going west, you go forward a day. Going east, you go back a day."]]}
     ]},
@@ -1001,25 +1171,25 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u21-l11-x1", after:0, type:"number", q:"A town is at **105° E**. How many hours ahead of Greenwich is its local sun time?", answer:7, tol:0, unit:"hours", why:"The Earth turns 15° per hour. 105 ÷ 15 = **7 hours** ahead (east is ahead).", wrongs:[{v:-7, tol:0, why:"East of Greenwich is ahead, not behind, so the answer is +7."},{v:1575, tol:0, why:"This multiplies 105 × 15. Divide the longitude by 15° per hour."}]},
-    {id:"e2u21-l11-x2", after:1, type:"mcq", q:"It is **09:00 in Lagos** (UTC+1). What time is it in **Dhaka** (UTC+6)?", options:[
+    {id:"e2u21-l11-x1", after:1, type:"number", q:"A town is at **105° E**. How many hours ahead of Greenwich is its local sun time?", answer:7, tol:0, unit:"hours", why:"The Earth turns 15° per hour. 105 ÷ 15 = **7 hours** ahead (east is ahead).", wrongs:[{v:-7, tol:0, why:"East of Greenwich is ahead, not behind, so the answer is +7."},{v:1575, tol:0, why:"This multiplies 105 × 15. Divide the longitude by 15° per hour."}]},
+    {id:"e2u21-l11-x2", after:2, type:"mcq", q:"It is **09:00 in Lagos** (UTC+1). What time is it in **Dhaka** (UTC+6)?", options:[
       {t:"14:00", ok:true, why:"Right. Lagos 09:00 − 1 = 08:00 UTC. Dhaka is +6: 08:00 + 6 = 14:00."},
       {t:"04:00", why:"This goes the wrong way. Dhaka is farther east, so its time is later."},
       {t:"15:00", why:"This adds 6 hours to Lagos time without first changing to UTC. The difference between +1 and +6 is 5 hours."},
       {t:"16:00", why:"This adds the two offsets together (1 + 6). The difference between them is 5 hours."}]},
-    {id:"e2u21-l11-x3", after:1, type:"number", q:"It is **18:00 in Mumbai** (UTC+5:30). What time is it in **São Paulo** (UTC−3)? Give the answer as hours in decimal form (for example, 7:30 = 7.5).", answer:9.5, tol:0.01, unit:"hours (24-hour clock)", why:"Mumbai to UTC: 18:00 − 5:30 = 12:30 UTC. UTC to São Paulo: 12:30 − 3 = **09:30**, which is 9.5 in decimal form.", wrongs:[{v:10, tol:0.01, why:"This forgets the half hour in Mumbai’s offset. 18:00 − 5:30 = 12:30 UTC."},{v:15.5, tol:0.01, why:"This adds São Paulo’s offset instead of subtracting it. São Paulo is behind UTC, so subtract 3."}]},
-    {id:"e2u21-l11-x4", after:2, type:"sort", q:"Is each statement **true** or **false** about time zones?", buckets:["True","False"], items:[
+    {id:"e2u21-l11-x3", after:2, type:"number", q:"It is **18:00 in Mumbai** (UTC+5:30). What time is it in **São Paulo** (UTC−3)? Give the answer as hours in decimal form (for example, 7:30 = 7.5).", answer:9.5, tol:0.01, unit:"hours (24-hour clock)", why:"Mumbai to UTC: 18:00 − 5:30 = 12:30 UTC. UTC to São Paulo: 12:30 − 3 = **09:30**, which is 9.5 in decimal form.", wrongs:[{v:10, tol:0.01, why:"This forgets the half hour in Mumbai’s offset. 18:00 − 5:30 = 12:30 UTC."},{v:15.5, tol:0.01, why:"This adds São Paulo’s offset instead of subtracting it. São Paulo is behind UTC, so subtract 3."}]},
+    {id:"e2u21-l11-x4", after:3, type:"sort", q:"Is each statement **true** or **false** about time zones?", buckets:["True","False"], items:[
       {t:"China officially uses one time zone for the whole country.", b:0, why:"True: UTC+8 everywhere."},
       {t:"Every time zone is a whole number of hours from UTC.", b:1, why:"False: India uses +5:30 and Nepal +5:45."},
       {t:"Zone borders often follow national or provincial borders.", b:0, why:"True: governments choose their time."},
       {t:"Daylight saving time starts on the same date worldwide.", b:1, why:"False: many places don’t use it, and dates differ."},
       {t:"UTC changes by one hour in summer.", b:1, why:"False: UTC never changes for summer."}]},
-    {id:"e2u21-l11-x5", after:3, type:"mcq", q:"A ship sails **west** across the International Date Line on **Wednesday** morning. What date should the crew use after crossing?", options:[
+    {id:"e2u21-l11-x5", after:4, type:"mcq", q:"A ship sails **west** across the International Date Line on **Wednesday** morning. What date should the crew use after crossing?", options:[
       {t:"Tuesday", why:"Going west, the date moves forward, not back."},
       {t:"Thursday", ok:true, why:"Right. Going west across the line, you add a day."},
       {t:"Wednesday", why:"Crossing the line always changes the date by one day."},
       {t:"It depends on the ship’s speed", why:"The date change is one day whatever the speed."}]},
-    {id:"e2u21-l11-x6", after:4, type:"spot", q:"Tap each sentence about the date line that is **wrong**.", ask:"wrong", parts:[
+    {id:"e2u21-l11-x6", after:5, type:"spot", q:"Tap each sentence about the date line that is **wrong**.", ask:"wrong", parts:[
       {t:"It runs roughly along 180° longitude.", flag:false, why:"Correct."},
       " ",
       {t:"It was fixed exactly by an international treaty in 1884.", flag:true, why:"Wrong. No treaty fixes it; countries near it choose which side to be on."},
@@ -1050,17 +1220,28 @@ ICA.addUnit({
      "Describe how Units 18 to 20 will use maps"
    ],
    learn:[
+    {h:"Inside the cone", body:[
+      {lead:"On August 13, 2004, Hurricane Charley struck the west coast of Florida, in the United States."},
+      "Forecast maps from the US National Hurricane Center had shown a cone: the area where the center of the storm was likely to go. A line through the middle of the cone pointed toward the Tampa Bay area.",
+      "Instead, Charley suddenly grew stronger and turned toward the coast earlier. It struck near Punta Gorda, about 150 km south of Tampa, as a Category 4 hurricane.",
+      "Punta Gorda had been inside the cone all along. But according to a study of how people read the 2004 forecasts, many people in the region had watched the center line and felt safe.",
+      "The map was not wrong. Many readers did not know what its symbols showed. This lesson puts together the questions that help with any map."
+    ]},
     {h:"Five questions for any map", body:[
       {lead:"You now have the tools to read a map the way a geographer does."},
       "Each lesson in this unit added one question. Put together, they make a routine you can use on any map: in a textbook, a news story, an app or a sign.",
       {ol:["**What and where?** Read the title and legend. Find the area: coordinates, place names, the scale (Lessons 2 and 6).","**How was the Earth flattened?** For large areas, check the projection. Are sizes true (Lesson 7)?","**What do the symbols show?** Which map type is it? Counts or rates? What are the class breaks (Lesson 8)?","**Where do the data come from, and when?** Source, date, satellite or survey, who is missing (Lessons 5 and 9)?","**Who made it, and for whom?** Whose names and borders does it use? What purpose shapes its choices (Lessons 5 and 10)?"]},
+      "Question 3 would have helped many people in Punta Gorda, in the opening. The cone shows where the storm’s center may go, not how far its wind and rain will reach.",
       {fig:"<svg viewBox='0 0 340 330'><defs><marker id='e2u21-l12-a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path class='d-inkf' d='M0 0L10 5L0 10z'/></marker></defs><text x='170' y='20' text-anchor='middle'>Reading a map in five questions</text><rect class='d-sage' x='30' y='32' width='280' height='44' rx='10' stroke-width='1.5'/><text x='170' y='52' text-anchor='middle'>1. What and where?</text><text class='s' x='170' y='68' text-anchor='middle'>title, legend, scale, coordinates</text><rect class='d-gold' x='30' y='92' width='280' height='44' rx='10' stroke-width='1.5'/><text x='170' y='112' text-anchor='middle'>2. How was it flattened?</text><text class='s' x='170' y='128' text-anchor='middle'>projection: are sizes true?</text><rect class='d-lup' x='30' y='152' width='280' height='44' rx='10' stroke-width='1.5'/><text x='170' y='172' text-anchor='middle'>3. What do the symbols show?</text><text class='s' x='170' y='188' text-anchor='middle'>map type, counts or rates, breaks</text><rect class='d-rose' x='30' y='212' width='280' height='44' rx='10' stroke-width='1.5'/><text x='170' y='232' text-anchor='middle'>4. Which data, from when?</text><text class='s' x='170' y='248' text-anchor='middle'>source, date, who is missing</text><rect class='d-panel' x='30' y='272' width='280' height='44' rx='10' stroke-width='1.5'/><text x='170' y='292' text-anchor='middle'>5. Who made it, for whom?</text><text class='s' x='170' y='308' text-anchor='middle'>purpose, names, borders</text><path class='d-ink' d='M170 76V90' stroke-width='2' fill='none' marker-end='url(#e2u21-l12-a)'/><path class='d-ink' d='M170 136V150' stroke-width='2' fill='none' marker-end='url(#e2u21-l12-a)'/><path class='d-ink' d='M170 196V210' stroke-width='2' fill='none' marker-end='url(#e2u21-l12-a)'/><path class='d-ink' d='M170 256V270' stroke-width='2' fill='none' marker-end='url(#e2u21-l12-a)'/></svg>", alt:"Five boxes in a column joined by arrows: 1. What and where? (title, legend, scale, coordinates). 2. How was it flattened? (projection: are sizes true?). 3. What do the symbols show? (map type, counts or rates, breaks). 4. Which data, from when? (source, date, who is missing). 5. Who made it, for whom? (purpose, names, borders).", cap:"The five questions bring together the whole unit. Not every map needs all five, but checking them takes little time."},
       {key:"Read any map with five questions: what and where, how flattened, what the symbols show, which data from when, and who made it for whom."}
     ]},
     {h:"Example: a flood map", body:[
       "Here is a full reading of a map described in words.",
       {ex:"**The map:** “Flood risk, Lower Valley District, 2024”. Made by a national water agency. Scale 1:40,000. Legend: dark blue = flooded at least once in 10 years; light blue = at least once in 100 years. A school and a clinic are marked.\n\n**1. What and where?** A flood-risk map of one district. 1:40,000 is a large-scale map, so it shows a small area in detail. On the map, the school is 2.5 cm from the river. 2.5 × 40,000 = 100,000 cm = **1 km**.\n\n**2. How flattened?** The area is small, so the projection makes little difference.\n\n**3. Symbols:** a choropleth-like map of zones, using the chance of flooding, which is a rate over time, not a count of floods. The school is in the light-blue zone; the clinic is in the dark-blue zone.\n\n**4. Data and date:** a named agency, 2024. Flood risk can change with new dams, more paved land or changes in rainfall, so check for updates.\n\n**5. Who and why?** A government agency that plans flood protection. Its purpose is safety planning.\n\n**Conclusion:** the clinic is at higher risk than the school. A planner could ask the agency how the zones were calculated, and whether the clinic needs protection or a new site.", label:"Example: reading a flood-risk map with five questions"},
-      "Notice that the five questions led to a useful conclusion and to good follow-up questions. That is the purpose of the routine."
+      "Notice that the five questions led to a useful conclusion and to good follow-up questions. That is the purpose of the routine.",
+      {h:"The hurricane cone, read with the five questions"},
+      {table:[["Question","The cone from the opening"],["What and where?","The likely path of a storm’s center over the next few days, on a regional map"],["How flattened?","The area is regional, so the projection makes little difference."],["What do the symbols show?","The cone shows where the **center** may go. According to the National Hurricane Center, the center stays inside it about 60 to 70 percent of the time. Wind, rain and flooding can reach far outside the cone."],["Data and date?","Forecasts are updated several times a day, so an old map can be dangerously out of date."],["Who and why?","A government weather agency, for public safety. Local emergency officials decide who must leave."]]},
+      "Question 3 is the one many people skipped in 2004."
     ]},
     {h:"Example: a viral world map", body:[
       {ex:"**The map:** a world map shared online, with the title “Where the internet users are”. Countries are shaded by the **number** of internet users. It uses a Mercator projection. There is no source or date.\n\n**1. What and where?** The world, at a very small scale.\n**2. How flattened?** Mercator: Russia, Canada and Greenland look much larger than they are, and tropical countries look smaller.\n**3. Symbols:** a choropleth of counts. Countries with large populations will look dark even if a smaller share of their people use the internet.\n**4. Data and date:** missing. Internet use changes fast, so an old map can be very wrong.\n**5. Who and why?** Unknown.\n\n**Conclusion:** the map can’t answer “Where is internet access best or worst?” A better map would show the **percentage** of people using the internet, on an **equal-area** projection. It would also name its source, such as the International Telecommunication Union, and give a date.", label:"Example: what is wrong with this map?"},
@@ -1081,6 +1262,10 @@ ICA.addUnit({
       "Some habits help you keep using maps well after this unit. When two maps of the same topic disagree, look at the dates and the sources. Check whether they show counts or rates. The difference is often there. When a map makes you feel strongly, slow down and check it before you share it. When you make a map yourself, add a title, a legend, a scale, a source and a date. For any world map of sizes or data, choose an equal-area projection.",
       "Keep the five questions with you. Every map in the next three units, and every map in the news, can be read with them."
     ]},
+    {h:"Where you’ll see this", body:[
+      "The five questions work on the maps you meet every day.",
+      {table:[["Map","The first question to ask"],["A storm or flood warning in a weather app","What do the colors or the cone show, and when was the map made?"],["An election map in the news","Counts or shares? Land area or people?"],["A map shared on social media","Who made it, from which data, and when?"],["A route in a map app","Which data does it use, such as traffic, and what does it leave out, such as steep hills or unlit paths?"],["A world map of any data","Which projection? Are sizes true?"]]}
+    ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Reading a map critically means distrusting all maps.","It means knowing what a map can and can’t tell you, and checking the choices behind it."],["Only world maps need checking.","Local maps can mislead too, through old data, counts instead of rates or missing places."],["A map from an official agency needs no questions.","Official maps are usually reliable, but they have purposes and dates too. Check them like any other."],["Geography ends with maps.","Maps are the tools. The next units use them to explain climates, hazards, people and resources."]]}
     ]},
@@ -1089,15 +1274,15 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u21-l12-x1", after:0, type:"order", q:"Put the five map-reading questions in the order this lesson uses.", items:[
+    {id:"e2u21-l12-x1", after:1, type:"order", q:"Put the five map-reading questions in the order this lesson uses.", items:[
       {t:"What does it show, and where?", why:"Start by finding the topic and the area."},
       {t:"How was the Earth flattened?", why:"Then check the projection, which matters for large areas."},
       {t:"What do the symbols show: counts or rates?", why:"Next, read the data shown."},
       {t:"Where do the data come from, and when?", why:"Then check the source and date."},
       {t:"Who made it, and for whom?", why:"Finally, think about purpose, names and borders."}]},
-    {id:"e2u21-l12-x2", after:1, type:"number", q:"On a map at **1:20,000**, a village is **3 cm** from a river. How far is it on the ground, in **kilometers**?", answer:0.6, tol:0.001, unit:"km", why:"3 × 20,000 = 60,000 cm. 60,000 ÷ 100,000 = **0.6 km** (600 m).", wrongs:[{v:60000, tol:0, why:"This is in centimeters. Divide by 100,000 to get kilometers."},{v:6, tol:0, why:"Check the conversion: 60,000 cm is 600 m, which is 0.6 km."},{v:600, tol:0, why:"This is in meters. The question asks for kilometers."}]},
-    {id:"e2u21-l12-x3", after:1, type:"number", q:"The flood map’s district has **180,000** people. **45** of them were injured in floods last year. What is the injury rate **per 1,000 people**?", answer:0.25, tol:0.001, unit:"per 1,000", why:"45 ÷ 180,000 = 0.00025. Multiply by 1,000: **0.25 per 1,000** people.", wrongs:[{v:4000, tol:1, why:"This divides the wrong way (180,000 ÷ 45). Divide injuries by population."},{v:25, tol:0, why:"This multiplies by 100,000. The question asks per 1,000."}]},
-    {id:"e2u21-l12-x4", after:2, type:"spot", q:"A school textbook shows a world map titled “Coffee exports”. Tap each feature that is a **problem** for comparing countries.", ask:"a problem", parts:[
+    {id:"e2u21-l12-x2", after:2, type:"number", q:"On a map at **1:20,000**, a village is **3 cm** from a river. How far is it on the ground, in **kilometers**?", answer:0.6, tol:0.001, unit:"km", why:"3 × 20,000 = 60,000 cm. 60,000 ÷ 100,000 = **0.6 km** (600 m).", wrongs:[{v:60000, tol:0, why:"This is in centimeters. Divide by 100,000 to get kilometers."},{v:6, tol:0, why:"Check the conversion: 60,000 cm is 600 m, which is 0.6 km."},{v:600, tol:0, why:"This is in meters. The question asks for kilometers."}]},
+    {id:"e2u21-l12-x3", after:2, type:"number", q:"The flood map’s district has **180,000** people. **45** of them were injured in floods last year. What is the injury rate **per 1,000 people**?", answer:0.25, tol:0.001, unit:"per 1,000", why:"45 ÷ 180,000 = 0.00025. Multiply by 1,000: **0.25 per 1,000** people.", wrongs:[{v:4000, tol:1, why:"This divides the wrong way (180,000 ÷ 45). Divide injuries by population."},{v:25, tol:0, why:"This multiplies by 100,000. The question asks per 1,000."}]},
+    {id:"e2u21-l12-x4", after:3, type:"spot", q:"A school textbook shows a world map titled “Coffee exports”. Tap each feature that is a **problem** for comparing countries.", ask:"a problem", parts:[
       {t:"The title and the year of the data, 2023, are printed at the top.", flag:false, why:"A clear title and a date are good practice."},
       " ",
       {t:"The projection is Mercator, so northern countries look very large.", flag:true, why:"Mercator makes countries far from the equator look larger, and most coffee comes from the tropics, so the map distorts the comparison."},
@@ -1107,13 +1292,13 @@ ICA.addUnit({
       {t:"There is no source for the export figures.", flag:true, why:"Without a source, the data can’t be checked."},
       " ",
       {t:"The class breaks are not shown in the legend.", flag:true, why:"Without the breaks, you can’t read the values for each color."}]},
-    {id:"e2u21-l12-x5", after:3, type:"match", q:"Match each big idea to the example that shows it.", pairs:[
+    {id:"e2u21-l12-x5", after:4, type:"match", q:"Match each big idea to the example that shows it.", pairs:[
       ["Location","A well at 15.42° N, 0.53° E","Coordinates give an exact location."],
       ["Region","The towns whose workers commute to one city","A functional region linked to a node."],
       ["Scale","A study of poverty at the district level instead of the national level","Changing the size of the area studied."],
       ["Representation","Two publishers show one border differently","Maps are choices made by people."],
       ["Connection","A new rail line cuts travel time between two towns","Links between places change relative location."]]},
-    {id:"e2u21-l12-x6", after:4, type:"mcq", q:"Which unit of the Geography primer will mainly use isoline maps of temperature and maps of tectonic plates?", options:[
+    {id:"e2u21-l12-x6", after:5, type:"mcq", q:"Which unit of the Geography primer will mainly use isoline maps of temperature and maps of tectonic plates?", options:[
       {t:"Unit 17, Maps, scale and place", why:"This unit taught how to read isolines, but it doesn’t study climate and plates."},
       {t:"Unit 19, People: population, cities and movement", why:"Unit 19 uses population maps, mostly choropleths and dot maps."},
       {t:"Unit 18, Climate, landforms and natural hazards", ok:true, why:"Right. Unit 18 uses these maps to explain climates, earthquakes and volcanoes."},

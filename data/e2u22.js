@@ -26,6 +26,13 @@ ICA.addUnit({
      "Explain why the Sun heats places near the equator more than places near the poles"
    ],
    learn:[
+    {h:"A storm, a ship and the first forecast", body:[
+      {lead:"On the night of October 25, 1859, a violent storm struck the coasts of Britain."},
+      "Off the island of Anglesey, in Wales, it wrecked the *Royal Charter*, a ship carrying passengers home from Australia. About 450 people died, according to historians of the storm.",
+      "Robert FitzRoy, a navy officer and the former captain of HMS *Beagle*, ran a small government office that collected weather reports. He believed that a storm like this could be seen coming. Using reports sent by telegraph from stations around the coast, he began sending storm warnings to ports in 1861.",
+      "On August 1, 1861, *The Times* newspaper in London printed his first public weather forecasts. FitzRoy invented the word “forecast” for them.",
+      "His office had been set up in 1854 for a slower job: collecting measurements from ships’ logs to work out the usual winds and weather at sea. So from the start, the office that became the UK’s Met Office did two different things. It forecast the weather, and it described the climate. This lesson explains the difference."
+    ]},
     {h:"Welcome to the physical Earth", body:[
       {lead:"Unit 17 showed how geographers describe where things are. This unit looks at the ground and the air themselves."},
       "Geography has two halves. **Human geography** studies people: where they live, how they move and how they use land. **Physical geography** studies the natural Earth: the air, the water, the rocks and the living things on them. The two halves meet all the time. A river is physical, but a city built on its banks is human. When that river floods the city, the two meet in a hard way.",
@@ -47,6 +54,9 @@ ICA.addUnit({
     {h:"Climate: the pattern over many years", body:[
       "[[climate|Climate]] is the usual pattern of weather in a place over a long time. It includes the averages, such as the usual temperature in July. It also includes the range and the extremes: how wet the wettest months are, and how often very hot days come.",
       "A common saying puts it simply: “Climate is what you expect. Weather is what you get.” You choose your clothes for the day from the weather forecast. You choose what to pack for a year abroad from the climate.",
+      "FitzRoy’s office did both jobs. Its forecasts in *The Times* were about weather: the next day or two. Its tables of the usual winds at sea, built from many years of ships’ logs, were about climate.",
+      {h:"FitzRoy’s forecasts, step by step"},
+      {table:[["Year", "What happened"], ["1854", "FitzRoy’s office is set up to collect weather data from ships"], ["1859", "The *Royal Charter* storm: about 450 people die off the coast of Wales"], ["1861", "Storm warnings to ports by telegraph begin. The first public forecasts appear in *The Times* on August 1"], ["1865", "FitzRoy dies. According to the Met Office, the forecasts were stopped for some years after his death, after criticism that they were often wrong"], ["2024", "Researchers at the University of Reading report that FitzRoy’s handwritten weather records from the 1860s have been turned into digital data that scientists can use"]]},
       "How long is “a long time”? The World Meteorological Organization (WMO), the UN agency for weather and climate, uses **30 years**. A 30-year average is called a [[climate-normal|climate normal]]. Thirty years is long enough to smooth out one unusual year, but short enough to be useful today.",
       "The WMO updates the standard period every ten years. The current standard is **1991–2020**, adopted in 2021. For tracking long-term climate change, the WMO still recommends comparing with **1961–1990**, so that results stay comparable over many decades.",
       {fig:'<svg viewBox="0 0 340 300"><defs><marker id="e2u22-l1-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><text x="170" y="22" text-anchor="middle">One month of daily temperatures</text><path class="d-ink" d="M40 230L40 40" fill="none" stroke-width="2" marker-end="url(#e2u22-l1-a)"/><path class="d-ink" d="M40 230L326 230" fill="none" stroke-width="2" marker-end="url(#e2u22-l1-a)"/><text class="s" x="34" y="56" text-anchor="end">hot</text><text class="s" x="34" y="222" text-anchor="end">cool</text><text class="s" x="270" y="252">days</text><path class="d-gold" d="M40 140L320 140" fill="none" stroke-width="3" stroke-dasharray="8 6"/><circle class="d-inkf" cx="55" cy="120" r="4"/><circle class="d-inkf" cx="73" cy="100" r="4"/><circle class="d-inkf" cx="91" cy="160" r="4"/><circle class="d-inkf" cx="109" cy="175" r="4"/><circle class="d-inkf" cx="127" cy="130" r="4"/><circle class="d-inkf" cx="145" cy="90" r="4"/><circle class="d-inkf" cx="163" cy="70" r="4"/><circle class="d-inkf" cx="181" cy="110" r="4"/><circle class="d-inkf" cx="199" cy="150" r="4"/><circle class="d-inkf" cx="217" cy="190" r="4"/><circle class="d-inkf" cx="235" cy="165" r="4"/><circle class="d-inkf" cx="253" cy="125" r="4"/><circle class="d-inkf" cx="271" cy="105" r="4"/><circle class="d-inkf" cx="289" cy="145" r="4"/><circle class="d-inkf" cx="307" cy="120" r="4"/><text class="s" x="40" y="270">dots: weather (each day)</text><path class="d-gold" d="M40 286L70 286" fill="none" stroke-width="3" stroke-dasharray="8 6"/><text class="s" x="78" y="290">dashed line: 30-year normal</text></svg>', alt:"A chart of one month of daily temperatures. Each day is a dot, and the dots jump up and down above and below a dashed horizontal line labeled 30-year normal. The dots are the weather of each day. The line is the climate: the long-term average for that time of year.", cap:"Weather is each day’s dot. Climate is the long-term pattern, shown here by the 30-year normal."},
@@ -66,6 +76,11 @@ ICA.addUnit({
       {table:[["Lessons","Part","Main question"],["1–3","Climate","Why do climates differ, and how are they grouped?"],["4–8","The solid Earth","How do moving plates, water, ice and wind shape the land?"],["9–11","Hazards and disasters","Why do natural events harm some places more, and how can harm be reduced?"],["12","Climate change","What does the evidence say, and what does it mean for hazards?"]]},
       "Many examples in this unit are disasters in which people died. They are real events in real communities. The unit describes them with respect, gives figures from official sources with their dates, and says plainly who was responsible where the record shows it. Death tolls are often uncertain, and the unit says so when sources differ."
     ]},
+    {h:"Where you’ll see this", body:[
+      "You meet weather and climate every day, often on the same screen.",
+      {table:[["Where", "What it shows", "Weather or climate?"], ["A weather app on your phone", "The forecast for the next hours and days, often with a chance of rain as a percentage", "Weather"], ["The climate pages of a national weather service", "Monthly normals, often for 1991–2020", "Climate"], ["Monthly bulletins from the EU’s Copernicus Climate Change Service (free online)", "How warm last month was around the world, compared with a long-term average: an anomaly", "Climate"], ["A news headline about “the hottest day ever” in one city", "One day at one place", "Weather (but many such days, over many years, are climate data)"]]},
+      "A forecast today uses computer models and millions of measurements from satellites, ships, planes and weather stations. But the idea is the one FitzRoy started with: measure widely, share fast, and say what is likely."
+    ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["A cold winter proves the climate is not warming.","One season is weather. Climate is judged over about 30 years and over the whole world, not one city."],["Weather and climate are the same thing on different days.","Weather is the state of the air at one time. Climate is the long-term pattern, including averages and extremes."],["The poles are cold because they are farther from the Sun.","The distance difference is tiny. The poles are cold because sunlight arrives at a low angle and spreads over a large area."],["Seasons happen because the Earth moves closer to the Sun in summer.","Seasons come from the tilt of the Earth’s axis. The two hemispheres have opposite seasons at the same time."],["A climate normal is the “correct” weather for a place.","A normal is a 30-year average. Real years always vary around it."]]}
     ]},
@@ -74,7 +89,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u22-l1-x1", after:2, type:"sort", q:"Is each sentence about **weather** or **climate**?", buckets:["Weather","Climate"], items:[
+    {id:"e2u22-l1-x1", after:3, type:"sort", q:"Is each sentence about **weather** or **climate**?", buckets:["Weather","Climate"], items:[
       {t:"It is raining hard in Manila this afternoon.", b:0, why:"One place, one afternoon: this is weather."},
       {t:"Cairo gets very little rain in most years.", b:1, why:"“In most years” describes a long-term pattern, which is climate."},
       {t:"A strong wind is expected in Wellington tomorrow.", b:0, why:"A forecast for one day is about weather."},
@@ -82,26 +97,26 @@ ICA.addUnit({
       {t:"Last night was the coldest night of the winter in Ulaanbaatar.", b:0, why:"One night is weather, even if it set a record."},
       {t:"Mumbai’s heaviest rains normally come between June and September.", b:1, why:"A normal seasonal pattern over many years is part of a place’s climate."}
     ]},
-    {id:"e2u22-l1-x2", after:3, type:"mcq", q:"Why does the WMO use a **30-year** period to describe a place’s climate?", options:[
+    {id:"e2u22-l1-x2", after:4, type:"mcq", q:"Why does the WMO use a **30-year** period to describe a place’s climate?", options:[
       {t:"It smooths out unusual years but stays recent", ok:true, why:"Right. One very wet or very dry year would distort a short average. Thirty years balances that against staying current."},
       {t:"Because weather instruments were invented about 30 years ago in most countries", why:"Many stations have records going back more than a century. The period is chosen to smooth out variation, not because of the age of instruments."},
       {t:"Because the climate repeats itself exactly every 30 years", why:"There is no exact 30-year cycle. The period is a convention for averaging, not a natural cycle."},
       {t:"Because that is how long a weather forecast stays accurate", why:"Forecasts are useful for days, not years. Climate normals are averages of past observations, not forecasts."}
     ]},
-    {id:"e2u22-l1-x3", after:3, type:"number", q:"In one town the July normal (1991–2020) for the average daily high is **33.0 °C**. This July the average daily high was **31.8 °C**. What was the anomaly, in °C? (Use a minus sign if it was cooler than normal.)", answer:-1.2, tol:0.05, unit:"°C", why:"Anomaly = this year’s value − the normal = 31.8 − 33.0 = **−1.2 °C**. The minus sign shows the month was cooler than normal.", wrongs:[{v:1.2, tol:0.05, why:"The size is right, but the sign is wrong. 31.8 is less than 33.0, so the month was cooler than normal and the anomaly is negative."},{v:64.8, tol:0.1, why:"You added the two values. An anomaly is a difference: subtract the normal from this year’s value."}]},
-    {id:"e2u22-l1-x4", after:4, type:"mcq", q:"Why do places near the poles receive less energy from the Sun per square meter than places near the equator?", options:[
+    {id:"e2u22-l1-x3", after:4, type:"number", q:"In one town the July normal (1991–2020) for the average daily high is **33.0 °C**. This July the average daily high was **31.8 °C**. What was the anomaly, in °C? (Use a minus sign if it was cooler than normal.)", answer:-1.2, tol:0.05, unit:"°C", why:"Anomaly = this year’s value − the normal = 31.8 − 33.0 = **−1.2 °C**. The minus sign shows the month was cooler than normal.", wrongs:[{v:1.2, tol:0.05, why:"The size is right, but the sign is wrong. 31.8 is less than 33.0, so the month was cooler than normal and the anomaly is negative."},{v:64.8, tol:0.1, why:"You added the two values. An anomaly is a difference: subtract the normal from this year’s value."}]},
+    {id:"e2u22-l1-x4", after:5, type:"mcq", q:"Why do places near the poles receive less energy from the Sun per square meter than places near the equator?", options:[
       {t:"The poles are much farther from the Sun than the equator is", why:"The difference in distance is tiny compared with the distance to the Sun. Distance is not the reason."},
       {t:"Low-angle sunlight spreads over a larger area", ok:true, why:"Right. Like a tilted flashlight, low-angle sunlight covers a bigger area, so each square meter gets less. It also passes through more air."},
       {t:"Ice at the poles makes the Sun shine less brightly there", why:"Ice reflects some sunlight back to space, which adds to the cold, but it does not change how bright the Sun is. The main cause is the angle."},
       {t:"The Earth’s tilt keeps the poles in darkness all year", why:"Each pole has months of daylight in its summer. The tilt makes seasons; it does not keep the poles dark all year."}
     ]},
-    {id:"e2u22-l1-x5", after:5, type:"match", q:"Match each question to the part of this unit that answers it.", pairs:[
+    {id:"e2u22-l1-x5", after:7, type:"match", q:"Match each question to the part of this unit that answers it.", pairs:[
       ["Why is one city wetter than another city nearby?","Lessons 1–3: Climate","Differences in rain and temperature between places are the subject of the climate lessons."],
       ["Why are there high mountains along the west coast of South America?","Lessons 4–8: The solid Earth","Mountains are built by moving plates, which the solid Earth lessons explain."],
       ["Why did the same size of earthquake kill many more people in one country than another?","Lessons 9–11: Hazards and disasters","Why a hazard harms some places more is the main question of the hazards lessons."],
       ["How are heat waves changing as the world warms?","Lesson 12: Climate change","Changes in hazards with global warming are covered in the climate change lesson."]
     ]},
-    {id:"e2u22-l1-x6", after:5, type:"explain", q:"A friend says: “It snowed in my city in April, so global warming can’t be real.” Explain to your friend why one snowy day doesn’t answer the question.", size:"3–4 sentences", prompt:"One snowy day is…", model:"One snowy day is weather, not climate. Climate is the pattern over about 30 years, so you need many years of data to see whether it is changing. Also, one city is a small part of the world: global warming is measured as an average over the whole planet. A cold day can still happen in a warming world, because weather always varies around the long-term average.", points:["Says that one day is weather, not climate", "Mentions the long period (about 30 years) used for climate", "Says warming is measured over the whole world", "Says cold days still happen because weather varies around the average"]}
+    {id:"e2u22-l1-x6", after:7, type:"explain", q:"A friend says: “It snowed in my city in April, so global warming can’t be real.” Explain to your friend why one snowy day doesn’t answer the question.", size:"3–4 sentences", prompt:"One snowy day is…", model:"One snowy day is weather, not climate. Climate is the pattern over about 30 years, so you need many years of data to see whether it is changing. Also, one city is a small part of the world: global warming is measured as an average over the whole planet. A cold day can still happen in a warming world, because weather always varies around the long-term average.", points:["Says that one day is weather, not climate", "Mentions the long period (about 30 years) used for climate", "Says warming is measured over the whole world", "Says cold days still happen because weather varies around the average"]}
    ],
    apply:{
     intro:"These tasks use free public data from weather services. You can choose any city in the world; you don’t need to use, or share, the place where you live.",
@@ -138,6 +153,13 @@ ICA.addUnit({
      "Work through a rain shadow step by step, and explain why one side of a mountain range is wet and the other dry"
    ],
    learn:[
+    {h:"Climbing through the climates", body:[
+      {lead:"On June 23, 1802, the German scientist Alexander von Humboldt climbed high on Chimborazo, a volcano in what is now Ecuador."},
+      "With him were the French botanist Aimé Bonpland and the young Ecuadorian Carlos Montúfar. They did not reach the summit. But according to Humboldt’s own account, they climbed higher than any European climber was known to have gone before.",
+      "On the way up, Humboldt noticed that the plants changed with height. Near the bottom grew palms and other tropical plants. Higher up came forests, then grassland, then bare rock, ice and snow. Climbing a few kilometers up the mountain was like traveling thousands of kilometers from the equator toward a pole.",
+      "Back in Europe, he drew the mountain in cross-section, with the names of plants written at the heights where they grew. The drawing was published in 1807 and is often called the *Tableau physique*.",
+      "Humboldt had seen one control on climate with his own eyes: altitude. This lesson explains it and the other controls."
+    ]},
     {h:"Six controls on climate", body:[
       {lead:"Latitude sets the basic pattern. Five other controls change it."},
       "Lesson 1 showed that sunlight heats the equator more than the poles. If latitude were the only control, every place at the same latitude would have the same climate. They don’t. Quito, in Ecuador, is almost on the equator, but it is mild all year. The Sahara and the wet forests of southern China are at similar latitudes, but one is a desert and one is green. Geographers explain these differences with a short list of controls.",
@@ -148,7 +170,8 @@ ICA.addUnit({
       "Climbers know that mountain tops are cold, even in the tropics. Kilimanjaro in Tanzania is close to the equator, but its top has ice all year, although its glaciers are shrinking. Why?",
       "The air is heated mainly from below, by the warm ground. As you go up, you move away from that heat. The air also gets thinner, and thin air holds less heat. On average, air temperature falls by about **6.5 °C for every 1,000 meters** of height in the lower atmosphere. Scientists call this rate the [[lapse-rate|lapse rate]]. The real rate varies with the weather and the time of day, so 6.5 °C is an average, not an exact rule.",
       {ex:"A coastal city has an average temperature of **28 °C**. A town in the hills nearby is at **2,400 m**. Estimate the town’s average temperature.\n\n**Step 1. Change meters to thousands of meters.** 2,400 m = 2.4 thousand meters.\n**Step 2. Work out the fall.** 2.4 × 6.5 = **15.6 °C** cooler.\n**Step 3. Subtract.** 28 − 15.6 = **12.4 °C**.\n\nSo the town is probably about 12 °C on average, even though it is close to a hot coast. This is why many cities in the tropics were built in the highlands: for example, Addis Ababa in Ethiopia and Bogotá in Colombia.", label:"Example: temperature and height"},
-      "Height also changes plants and farming. On a high mountain in the tropics, you can pass through warm forest, cool forest, grassland and bare rock in one day’s climb. Farmers in the Andes have grown different crops at different heights for centuries."
+      "Height also changes plants and farming. On a high mountain in the tropics, you can pass through warm forest, cool forest, grassland and bare rock in one day’s climb. Farmers in the Andes have grown different crops at different heights for centuries.",
+      "Humboldt’s drawing of Chimborazo showed exactly this. In 2015, scientists who repeated his survey reported that plants now grow hundreds of meters higher on the mountain than in 1802, as the climate has warmed. Later, historians found that some of Humboldt’s data came from other mountains nearby, so the exact size of the change is debated."
     ]},
     {h:"The sea keeps coasts mild", body:[
       "Water heats up and cools down much more slowly than land. A sunny day warms a beach’s sand fast, but the sea beside it stays cool. At night, the sand cools quickly, while the sea stays almost the same.",
@@ -162,7 +185,8 @@ ICA.addUnit({
         "**Warm currents.** The Gulf Stream and the North Atlantic Current carry warm water from the Caribbean toward northwest Europe. This is one reason why ports in northern Norway stay free of ice in winter, at latitudes where seas elsewhere freeze.",
         "**Cold currents.** The Humboldt Current (also called the Peru Current) flows north along the coasts of Chile and Peru. The Benguela Current flows north along Namibia, in southwest Africa. They cool the air above them."
       ]},
-      "Cool air near the sea surface is heavy and stable. It does not rise easily to form rain clouds. So coasts beside cold currents are often deserts, with fog but little rain. The Atacama Desert in Chile and the Namib Desert in Namibia are both on such coasts. The Atacama is also in the rain shadow of the Andes, which you will meet at the end of this lesson."
+      "Cool air near the sea surface is heavy and stable. It does not rise easily to form rain clouds. So coasts beside cold currents are often deserts, with fog but little rain. The Atacama Desert in Chile and the Namib Desert in Namibia are both on such coasts. The Atacama is also in the rain shadow of the Andes, which you will meet at the end of this lesson.",
+      "The Humboldt Current is named after Alexander von Humboldt, who measured the cold water off the coast of Peru in 1802."
     ]},
     {h:"Winds and pressure belts: where air rises and sinks", body:[
       "Air moves in giant loops between the equator and the poles. Two parts of this pattern explain many of the world’s wettest and driest places.",
@@ -176,7 +200,14 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 300"><defs><marker id="e2u22-l2-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><text x="170" y="20" text-anchor="middle">A rain shadow</text><path class="d-sage" d="M6 250L120 250L170 90L220 250L334 250L334 266L6 266Z" stroke-width="2"/><ellipse class="d-soft" cx="118" cy="96" rx="44" ry="20" stroke-width="2"/><text class="s" x="118" y="100" text-anchor="middle">clouds</text><path class="d-ink" d="M100 124L96 140M112 124L108 140M124 124L120 140M136 124L132 140" fill="none" stroke-width="2"/><path class="d-ink" d="M14 230L80 230L150 70L190 70L262 222L326 222" fill="none" stroke-width="2.5" marker-end="url(#e2u22-l2-a)"/><text class="s" x="14" y="204">wind from</text><text class="s" x="14" y="218">the ocean</text><text class="s" x="230" y="104">air sinks,</text><text class="s" x="230" y="120">warms, dries</text><text x="60" y="288" text-anchor="middle">Windward: wet</text><text x="276" y="288" text-anchor="middle">Leeward: dry</text><text class="s" x="170" y="58" text-anchor="middle">air rises and cools</text></svg>', alt:"A mountain range seen from the side. Wind from the ocean comes in from the left, rises up the left slope and forms clouds with rain falling on that slope. The air goes over the top, then sinks down the right slope, warming and drying. The left side is labeled windward: wet. The right side is labeled leeward: dry.", cap:"Air rises, cools and drops its rain on the windward side. It sinks, warms and dries on the leeward side, which is in the rain shadow."},
       {ex:"Moist air at sea level is **20 °C**. Wind pushes it up a range **3,000 m** high. Clouds start to form at **1,000 m**.\n\nTwo simple classroom rates are used here. Clear air cools by about **10 °C per 1,000 m** as it rises and warms by the same rate as it sinks. Cloudy air cools more slowly, by about **6 °C per 1,000 m**, because forming clouds releases some heat. (Real rates vary; these are round averages.)\n\n**Step 1. Sea level to cloud base (clear air).** 1,000 m at 10 °C per 1,000 m: 20 − 10 = **10 °C**.\n**Step 2. Cloud base to the top (cloudy air).** 2,000 m at 6 °C per 1,000 m: 10 − 12 = **−2 °C**. Rain and snow fall on this side.\n**Step 3. Down the far side (clear, dry air).** 3,000 m at 10 °C per 1,000 m: −2 + 30 = **28 °C**.\n\nThe air ends **8 °C warmer** and much drier than when it started. That warm, dry wind is called a **foehn** in the Alps and a **chinook** in North America.", label:"Example: a rain shadow, step by step"},
       "Real rain shadows are found on every inhabited continent. In southern South America, winds from the Pacific drop heavy rain on the Chilean side of the Andes, while Argentine Patagonia to the east is dry steppe. North of the Himalaya, the Tibetan Plateau is much drier than the rain-soaked slopes of northeast India to the south. In Australia, the Great Dividing Range takes rain from Pacific winds, and the land west of it is drier.",
+      {h:"The windward side: a world record"},
+      "Sohra, also called Cherrapunji, is a town in the Khasi Hills of Meghalaya, in northeast India. In summer, monsoon winds from the Bay of Bengal cross the low, flat plains of Bangladesh and then meet these hills. The air is forced up, it cools, and it drops enormous amounts of rain.",
+      {table:[["", "Sohra (Cherrapunji)"], ["Where", "Khasi Hills, Meghalaya, northeast India"], ["Wind", "The summer monsoon from the Bay of Bengal"], ["Record (WMO)", "About 26,470 mm of rain in 12 months, from August 1860 to July 1861: the greatest 12-month rainfall on record"], ["Compare", "About 20 times the yearly total of the example climate graph in Lesson 3 (1,300 mm)"]]},
       {key:"Altitude, the sea, ocean currents, winds and mountains change the basic pattern set by latitude. A rain shadow forms when air drops its rain rising over mountains and then sinks, warm and dry, on the far side."}
+    ]},
+    {h:"Where you’ll see this", body:[
+      "You can see these controls at work with tools you may already use.",
+      {table:[["Where", "What you can notice", "Control"], ["A weather app", "Compare a coastal city with an inland city at a similar latitude. The inland city usually has hotter summers and colder winters.", "Distance from the sea"], ["The screen on a long-distance flight", "The outside air temperature at cruising height, about 10–12 km up, is often between −40 °C and −60 °C, even over the tropics", "Altitude"], ["Satellite images, such as NASA Worldview (free online)", "Clouds piled up on the windward side of mountain ranges, and fog along coasts beside cold currents", "Mountains and ocean currents"]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["All places at the same latitude have the same climate.","Altitude, distance from the sea, currents, winds and mountains make big differences at the same latitude."],["Mountain tops are cold because they are closer to space, which is cold.","They are cold because air is heated mainly from the ground, and thinner air higher up holds less heat."],["Deserts are always hot and far from the sea.","Some deserts are on coasts beside cold currents, like the Atacama and the Namib. Some deserts, like the Gobi, have very cold winters."],["The lapse rate is exactly 6.5 °C per 1,000 m everywhere.","6.5 °C is an average. Real rates change with humidity, weather and time of day."],["The leeward side of a mountain is dry because the mountain blocks all wind.","The wind still blows over. It is dry because it lost its water on the windward side and warms as it sinks."]]}
@@ -186,27 +217,27 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u22-l2-x1", after:1, type:"match", q:"Match each place to the climate control that best explains the fact about it.", pairs:[
+    {id:"e2u22-l2-x1", after:2, type:"match", q:"Match each place to the climate control that best explains the fact about it.", pairs:[
       ["The top of Kilimanjaro, near the equator, has ice all year.","Altitude","Temperature falls with height, so a high peak is cold even in the tropics."],
       ["Ports in northern Norway stay ice-free in winter.","A warm ocean current","The North Atlantic Current brings warm water and milder air to the coast."],
       ["Northeast Siberia has very cold winters and warm summers.","Distance from the sea","Far from the sea, land heats and cools fast, so the annual range is large."],
       ["The Sahara is very dry.","Sinking air near 30° north","Air that rose at the equator sinks near 30°, warming and drying, so clouds rarely form."]
     ]},
-    {id:"e2u22-l2-x2", after:2, type:"number", q:"A city on the coast has an average temperature of **30 °C**. A village in the mountains nearby is at **3,000 m**. Using the average lapse rate of **6.5 °C per 1,000 m**, estimate the village’s average temperature.", answer:10.5, tol:0.15, unit:"°C", why:"3,000 m = 3 thousand meters. Fall = 3 × 6.5 = 19.5 °C. Village = 30 − 19.5 = **10.5 °C**.", wrongs:[{v:49.5, tol:0.2, why:"You added the fall. Temperature goes down as you go up, so subtract it."},{v:19.5, tol:0.2, why:"19.5 °C is how much cooler the village is, not its temperature. Subtract it from 30 °C."},{v:-19470, tol:5, why:"You multiplied 3,000 by 6.5. The rate is per 1,000 m, so first change 3,000 m into 3 thousand meters."}]},
-    {id:"e2u22-l2-x3", after:4, type:"mcq", q:"Why is the coast of northern Chile one of the driest places on Earth, even though it is next to the ocean?", options:[
+    {id:"e2u22-l2-x2", after:3, type:"number", q:"A city on the coast has an average temperature of **30 °C**. A village in the mountains nearby is at **3,000 m**. Using the average lapse rate of **6.5 °C per 1,000 m**, estimate the village’s average temperature.", answer:10.5, tol:0.15, unit:"°C", why:"3,000 m = 3 thousand meters. Fall = 3 × 6.5 = 19.5 °C. Village = 30 − 19.5 = **10.5 °C**.", wrongs:[{v:49.5, tol:0.2, why:"You added the fall. Temperature goes down as you go up, so subtract it."},{v:19.5, tol:0.2, why:"19.5 °C is how much cooler the village is, not its temperature. Subtract it from 30 °C."},{v:-19470, tol:5, why:"You multiplied 3,000 by 6.5. The rate is per 1,000 m, so first change 3,000 m into 3 thousand meters."}]},
+    {id:"e2u22-l2-x3", after:5, type:"mcq", q:"Why is the coast of northern Chile one of the driest places on Earth, even though it is next to the ocean?", options:[
       {t:"The cold Humboldt Current cools the air, so rain clouds rarely form", ok:true, why:"Right. Cool air near the surface is stable, so clouds and rain rarely form. The Andes also block moist air from the east, adding a rain shadow."},
       {t:"The ocean there is too salty to evaporate", why:"Salt water evaporates too. The issue is that cool, stable air doesn’t rise to make rain clouds."},
       {t:"It is on the equator, where the hot sun dries everything out and no clouds can ever form", why:"Northern Chile is not on the equator, and many equatorial places are very wet. Rising air at the equator brings rain."},
       {t:"Warm ocean currents there push the clouds out to sea", why:"The current there is cold, not warm, and it is the stable cool air, not pushed clouds, that keeps it dry."}
     ]},
-    {id:"e2u22-l2-x4", after:6, type:"order", q:"Put the steps of a rain shadow in order, starting with wind blowing from the ocean.", items:[
+    {id:"e2u22-l2-x4", after:8, type:"order", q:"Put the steps of a rain shadow in order, starting with wind blowing from the ocean.", items:[
       {t:"Moist air blows in from the ocean toward a mountain range.", why:"The process starts with moist air moving toward the mountains."},
       {t:"The air is forced to rise up the windward slope and cools.", why:"Mountains push the air up, and rising air cools."},
       {t:"Water vapor forms clouds, and rain or snow falls on the windward side.", why:"Cooling turns vapor into cloud drops, and the air loses much of its water."},
       {t:"The air crosses the top and sinks down the leeward side.", why:"After the peak, the air goes down the other side."},
       {t:"Sinking air warms and dries, so the leeward side gets little rain.", why:"Warming air can hold its remaining vapor, so clouds rarely form: the rain shadow."}
     ]},
-    {id:"e2u22-l2-x5", after:6, type:"spot", q:"Kenji wrote this about the Andes in Patagonia. Tap each claim that is **inaccurate**.", ask:"inaccurate", parts:[
+    {id:"e2u22-l2-x5", after:8, type:"spot", q:"Kenji wrote this about the Andes in Patagonia. Tap each claim that is **inaccurate**.", ask:"inaccurate", parts:[
       {t:"Winds from the Pacific reach the Chilean side first.", flag:false, why:"Accurate. Westerly winds blow from the Pacific onto the Chilean side."},
       " ",
       {t:"The air rises and cools, so the Chilean side is wet.", flag:false, why:"Accurate. This is the windward side, where rain falls."},
@@ -217,7 +248,7 @@ ICA.addUnit({
       " ",
       {t:"This happens only in South America.", flag:true, why:"Inaccurate. Rain shadows form beside mountain ranges on every inhabited continent, such as north of the Himalaya and west of Australia’s Great Dividing Range."}
     ]},
-    {id:"e2u22-l2-x6", after:6, type:"explain", q:"Amara reads that two cities at the same latitude have very different climates. Explain, using two controls from this lesson, how that can happen.", size:"3–4 sentences", prompt:"Latitude is only the starting point…", model:"Latitude sets how much sunlight arrives, but other controls change the result. If one city is high in the mountains, it will be cooler, because temperature falls by about 6.5 °C per 1,000 meters. If one city is on a coast and the other far inland, the coastal city will have milder summers and winters, because the sea heats and cools slowly. Ocean currents, winds and rain shadows can also make one city wetter or drier than the other.", points:["Says latitude is only one control", "Explains one control correctly, such as altitude", "Explains a second control correctly, such as distance from the sea", "Links each control to a clear difference in temperature or rain"]}
+    {id:"e2u22-l2-x6", after:8, type:"explain", q:"Amara reads that two cities at the same latitude have very different climates. Explain, using two controls from this lesson, how that can happen.", size:"3–4 sentences", prompt:"Latitude is only the starting point…", model:"Latitude sets how much sunlight arrives, but other controls change the result. If one city is high in the mountains, it will be cooler, because temperature falls by about 6.5 °C per 1,000 meters. If one city is on a coast and the other far inland, the coastal city will have milder summers and winters, because the sea heats and cools slowly. Ocean currents, winds and rain shadows can also make one city wetter or drier than the other.", points:["Says latitude is only one control", "Explains one control correctly, such as altitude", "Explains a second control correctly, such as distance from the sea", "Links each control to a clear difference in temperature or rain"]}
    ],
    apply:{
     intro:"These tasks use free online maps and weather data. Choose any places you like.",
@@ -255,6 +286,13 @@ ICA.addUnit({
      "Describe the main biomes and link each one to its climate"
    ],
    learn:[
+    {h:"Cattle in the Sahara", body:[
+      {lead:"In the middle of the Sahara, on the sandstone plateau of Tassili n’Ajjer in southeastern Algeria, the rock walls are covered with paintings and engravings."},
+      "They show giraffes, elephants and hippos. They show herds of cattle with people looking after them. Hippos need rivers and lakes, and cattle need grass and water. Today the plateau is desert.",
+      "In the 1950s, a team led by the French explorer Henri Lhote copied hundreds of the paintings, and the copies made the site famous in Europe.",
+      "UNESCO lists Tassili n’Ajjer as a World Heritage site. According to UNESCO, its more than 15,000 drawings and engravings record the climatic changes, the animal migrations and the changes in human life on the edge of the Sahara from about 6000 BCE.",
+      "The Sahara has not always been a desert. Its plants and animals changed because its climate changed. This lesson shows how geographers group climates, and why plants are one of the clearest signs of them."
+    ]},
     {h:"Sorting the world’s climates", body:[
       {lead:"There are thousands of weather stations, but only a few kinds of climate."},
       "Lesson 2 showed why climates differ. Geographers also need a way to group similar climates, so they can compare places far apart. The most widely used system was made by the German-Russian scientist **Wladimir Köppen**. He published the first version in the 1880s and revised it several times; the climate scientist Rudolf Geiger later updated it. It is called the [[koppen-climate-classification|Köppen classification]], or Köppen–Geiger.",
@@ -287,7 +325,15 @@ ICA.addUnit({
       {table:[["Biome","Climate","Examples"],["Tropical rainforest","Hot and wet all year (group A)","Amazon, Congo Basin, Borneo"],["Tropical savanna","Hot, with a long dry season (A)","East African plains, northern Australia"],["Hot desert","Very little rain (B)","Sahara, Arabian Desert, Atacama"],["Temperate grassland","Fairly dry, often with cold winters (B, C or D)","Pampas, Eurasian steppe, North American prairie"],["Mediterranean scrub","Hot dry summers, mild wet winters (C)","Coasts of the Mediterranean, central Chile, Cape Town"],["Temperate forest","Rain all year, mild (C or D)","Western Europe, eastern China, New Zealand"],["Boreal forest (taiga)","Long cold winters, short summers (D)","Siberia, northern Canada, Scandinavia"],["Tundra","Too cold for trees (E)","Northern Alaska, northern Russia"]]},
       {fig:'<svg viewBox="0 0 340 290"><defs><marker id="e2u22-l3-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><text x="170" y="20" text-anchor="middle">Biomes by temperature and rain</text><path class="d-ink" d="M40 250L40 34" fill="none" stroke-width="2" marker-end="url(#e2u22-l3-a)"/><path class="d-ink" d="M40 250L330 250" fill="none" stroke-width="2" marker-end="url(#e2u22-l3-a)"/><text class="s" x="8" y="30">hot</text><text class="s" x="8" y="248">cold</text><text class="s" x="230" y="274">more rain</text><rect class="d-gold" x="46" y="44" width="84" height="56" rx="6" stroke-width="1.5"/><text class="s" x="88" y="76" text-anchor="middle">hot desert</text><rect class="d-gold" x="136" y="44" width="84" height="56" rx="6" stroke-width="1.5"/><text class="s" x="178" y="76" text-anchor="middle">savanna</text><rect class="d-sage" x="226" y="44" width="98" height="56" rx="6" stroke-width="1.5"/><text class="s" x="275" y="68" text-anchor="middle">tropical</text><text class="s" x="275" y="84" text-anchor="middle">rainforest</text><rect class="d-gold" x="46" y="108" width="84" height="56" rx="6" stroke-width="1.5"/><text class="s" x="88" y="132" text-anchor="middle">grassland</text><text class="s" x="88" y="148" text-anchor="middle">or cold desert</text><rect class="d-sage" x="136" y="108" width="188" height="56" rx="6" stroke-width="1.5"/><text class="s" x="230" y="140" text-anchor="middle">temperate forest</text><rect class="d-lup" x="46" y="172" width="278" height="34" rx="6" stroke-width="1.5"/><text class="s" x="185" y="194" text-anchor="middle">boreal forest (taiga)</text><rect class="d-soft" x="46" y="212" width="278" height="32" rx="6" stroke-width="1.5"/><text class="s" x="185" y="233" text-anchor="middle">tundra</text></svg>', alt:"A chart with temperature on the vertical axis, from cold at the bottom to hot at the top, and rain on the horizontal axis, increasing to the right. In the hot row, from dry to wet: hot desert, savanna, tropical rainforest. In the middle row: grassland or cold desert on the dry side, temperate forest on the wetter side. Below: boreal forest, and at the bottom, the coldest, tundra.", cap:"A simplified view: temperature and rain together decide which biome grows. Real borders are gradual."},
       "Biome maps show what would grow without people. In reality, much of the world’s grassland and temperate forest is now farmland, and many forests have been cut. Unit 20 looks at land use, forests and the people and companies who make those decisions.",
+      {h:"When the Sahara was green"},
+      "Scientists call the wet period shown in the Tassili paintings the **African Humid Period**. Many studies date it to roughly 11,000 to 5,000 years ago. Small, regular changes in the Earth’s orbit made the summer sunshine stronger in the Northern Hemisphere. This strengthened the West African monsoon and carried rain far to the north.",
+      {table:[["", "Then (African Humid Period)", "Now"], ["Climate", "Wetter, with a rainy season; much of it more like today’s savanna", "Group B: dry"], ["Biome", "Grassland, open woodland, lakes and wetlands", "Hot desert"], ["Evidence", "Rock art of cattle, giraffes and hippos; old lake beds; pollen of grasses and trees buried in the sand", "Measured by today’s weather stations"]]},
+      "It is Köppen’s idea from the other side: when the climate changed, the plants and the animals changed with it.",
       {key:"Köppen groups climates into five main types, A to E, using rules about monthly temperature and rain. A climate graph shows those monthly values. Biomes are the plant and animal communities that each climate supports."}
+    ]},
+    {h:"Where you’ll see this", body:[
+      "Climate groups and climate graphs show up in many everyday places.",
+      {table:[["Where", "What you see"], ["Online encyclopedias", "Many articles about cities include a climate table of monthly normals, and often the city’s Köppen code"], ["National weather services", "Climate graphs or tables of monthly averages for many stations"], ["Seed packets and garden websites in the United States", "A “hardiness zone”, from the US Department of Agriculture’s Plant Hardiness Zone Map. It is based on the average coldest winter night, and was last updated in 2023"], ["The satellite view of a map app", "Biomes from space: green rainforest, brown and yellow deserts, dark boreal forest"]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["A desert must be hot.","Group B is about dryness. The Gobi and parts of Antarctica are deserts with very cold winters."],["On a climate graph, the bars and the line use the same scale.","They use two different axes: millimeters for rain and degrees for temperature. Check both."],["The highest bar is always in July.","In the Southern Hemisphere and in many tropical places, the wettest months can be any time of year."],["Köppen borders are exact lines on the ground.","They are drawn from averages, change between versions, and are gradual in reality."],["Biome maps show where forests and grasslands are today.","They show what the climate would support. Farming, cities and logging have changed much of it."]]}
@@ -297,7 +343,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u22-l3-x1", after:2, type:"sort", q:"Sort each climate description into its Köppen main group.", buckets:["A · Tropical","B · Dry","D · Continental","E · Polar"], items:[
+    {id:"e2u22-l3-x1", after:3, type:"sort", q:"Sort each climate description into its Köppen main group.", buckets:["A · Tropical","B · Dry","D · Continental","E · Polar"], items:[
       {t:"Every month averages 26–28 °C, with rain all year.", b:0, why:"Every month is above 18 °C: tropical."},
       {t:"Hot summers, 50 mm of rain a year, high evaporation.", b:1, why:"Far more water could evaporate than falls: dry."},
       {t:"January −15 °C, July 21 °C, rain in summer.", b:2, why:"Coldest month well below 0 °C and warmest above 10 °C: continental."},
@@ -305,21 +351,21 @@ ICA.addUnit({
       {t:"Every month above 20 °C, with a long dry season.", b:0, why:"All months above 18 °C, so it is tropical, even with a dry season (a savanna climate)."},
       {t:"Cold winters, very dry all year, far inland in Asia.", b:1, why:"Dryness decides group B, even when winters are cold: a cold desert."}
     ]},
-    {id:"e2u22-l3-x2", after:3, type:"number", q:"A place has these monthly rain values (mm), January to December: **5, 10, 30, 80, 150, 180, 200, 210, 160, 60, 15, 5**. What is its total rain for the year?", answer:1105, tol:1, unit:"mm", why:"Add in groups. Jan–Apr: 5 + 10 + 30 + 80 = 125. May–Aug: 150 + 180 + 200 + 210 = 740. Sep–Dec: 160 + 60 + 15 + 5 = 240. Total: 125 + 740 + 240 = **1,105 mm**.", wrongs:[{v:92.08, tol:0.5, why:"You worked out the monthly average (1,105 ÷ 12). The question asks for the total for the year."},{v:205, tol:1, why:"That is the gap between the wettest month (210) and the driest (5). For the total, add all twelve months."}]},
-    {id:"e2u22-l3-x3", after:3, type:"mcq", q:"On a climate graph, the temperature line is **highest in January** and **lowest in July**. What does this tell you?", options:[
+    {id:"e2u22-l3-x2", after:4, type:"number", q:"A place has these monthly rain values (mm), January to December: **5, 10, 30, 80, 150, 180, 200, 210, 160, 60, 15, 5**. What is its total rain for the year?", answer:1105, tol:1, unit:"mm", why:"Add in groups. Jan–Apr: 5 + 10 + 30 + 80 = 125. May–Aug: 150 + 180 + 200 + 210 = 740. Sep–Dec: 160 + 60 + 15 + 5 = 240. Total: 125 + 740 + 240 = **1,105 mm**.", wrongs:[{v:92.08, tol:0.5, why:"You worked out the monthly average (1,105 ÷ 12). The question asks for the total for the year."},{v:205, tol:1, why:"That is the gap between the wettest month (210) and the driest (5). For the total, add all twelve months."}]},
+    {id:"e2u22-l3-x3", after:4, type:"mcq", q:"On a climate graph, the temperature line is **highest in January** and **lowest in July**. What does this tell you?", options:[
       {t:"The place is in the Southern Hemisphere", ok:true, why:"Right. Summer in the Southern Hemisphere comes from December to February, so January is warm and July is cool."},
       {t:"The graph has been drawn backwards by mistake", why:"Nothing is wrong. In the Southern Hemisphere, summer falls in January."},
       {t:"The place is on the equator, where seasons are reversed", why:"Near the equator, temperatures change little all year. Reversed seasons point to the Southern Hemisphere."},
       {t:"The place has a polar climate", why:"A polar place can be in either hemisphere. The timing of the warm months shows the hemisphere, not the group."}
     ]},
-    {id:"e2u22-l3-x4", after:3, type:"number", q:"A city’s warmest month averages **19 °C** and its coldest averages **−8 °C**. What is its annual temperature range?", answer:27, tol:0.1, unit:"°C", why:"Range = warmest − coldest = 19 − (−8) = 19 + 8 = **27 °C**. Subtracting a negative number is the same as adding it.", wrongs:[{v:11, tol:0.1, why:"You did 19 − 8. The coldest month is −8, and 19 − (−8) = 27."},{v:5.5, tol:0.1, why:"That is the average of the two months. The range is the difference between them."}]},
-    {id:"e2u22-l3-x5", after:4, type:"match", q:"Match each biome to the climate that supports it.", pairs:[
+    {id:"e2u22-l3-x4", after:4, type:"number", q:"A city’s warmest month averages **19 °C** and its coldest averages **−8 °C**. What is its annual temperature range?", answer:27, tol:0.1, unit:"°C", why:"Range = warmest − coldest = 19 − (−8) = 19 + 8 = **27 °C**. Subtracting a negative number is the same as adding it.", wrongs:[{v:11, tol:0.1, why:"You did 19 − 8. The coldest month is −8, and 19 − (−8) = 27."},{v:5.5, tol:0.1, why:"That is the average of the two months. The range is the difference between them."}]},
+    {id:"e2u22-l3-x5", after:6, type:"match", q:"Match each biome to the climate that supports it.", pairs:[
       ["Tropical rainforest","Hot and wet in every month","Constant heat and rain let dense forest grow all year."],
       ["Mediterranean scrub","Hot dry summers and mild wet winters","Plants there survive long summer droughts, like in central Chile or around the Mediterranean."],
       ["Boreal forest","Long cold winters and short summers","Cone-bearing trees cope with the cold of Siberia and northern Canada."],
       ["Tundra","Warmest month below 10 °C","Summers are too cold and short for trees; low plants grow instead."]
     ]},
-    {id:"e2u22-l3-x6", after:4, type:"explain", q:"Sione is looking at a climate graph. The line stays between 26 °C and 28 °C all year, and the bars show rain every month. Explain which Köppen group this is, and which biome you would expect to find there.", size:"2–3 sentences", prompt:"Every month is…", model:"Every month is warmer than 18 °C, so it is group A, tropical. Because rain falls in every month and it is hot all year, the place can support tropical rainforest. A place with the same heat but a long dry season would more likely be savanna.", points:["Uses the 18 °C rule to choose group A", "Names tropical rainforest as the biome", "Links the year-round rain to the forest"]}
+    {id:"e2u22-l3-x6", after:6, type:"explain", q:"Sione is looking at a climate graph. The line stays between 26 °C and 28 °C all year, and the bars show rain every month. Explain which Köppen group this is, and which biome you would expect to find there.", size:"2–3 sentences", prompt:"Every month is…", model:"Every month is warmer than 18 °C, so it is group A, tropical. Because rain falls in every month and it is hot all year, the place can support tropical rainforest. A place with the same heat but a long dry season would more likely be savanna.", points:["Uses the 18 °C rule to choose group A", "Names tropical rainforest as the biome", "Links the year-round rain to the forest"]}
    ],
    apply:{
     intro:"These tasks use free public climate data. Choose any places you like.",
@@ -356,6 +402,13 @@ ICA.addUnit({
      "Use a plate speed to work out how far a plate moves over a long time"
    ],
    learn:[
+    {h:"A notch in the ocean floor", body:[
+      {lead:"In 1952, in a lab at Columbia University in New York, a young geologist named Marie Tharp was drawing the floor of the Atlantic Ocean."},
+      "Women were not allowed on the research ships at the time, according to Columbia University, so she worked with data that others collected. These were thousands of depth readings, made by sending pulses of sound from ships down to the sea floor.",
+      "As she plotted the readings, she noticed a deep notch running down the middle of the underwater mountain range called the Mid-Atlantic Ridge. She thought it was a rift valley, where the sea floor was pulling apart.",
+      "Her colleague Bruce Heezen at first dismissed the idea as “girl talk”, according to Tharp’s own later account. But when the locations of earthquakes were plotted on the same map, they lined up along her rift.",
+      "Her maps helped turn continental drift into plate tectonics. This lesson tells that story, and explains what the plates are."
+    ]},
     {h:"Layers like a peach", body:[
       {lead:"No one has drilled deeper than about 12 km into the Earth. Yet scientists know its structure down to the center, 6,371 km below."},
       "How? Earthquake waves travel through the whole planet. They change speed and direction when they pass from one kind of material to another, and some kinds of wave cannot pass through liquid at all. By recording these waves at stations around the world, seismologists have mapped the inside of the Earth.",
@@ -372,6 +425,9 @@ ICA.addUnit({
     {h:"From a bold idea to a theory", body:[
       "In 1912 the German scientist **Alfred Wegener** proposed that the continents had once been joined and had drifted apart. He pointed to the way South America and Africa fit together like puzzle pieces. He also showed that the same fossils and the same kinds of rock appear on continents now separated by oceans. He called the idea continental drift and set it out in his book *The Origin of Continents and Oceans* (1915).",
       "Many geologists rejected the idea. Wegener could not explain what force moved the continents. The answer came only after his death. In the 1950s and 1960s, maps of the sea floor showed long underwater mountain ranges, where new ocean floor forms and spreads outward. Magnetic patterns in the rocks on both sides matched like mirror images. By the late 1960s, these findings were joined into the theory of [[plate-tectonics|plate tectonics]].",
+      {h:"Mapping the ridge"},
+      "Marie Tharp’s maps were part of that new data. Her rift valley showed where the sea floor was splitting apart, at what is now called a divergent boundary.",
+      {table:[["Year", "What happened"], ["1952", "Tharp notices the rift valley in the Mid-Atlantic Ridge"], ["1957", "Tharp and Heezen publish a map of the floor of the North Atlantic"], ["1977", "Their map of the whole ocean floor is published, painted by the Austrian artist Heinrich Berann"], ["1997", "The US Library of Congress names Tharp one of the greatest mapmakers of the 20th century"]]},
       "The story is a good example of how science works. A strong idea with good evidence was still not accepted until scientists could explain how it worked. New data, collected with new tools, changed the field."
     ]},
     {h:"Three kinds of boundary", body:[
@@ -389,6 +445,10 @@ ICA.addUnit({
       "Not every volcano is on a boundary. A few are above **hotspots**: places where unusually hot rock rises from deep in the mantle. As a plate moves over a hotspot, it builds a line of volcanoes, oldest at one end. The islands of Hawaiʻi formed this way, in the middle of the Pacific Plate. Lesson 6 returns to volcanoes.",
       {key:"The Earth’s rigid outer shell is broken into plates that move a few centimeters a year. Where they move apart, together or past each other, they make ridges and rifts, trenches and mountains, and most of the world’s earthquakes and volcanoes."}
     ]},
+    {h:"Where you’ll see this", body:[
+      "Moving plates affect some digital tools you use every day.",
+      {table:[["Where", "What it shows"], ["Your phone’s GPS and maps", "Australia moves about 7 cm a year to the north-east. In 2017, Australia adopted new official coordinates, GDA2020, which moved the country’s official position about 1.8 m, so that maps match GPS."], ["Free 3D globe apps, such as Google Earth", "The shape of the ocean floor, including the Mid-Atlantic Ridge that Tharp mapped"], ["The USGS “Latest Earthquakes” map (free online)", "Recent earthquakes around the world. You can add plate boundaries to the map and see the earthquakes line up along them."]]}
+    ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["The mantle is a sea of liquid lava.","The mantle is almost entirely solid rock. It flows very slowly over millions of years. Only small parts melt."],["The plates are the continents.","Plates carry both continents and ocean floor. The Pacific Plate is almost all ocean."],["Plates move too slowly to measure.","GPS stations measure their movement of a few centimeters a year directly."],["Wegener’s idea was accepted as soon as he published it.","Most geologists rejected it for decades, until sea-floor evidence in the 1950s and 1960s explained how plates move."],["All volcanoes are on plate boundaries.","Most are, but hotspot volcanoes like those of Hawaiʻi are in the middle of a plate."]]}
     ]},
@@ -397,20 +457,20 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u22-l4-x1", after:1, type:"order", q:"Put the Earth’s layers in order, from the **surface** to the **center**.", items:[
+    {id:"e2u22-l4-x1", after:2, type:"order", q:"Put the Earth’s layers in order, from the **surface** to the **center**.", items:[
       {t:"Crust", why:"The thin, solid outer skin, 5–70 km thick."},
       {t:"Mantle", why:"The thickest layer, solid but slowly flowing rock, down to about 2,900 km."},
       {t:"Outer core", why:"Liquid iron and nickel, from about 2,900 to 5,150 km."},
       {t:"Inner core", why:"Solid iron and nickel at the center, kept solid by great pressure."}
     ]},
-    {id:"e2u22-l4-x2", after:2, type:"number", q:"A plate moves **3 cm a year**. How far, in kilometers, does it move in **2 million years**?", answer:60, tol:0.5, unit:"km", why:"3 cm × 2,000,000 = 6,000,000 cm. ÷ 100 = 60,000 m. ÷ 1,000 = **60 km**.", wrongs:[{v:6000, tol:1, why:"You divided by 1,000 only. Centimeters to kilometers needs two steps: ÷ 100 to get meters (60,000 m), then ÷ 1,000 to get kilometers (60 km)."},{v:600, tol:1, why:"Check the conversions: 100 cm in a meter and 1,000 m in a kilometer. The answer is 60 km."},{v:6000000, tol:1, why:"That is the distance in centimeters. Change it to kilometers by dividing by 100,000."}]},
-    {id:"e2u22-l4-x3", after:3, type:"mcq", q:"Why did many geologists reject Wegener’s continental drift for decades?", options:[
+    {id:"e2u22-l4-x2", after:3, type:"number", q:"A plate moves **3 cm a year**. How far, in kilometers, does it move in **2 million years**?", answer:60, tol:0.5, unit:"km", why:"3 cm × 2,000,000 = 6,000,000 cm. ÷ 100 = 60,000 m. ÷ 1,000 = **60 km**.", wrongs:[{v:6000, tol:1, why:"You divided by 1,000 only. Centimeters to kilometers needs two steps: ÷ 100 to get meters (60,000 m), then ÷ 1,000 to get kilometers (60 km)."},{v:600, tol:1, why:"Check the conversions: 100 cm in a meter and 1,000 m in a kilometer. The answer is 60 km."},{v:6000000, tol:1, why:"That is the distance in centimeters. Change it to kilometers by dividing by 100,000."}]},
+    {id:"e2u22-l4-x3", after:4, type:"mcq", q:"Why did many geologists reject Wegener’s continental drift for decades?", options:[
       {t:"He had no fossil or rock evidence at all", why:"He did have evidence: matching coastlines, fossils and rocks on separate continents."},
       {t:"He could not explain what force moved the continents", ok:true, why:"Right. Without a mechanism, many scientists doubted the idea. Sea-floor spreading, found in the 1950s and 1960s, supplied it."},
       {t:"Satellites showed that the continents were not moving", why:"There were no satellites in Wegener’s time. Today GPS shows the plates do move."},
       {t:"He said the continents moved several meters each day", why:"Wegener did not claim this. The problem was the missing mechanism, not the speed."}
     ]},
-    {id:"e2u22-l4-x4", after:4, type:"sort", q:"Which kind of plate boundary made each feature?", buckets:["Divergent","Convergent","Transform"], items:[
+    {id:"e2u22-l4-x4", after:5, type:"sort", q:"Which kind of plate boundary made each feature?", buckets:["Divergent","Convergent","Transform"], items:[
       {t:"The Mid-Atlantic Ridge", b:0, why:"New ocean floor forms where plates move apart."},
       {t:"The Himalaya", b:1, why:"India and Asia are moving together; the crust crumples into fold mountains."},
       {t:"The San Andreas Fault", b:2, why:"Two plates slide past each other sideways."},
@@ -418,13 +478,13 @@ ICA.addUnit({
       {t:"The Andes and the trench beside them", b:1, why:"An ocean plate sinks under South America: subduction."},
       {t:"The Alpine Fault in New Zealand", b:2, why:"Two plates slide past each other, causing earthquakes."}
     ]},
-    {id:"e2u22-l4-x5", after:5, type:"mcq", q:"The islands of Hawaiʻi are in the middle of the Pacific Plate, far from any boundary. Why do they have volcanoes?", options:[
+    {id:"e2u22-l4-x5", after:7, type:"mcq", q:"The islands of Hawaiʻi are in the middle of the Pacific Plate, far from any boundary. Why do they have volcanoes?", options:[
       {t:"The Pacific Plate is splitting apart under the islands", why:"There is no divergent boundary at Hawaiʻi. The islands are far from the plate’s edges."},
       {t:"They are above a hotspot of rising hot rock", ok:true, why:"Right. As the plate moves over the hotspot, a line of volcanoes forms, oldest at one end."},
       {t:"Another plate is sinking under them in a trench", why:"There is no trench beside Hawaiʻi. Subduction volcanoes are found at plate edges."},
       {t:"Ocean water heats up enough to melt the rock", why:"Sea water does not melt rock. The heat comes from inside the Earth."}
     ]},
-    {id:"e2u22-l4-x6", after:5, type:"explain", q:"Explain to a friend why there are many volcanoes and deep trenches along the west coast of South America but not along its east coast.", size:"3–4 sentences", prompt:"The west coast is a plate boundary…", model:"The west coast is a convergent plate boundary. The ocean plate there, the Nazca Plate, is moving toward South America and sinking under it, which is called subduction. The sinking plate makes a deep trench offshore, and rock melts above it to feed a chain of volcanoes in the Andes. The east coast is in the middle of the South American Plate, far from any boundary, so it has no subduction.", points:["Names the west coast as a convergent boundary", "Explains subduction of an ocean plate", "Links subduction to the trench and the volcanoes", "Says the east coast is not on a plate boundary"]}
+    {id:"e2u22-l4-x6", after:7, type:"explain", q:"Explain to a friend why there are many volcanoes and deep trenches along the west coast of South America but not along its east coast.", size:"3–4 sentences", prompt:"The west coast is a plate boundary…", model:"The west coast is a convergent plate boundary. The ocean plate there, the Nazca Plate, is moving toward South America and sinking under it, which is called subduction. The sinking plate makes a deep trench offshore, and rock melts above it to feed a chain of volcanoes in the Andes. The east coast is in the middle of the South American Plate, far from any boundary, so it has no subduction.", points:["Names the west coast as a convergent boundary", "Explains subduction of an ocean plate", "Links subduction to the trench and the volcanoes", "Says the east coast is not on a plate boundary"]}
    ],
    apply:{
     intro:"These tasks use free maps from official science agencies. Choose any region you like.",
@@ -460,6 +520,13 @@ ICA.addUnit({
      "Describe what can and cannot be forecast about earthquakes"
    ],
    learn:[
+    {h:"Two alarms in Mexico City", body:[
+      {lead:"On the morning of September 19, 2017, millions of people in Mexico City left their offices and schools for a national earthquake drill."},
+      "The date was not chosen by chance. On September 19, 1985, a great earthquake had destroyed hundreds of buildings in the city. The drill was a way to remember it and to practice.",
+      "About two hours after the drill, the ground began to shake for real. The new earthquake, of magnitude 7.1, started about 120 km away, under the neighboring state of Puebla. The city’s earthquake alarm went off. But according to news reports, many people felt the shaking first, or had only a few seconds of warning.",
+      "Twelve days earlier, the same alarm had done much better. On September 7, a larger earthquake had struck under the Pacific Ocean, off the coast of Chiapas, hundreds of kilometers to the southeast. According to scientists who studied the alarm system, the warning reached Mexico City more than a minute before the shaking did.",
+      "So the bigger, farther earthquake gave more warning, and the smaller, closer one did far more damage in the city. This lesson explains both."
+    ]},
     {h:"Stick, bend, slip", body:[
       {lead:"An earthquake is the sudden release of energy stored in bent rock."},
       "Lesson 4 showed that plates move a few centimeters a year. But along most boundaries, the edges don’t slide smoothly. They are rough, and friction holds them together. The plates keep moving, so the rocks near the boundary slowly bend, like a stick you bend in your hands.",
@@ -470,7 +537,11 @@ ICA.addUnit({
     {h:"Three kinds of wave", body:[
       "The energy travels as seismic waves. Scientists record them with instruments called seismometers.",
       {table:[["Wave","How it moves","What it does"],["P wave (primary)","Push and pull, like a spring","Fastest; arrives first; often felt as a sharp jolt"],["S wave (secondary)","Side to side or up and down","Slower; stronger shaking; cannot pass through liquid"],["Surface waves","Roll along the surface","Slowest; often do the most damage to buildings"]]},
-      "P waves arrive before the stronger S waves and surface waves. So a network of sensors can detect an earthquake and send an alert. The alert can reach places farther away a few seconds before the strong shaking. Lesson 11 looks at these earthquake early warning systems."
+      "P waves arrive before the stronger S waves and surface waves. So a network of sensors can detect an earthquake and send an alert. The alert can reach places farther away a few seconds before the strong shaking. Lesson 11 looks at these earthquake early warning systems.",
+      {h:"Why an alarm can beat the shaking"},
+      "Mexico’s alarm system uses this race. Sensors near the Pacific coast, where many large earthquakes start, notice an earthquake within seconds. A computer then sends a warning by radio. Radio signals travel at almost the speed of light, but seismic waves travel only a few kilometers per second. So the farther a city is from where the earthquake starts, the longer its warning.",
+      {table:[["","Chiapas: September 7, 2017","Puebla: September 19, 2017"],["Where it started","Under the Pacific, off the coast of Chiapas","Under Puebla, the neighboring state"],["Distance from Mexico City","Hundreds of kilometers","About 120 km"],["Magnitude (USGS)","8.2","7.1"],["Warning in Mexico City","More than a minute, according to scientists who studied the system","A few seconds or none, according to news reports"],["Damage in Mexico City","Much less","Many buildings collapsed"]]},
+      "The Chiapas earthquake started far away, so the warning had a long head start. The Puebla earthquake started much closer, so the strong shaking arrived almost as soon as the alarm. Very close to an epicenter, there may be no warning at all."
     ]},
     {h:"Magnitude: the size of the earthquake", body:[
       "[[earthquake-magnitude|Magnitude]] measures the size of the earthquake itself: how much energy was released at the source. Each earthquake has one magnitude, wherever you are.",
@@ -478,6 +549,7 @@ ICA.addUnit({
       "Magnitude is a [[log-scale|logarithmic scale]]. Each whole number is not one step bigger, but many times bigger. According to the US Geological Survey (USGS), each whole number up the scale means **10 times** more ground movement on a seismometer and about **32 times more energy**.",
       {fig:'<svg viewBox="0 0 340 290"><text x="170" y="20" text-anchor="middle">Energy released, shown as area</text><rect class="d-rose" x="148" y="48" width="180" height="180" stroke-width="2"/><text x="238" y="146" text-anchor="middle">M7</text><text class="s" x="238" y="166" text-anchor="middle">about 1,000 units</text><rect class="d-gold" x="70" y="196" width="32" height="32" stroke-width="2"/><text x="86" y="252" text-anchor="middle">M6</text><text class="s" x="86" y="270" text-anchor="middle">32 units</text><rect class="d-inkf" x="20" y="222" width="6" height="6"/><text x="23" y="252" text-anchor="middle">M5</text><text class="s" x="23" y="270" text-anchor="middle">1 unit</text></svg>', alt:"Three squares whose areas show energy. A tiny dot-sized square for magnitude 5 is 1 unit. A small square for magnitude 6 is 32 units. A large square for magnitude 7 is about 1,000 units.", cap:"Each step up the magnitude scale means about 32 times more energy. Two steps means about 1,000 times."},
       {ex:"How much more energy does a magnitude **8** earthquake release than a magnitude **6**?\n\n**Step 1. Count the steps.** 8 − 6 = 2 whole steps.\n**Step 2. Multiply by 32 for each step.** 32 × 32 = 1,024.\n**Step 3. Round sensibly.** “About 32” is itself rounded (the exact factor is about 31.6), so the answer is **about 1,000 times** more energy.\n\nThree steps would be 32 × 32 × 32, about 32,000 times. This is why the difference between a magnitude 6 and a magnitude 9 is enormous.", label:"Example: counting the steps"},
+      {ex:"The USGS gives the two September 2017 earthquakes these magnitudes: **Chiapas 8.2** and **Puebla 7.1**.\n\n**Step 1. Count the steps.** 8.2 − 7.1 = 1.1 steps.\n**Step 2. Estimate.** A little more than one step means a little more than 32 times. With a calculator, 32 to the power 1.1 is **about 45**.\n\nSo the Chiapas earthquake released about 45 times more energy. Yet it did far less damage in Mexico City. Magnitude alone cannot explain that. The next section can.", label:"Example: the two Mexican earthquakes"},
       "The largest earthquake recorded with instruments was the **magnitude 9.5** earthquake in southern Chile on May 22, 1960, often called the Valdivia earthquake. The USGS list of the largest earthquakes also includes Alaska (9.2, 1964), Sumatra in Indonesia (9.1, 2004) and northeast Japan (9.1, 2011). All four were at subduction zones."
     ]},
     {h:"Intensity: what people feel", body:[
@@ -489,30 +561,38 @@ ICA.addUnit({
         "**Ground.** Soft soil, sand and old lake beds can make shaking much stronger than on solid rock. Wet, sandy ground can even behave like a liquid for a short time, which is called liquefaction.",
         "**Buildings.** The same shaking that a well-built frame survives can bring down a heavy building of unreinforced brick or poor concrete."
       ]},
+      {h:"Mexico City: a city on an old lake"},
+      "Mexico City shows the **ground** effect clearly. Much of the city is built on the bed of Lake Texcoco, an old lake that was drained over the centuries. The soft, wet clay under the city can make shaking much stronger than on solid rock, and it can keep the ground shaking for longer. In 1985, and again in 2017, most of the buildings that collapsed were on the old lake bed or near its edge. Neighborhoods on firmer ground were damaged much less.",
       {ex:"One earthquake of **magnitude 6.5** strikes. Three towns report:\n\n**Town A**, 10 km away, on soft river sand: intensity **VIII**. Many weak buildings badly damaged.\n**Town B**, 10 km away, on solid rock: intensity **VI**. Some cracked walls.\n**Town C**, 120 km away: intensity **III**. Felt indoors, like a passing truck.\n\nThe magnitude is the same for all three: **6.5**. The intensity changes with distance and ground. Towns A and B are the same distance away, so the difference between them comes from the ground.", label:"Example: one magnitude, many intensities"}
     ]},
     {h:"Can earthquakes be predicted?", body:[
       "No one can predict the exact time, place and size of a future earthquake. The USGS states that neither it nor any other scientist has ever predicted a major earthquake in this way. Claims that animals, weather or the Moon can tell when an earthquake will strike have not held up in testing.",
+      "Notice that Mexico’s alarm is not a prediction. It sounds after an earthquake has already started, and it uses the time the waves need to travel.",
       "Scientists can **forecast** in a different sense. By studying faults and past earthquakes, they work out the probability of strong shaking in an area over many years. For example, a hazard map may show a high chance of strong shaking somewhere in a region within the next 50 years. These maps guide building codes and insurance.",
       "Many seismologists put it this way: earthquakes don’t kill people; collapsing buildings do. Where governments write strong building codes and enforce them, the same shaking causes far fewer deaths. Lesson 10 compares real cases and asks who was responsible.",
       {key:"Magnitude is the size of the earthquake at its source, on a scale where each step is about 32 times more energy. Intensity is the shaking at one place, which depends on distance, depth, ground and buildings."}
     ]},
+    {h:"Where you’ll see this", body:[
+      "Earthquake science now reaches people through their phones in three main ways.",
+      {table:[["Tool","Who runs it","What it does"],["**Early warnings**","In Japan, the Japan Meteorological Agency (since 2007). On the US West Coast, ShakeAlert, run by the USGS with universities and state agencies","Sends alerts through TV, radio and other media in Japan, and to phones in California, Oregon and Washington. One way to receive ShakeAlert is **MyShake**, a free app from the University of California, Berkeley. It can also use the phone’s own motion sensor to record shaking for scientists."],["**“Did You Feel It?”**","USGS","After an earthquake, asks anyone, anywhere in the world, to describe what they felt, and turns thousands of answers into an intensity map. Your own report can become part of the map."],["**ShakeMap**","USGS","Uses instrument readings to show how strong the shaking was in each area: intensity, on a map. Emergency teams use it to decide where to send help first."]]},
+      "Where these warnings exist, they usually give seconds, not minutes. That is why safety agencies in many countries teach one short action to do right away: **drop, cover and hold on**."
+    ]},
     {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["A magnitude 8 is twice as strong as a magnitude 4.","The scale is logarithmic. Four steps means about 32 × 32 × 32 × 32, roughly a million times more energy."],["Magnitude and intensity are the same thing.","Magnitude is one number for the whole earthquake. Intensity varies from place to place."],["The Richter scale is still the standard for big earthquakes.","Moment magnitude replaced it for large earthquakes. Reporters often still say “Richter”."],["Scientists can predict earthquakes if they look hard enough.","No one can predict the time, place and size. Scientists forecast probabilities over years."],["The ground can open up and swallow towns.","Cracks can form, but the ground does not open and close like a mouth. Most deaths come from falling buildings."]]}
+      {table:[["Misconception","Closer to the truth"],["A magnitude 8 is twice as strong as a magnitude 4.","The scale is logarithmic. Four steps means about 32 × 32 × 32 × 32, roughly a million times more energy."],["Magnitude and intensity are the same thing.","Magnitude is one number for the whole earthquake. Intensity varies from place to place."],["The Richter scale is still the standard for big earthquakes.","Moment magnitude replaced it for large earthquakes. Reporters often still say “Richter”."],["Scientists can predict earthquakes if they look hard enough.","No one can predict the time, place and size. Scientists forecast probabilities over years. Alarms only warn after an earthquake starts."],["The ground can open up and swallow towns.","Cracks can form, but the ground does not open and close like a mouth. Most deaths come from falling buildings."]]}
     ]},
     {h:"Key terms", body:[
       {terms:["earthquake","epicenter","earthquake-magnitude","moment-magnitude","seismic-intensity","log-scale"]}
     ]}
    ],
    try:[
-    {id:"e2u22-l5-x1", after:1, type:"mcq", q:"A news report says: “The quake’s epicenter was 40 km south of the city, at a depth of 15 km.” What is the epicenter?", options:[
+    {id:"e2u22-l5-x1", after:2, type:"mcq", q:"A news report says: “The quake’s epicenter was 40 km south of the city, at a depth of 15 km.” What is the epicenter?", options:[
       {t:"The point underground, 15 km deep, where the fault first slipped", why:"That is the focus, or hypocenter. The epicenter is on the surface."},
       {t:"The surface point directly above where the slip began", ok:true, why:"Right. The depth tells you how far below the epicenter the focus was."},
       {t:"The place where the shaking was strongest", why:"Shaking is often strongest near the epicenter, but soft ground elsewhere can shake harder. The epicenter is defined by position, not by shaking."},
       {t:"The nearest city to the earthquake", why:"The epicenter is a point above the focus. It may be far from any city, even out at sea."}
     ]},
-    {id:"e2u22-l5-x2", after:3, type:"number", q:"Using **about 32 times more energy per whole step**, about how many times more energy does a magnitude **7.0** earthquake release than a magnitude **5.0**? (Give a whole number.)", answer:1000, tol:30, unit:"times", why:"Two steps: 32 × 32 = 1,024, which is **about 1,000** times. (With the exact factor, 31.6 × 31.6 = 1,000.)", wrongs:[{v:64, tol:1, why:"You added 32 + 32. Each step multiplies: 32 × 32."},{v:2, tol:0.1, why:"The scale is logarithmic, not ordinary. Two steps is not twice; it is 32 × 32."},{v:100, tol:1, why:"100 is the change in ground movement on a seismometer (10 × 10). Energy grows faster: about 32 × 32."}]},
-    {id:"e2u22-l5-x3", after:4, type:"sort", q:"Is each statement about **magnitude** or **intensity**?", buckets:["Magnitude","Intensity"], items:[
+    {id:"e2u22-l5-x2", after:4, type:"number", q:"Using **about 32 times more energy per whole step**, about how many times more energy does a magnitude **7.0** earthquake release than a magnitude **5.0**? (Give a whole number.)", answer:1000, tol:30, unit:"times", why:"Two steps: 32 × 32 = 1,024, which is **about 1,000** times. (With the exact factor, 31.6 × 31.6 = 1,000.)", wrongs:[{v:64, tol:1, why:"You added 32 + 32. Each step multiplies: 32 × 32."},{v:2, tol:0.1, why:"The scale is logarithmic, not ordinary. Two steps is not twice; it is 32 × 32."},{v:100, tol:1, why:"100 is the change in ground movement on a seismometer (10 × 10). Energy grows faster: about 32 × 32."}]},
+    {id:"e2u22-l5-x3", after:5, type:"sort", q:"Is each statement about **magnitude** or **intensity**?", buckets:["Magnitude","Intensity"], items:[
       {t:"It was a 7.8.", b:0, why:"A single number for the size of the earthquake is its magnitude."},
       {t:"In the capital, plates fell off shelves and walls cracked.", b:1, why:"Effects at one place describe intensity."},
       {t:"Shaking reached level VIII in towns built on old lake beds.", b:1, why:"A Roman numeral at a place is a Modified Mercalli intensity."},
@@ -520,13 +600,13 @@ ICA.addUnit({
       {t:"People 300 km away felt it only weakly.", b:1, why:"What people felt at a distant place is intensity."},
       {t:"It was based on the area of the fault and how far it slipped.", b:0, why:"That describes moment magnitude, which comes from the size of the slip."}
     ]},
-    {id:"e2u22-l5-x4", after:4, type:"mcq", q:"Two neighborhoods are the same distance from an earthquake. One is on solid rock, and one is on soft, wet sand. Which is more likely to have higher intensity?", options:[
+    {id:"e2u22-l5-x4", after:5, type:"mcq", q:"Two neighborhoods are the same distance from an earthquake. One is on solid rock, and one is on soft, wet sand. Which is more likely to have higher intensity?", options:[
       {t:"The one on solid rock, because rock carries the waves better", why:"Soft sediments usually make shaking stronger, not weaker. Rock tends to shake less."},
       {t:"Both the same, because intensity depends only on distance", why:"Intensity also depends on ground, depth and buildings."},
       {t:"The one on soft sand, because soft ground can make shaking stronger", ok:true, why:"Right. Soft, wet ground can make shaking stronger, and it can even liquefy."},
       {t:"Neither, because intensity is the same everywhere for one earthquake", why:"That is true of magnitude, not intensity. Intensity changes from place to place."}
     ]},
-    {id:"e2u22-l5-x5", after:5, type:"spot", q:"A social media post says this after an earthquake. Tap each claim that is **inaccurate**.", ask:"inaccurate", parts:[
+    {id:"e2u22-l5-x5", after:7, type:"spot", q:"A social media post says this after an earthquake. Tap each claim that is **inaccurate**.", ask:"inaccurate", parts:[
       {t:"Last night’s earthquake was a magnitude 6.1.", flag:false, why:"A plausible, normal way to report magnitude."},
       " ",
       {t:"A 6.1 is only a little bigger than the 5.1 we had last year.", flag:true, why:"Inaccurate. One whole step means about 32 times more energy."},
@@ -537,7 +617,7 @@ ICA.addUnit({
       " ",
       {t:"Aftershocks may continue for weeks.", flag:false, why:"Accurate. Aftershocks often go on for weeks or longer."}
     ]},
-    {id:"e2u22-l5-x6", after:5, type:"explain", q:"A friend asks: “If two earthquakes are both magnitude 7, why did one destroy a town and the other cause little damage?” Explain, using the difference between magnitude and intensity.", size:"3–4 sentences", prompt:"Magnitude is the size at the source, but…", model:"Magnitude is the size of the earthquake at its source, so both released about the same energy. Damage depends on intensity, the shaking at each place. Intensity is higher when the focus is shallow, when the town is close to the epicenter, and when the ground is soft. It also depends on buildings: well-built, earthquake-resistant buildings survive shaking that brings down weak ones.", points:["Says both had the same magnitude, or size at the source", "Defines intensity as shaking at a place", "Names at least two factors, such as distance, depth or ground", "Mentions the quality of buildings"]}
+    {id:"e2u22-l5-x6", after:7, type:"explain", q:"A friend asks: “If two earthquakes are both magnitude 7, why did one destroy a town and the other cause little damage?” Explain, using the difference between magnitude and intensity.", size:"3–4 sentences", prompt:"Magnitude is the size at the source, but…", model:"Magnitude is the size of the earthquake at its source, so both released about the same energy. Damage depends on intensity, the shaking at each place. Intensity is higher when the focus is shallow, when the town is close to the epicenter, and when the ground is soft. It also depends on buildings: well-built, earthquake-resistant buildings survive shaking that brings down weak ones.", points:["Says both had the same magnitude, or size at the source", "Defines intensity as shaking at a place", "Names at least two factors, such as distance, depth or ground", "Mentions the quality of buildings"]}
    ],
    apply:{
     intro:"These tasks use free official earthquake data. You don’t need to share any location.",
@@ -574,6 +654,13 @@ ICA.addUnit({
      "Explain how scientists watch volcanoes, and what Pinatubo and Armero show about warnings"
    ],
    learn:[
+    {h:"The film that went to Pinatubo", body:[
+      {lead:"On June 3, 1991, the French volcanologists Katia and Maurice Krafft were filming Mount Unzen, a volcano in southern Japan."},
+      "For more than twenty years, the couple had traveled to eruptions around the world to film and photograph them.",
+      "That afternoon, a pyroclastic flow rushed down the mountain, faster than anyone could run. The Kraffts were among 43 people killed, with the American volcanologist Harry Glicken, journalists and local firefighters.",
+      "Their work went on saving lives after their deaths. The Kraffts had made a video for volcanologists showing what pyroclastic flows, lahars and ash can do to people. That same month, Mount Pinatubo in the Philippines was growing restless. Scientists showed the video to officials and local people there. According to the USGS, it helped convince them that the danger was real.",
+      "This lesson explains volcanic hazards, and why warnings save lives only when people act on them."
+    ]},
     {h:"What a volcano is", body:[
       {lead:"A volcano is an opening in the Earth’s crust where melted rock, gas and broken rock come out."},
       "Melted rock underground is called **magma**. When it reaches the surface, it is called **lava**. A [[volcano]] is both the opening and the hill or mountain that builds up around it from layers of lava and ash.",
@@ -608,9 +695,16 @@ ICA.addUnit({
         "**Changes in gas**, such as more sulfur dioxide coming out."
       ]},
       {ex:"**Mount Pinatubo, Philippines, 1991.** The volcano had not erupted for about 500 years. In April 1991 it began to show unrest. Scientists from the Philippine Institute of Volcanology and Seismology (PHIVOLCS) and the USGS set up instruments, made hazard maps and issued a system of alert levels. Tens of thousands of people were evacuated before the largest eruption, on June 15, 1991. The USGS estimates that the forecasts saved at least 5,000 lives. Hundreds of people still died, many when wet ash made roofs collapse during a typhoon that struck at the same time.\n\n**Nevado del Ruiz, Colombia, 1985.** The volcano showed unrest for about a year. A United Nations volcanologist advised monitoring and evacuation plans, and scientists warned that lahars could reach Armero, a town built on old lahar deposits about 45 km away. On November 13, 1985, a moderate eruption melted summit ice. The lahars reached Armero about two hours after the eruption began. According to the USGS, about 23,000 people in the town died. The USGS account says the town had no working evacuation plan, and that warnings were not passed on to residents in time. Officials responsible for ordering an evacuation did not do so before the lahars arrived.\n\n**Lesson:** the science was similar. The difference was whether warnings became action in time.", label:"Example: Pinatubo and Armero"},
+      {h:"Two volcanoes, June 1991"},
+      "At Pinatubo, the Kraffts’ video was one of the tools that turned warnings into action. Seeing a real pyroclastic flow helped officials and families understand what a hazard map was telling them.",
+      {table:[["", "Unzen, Japan", "Pinatubo, Philippines"], ["Date", "June 3, 1991", "June 15, 1991 (the largest eruption)"], ["What happened", "A pyroclastic flow from a collapsing dome of sticky lava", "One of the largest eruptions of the 20th century"], ["People killed", "43", "Hundreds, many under roofs that collapsed under wet ash"], ["What it teaches", "Stay out of the mapped danger zone, even to watch, film or report", "Warnings that people understand and trust can move tens of thousands in time"]]},
       {ex:"A hazard map of a stratovolcano shows three zones. **Zone 1**, up to about 10 km from the crater, is at risk from pyroclastic flows and heavy ash. **Zone 2** follows two river valleys for 50 km, and it is at risk from lahars. **Zone 3**, downwind to the east, may get ash fall.\n\n**Question:** a school is 35 km from the crater, in one of the river valleys. Is it safe because it is far away?\n\n**Step 1. Find the school on the map.** It is in Zone 2.\n**Step 2. Name the hazard.** Lahars, which follow valleys.\n**Step 3. Decide.** It is not safe just because of distance. The school needs an evacuation route to higher ground, out of the valley.\n\nThis is the lesson of Armero: distance alone does not protect a town in a valley.", label:"Example: reading a volcano hazard map"},
       "Volcanoes also bring benefits, so many people live near them. Their soils are often very rich, as on the slopes of Mount Merapi in Java and around Vesuvius in Italy. Heat from volcanic areas makes **geothermal** power in Iceland, Kenya, Indonesia, New Zealand and other places.",
       {key:"Runny magma gives gentle eruptions; sticky magma gives explosive ones. Pyroclastic flows and lahars are the deadliest hazards. Monitoring can give warnings, but warnings save lives only when people in charge act on them."}
+    ]},
+    {h:"Where you’ll see this", body:[
+      "Volcano monitoring reaches people far from any volcano.",
+      {table:[["Where", "What it does"], ["Flight delays and cancellations", "Nine Volcanic Ash Advisory Centers around the world watch ash clouds and warn airlines, under rules set by the UN’s International Civil Aviation Organization"], ["Volcano observatory websites", "Many observatories post alert levels online. For example, the Philippine institute PHIVOLCS uses levels from 0 to 5"], ["The Weekly Volcanic Activity Report", "Published free online by the Smithsonian’s Global Volcanism Program with the USGS. It lists the volcanoes that were active that week."]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Lava is the main killer at volcanoes.","Lava is usually slow. Pyroclastic flows, lahars and collapsing roofs under ash have killed far more people."],["A volcano that hasn’t erupted for centuries is extinct.","Pinatubo had been quiet for about 500 years before 1991. Long quiet periods are common."],["Volcanoes are only dangerous close to the crater.","Lahars travel tens of kilometers along valleys, and ash can fall hundreds of kilometers away."],["Every volcano is a tall cone.","Shield volcanoes are wide and gentle, and some volcanoes are fissures or calderas."],["People who live near volcanoes are unwise.","Many live there for fertile soil, jobs and family land, often with no safe alternative. Risk depends on planning and warnings too."]]}
@@ -620,33 +714,33 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u22-l6-x1", after:2, type:"mcq", q:"A volcano’s magma is very sticky and high in silica. What kind of eruption is most likely?", options:[
+    {id:"e2u22-l6-x1", after:3, type:"mcq", q:"A volcano’s magma is very sticky and high in silica. What kind of eruption is most likely?", options:[
       {t:"Gentle rivers of lava, because sticky magma flows smoothly", why:"Sticky magma flows poorly. Runny, low-silica magma makes gentle lava rivers."},
       {t:"An explosive eruption, as trapped gas shatters the magma", ok:true, why:"Right. Trapped gas builds pressure, and the magma breaks into ash and fragments."},
       {t:"No eruption, because sticky magma never reaches the surface", why:"Sticky magma does reach the surface, often with violent results."},
       {t:"An eruption of water and steam only", why:"Steam blasts do happen. But sticky magma full of gas usually explodes into ash and rock."}
     ]},
-    {id:"e2u22-l6-x2", after:3, type:"match", q:"Match each volcano type to its description.", pairs:[
+    {id:"e2u22-l6-x2", after:4, type:"match", q:"Match each volcano type to its description.", pairs:[
       ["Shield volcano","Wide, gentle slopes built from many runny lava flows","Like Mauna Loa: runny basalt spreads far."],
       ["Stratovolcano","Steep cone of alternating lava and ash layers","Like Mount Fuji or Mayon: built by mixed, often explosive eruptions."],
       ["Cinder cone","Small, steep hill of loose fragments","Like Parícutin, which grew in a field in Mexico."],
       ["Caldera","Wide bowl formed when the ground collapses after a huge eruption","Like Lake Toba, a lake in a collapsed caldera."]
     ]},
-    {id:"e2u22-l6-x3", after:4, type:"sort", q:"Sort each volcanic hazard: does it usually **stay close to the volcano**, or can it **travel far**, tens of kilometers or more?", buckets:["Usually close to the volcano","Can travel far"], items:[
+    {id:"e2u22-l6-x3", after:5, type:"sort", q:"Sort each volcanic hazard: does it usually **stay close to the volcano**, or can it **travel far**, tens of kilometers or more?", buckets:["Usually close to the volcano","Can travel far"], items:[
       {t:"A slow lava flow", b:0, why:"Most lava flows move slowly and stop near the volcano. They rarely surprise people far away."},
       {t:"Ash carried by wind", b:1, why:"Ash can fall hundreds of kilometers away and can close airspace."},
       {t:"A lahar along a river valley", b:1, why:"Lahars follow valleys for tens of kilometers, as at Armero, 45 km away."},
       {t:"A pyroclastic flow down the slopes", b:0, why:"Pyroclastic flows are very fast and deadly, but mostly stay on and near the volcano’s slopes, usually within about 10–20 km."},
       {t:"Sulfur gas high in the atmosphere after a huge eruption", b:1, why:"High gas spreads around the world; after Pinatubo it cooled global temperatures."}
     ]},
-    {id:"e2u22-l6-x4", after:5, type:"order", q:"Put these signs and actions in the order they happened at Pinatubo in 1991.", items:[
+    {id:"e2u22-l6-x4", after:7, type:"order", q:"Put these signs and actions in the order they happened at Pinatubo in 1991.", items:[
       {t:"The volcano, quiet for about 500 years, starts to show unrest.", why:"Unrest began in spring 1991."},
       {t:"Scientists set up instruments and watch earthquakes, ground and gas.", why:"Monitoring came next, to understand what the volcano was doing."},
       {t:"Hazard maps and alert levels are issued.", why:"Scientists turned their data into warnings people could use."},
       {t:"Tens of thousands of people are evacuated.", why:"Authorities acted on the warnings before the big eruption."},
       {t:"The largest eruption happens on June 15.", why:"By then, many people had already left the danger zones."}
     ]},
-    {id:"e2u22-l6-x5", after:5, type:"spot", q:"Priya wrote this summary of the Armero disaster. Tap each claim that is **inaccurate**.", ask:"inaccurate", parts:[
+    {id:"e2u22-l6-x5", after:7, type:"spot", q:"Priya wrote this summary of the Armero disaster. Tap each claim that is **inaccurate**.", ask:"inaccurate", parts:[
       {t:"Nevado del Ruiz erupted on November 13, 1985.", flag:false, why:"Accurate."},
       " ",
       {t:"Lava flows covered the town.", flag:true, why:"Inaccurate. Lahars, mudflows of water and debris, destroyed Armero."},
@@ -657,7 +751,7 @@ ICA.addUnit({
       " ",
       {t:"About 23,000 people in Armero died.", flag:false, why:"Accurate, according to the USGS."}
     ]},
-    {id:"e2u22-l6-x6", after:5, type:"explain", q:"Pinatubo (1991) was a much larger eruption than Nevado del Ruiz (1985), but far fewer people died. Explain why, and say who was responsible for the difference.", size:"3–4 sentences", prompt:"At Pinatubo, warnings…", model:"At Pinatubo, scientists watched the volcano and issued hazard maps and alert levels. Officials then moved tens of thousands of people out before the largest eruption. At Nevado del Ruiz, scientists had also warned of lahars, but there was no working evacuation plan and warnings did not reach Armero in time. So the difference was not the size of the eruption but whether the people in charge acted on the warnings. Responsibility lay with the officials who did or did not order evacuations.", points:["Says Pinatubo had monitoring, warnings and evacuation", "Says warnings existed for Armero but were not acted on in time", "Concludes that action on warnings, not eruption size, made the difference", "Names officials or authorities as responsible for acting"]}
+    {id:"e2u22-l6-x6", after:7, type:"explain", q:"Pinatubo (1991) was a much larger eruption than Nevado del Ruiz (1985), but far fewer people died. Explain why, and say who was responsible for the difference.", size:"3–4 sentences", prompt:"At Pinatubo, warnings…", model:"At Pinatubo, scientists watched the volcano and issued hazard maps and alert levels. Officials then moved tens of thousands of people out before the largest eruption. At Nevado del Ruiz, scientists had also warned of lahars, but there was no working evacuation plan and warnings did not reach Armero in time. So the difference was not the size of the eruption but whether the people in charge acted on the warnings. Responsibility lay with the officials who did or did not order evacuations.", points:["Says Pinatubo had monitoring, warnings and evacuation", "Says warnings existed for Armero but were not acted on in time", "Concludes that action on warnings, not eruption size, made the difference", "Names officials or authorities as responsible for acting"]}
    ],
    apply:{
     intro:"These tasks use free information from volcano observatories and science agencies.",
@@ -694,6 +788,12 @@ ICA.addUnit({
      "Compare the 2004 Indian Ocean and 2011 Japan tsunamis, including what warnings and planning did and did not do"
    ],
    learn:[
+    {h:"A lesson on the beach", body:[
+      {lead:"On the morning of December 26, 2004, ten-year-old Tilly Smith was on Maikhao Beach in Phuket, Thailand, on vacation with her family from England."},
+      "She saw the sea pull back from the shore, and the water start to froth and bubble. About two weeks earlier, her geography teacher had taught her class about tsunamis, according to news reports at the time.",
+      "Tilly told her parents that a tsunami was coming. They warned other people, and the beach was cleared before the waves arrived. News reports said that about 100 people on that beach were saved.",
+      "Across the Indian Ocean that day, about 228,000 people were killed or went missing. Tilly’s story shows the point of this lesson. Knowing the natural warning signs can save lives, even when no official warning comes."
+    ]},
     {h:"What a tsunami is", body:[
       {lead:"A tsunami is a series of waves caused when a large volume of water is suddenly pushed up or down."},
       "Ordinary waves are made by wind. They move only the top layer of the sea. A [[tsunami]] is different. It moves the whole depth of the water, from the sea floor to the surface. That is why it carries so much energy.",
@@ -716,6 +816,7 @@ ICA.addUnit({
     ]},
     {h:"Natural warning signs", body:[
       "UNESCO’s Intergovernmental Oceanographic Commission (IOC) and national agencies teach the same natural warning signs. If you are near the coast and notice any of them, move to high ground or far inland at once. Don’t wait for an official warning.",
+      "The sea drawing back and frothing was the sign that Tilly Smith recognized in Phuket in 2004.",
       {list:[
         "**Strong shaking**, or shaking that lasts a long time, near the coast.",
         "**The sea suddenly drawing back** far from the shore, showing the sea floor. This happens when the trough of the wave arrives first.",
@@ -726,6 +827,9 @@ ICA.addUnit({
     ]},
     {h:"Two great tsunamis: 2004 and 2011", body:[
       {ex:"**Indian Ocean, December 26, 2004.** A magnitude 9.1 earthquake struck off Sumatra, Indonesia. The tsunami hit coasts across the Indian Ocean, from Indonesia, Thailand, Sri Lanka and India to Somalia in East Africa. According to the USGS, **227,898 people** were killed or missing and presumed dead in **14 countries**, and about 1.7 million were displaced. It was the deadliest tsunami in recorded history.\n\n**What went wrong?** The Pacific had a warning system, but the Indian Ocean did not. Some coasts had two hours or more before the waves arrived, but there was no system to detect the tsunami and warn them. After the disaster, governments in the region, working with UNESCO’s IOC, built the Indian Ocean Tsunami Warning and Mitigation System.", label:"Case 1: no warning system"},
+      {h:"An island that remembered"},
+      "Simeulue is an Indonesian island off the west coast of Sumatra, close to where the 2004 earthquake began. In 1907 a tsunami killed many people there. Islanders kept the memory alive in stories and songs, using their own word for tsunami, **smong**. The message was simple: when the ground shakes hard and the sea draws back, run to the hills. In 2004, they ran.",
+      {table:[["", "Simeulue, 2004"], ["Distance from the earthquake", "Very close: the first waves came within minutes"], ["Official warning", "None in time"], ["What people did", "Moved to high ground as soon as they felt the shaking and saw the sea draw back"], ["Deaths", "7, of about 78,000 people on the island, according to UN reports"]]},
       {ex:"**Northeast Japan, March 11, 2011.** A magnitude 9.1 earthquake struck off the coast of Tōhoku. This is the USGS figure. Japan’s Meteorological Agency gives 9.0. Japan had one of the world’s best warning systems. It had seawalls along much of the coast and regular evacuation drills. The tsunami still ran up to nearly 40 m above sea level in some places. Japan’s National Police Agency counted **15,901 dead** and **2,519 still missing** fifteen years later, in March 2026.\n\n**Why so many deaths, despite the preparation?** The tsunami was much larger than many seawalls and hazard maps had planned for, so some people felt safe when they were not. The first official estimate of the wave height was also lower than the waves that came. Many people did evacuate, and studies found that this saved many lives.\n\nThe tsunami also flooded the Fukushima Daiichi nuclear power plant, run by the Tokyo Electric Power Company (TEPCO). In 2012, an independent commission set up by Japan’s parliament called the nuclear accident “manmade”. It found that TEPCO and the government regulators had failed to prepare for a tsunami of this size. The risk had been raised before.", label:"Case 2: warnings and planning, with limits"},
       "Together, the two cases show two different lessons. Without warning systems, even a few hours of travel time is wasted. With them, plans must be built for the largest likely event, not a smaller one. The people and organizations in charge of planning must be held to that standard."
     ]},
@@ -733,6 +837,11 @@ ICA.addUnit({
       "Warning centers use three kinds of information. Seismometers detect a large undersea earthquake within minutes. **Deep-ocean pressure sensors** on the sea floor, such as the DART buoy network run by the US National Oceanic and Atmospheric Administration (NOAA), detect the passing wave. **Tide gauges** at coasts confirm its height.",
       "Regional centers then send warnings to national agencies. These pass them on by sirens, radio, television, phone alerts and loudspeakers. The Pacific Tsunami Warning Center, in Hawaiʻi, was set up in 1949. Today the IOC coordinates systems for the Pacific, the Indian Ocean, the Caribbean, and the northeast Atlantic and Mediterranean.",
       {key:"Tsunamis are caused mainly by subduction earthquakes that lift or drop the sea floor. They cross oceans at jet speed and grow tall at the coast. Natural signs, warning systems and evacuation plans built for the largest likely wave save lives."}
+    ]},
+    {h:"Where you’ll see this", body:[
+      "Tsunami science reaches people in several ways.",
+      {table:[["Where", "What it does"], ["Signs on the coast", "Many coastal places post tsunami evacuation route signs, often with a picture of a wave and an arrow to high ground"], ["Emergency alerts on phones", "National alert systems can send tsunami warnings to every phone in an area"], ["tsunami.gov (free online)", "Shows current tsunami messages from the US warning centers, for the Pacific and other oceans"], ["NOAA’s National Data Buoy Center (free online)", "Shows readings from the DART sea-floor sensors described in this lesson"]]},
+      "But as Tilly Smith and the people of Simeulue showed, the most important tool can be what you already know."
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["A tsunami is one giant wave.","It is a series of waves, and later ones can be larger than the first."],["Tsunamis are caused by tides.","Tides have nothing to do with them. Most come from undersea earthquakes."],["When the sea draws back, it is safe to explore the exposed sea floor.","That is a natural warning sign. The wave is coming: move to high ground at once."],["You can outrun a tsunami if you wait to see it.","Near the coast the water moves faster than people can run. Leave as soon as you notice a warning sign."],["Seawalls make a coast safe from tsunamis.","Seawalls help, but a larger wave than planned can pass over them, as in 2011."]]}
@@ -742,27 +851,27 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u22-l7-x1", after:1, type:"mcq", q:"Which earthquake is **most** likely to cause a large tsunami?", options:[
+    {id:"e2u22-l7-x1", after:2, type:"mcq", q:"Which earthquake is **most** likely to cause a large tsunami?", options:[
       {t:"A magnitude 5 earthquake deep under a desert", why:"It is on land and small. Tsunamis need a large movement of the sea floor."},
       {t:"A magnitude 8.5 shallow earthquake at a subduction zone under the sea", ok:true, why:"Right. A large, shallow subduction earthquake can lift or drop a long strip of sea floor, moving all the water above it."},
       {t:"A magnitude 7 earthquake where two plates slide sideways past each other on land", why:"A sideways slip on land moves almost no water. Tsunamis need vertical movement under the sea."},
       {t:"A magnitude 6 earthquake 600 km deep under the ocean", why:"Very deep earthquakes rarely move the sea floor much. Tsunamis come mostly from large, shallow ones."}
     ]},
-    {id:"e2u22-l7-x2", after:2, type:"number", q:"A tsunami travels **1,800 km** across deep ocean at **720 km/h**. How many **hours** does it take to reach the coast?", answer:2.5, tol:0.02, unit:"hours", why:"Time = distance ÷ speed = 1,800 ÷ 720 = **2.5 hours** (2 hours and 30 minutes).", wrongs:[{v:0.4, tol:0.01, why:"You divided speed by distance. Time = distance ÷ speed: 1,800 ÷ 720."},{v:2.3, tol:0.02, why:"2.5 hours is 2 hours and 30 minutes, not 2 hours and 3 minutes. Enter the answer in hours: 2.5."}]},
-    {id:"e2u22-l7-x3", after:3, type:"sort", q:"You are on a beach. Which of these is a **natural tsunami warning sign**, and which is **not a warning sign**?", buckets:["Natural warning sign","Not a warning sign"], items:[
+    {id:"e2u22-l7-x2", after:3, type:"number", q:"A tsunami travels **1,800 km** across deep ocean at **720 km/h**. How many **hours** does it take to reach the coast?", answer:2.5, tol:0.02, unit:"hours", why:"Time = distance ÷ speed = 1,800 ÷ 720 = **2.5 hours** (2 hours and 30 minutes).", wrongs:[{v:0.4, tol:0.01, why:"You divided speed by distance. Time = distance ÷ speed: 1,800 ÷ 720."},{v:2.3, tol:0.02, why:"2.5 hours is 2 hours and 30 minutes, not 2 hours and 3 minutes. Enter the answer in hours: 2.5."}]},
+    {id:"e2u22-l7-x3", after:4, type:"sort", q:"You are on a beach. Which of these is a **natural tsunami warning sign**, and which is **not a warning sign**?", buckets:["Natural warning sign","Not a warning sign"], items:[
       {t:"Strong shaking that lasts for a long time", b:0, why:"Long, strong shaking near the coast can mean a large undersea earthquake."},
       {t:"The sea suddenly pulls back far from the shore", b:0, why:"The trough of a tsunami can arrive first, drawing the water back."},
       {t:"A loud roar from the ocean", b:0, why:"People have reported a roar like a train or jet before tsunamis arrived."},
       {t:"High tide coming in slowly over an hour", b:1, why:"Normal tides rise slowly every day. Tsunamis are not tides."},
       {t:"Strong wind making big waves", b:1, why:"Wind waves move only the surface. They are not a sign of a tsunami."}
     ]},
-    {id:"e2u22-l7-x4", after:4, type:"mcq", q:"In 2004, many coasts around the Indian Ocean were hit more than an hour after the earthquake. Why were so many people still caught by surprise?", options:[
+    {id:"e2u22-l7-x4", after:5, type:"mcq", q:"In 2004, many coasts around the Indian Ocean were hit more than an hour after the earthquake. Why were so many people still caught by surprise?", options:[
       {t:"The waves were invisible until they arrived", why:"Instruments can detect tsunamis at sea. The problem was that no system was in place to do so and warn people."},
       {t:"The Indian Ocean had no warning system then", ok:true, why:"Right. Unlike the Pacific, the Indian Ocean had no system to detect the tsunami and send warnings, so the travel time was not used."},
       {t:"People ignored clear warnings from their governments", why:"Most coasts received no official warning at all, because there was no system."},
       {t:"Tsunamis can’t be detected until they reach land", why:"Seismometers and sea-level sensors can detect them at sea."}
     ]},
-    {id:"e2u22-l7-x5", after:4, type:"spot", q:"Mei wrote this about the 2011 tsunami in Japan. Tap each claim that is **inaccurate**.", ask:"inaccurate", parts:[
+    {id:"e2u22-l7-x5", after:5, type:"spot", q:"Mei wrote this about the 2011 tsunami in Japan. Tap each claim that is **inaccurate**.", ask:"inaccurate", parts:[
       {t:"Japan had warning systems, seawalls and evacuation drills before 2011.", flag:false, why:"Accurate."},
       " ",
       {t:"The tsunami was smaller than the seawalls were built for.", flag:true, why:"Inaccurate. The tsunami was much larger than many seawalls and hazard maps had planned for."},
@@ -771,7 +880,7 @@ ICA.addUnit({
       " ",
       {t:"A commission of Japan’s parliament said no one could have prepared for the nuclear accident.", flag:true, why:"Inaccurate. The commission called it “manmade” and said TEPCO and regulators had failed to prepare."}
     ]},
-    {id:"e2u22-l7-x6", after:5, type:"explain", q:"A friend lives near a coast. Explain why they should move to high ground if they feel strong shaking, instead of waiting for an official warning.", size:"3–4 sentences", prompt:"If the earthquake is close…", model:"If the earthquake is close to the coast, the tsunami can arrive within minutes, which may be faster than any official warning can reach you. Strong or long shaking near the coast is itself a natural warning sign. Moving to high ground or far inland at once gives you the most time. Then stay away for hours, because a tsunami is a series of waves and later ones can be bigger.", points:["Says a nearby tsunami can arrive within minutes", "Says shaking is a natural warning sign", "Says to go to high ground or inland at once", "Mentions that there are several waves, so stay away"]}
+    {id:"e2u22-l7-x6", after:7, type:"explain", q:"A friend lives near a coast. Explain why they should move to high ground if they feel strong shaking, instead of waiting for an official warning.", size:"3–4 sentences", prompt:"If the earthquake is close…", model:"If the earthquake is close to the coast, the tsunami can arrive within minutes, which may be faster than any official warning can reach you. Strong or long shaking near the coast is itself a natural warning sign. Moving to high ground or far inland at once gives you the most time. Then stay away for hours, because a tsunami is a series of waves and later ones can be bigger.", points:["Says a nearby tsunami can arrive within minutes", "Says shaking is a natural warning sign", "Says to go to high ground or inland at once", "Mentions that there are several waves, so stay away"]}
    ],
    apply:{
     intro:"These tasks use free information from official agencies. You don’t need to share where you live.",
@@ -807,6 +916,12 @@ ICA.addUnit({
      "Work out how long a retreating coastline takes to reach a given point"
    ],
    learn:[
+    {h:"The day London Bridge fell", body:[
+      {lead:"On January 15, 1990, two tourists were walking on a famous rock formation on the coast of Victoria, in southeastern Australia."},
+      "It was called London Bridge: a long finger of rock joined to the cliffs by two arches, like a bridge over the sea. Waves had carved it over thousands of years.",
+      "While the two were on the far end, the arch nearest the shore suddenly fell into the sea. No one was hurt, but they were left on a new island and had to be rescued by helicopter.",
+      "The rock is now called London Arch. Waves made this landform, and waves are still changing it. This lesson explains how weathering and erosion shape the land, sometimes over millions of years and sometimes in a single afternoon."
+    ]},
     {h:"Building up and wearing down", body:[
       {lead:"Plates build the land up. Water, ice, wind and gravity wear it down."},
       "Lessons 4 to 6 showed the forces inside the Earth that raise mountains and build volcanoes. At the same time, forces at the surface are always wearing the land away. The shape of the land we see is the result of this long contest. A **landform** is any natural shape of the land surface: a valley, a cliff, a dune, a delta.",
@@ -837,15 +952,24 @@ ICA.addUnit({
     ]},
     {h:"Coasts: waves at work", body:[
       "Waves erode coasts by throwing water, sand and stones against the rock, and by squeezing air into cracks. Where the rock is hard, they make **cliffs**. Waves attack weak points in a cliff to make a **cave**. If waves cut through a headland from both sides, they make an **arch**. When the top of the arch falls, a pillar of rock called a **stack** is left. The Twelve Apostles in Victoria, Australia, are stacks.",
+      "London Bridge, on the same coast, showed the arch stage. When its inner arch fell in 1990, the outer part was left standing alone in the sea, on its way to becoming a stack.",
       "Where waves drop sand and pebbles, they build **beaches**. Currents along the shore can carry sand and build a long, narrow **spit** out across a bay.",
       {ex:"A soft clay cliff is retreating by **1.5 m a year** on average. A road is **45 m** from the cliff edge. If the rate stays the same, how long until the edge reaches the road?\n\n**Step 1. Time = distance ÷ rate.** 45 ÷ 1.5 = **30 years**.\n**Step 2. Check the meaning.** Erosion is uneven: a storm can remove several meters at once, and a quiet year may remove nothing. So 30 years is an average estimate, not a date.\n\nPlanners use estimates like this to decide where new building should not be allowed.", label:"Example: a retreating cliff"},
-      "Human choices change coasts too. A seawall can protect one town but send wave energy to the next beach. Dams on rivers trap sand that would have fed beaches and deltas. Removing sand for construction can make beaches shrink. The textbook for this unit, *Physical Geology*, gives more examples in Chapter 17, “Shorelines”."
+      "Human choices change coasts too. A seawall can protect one town but send wave energy to the next beach. Dams on rivers trap sand that would have fed beaches and deltas. Removing sand for construction can make beaches shrink. The textbook for this unit, *Physical Geology*, gives more examples in Chapter 17, “Shorelines”.",
+      {h:"A dam and a delta"},
+      "The Nile delta in Egypt shows how a dam far upstream can change a coast. For thousands of years, the Nile’s summer flood carried sand and mud to the Mediterranean and built the delta. The Aswan High Dam, completed in 1970, gave Egypt flood control, water for farming all year and electricity. But its reservoir, Lake Nasser, also traps most of the river’s sediment.",
+      "With little new sand arriving, waves began to wear away parts of the delta coast. Near Rosetta (Rashid), where one branch of the Nile meets the sea, the coast retreated fast, and Egypt later built seawalls to protect it, according to coastal studies.",
+      {table:[["", "Before the High Dam", "After the High Dam"], ["Floods downstream", "Every summer", "Controlled by the dam"], ["Sediment reaching the sea", "Large amounts every year", "Very little: most is trapped in Lake Nasser"], ["The delta coast", "Built outward over long periods", "Parts worn back by waves, as near Rosetta"]]}
     ]},
     {h:"Ice and wind", body:[
       "**Glaciers** are rivers of ice that move slowly downhill. They pick up rocks and scrape the valley floor and sides like sandpaper. A river valley is V-shaped, but a valley carved by a glacier is wide and deep, with steep sides: a **U-shaped valley**. When the sea floods a U-shaped valley on a coast, it becomes a **fjord**, as in Norway, southern Chile and Milford Sound in New Zealand. Glaciers also leave ridges of rock and soil called **moraines** where they melt.",
       "During the last ice age, which ended about 11,700 years ago, ice sheets covered much of North America and northern Europe. Many lakes and hills there are glacial landforms.",
       "In deserts, **wind** carries sand and dust. It builds **dunes** in sand seas such as the Namib in southwest Africa and the Rub’ al Khali in Arabia. Sand blown along the ground can wear rocks into strange shapes. Yet water is also very important in deserts. Rare but heavy rains cause flash floods that cut steep dry valleys, called **wadis** in North Africa and the Middle East, and **arroyos** in the Americas.",
       {key:"Weathering breaks rock, erosion carries it away, and deposition drops it. Rivers, waves, ice and wind each make their own landforms, and climate decides which processes are strongest."}
+    ]},
+    {h:"Where you’ll see this", body:[
+      "You can watch landforms change with free tools.",
+      {table:[["Where", "What you can see"], ["Google Earth Timelapse (free online)", "Satellite images for every year since 1984. Rivers change course, coasts retreat and deltas grow or shrink."], ["The terrain or satellite view of a map app", "V-shaped river valleys, U-shaped glacial valleys, meanders, oxbow lakes and deltas"], ["News about coasts", "Stories about homes near eroding cliffs, or sand brought in to rebuild beaches"]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Weathering and erosion are the same thing.","Weathering breaks rock where it is. Erosion moves the pieces somewhere else."],["Deserts are shaped only by wind.","Rare flash floods do much of the work, cutting wadis and moving sand and stones."],["A river erodes evenly across its bed.","In a bend, it erodes the outside, where water is fast, and deposits on the inside, where it is slow."],["Landforms are fixed and unchanging.","They change all the time; some, like cliffs and sand spits, change within a lifetime."],["Seawalls stop coastal erosion.","They can protect one place but often move the problem along the coast."]]}
@@ -855,7 +979,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u22-l8-x1", after:2, type:"sort", q:"Is each one an example of **weathering**, **erosion** or **deposition**?", buckets:["Weathering","Erosion","Deposition"], items:[
+    {id:"e2u22-l8-x1", after:3, type:"sort", q:"Is each one an example of **weathering**, **erosion** or **deposition**?", buckets:["Weathering","Erosion","Deposition"], items:[
       {t:"Ice in a crack pushes a rock apart.", b:0, why:"The rock breaks where it is: mechanical weathering."},
       {t:"Rainwater dissolves limestone and opens a cave.", b:0, why:"The rock’s minerals are dissolved where they are: chemical weathering."},
       {t:"A river carries sand down a valley.", b:1, why:"Material is being moved: erosion."},
@@ -863,25 +987,25 @@ ICA.addUnit({
       {t:"A river drops mud to build a delta.", b:2, why:"Material is dropped in a new place: deposition."},
       {t:"Waves leave pebbles on a beach.", b:2, why:"Material is dropped: deposition."}
     ]},
-    {id:"e2u22-l8-x2", after:2, type:"mcq", q:"Where is chemical weathering of rock usually fastest?", options:[
+    {id:"e2u22-l8-x2", after:3, type:"mcq", q:"Where is chemical weathering of rock usually fastest?", options:[
       {t:"In cold, dry polar regions near the ice", why:"Cold, dry conditions slow chemical reactions. There, mechanical processes are more important."},
       {t:"In hot, wet places", ok:true, why:"Right. Heat speeds up chemical reactions, and water is needed for them, so rock can rot tens of meters deep in the wet tropics."},
       {t:"In very dry hot deserts", why:"Deserts lack water, which chemical weathering needs. Weathering there is slow."},
       {t:"It is the same everywhere", why:"Climate controls weathering. Heat and water make chemical weathering much faster."}
     ]},
-    {id:"e2u22-l8-x3", after:3, type:"match", q:"Match each river landform to the part of the river where it usually forms.", pairs:[
+    {id:"e2u22-l8-x3", after:4, type:"match", q:"Match each river landform to the part of the river where it usually forms.", pairs:[
       ["V-shaped valley and waterfalls","Upper course","The steep young river cuts down into its bed."],
       ["Meanders and a wide floodplain","Middle course","On gentler land, the river swings from side to side and floods its plain."],
       ["Oxbow lakes and a delta","Lower course","Near the sea, the slow river cuts off loops and drops its load."]
     ]},
-    {id:"e2u22-l8-x4", after:4, type:"number", q:"A cliff is retreating by **0.8 m a year** on average. A building is **20 m** from the edge. If the rate stays the same, in about how many years will the edge reach the building?", answer:25, tol:0.1, unit:"years", why:"Time = distance ÷ rate = 20 ÷ 0.8 = **25 years**. In reality erosion is uneven, so this is an average estimate.", wrongs:[{v:16, tol:0.1, why:"You multiplied 20 × 0.8. To find the time, divide the distance by the yearly rate."},{v:0.04, tol:0.01, why:"You divided the rate by the distance. Time = distance ÷ rate: 20 ÷ 0.8."}]},
-    {id:"e2u22-l8-x5", after:4, type:"order", q:"Put the stages of coastal erosion of a headland in order.", items:[
+    {id:"e2u22-l8-x4", after:5, type:"number", q:"A cliff is retreating by **0.8 m a year** on average. A building is **20 m** from the edge. If the rate stays the same, in about how many years will the edge reach the building?", answer:25, tol:0.1, unit:"years", why:"Time = distance ÷ rate = 20 ÷ 0.8 = **25 years**. In reality erosion is uneven, so this is an average estimate.", wrongs:[{v:16, tol:0.1, why:"You multiplied 20 × 0.8. To find the time, divide the distance by the yearly rate."},{v:0.04, tol:0.01, why:"You divided the rate by the distance. Time = distance ÷ rate: 20 ÷ 0.8."}]},
+    {id:"e2u22-l8-x5", after:5, type:"order", q:"Put the stages of coastal erosion of a headland in order.", items:[
       {t:"Waves attack a crack at the foot of a cliff.", why:"Erosion begins at weak points such as cracks."},
       {t:"The crack is widened into a cave.", why:"Continued wave attack hollows out a cave."},
       {t:"Caves on both sides of the headland meet to form an arch.", why:"When the caves break through, an arch is left."},
       {t:"The top of the arch collapses, leaving a stack.", why:"Weathering and waves weaken the arch until its roof falls."}
     ]},
-    {id:"e2u22-l8-x6", after:5, type:"explain", q:"Hana sees a wide valley with steep sides and a flat floor in a mountain area, with no glacier in it today. Explain how it probably formed, and how it differs from a river valley.", size:"3–4 sentences", prompt:"The valley’s shape suggests…", model:"The U-shape suggests a glacier carved it during an ice age. A glacier fills the whole valley and scrapes both its floor and its sides, so it makes a wide, deep valley with steep sides. A river cuts mainly down into its bed, so it makes a narrow, V-shaped valley. The glacier has since melted, leaving the U-shaped valley behind.", points:["Says a glacier probably carved the valley", "Explains that ice scrapes the sides as well as the floor", "Contrasts this with the V-shape cut by a river", "Notes that the glacier has since melted"]}
+    {id:"e2u22-l8-x6", after:7, type:"explain", q:"Hana sees a wide valley with steep sides and a flat floor in a mountain area, with no glacier in it today. Explain how it probably formed, and how it differs from a river valley.", size:"3–4 sentences", prompt:"The valley’s shape suggests…", model:"The U-shape suggests a glacier carved it during an ice age. A glacier fills the whole valley and scrapes both its floor and its sides, so it makes a wide, deep valley with steep sides. A river cuts mainly down into its bed, so it makes a narrow, V-shaped valley. The glacier has since melted, leaving the U-shaped valley behind.", points:["Says a glacier probably carved the valley", "Explains that ice scrapes the sides as well as the floor", "Contrasts this with the V-shape cut by a river", "Notes that the glacier has since melted"]}
    ],
    apply:{
     intro:"These tasks use free online maps and photos. Choose any places you like.",
@@ -917,6 +1041,13 @@ ICA.addUnit({
      "Explain why heat waves are dangerous, and who is most at risk"
    ],
    learn:[
+    {h:"The night the dams broke", body:[
+      {lead:"On the night of September 10–11, 2023, Storm Daniel brought extreme rain to eastern Libya."},
+      "In the hills above the coastal city of Derna, the water filled a valley that is usually dry. Two old dams in the valley broke, one after the other. A wall of water rushed through the middle of the city to the sea, carrying away buildings and the families inside them.",
+      "Thousands of people died, and thousands more were missing. Counts from different authorities and UN agencies differed.",
+      "The dams had been built in the 1970s. Engineers had warned for years that they needed repair. In 2022, a Libyan hydrologist published a study warning that a large flood could bring catastrophe to the city. In July 2024, a Libyan court sentenced 12 officials to prison over the management of the dams, according to news agencies.",
+      "The storm was the hazard. The disaster also had people responsible for it. This lesson looks at storms, floods, droughts and heat waves, and at the decisions that make them worse or less severe."
+    ]},
     {h:"Hazards from the air and water", body:[
       {lead:"Lessons 4 to 8 looked at the solid Earth. This lesson looks at hazards made by weather and water."},
       "Scientists call storms, floods, droughts and heat waves **hydrometeorological** hazards: hazards of water (*hydro*) and weather (*meteorological*). Over recent decades, they have affected many more people each year than earthquakes and volcanoes. Some, like storms and flash floods, strike within hours. Others, like droughts, build up over months or years. They are called **slow-onset** hazards."
@@ -947,6 +1078,8 @@ ICA.addUnit({
         "**Urban floods**, when rain falls faster than roads, roofs and drains can carry it away."
       ]},
       "Human choices often make floods worse. Concrete, asphalt and roofs stop rain from soaking into the ground, so water runs off faster. Clearing forests upstream does the same. Building homes on floodplains puts more people and property in the water’s path. On the other hand, wetlands, forests and floodplains left open can store water and slow it down.",
+      "Derna is a clear case. The rain was extreme, but the deaths were made far worse by dams that had not been repaired, despite years of warnings.",
+      {table:[["", "Derna, Libya, September 2023"], ["Hazard", "Extreme rain from Storm Daniel"], ["What failed", "Two dams above the city, built in the 1970s"], ["Warnings", "Engineers, and a study published in 2022, had warned that the dams needed repair"], ["Accountability", "In July 2024, a Libyan court sentenced 12 officials to prison"]]},
       "In 2022, record monsoon rains and melting glaciers caused floods in **Pakistan**. According to the United Nations, they covered about a third of the country, affected more than 33 million people, and killed about 1,700."
     ]},
     {h:"Droughts and heat waves", body:[
@@ -958,6 +1091,10 @@ ICA.addUnit({
       "Those most at risk include older people, babies, people with some illnesses, people who live alone, outdoor workers and people without cooling. Cities are often several degrees hotter than the countryside around them, because concrete and asphalt store heat and there are fewer trees. This is called the **urban heat island**.",
       {key:"Tropical cyclones bring wind, rain and storm surge. Floods, droughts and heat waves are made worse or better by human choices, such as paving land, building flood defenses, or how food and aid reach people."}
     ]},
+    {h:"Where you’ll see this", body:[
+      "Weather and water hazards appear in tools many people use.",
+      {table:[["Where", "What it shows"], ["Hurricane forecasts, such as those of the US National Hurricane Center (free online)", "The “cone” of a storm’s possible track, which many weather apps and news programs copy"], ["Heat warnings", "Many weather services now issue heat warnings, often with color-coded levels. Some cities open cooling centers."], ["Flood maps", "Official flood maps, such as FEMA’s Flood Map Service Center in the United States, show which areas are at risk"], ["Drought maps", "The US Drought Monitor and the European Drought Observatory publish drought maps online, free"]]}
+    ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Typhoons are stronger than hurricanes.","They are the same kind of storm, with different names in different oceans."],["Wind is the main killer in a tropical cyclone.","Storm surge and flooding have often caused most deaths."],["Drought causes famine.","Drought is a hazard. Whether people starve depends on incomes, prices, conflict and aid, as Amartya Sen showed."],["Heat waves are uncomfortable but not deadly.","Heat waves can kill thousands, mostly older and isolated people, often unseen at home."],["Floods are purely natural events.","Building on floodplains, paving land and failing flood defenses can make floods much worse."]]}
     ]},
@@ -966,33 +1103,33 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u22-l9-x1", after:2, type:"match", q:"Match each storm to the name NOAA’s system would give it.", pairs:[
+    {id:"e2u22-l9-x1", after:3, type:"match", q:"Match each storm to the name NOAA’s system would give it.", pairs:[
       ["A storm with 150 km/h winds east of the Philippines","Typhoon","The northwest Pacific uses “typhoon”."],
       ["A storm with 150 km/h winds in the Caribbean","Hurricane","The North Atlantic, including the Caribbean, uses “hurricane”."],
       ["A storm with 150 km/h winds in the Bay of Bengal","Tropical cyclone","The Indian Ocean uses “tropical cyclone” or “cyclone”."],
       ["A storm with 150 km/h winds near Fiji","Tropical cyclone (South Pacific)","The South Pacific also uses “tropical cyclone”."]
     ]},
-    {id:"e2u22-l9-x2", after:2, type:"mcq", q:"Why do tropical cyclones almost never form right on the equator?", options:[
+    {id:"e2u22-l9-x2", after:3, type:"mcq", q:"Why do tropical cyclones almost never form right on the equator?", options:[
       {t:"The sea there is too cold", why:"Equatorial seas are warm enough. The missing ingredient is spin."},
       {t:"The spin from the Earth’s rotation is close to zero there", ok:true, why:"Right. Without that spinning effect, the inflowing air doesn’t organize into a rotating storm."},
       {t:"There is not enough water vapor in the air", why:"The air near the equator is very moist. Spin, not moisture, is what is missing."},
       {t:"Mountains on the equator break them up", why:"Most of the equator is ocean. The reason is the very weak spinning effect there."}
     ]},
-    {id:"e2u22-l9-x3", after:2, type:"number", q:"A storm’s center is **300 km** from a coast and moving toward it at **20 km/h**. How many hours until the center reaches the coast?", answer:15, tol:0.1, unit:"hours", why:"Time = distance ÷ speed = 300 ÷ 20 = **15 hours**. Dangerous winds and rain arrive earlier, because they extend far from the center.", wrongs:[{v:6000, tol:1, why:"You multiplied. To find the time, divide the distance by the speed."},{v:0.067, tol:0.005, why:"You divided speed by distance. Time = distance ÷ speed."}]},
-    {id:"e2u22-l9-x4", after:4, type:"sort", q:"Does each choice usually make floods **worse** or **less severe**?", buckets:["Worse","Less severe"], items:[
+    {id:"e2u22-l9-x3", after:3, type:"number", q:"A storm’s center is **300 km** from a coast and moving toward it at **20 km/h**. How many hours until the center reaches the coast?", answer:15, tol:0.1, unit:"hours", why:"Time = distance ÷ speed = 300 ÷ 20 = **15 hours**. Dangerous winds and rain arrive earlier, because they extend far from the center.", wrongs:[{v:6000, tol:1, why:"You multiplied. To find the time, divide the distance by the speed."},{v:0.067, tol:0.005, why:"You divided speed by distance. Time = distance ÷ speed."}]},
+    {id:"e2u22-l9-x4", after:5, type:"sort", q:"Does each choice usually make floods **worse** or **less severe**?", buckets:["Worse","Less severe"], items:[
       {t:"Paving large areas with concrete and asphalt", b:0, why:"Rain can’t soak in, so it runs off faster into rivers and drains."},
       {t:"Keeping wetlands along a river", b:1, why:"Wetlands store water and slow it down."},
       {t:"Building new homes on a floodplain", b:0, why:"More people and property are put in the water’s path."},
       {t:"Planting forests on hills upstream", b:1, why:"Trees and soil hold water and slow runoff."},
       {t:"Flood walls built with design faults", b:0, why:"Faulty defenses can fail, as in New Orleans in 2005."}
     ]},
-    {id:"e2u22-l9-x5", after:5, type:"mcq", q:"Two neighboring regions have the same drought. In one, many people go hungry; in the other, almost no one does. Which explanation fits Amartya Sen’s work best?", options:[
+    {id:"e2u22-l9-x5", after:7, type:"mcq", q:"Two neighboring regions have the same drought. In one, many people go hungry; in the other, almost no one does. Which explanation fits Amartya Sen’s work best?", options:[
       {t:"The hungry region simply grew less food", why:"Sen showed that famines often happen even when enough food exists. The question is who can get it."},
       {t:"People there lost incomes or couldn’t pay higher prices, and aid didn’t reach them", ok:true, why:"Right. Sen’s point is that famine depends on people’s means of getting food: jobs, animals, prices and aid."},
       {t:"Droughts always cause famine, so the second region must really have had more rain than reported", why:"The question says both had the same drought. Drought does not always lead to famine."},
       {t:"The second region had better weather forecasts", why:"Forecasts help, but Sen’s focus was on incomes, prices and access to food."}
     ]},
-    {id:"e2u22-l9-x6", after:5, type:"explain", q:"Explain to a friend why a heat wave can be more dangerous than it looks, and who is most at risk.", size:"3–4 sentences", prompt:"Heat waves often kill…", model:"Heat waves often kill people at home, through heat stress and heart and lung problems, so the deaths are not always noticed at the time. In Europe in 2003, a heat wave was linked to more than 70,000 extra deaths. Older people, babies, people who are ill or live alone, outdoor workers and people without cooling are most at risk. Cities can be hotter than the countryside because concrete stores heat.", points:["Says heat deaths often happen unseen, at home", "Gives a real example or a sense of scale", "Names at least two at-risk groups", "Mentions the urban heat island or hot nights"]}
+    {id:"e2u22-l9-x6", after:7, type:"explain", q:"Explain to a friend why a heat wave can be more dangerous than it looks, and who is most at risk.", size:"3–4 sentences", prompt:"Heat waves often kill…", model:"Heat waves often kill people at home, through heat stress and heart and lung problems, so the deaths are not always noticed at the time. In Europe in 2003, a heat wave was linked to more than 70,000 extra deaths. Older people, babies, people who are ill or live alone, outdoor workers and people without cooling are most at risk. Cities can be hotter than the countryside because concrete stores heat.", points:["Says heat deaths often happen unseen, at home", "Gives a real example or a sense of scale", "Names at least two at-risk groups", "Mentions the urban heat island or hot nights"]}
    ],
    apply:{
     intro:"These tasks use official forecasts and hazard information. Choose any region; you don’t need to share where you live.",
@@ -1028,10 +1165,18 @@ ICA.addUnit({
      "Describe the Sendai Framework for Disaster Risk Reduction 2015–2030: its goal, targets and priorities"
    ],
    learn:[
+    {h:"Twenty thousand houses", body:[
+      {lead:"On the morning of November 1, 1755, a great earthquake struck Lisbon, the capital of Portugal."},
+      "It was a church holiday, and many people were at Mass. The shaking brought down churches and houses. A tsunami then swept in from the sea, and fires burned for days. Tens of thousands of people died, although estimates differ widely.",
+      "Across Europe, writers asked why. The French writer Voltaire wrote a poem asking how a good God could allow such suffering.",
+      "In 1756, the Geneva-born writer Jean-Jacques Rousseau answered him in a letter. Nature, Rousseau wrote, had not built twenty thousand houses of six or seven stories in Lisbon. If people had lived more spread out, he argued, far fewer would have been hurt.",
+      "The sociologist Russell Dynes later called this exchange the beginning of a social-science view of disasters. Its main idea is the main idea of this lesson: the harm a hazard does depends on people’s decisions."
+    ]},
     {h:"A hazard is not a disaster", body:[
       {lead:"An earthquake in an empty desert harms no one. The same earthquake under a crowded city can kill thousands."},
       "The UN Office for Disaster Risk Reduction (UNDRR) gives the standard definitions. A [[natural-hazard|hazard]] is an event or process that **may** cause harm. The harm can be deaths, injuries, damage to property, or harm to society or nature. A **disaster** is a serious disruption of a community or society. It happens when a hazard meets people and places that are exposed and vulnerable, and it causes losses.",
       "So an earthquake, a storm or a drought is a hazard. It becomes a disaster only when it meets people who are in its way and can’t cope with it. For this reason, many disaster researchers and UNDRR itself avoid the phrase “natural disaster”. The hazard may be natural, they argue, but the disaster is shaped by human decisions: where people live, how they build, and who is prepared.",
+      "Rousseau made this point about Lisbon in 1756. In 1945, the US geographer Gilbert F. White put it another way: floods are “acts of God”, but flood losses are largely “acts of man”.",
       {tip:"When you read “natural disaster” in the news, try saying “a disaster caused by a natural hazard” instead. It reminds you to ask what people did, or failed to do."}
     ]},
     {h:"Disaster risk: three ingredients", body:[
@@ -1068,7 +1213,15 @@ ICA.addUnit({
       "Its goal is to **prevent new disaster risk and reduce existing risk**. It has **seven global targets**, checked with 38 indicators. Four targets aim to reduce harm. They cover deaths, people affected, money lost, and damage to schools, hospitals and other key services. Three targets aim to increase action. They ask for more national and local plans, more help for developing countries, and more early warnings and risk information.",
       {table:[["Priority for action","In plain words"],["1. Understanding disaster risk","Know your hazards, who is exposed and who is vulnerable"],["2. Strengthening disaster risk governance","Clear laws, plans and responsibilities"],["3. Investing in disaster risk reduction for resilience","Spend on safer buildings, land planning and protection"],["4. Enhancing disaster preparedness","Be ready to respond, and “build back better” afterwards"]]},
       "The framework is voluntary: it is not a binding treaty. Supporters say it changed the focus from responding to disasters to preventing them. Critics, including some researchers and citizens’ groups, say progress on cutting economic losses has been slow. They also say money for prevention is still small next to spending on response. Both points appear in UN reviews of its progress.",
+      {h:"Building back better in 1755"},
+      "Lisbon also gives an early example of “build back better”. The king’s chief minister, later known as the Marquis of Pombal, led the rebuilding of the city center, the Baixa. Many of the new buildings had a wooden frame inside the walls, called the *gaiola* (“cage”), designed to help them stand up to shaking.",
+      {table:[["", "Lisbon’s rebuilding after 1755"], ["Who led it", "The king’s chief minister, later the Marquis of Pombal"], ["Streets", "Wide, straight streets in a grid, in place of narrow lanes"], ["Buildings", "A wooden frame inside the walls, the *gaiola*, to help resist shaking"], ["Today", "The rebuilt Baixa is still the center of Lisbon"]]},
       {key:"A hazard becomes a disaster when it meets exposed and vulnerable people. Risk can be reduced by reducing exposure and vulnerability, and decisions that raise them, such as unenforced building codes, have people responsible for them."}
+    ]},
+    {h:"Where you’ll see this", body:[
+      "Disaster risk is measured and mapped, and much of that information is free.",
+      {table:[["Tool", "Who runs it", "What it shows"], ["**INFORM Risk Index**", "The European Commission’s Joint Research Centre with UN agencies and partners", "A risk score for each country, built from hazard and exposure, vulnerability, and lack of coping capacity: the ideas of this lesson"], ["**ThinkHazard!**", "The World Bank’s Global Facility for Disaster Reduction and Recovery (GFDRR)", "The level of several hazards, such as floods and earthquakes, for areas around the world"], ["**Sendai Framework Monitor**", "UNDRR", "How countries report progress on the seven Sendai targets"]]},
+      "When you read about a disaster in the news, try asking Rousseau’s question: what did people build, where, and who decided?"
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["The biggest hazards always cause the biggest disasters.","Haiti’s smaller earthquake killed far more people than Chile’s larger one. Vulnerability and exposure made the difference."],["Disasters are purely natural and nobody’s fault.","The hazard may be natural, but the harm depends on human decisions. Some failures have named people responsible."],["Poor countries suffer more because of their people.","Vulnerability comes from conditions such as poverty, weak rules and conflict. It never comes from the character of a people."],["Risk can be reduced only by stopping the hazard.","Most hazards can’t be stopped. Reducing exposure and vulnerability lowers risk."],["The Sendai Framework is a binding treaty with penalties.","It is a voluntary agreement with targets that countries report on."]]}
@@ -1078,27 +1231,27 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u22-l10-x1", after:1, type:"sort", q:"Is each one a **hazard only**, or a **disaster**?", buckets:["Hazard only","Disaster"], items:[
+    {id:"e2u22-l10-x1", after:2, type:"sort", q:"Is each one a **hazard only**, or a **disaster**?", buckets:["Hazard only","Disaster"], items:[
       {t:"A magnitude 6 earthquake far under an empty ocean, with no tsunami", b:0, why:"No one was exposed or harmed: a hazard, not a disaster."},
       {t:"A cyclone that destroys thousands of homes and cuts power for weeks", b:1, why:"A serious disruption of a society with losses: a disaster."},
       {t:"A lava flow on an uninhabited volcanic island", b:0, why:"Nothing exposed, so no disaster."},
       {t:"A drought that leaves a region’s people without food and water for months", b:1, why:"It disrupts society and causes human losses: a disaster."},
       {t:"A storm that passes over the open sea and fades away", b:0, why:"It never met exposed people or property."}
     ]},
-    {id:"e2u22-l10-x2", after:2, type:"match", q:"Match each fact about a town to the risk ingredient it describes.", pairs:[
+    {id:"e2u22-l10-x2", after:3, type:"match", q:"Match each fact about a town to the risk ingredient it describes.", pairs:[
       ["The town is on a fault that has had large earthquakes","Hazard","How likely and how strong the event is."],
       ["40,000 people live in the zone that would shake hardest","Exposure","The people and things in harm’s way."],
       ["Most homes are unreinforced brick and few families have insurance","Vulnerability","How easily those people and things are harmed."],
       ["The town has trained rescue teams and an earthquake alert app","Capacity","Strengths that reduce harm."]
     ]},
-    {id:"e2u22-l10-x3", after:2, type:"number", q:"A classroom model gives scores from 1 to 5. Village X has hazard 3, exposure 4 and vulnerability 5. Strict building rules lower its vulnerability to **2**. What is its new risk score? (Multiply hazard × exposure × vulnerability.)", answer:24, tol:0.1, unit:"", why:"New score = 3 × 4 × 2 = **24**. Before, it was 3 × 4 × 5 = 60. The hazard did not change; lower vulnerability cut the risk score by 60%.", wrongs:[{v:60, tol:0.1, why:"That is the score before the change (3 × 4 × 5). Use the new vulnerability of 2."},{v:9, tol:0.1, why:"You added 3 + 4 + 2. The model multiplies the three ingredients."}]},
-    {id:"e2u22-l10-x4", after:3, type:"mcq", q:"Which reason best explains why far fewer people died in Chile’s 2010 earthquake than in Haiti’s, even though Chile’s was much larger?", options:[
+    {id:"e2u22-l10-x3", after:3, type:"number", q:"A classroom model gives scores from 1 to 5. Village X has hazard 3, exposure 4 and vulnerability 5. Strict building rules lower its vulnerability to **2**. What is its new risk score? (Multiply hazard × exposure × vulnerability.)", answer:24, tol:0.1, unit:"", why:"New score = 3 × 4 × 2 = **24**. Before, it was 3 × 4 × 5 = 60. The hazard did not change; lower vulnerability cut the risk score by 60%.", wrongs:[{v:60, tol:0.1, why:"That is the score before the change (3 × 4 × 5). Use the new vulnerability of 2."},{v:9, tol:0.1, why:"You added 3 + 4 + 2. The model multiplies the three ingredients."}]},
+    {id:"e2u22-l10-x4", after:4, type:"mcq", q:"Which reason best explains why far fewer people died in Chile’s 2010 earthquake than in Haiti’s, even though Chile’s was much larger?", options:[
       {t:"Chile’s earthquake happened far out at sea, so no one felt it", why:"It shook a long stretch of Chile strongly and caused a tsunami. People felt it widely."},
       {t:"Chile enforced strict building codes, so most buildings stood", ok:true, why:"Right. Lower vulnerability, from enforced codes, was the main difference."},
       {t:"Chileans were less careless than Haitians", why:"This blames a people. The difference came from conditions and decisions: codes, enforcement, poverty and exposure."},
       {t:"Haiti’s earthquake was larger than reported", why:"Haiti’s was magnitude 7.0, about 500 times less energy than Chile’s 8.8."}
     ]},
-    {id:"e2u22-l10-x5", after:5, type:"spot", q:"Fatima wrote a summary of the Sendai Framework. Tap each claim that is **inaccurate**.", ask:"inaccurate", parts:[
+    {id:"e2u22-l10-x5", after:7, type:"spot", q:"Fatima wrote a summary of the Sendai Framework. Tap each claim that is **inaccurate**.", ask:"inaccurate", parts:[
       {t:"It was adopted in Sendai, Japan, in March 2015.", flag:false, why:"Accurate: March 18, 2015."},
       " ",
       {t:"It covers the years 2015 to 2030.", flag:false, why:"Accurate."},
@@ -1109,7 +1262,7 @@ ICA.addUnit({
       " ",
       {t:"Its main focus is on sending aid after disasters, rather than preventing them.", flag:true, why:"Inaccurate. Its goal is to prevent new risk and reduce existing risk."}
     ]},
-    {id:"e2u22-l10-x6", after:5, type:"explain", q:"A headline says: “Nature’s fury: earthquake kills thousands.” Use hazard, exposure and vulnerability to explain what it leaves out. Then say what a reader should ask about responsibility.", size:"3–5 sentences", prompt:"The earthquake was the hazard, but…", model:"The earthquake was the hazard, but deaths also depend on exposure and vulnerability. Many people were in the shaking zone, and the death toll depends on how well their buildings were built. A reader should ask whether building codes existed and were enforced, who approved unsafe buildings, and whether warnings and rescue plans were ready. The headline makes the disaster sound purely natural, when human decisions shaped the harm.", points:["Calls the earthquake the hazard", "Explains exposure and vulnerability with an example", "Asks who made or enforced decisions, such as building codes", "Says the disaster was not purely natural"]}
+    {id:"e2u22-l10-x6", after:7, type:"explain", q:"A headline says: “Nature’s fury: earthquake kills thousands.” Use hazard, exposure and vulnerability to explain what it leaves out. Then say what a reader should ask about responsibility.", size:"3–5 sentences", prompt:"The earthquake was the hazard, but…", model:"The earthquake was the hazard, but deaths also depend on exposure and vulnerability. Many people were in the shaking zone, and the death toll depends on how well their buildings were built. A reader should ask whether building codes existed and were enforced, who approved unsafe buildings, and whether warnings and rescue plans were ready. The headline makes the disaster sound purely natural, when human decisions shaped the harm.", points:["Calls the earthquake the hazard", "Explains exposure and vulnerability with an example", "Asks who made or enforced decisions, such as building codes", "Says the disaster was not purely natural"]}
    ],
    apply:{
     intro:"These tasks use official reports and data. They ask you to look at decisions and evidence, not to blame any group of people.",
@@ -1145,17 +1298,26 @@ ICA.addUnit({
      "Explain why warnings sometimes fail, and who is responsible for each link"
    ],
    learn:[
+    {h:"A million people on the move", body:[
+      {lead:"In October 1999, a super cyclone struck the coast of Odisha, in eastern India. About 10,000 people died."},
+      "Fourteen years later, on October 12, 2013, the very strong Cyclone Phailin struck the same coast.",
+      "This time, India’s weather service tracked the storm days ahead. The state government moved almost a million people to shelters and safer buildings before it arrived, according to the World Bank. The death toll was in the dozens, not the thousands.",
+      "What had changed? After 1999, Odisha set up a state disaster management authority, built cyclone shelters and trained volunteers. When Phailin came, the warning chain held. This lesson explains that chain."
+    ]},
     {h:"A chain with four links", body:[
       {lead:"A warning is only useful if it reaches people in time and they know what to do."},
       "An [[early-warning-system|early warning system]] is the whole chain that turns a measurement into people acting safely. It includes watching the hazard, forecasting it, knowing the risk, sending warnings and being prepared. The UN usually describes it as four pillars, or links.",
       {fig:'<svg viewBox="0 0 340 340"><defs><marker id="e2u22-l11-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><text x="170" y="20" text-anchor="middle">The early warning chain</text><rect class="d-sage" x="30" y="36" width="280" height="54" rx="10" stroke-width="2"/><text x="170" y="60" text-anchor="middle">1 · Risk knowledge</text><text class="s" x="170" y="78" text-anchor="middle">which hazards, who is exposed (UNDRR)</text><path class="d-ink" d="M170 90L170 106" fill="none" stroke-width="2" marker-end="url(#e2u22-l11-a)"/><rect class="d-lup" x="30" y="110" width="280" height="54" rx="10" stroke-width="2"/><text x="170" y="134" text-anchor="middle">2 · Detection and forecasting</text><text class="s" x="170" y="152" text-anchor="middle">measure and predict the hazard (WMO)</text><path class="d-ink" d="M170 164L170 180" fill="none" stroke-width="2" marker-end="url(#e2u22-l11-a)"/><rect class="d-gold" x="30" y="184" width="280" height="54" rx="10" stroke-width="2"/><text x="170" y="208" text-anchor="middle">3 · Warning communication</text><text class="s" x="170" y="226" text-anchor="middle">reach everyone in time (ITU)</text><path class="d-ink" d="M170 238L170 254" fill="none" stroke-width="2" marker-end="url(#e2u22-l11-a)"/><rect class="d-rose" x="30" y="258" width="280" height="54" rx="10" stroke-width="2"/><text x="170" y="282" text-anchor="middle">4 · Preparedness to respond</text><text class="s" x="170" y="300" text-anchor="middle">plans, shelters, drills (IFRC)</text><text class="s" x="170" y="332" text-anchor="middle">If one link breaks, the warning fails.</text></svg>', alt:"Four boxes in a column, joined by arrows. Box 1 is risk knowledge, led by UNDRR. Box 2 is detection and forecasting, led by the WMO. Box 3 is warning communication, led by the ITU. Box 4 is preparedness to respond, led by the IFRC. A note says that if one link breaks, the warning fails.", cap:"The four pillars of an early warning system, with the UN body or partner that leads each one in the Early Warnings for All initiative."},
       "In March 2022, the UN Secretary-General launched **Early Warnings for All**. Its goal is that everyone on Earth is protected by an early warning system by the end of 2027. UNDRR leads pillar 1 and the WMO leads pillar 2. The International Telecommunication Union (ITU) leads pillar 3. The Red Cross and Red Crescent federation (IFRC) leads pillar 4.",
-      "The chain is only as strong as its weakest link. A perfect forecast is useless if the message never reaches a fishing village, or if the village has no safe place to go."
+      "The chain is only as strong as its weakest link. A perfect forecast is useless if the message never reaches a fishing village, or if the village has no safe place to go.",
+      "Odisha in 2013 is an example of the links holding together. The risk was known from 1999, the storm was tracked, the warnings reached villages, and there were shelters and plans."
     ]},
     {h:"What the evidence shows", body:[
       "Each year, the WMO and UNDRR report on **multi-hazard** early warning systems around the world. These are systems that cover several hazards at once. According to the WMO’s November 2025 release, countries with more complete early warning systems have disaster death rates **nearly six times lower** than countries with limited systems.",
       "Coverage is growing. In November 2026, the WMO reported that **136 countries**, about 70% of all countries, had multi-hazard early warning systems, up from 119 a year earlier. But the gaps are largest where risk is high. Small island developing states had the lowest reported coverage, and the least developed countries had the least complete systems.",
-      {ex:"**1970.** The Bhola cyclone struck the coast of what was then East Pakistan, now Bangladesh. Estimates of the deaths range from about 300,000 to 500,000. There was little warning and almost nowhere to shelter.\n\n**After 1970.** The Bangladesh Red Crescent Society and the government built the **Cyclone Preparedness Programme**. Tens of thousands of trained volunteers spread warnings door to door, by megaphone and with signal flags. The government and partners built concrete cyclone shelters on raised ground, many also used as schools.\n\n**Results.** According to Haque and colleagues (2012), deaths fell to almost 140,000 in the 1991 cyclone and to **4,234** in Cyclone Sidr in 2007.\n\n**What still needed work.** The same study found gaps: not enough shelters for everyone, and barriers that kept some women, children and older people from reaching them. A warning system has to work for everyone, including the people who are hardest to reach.", label:"Example: Bangladesh’s cyclone warnings"}
+      {ex:"**1970.** The Bhola cyclone struck the coast of what was then East Pakistan, now Bangladesh. Estimates of the deaths range from about 300,000 to 500,000. There was little warning and almost nowhere to shelter.\n\n**After 1970.** The Bangladesh Red Crescent Society and the government built the **Cyclone Preparedness Programme**. Tens of thousands of trained volunteers spread warnings door to door, by megaphone and with signal flags. The government and partners built concrete cyclone shelters on raised ground, many also used as schools.\n\n**Results.** According to Haque and colleagues (2012), deaths fell to almost 140,000 in the 1991 cyclone and to **4,234** in Cyclone Sidr in 2007.\n\n**What still needed work.** The same study found gaps: not enough shelters for everyone, and barriers that kept some women, children and older people from reaching them. A warning system has to work for everyone, including the people who are hardest to reach.", label:"Example: Bangladesh’s cyclone warnings"},
+      {h:"Odisha: two cyclones"},
+      {table:[["", "1999 super cyclone", "Cyclone Phailin, 2013"], ["Deaths in Odisha", "About 10,000", "A few dozen"], ["Preparation", "No state disaster agency; few cyclone shelters", "A state disaster agency (set up after 1999), cyclone shelters and trained volunteers"]]}
     ]},
     {h:"Seconds of warning: earthquake early warning", body:[
       "Earthquakes can’t be predicted. But once one starts, it can be detected. Lesson 5 explained that fast **P waves** arrive before slower **S waves** and surface waves, which do most of the shaking damage. Sensors near the epicenter detect the P waves. A computer estimates the size and place. Then an alert goes out by phone, radio and television, faster than the shaking travels.",
@@ -1171,6 +1333,10 @@ ICA.addUnit({
       "Preparedness also happens at home and in communities. Official agencies in many countries advise knowing the local hazards and evacuation routes, having an emergency kit and a family plan, and signing up for official alerts. Schools and workplaces run drills so that people act quickly without having to think.",
       {key:"An early warning system is a chain: risk knowledge, detection, communication and preparedness. Warnings save many lives where every link works, and each link has a responsible institution."}
     ]},
+    {h:"Where you’ll see this", body:[
+      "Warnings now reach most people through their phones.",
+      {table:[["Where", "What it does"], ["Emergency alerts on phones", "Many countries can send a warning to every phone in an area at once. In the European Union, the European Electronic Communications Code (Article 110) required member states to have public warning systems that reach mobile phones by June 2022. In the United States, the system is called Wireless Emergency Alerts."], ["Your phone’s settings", "Most phones have a setting for emergency alerts. It is worth checking that it is switched on."], ["Official sources", "National weather services and disaster agencies post warnings on their websites and official social media accounts. It helps to know them before an emergency."]]}
+    ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["A good forecast is enough.","The warning must also reach everyone in time, and people need a safe place to go and a plan."],["Earthquake early warning predicts earthquakes.","It detects an earthquake that has already started and warns places before the shaking arrives."],["If people don’t evacuate, it is their own fault.","Often they can’t: no shelter nearby, no transport, fear of losing their living, or a message they didn’t receive or understand."],["Warning systems are only for rich countries.","Bangladesh cut cyclone deaths sharply with volunteers and shelters. The global goal is to cover everyone by 2027."],["False alarms are harmless.","Too many can reduce trust, so agencies work to make warnings accurate and clear."]]}
     ]},
@@ -1179,33 +1345,33 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u22-l11-x1", after:1, type:"order", q:"Put the four pillars of an early warning system in order, from first to last.", items:[
+    {id:"e2u22-l11-x1", after:2, type:"order", q:"Put the four pillars of an early warning system in order, from first to last.", items:[
       {t:"Risk knowledge: know the hazards and who is exposed", why:"You first need to know what to watch for and who is at risk."},
       {t:"Detection and forecasting: measure and predict the hazard", why:"Next, scientists monitor and forecast the hazard."},
       {t:"Warning communication: send clear messages to everyone in time", why:"The forecast is turned into warnings that reach people."},
       {t:"Preparedness: people and authorities act on the warning", why:"Finally, plans, shelters and drills turn warnings into safe action."}
     ]},
-    {id:"e2u22-l11-x2", after:2, type:"mcq", q:"The WMO’s 2025 report compared countries with good early warning systems and countries with weak ones. What did it find about disaster death rates?", options:[
+    {id:"e2u22-l11-x2", after:3, type:"mcq", q:"The WMO’s 2025 report compared countries with good early warning systems and countries with weak ones. What did it find about disaster death rates?", options:[
       {t:"About the same", why:"The WMO found a large difference, not the same rates."},
       {t:"Nearly six times lower where systems are more complete", ok:true, why:"Right. The WMO reported death rates nearly six times lower in countries with more comprehensive systems."},
       {t:"Higher where systems are more complete, because people trust them too much", why:"The evidence points the other way: complete systems are linked to far lower death rates."},
       {t:"Exactly zero deaths where systems are complete", why:"No system prevents every death. The WMO reported much lower rates, not zero."}
     ]},
-    {id:"e2u22-l11-x3", after:3, type:"number", q:"P waves travel at about **6 km/s** and S waves at about **3.5 km/s**. A town is **150 km** from the epicenter. Ignoring processing time, about how many **seconds** after the P waves do the S waves arrive? (Round to the nearest whole second.)", answer:18, tol:0.6, unit:"seconds", why:"P waves: 150 ÷ 6 = 25 s. S waves: 150 ÷ 3.5 ≈ 42.9 s. Gap: 42.9 − 25 ≈ **18 seconds**.", wrongs:[{v:25, tol:0.6, why:"25 s is when the P waves arrive. Subtract that from the S-wave arrival time (about 42.9 s)."},{v:43, tol:0.6, why:"About 43 s is when the S waves arrive. The warning time is the gap: 42.9 − 25."},{v:2.5, tol:0.1, why:"You subtracted the speeds (6 − 3.5). Work out each arrival time first: distance ÷ speed."}]},
-    {id:"e2u22-l11-x4", after:4, type:"match", q:"Match each warning failure to the link of the chain where it happens.", pairs:[
+    {id:"e2u22-l11-x3", after:4, type:"number", q:"P waves travel at about **6 km/s** and S waves at about **3.5 km/s**. A town is **150 km** from the epicenter. Ignoring processing time, about how many **seconds** after the P waves do the S waves arrive? (Round to the nearest whole second.)", answer:18, tol:0.6, unit:"seconds", why:"P waves: 150 ÷ 6 = 25 s. S waves: 150 ÷ 3.5 ≈ 42.9 s. Gap: 42.9 − 25 ≈ **18 seconds**.", wrongs:[{v:25, tol:0.6, why:"25 s is when the P waves arrive. Subtract that from the S-wave arrival time (about 42.9 s)."},{v:43, tol:0.6, why:"About 43 s is when the S waves arrive. The warning time is the gap: 42.9 − 25."},{v:2.5, tol:0.1, why:"You subtracted the speeds (6 − 3.5). Work out each arrival time first: distance ÷ speed."}]},
+    {id:"e2u22-l11-x4", after:6, type:"match", q:"Match each warning failure to the link of the chain where it happens.", pairs:[
       ["There are no tide gauges or ocean sensors in a sea with a subduction zone","Detection and forecasting","Without sensors, the hazard can’t be detected."],
       ["The warning goes out only by text message, in one language","Warning communication","The message doesn’t reach everyone in a form they understand."],
       ["Officials receive the warning but don’t order an evacuation","Preparedness to respond","No action was taken, although the warning arrived."],
       ["No one has mapped which neighborhoods flood","Risk knowledge","Without knowing who is exposed, warnings can’t target them."]
     ]},
-    {id:"e2u22-l11-x5", after:4, type:"sort", q:"Bangladesh’s cyclone deaths fell sharply after 1970. Which of these were **part of the reason**, and which were **not**?", buckets:["Part of the reason","Not part of the reason"], items:[
+    {id:"e2u22-l11-x5", after:6, type:"sort", q:"Bangladesh’s cyclone deaths fell sharply after 1970. Which of these were **part of the reason**, and which were **not**?", buckets:["Part of the reason","Not part of the reason"], items:[
       {t:"Trained volunteers spreading warnings door to door", b:0, why:"The Cyclone Preparedness Programme relies on large numbers of volunteers."},
       {t:"Concrete cyclone shelters on raised ground", b:0, why:"Shelters gave people a safe place to go."},
       {t:"Cyclones in the Bay of Bengal stopped being strong", b:1, why:"Strong cyclones still hit, such as Sidr in 2007. The storms didn’t change; preparation did."},
       {t:"Better forecasts and warnings sent earlier", b:0, why:"Forecasts and earlier warnings gave people time to move."},
       {t:"Everyone moved away from the coast", b:1, why:"Millions of people still live on the coast. They stayed, but became better protected."}
     ]},
-    {id:"e2u22-l11-x6", after:4, type:"explain", q:"A city has an excellent weather forecast service, but many people still died in a recent flood. Using the idea of a warning chain, explain what might have gone wrong and who might be responsible.", size:"3–5 sentences", prompt:"A forecast is only one link…", model:"A forecast is only one link in the chain. The warning may not have reached everyone, for example if it went out only by phone or in one language, which is the job of the warning agency. People may not have known where to go, or there may have been too few safe shelters, which is the responsibility of local authorities and planners. Officials may also have delayed ordering an evacuation. To find out, you would check each link and who was in charge of it.", points:["Says the forecast is only one link", "Gives a communication failure", "Gives a preparedness or shelter failure", "Names an institution responsible for a link"]}
+    {id:"e2u22-l11-x6", after:6, type:"explain", q:"A city has an excellent weather forecast service, but many people still died in a recent flood. Using the idea of a warning chain, explain what might have gone wrong and who might be responsible.", size:"3–5 sentences", prompt:"A forecast is only one link…", model:"A forecast is only one link in the chain. The warning may not have reached everyone, for example if it went out only by phone or in one language, which is the job of the warning agency. People may not have known where to go, or there may have been too few safe shelters, which is the responsibility of local authorities and planners. Officials may also have delayed ordering an evacuation. To find out, you would check each link and who was in charge of it.", points:["Says the forecast is only one link", "Gives a communication failure", "Gives a preparedness or shelter failure", "Names an institution responsible for a link"]}
    ],
    apply:{
     intro:"These tasks use official alert and preparedness information. Choose any place; you don’t need to share where you live.",
@@ -1243,12 +1409,23 @@ ICA.addUnit({
      "Tell adaptation from mitigation, and say what Units 19 and 20 cover next"
    ],
    learn:[
+    {h:"A speech in the sea", body:[
+      {lead:"In November 2021, world leaders met in Glasgow, Scotland, for the UN climate conference COP26."},
+      "One of the speeches they watched was filmed far away, in Tuvalu, a Pacific country of small, low-lying islands.",
+      "Tuvalu’s foreign minister, Simon Kofe, stood at a lectern in a suit and tie, with the sea up to his knees. “We are sinking,” he said, according to news reports.",
+      "A year later, at the next conference, COP27, he announced that Tuvalu planned to build a digital copy of itself. Its islands, history and culture could then be kept even if the land were lost.",
+      "This lesson asks what the evidence says about climate change, what it means for hazards like the ones in this unit, and who is responsible."
+    ]},
     {h:"The greenhouse effect", body:[
       {lead:"Lessons 1 to 3 explained climate. This lesson asks how and why it is changing."},
       "Sunlight passes through the atmosphere and warms the Earth’s surface. The warm surface gives off heat as infrared radiation. Some gases in the air, such as water vapor, carbon dioxide (CO2) and methane, absorb part of that heat and send some of it back down. This keeps the lower atmosphere warmer than it would otherwise be. It is called the [[greenhouse-effect|greenhouse effect]].",
       "The natural greenhouse effect is good for life. Without it, the Earth’s average surface temperature would be well below freezing, around −18 °C, instead of about 15 °C.",
       {fig:'<svg viewBox="0 0 340 300"><defs><marker id="e2u22-l12-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><text x="170" y="20" text-anchor="middle">The greenhouse effect</text><circle class="d-gold" cx="40" cy="58" r="22" stroke-width="2"/><text class="s" x="40" y="62" text-anchor="middle">Sun</text><rect class="d-soft" x="6" y="110" width="328" height="70" rx="8" stroke-width="1.5"/><text class="s" x="250" y="128" text-anchor="middle">greenhouse gases</text><text class="s" x="250" y="144" text-anchor="middle">CO2, methane, water vapor</text><path class="d-sage" d="M6 240L334 240L334 270L6 270Z" stroke-width="2"/><text class="s" x="170" y="290" text-anchor="middle">Earth’s surface</text><path class="d-gold" d="M58 76L110 236" fill="none" stroke-width="3" marker-end="url(#e2u22-l12-a)"/><text class="s" x="90" y="196" text-anchor="end">sunlight in</text><path class="d-rose" d="M150 238L180 92" fill="none" stroke-width="2.5" marker-end="url(#e2u22-l12-a)"/><text class="s" x="186" y="84">some heat escapes</text><path class="d-rose" d="M250 238L280 186" fill="none" stroke-width="2.5" marker-end="url(#e2u22-l12-a)"/><path class="d-rose" d="M292 186L316 234" fill="none" stroke-width="2.5" marker-end="url(#e2u22-l12-a)"/><text class="s" x="284" y="172" text-anchor="middle">sent back down</text></svg>', alt:"Sunlight from the Sun passes through a layer of greenhouse gases (carbon dioxide, methane and water vapor) and warms the Earth’s surface. The surface sends heat upward. Some escapes to space, but some is absorbed by the gas layer and sent back down to the surface.", cap:"Greenhouse gases absorb some of the heat the Earth gives off and send part of it back down. More of these gases means more heat kept near the surface."},
-      "Since about 1850, people have added large amounts of greenhouse gases, mainly by burning coal, oil and gas, by clearing forests, and through farming and waste, which release methane. The IPCC reports that the CO2 concentration in 2019 was higher than at any time in at least 2 million years. A stronger greenhouse effect keeps more heat near the surface. This human-caused change is called [[climate-change|climate change]], or global warming when the focus is on temperature."
+      "Since about 1850, people have added large amounts of greenhouse gases, mainly by burning coal, oil and gas, by clearing forests, and through farming and waste, which release methane. The IPCC reports that the CO2 concentration in 2019 was higher than at any time in at least 2 million years. A stronger greenhouse effect keeps more heat near the surface. This human-caused change is called [[climate-change|climate change]], or global warming when the focus is on temperature.",
+      {h:"A measurement that never stopped"},
+      "In 1958, the US scientist Charles David Keeling began measuring CO2 in the air at an observatory high on Mauna Loa, a volcano in Hawaiʻi. The air there is far from cities and forests, and well mixed. Measurements have continued ever since, by the Scripps Institution of Oceanography and NOAA. The graph of the results is called the **Keeling Curve**.",
+      {table:[["Year", "CO2 at Mauna Loa, yearly average (parts per million)"], ["1959 (the first full year)", "About 316"], ["2024", "About 425"]]},
+      "That is a rise of about a third in 65 years. The curve also has a small wave each year: plants in the Northern Hemisphere take in CO2 as they grow in summer, and release it in winter."
     ]},
     {h:"What has changed, with sources", body:[
       "The [[ipcc]] (Intergovernmental Panel on Climate Change) does not do its own experiments. It assesses thousands of published studies, and governments approve its summaries line by line. Its Sixth Assessment Synthesis Report (2023) found:",
@@ -1287,12 +1464,17 @@ ICA.addUnit({
     {h:"Adapting and cutting emissions", body:[
       "Responses come in two kinds. [[climate-mitigation|Mitigation]] means reducing the cause. Examples are cutting emissions by changing energy sources, and protecting forests that store carbon. [[climate-adaptation|Adaptation]] means reducing the harm. Examples are heat action plans, flood defenses, crops that survive drought, early warnings, and moving buildings back from eroding coasts.",
       "Both are geography. Adaptation needs to know local hazards, exposure and vulnerability. Mitigation depends on where energy comes from and how land is used, which Unit 20 explores. The IPCC also finds that adaptation has **limits**: some places, such as low coral islands facing rising seas, may lose land and homes whatever they do. The UN talks call these harms [[loss-and-damage|loss and damage]].",
+      "Tuvalu is one of the places this describes. Its plan for a digital copy of the nation, announced in 2022, is a response to the limits of adaptation.",
       "The IPCC is clear that the size of future change depends on choices made now. Every extra tenth of a degree of warming increases the risks. That is a reason for action, not for despair, and it is also a reason not to ignore the evidence."
     ]},
     {h:"Looking back, and looking ahead", body:[
       "This unit has followed the physical Earth from the air to the rocks and back. You learned why climates differ and how to read a climate graph. You saw how moving plates build mountains and cause earthquakes, volcanoes and tsunamis. You saw how water, ice and wind carve the land. You studied storms, floods, droughts and heat. Then you learned the most important idea for people. A hazard becomes a disaster only when it meets exposed and vulnerable people. And decisions about building codes, warnings and emissions have people responsible for them.",
       {table:[["Next","Title","How it connects"],["Unit 19","People: population, cities and movement","Where people live and how cities grow decide who is exposed to hazards."],["Unit 20","Resources, land use and the environment","Water, farming, forests and energy shape vulnerability and emissions."],["International Studies, Unit 17","Environment and climate governance","How countries negotiate climate action and disaster finance."]]},
       {key:"Human activities have unequivocally warmed the climate. Warming is changing heat waves, heavy rain, droughts and coastal floods. Responsibility for emissions can be measured by country, person and company, and how to share the duty to act is debated. Choices made now decide how large future changes will be."}
+    ]},
+    {h:"Where you’ll see this", body:[
+      "Climate data is published openly, and you can follow it yourself.",
+      {table:[["Tool", "Who runs it", "What it shows"], ["**The Keeling Curve** website", "Scripps Institution of Oceanography", "The latest CO2 reading from Mauna Loa, and the whole record since 1958"], ["**Monthly climate bulletins**", "The EU’s Copernicus Climate Change Service", "How warm each month was around the world, compared with earlier periods"], ["**World Weather Attribution**", "An international group of climate scientists", "Quick studies, after some extreme events, of how much climate change made them more likely or more intense. News reports often cite them."]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["The greenhouse effect is bad.","The natural effect keeps the Earth livable. The problem is the extra warming from human emissions."],["Scientists are unsure whether humans are causing warming.","The IPCC says human activities have “unequivocally” caused it."],["Climate change causes earthquakes and tsunamis.","Those come from the Earth’s interior. Climate change mainly affects heat, rain, drought, storms and sea level."],["Every extreme event is caused by climate change.","Climate change makes some events more likely or more intense. Attribution studies measure this case by case."],["It is too late, so nothing matters.","Each tenth of a degree matters, and the IPCC finds that choices now decide future risks."],["Every country has emitted about the same.","Contributions differ greatly by country, by person and by company, as measured data show."]]}
@@ -1302,27 +1484,27 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u22-l12-x1", after:1, type:"mcq", q:"Which statement about the greenhouse effect is accurate?", options:[
+    {id:"e2u22-l12-x1", after:2, type:"mcq", q:"Which statement about the greenhouse effect is accurate?", options:[
       {t:"It is entirely caused by humans and did not exist before industry", why:"The natural greenhouse effect has always existed and keeps the Earth livable."},
       {t:"It keeps the Earth warmer; human emissions have strengthened it", ok:true, why:"Right. Without it the Earth would be around −18 °C. Extra CO2 and methane strengthen it."},
       {t:"It works by letting more sunlight in through a hole in the atmosphere", why:"That confuses it with the ozone hole. The greenhouse effect is about gases absorbing outgoing heat."},
       {t:"It only affects the poles", why:"It affects the whole planet, although the Arctic is warming faster than the global average."}
     ]},
-    {id:"e2u22-l12-x2", after:2, type:"number", q:"Suppose a coastal tide gauge recorded a rise of **0.09 m** over **30 years**. What is the average rise per year, in **millimeters**?", answer:3, tol:0.05, unit:"mm per year", why:"0.09 m = 90 mm. 90 ÷ 30 = **3 mm a year**.", wrongs:[{v:0.003, tol:0.0005, why:"That is the answer in meters per year. Change 0.09 m to 90 mm first."},{v:2700, tol:1, why:"You multiplied 90 × 30. To get a yearly rate, divide by the number of years."},{v:0.3, tol:0.01, why:"Check the conversion: 0.09 m is 90 mm, not 9 mm. 90 ÷ 30 = 3."}]},
-    {id:"e2u22-l12-x3", after:3, type:"match", q:"Match each IPCC term to what it means.", pairs:[
+    {id:"e2u22-l12-x2", after:3, type:"number", q:"Suppose a coastal tide gauge recorded a rise of **0.09 m** over **30 years**. What is the average rise per year, in **millimeters**?", answer:3, tol:0.05, unit:"mm per year", why:"0.09 m = 90 mm. 90 ÷ 30 = **3 mm a year**.", wrongs:[{v:0.003, tol:0.0005, why:"That is the answer in meters per year. Change 0.09 m to 90 mm first."},{v:2700, tol:1, why:"You multiplied 90 × 30. To get a yearly rate, divide by the number of years."},{v:0.3, tol:0.01, why:"Check the conversion: 0.09 m is 90 mm, not 9 mm. 90 ÷ 30 = 3."}]},
+    {id:"e2u22-l12-x3", after:4, type:"match", q:"Match each IPCC term to what it means.", pairs:[
       ["Virtually certain","99–100% probability","The highest likelihood term."],
       ["Very likely","90–100% probability","Very high, but less than virtually certain."],
       ["Likely","66–100% probability","More likely than not, by a clear margin."],
       ["Medium confidence","The evidence and agreement are moderate","Confidence describes the strength of evidence, not a probability."]
     ]},
-    {id:"e2u22-l12-x4", after:4, type:"sort", q:"According to this lesson, is climate change a **main driver of changes** in each hazard, or **not a main cause**?", buckets:["Main driver of changes","Not a main cause"], items:[
+    {id:"e2u22-l12-x4", after:5, type:"sort", q:"According to this lesson, is climate change a **main driver of changes** in each hazard, or **not a main cause**?", buckets:["Main driver of changes","Not a main cause"], items:[
       {t:"Heat waves", b:0, why:"The IPCC finds extreme heat has increased in all regions."},
       {t:"Heavy rain", b:0, why:"The IPCC projects very wet events to become more intense as warming continues."},
       {t:"Earthquakes", b:1, why:"Earthquakes come from plate movement inside the Earth."},
       {t:"Coastal flooding from storm surge", b:0, why:"Rising sea level lets surges reach farther inland."},
       {t:"Volcanic eruptions", b:1, why:"Volcanoes are driven by magma from the Earth’s interior."}
     ]},
-    {id:"e2u22-l12-x5", after:5, type:"spot", q:"Tomás wrote this paragraph about responsibility for emissions. Tap each claim that is **inaccurate or unfair**.", ask:"inaccurate or unfair", parts:[
+    {id:"e2u22-l12-x5", after:6, type:"spot", q:"Tomás wrote this paragraph about responsibility for emissions. Tap each claim that is **inaccurate or unfair**.", ask:"inaccurate or unfair", parts:[
       {t:"The United States has emitted more CO2 since 1750 than any other country.", flag:false, why:"Accurate, according to Global Carbon Project data published by Our World in Data."},
       " ",
       {t:"Today, China is the largest annual emitter.", flag:false, why:"Accurate."},
@@ -1333,7 +1515,7 @@ ICA.addUnit({
       " ",
       {t:"So the people of high-emitting countries are selfish by nature.", flag:true, why:"Unfair. Responsibility is about the decisions of governments, companies and buyers. It is never about a people’s character."}
     ]},
-    {id:"e2u22-l12-x6", after:6, type:"explain", q:"Explain the difference between climate adaptation and mitigation, with one example of each. Then say why both matter for the hazards in this unit.", size:"3–5 sentences", prompt:"Mitigation means…", model:"Mitigation means reducing the cause of climate change, for example cutting emissions by using cleaner energy or protecting forests. Adaptation means reducing the harm, for example a city heat action plan or stronger flood defenses. Both matter because warming is already making heat waves, heavy rain and coastal floods worse, so places must adapt now. But adaptation has limits, so cutting emissions decides how large the future hazards will be.", points:["Defines mitigation with an example", "Defines adaptation with an example", "Links climate change to at least one hazard from the unit", "Mentions the limits of adaptation or why both are needed"]}
+    {id:"e2u22-l12-x6", after:7, type:"explain", q:"Explain the difference between climate adaptation and mitigation, with one example of each. Then say why both matter for the hazards in this unit.", size:"3–5 sentences", prompt:"Mitigation means…", model:"Mitigation means reducing the cause of climate change, for example cutting emissions by using cleaner energy or protecting forests. Adaptation means reducing the harm, for example a city heat action plan or stronger flood defenses. Both matter because warming is already making heat waves, heavy rain and coastal floods worse, so places must adapt now. But adaptation has limits, so cutting emissions decides how large the future hazards will be.", points:["Defines mitigation with an example", "Defines adaptation with an example", "Links climate change to at least one hazard from the unit", "Mentions the limits of adaptation or why both are needed"]}
    ],
    apply:{
     intro:"These tasks use official reports and public data. Choose any country or region.",

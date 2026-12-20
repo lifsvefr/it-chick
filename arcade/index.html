@@ -21,8 +21,8 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=1">
 <link rel="stylesheet" href="../shared/style.css?v=v254">
-<script src="../shared/catalog.js?v=v266"></script>
-<script src="../shared/engine.js?v=v266"></script>
+<script src="../shared/catalog.js?v=v267"></script>
+<script src="../shared/engine.js?v=v267"></script>
 <script src="../shared/kanjilab.js?v=v255"></script>
 <script src="../shared/jpgames.js"></script>
 <script src="../shared/theme.js?v=2"></script>
@@ -51,6 +51,20 @@
 .sh .gtog[aria-expanded="true"] svg{transform:rotate(180deg)}
 .grp .sh h2 + .small:not(.gtog){margin-right:auto}
 @media (prefers-reduced-motion:reduce){.sh .gtog svg{transition:none}}
+/* Languages (English mode, step 1): the Japanese | English switch under the heading, a pixel two-way switch in the hub's colours */
+.lsw{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:0 0 12px}
+.lseg{display:inline-flex;border:3px solid var(--hEdge);border-radius:10px;background:var(--hCream);box-shadow:0 3px 0 var(--hEdge);overflow:hidden}
+.lseg button{min-height:44px;min-width:44px;margin:0;padding:6px 14px;border:0;border-radius:0;background:transparent;color:var(--hInk);font-family:var(--pixel);font-weight:700;font-size:.82em;text-transform:uppercase;letter-spacing:.02em;line-height:1.2;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.lseg button + button{border-left:3px solid var(--hEdge)}
+.lseg button[aria-pressed="true"]{background:#ffd65c;color:#3b2419}
+.lseg button[aria-pressed="true"]::before{content:"▶ ";content:"▶ " / "";font-size:.8em}
+.lseg button:hover{background:var(--hInset)}
+.lseg button[aria-pressed="true"]:hover{background:#ffd65c}
+.lseg button:focus-visible{outline:3px solid #f28434;outline-offset:-5px;position:relative;z-index:1}
+.lvl{margin:0;font-family:var(--body);font-size:.88em;line-height:1.35;color:var(--hSoft)}
+/* the English grid's "more to come" line: plain text on a dashed card, not a game tile */
+.lsoon{grid-column:span 2;align-self:stretch;display:flex;align-items:center;margin:0;padding:8px 12px;font-family:var(--body);font-size:.88em;line-height:1.35;color:var(--hInk);background:var(--hCream);border:3px dashed #8c5c3e;border-radius:8px}
+@media (min-width:600px){.lsoon{grid-column:span 5}}
 /* ---------- arcade skin: lit sign, wooden cabinets, game screens; one palette per display mode ---------- */
 :root{--pixel:"Silkscreen","JetBrains Mono",ui-monospace,monospace;
   /* light: honey-wood cabinets, cream screens, deep-ink "glows" */
@@ -1130,6 +1144,17 @@ var TPIC = {
     for (var i = 0; i < 4; i++){ var X = x0 + 21 + i * 5; CP.px(X, 3, 5, 6, K); CP.px(X + 1, 4, 3, 4, i === 3 ? "#f28434" : "#ffd65c"); }
     tnote(CP, x0 + 25, 13); tnote(CP, x0 + 33, 16);
     CP.shadow(x0 + 10, 25, 6, 1); worn(x, CP.sprites().wings, x0, 3); },
+  /* Syllable Stomp: its own picture made short (picStress): the crates pho · TOG · ra · pher at night with the fence
+     behind, TOG lit gold and the chick landing on it, the hop from PHO dotted in */
+  stress: function(CP, x, W, x0){ tnight(CP, W, true); var K = CP.C.K, gold = "#ffd65c", syl = ["pho", "TOG", "ra", "pher"],
+      ws = syl.map(function(s, i){ return pwid(s) + (i === 1 ? 6 : 4); }), X = x0 + 21 - Math.floor(ws[1] / 2) - ws[0] - 1, mid = [];
+    syl.forEach(function(s, i){ var on = i === 1, cw = ws[i], Y = on ? 19 : 20, h = on ? 9 : 8;
+      CP.px(X, Y, cw, h, on ? "#ecaa3e" : K); CP.px(X + 1, Y + 1, cw - 2, h - 2, on ? gold : "#8c5c3e");
+      pword(CP, s, X + Math.round((cw - pwid(s)) / 2), Y + 2, on ? K : "#fffcf0", on ? null : "#6e4630");
+      mid.push(X + Math.round(cw / 2)); X += cw + 1; });
+    for (var t = .15; t < .7; t += .16) CP.px(Math.round(mid[0] + (mid[1] - mid[0]) * t), Math.round(15 - 10 * Math.sin(Math.PI * t)), 1, 1, gold);
+    [[-12, 4], [11, 3], [13, 10]].forEach(function(s){ var sx = mid[1] + s[0], sy = s[1]; CP.px(sx, sy, 1, 1, gold); CP.px(sx - 1, sy + 1, 3, 1, gold); CP.px(sx, sy + 2, 1, 1, gold); });
+    worn(x, CP.sprites().wings, mid[1] - 10, 0); },
   /* Kanji Lab: a missed kanji on its card and the cracked egg from Pair Up, with a sparkle (it comes back to learn) */
   lab: function(CP, x, W, x0, J){ tbarn(CP, W, 18);
     tsign(CP, x0 + 1, 2, 21, 20); J("漢", x0 + 11.5, 12, 22);
@@ -1199,6 +1224,37 @@ function outOfTokens(g){
     learn: [{id: "tk-practice", label: "Play Practice (free)"}, {id: "tk-cards", label: "Review flashcards (free)"}]})+'</div>';
   var h = document.getElementById("tk-out-h"); if (h) h.focus();
 }
+/* Languages (English mode, step 1, owner-approved Dec 2026): a Japanese | English switch under the heading picks the
+   target language; the choice is kept in the settings store (settings.lang, "ja" or "en"; Japanese if never set).
+   Japanese shows the eleven Japanese games; English shows Syllable Stomp (moved here from Play and learn) and a line
+   about the English games still to come. The Hide/Show button folds the whole grid and counts the chosen language's games. */
+function langNow(){ return ICA.load().settings.lang === "en" ? "en" : "ja"; }
+var LANG_N = {ja: 11, en: 1};
+function grpLabel(open){ var n = LANG_N[langNow()]; return open ? "Hide" : "Show " + n + (n === 1 ? " game" : " games"); }
+function langSwitch(){ var l = langNow();
+  return '<div class="lsw"><div class="lseg" role="group" aria-label="Language to learn">'+
+    '<button type="button" data-lang="ja" aria-pressed="'+(l === "ja")+'">Japanese</button><button type="button" data-lang="en" aria-pressed="'+(l === "en")+'">English</button></div>'+
+    '<p class="lvl" id="lang-lvl"'+(l === "en" ? '' : ' hidden')+'>Upper-intermediate (B2) English, made for adult learners. <span lang="ja">英検準1級レベル</span></p></div>'; }
+function langTiles(){
+  if (langNow() === "en") return card("stress","Syllable Stomp","stress",'<span aria-hidden="true">REcord or reCORD?</span><span class="sr-only">Record, the noun, or record, the verb?</span> Tap the strong syllable',"c6",{href:"stress.html"})+
+    '<p class="lsoon">More English games are coming: Spelling Keys, Preposition Pop, Word Sprint, Pair Up, Collocation Match and more.</p>';
+  return card("rain","Kana Rain","rain","Catch the kana","c1")+
+      card("type","Kana Keys","type","Type readings","c3",{href:"keys.html"})+
+      card("sprint","Word Sprint","sprint","Word to meaning","c5")+
+      card("match","Kanji Match","match","Kanji to reading","c2")+
+      card("pairs","Pair Up","pairs","Kanji pairs","c4",{href:"pairs.html"})+
+      card("pop","Particle Pop","pop",'<span lang="ja">は・が・を…</span>',"c6",{href:"pop.html"})+
+      card("build","Sentence Builder","build","Put the tiles in order","c1")+
+      card("listen","Listening Booth","listen","Hear it, pick it","c3")+
+      card("echo","Echo Booth","echo","Say it back","c5")+
+      card("beat","Beat Challenge",null,"Talk on the beat","c2")+
+      card("lab","Kanji Lab",null,"Kanji you missed","c4",{href:"../labs/kanji.html?from=arcade", row:'Daily<span aria-hidden="true"> ▶</span>'});
+}
+function setLang(l){ var st = ICA.load(); if (st.settings.lang === l) return; st.settings.lang = l; ICA.save();
+  ICA.$$("[data-lang]").forEach(function(b){ b.setAttribute("aria-pressed", String(b.getAttribute("data-lang") === l)); });
+  var v = document.getElementById("lang-lvl"); if (v) v.hidden = l !== "en";
+  var g = document.getElementById("jpg"); if (g){ g.innerHTML = langTiles(); if (!g.hidden) drawTiles(true); }
+  var t = document.querySelector("[data-grp=jp]"); if (t) t.querySelector("span").textContent = grpLabel(t.getAttribute("aria-expanded") === "true"); }
 function home(){
   stopGame(); cur = {s:"home", hs:{s:"home", d:depth()}}; setTitle("Arcade"); barCtl(true);
   if (!picked) picked = savedPick();
@@ -1220,7 +1276,6 @@ function home(){
       learnCard("color","Dye Shed: Color rules","color","Catch the yarn that fits the design rule.","a3",["st-des","Design"],{href:"color.html#rules", retro:"color", pic:"rules"})+
       learnCard("bug","Bug Hunt","bug","Find the line that breaks the code.","a1",["st-cod","Coding"],{href:"bug.html", retro:"bug", pic:"bug"})+
       learnCard("timeline","Which Came First?","timeline","Put events from history in order.","a2",["st-his","History"],{href:"timeline.html", retro:"timeline", pic:"timeline"})+
-      learnCard("stress","Syllable Stomp","stress",'<span aria-hidden="true">REcord or reCORD?</span><span class="sr-only">Record, the noun, or record, the verb? Which syllable is strong?</span> Find the strong syllable and tap its crate.',"a3",["st-eng","English"],{href:"stress.html", retro:"stress", pic:"stress"})+
       learnCard("chick","Chick Code",null,"Write code to move the chick.","a2",["st-cod","Coding"],{href:"../labs/chick.html?from=arcade", pic:"chick"})+'</div></section>'+
     '<section aria-labelledby="h-les" class="les"><div class="sh"><h2 id="h-les">Lesson games</h2><button class="btn small" id="topics" aria-haspopup="dialog">Units: <span class="tcount" id="tcount">'+topicsLabel()+'</span></button></div>'+
     '<div class="games kgrid">'+
@@ -1231,19 +1286,9 @@ function home(){
       card("boss","Boss Battle","boss","Beat every boss","c5")+
       card("mix","Course Mix","mix","Questions from a whole course","c6")+
     '</div></section>'+
-    '<section aria-labelledby="h-jp" class="grp"><div class="sh"><h2 id="h-jp">Japanese</h2><button type="button" class="btn small gtog" data-grp="jp" aria-expanded="'+jo+'" aria-controls="jpg"><span>'+(jo ? "Hide" : "Show 11 games")+'</span><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 7.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>'+
-    '<div class="games kgrid" id="jpg"'+(jo ? '' : ' hidden')+'>'+
-      card("rain","Kana Rain","rain","Catch the kana","c1")+
-      card("type","Kana Keys","type","Type readings","c3",{href:"keys.html"})+
-      card("sprint","Word Sprint","sprint","Word to meaning","c5")+
-      card("match","Kanji Match","match","Kanji to reading","c2")+
-      card("pairs","Pair Up","pairs","Kanji pairs","c4",{href:"pairs.html"})+
-      card("pop","Particle Pop","pop",'<span lang="ja">は・が・を…</span>',"c6",{href:"pop.html"})+
-      card("build","Sentence Builder","build","Put the tiles in order","c1")+
-      card("listen","Listening Booth","listen","Hear it, pick it","c3")+
-      card("echo","Echo Booth","echo","Say it back","c5")+
-      card("beat","Beat Challenge",null,"Talk on the beat","c2")+
-      card("lab","Kanji Lab",null,"Kanji you missed","c4",{href:"../labs/kanji.html?from=arcade", row:'Daily<span aria-hidden="true"> ▶</span>'})+
+    '<section aria-labelledby="h-jp" class="grp"><div class="sh"><h2 id="h-jp">Languages</h2><button type="button" class="btn small gtog" data-grp="jp" aria-expanded="'+jo+'" aria-controls="jpg"><span>'+grpLabel(jo)+'</span><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 7.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>'+
+    langSwitch()+
+    '<div class="games kgrid" id="jpg"'+(jo ? '' : ' hidden')+'>'+langTiles()+
     '</div></section>'+shelf()+
   '</div>';
   drawPics(); var fc = document.getElementById("fence"); fenceW = fc ? fc.clientWidth : 0;
@@ -2644,9 +2689,10 @@ app.addEventListener("click", function(e){
   if (switches(e)) return;
   if (!furiOn() && (t = e.target.closest("ruby")) && !t.closest("button,label,.choice,.opt,.pc")){ t.classList.toggle("peek"); return; }
   if (!furiOn() && (t = e.target.closest(".stage")) && t.querySelector(".qsub") && !e.target.closest("button")){ t.querySelector(".qsub").classList.toggle("peek"); return; }
+  if ((t = e.target.closest("[data-lang]"))){ setLang(t.getAttribute("data-lang")); beep("tap"); return; }
   if ((t = e.target.closest("[data-grp]"))){ var gk = t.getAttribute("data-grp"), on = t.getAttribute("aria-expanded") !== "true", gb = document.getElementById(t.getAttribute("aria-controls"));
     try { localStorage.setItem("itchick-arcade-grp-" + gk, on ? "1" : "0"); } catch(x){}
-    t.setAttribute("aria-expanded", String(on)); t.querySelector("span").textContent = on ? "Hide" : "Show 11 games"; if (gb) gb.hidden = !on; if (on) drawTiles(); beep("tap"); return; }
+    t.setAttribute("aria-expanded", String(on)); t.querySelector("span").textContent = gk === "jp" ? grpLabel(on) : (on ? "Hide" : "Show"); if (gb) gb.hidden = !on; if (on) drawTiles(); beep("tap"); return; }
   if (e.target.closest("[data-today]")){ startToday(); return; }
   if (e.target.closest("#tk-practice")){ launch("practice"); return; }
   if (e.target.closest("#tk-cards")){ launch("cards"); return; }

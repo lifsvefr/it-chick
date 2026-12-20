@@ -27,6 +27,13 @@ ICA.addUnit({
      "Explain why who controls a resource, and who bears the costs of using it, is a question for geography"
    ],
    learn:[
+    {h:"The day the cod fishery closed", body:[
+      {lead:"On July 2, 1992, Canada’s fisheries minister, John Crosbie, announced that the northern cod fishery off Newfoundland would close."},
+      "Since the 1500s, cod had drawn fishing boats from Europe to these waters. For generations, families in hundreds of small coastal villages had earned their living from it.",
+      "The closure was called a **moratorium**, a pause. It was planned to last two years. Instead, it lasted for decades, and tens of thousands of people lost their work.",
+      "According to CBC, Crosbie later called the moratorium the hardest moment of his political life.",
+      "Nobody had dug the cod out of the ground or burned it like oil. Fish grow back. So how can a resource that grows back run out? This lesson explains, and it comes back to Newfoundland later on."
+    ]},
     {h:"Resources “become” resources", body:[
       {lead:"A field of black rock lies under a desert. Two hundred years ago, nobody wanted it. Today, companies pay billions to reach it. What changed?"},
       "Geographers call anything from nature that people use to meet their needs a **[[natural-resource|natural resource]]**. Water, soil, forests, fish, sunlight, oil, copper and sand are all natural resources.",
@@ -52,6 +59,9 @@ ICA.addUnit({
     {h:"When a renewable resource runs down", body:[
       "A renewable resource stays healthy only if people take no more than it renews. The largest amount that can be taken year after year, without shrinking the stock, is the **[[sustainable-yield|sustainable yield]]**.",
       "Fishing gives a famous example. For centuries, boats caught cod off the coast of Newfoundland, in Canada. From the late 1950s, large factory ships arrived, and catches rose sharply to a peak in 1968. Then the stock collapsed, and in 1992 the Canadian government closed the fishery. About 30,000 people lost work. Decades later, the stock had still not fully recovered.",
+      "That 1992 closure was the moratorium from the start of this lesson. The cod were a renewable resource, but only at the speed at which they could grow and breed. For years, the boats took more than that.",
+      {h:"Newfoundland’s northern cod: a timeline"},
+      {table:[["When", "What happened"], ["From the late 1950s", "Large factory ships arrive and catches rise sharply"], ["1968", "Catches reach their peak"], ["July 2, 1992", "Canada closes the northern cod fishery, at first for two years"], ["June 2024", "According to news reports, Canada ends the moratorium and allows a limited commercial catch again, while scientists still describe the stock as below its healthy level"]]},
       "Groundwater can run down too. Water held in rock underground, in an **[[aquifer]]**, refills from rain that soaks in. Some aquifers refill fast. Others hold “fossil water” that fell as rain thousands of years ago and hardly refills today. The Nubian Sandstone Aquifer, shared by Chad, Egypt, Libya and Sudan, is one of these. Water pumped from it is, in practice, non-renewable.",
       {ex:"An invented aquifer holds 1,800 million cubic meters (m³) of water that people can pump. Rain refills it by 40 million m³ a year. Towns and farms pump 100 million m³ a year. How long until the usable water is gone, if nothing changes?\n\n**Step 1. Find the yearly loss.** The aquifer loses what is pumped minus what refills it.\n100 − 40 = **60 million m³ a year**.\n\n**Step 2. Divide the store by the yearly loss.**\n1,800 ÷ 60 = **30 years**.\n\n**What it means:** pumping 40 million m³ a year or less would be sustainable, because rain refills that much. The extra 60 million m³ is taken from the store.\n\n**Common mistake:** dividing 1,800 by 100 (18 years). That forgets the 40 million m³ that rain adds back each year.", label:"Example: how long will an aquifer last?"}
     ]},
@@ -71,6 +81,10 @@ ICA.addUnit({
       "Mining removed the soil and left most of the island’s interior as bare limestone. After independence in 1968, Nauru asked who should pay to repair the land. In 1989 it took Australia to the International Court of Justice. The case was settled in 1993, when Australia agreed to pay compensation.",
       "Nauru’s case shows a pattern this unit returns to. The people who gain from a resource and the people who live with the damage are often not the same. Geographers try to measure both, and to name who made the decisions."
     ]},
+    {h:"Where you’ll see this", body:[
+      "Resources, and the questions this lesson asks about them, show up in ordinary places.",
+      {table:[["Where", "What to notice"], ["**At a fish counter**", "A blue **MSC** label means that the Marine Stewardship Council, an independent nonprofit, has certified the fishery as sustainable. Free guides, such as *Seafood Watch* from the Monterey Bay Aquarium in California, rate many kinds of seafood."], ["**In your phone**", "A phone contains dozens of materials from mines around the world, such as lithium in the battery and copper in the wires. Metals are not used up, so an old phone taken to an official e-waste collection point can become a source of metal again."], ["**In the news**", "A headline such as “40 years of oil left” is usually a reserves-to-production ratio. Ask which year’s reserves and production it uses."], ["**Free data**", "The US Geological Survey publishes its *Mineral Commodity Summaries* free online every year, with production and reserves for dozens of minerals."]]}
+    ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["A resource is a fixed thing in nature.","A material becomes a resource when people have the knowledge, technology and need to use it."],["Renewable means it can never run out.","Renewable stocks such as fish, forests and aquifers run down if people take more than they renew."],["Reserves tell us exactly when a mineral will run out.","Reserves change with prices, technology and new finds. The reserves-to-production ratio is a snapshot."],["Metals are used up when we use them.","Metals stay in products and can often be recycled; fuels are burned and gone."]]}
     ]},
@@ -79,13 +93,13 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u24-l1-x1", after:0, type:"mcq", q:"Bauxite was in the ground long before 1886. Why do geographers say it **became** a resource after that year?", options:[
+    {id:"e2u24-l1-x1", after:1, type:"mcq", q:"Bauxite was in the ground long before 1886. Why do geographers say it **became** a resource after that year?", options:[
       {t:"A new process made it cheap to turn bauxite into aluminum", ok:true, why:"Right. The rock did not change; technology gave it a use. That is Zimmermann’s point: resources “become”."},
       {t:"Bauxite formed in the ground around 1886", why:"Bauxite takes a very long time to form. It existed long before; what changed was how people could use it."},
       {t:"Governments declared it a resource by law", why:"Laws can control resources, but they don’t make a material useful. Technology and demand do."},
       {t:"Bauxite was discovered for the first time in 1886, so nobody knew of it before", why:"Bauxite was known earlier. The change was a cheap way to make aluminum from it."}
     ]},
-    {id:"e2u24-l1-x2", after:1, type:"sort", q:"Sort each resource into its group.", buckets:["Flow","Renewable stock","Non-renewable"], items:[
+    {id:"e2u24-l1-x2", after:2, type:"sort", q:"Sort each resource into its group.", buckets:["Flow","Renewable stock","Non-renewable"], items:[
       {t:"Wind over a hill", b:0, why:"Wind comes again whether or not a turbine used it yesterday: a flow resource."},
       {t:"Tuna in the Pacific Ocean", b:1, why:"Fish populations grow back, but only if enough are left to breed."},
       {t:"Coal in a seam underground", b:2, why:"Coal formed over millions of years. Once burned, it is gone."},
@@ -93,23 +107,23 @@ ICA.addUnit({
       {t:"Copper ore", b:2, why:"Metal ores are a fixed amount, although the copper itself can be recycled."},
       {t:"Sunlight on a roof", b:0, why:"Using sunlight today does not reduce tomorrow’s sunlight."}
     ]},
-    {id:"e2u24-l1-x3", after:2, type:"number", q:"An invented aquifer holds 2,400 million m³ of usable water. Rain refills it by 50 million m³ a year, and people pump 130 million m³ a year. How many years until the usable water is gone, if nothing changes?", answer:30, tol:0, unit:"years", why:"Yearly loss = 130 − 50 = 80 million m³. Years = 2,400 ÷ 80 = **30 years**.", wrongs:[
+    {id:"e2u24-l1-x3", after:3, type:"number", q:"An invented aquifer holds 2,400 million m³ of usable water. Rain refills it by 50 million m³ a year, and people pump 130 million m³ a year. How many years until the usable water is gone, if nothing changes?", answer:30, tol:0, unit:"years", why:"Yearly loss = 130 − 50 = 80 million m³. Years = 2,400 ÷ 80 = **30 years**.", wrongs:[
       {v:18.46, tol:0.1, why:"That is 2,400 ÷ 130. It forgets the 50 million m³ that rain adds back each year."},
       {v:48, tol:0, why:"That is 2,400 ÷ 50, the refill rate. The store shrinks by pumping **minus** refill."},
       {v:13.33, tol:0.1, why:"That divides by 180 (130 + 50). Refill should be subtracted from pumping, not added."}
     ], hint2:"First find pumping minus refill. Then divide the store by that number."},
-    {id:"e2u24-l1-x4", after:3, type:"number", q:"USGS estimates world cobalt reserves at 12,000,000 tonnes and world mine production in 2025 at 310,000 tonnes. What is the world reserves-to-production ratio, to the nearest whole year?", answer:39, tol:0.5, unit:"years", why:"12,000,000 ÷ 310,000 ≈ 38.7, so about **39 years**. It is a snapshot of today’s numbers, not a countdown.", wrongs:[
+    {id:"e2u24-l1-x4", after:4, type:"number", q:"USGS estimates world cobalt reserves at 12,000,000 tonnes and world mine production in 2025 at 310,000 tonnes. What is the world reserves-to-production ratio, to the nearest whole year?", answer:39, tol:0.5, unit:"years", why:"12,000,000 ÷ 310,000 ≈ 38.7, so about **39 years**. It is a snapshot of today’s numbers, not a countdown.", wrongs:[
       {v:26, tol:0.5, why:"That is the DRC’s ratio from the example. This question uses the world totals."},
       {v:0.03, tol:0.01, why:"That divides production by reserves. The ratio is reserves ÷ production."},
       {v:3.87, tol:0.1, why:"Check the zeros: 12,000,000 ÷ 310,000 is about 38.7, not 3.87."}
     ], hint2:"Divide reserves by one year’s production."},
-    {id:"e2u24-l1-x5", after:4, type:"match", q:"Match each question a geographer asks to what it means in Nauru’s case.", pairs:[
+    {id:"e2u24-l1-x5", after:5, type:"match", q:"Match each question a geographer asks to what it means in Nauru’s case.", pairs:[
       ["Where is the resource?","Phosphate rock on a small Pacific island","This is the location question."],
       ["Who controlled it?","The British Phosphate Commissioners, from 1920","They decided how much was mined and where it went."],
       ["Who benefited?","Farms in Australia and New Zealand that got cheap fertilizer","Most of the phosphate was shipped there."],
       ["Who bore the costs?","Islanders left with a mined-out interior","The damage stayed on the island after the phosphate left."]
     ]},
-    {id:"e2u24-l1-x6", after:5, type:"explain", q:"A friend says: “Fish are renewable, so we can never run out of them.” Explain why this is not quite right, using one example from the lesson.", size:"2–4 sentences", model:"Fish are a renewable stock: they grow back, but only at a certain speed. If people catch more than the sustainable yield, the stock shrinks and can collapse. The cod off Newfoundland collapsed after heavy fishing, and Canada closed the fishery in 1992. Decades later, the stock had not fully recovered.", points:["Says renewable stocks refill at a limited speed","Uses the idea of taking more than the sustainable yield","Gives the Newfoundland cod (or another real example)"]}
+    {id:"e2u24-l1-x6", after:7, type:"explain", q:"A friend says: “Fish are renewable, so we can never run out of them.” Explain why this is not quite right, using one example from the lesson.", size:"2–4 sentences", model:"Fish are a renewable stock: they grow back, but only at a certain speed. If people catch more than the sustainable yield, the stock shrinks and can collapse. The cod off Newfoundland collapsed after heavy fishing, and Canada closed the fishery in 1992. Decades later, the stock had not fully recovered.", points:["Says renewable stocks refill at a limited speed","Uses the idea of taking more than the sustainable yield","Gives the Newfoundland cod (or another real example)"]}
    ],
    apply:{
     intro:"Look at resources around you with a geographer’s questions. These are reading and noticing tasks only.",
@@ -140,6 +154,13 @@ ICA.addUnit({
      "Explain the costs that people living near mines can bear, and how companies and governments are held to account"
    ],
    learn:[
+    {h:"Twelve kilometers of road", body:[
+      {lead:"When Botswana became independent on September 30, 1966, it was one of the poorest countries in the world."},
+      "According to many accounts, the new country had only about 12 km of paved road and a few dozen university graduates. Its main export was beef.",
+      "A year later, in 1967, geologists working for the company De Beers found diamonds at Orapa, in the Kalahari.",
+      "In some countries, mineral wealth has made a few people very rich and left most people poor. It has also paid for wars. Botswana’s first president, Seretse Khama, and his government had to decide what to do with theirs.",
+      "Botswana’s story went differently from many others. The reasons are a large part of this lesson."
+    ]},
     {h:"An uneven world", body:[
       {lead:"No country has everything it needs. Some have oil but little water. Some have rich soil but no metals. Why is the map so uneven?"},
       "Three things shape where resources are:",
@@ -174,6 +195,10 @@ ICA.addUnit({
         "**Weak accountability.** A government paid by resource companies needs less tax from its citizens, so citizens have less power over it. International Studies, Unit 23 explains this as [[rentier-state|rentier state]] theory."
       ]},
       "Others argue that the “curse” is not a law of nature. Botswana found diamonds soon after independence in 1966. It shared the mining business with the company De Beers, saved part of the income and was one of the world’s fastest-growing economies for decades. Norway found oil in 1969 and puts government oil income into a **sovereign wealth fund**, a state savings fund that invests abroad. Chile has managed copper income with budget rules.",
+      {h:"Botswana’s diamonds, step by step"},
+      {table:[["Year", "What happened"], ["1966", "Independence, with about 12 km of paved road"], ["1967", "Geologists working for De Beers find diamonds at Orapa"], ["1971", "The Orapa mine opens"], ["1982", "The Jwaneng mine opens; it becomes one of the richest diamond mines in the world by value"], ["1994", "The central bank sets up the Pula Fund to save part of the diamond income abroad"]]},
+      "The main mining company, Debswana, is owned half by the government and half by De Beers. So the state shares in the profits as an owner, not only as a tax collector.",
+      "Botswana also shows the risks this section describes. Diamonds still make up most of its exports. So when diamond sales fell in the mid-2020s, the government’s income fell too: the problem of volatile prices.",
       "Most researchers now say that results depend on **institutions**: courts, budgets, laws and the honesty of officials. Strong institutions can turn resources into schools and roads. Weak ones can turn them into private fortunes. Researchers still debate how strong the overall pattern is, and how much it depends on how it is measured."
     ]},
     {h:"Living next to the mine", body:[
@@ -183,6 +208,10 @@ ICA.addUnit({
       "In Chile’s Atacama Desert, one of the driest places on Earth, lithium is taken from salty underground water. Indigenous communities and scientists have raised concerns about water use in the area. Companies and the government say they monitor it. The debate continues, and Chile has changed its lithium rules several times.",
       {key:"A geographer follows a resource in both directions: forward to the people who use it, and back to the people who live where it is taken."}
     ]},
+    {h:"Where you’ll see this", body:[
+      "The uneven map of resources reaches into everyday life and online.",
+      {table:[["Where", "What to notice"], ["**Your phone’s battery**", "Most phones use a lithium-ion battery. Many such batteries also contain cobalt, though some newer types use none."], ["**Company reports**", "Many large electronics and car companies publish yearly reports on where their minerals come from. In the United States, a 2010 law requires listed companies to report each year whether their products contain tin, tantalum, tungsten or gold from the DRC or neighboring countries."], ["**Trade data**", "The UN Comtrade database is free online. It shows which countries buy and sell a resource, and how much."], ["**Payments to governments**", "The EITI website publishes reports for each member country, so citizens can compare what companies paid with what governments received."]]}
+    ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Resources are found where people need them.","Geology and climate decide where they are; trade moves them to where they are used."],["A country rich in resources will always grow rich.","Some did and some did not. Institutions, prices and policies make a large difference."],["The resource curse is a proven law.","It is a pattern researchers still debate. Botswana, Norway and Chile are often cited as exceptions."],["The price of a product includes all the costs of its resources.","Local costs such as dust, water use or unsafe work are often not paid by the buyer."]]}
     ]},
@@ -191,7 +220,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u24-l2-x1", after:0, type:"sort", q:"Which factor mainly explains each fact?", buckets:["Geology","Climate","History and people"], items:[
+    {id:"e2u24-l2-x1", after:1, type:"sort", q:"Which factor mainly explains each fact?", buckets:["Geology","Climate","History and people"], items:[
       {t:"Oil fields formed from creatures buried in ancient seabeds", b:0, why:"Oil forms only where rocks and conditions came together over millions of years."},
       {t:"A rainforest grows where it is hot and wet all year", b:1, why:"Forests depend on rain and temperature."},
       {t:"A rich ore body is left unused because no road reaches it", b:2, why:"Investment and transport decide which deposits are worth using."},
@@ -199,24 +228,24 @@ ICA.addUnit({
       {t:"A river flows only in the rainy season", b:1, why:"Seasonal rain controls the flow."},
       {t:"A new border puts a gas field inside one country", b:2, why:"Borders are drawn by people; they decide who controls the field."}
     ]},
-    {id:"e2u24-l2-x2", after:1, type:"number", q:"Using the USGS figures for lithium in 2025, what was **China’s** share of world mine production? (China 62,000 tonnes; world 290,000 tonnes.) Give a percentage to one decimal place.", answer:21.4, tol:0.1, unit:"%", why:"62,000 ÷ 290,000 × 100 ≈ **21.4%**.", wrongs:[
+    {id:"e2u24-l2-x2", after:2, type:"number", q:"Using the USGS figures for lithium in 2025, what was **China’s** share of world mine production? (China 62,000 tonnes; world 290,000 tonnes.) Give a percentage to one decimal place.", answer:21.4, tol:0.1, unit:"%", why:"62,000 ÷ 290,000 × 100 ≈ **21.4%**.", wrongs:[
       {v:67.4, tol:0.2, why:"That divides China by Australia (62,000 ÷ 92,000). Divide by the world total."},
       {v:4.68, tol:0.05, why:"That is 290,000 ÷ 62,000, the wrong way around."},
       {v:0.21, tol:0.01, why:"You found the share as a decimal. Multiply by 100 to get a percentage."}
     ], hint2:"Divide China’s tonnes by the world’s tonnes, then multiply by 100."},
-    {id:"e2u24-l2-x3", after:1, type:"mcq", q:"Why do many governments worry when most of a mineral comes from one country?", options:[
+    {id:"e2u24-l2-x3", after:2, type:"mcq", q:"Why do many governments worry when most of a mineral comes from one country?", options:[
       {t:"One event there, such as a strike or an export ban, can raise prices everywhere", ok:true, why:"Right. Concentrated supply means a disruption in one place affects every buyer."},
       {t:"Minerals that come from just one country are always of lower quality than others", why:"Quality is not the issue. The risk is that supply depends on one place."},
       {t:"It means the mineral is renewable", why:"Concentration says nothing about whether a resource is renewable."},
       {t:"It means the reserves-to-production ratio is zero", why:"Concentration is about where production happens, not how long reserves last."}
     ]},
-    {id:"e2u24-l2-x4", after:3, type:"match", q:"Match each idea to its example from the lesson.", pairs:[
+    {id:"e2u24-l2-x4", after:4, type:"match", q:"Match each idea to its example from the lesson.", pairs:[
       ["Dutch disease","A gas boom makes a country’s other exports expensive","Named after the Netherlands after its 1959 gas finds."],
       ["Sovereign wealth fund","Norway saves government oil income and invests it abroad","A state savings fund for resource income."],
       ["Shared ownership of a mine","Botswana and De Beers run diamond mining together","Botswana kept a share of the business and its income."],
       ["Buying a resource from a neighbor","Singapore buys water from Malaysia’s Johor River","Trade moves resources from where they are to where they are needed."]
     ]},
-    {id:"e2u24-l2-x5", after:4, type:"spot", q:"A school essay about the resource curse. Tap the claims that go further than the evidence in the lesson.", ask:"goes beyond the evidence", parts:[
+    {id:"e2u24-l2-x5", after:5, type:"spot", q:"A school essay about the resource curse. Tap the claims that go further than the evidence in the lesson.", ask:"goes beyond the evidence", parts:[
       "Many countries that depended on oil or minerals grew more slowly than similar countries. ",
       {t:"This proves that resources always make a country poorer.", flag:true, why:"Researchers describe a pattern with exceptions. “Always” and “proves” go too far."},
       " ",
@@ -228,7 +257,7 @@ ICA.addUnit({
       " ",
       {t:"Dutch disease can make other exports more expensive.", flag:false, why:"This is the mechanism the lesson describes."}
     ]},
-    {id:"e2u24-l2-x6", after:4, type:"explain", q:"Explain why the benefits and the costs of a mined resource often end up in different places. Use one example from the lesson.", size:"2–4 sentences", model:"The resource is sold and used far from the mine, so the income and the products travel to buyers and companies elsewhere. The dust, water use, lost land or dangerous work stay with the people who live near the mine. In the DRC, cobalt dug by hand, sometimes by children, ended up in batteries sold around the world. Supply-chain checks and transparency rules try to make companies and governments answer for those local costs.", points:["Says the products and income travel away from the mine","Names local costs such as pollution, water use or unsafe work","Gives a real example (DRC cobalt, Atacama lithium or Nauru)","Mentions a way to hold someone accountable"]}
+    {id:"e2u24-l2-x6", after:5, type:"explain", q:"Explain why the benefits and the costs of a mined resource often end up in different places. Use one example from the lesson.", size:"2–4 sentences", model:"The resource is sold and used far from the mine, so the income and the products travel to buyers and companies elsewhere. The dust, water use, lost land or dangerous work stay with the people who live near the mine. In the DRC, cobalt dug by hand, sometimes by children, ended up in batteries sold around the world. Supply-chain checks and transparency rules try to make companies and governments answer for those local costs.", points:["Says the products and income travel away from the mine","Names local costs such as pollution, water use or unsafe work","Gives a real example (DRC cobalt, Atacama lithium or Nauru)","Mentions a way to hold someone accountable"]}
    ],
    apply:{
     intro:"Follow one resource from where it is taken to where it is used. Reading and noting only.",
@@ -260,6 +289,14 @@ ICA.addUnit({
      "Tell the two kinds of water scarcity apart, and name who was responsible for a major water disaster"
    ],
    learn:[
+    {h:"Day Zero in Cape Town", body:[
+      {lead:"In January 2018, the city government of Cape Town, South Africa, warned its people that the taps might soon run dry."},
+      "After three dry years, the dams that supplied the city were very low. Officials gave a name to the day when they would fall to about 13.5% full: **Day Zero**.",
+      "On Day Zero, water to most homes would be cut off. People would line up at about 200 collection points for a ration of 25 liters each per day.",
+      "From February 1, 2018, each person was asked to use no more than 50 liters a day. Families saved shower water to flush toilets. Farms that used the same dams also faced deep cuts.",
+      "Day Zero never came. Water use in the city fell to about half of what it had been before the drought, and winter rains refilled the dams.",
+      "A large, modern city had come within months of running out of water. Was there too little water, or too little planning? This lesson gives you the tools to answer."
+    ]},
     {h:"The water cycle", body:[
       {lead:"The water in your glass today may once have been in a cloud over another continent, or in a glacier thousands of years ago. Water is always moving."},
       "The **[[water-cycle|water cycle]]** is the continuous movement of water between the oceans, the air and the land. The sun’s heat drives it, and gravity pulls water back down.",
@@ -299,6 +336,9 @@ ICA.addUnit({
       "Not every water shortage has the same cause. Researchers at the International Water Management Institute separate two kinds:",
       {table:[["Kind","What is missing","Example"],["[[physical-water-scarcity|Physical scarcity]]","Not enough water in the place for all uses","Desert countries of the Arabian Peninsula, which rely heavily on desalination"],["[[economic-water-scarcity|Economic scarcity]]","Enough water nearby, but not the pipes, pumps, storage or money to use it","Many rural areas in sub-Saharan Africa"]]},
       "The difference matters for solutions. Where water is short, people must save it, reuse it or make new water, for example from the sea. Where money is short, people need wells, pipes, treatment and repairs.",
+      {h:"Cape Town: which kind of scarcity?"},
+      "Cape Town in 2018 was mainly **physical scarcity**: three dry years left too little water in the dams. But researchers also asked about decisions. In South Africa, the city and the national government share responsibility for water supply. Critics argued that new sources, such as groundwater, reuse and desalination, should have been planned earlier.",
+      {table:[["When", "What happened"], ["2015–2017", "Three years of low rainfall in the region"], ["January 2018", "The city announces Day Zero plans: taps off at about 13.5% dam levels, and 25 liters per person a day at about 200 collection points"], ["February 1, 2018", "Limit of 50 liters per person per day"], ["Mid-2018", "Water saving has already pushed Day Zero back. Winter rains refill the dams, and Day Zero never comes"]]},
       "The WHO and UNICEF report that in **2024**, **2.1 billion** people, about one in four, still had no safely managed drinking water: clean water at home, available when needed. **3.4 billion** had no safely managed toilets and sewage systems. Since 2010 the UN has recognized safe water and sanitation as a [[human-right-to-water|human right]]. Many experts want each river basin managed as one connected system. This is called [[iwrm|integrated water resources management]]."
     ]},
     {h:"When withdrawals outrun a sea: the Aral Sea", body:[
@@ -306,6 +346,10 @@ ICA.addUnit({
       "The lake shrank year after year. NASA’s satellite images show that by 2014 the eastern part of the South Aral Sea had dried completely. The fishing industry collapsed. Wind blew salty dust, mixed with farm chemicals, off the dry lakebed, and it harmed people’s health and damaged fields.",
       "Responsibility here is clear: it was a central government decision to use the rivers for irrigation. Planners expected the lake to shrink, and they accepted that cost in return for more cotton. After the Soviet Union ended in 1991, the new states inherited the damage. Kazakhstan, with World Bank support, finished the Kok-Aral dam in 2005 to save the northern part. Water levels there rose again and fishing returned.",
       {key:"Water stress has causes that can be measured and decisions that can be named. A geographer asks both how much water is used and who decided how to use it."}
+    ]},
+    {h:"Where you’ll see this", body:[
+      "Water stress is easy to forget when water comes out of a tap. Here are places where it shows.",
+      {table:[["Where", "What to notice"], ["**Water risk maps**", "The *Aqueduct Water Risk Atlas* from the World Resources Institute, a research organization, is free online. It shows water stress by river basin, so you can see differences inside one country."], ["**Drought maps**", "Many national weather services publish drought maps. The *US Drought Monitor*, for example, updates its map every week."], ["**Your food**", "Food carries virtual water. According to the Water Footprint Network, producing 1 kg of beef takes about 15,000 liters of water on average, far more than 1 kg of wheat or vegetables."], ["**Online services**", "Data centers that run websites and AI often use water to cool their computers. Some companies now report this water use in yearly sustainability reports."]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Most fresh water is in rivers and lakes.","About 69% is in ice and about 30% is underground; surface water is about 1.2%."],["Households use most of the world’s water.","Agriculture takes about 72% of withdrawals worldwide (FAO, 2023)."],["Water shortage always means there is no water.","Economic scarcity means water is nearby but the infrastructure to use it is missing."],["A country can’t use more than 100% of its renewable water.","It can for a time, by pumping fossil groundwater or desalinating sea water."]]}
@@ -315,38 +359,38 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u24-l3-x1", after:0, type:"order", q:"Put the steps of the water cycle in order, starting from the sea.", items:[
+    {id:"e2u24-l3-x1", after:1, type:"order", q:"Put the steps of the water cycle in order, starting from the sea.", items:[
       {t:"The sun heats the sea and water evaporates", why:"The sun’s energy starts the cycle."},
       {t:"Rising vapor cools and condenses into clouds", why:"Cooler air can hold less vapor, so drops form."},
       {t:"Drops join and fall as rain or snow", why:"This is precipitation."},
       {t:"Water flows over the land or soaks into the ground", why:"Runoff and infiltration move it on."},
       {t:"Rivers and groundwater carry it back to the sea", why:"The cycle returns to its start."}
     ]},
-    {id:"e2u24-l3-x2", after:1, type:"mcq", q:"Where is most of the fresh water that people can reach and pump?", options:[
+    {id:"e2u24-l3-x2", after:2, type:"mcq", q:"Where is most of the fresh water that people can reach and pump?", options:[
       {t:"In rivers, because they flow all year", why:"Rivers hold a tiny share of fresh water, even though we see them most."},
       {t:"Underground, as groundwater", ok:true, why:"Right. About 30% of fresh water is groundwater; most of the rest is ice, which people can’t easily use."},
       {t:"In clouds", why:"The air holds very little water at any moment."},
       {t:"In lakes", why:"Lakes are part of the small surface share, about 1.2% of fresh water."}
     ]},
-    {id:"e2u24-l3-x3", after:3, type:"number", q:"An invented country has 120 km³ of renewable fresh water a year. Rivers need 40 km³ for environmental flows. People withdraw 100 km³ a year. What is its level of water stress?", answer:125, tol:0, unit:"%", why:"Usable water = 120 − 40 = 80 km³. Stress = 100 ÷ 80 × 100 = **125%**: **critical**. The country must be using fossil groundwater, desalination or reuse.", wrongs:[
+    {id:"e2u24-l3-x3", after:4, type:"number", q:"An invented country has 120 km³ of renewable fresh water a year. Rivers need 40 km³ for environmental flows. People withdraw 100 km³ a year. What is its level of water stress?", answer:125, tol:0, unit:"%", why:"Usable water = 120 − 40 = 80 km³. Stress = 100 ÷ 80 × 100 = **125%**: **critical**. The country must be using fossil groundwater, desalination or reuse.", wrongs:[
       {v:83.3, tol:0.1, why:"That divides by 120. You forgot to subtract the 40 km³ for environmental flows."},
       {v:62.5, tol:0.1, why:"That adds the environmental flows (100 ÷ 160). They must be subtracted."},
       {v:80, tol:0, why:"That is 80 ÷ 100: the usable water divided by withdrawals, the wrong way around."}
     ], hint2:"Subtract the environmental flows from renewable water first. Then divide withdrawals by the result."},
-    {id:"e2u24-l3-x4", after:3, type:"mcq", q:"A country’s water stress is 45%. Which UN-Water category is it in?", options:[
+    {id:"e2u24-l3-x4", after:4, type:"mcq", q:"A country’s water stress is 45%. Which UN-Water category is it in?", options:[
       {t:"No stress", why:"No stress is below 25%."},
       {t:"Low", ok:true, why:"Correct. Low is 25–50%."},
       {t:"High", why:"High is 75–100%."},
       {t:"Critical", why:"Critical is above 100%."}
     ]},
-    {id:"e2u24-l3-x5", after:4, type:"sort", q:"Is each situation mainly physical or economic water scarcity?", buckets:["Physical scarcity","Economic scarcity"], items:[
+    {id:"e2u24-l3-x5", after:5, type:"sort", q:"Is each situation mainly physical or economic water scarcity?", buckets:["Physical scarcity","Economic scarcity"], items:[
       {t:"A desert country uses more water than rain and rivers supply each year", b:0, why:"There is not enough water in the place itself."},
       {t:"A village near a large river has no pump, pipe or treatment plant", b:1, why:"Water is close, but the means to use it safely are missing."},
       {t:"A city’s pipes are old and leak half of the treated water", b:1, why:"The problem is infrastructure and maintenance."},
       {t:"A region’s only aquifer holds fossil water that hardly refills", b:0, why:"The natural supply itself is limited."},
       {t:"Families walk to a distant well because a nearby borehole broke and was never repaired", b:1, why:"Water exists; money and maintenance are missing."}
     ]},
-    {id:"e2u24-l3-x6", after:5, type:"explain", q:"Explain how the Aral Sea shrank, and who was responsible.", size:"3–4 sentences", model:"In the 1960s, planners in the Soviet Union diverted the Amu Darya and Syr Darya rivers into canals to irrigate cotton and other crops. Less water reached the lake, so it shrank, and by 2014 the eastern South Aral Sea had dried up. Fishing collapsed and salty, polluted dust harmed people and fields. The cause was a government decision about how to use the rivers, and the new states inherited the damage after 1991.", points:["Names the river diversion for irrigation","Names the Soviet government’s planners as the decision-makers","Describes at least one effect (shrinking, fishing, dust)"]}
+    {id:"e2u24-l3-x6", after:6, type:"explain", q:"Explain how the Aral Sea shrank, and who was responsible.", size:"3–4 sentences", model:"In the 1960s, planners in the Soviet Union diverted the Amu Darya and Syr Darya rivers into canals to irrigate cotton and other crops. Less water reached the lake, so it shrank, and by 2014 the eastern South Aral Sea had dried up. Fishing collapsed and salty, polluted dust harmed people and fields. The cause was a government decision about how to use the rivers, and the new states inherited the damage after 1991.", points:["Names the river diversion for irrigation","Names the Soviet government’s planners as the decision-makers","Describes at least one effect (shrinking, fishing, dust)"]}
    ],
    apply:{
     intro:"Look at real water data. Reading and noting only.",
@@ -377,6 +421,13 @@ ICA.addUnit({
      "Weigh the evidence on whether shared rivers lead more often to conflict or to cooperation. Describe current disputes without taking sides"
    ],
    learn:[
+    {h:"The night the Rhine turned red", body:[
+      {lead:"Just after midnight on November 1, 1986, a fire broke out in a chemical warehouse of the company Sandoz at Schweizerhalle, near Basel, Switzerland."},
+      "Sirens woke people in Basel. The authorities told them to stay indoors and keep their windows closed because of the smoke.",
+      "Firefighters sprayed huge amounts of water on the burning chemicals. That water, now full of pesticides and other poisons, ran into the Rhine. A red dye from the warehouse turned the river red.",
+      "The poison moved downstream, along the border between France and Germany and on toward the Netherlands. Very large numbers of eels and other fish died. Towns downstream stopped taking drinking water from the river for a time.",
+      "The fire started in one country, but the damage flowed through four. That is the problem of a shared river. This lesson comes back to the Rhine to see what the countries did next."
+    ]},
     {h:"Rivers don’t stop at borders", body:[
       {lead:"Rain that falls on a mountain in one country can flow through three more countries before it reaches the sea. Who does that water belong to?"},
       "A **[[river-basin|river basin]]** (also called a drainage basin or catchment) is all the land that drains into one river and its smaller branches. Rain that falls anywhere in the basin ends up in that river, unless it evaporates or soaks deep underground.",
@@ -399,6 +450,9 @@ ICA.addUnit({
         "**The Mekong (Southeast Asia).** Cambodia, Laos, Thailand and Viet Nam signed the Mekong Agreement in 1995 and set up the Mekong River Commission. China and Myanmar, the upstream countries, are dialogue partners but not members. Many dams have been built on the river since the 1990s, and downstream countries and scientists have raised concerns about fish and sediment.",
         "**The Indus (South Asia).** In 1960, India and Pakistan signed the Indus Waters Treaty, with help from the World Bank. It gave the three eastern rivers mainly to India and the three western rivers mainly to Pakistan. It lasted through several wars. In April 2025, India said it would hold the treaty “in abeyance”; Pakistan rejected that step and said the treaty can’t be changed by one side. See [[indus-waters-treaty]]."
       ]},
+      "The 1986 fire in the Rhine example above is the Sandoz fire from the start of this lesson. Later reviews found that the site had no basin to catch the water used to fight a fire, so it flowed straight into the river.",
+      {h:"The Rhine after Sandoz"},
+      {table:[["Year", "What happened"], ["1986", "The Sandoz fire; ministers of the Rhine countries meet in the following weeks"], ["1987", "The Rhine Action Programme sets a goal: salmon should return to the river by 2000"], ["1991", "Switzerland adopts new rules to prevent major chemical accidents"], ["1999", "The Rhine countries sign a new Convention on the Protection of the Rhine, in Bern"]]},
       "The Nile shows how hard agreement can be. Ethiopia built the Grand Ethiopian Renaissance Dam on the Blue Nile to produce electricity for its people, and officially opened it in September 2025. Egypt depends on the Nile for most of its fresh water, and it has said it fears less water will reach it, especially in drought years. Sudan has seen both benefits and risks. The three governments held many rounds of talks without a full agreement, and Egypt protested when the dam opened. This lesson describes their positions; it does not judge between them.",
       "The Tigris and the Euphrates (Middle East) show a similar pattern. Both rivers rise in Türkiye and flow through Syria and Iraq. Since the 1970s, all three countries have built dams. The largest upstream project is Türkiye’s Atatürk Dam on the Euphrates, which began filling in 1990 and stores water for power and irrigation. Syria and Iraq have raised concerns about how much water reaches them, especially in dry years. Some two-country agreements exist, but no agreement among all three covers the whole basin."
     ]},
@@ -409,6 +463,10 @@ ICA.addUnit({
       "The UN tracks this with SDG indicator 6.5.2. Its *Sustainable Development Goals Report 2025* looks at the **153** countries that share waters. Only **43** had working agreements for at least 90% of their shared basins. Two UN conventions set out general rules: the Water Convention (1992, opened to all countries in 2016) and the Watercourses Convention (1997, in force since 2014). Both ask countries to use shared water in a fair and reasonable way and to avoid causing significant harm to neighbors.",
       {key:"Shared rivers lead more often to talks and treaties than to war. Tension rises when a big change comes without an agreement to manage it."}
     ]},
+    {h:"Where you’ll see this", body:[
+      "Shared rivers reach people far from any border.",
+      {table:[["Where", "What to notice"], ["**Flood alerts**", "Rain far upstream can flood towns downstream days later. Google’s free *Flood Hub* website shows river flood forecasts for many countries, and many national agencies send flood warnings to phones."], ["**River data online**", "The Mekong River Commission and the Rhine commission publish river data and reports on their websites."], ["**Satellite images**", "NASA’s Earth Observatory website shows free satellite images of rivers, reservoirs and new dams, often within days of an event in the news."], ["**Online maps**", "Some online maps show disputed borders differently depending on the country where you open them. Check whose map you are reading."]]}
+    ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Most rivers stay inside one country.","Shared basins carry about 60% of the world’s freshwater flow (UN-Water, 2021)."],["Upstream countries can do whatever they like.","International rules ask for fair use and no significant harm, and many basins have treaties."],["Shared rivers usually lead to war.","Research finds cooperation more common than conflict, though tension is real."],["A dam always harms downstream countries.","A dam can store water for the dry season, but it can also trap sediment and change floods."]]}
     ]},
@@ -417,31 +475,31 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u24-l4-x1", after:0, type:"mcq", q:"Rain falls on a hillside. Which river basin is it part of?", options:[
+    {id:"e2u24-l4-x1", after:1, type:"mcq", q:"Rain falls on a hillside. Which river basin is it part of?", options:[
       {t:"The basin of the river that the hillside drains into", ok:true, why:"Right. A basin is all the land that drains into one river."},
       {t:"The basin of the country it is in", why:"Basins follow the shape of the land, not borders."},
       {t:"The basin of the nearest ocean", why:"Every river ends in a sea or lake, but geographers name basins by the river."},
       {t:"No basin at all, unless a river or stream crosses the hillside itself", why:"All land drains somewhere, so all land is in some basin."}
     ]},
-    {id:"e2u24-l4-x2", after:1, type:"sort", q:"Is each wish more typical of an upstream or a downstream country?", buckets:["Upstream","Downstream"], items:[
+    {id:"e2u24-l4-x2", after:2, type:"sort", q:"Is each wish more typical of an upstream or a downstream country?", buckets:["Upstream","Downstream"], items:[
       {t:"Build a dam to make electricity", b:0, why:"Dams are built where rivers drop steeply, often upstream."},
       {t:"Keep the mud that fertilizes floodplain fields", b:1, why:"Sediment trapped behind dams no longer reaches downstream fields."},
       {t:"Get early warning before water is released from a dam", b:1, why:"Sudden releases affect people downstream."},
       {t:"Use river water for new irrigation without asking neighbors", b:0, why:"Upstream countries can take water before it crosses the border."},
       {t:"Keep enough flow in the dry season for fishing", b:1, why:"Downstream fishing depends on the timing and amount of flow."}
     ]},
-    {id:"e2u24-l4-x3", after:1, type:"number", q:"An invented river carries 50 km³ a year across a border. Upstream irrigation takes an extra 8 km³ a year. By what percent does the flow reaching the downstream country fall?", answer:16, tol:0, unit:"%", why:"8 ÷ 50 × 100 = **16%**. The new flow is 42 km³.", wrongs:[
+    {id:"e2u24-l4-x3", after:2, type:"number", q:"An invented river carries 50 km³ a year across a border. Upstream irrigation takes an extra 8 km³ a year. By what percent does the flow reaching the downstream country fall?", answer:16, tol:0, unit:"%", why:"8 ÷ 50 × 100 = **16%**. The new flow is 42 km³.", wrongs:[
       {v:19.05, tol:0.1, why:"That divides by the new flow (8 ÷ 42). A percentage change is measured from the starting value, 50."},
       {v:84, tol:0, why:"That is the share of water that still arrives (42 ÷ 50). The question asks how much it fell."},
       {v:42, tol:0, why:"That is the new flow in km³, not the percent change."}
     ], hint2:"Divide the amount taken by the starting flow, then multiply by 100."},
-    {id:"e2u24-l4-x4", after:2, type:"match", q:"Match each basin to what the lesson says about it.", pairs:[
+    {id:"e2u24-l4-x4", after:3, type:"match", q:"Match each basin to what the lesson says about it.", pairs:[
       ["Rhine","A chemical fire in 1986 led to an action program and cleaner water","The Sandoz fire pushed governments to act together."],
       ["Senegal","Member states jointly own the main dams","OMVS shares costs and benefits."],
       ["Mekong","The upstream countries are dialogue partners, not members","China and Myanmar are not members of the Mekong River Commission."],
       ["Indus","A 1960 treaty divided the eastern and western rivers","The World Bank helped India and Pakistan reach it."]
     ]},
-    {id:"e2u24-l4-x5", after:3, type:"spot", q:"A news article about shared rivers. Tap the claims that the evidence in the lesson does **not** support.", ask:"not supported", parts:[
+    {id:"e2u24-l4-x5", after:4, type:"spot", q:"A news article about shared rivers. Tap the claims that the evidence in the lesson does **not** support.", ask:"not supported", parts:[
       {t:"Most countries depend on water that crosses a border.", flag:false, why:"153 countries share basins, which carry about 60% of freshwater flow."},
       " ",
       {t:"History shows that shared rivers usually end in war.", flag:true, why:"Wolf and colleagues found cooperative events more common, and no modern war fought only over water."},
@@ -452,7 +510,7 @@ ICA.addUnit({
       " ",
       {t:"Only 43 of the 153 sharing countries had working agreements for most of their shared water.", flag:false, why:"This is the figure in the SDG Report 2025."}
     ]},
-    {id:"e2u24-l4-x6", after:3, type:"explain", q:"Why do shared rivers lead more often to cooperation than to war? Use the research and one example from the lesson.", size:"3–4 sentences", model:"Countries that share a river depend on each other: downstream needs flow and warnings, upstream needs markets for power and peace with neighbors. Aaron Wolf and colleagues found that cooperative events, such as treaties and data sharing, outnumbered conflictive ones. Agreements like the Senegal River organization, where countries jointly own the dams, give a way to settle problems. Tension is more likely when a big change happens without such an agreement.", points:["Mentions mutual dependence or shared interests","Cites the research finding on cooperation","Gives a real agreement as an example","Notes the role of institutions when big changes happen"]}
+    {id:"e2u24-l4-x6", after:4, type:"explain", q:"Why do shared rivers lead more often to cooperation than to war? Use the research and one example from the lesson.", size:"3–4 sentences", model:"Countries that share a river depend on each other: downstream needs flow and warnings, upstream needs markets for power and peace with neighbors. Aaron Wolf and colleagues found that cooperative events, such as treaties and data sharing, outnumbered conflictive ones. Agreements like the Senegal River organization, where countries jointly own the dams, give a way to settle problems. Tension is more likely when a big change happens without such an agreement.", points:["Mentions mutual dependence or shared interests","Cites the research finding on cooperation","Gives a real agreement as an example","Notes the role of institutions when big changes happen"]}
    ],
    apply:{
     intro:"Look at one shared river with a geographer’s eye. Reading and noting only; describe positions without taking sides.",
@@ -483,6 +541,13 @@ ICA.addUnit({
      "Describe the debate over large land deals, giving each side’s case"
    ],
    learn:[
+    {h:"A sea of plastic", body:[
+      {lead:"From space, part of the coast of Almería, in southern Spain, looks as if it is covered with snow."},
+      "It is not snow. It is plastic: the roofs of a huge area of greenhouses, packed so close together that they form one shining sheet.",
+      "NASA has published satellite images of the area taken decades apart. The oldest show only a few patches of greenhouses. Newer ones show them stretching for kilometers along the coast.",
+      "Inside, farmers grow tomatoes, peppers, cucumbers and melons. In winter, trucks carry much of the harvest north to buyers across Europe. Almería is one of the driest parts of Europe, so the farms pump much of their water from underground.",
+      "Why grow vegetables here, so far from the cities that eat them? To answer, you need to know what decides how land is used. That is this lesson."
+    ]},
     {h:"How much land we farm", body:[
       {lead:"Look at the world from space and you will see more farmland than cities, deserts or ice. Farming is the biggest way people change the land."},
       "The FAO counts about **4.8 billion hectares** of **agricultural land** in the world, about a third of all land. A hectare is 100 by 100 meters, about the size of a large sports field. About one-third of agricultural land is **cropland**, used for crops such as rice, wheat, maize and vegetables. About two-thirds is **meadows and pasture**, where animals graze.",
@@ -502,6 +567,9 @@ ICA.addUnit({
     ]},
     {h:"The von Thünen model", body:[
       "In 1826 Johann Heinrich von Thünen published *The Isolated State*. He imagined one market town on a flat, even plain, with no rivers or roads and the same soil everywhere. Farmers carry produce to town by cart, and transport cost rises with distance.",
+      {h:"The farmer behind the model"},
+      {table:[["", "Von Thünen"], ["Who", "Johann Heinrich von Thünen (1783–1850), a landowner in Mecklenburg, in northern Germany"], ["His farm", "Tellow, an estate he ran from 1810 until his death; the manor house is now a museum about him"], ["His evidence", "Years of careful accounts from his own farm: costs, yields, prices and the cost of carting grain to market"], ["His book", "*The Isolated State*, first part published in 1826"]]},
+      "So the model was not only a thought experiment. Von Thünen built it partly from his own farm’s numbers.",
       "He asked: which crop earns the most from a hectare at each distance? His answer was a set of rings, the **[[von-thunen-model|von Thünen model]]**.",
       {fig:'<svg viewBox="0 0 340 382"><circle class="d-soft" cx="170" cy="150" r="140" stroke-width="2"/><circle class="d-gold" cx="170" cy="150" r="104" stroke-width="2"/><circle class="d-sage" cx="170" cy="150" r="70" stroke-width="2"/><circle class="d-lup" cx="170" cy="150" r="38" stroke-width="2"/><circle class="d-inkf" cx="170" cy="150" r="7"/><text x="170" y="134" text-anchor="middle">1</text><text x="170" y="96" text-anchor="middle">2</text><text x="170" y="64" text-anchor="middle">3</text><text x="170" y="28" text-anchor="middle">4</text><text class="s" x="182" y="155">town</text><text class="s" x="20" y="316">1 Vegetables and dairy: spoil fast</text><text class="s" x="20" y="334">2 Forest: wood is heavy to carry</text><text class="s" x="20" y="352">3 Grain: keeps well, cheaper to carry</text><text class="s" x="20" y="370">4 Grazing: animals walk to market</text></svg>', alt:"Four rings around a central market town. Ring 1, closest: vegetables and dairy, because they spoil fast. Ring 2: forest, because wood is heavy to carry. Ring 3: grain, because it keeps well and costs less to carry. Ring 4, outermost: grazing, because animals walk to market.", cap:"Von Thünen’s rings: the further from the market, the cheaper a product must be to carry."},
       "The logic is a contest for land. Each use can pay a certain amount for a hectare, called its **land rent**. Near town, crops that give a lot of money per hectare but cost a lot to carry win. Further out, cheap-to-carry crops win, because transport eats less of their profit.",
@@ -510,6 +578,7 @@ ICA.addUnit({
     {h:"What the model still shows, and its limits", body:[
       "Von Thünen’s world had carts, not refrigerated trucks and container ships. Today, flowers from Kenya and berries from Peru can reach Europe by air in a day. So the rings are much less neat.",
       "But the logic still appears. Around many fast-growing cities, such as Accra, Hanoi or Lima, farmers grow vegetables, raise chickens and keep dairy cows on the city edge. Buyers are close, and the food spoils fast. Geographers call this **peri-urban agriculture**.",
+      "Almería, from the start of this lesson, shows how the rings have stretched. Refrigerated trucks carry its vegetables thousands of kilometers. Its warm, sunny winters give it an advantage that outweighs the cost of distance.",
       "The model has clear limits:",
       {list:[
         "Real land is not flat or even. Rivers, hills and soils change the pattern.",
@@ -530,6 +599,10 @@ ICA.addUnit({
       "In late 2008, news reports revealed a plan for a South Korean company, Daewoo Logistics, to rent about 1.3 million hectares in Madagascar. It led to protests, and Madagascar’s new government cancelled it in 2009. In 2012, governments agreed a set of FAO guidelines on land rights. They ask states and investors to respect the rights people already have, including rights based on custom.",
       {key:"A farming map shows climate and soil, but also transport, markets, policies and who holds land rights."}
     ]},
+    {h:"Where you’ll see this", body:[
+      "Land use is visible in your food and on your screen.",
+      {table:[["Where", "What to notice"], ["**Food labels**", "Fresh fruit and vegetables in many shops show the country they came from. Compare where the same food comes from in summer and in winter."], ["**Markets near cities**", "Farmers’ markets and farm shops on the edge of cities are often peri-urban agriculture in action."], ["**Satellite maps**", "Free map apps with a satellite view show field patterns, greenhouses and round irrigated fields. Look at the land around a city and see whether it changes with distance."], ["**Land deals**", "The Land Matrix website is free. It lists large land deals by country, with sources."]]}
+    ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Most farmland grows crops for people to eat.","About two-thirds of agricultural land is meadow and pasture for animals (FAO)."],["Subsistence farming is always unproductive.","Systems like wet-rice farming are very intensive and can feed many people per hectare."],["The von Thünen model is out of date and useless.","Its rings are less neat today, but the logic of transport cost still shapes land near cities."],["Large land deals are simply good or simply bad.","Supporters point to investment; critics point to lost land rights. Outcomes depend on each case."]]}
     ]},
@@ -538,38 +611,38 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u24-l5-x1", after:1, type:"sort", q:"Is each farm mainly intensive or extensive?", buckets:["Intensive","Extensive"], items:[
+    {id:"e2u24-l5-x1", after:2, type:"sort", q:"Is each farm mainly intensive or extensive?", buckets:["Intensive","Extensive"], items:[
       {t:"A heated greenhouse growing tomatoes all year", b:0, why:"Much money and energy go into a small area."},
       {t:"A cattle station of 5,000 hectares in dry inland Australia", b:1, why:"Huge area, few inputs per hectare."},
       {t:"Wet-rice paddies harvested three times a year", b:0, why:"Lots of labor and water on small plots."},
       {t:"Sheep grazing across open highland pasture", b:1, why:"Animals spread over a large area with few inputs."},
       {t:"A small vegetable plot on a city edge, watered and weeded daily", b:0, why:"Much work on a small area near the market."}
     ]},
-    {id:"e2u24-l5-x2", after:1, type:"match", q:"Match each farming system to its description.", pairs:[
+    {id:"e2u24-l5-x2", after:2, type:"match", q:"Match each farming system to its description.", pairs:[
       ["Shifting cultivation","Clear a plot, farm it a few years, then let forest regrow","Common in rainforest areas."],
       ["Pastoralism","Herders move animals with the seasons to find grass and water","Fits drylands where crops often fail."],
       ["Plantation","A large estate growing one crop for export","Examples: tea, oil palm."],
       ["Mixed crop and livestock","Crops feed animals, and manure feeds the soil","Common in many temperate regions."]
     ]},
-    {id:"e2u24-l5-x3", after:2, type:"number", q:"Use the example’s vegetable figures (yield 10 t, price 300, cost 100, transport 10 per t per km). What is the land rent per hectare at 8 km from town?", answer:1200, tol:0, unit:"per hectare", why:"10 × (300 − 100) − 10 × 10 × 8 = 2,000 − 800 = **1,200**.", wrongs:[
+    {id:"e2u24-l5-x3", after:3, type:"number", q:"Use the example’s vegetable figures (yield 10 t, price 300, cost 100, transport 10 per t per km). What is the land rent per hectare at 8 km from town?", answer:1200, tol:0, unit:"per hectare", why:"10 × (300 − 100) − 10 × 10 × 8 = 2,000 − 800 = **1,200**.", wrongs:[
       {v:2000, tol:0, why:"That leaves out the transport cost. Subtract 10 × 10 × 8 = 800."},
       {v:2200, tol:0, why:"That uses price only (10 × 300) minus transport. Subtract the production cost first."},
       {v:1920, tol:0, why:"That subtracts transport for one tonne (10 × 8 = 80). Multiply by the yield of 10 tonnes too."}
     ], hint2:"First yield × (price − cost). Then subtract yield × transport rate × distance."},
-    {id:"e2u24-l5-x4", after:2, type:"mcq", q:"In von Thünen’s model, why is forest in the second ring, closer to town than grain?", options:[
+    {id:"e2u24-l5-x4", after:3, type:"mcq", q:"In von Thünen’s model, why is forest in the second ring, closer to town than grain?", options:[
       {t:"Wood was heavy and needed every day, so it was costly to carry far", ok:true, why:"Right. High transport cost per unit pushed firewood and timber close to town."},
       {t:"Trees grow better near towns because the soil there is richer and darker", why:"The model assumes the same soil everywhere; transport cost is the reason."},
       {t:"The law required forests near towns", why:"The model has no laws; it is built on transport cost alone."},
       {t:"Grain spoils faster than wood", why:"Grain keeps well, which is why it can go further out."}
     ]},
-    {id:"e2u24-l5-x5", after:4, type:"sort", q:"Which argument about large land deals does each statement belong to?", buckets:["Supporters’ case","Critics’ case"], items:[
+    {id:"e2u24-l5-x5", after:5, type:"sort", q:"Which argument about large land deals does each statement belong to?", buckets:["Supporters’ case","Critics’ case"], items:[
       {t:"The deal will build a road and an irrigation canal", b:0, why:"Supporters point to new investment in infrastructure."},
       {t:"Herders lost grazing land they had used for generations without a title", b:1, why:"Critics stress customary rights that were ignored."},
       {t:"New machinery and seeds will raise yields", b:0, why:"Supporters point to new technology."},
       {t:"Villagers were not consulted before the lease was signed", b:1, why:"Critics stress the lack of fair consultation."},
       {t:"The farm will employ hundreds of local workers", b:0, why:"Supporters point to jobs."}
     ]},
-    {id:"e2u24-l5-x6", after:3, type:"explain", q:"Explain why vegetable farms are often found close to cities, even today. Use the von Thünen logic.", size:"2–4 sentences", model:"Vegetables give a lot of money per hectare, but they spoil quickly and cost a lot to carry for each hectare grown. Close to the city, transport takes only a small part of the profit, so vegetables can pay the highest land rent. Further out, transport costs grow until crops like grain, which keep well and are cheap to carry, earn more. That is why peri-urban farms around cities like Accra or Hanoi grow vegetables and keep dairy animals.", points:["Mentions spoilage or high transport cost","Uses the idea of land rent or profit per hectare","Explains why cheaper-to-carry crops win further out","Gives an example or mentions peri-urban farming"]}
+    {id:"e2u24-l5-x6", after:4, type:"explain", q:"Explain why vegetable farms are often found close to cities, even today. Use the von Thünen logic.", size:"2–4 sentences", model:"Vegetables give a lot of money per hectare, but they spoil quickly and cost a lot to carry for each hectare grown. Close to the city, transport takes only a small part of the profit, so vegetables can pay the highest land rent. Further out, transport costs grow until crops like grain, which keep well and are cheap to carry, earn more. That is why peri-urban farms around cities like Accra or Hanoi grow vegetables and keep dairy animals.", points:["Mentions spoilage or high transport cost","Uses the idea of land rent or profit per hectare","Explains why cheaper-to-carry crops win further out","Gives an example or mentions peri-urban farming"]}
    ],
    apply:{
     intro:"Look at farming patterns with the ideas from this lesson. Observation and reading only.",
@@ -600,6 +673,13 @@ ICA.addUnit({
      "Describe today’s debate about how to raise food production, giving each side’s case"
    ],
    learn:[
+    {h:"A message in a wheat field", body:[
+      {lead:"On the morning of October 21, 1970, the plant scientist Norman Borlaug was at work in a wheat field near Mexico City when his wife, Margaret, came to find him."},
+      "She had news: he had won the Nobel Peace Prize. According to many accounts, he did not believe it at first.",
+      "The prize was for peace, not for science. The Nobel committee saw a link between hunger and conflict, and it honored a man who had spent most of his career breeding wheat.",
+      "Borlaug had worked in Mexico since the 1940s, crossing thousands of wheat plants to find ones that resisted disease and gave more grain.",
+      "His seeds, and others like them, changed how much food the world could grow. They also changed the land and water. This lesson weighs both."
+    ]},
     {h:"New seeds and a package", body:[
       {lead:"In the early 1960s, many experts feared large famines in South Asia. Within twenty years, India grew enough wheat and rice to stop depending on food aid. What happened?"},
       "The **[[green-revolution|Green Revolution]]** was a big rise in crop yields in many developing countries, mainly from the 1960s to the 1980s. The **yield** is the amount harvested from one hectare.",
@@ -609,6 +689,8 @@ ICA.addUnit({
         "**Rice:** the International Rice Research Institute (IRRI) in the Philippines released the variety IR8 in 1966. It became known as “miracle rice”.",
         "**China** developed its own high-yielding and hybrid rice, led in the 1970s by the scientist Yuan Longping."
       ]},
+      {h:"How Borlaug’s wheat reached South Asia"},
+      {table:[["Year", "What happened"], ["1963", "Borlaug visits India for the first time"], ["1965", "The first large shipments of Mexican dwarf wheat seed reach India and Pakistan"], ["1966", "India imports about 18,000 tonnes of the seed, one of the largest seed purchases ever made"], ["1968", "William Gaud of the US Agency for International Development uses the words “Green Revolution” in a speech"], ["1970", "Borlaug receives the Nobel Peace Prize"]]},
       "The seeds worked best as part of a **package**. It included chemical fertilizer, steady water from irrigation and pesticides. It also included government support, such as loans, fixed prices, roads and advice for farmers. Where any part was missing, yields rose much less."
     ]},
     {h:"The gains, in numbers", body:[
@@ -649,6 +731,10 @@ ICA.addUnit({
       "Many researchers think both sides have part of the answer. The right mix depends on the place. Two related ideas are [[food-security]], which means having enough safe, healthy food at all times, and [[food-sovereignty]], which means communities deciding how their own food is produced.",
       {key:"The Green Revolution fed hundreds of millions of people, and it also emptied aquifers and narrowed crop diversity. Both facts are part of the record."}
     ]},
+    {h:"Where you’ll see this", body:[
+      "The Green Revolution is part of everyday meals, and its data is open to anyone.",
+      {table:[["Where", "What to notice"], ["**Your bread, noodles and rice**", "Much of the wheat and rice eaten today comes from modern varieties descended from this breeding work."], ["**Food data**", "FAOSTAT, the FAO’s statistics website, is free. It shows crop yields by country and year, so you can see the Green Revolution in the numbers."], ["**Food prices**", "The FAO publishes a **Food Price Index** every month. News reports about food prices often use it."], ["**Groundwater from space**", "NASA’s GRACE satellites measure small changes in Earth’s gravity, which show where groundwater is falling. NASA publishes the maps free online."]]}
+    ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["The Green Revolution was just new seeds.","The seeds worked as part of a package with fertilizer, irrigation, pesticides and state support."],["Most of the extra food came from farming new land.","Area grew about 30%; most of the gain came from higher yields."],["It helped every region equally.","Irrigated Asian plains gained most; much of Africa gained little at first."],["Its costs mean it was a failure.","Most researchers accept both the large gains and the real costs; they debate the balance and the next steps."]]}
     ]},
@@ -657,18 +743,18 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u24-l6-x1", after:0, type:"mcq", q:"Why did short-stemmed wheat and rice matter so much?", options:[
+    {id:"e2u24-l6-x1", after:1, type:"mcq", q:"Why did short-stemmed wheat and rice matter so much?", options:[
       {t:"They could take more fertilizer without falling over", ok:true, why:"Right. Tall plants bent under heavy heads of grain; short, strong stems held them up."},
       {t:"They needed no water at all, so farmers could plant them in deserts and dry hills", why:"HYVs usually needed reliable water; irrigation was part of the package."},
       {t:"They were cheaper to harvest by hand", why:"The key change was how they used fertilizer, not harvesting cost."},
       {t:"They could grow in winter only", why:"Season was not the reason. Strong stems were."}
     ]},
-    {id:"e2u24-l6-x2", after:1, type:"number", q:"An invented district grew 1.5 times as much land under rice, and its rice production rose to 3.6 times the starting amount. By how many times did the yield per hectare rise?", answer:2.4, tol:0.01, unit:"times", why:"Yield = production ÷ area = 3.6 ÷ 1.5 = **2.4 times**.", wrongs:[
+    {id:"e2u24-l6-x2", after:2, type:"number", q:"An invented district grew 1.5 times as much land under rice, and its rice production rose to 3.6 times the starting amount. By how many times did the yield per hectare rise?", answer:2.4, tol:0.01, unit:"times", why:"Yield = production ÷ area = 3.6 ÷ 1.5 = **2.4 times**.", wrongs:[
       {v:2.1, tol:0.01, why:"That subtracts (3.6 − 1.5). Production is area × yield, so divide."},
       {v:5.4, tol:0.01, why:"That multiplies (3.6 × 1.5). Divide production by area to find yield."},
       {v:0.42, tol:0.01, why:"That divides area by production, the wrong way around."}
     ], hint2:"Production = area × yield, so yield = production ÷ area."},
-    {id:"e2u24-l6-x3", after:2, type:"sort", q:"Is each statement a gain or a cost of the Green Revolution, as the lesson describes it?", buckets:["Gain","Cost"], items:[
+    {id:"e2u24-l6-x3", after:3, type:"sort", q:"Is each statement a gain or a cost of the Green Revolution, as the lesson describes it?", buckets:["Gain","Cost"], items:[
       {t:"Less forest had to be cleared because yields rose", b:0, why:"This is land sparing."},
       {t:"Groundwater levels fell fast in northwest India", b:1, why:"Heavy pumping for irrigated rice and wheat drained aquifers."},
       {t:"Food prices fell over the long run", b:0, why:"Cheaper food helped poor buyers."},
@@ -676,19 +762,19 @@ ICA.addUnit({
       {t:"Extra nitrogen washed into rivers", b:1, why:"Fertilizer runoff pollutes water."},
       {t:"India stopped depending on food aid", b:0, why:"Higher wheat and rice harvests made this possible."}
     ]},
-    {id:"e2u24-l6-x4", after:2, type:"mcq", q:"Which policy, named in the lesson, made it almost costless for farmers in Punjab to pump groundwater?", options:[
+    {id:"e2u24-l6-x4", after:3, type:"mcq", q:"Which policy, named in the lesson, made it almost costless for farmers in Punjab to pump groundwater?", options:[
       {t:"A law that delays rice planting", why:"That 2009 law aimed to reduce pumping, not encourage it."},
       {t:"Free or cheap electricity for farm pumps", ok:true, why:"Correct. When power is free, farmers have little reason to save water."},
       {t:"A ban on fertilizer imports", why:"Fertilizer use grew; there was no such ban in the lesson."},
       {t:"A water treaty with a neighboring country that gave the state extra water every year", why:"The issue was groundwater pumping inside the state."}
     ]},
-    {id:"e2u24-l6-x5", after:3, type:"match", q:"Match each reason to why the first Green Revolution did less in much of sub-Saharan Africa.", pairs:[
+    {id:"e2u24-l6-x5", after:4, type:"match", q:"Match each reason to why the first Green Revolution did less in much of sub-Saharan Africa.", pairs:[
       ["Rain-fed farming","Little irrigation, so the water part of the package was missing","HYVs needed reliable water."],
       ["Different staple crops","Sorghum, millet, cassava and yams got less research","The early work focused on wheat and rice."],
       ["Weaker roads and credit","Farmers struggled to buy inputs and reach markets","The package needed support systems."],
       ["Varied growing conditions","One variety rarely fit a whole country","Soils and rain change over short distances."]
     ]},
-    {id:"e2u24-l6-x6", after:4, type:"explain", q:"A friend says: “The Green Revolution was a disaster.” Another says: “It was a pure success.” Explain what a balanced account would say.", size:"3–5 sentences", model:"A balanced account accepts both the gains and the costs. Cereal production in developing countries roughly tripled while cropland grew only about 30%, which fed many more people and spared forest. But the package also drained groundwater in places like northwest India, polluted water with fertilizer, and narrowed crop diversity. Gains were uneven: irrigated Asian plains gained most, much of Africa little. The debate today is about the right mix of new technology and agroecology for each place.", points:["Names at least one gain with evidence","Names at least one environmental or social cost","Mentions that effects differed by region or group","Avoids calling it simply good or bad"]}
+    {id:"e2u24-l6-x6", after:5, type:"explain", q:"A friend says: “The Green Revolution was a disaster.” Another says: “It was a pure success.” Explain what a balanced account would say.", size:"3–5 sentences", model:"A balanced account accepts both the gains and the costs. Cereal production in developing countries roughly tripled while cropland grew only about 30%, which fed many more people and spared forest. But the package also drained groundwater in places like northwest India, polluted water with fertilizer, and narrowed crop diversity. Gains were uneven: irrigated Asian plains gained most, much of Africa little. The debate today is about the right mix of new technology and agroecology for each place.", points:["Names at least one gain with evidence","Names at least one environmental or social cost","Mentions that effects differed by region or group","Avoids calling it simply good or bad"]}
    ],
    apply:{
     intro:"Look at yields and water with real data. Reading and noting only.",
@@ -718,6 +804,13 @@ ICA.addUnit({
      "Describe real cases of damage and of restoration, and name the decisions behind them"
    ],
    learn:[
+    {h:"Black Sunday", body:[
+      {lead:"On Sunday, April 14, 1935, a huge wall of dust rolled across the southern Great Plains of the United States."},
+      "People in Oklahoma, Kansas and Texas watched the afternoon sky turn black. Many could not see their own hands in front of their faces.",
+      "The day became known as **Black Sunday**. A reporter for the Associated Press, Robert Geiger, wrote about it the next day and used the words “dust bowl”. The name stuck.",
+      "That same spring, according to the US Department of Agriculture’s own history, dust from the plains darkened the sky over Washington, D.C. At the time, the soil scientist Hugh Hammond Bennett was asking members of Congress to act on soil erosion.",
+      "No new kind of disaster had hit the plains. The soil had been plowed, left bare and then hit by drought. This lesson explains how land wears out, and how it can recover."
+    ]},
     {h:"When land wears out", body:[
       {lead:"A field that fed a family for generations can, within a few years, grow only a thin crop. Nothing dramatic happened. The soil slowly lost what made it fertile."},
       "**[[land-degradation|Land degradation]]** is a decline in the land’s ability to grow plants, store water and support living things. It has several forms:",
@@ -757,6 +850,7 @@ ICA.addUnit({
         "**Dryland salinity, Australia.** Farmers in southwestern Australia and the Murray–Darling Basin cleared deep-rooted native vegetation for crops and pasture. Water tables rose and brought salt to the surface, damaging farmland, roads and rivers. Australian governments now fund replanting and salinity programs.",
         "**The Aral Sea region (Central Asia).** As Lesson 3 showed, Soviet irrigation for cotton dried the sea. Poorly drained irrigation also salted the surrounding fields, and salty dust blew onto farms."
       ]},
+      "Black Sunday, from the start of this lesson, came in the worst years of the Dust Bowl. Later in 1935, Congress created the Soil Conservation Service, and Hugh Hammond Bennett became its first head.",
       "In each case, people made reasonable-sounding choices for short-term gain, without counting the long-term cost to the land. And in each case, governments later had to pay for repair."
     ]},
     {h:"Restoring land", body:[
@@ -766,8 +860,14 @@ ICA.addUnit({
         "**China: the Loess Plateau.** The plateau’s fine yellow soil eroded badly. From 1994, a large project with World Bank support built terraces, planted trees and grass, and limited grazing on steep slopes. Erosion fell and farm incomes rose.",
         "**The Great Green Wall (Africa).** Launched by the African Union in 2007, it aims to restore land across the Sahel. Progress has been slower than planned, and planners shifted from planting a single line of trees to supporting many local restoration methods."
       ]},
+      {h:"Niger’s trees: a closer look"},
+      {table:[["", "Farmer-managed natural regeneration in Niger"], ["Who", "Farmers in southern Niger, working from 1983 with Tony Rinaudo, an Australian agricultural scientist with a Christian aid group"], ["What they did", "Instead of clearing the living tree stumps in their fields, they protected the shoots that grew from them, and pruned them into trees"], ["Why it worked", "The roots were already there, so the trees grew back fast and cheaply. Changes to forestry rules let farmers use the trees they grew"], ["Results", "Researchers estimate that about 5 million hectares in Niger re-greened, with roughly 200 million more trees"], ["Recognition", "Rinaudo received the Right Livelihood Award in 2018"]]},
       "One SDG target (15.3) aims for “land degradation neutrality” by 2030. This means that any new damage to land should be balanced by repair somewhere else.",
       {key:"Desertification is not sand on the march. It is land wearing out in dry places, through drought and decisions together, and people can reverse it."}
+    ]},
+    {h:"Where you’ll see this", body:[
+      "Land degradation can seem far away, but it reaches screens and skies.",
+      {table:[["Where", "What to notice"], ["**Dust in the forecast**", "Dust from the Sahara often crosses the Atlantic to the Caribbean and the Americas, and blows north to Europe. Air quality apps and the EU’s Copernicus Atmosphere Monitoring Service show dust forecasts free of charge."], ["**Satellite images**", "NASA’s free *Worldview* website shows satellite images of the whole Earth for each day, including dust storms."], ["**Measuring land**", "*Trends.Earth*, a free tool from Conservation International and partners, helps countries measure land degradation for SDG target 15.3."], ["**News headlines**", "When a story says “the desert is spreading”, check whether it means sand dunes or the UN’s meaning: land losing its ability to grow plants."]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Desertification means deserts spreading outward.","It is land degradation in drylands, which can happen far from deserts."],["It is caused only by climate.","The UN definition names both climate variations and human activities."],["It is caused only by local farmers.","Prices, government policies, land rights and drought shape what farmers do."],["Degraded land is lost forever.","Cases in Niger and on China’s Loess Plateau show large recoveries."]]}
@@ -777,24 +877,24 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u24-l7-x1", after:0, type:"match", q:"Match each form of land degradation to what happens.", pairs:[
+    {id:"e2u24-l7-x1", after:1, type:"match", q:"Match each form of land degradation to what happens.", pairs:[
       ["Soil erosion","Wind or water carries away topsoil","The most fertile layer is lost."],
       ["Salinization","Salt builds up until crops can’t grow","Often from irrigation without drainage."],
       ["Compaction","Soil is pressed so water and roots can’t get in","Heavy machines or many animals cause it."],
       ["Nutrient loss","Crops take out nutrients that are not replaced","Yields fall without manure or fertilizer."]
     ]},
-    {id:"e2u24-l7-x2", after:1, type:"mcq", q:"A field 300 km from the nearest desert loses its plant cover after years of drought and heavy grazing. Is this desertification under the UN definition?", options:[
+    {id:"e2u24-l7-x2", after:2, type:"mcq", q:"A field 300 km from the nearest desert loses its plant cover after years of drought and heavy grazing. Is this desertification under the UN definition?", options:[
       {t:"Yes, if the area is a dryland, because it is land degradation from climate and human causes", ok:true, why:"Right. Distance from a desert does not matter; drylands and degradation do."},
       {t:"No, because desertification only happens at the edge of a desert that is spreading outward over farmland", why:"Desertification is not deserts spreading. It can happen far from any desert."},
       {t:"No, because humans were involved", why:"The definition includes human activities as a cause."},
       {t:"Only if sand dunes from a real desert have moved in and covered the whole field", why:"Dunes are not required; the loss of productivity is the point."}
     ]},
-    {id:"e2u24-l7-x3", after:2, type:"number", q:"An invented field loses 8 tonnes of soil per hectare per year, and soil forms at 1 tonne per hectare per year. A 1 cm layer weighs about 130 tonnes per hectare. How many years until the field loses 1 cm of topsoil? Round to one decimal place.", answer:18.6, tol:0.1, unit:"years", why:"Net loss = 8 − 1 = 7 t/ha/yr. Years = 130 ÷ 7 ≈ **18.6 years**.", wrongs:[
+    {id:"e2u24-l7-x3", after:3, type:"number", q:"An invented field loses 8 tonnes of soil per hectare per year, and soil forms at 1 tonne per hectare per year. A 1 cm layer weighs about 130 tonnes per hectare. How many years until the field loses 1 cm of topsoil? Round to one decimal place.", answer:18.6, tol:0.1, unit:"years", why:"Net loss = 8 − 1 = 7 t/ha/yr. Years = 130 ÷ 7 ≈ **18.6 years**.", wrongs:[
       {v:16.3, tol:0.1, why:"That is 130 ÷ 8. You forgot to subtract the 1 tonne of new soil."},
       {v:14.4, tol:0.1, why:"That is 130 ÷ 9. New soil slows the loss, so subtract it instead of adding."},
       {v:130, tol:0, why:"That is the weight of the layer, not the number of years."}
     ], hint2:"Find the net loss first (loss minus formation). Then divide 130 by it."},
-    {id:"e2u24-l7-x4", after:3, type:"sort", q:"Which of these measures protect soil, and which make erosion worse?", buckets:["Protects soil","Makes erosion worse"], items:[
+    {id:"e2u24-l7-x4", after:4, type:"sort", q:"Which of these measures protect soil, and which make erosion worse?", buckets:["Protects soil","Makes erosion worse"], items:[
       {t:"Building terraces on a steep slope", b:0, why:"Terraces slow water running downhill."},
       {t:"Plowing straight up and down a hill", b:1, why:"Furrows down the slope channel water and soil downhill."},
       {t:"Leaving crop remains on the field after harvest", b:0, why:"They cover and hold the soil."},
@@ -802,13 +902,13 @@ ICA.addUnit({
       {t:"Planting rows of trees as windbreaks", b:0, why:"Windbreaks slow wind erosion."},
       {t:"Clearing deep-rooted native plants on salt-prone land", b:1, why:"In Australia this raised water tables and brought salt up."}
     ]},
-    {id:"e2u24-l7-x5", after:4, type:"order", q:"Put the events of the Dust Bowl story in order.", items:[
+    {id:"e2u24-l7-x5", after:5, type:"order", q:"Put the events of the Dust Bowl story in order.", items:[
       {t:"High wheat prices and land policies encourage plowing of grassland", why:"The grass that held the soil was removed first."},
       {t:"Severe drought hits the southern Great Plains in the 1930s", why:"Drought dried the bare, plowed soil."},
       {t:"Dust storms carry away topsoil and many families leave", why:"Wind took the exposed soil."},
       {t:"Congress creates the Soil Conservation Service in 1935", why:"The government responded with soil protection programs."}
     ]},
-    {id:"e2u24-l7-x6", after:4, type:"explain", q:"Explain why it is misleading to blame desertification only on the weather, or only on local farmers.", size:"3–4 sentences", model:"Desertification comes from climate and land use working together: drought weakens plants, and heavy grazing or plowing leaves soil bare, so the loop gets worse. Farmers’ choices are shaped by prices, government policies and land rights. The Dust Bowl, for example, followed high wheat prices and land policies that encouraged plowing, then a drought. Restoration in Niger worked partly because forestry rules changed to give farmers rights to their trees.", points:["Says climate and human activity both play a part","Explains that policies, prices or rights shape farmers’ decisions","Gives a real example","Avoids blaming a group’s character"]}
+    {id:"e2u24-l7-x6", after:5, type:"explain", q:"Explain why it is misleading to blame desertification only on the weather, or only on local farmers.", size:"3–4 sentences", model:"Desertification comes from climate and land use working together: drought weakens plants, and heavy grazing or plowing leaves soil bare, so the loop gets worse. Farmers’ choices are shaped by prices, government policies and land rights. The Dust Bowl, for example, followed high wheat prices and land policies that encouraged plowing, then a drought. Restoration in Niger worked partly because forestry rules changed to give farmers rights to their trees.", points:["Says climate and human activity both play a part","Explains that policies, prices or rights shape farmers’ decisions","Gives a real example","Avoids blaming a group’s character"]}
    ],
    apply:{
     intro:"Look for signs of land degradation and restoration. Observation and reading only.",
@@ -839,6 +939,13 @@ ICA.addUnit({
      "Explain which policies and actors have slowed or sped up deforestation, with named cases"
    ],
    learn:[
+    {h:"A rubber tapper in Acre", body:[
+      {lead:"On the evening of December 22, 1988, Chico Mendes stepped out of the back door of his house in Xapuri, in the Brazilian state of Acre, and was shot dead."},
+      "Mendes was a rubber tapper. He earned his living by collecting latex from wild rubber trees, without cutting the forest down. He led the local rubber tappers’ union.",
+      "With other tappers and their families, he had stood in front of work crews to stop ranchers from clearing the forest. They called these peaceful protests **empates**, or “standoffs”.",
+      "In 1990, a court convicted a local rancher, Darly Alves da Silva, and his son, Darci, of the murder. The same year, the Brazilian government created the Chico Mendes Extractive Reserve, where local people may use the forest but not clear it.",
+      "His death made news around the world. It also raised the questions of this lesson: who clears forests, who tries to keep them, and who decides?"
+    ]},
     {h:"What forests do", body:[
       {lead:"A forest is a factory, a water tower and a home at the same time. What is lost when it is cut down?"},
       "FAO’s *Global Forest Resources Assessment 2025* (FRA 2025) counts **4.14 billion hectares** of forest, about **32%** of the world’s land. Nearly half is in the tropics.",
@@ -872,6 +979,10 @@ ICA.addUnit({
         "By **2012**, yearly clearing had fallen by roughly four-fifths from the 2004 level, while farm output kept growing.",
         "Clearing rose again in the late 2010s and early 2020s, when enforcement was weakened and fewer fines were collected. It fell again from 2023, when the next government restored enforcement."
       ]},
+      {h:"Watching the Amazon from space"},
+      "Brazil’s policies depended on data. Its National Institute for Space Research (INPE) runs two satellite systems:",
+      {table:[["System", "What it does"], ["**PRODES**", "Measures yearly clear-cutting of the Brazilian Amazon from satellite images. It has given yearly figures since 1988"], ["**DETER**", "Since 2004, sends near-real-time alerts of new clearing, so that inspectors can act while it is happening"]]},
+      "Because the figures are public, journalists, researchers and citizens can check whether clearing is rising or falling.",
       "Other examples:",
       {list:[
         "**Indonesia** stopped new licenses to clear old forest and peatland in 2011. It made the halt permanent in 2019. In 2015, severe fires sent smoke across Southeast Asia. Afterward, Indonesian courts ordered several plantation companies to pay large fines for fires on their land.",
@@ -884,7 +995,12 @@ ICA.addUnit({
       "FRA counts forest by area. But a hectare of young plantation is not the same as a hectare of old natural forest. Plantations of one tree species store less carbon at first and support fewer species.",
       "Many countries have gained forest through planting or natural regrowth on abandoned farmland, including China, India and much of Europe. This is real and important. Geographers ask two more questions about every gain: what kind of forest it is, and whether forest loss has simply moved to another country through trade.",
       "Different sources can give different numbers, so read the definitions. FAO counts **forest** as a land use: land with trees that is not mainly used for farms or towns. Datasets built from satellite images ([[remote-sensing|remote sensing]], Unit 17), such as Global Forest Watch, measure **tree cover loss**, which also includes trees cut in plantations that will be replanted, and trees lost to fire or storms. So a country can show large tree cover loss but a small change in forest area. Neither number is wrong; they measure different things.",
+      "The reserve named after Chico Mendes, from the start of this lesson, is one example. In an extractive reserve, families keep the right to collect rubber, nuts and other products, and the forest stays standing.",
       "Indigenous peoples and local communities manage a large share of the world’s forests. Where the law protects their land rights, studies in Latin America and elsewhere often find less forest loss. Results vary by place."
+    ]},
+    {h:"Where you’ll see this", body:[
+      "Forests reach your shopping basket and your screen.",
+      {table:[["Where", "What to notice"], ["**Labels**", "An **FSC** label on paper or wood, or an **RSPO** label on products with palm oil, means the product was certified under that group’s rules. Read what each label does and does not promise."], ["**Ingredient lists**", "Palm oil is in many snacks, soaps and cosmetics. Soy is fed to many farm animals."], ["**Forest maps**", "Global Forest Watch, named above, is free. It shows tree cover loss and recent alerts for any country."], ["**Fire maps**", "NASA’s free *FIRMS* website shows fires detected by satellites around the world, often within hours."]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Net forest loss equals the area cut down.","About 10.9 million ha a year are cleared; the 4.12 million ha net loss is after new forest is counted (FRA 2025)."],["Logging for timber is the main cause.","Turning forest into farmland and pasture is the main driver worldwide."],["Deforestation is only the producing country’s responsibility.","Traders, buyers and importing countries share responsibility through supply chains."],["Any new forest replaces old forest fully.","Young plantations store less carbon and support fewer species than old natural forest."]]}
@@ -894,7 +1010,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u24-l8-x1", after:0, type:"sort", q:"Which service of a forest does each example show?", buckets:["Climate","Water","Livelihoods"], items:[
+    {id:"e2u24-l8-x1", after:1, type:"sort", q:"Which service of a forest does each example show?", buckets:["Climate","Water","Livelihoods"], items:[
       {t:"Carbon is stored in trunks, roots and soil", b:0, why:"Forests take in carbon dioxide and store carbon."},
       {t:"Forest slows heavy rain and keeps a stream flowing in the dry season", b:1, why:"Forests regulate runoff."},
       {t:"A family collects nuts and medicinal plants to sell", b:2, why:"Forest products give income."},
@@ -902,31 +1018,31 @@ ICA.addUnit({
       {t:"Vapor from the Amazon falls as rain further inland", b:1, why:"Forests return water to the air."},
       {t:"A village builds homes from local timber", b:2, why:"Forests provide materials."}
     ]},
-    {id:"e2u24-l8-x2", after:1, type:"number", q:"FRA 2025 reports that in the 1990s deforestation was 17.6 million ha a year and the net loss was 10.7 million ha a year. How much forest expansion per year does that imply?", answer:6.9, tol:0.05, unit:"million ha a year", why:"Net change = expansion − deforestation, so −10.7 = expansion − 17.6. Expansion = 17.6 − 10.7 = **6.9 million ha** a year.", wrongs:[
+    {id:"e2u24-l8-x2", after:2, type:"number", q:"FRA 2025 reports that in the 1990s deforestation was 17.6 million ha a year and the net loss was 10.7 million ha a year. How much forest expansion per year does that imply?", answer:6.9, tol:0.05, unit:"million ha a year", why:"Net change = expansion − deforestation, so −10.7 = expansion − 17.6. Expansion = 17.6 − 10.7 = **6.9 million ha** a year.", wrongs:[
       {v:28.3, tol:0.05, why:"That adds the two numbers. Expansion is the gap between deforestation and net loss."},
       {v:-6.9, tol:0.05, why:"Expansion is a gain, so it is positive. The net change is negative."},
       {v:10.7, tol:0, why:"That is the net loss itself, not the expansion."}
     ], hint2:"Expansion = deforestation − net loss."},
-    {id:"e2u24-l8-x3", after:1, type:"mcq", q:"A news headline says: “Only 4 million hectares of forest cut each year.” What is wrong with it?", options:[
+    {id:"e2u24-l8-x3", after:2, type:"mcq", q:"A news headline says: “Only 4 million hectares of forest cut each year.” What is wrong with it?", options:[
       {t:"About 4 million ha is the net loss; about 10.9 million ha a year are cleared", ok:true, why:"Right. The headline confuses net change with deforestation."},
       {t:"Nothing; it matches FAO’s figures exactly and uses the right word for them", why:"FAO reports 10.9 million ha of deforestation; 4.12 million ha is the net loss."},
       {t:"The real yearly figure is much larger: about 4 billion hectares of forest are cut each year", why:"4.14 billion ha is the total forest area, not the yearly loss."},
       {t:"Forests are growing, so nothing is cut", why:"The world still has a net loss and a large amount of clearing."}
     ]},
-    {id:"e2u24-l8-x4", after:2, type:"match", q:"Match each region to a main driver of deforestation named in the lesson.", pairs:[
+    {id:"e2u24-l8-x4", after:3, type:"match", q:"Match each region to a main driver of deforestation named in the lesson.", pairs:[
       ["Amazonia","Cattle pasture and soy farms","Farming for markets is the leading driver there."],
       ["Indonesia and Malaysia","Oil palm and pulpwood plantations","Fires on peat soils add to the damage."],
       ["Côte d’Ivoire and Ghana","Cocoa farms and small-scale farming","Much of the world’s cocoa comes from this region."],
       ["Gran Chaco","Farms moving into dry forests","Deforestation also happens in dry forests, not only rainforests."]
     ]},
-    {id:"e2u24-l8-x5", after:3, type:"order", q:"Put the events in Brazil’s Amazon in order.", items:[
+    {id:"e2u24-l8-x5", after:4, type:"order", q:"Put the events in Brazil’s Amazon in order.", items:[
       {t:"Yearly clearing is near a peak in 2004", why:"This was the starting point for the action plan."},
       {t:"Satellite alerts, inspections and fines are expanded", why:"The government’s plan began in 2004."},
       {t:"Soy traders agree not to buy from newly cleared land (2006)", why:"Buyers joined the effort."},
       {t:"Clearing falls by roughly four-fifths by 2012", why:"The combined measures worked."},
       {t:"Clearing rises again when enforcement is weakened", why:"The trend reversed in the late 2010s."}
     ]},
-    {id:"e2u24-l8-x6", after:3, type:"explain", q:"Who is responsible for deforestation linked to an export crop such as palm oil? Explain using the idea of a supply chain.", size:"3–4 sentences", model:"Responsibility is shared along the supply chain. The companies and people who clear the forest make the first decision, and governments set and enforce the rules on clearing and fires. Traders and buyers decide whether to buy from newly cleared land, as the soy moratorium showed. Importing countries’ demand pays for the crop, which is why the EU now requires proof that products were not grown on recently deforested land.", points:["Names producers or companies who clear","Names governments and their rules or enforcement","Names traders, buyers or importing countries","Gives a real example of a rule or agreement"]}
+    {id:"e2u24-l8-x6", after:4, type:"explain", q:"Who is responsible for deforestation linked to an export crop such as palm oil? Explain using the idea of a supply chain.", size:"3–4 sentences", model:"Responsibility is shared along the supply chain. The companies and people who clear the forest make the first decision, and governments set and enforce the rules on clearing and fires. Traders and buyers decide whether to buy from newly cleared land, as the soy moratorium showed. Importing countries’ demand pays for the crop, which is why the EU now requires proof that products were not grown on recently deforested land.", points:["Names producers or companies who clear","Names governments and their rules or enforcement","Names traders, buyers or importing countries","Gives a real example of a rule or agreement"]}
    ],
    apply:{
     intro:"Look at real forest data. Reading and noting only.",
@@ -957,6 +1073,13 @@ ICA.addUnit({
      "Compare countries’ emissions in three ways, and describe the debate on who should cut most"
    ],
    learn:[
+    {h:"Sundays without cars", body:[
+      {lead:"On Sunday, November 4, 1973, the highways of the Netherlands were almost empty of cars."},
+      "The government had banned most private driving on Sundays. According to news photos of the time, people walked, cycled, skated and even rode horses on the motorways.",
+      "The cause was far away. In October 1973, during a war between Israel and Egypt and Syria, Arab oil-producing countries cut production. They also stopped selling oil to the United States and the Netherlands because those countries supported Israel. Oil prices roughly quadrupled within months.",
+      "The Netherlands had plenty of natural gas, but its cars and much of its industry ran on imported oil. The car-free Sundays lasted about two months.",
+      "The crisis showed how much daily life depends on where energy comes from. It also changed energy choices in many countries, as this lesson will show."
+    ]},
     {h:"Energy and electricity are not the same", body:[
       {lead:"A headline says renewables now make a third of the world’s power. Another says fossil fuels still supply 86% of its energy. Can both be true?"},
       "Yes, because they measure different things.",
@@ -971,7 +1094,10 @@ ICA.addUnit({
     {h:"Why energy mixes differ", body:[
       "A country’s **[[energy-mix|energy mix]]** is the share of its energy, or its electricity, from each source. Geography explains much of the difference between countries.",
       {table:[["What the land offers","Main source","Examples"],["Steep rivers and heavy rain or snow","Hydropower","Norway; Paraguay, which shares the huge Itaipu dam with Brazil"],["Hot rocks near the surface along rift valleys and plate edges","Geothermal","Kenya’s Rift Valley; Iceland"],["Large coal seams","Coal","South Africa, India, Indonesia, Poland"],["Large oil and gas fields","Oil and gas","Saudi Arabia, Qatar, Algeria"],["Strong sun and open land","Solar","Chile’s Atacama Desert; parts of India, China and the Middle East"]]},
+      {h:"Kenya: power from the Rift Valley"},
+      {table:[["", "Olkaria"], ["Where", "Olkaria, in Kenya’s Rift Valley, near Lake Naivasha"], ["Why there", "Hot rocks near the surface heat underground water into steam, which turns turbines"], ["Since", "1981, when the first unit of Olkaria I, the first geothermal power station in Africa, began to run"], ["Run by", "Mostly KenGen, a company majority-owned by the Kenyan government"], ["Today", "Geothermal is one of Kenya’s main sources of electricity"]]},
       "Policy and history matter too. After oil prices jumped in 1973, France chose to build many nuclear power stations. Nuclear became its main source of electricity, although France has little uranium of its own. China has the world’s largest fleet of coal power stations. It also adds more wind and solar power each year than any other country.",
+      "France’s choice came out of the same 1973 crisis that emptied Dutch highways at the start of this lesson. In March 1974, Prime Minister Pierre Messmer announced a plan to build many nuclear power stations, so that France would depend less on imported oil.",
       "Geography also shapes trade in energy. Australia is one of the world’s largest exporters of coal and liquefied natural gas. Japan and South Korea, with few fuels of their own, import most of theirs. Exporting countries face a hard question as the world moves to clean energy: much of their income depends on fuels that others plan to use less. This links to the resource curse debate in Lesson 2.",
       "So the energy map is a mix of nature’s offer and people’s choices. Two countries with similar resources can make very different choices."
     ]},
@@ -998,6 +1124,10 @@ ICA.addUnit({
       "Each position uses real data. Choosing among them is a question of values, not only of numbers. International Studies, Unit 17 covers how negotiators handle this, and links such as [[energy-transition]] and [[jetp]] (a partnership to help coal-dependent countries change) show what it means in practice.",
       {key:"Geography shapes where energy comes from. Data on totals, per-person and historical emissions show who emits. How to share the duty to cut is a values debate that uses all three."}
     ]},
+    {h:"Where you’ll see this", body:[
+      "Energy geography is now visible on phones and bills.",
+      {table:[["Where", "What to notice"], ["**Live energy maps**", "The *Electricity Maps* website and app shows, free, where many countries’ electricity is coming from right now, and how much CO₂ it releases."], ["**Country data**", "Ember publishes free electricity data for most countries, with charts of each energy mix."], ["**Your electricity bill**", "In the European Union, electricity suppliers must tell customers the mix of sources behind their electricity."], ["**Charging**", "Some phones, cars and home batteries can time charging for hours when the grid uses more low-carbon power."]]}
+    ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Renewables now supply a third of all energy.","They supply about a third of electricity; fossil fuels supplied 86% of total energy in 2025."],["Every country could use the same energy mix.","Rivers, rift valleys, coal seams, oil fields and sunshine differ, and so do policies."],["The biggest total emitter is the most responsible in every sense.","Totals, per-person and historical emissions give different rankings."],["Almost everyone has electricity now.","655 million people had none in the 2026 Tracking SDG7 report, most in sub-Saharan Africa."]]}
     ]},
@@ -1006,35 +1136,35 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u24-l9-x1", after:0, type:"mcq", q:"Renewables make about a third of the world’s electricity. Yet fossil fuels supply 86% of its total energy. How can both be true?", options:[
+    {id:"e2u24-l9-x1", after:1, type:"mcq", q:"Renewables make about a third of the world’s electricity. Yet fossil fuels supply 86% of its total energy. How can both be true?", options:[
       {t:"A lot of energy is burned as fuel in cars, homes and factories. It never becomes electricity", ok:true, why:"Right. Electricity is only one part of total energy use."},
       {t:"The two figures come from different years, so they can’t be compared at all", why:"Both are for 2025. They measure different things."},
       {t:"Renewables are counted twice", why:"There is no double counting; the measures differ."},
       {t:"Fossil fuels make almost all electricity, so renewables are counted only in transport and heat", why:"In 2025, renewables and coal each made about a third; the rest came from gas, nuclear and oil."}
     ]},
-    {id:"e2u24-l9-x2", after:1, type:"match", q:"Match each country to the feature of its geography that shapes its energy.", pairs:[
+    {id:"e2u24-l9-x2", after:2, type:"match", q:"Match each country to the feature of its geography that shapes its energy.", pairs:[
       ["Kenya","Hot rocks along the Rift Valley","Geothermal power."],
       ["Norway","Steep rivers and heavy rain and snow","Hydropower."],
       ["Qatar","Large gas fields","Oil and gas."],
       ["Chile (Atacama)","Strong sun on open, dry land","Solar power."]
     ]},
-    {id:"e2u24-l9-x3", after:1, type:"mcq", q:"France has little uranium of its own, yet nuclear power is its main source of electricity. What does this show?", options:[
+    {id:"e2u24-l9-x3", after:2, type:"mcq", q:"France has little uranium of its own, yet nuclear power is its main source of electricity. What does this show?", options:[
       {t:"Policy choices can shape an energy mix as much as local resources", ok:true, why:"Correct. France chose nuclear after the 1973 oil shock and imports uranium."},
       {t:"Uranium is a flow resource", why:"Uranium is non-renewable."},
       {t:"Geography never matters for energy", why:"Geography matters a lot; this case shows policy matters too."},
       {t:"France must have large hidden stores of uranium under Paris that nobody has ever found or reported", why:"The point is that a country can import fuel and choose a technology."}
     ]},
-    {id:"e2u24-l9-x4", after:2, type:"number", q:"The 2026 Tracking SDG7 report found 655 million people without electricity, over 560 million of them in sub-Saharan Africa. What share is in sub-Saharan Africa? Give a whole percentage.", answer:85, tol:1, unit:"%", why:"560 ÷ 655 × 100 ≈ **85%**.", wrongs:[
+    {id:"e2u24-l9-x4", after:3, type:"number", q:"The 2026 Tracking SDG7 report found 655 million people without electricity, over 560 million of them in sub-Saharan Africa. What share is in sub-Saharan Africa? Give a whole percentage.", answer:85, tol:1, unit:"%", why:"560 ÷ 655 × 100 ≈ **85%**.", wrongs:[
       {v:117, tol:1, why:"That divides 655 by 560. Divide the part by the whole."},
       {v:15, tol:1, why:"That is the share **outside** sub-Saharan Africa."},
       {v:0.85, tol:0.01, why:"That is the share as a decimal; multiply by 100."}
     ], hint2:"Part ÷ whole × 100."},
-    {id:"e2u24-l9-x5", after:3, type:"number", q:"Using the Global Carbon Budget 2026 figures, how many times more fossil CO₂ per person did the average person in China emit than the average person in India in 2025? (China 8.8 t, India 2.2 t.)", answer:4, tol:0.05, unit:"times", why:"8.8 ÷ 2.2 = **4 times**.", wrongs:[
+    {id:"e2u24-l9-x5", after:4, type:"number", q:"Using the Global Carbon Budget 2026 figures, how many times more fossil CO₂ per person did the average person in China emit than the average person in India in 2025? (China 8.8 t, India 2.2 t.)", answer:4, tol:0.05, unit:"times", why:"8.8 ÷ 2.2 = **4 times**.", wrongs:[
       {v:6.6, tol:0.1, why:"That is the United States compared with India (14.5 ÷ 2.2)."},
       {v:0.25, tol:0.01, why:"That divides India by China, the wrong way around."},
       {v:3.89, tol:0.05, why:"That compares total shares (32.3 ÷ 8.3), not tonnes per person."}
     ], hint2:"Divide China’s tonnes per person by India’s."},
-    {id:"e2u24-l9-x6", after:4, type:"explain", q:"Explain why “Which country is most responsible for climate change?” has more than one data-based answer.", size:"3–5 sentences", model:"It depends on which measure you use. In total yearly fossil CO₂, China emits the most (32.3% in 2025). Per person, the United States emits much more than China or India (14.5 tonnes compared with 8.8 and 2.2). Over history, counting from 1850, the United States has emitted the largest share (20.3% in Carbon Brief’s 2021 analysis). Choosing which measure should decide duties is a question of values, which is why the CBDR-RC principle and the climate debates exist.", points:["Names total emissions with an example","Names per-person emissions with an example","Names historical (cumulative) emissions with an example","Says choosing between them involves values or fairness"]}
+    {id:"e2u24-l9-x6", after:5, type:"explain", q:"Explain why “Which country is most responsible for climate change?” has more than one data-based answer.", size:"3–5 sentences", model:"It depends on which measure you use. In total yearly fossil CO₂, China emits the most (32.3% in 2025). Per person, the United States emits much more than China or India (14.5 tonnes compared with 8.8 and 2.2). Over history, counting from 1850, the United States has emitted the largest share (20.3% in Carbon Brief’s 2021 analysis). Choosing which measure should decide duties is a question of values, which is why the CBDR-RC principle and the climate debates exist.", points:["Names total emissions with an example","Names per-person emissions with an example","Names historical (cumulative) emissions with an example","Says choosing between them involves values or fairness"]}
    ],
    apply:{
     intro:"Read real energy data. Reading and noting only.",
@@ -1067,6 +1197,13 @@ ICA.addUnit({
      "Describe the debate between two ways to protect nature, with a named case"
    ],
    learn:[
+    {h:"The last passenger pigeon", body:[
+      {lead:"On September 1, 1914, a bird named Martha died at the Cincinnati Zoo in Ohio. She was the last known passenger pigeon in the world."},
+      "A century earlier, passenger pigeons were probably the most numerous birds in North America. Some scientists estimate that there were 3 to 5 billion of them. Observers described flocks that darkened the sky for hours.",
+      "In the 1800s, hunters shot and netted them by the millions and sent them by train to city markets. The forests where they nested were cleared for farms.",
+      "After she died, Martha’s body was frozen in a block of ice and sent to the Smithsonian Institution in Washington, D.C., which still keeps it.",
+      "A species of billions was gone in little more than a century. This lesson asks how that happens, and what people do to stop it."
+    ]},
     {h:"Life at three levels", body:[
       {lead:"A forest can look green and healthy from a plane, yet be missing most of the animals that lived there. Counting trees is not the same as counting life."},
       "**[[biodiversity|Biodiversity]]** is the variety of life. A UN treaty of 1992 on biodiversity describes it at three levels:",
@@ -1092,7 +1229,10 @@ ICA.addUnit({
         "**Pollution** (Lesson 11).",
         "**[[invasive-species|Invasive alien species]]**: species moved by people to new places, where they spread and harm local life."
       ]},
+      "The passenger pigeon, from the start of this lesson, was lost to the first two drivers together: its forests were cleared, and it was hunted on a huge scale.",
       "Invasive species cases are often well documented. Cane toads were brought to Queensland, Australia, in 1935 to eat beetles in sugarcane fields. They spread across northern Australia and poison many native animals that eat them. Nile perch were put into Lake Victoria in the 1950s to improve fishing; many of the lake’s small native cichlid fish species disappeared afterward. Rats carried on ships have killed seabirds on many islands; removing them has let birds return, for example on South Georgia in the South Atlantic.",
+      {h:"Rats, a rock and a stick insect"},
+      {table:[["", "The Lord Howe Island stick insect"], ["Where", "Lord Howe Island, a small Australian island in the Tasman Sea"], ["What happened", "In 1918 black rats came ashore from a stranded ship, the SS Makambo. Within a few years, the island’s large stick insects had disappeared, and they were thought to be extinct"], ["Rediscovery", "In 2001, scientists found a tiny population on Ball’s Pyramid, a steep rock in the sea about 20 km away"], ["Rescue", "In 2003, a few insects were taken to Melbourne Zoo. Thousands have been bred there since"], ["Next step", "In 2019, a program removed rats from Lord Howe Island, so that the insects could one day return"]]},
       "Behind these direct causes are deeper ones. They include how much people buy and use, trade, population, technology, and the rules for land and sea."
     ]},
     {h:"Protected areas and 30 by 30", body:[
@@ -1114,6 +1254,10 @@ ICA.addUnit({
       "The 2022 framework tried to combine both. Its Target 3 also counts other places that protect nature well, even if they are not parks. It asks that the rights of [[indigenous-peoples|Indigenous peoples]] be respected. International Studies, Unit 17 covers the talks: see {{biodiversity-governance}}.",
       {key:"Biodiversity is lost mostly through land use, overuse, climate, pollution and invasive species. Protecting it raises questions of both how much area and whose rights."}
     ]},
+    {h:"Where you’ll see this", body:[
+      "Biodiversity data now comes partly from ordinary people with phones.",
+      {table:[["Where", "What to notice"], ["**Nature apps**", "*iNaturalist*, a free app run by a nonprofit, suggests what a plant or animal in your photo might be. Many observations are shared with scientists through GBIF, a global biodiversity database."], ["**Bird apps**", "*eBird* and *Merlin*, free from the Cornell Lab of Ornithology, collect bird sightings from around the world."], ["**Endangered species**", "The IUCN Red List website is free. It shows how threatened each assessed species is."], ["**Protected areas**", "The Protected Planet website maps protected and conserved areas in every country."]]}
+    ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Biodiversity just means the number of species.","It includes genetic, species and ecosystem diversity."],["Climate change is the main driver of biodiversity loss today.","IPBES (2019) ranked land and sea use change and direct exploitation first and second."],["Reaching 30% of area means nature is protected.","Location, management and funding matter too; many key areas are not covered."],["Conservation always means keeping people out.","Many experts say that respecting the land rights of local people protects nature better, and is fairer."]]}
     ]},
@@ -1122,7 +1266,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u24-l10-x1", after:0, type:"sort", q:"Which level of biodiversity does each example describe?", buckets:["Genetic","Species","Ecosystem"], items:[
+    {id:"e2u24-l10-x1", after:1, type:"sort", q:"Which level of biodiversity does each example describe?", buckets:["Genetic","Species","Ecosystem"], items:[
       {t:"Thousands of local varieties of rice", b:0, why:"Differences within one species."},
       {t:"A reef with hundreds of kinds of fish", b:1, why:"Many different species in one place."},
       {t:"A country with mangroves, grasslands and mountain forests", b:2, why:"A variety of habitats."},
@@ -1130,32 +1274,32 @@ ICA.addUnit({
       {t:"Wetlands, coral reefs and deserts across a region", b:2, why:"Different ecosystems."},
       {t:"A garden visited by 40 kinds of bees", b:1, why:"Many species."}
     ]},
-    {id:"e2u24-l10-x2", after:1, type:"mcq", q:"Why do islands such as Madagascar or New Zealand have so many endemic species?", options:[
+    {id:"e2u24-l10-x2", after:2, type:"mcq", q:"Why do islands such as Madagascar or New Zealand have so many endemic species?", options:[
       {t:"Plants and animals evolved there in isolation for a long time", ok:true, why:"Right. Isolation lets species develop that exist nowhere else."},
       {t:"Islands always have more rain than continents, so every kind of life grows better there", why:"Rain varies; isolation is the main reason for endemism."},
       {t:"People brought those species there from other places", why:"Species brought by people are introduced, often invasive, not endemic."},
       {t:"Islands are always near the equator", why:"New Zealand is far from the equator and still has many endemics."}
     ]},
-    {id:"e2u24-l10-x3", after:2, type:"order", q:"IPBES (2019) ranked the direct drivers of biodiversity loss. Put them in order from the largest impact.", items:[
+    {id:"e2u24-l10-x3", after:3, type:"order", q:"IPBES (2019) ranked the direct drivers of biodiversity loss. Put them in order from the largest impact.", items:[
       {t:"Changes in land and sea use", why:"Ranked first: habitat turned into farms, towns or other uses."},
       {t:"Direct exploitation, such as overfishing and hunting", why:"Ranked second."},
       {t:"Climate change", why:"Ranked third, and growing."},
       {t:"Pollution", why:"Ranked fourth."},
       {t:"Invasive alien species", why:"Ranked fifth."}
     ]},
-    {id:"e2u24-l10-x4", after:3, type:"number", q:"An invented country protects 12% of its land and wants to reach 30%. By what **percent** must its protected area grow? (Not percentage points.)", answer:150, tol:0, unit:"%", why:"Growth = (30 − 12) ÷ 12 × 100 = 18 ÷ 12 × 100 = **150%**. The gap is 18 percentage points, but that is 150% more than the current area.", wrongs:[
+    {id:"e2u24-l10-x4", after:4, type:"number", q:"An invented country protects 12% of its land and wants to reach 30%. By what **percent** must its protected area grow? (Not percentage points.)", answer:150, tol:0, unit:"%", why:"Growth = (30 − 12) ÷ 12 × 100 = 18 ÷ 12 × 100 = **150%**. The gap is 18 percentage points, but that is 150% more than the current area.", wrongs:[
       {v:18, tol:0, why:"18 is the gap in **percentage points**. The question asks for percent growth from 12."},
       {v:60, tol:0, why:"That is 18 ÷ 30. Percent change is measured from the starting value, 12."},
       {v:250, tol:0, why:"That is 30 ÷ 12 × 100: the new area as a percent of the old. Subtract 100 to get the growth."}
     ], hint2:"Find the gap (30 − 12), then divide by the starting value (12) and multiply by 100."},
-    {id:"e2u24-l10-x5", after:4, type:"sort", q:"Which view of conservation does each statement belong to?", buckets:["Strict protection","Rights-based and community"], items:[
+    {id:"e2u24-l10-x5", after:5, type:"sort", q:"Which view of conservation does each statement belong to?", buckets:["Strict protection","Rights-based and community"], items:[
       {t:"Some large predators need big areas with little human use", b:0, why:"An argument for strong, strict protection."},
       {t:"Communities who keep land rights help manage and guard forests", b:1, why:"An argument for community conservation."},
       {t:"Legal protection is the most reliable tool against clearing", b:0, why:"An argument for strict legal protection."},
       {t:"Removing people from parks has caused serious injustice", b:1, why:"A criticism of fortress conservation."},
       {t:"Indigenous territories cover large areas beyond existing parks", b:1, why:"An argument for counting and supporting these lands."}
     ]},
-    {id:"e2u24-l10-x6", after:4, type:"explain", q:"Explain why reaching “30% protected” does not by itself mean biodiversity is safe.", size:"3–4 sentences", model:"Area is only one measure. A protected area must be in the right place, such as a hotspot. In 2024, only about one-fifth of key biodiversity areas were fully covered. It also needs money, staff and good management to stop clearing, poaching and invasive species. And it must be fair to the people who live there, or conflicts like the Ogiek case can undermine it.", points:["Mentions location or key biodiversity areas","Mentions management, funding or enforcement","Mentions the rights of local or Indigenous people","Uses a fact or case from the lesson"]}
+    {id:"e2u24-l10-x6", after:5, type:"explain", q:"Explain why reaching “30% protected” does not by itself mean biodiversity is safe.", size:"3–4 sentences", model:"Area is only one measure. A protected area must be in the right place, such as a hotspot. In 2024, only about one-fifth of key biodiversity areas were fully covered. It also needs money, staff and good management to stop clearing, poaching and invasive species. And it must be fair to the people who live there, or conflicts like the Ogiek case can undermine it.", points:["Mentions location or key biodiversity areas","Mentions management, funding or enforcement","Mentions the rights of local or Indigenous people","Uses a fact or case from the lesson"]}
    ],
    apply:{
     intro:"Look at protected areas with real data. Reading and noting only.",
@@ -1185,6 +1329,13 @@ ICA.addUnit({
      "Explain environmental justice: who bears the costs of pollution, with cases from several regions"
    ],
    learn:[
+    {h:"Five days of smog", body:[
+      {lead:"On Friday, December 5, 1952, a thick fog came down over London. It stayed for five days."},
+      "Cold, still air trapped the smoke from home coal fires, factories and power stations close to the ground. The fog turned yellow-black.",
+      "In parts of the city, people could see only a few meters ahead. Buses stopped running, and at one theater a performance was stopped because the audience could no longer see the stage.",
+      "At the time, officials counted about 4,000 extra deaths. According to the UK’s Met Office, later research suggests that about 12,000 people died because of the smog.",
+      "It looked like bad weather. It was pollution, from fuel burned every day. This lesson asks where pollution comes from, who causes it and who pays."
+    ]},
     {h:"Where pollution comes from", body:[
       {lead:"A factory pipe pouring dark water into a river is easy to see. Fertilizer washing off a thousand farms after rain is not. Both pollute the same river."},
       "Geographers sort pollution by its source:",
@@ -1200,7 +1351,8 @@ ICA.addUnit({
       "WHO estimates that outdoor and household air pollution together cause about **6.7 million** early deaths a year (2019 data). Household air pollution comes mostly from cooking with wood, charcoal, dung or kerosene; about 2 billion people still cook this way (Lesson 9). Women and children, who spend more time near the stove in many homes, breathe the most of it.",
       "In 2021, WHO lowered its guideline for yearly average PM2.5 to **5 micrograms per cubic meter** (µg/m³).",
       {ex:"An invented city measured a yearly average PM2.5 of **45 µg/m³**. WHO’s 2021 guideline is **5 µg/m³**.\n\n**How many times the guideline?** 45 ÷ 5 = **9 times**.\n**How much above it?** 45 − 5 = **40 µg/m³** above.\n\nIf the city cut pollution by a third, the new level would be 45 × (2 ÷ 3) = **30 µg/m³**, still 6 times the guideline. This is why WHO also gives **interim targets**, steps for cities with very high levels.\n\n**Common mistake:** saying the city is “900% of the guideline”. 45 ÷ 5 = 9, which is 900% **of** the guideline, but 800% **above** it. Be clear which one you mean.", label:"Example: comparing a city with WHO’s guideline"},
-      "Cities have cleaned their air before. London’s smog of December 1952, from coal fires and power stations in still, foggy weather, killed thousands of people. Parliament passed the Clean Air Act in 1956, which limited smoke from homes and factories. Many cities in Asia, Latin America and Africa now publish air quality data and set their own clean air plans."
+      "Cities have cleaned their air before. London’s smog of December 1952, from coal fires and power stations in still, foggy weather, killed thousands of people. Parliament passed the Clean Air Act in 1956, which limited smoke from homes and factories. Many cities in Asia, Latin America and Africa now publish air quality data and set their own clean air plans.",
+      "That was the smog from the start of this lesson. After it, a government committee studied the causes, and its report led to the Clean Air Act. Much of London’s smoke came from millions of ordinary home fires, so the law had to change daily life, not only factories."
     ]},
     {h:"Plastics and waste on the move", body:[
       "Plastic is cheap, light and useful, and most of it is used once. The OECD’s *Global Plastics Outlook* (2022) estimated that the world produced **353 million tonnes** of plastic waste in 2019. Only about **9%** was recycled.",
@@ -1217,6 +1369,9 @@ ICA.addUnit({
         "**Deepwater Horizon, Gulf of Mexico (2010).** On April 20, the drilling rig exploded while working for **BP**, killing 11 workers. About 4 million barrels of oil flowed into the sea over 87 days. BP pleaded guilty to criminal charges and paid **$4 billion** (2012), and agreed a civil settlement of **$14.9 billion** with the United States (2015). The rig’s owner, Transocean, and other companies also paid penalties.",
         "**Ogoniland, Nigeria.** Decades of oil spills in the Niger Delta polluted land, creeks and drinking water. Oil there was produced by a joint venture of the Nigerian state oil company and Shell, run by Shell’s Nigerian company, until production stopped in 1993. Pipelines still cross the area. A 2011 UNEP assessment found serious contamination from the oil industry’s operations and spills, and from later oil theft and illegal refining. It called for a major cleanup, which began years later."
       ]},
+      {h:"Minamata: what the company knew"},
+      {table:[["Year", "What happened"], ["1956", "Doctors at Chisso’s own factory hospital, led by Hajime Hosokawa, report a strange disease of the nerves to health officials"], ["1959", "Hosokawa feeds waste water from the factory to a cat, and the cat develops the disease. The company stops his tests and does not make the result public"], ["1968", "Chisso stops the factory process that released the mercury. The Japanese government officially states that the factory’s waste caused the disease"], ["1973", "A court in Kumamoto rules that Chisso is responsible and must pay the victims"]]},
+      "Hosokawa told the court about his cat experiment in 1970, shortly before he died. His evidence helped the victims win their case.",
       "These cases show a common pattern. The damage fell most heavily on local people, often poor, while profits went elsewhere. Compensation and cleanup came slowly, after long legal and political struggles."
     ]},
     {h:"Environmental justice", body:[
@@ -1226,6 +1381,10 @@ ICA.addUnit({
       "Environmental justice is about decisions, not about any group’s character. It asks who decided where the factory or dump went, and who was asked first. It asks who measures the harm and who pays for the cleanup. See {{environmental-sociology}} in Sociology, Unit 4, and {{environmental-justice}} in International Studies, Unit 17.",
       {key:"Pollution has sources that can be measured and decision-makers who can be named. Environmental justice asks why the harm so often falls on those with the least power."}
     ]},
+    {h:"Where you’ll see this", body:[
+      "Pollution data is now easy to find, and some of it is in your pocket.",
+      {table:[["Where", "What to notice"], ["**Air quality in weather apps**", "Many weather apps show an air quality index. Check whether it uses PM2.5 and which agency’s scale."], ["**Open air data**", "OpenAQ, a nonprofit, collects air quality measurements from many countries and shares them free online."], ["**Satellite pollution maps**", "The EU’s Copernicus program publishes free maps of air pollutants measured from space."], ["**Your old phone**", "Take old electronics to an official e-waste collection point, so that metals can be recovered safely."], ["**Plastic packaging**", "A recycling symbol with a number shows the type of plastic. It does not mean the item will be recycled where you live."]]}
+    ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Most plastic waste is recycled.","About 9% was recycled in 2019 (OECD, 2022)."],["Air pollution is only an outdoor, city problem.","Smoke from cooking fires indoors harms billions of people, mostly in rural homes."],["Pollution disasters are accidents with no one responsible.","In cases like Bhopal, named companies made decisions. Courts and deals followed."],["Environmental harm falls on everyone equally.","Research finds it often falls hardest on poorer groups and those with less power."]]}
     ]},
@@ -1234,7 +1393,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u24-l11-x1", after:0, type:"sort", q:"Is each a point source or a non-point source of pollution?", buckets:["Point source","Non-point source"], items:[
+    {id:"e2u24-l11-x1", after:1, type:"sort", q:"Is each a point source or a non-point source of pollution?", buckets:["Point source","Non-point source"], items:[
       {t:"A factory’s wastewater pipe", b:0, why:"One place you can find and measure."},
       {t:"Fertilizer washing off farms across a whole valley", b:1, why:"Many scattered sources."},
       {t:"A power station chimney", b:0, why:"One identifiable source."},
@@ -1242,23 +1401,23 @@ ICA.addUnit({
       {t:"A leaking oil well", b:0, why:"One identifiable source."},
       {t:"Smoke from millions of household cooking fires", b:1, why:"Many small, scattered sources."}
     ]},
-    {id:"e2u24-l11-x2", after:1, type:"number", q:"A city’s yearly average PM2.5 is 35 µg/m³. WHO’s 2021 guideline is 5 µg/m³. How many times the guideline is that?", answer:7, tol:0, unit:"times", why:"35 ÷ 5 = **7 times** the guideline.", wrongs:[
+    {id:"e2u24-l11-x2", after:2, type:"number", q:"A city’s yearly average PM2.5 is 35 µg/m³. WHO’s 2021 guideline is 5 µg/m³. How many times the guideline is that?", answer:7, tol:0, unit:"times", why:"35 ÷ 5 = **7 times** the guideline.", wrongs:[
       {v:30, tol:0, why:"That is how many µg/m³ above the guideline (35 − 5), not how many times."},
       {v:6, tol:0, why:"That is how many times **above** (7 − 1). The question asks how many times the guideline."},
       {v:0.14, tol:0.01, why:"That is 5 ÷ 35, the wrong way around."}
     ], hint2:"Divide the city’s level by the guideline."},
-    {id:"e2u24-l11-x3", after:2, type:"mcq", q:"After China banned most plastic waste imports in 2018, what happened?", options:[
+    {id:"e2u24-l11-x3", after:3, type:"mcq", q:"After China banned most plastic waste imports in 2018, what happened?", options:[
       {t:"Shipments moved to other countries such as Malaysia, Viet Nam and Indonesia", ok:true, why:"Right. The waste found new destinations, and some countries sent illegal containers back."},
       {t:"All plastic waste in the world began to be recycled at home in the countries that produced it", why:"Recycling stayed low; about 9% of plastic waste was recycled in 2019."},
       {t:"Plastic production stopped", why:"Production continued to grow."},
       {t:"The Basel Convention was cancelled", why:"The opposite: it added plastic waste rules in 2019."}
     ]},
-    {id:"e2u24-l11-x4", after:3, type:"match", q:"Match each disaster to the company named in the lesson.", pairs:[
+    {id:"e2u24-l11-x4", after:4, type:"match", q:"Match each disaster to the company named in the lesson.", pairs:[
       ["Minamata mercury poisoning","Chisso Corporation","Mercury in its factory wastewater poisoned fish and people."],
       ["Bhopal gas leak, 1984","Union Carbide India Limited and Union Carbide Corporation","The plant was run by the Indian company, majority-owned by the US parent."],
       ["Deepwater Horizon, 2010","BP, with the rig owner Transocean","BP paid $4 billion in criminal penalties and $14.9 billion in a civil settlement."]
     ]},
-    {id:"e2u24-l11-x5", after:4, type:"spot", q:"A short report on a new waste dump. Tap the parts that raise environmental justice questions.", ask:"raises a justice question", parts:[
+    {id:"e2u24-l11-x5", after:5, type:"spot", q:"A short report on a new waste dump. Tap the parts that raise environmental justice questions.", ask:"raises a justice question", parts:[
       {t:"The dump will be built 300 meters from a low-income housing area.", flag:true, why:"Who lives closest to the harm is a central justice question."},
       " ",
       {t:"It will accept household waste from three cities.", flag:false, why:"This describes its purpose, not who bears the harm."},
@@ -1269,7 +1428,7 @@ ICA.addUnit({
       " ",
       {t:"The richer suburb that produces most of the waste is 25 km away.", flag:true, why:"Those who create the waste are not those who live with it."}
     ]},
-    {id:"e2u24-l11-x6", after:4, type:"explain", q:"Choose one disaster from the lesson. Explain what it means to hold someone to account for that pollution.", size:"3–5 sentences", model:"At Bhopal in 1984, gas leaked from a pesticide plant. Union Carbide India Limited ran it, and the US firm Union Carbide Corporation owned most of that company. Over 5,000 people died by the official count. Holding the companies accountable meant identifying who ran the plant and made its safety decisions, then using courts and settlements. Union Carbide paid $470 million in 1989, which survivors and the government said was far too little. Accountability also means cleanup, medical care and rules that stop it happening again.", points:["Names the responsible company or government","Says what they did and what it caused","Describes a legal or financial consequence","Mentions limits, delays or further steps such as cleanup or new rules"]}
+    {id:"e2u24-l11-x6", after:5, type:"explain", q:"Choose one disaster from the lesson. Explain what it means to hold someone to account for that pollution.", size:"3–5 sentences", model:"At Bhopal in 1984, gas leaked from a pesticide plant. Union Carbide India Limited ran it, and the US firm Union Carbide Corporation owned most of that company. Over 5,000 people died by the official count. Holding the companies accountable meant identifying who ran the plant and made its safety decisions, then using courts and settlements. Union Carbide paid $470 million in 1989, which survivors and the government said was far too little. Accountability also means cleanup, medical care and rules that stop it happening again.", points:["Names the responsible company or government","Says what they did and what it caused","Describes a legal or financial consequence","Mentions limits, delays or further steps such as cleanup or new rules"]}
    ],
    apply:{
     intro:"Look at pollution data and cases. Reading and noting only; never test water or air in unsafe places.",
@@ -1300,6 +1459,13 @@ ICA.addUnit({
      "Look back over the Geography primer and plan where to go next"
    ],
    learn:[
+    {h:"Earthrise", body:[
+      {lead:"On December 24, 1968, the three astronauts of Apollo 8, Frank Borman, Jim Lovell and Bill Anders, were the first people to orbit the Moon."},
+      "As their spacecraft came around from the far side, they saw the Earth rise above the gray lunar horizon. Anders took a photograph with color film.",
+      "The picture, later called **Earthrise**, showed the Earth as a small blue-and-white ball, half in shadow, above a lifeless Moon.",
+      "Anders later said, in words that are often quoted, that they had come all that way to explore the Moon, and the most important thing they discovered was the Earth. Many writers link the photograph to the growth of the environmental movement. The first Earth Day followed in April 1970.",
+      "From the Moon, no borders could be seen, and no river belonged to any country. This lesson asks how geographers have thought about people and their one planet."
+    ]},
     {h:"Environmental determinism, and why it was rejected", body:[
       {lead:"“Hot climates make people lazy.” “Mountain people are independent.” You may have heard ideas like these. Where do they come from, and are they true?"},
       "**[[environmental-determinism|Environmental determinism]]** is the idea that nature, and climate most of all, decides how people behave. In this view, it also decides how societies grow. The idea is very old. Writers in ancient Greece linked climate to character. So did Ibn Khaldun, a North African historian of the 1300s.",
@@ -1325,6 +1491,9 @@ ICA.addUnit({
     {h:"Sustainable development", body:[
       "In 1987, a UN commission led by Gro Harlem Brundtland of Norway published a report, *Our Common Future*. It gave the best-known definition of **[[sustainable-development|sustainable development]]**. In plain words, it is growth that meets today’s needs without taking away what future people will need.",
       {ex:"“Development that meets the needs of the present without compromising the ability of future generations to meet their own needs.”\n\n(*Our Common Future*, Chapter 2, 1987)", label:"The Brundtland definition"},
+      "The report’s overview begins with the view from the start of this lesson: “In the middle of the 20th century, we saw our planet from space for the first time.”",
+      {h:"The Brundtland Commission"},
+      {table:[["", "The World Commission on Environment and Development"], ["Set up", "1983, by the UN General Assembly"], ["Chair", "Gro Harlem Brundtland, who served as prime minister of Norway"], ["How it worked", "It held public hearings on several continents, listening to officials, scientists, business people and citizens"], ["Report", "*Our Common Future*, 1987"], ["What followed", "The 1992 UN Earth Summit in Rio de Janeiro, Brazil"]]},
       "The idea joins three goals that are often drawn as overlapping circles: a healthy **environment**, a working **economy**, and a fair **society**. The 17 Sustainable Development Goals, adopted in 2015 ([[agenda-2030]]), are the best-known attempt to turn it into targets. Several SDGs appeared in this unit: clean water (6), clean energy (7), life below water (14) and life on land (15).",
       "Most people accept this goal. But they disagree about what it asks us to do:",
       {list:[
@@ -1334,6 +1503,10 @@ ICA.addUnit({
         "**Degrowth** supporters argue that rich countries must reduce total production and consumption, because cutting harm fast enough while growing is unlikely. Critics answer that this would hurt jobs and that poorer countries still need growth."
       ]},
       "International Studies, Unit 17 ({{sustainable-development-idea}}) and Unit 18 (the SDGs) go deeper into these debates. For a geographer, each view makes claims about real places and real data. Those claims can be checked."
+    ]},
+    {h:"Where you’ll see this", body:[
+      "The ideas in this lesson are part of what you read and see online every day.",
+      {table:[["Where", "What to notice"], ["**“Sustainable” products**", "Ask which meaning of sustainability a claim uses, and what evidence supports it. Some governments now restrict vague claims such as “eco-friendly” unless the company can prove them."], ["**SDG data**", "The UN’s SDG database and Our World in Data’s *SDG Tracker* are free. They show each country’s progress on the goals in this unit."], ["**Change over time**", "Google Earth’s free *Timelapse* shows satellite images of any place on Earth year by year since 1984."], ["**Posts and comments**", "When a post explains a country’s poverty by its climate or its people’s “character”, you are reading environmental determinism. Ask what decisions and powers it leaves out."]]}
     ]},
     {h:"A send-off for the Geography primer", body:[
       "This is the last lesson of the Geography primer. Thank you for working through it.",
@@ -1358,13 +1531,13 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u24-l12-x1", after:0, type:"mcq", q:"Which is the strongest reason geographers rejected environmental determinism?", options:[
+    {id:"e2u24-l12-x1", after:1, type:"mcq", q:"Which is the strongest reason geographers rejected environmental determinism?", options:[
       {t:"The same environment has supported very different societies over time, so it can’t decide them", ok:true, why:"Right. Climate stayed similar while societies changed, which determinism can’t explain."},
       {t:"Climate has no effect at all on what people can grow, build or do in a place", why:"Climate clearly matters; geographers rejected the claim that it decides society."},
       {t:"Satellites proved it wrong", why:"It was rejected long before satellites, for reasons of logic, evidence and fairness."},
       {t:"It was too complicated", why:"It was rejected for being too simple and for ranking peoples."}
     ]},
-    {id:"e2u24-l12-x2", after:1, type:"sort", q:"Which approach does each explanation come from?", buckets:["Determinism","Possibilism","Political ecology"], items:[
+    {id:"e2u24-l12-x2", after:2, type:"sort", q:"Which approach does each explanation come from?", buckets:["Determinism","Possibilism","Political ecology"], items:[
       {t:"People in hot climates are less hard-working", b:0, why:"This claims climate decides character, the core of determinism (and a rejected claim)."},
       {t:"The steep slopes limited farming until people built terraces", b:1, why:"Nature sets a limit; people choose a way around it."},
       {t:"Soil eroded because tenants had no secure rights, so they couldn’t invest in terraces", b:2, why:"It explains damage by power and rights."},
@@ -1372,25 +1545,25 @@ ICA.addUnit({
       {t:"A dam was built where it helped city power users, and fishing villages downstream bore the cost", b:2, why:"It asks who decided and who paid."},
       {t:"Mountain environments make people independent by nature", b:0, why:"A claim that environment decides character."}
     ]},
-    {id:"e2u24-l12-x3", after:2, type:"match", q:"Match each view to its main claim.", pairs:[
+    {id:"e2u24-l12-x3", after:3, type:"match", q:"Match each view to its main claim.", pairs:[
       ["Weak sustainability","Natural resources can be replaced by other kinds of wealth","Total wealth must not fall."],
       ["Strong sustainability","Some natural systems can’t be replaced and must be kept","Planetary boundaries fit this view."],
       ["Green growth","Economies can grow while cutting environmental harm","Clean technology and better rules."],
       ["Degrowth","Rich countries must reduce total production and consumption","Cutting harm fast enough while growing is unlikely, they argue."]
     ]},
-    {id:"e2u24-l12-x4", after:2, type:"mcq", q:"Which sentence quotes the Brundtland Report’s definition of sustainable development?", options:[
+    {id:"e2u24-l12-x4", after:3, type:"mcq", q:"Which sentence quotes the Brundtland Report’s definition of sustainable development?", options:[
       {t:"Development that protects nature by keeping people out of it", why:"That describes fortress conservation, not the Brundtland definition."},
       {t:"Development that meets the needs of the present without compromising the ability of future generations to meet their own needs", ok:true, why:"Correct. This is the 1987 definition from *Our Common Future*."},
       {t:"Development that maximizes growth in GDP each year", why:"The definition is about needs across generations, not GDP growth."},
       {t:"Development that uses only renewable resources. No country may ever take oil, coal, gas or metal ore out of the ground again", why:"The definition does not ban non-renewable resources."}
     ]},
-    {id:"e2u24-l12-x5", after:3, type:"order", q:"Put the units of the Geography primer in order, from first to last.", items:[
+    {id:"e2u24-l12-x5", after:5, type:"order", q:"Put the units of the Geography primer in order, from first to last.", items:[
       {t:"Unit 17: Maps, scale and place", why:"The primer starts with how to read and question maps."},
       {t:"Unit 18: Climate, landforms and natural hazards", why:"Then the physical world and its hazards."},
       {t:"Unit 19: People: population, cities and movement", why:"Then people and where they live."},
       {t:"Unit 20: Resources, land use and the environment", why:"Finally, how people use and change their environment."}
     ]},
-    {id:"e2u24-l12-x6", after:3, type:"explain", q:"Choose one case from this unit. Explain it with political ecology. What did nature allow? What did people choose? Who had the power to choose?", size:"3–5 sentences", model:"In the Aral Sea case, nature offered two large rivers flowing through dry plains. Soviet planners chose to divert them into canals to grow cotton, knowing less water would reach the lake. The farmers, fishers and towns around the lake had little say. The lake shrank, fishing collapsed and salty dust harmed health, while the decision-makers were far away. Political ecology explains the disaster through these decisions and this power, not through nature alone or the people who lived there.", points:["Says what the environment offered or limited","Names who made the decision","Says who bore the costs","Explains through power and decisions, not a group’s character"]}
+    {id:"e2u24-l12-x6", after:5, type:"explain", q:"Choose one case from this unit. Explain it with political ecology. What did nature allow? What did people choose? Who had the power to choose?", size:"3–5 sentences", model:"In the Aral Sea case, nature offered two large rivers flowing through dry plains. Soviet planners chose to divert them into canals to grow cotton, knowing less water would reach the lake. The farmers, fishers and towns around the lake had little say. The lake shrank, fishing collapsed and salty dust harmed health, while the decision-makers were far away. Political ecology explains the disaster through these decisions and this power, not through nature alone or the people who lived there.", points:["Says what the environment offered or limited","Names who made the decision","Says who bore the costs","Explains through power and decisions, not a group’s character"]}
    ],
    apply:{
     intro:"Close the primer by reading one primary text and planning your next steps. Reading and reflection only.",

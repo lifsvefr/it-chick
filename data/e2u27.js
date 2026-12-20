@@ -24,6 +24,13 @@ ICA.addUnit({
      "Explain why historians prefer “contact” to “discovery”, and rewrite a biased sentence"
    ],
    learn:[
+    {h:"A giraffe at the Ming court", body:[
+      {lead:"In 1414, envoys from Bengal, in South Asia, arrived at the Ming court in Nanjing with a gift that no one in China had seen before: a giraffe."},
+      "The animal had probably come from East Africa. It reached China on ships linked to the fleets of Admiral Zheng He, whom you will meet in this lesson.",
+      "At court, many officials said the giraffe was a *qilin*, a gentle animal from Chinese legend that appears in times of good rule. The court painter Shen Du painted it and wrote a poem in praise of the emperor Yongle. A copy of his painting still exists.",
+      "The next year, envoys from Malindi, a port on the coast of today’s Kenya, brought another giraffe to China.",
+      "So in the early 1400s, an African animal crossed the Indian Ocean to China as a diplomatic gift, decades before any European ship sailed around Africa. This lesson asks how the world’s oceans became connected, and who connected them."
+    ]},
     {h:"From the old world of trade to one connected world", body:[
       {lead:"In 1400, no one could sail around the world. By 1600, ships did it, and goods from every continent met in a few busy ports."},
       "Unit 22 of the Social Science Primers showed how farming, cities, empires and trade routes grew over thousands of years. This unit, Unit 23, follows the next five centuries, from about 1400 to 1914. In those years the world’s regions became tightly connected for the first time. People, plants, diseases, silver and ideas crossed oceans. Huge empires rose. Millions of Africans were enslaved and shipped across the Atlantic. Revolutions spread new ideas about rights. Factories and steam engines changed how people worked. By 1914, a few powers ruled much of the world.",
@@ -43,6 +50,7 @@ ICA.addUnit({
       "The Ming dynasty ruled China from 1368. Its third emperor, Yongle, sent his admiral **Zheng He** on a series of voyages across the Indian Ocean. Zheng He was a Muslim from Yunnan who served at the imperial court.",
       "OpenStax *World History* describes the first fleet, which left in 1405, as 317 ships carrying about 27,000 people. There were sailors, soldiers, doctors, translators and officials. Over seven voyages, until 1433, the fleets reached Southeast Asia, India, the Persian Gulf, Arabia and the coast of East Africa.",
       "The voyages were not mainly about conquest or settlement. Their aim was to show the power and wealth of the Ming and to draw rulers into China’s **tribute system**. In that system, foreign rulers sent gifts to the emperor and received gifts and trade rights in return. The fleets did use force at times, for example in a conflict in Sri Lanka.",
+      "The giraffes from Bengal and Malindi (see the start of this lesson) arrived within this system. Foreign rulers sent rare gifts, and the court treated them as signs of the emperor’s good rule.",
       "After Zheng He died, the court stopped the voyages. Officials argued about their cost, and the empire faced threats on its northern land border. Historians debate how much this mattered. Private Chinese trade with Southeast Asia continued, often against the law, and the Ming reopened legal foreign trade in 1567.",
       {ex:"A textbook says: “After 1433, China closed itself to the world.”\n\n1. Check the claim against the evidence. The state voyages ended, but Chinese merchants kept sailing to Southeast Asia.\n2. Check later events. The Ming legalized private overseas trade in 1567, and Chinese demand for silver later drew in goods from across the world (lesson 3).\n3. A fairer sentence: “After 1433, the Ming government stopped its great state voyages, but private trade continued.”\n\nCommon mistake: treating one government decision as the behavior of a whole country.", label:"Example: checking a big claim"}
     ]},
@@ -57,7 +65,11 @@ ICA.addUnit({
         "**1498**: Vasco da Gama reaches Calicut in India. A pilot hired in Malindi, on the East African coast, guides his ships across the ocean.",
         "**1519–1522**: An expedition led by Ferdinand Magellan, and after his death by Juan Sebastián Elcano, sails around the world. Magellan dies in 1521 at the Battle of Mactan, in the Philippines, fighting the forces of the ruler Lapulapu."
       ]},
+      "Malindi, where da Gama hired his pilot, was the same port whose envoys had taken a giraffe to China 83 years earlier.",
       {fig:'<svg viewBox="0 0 340 330"><line class="d-ink" x1="60" y1="20" x2="60" y2="315" stroke-width="2"/><circle class="d-gold" cx="60" cy="34" r="7" stroke-width="2"/><text x="78" y="30">1405–1433</text><text class="s" x="78" y="46">Zheng He’s seven voyages</text><circle class="d-soft" cx="60" cy="84" r="7" stroke-width="2"/><text x="78" y="80">1488</text><text class="s" x="78" y="96">Dias rounds southern Africa</text><circle class="d-rose" cx="60" cy="134" r="7" stroke-width="2"/><text x="78" y="130">1492</text><text class="s" x="78" y="146">Columbus reaches the Caribbean</text><circle class="d-soft" cx="60" cy="184" r="7" stroke-width="2"/><text x="78" y="180">1494</text><text class="s" x="78" y="196">Treaty of Tordesillas</text><circle class="d-sage" cx="60" cy="234" r="7" stroke-width="2"/><text x="78" y="230">1498</text><text class="s" x="78" y="246">Da Gama reaches Calicut</text><circle class="d-lup" cx="60" cy="284" r="7" stroke-width="2"/><text x="78" y="280">1519–1522</text><text class="s" x="78" y="296">Magellan–Elcano voyage</text></svg>', alt:"A timeline running down the page. From 1405 to 1433, Zheng He made seven voyages. In 1488, Dias sailed around southern Africa. In 1492, Columbus reached the Caribbean. In 1494, Spain and Portugal signed the Treaty of Tordesillas. In 1498, da Gama reached Calicut. From 1519 to 1522, the Magellan and Elcano voyage went around the world.", cap:"Voyages that connected the oceans, 1405–1522. The Ming fleets came first."},
+      {h:"One voyage in detail: Magellan and Elcano"},
+      {table:[["Stage","When","What happened"],["Departure","September 1519","Five ships and about 240 men leave Spain. They sail for the Spanish crown, to reach the spice islands of the Moluccas by going west."],["The strait","October–November 1520","The ships pass through a narrow strait near the southern tip of South America, now called the Strait of Magellan."],["The Pacific","November 1520 – March 1521","A crossing of more than three months. Many sailors die of hunger and scurvy."],["Mactan","April 1521","Magellan is killed fighting the forces of Lapulapu."],["Return","September 1522","One ship, the *Victoria*, under Elcano, reaches Spain with 18 of the men who had set out."]]},
+      "One of the 18 survivors, the Italian Antonio Pigafetta, kept a journal. Much of what we know about the voyage, including the battle at Mactan, comes from his account. Lapulapu’s people left no written record of it, so historians read Pigafetta with care: he was a member of the expedition, not a neutral observer.",
       {h:"Your turn 2"},
       "In your notes, list the motives in this section under three headings: **wealth**, **religion** and **power**. Which motive appears most often? The answer is at the start of the next part."
     ]},
@@ -69,6 +81,11 @@ ICA.addUnit({
       {ex:"Original: “In 1498 Vasco da Gama discovered the sea route to India.”\n\n1. Ask who already knew the route. Arab, Gujarati and Swahili sailors had used it for centuries.\n2. Ask what was new. It was new for Portuguese ships to sail from Europe around Africa to India.\n3. Rewrite: “In 1498 Vasco da Gama became the first European known to sail from Europe to India around Africa. A local pilot guided his ships across the Indian Ocean.”\n\nCommon mistake: replacing “discovered” with another word that still erases local knowledge, such as “opened up”.", label:"Example: rewriting a biased sentence"},
       {tip:"When you read about this period, notice whose names appear. Lapulapu, the Taíno and the pilot who guided da Gama are part of the same events as Magellan, Columbus and da Gama."}
     ]},
+    {h:"Where you’ll see this: maps on your screen", body:[
+      "The voyages of this lesson still shape the maps you use.",
+      {table:[["What you see","Where it comes from"],["A flat world map in a map app","Many online maps use a version of the projection that the Flemish mapmaker Gerardus Mercator published in 1569 for sailors. It keeps compass directions correct, which helped navigation."],["Greenland looking as big as Africa","The same projection stretches regions far from the equator. In fact, Africa is about 14 times larger than Greenland."],["Old world maps, free online","Libraries such as the Library of Congress and the David Rumsey Map Collection let you zoom into thousands of maps from this period."]]},
+      "Next time you open a map app, zoom out to the whole world, and notice which regions look larger than they really are."
+    ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Columbus proved that the Earth is round.","Educated Europeans had known this since ancient times. The real debate was about the Earth’s size. Columbus thought it was much smaller than it is."],["Europeans had the biggest ships of the 1400s.","Zheng He’s largest ships were much larger than Columbus’s. European advantages came later and in particular areas, such as ship-mounted guns."],["The oceans were empty of trade before Europeans.","The Indian Ocean had busy trade run by Asian and African merchants for centuries."],["“Discovery” is a neutral word.","It treats one group as the only actors. “Contact” or “encounter” describes what happened more accurately."],["After 1433, China cut itself off from the world.","State voyages stopped, but private trade continued, and legal trade reopened in 1567."]]}
     ]},
@@ -77,13 +94,13 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u27-l1-x1", after:2, type:"mcq", q:"What was the main purpose of Zheng He’s voyages, according to this lesson?", options:[
+    {id:"e2u27-l1-x1", after:3, type:"mcq", q:"What was the main purpose of Zheng He’s voyages, according to this lesson?", options:[
       {t:"To show Ming power and win tribute", ok:true, why:"Right. The fleets carried gifts and envoys. They aimed to show the emperor’s wealth and to draw rulers into tribute relations with China."},
       {t:"To find new land in the Americas for Chinese settlers", why:"The fleets sailed the Indian Ocean, not the Pacific to the Americas, and they did not found settler colonies."},
       {t:"To carry enslaved people from East Africa to China", why:"Nothing in the record shows this as a purpose. The fleets carried gifts, goods and envoys."},
       {t:"To prove that the Earth was round", why:"This was not a question of the time. Educated people in China and elsewhere did not need a voyage to settle it."}
     ]},
-    {id:"e2u27-l1-x2", after:3, type:"order", q:"Put these voyages and agreements in time order, earliest first.", items:[
+    {id:"e2u27-l1-x2", after:4, type:"order", q:"Put these voyages and agreements in time order, earliest first.", items:[
       {t:"Zheng He’s first fleet leaves China", why:"1405: the earliest event here."},
       {t:"Bartolomeu Dias sails around the southern tip of Africa", why:"1488."},
       {t:"Columbus reaches the Bahamas", why:"1492."},
@@ -91,14 +108,14 @@ ICA.addUnit({
       {t:"Vasco da Gama reaches Calicut", why:"1498."},
       {t:"Magellan dies at the Battle of Mactan", why:"1521, during the voyage that Elcano completed in 1522."}
     ]},
-    {id:"e2u27-l1-x3", after:3, type:"sort", q:"Sort each motive for the Iberian voyages into the best category.", buckets:["Wealth","Religion","Power and rivalry"], items:[
+    {id:"e2u27-l1-x3", after:4, type:"sort", q:"Sort each motive for the Iberian voyages into the best category.", buckets:["Wealth","Religion","Power and rivalry"], items:[
       {t:"Buying pepper and cloves without Venetian middlemen", b:0, why:"Cutting out middlemen meant bigger profits: a motive of wealth."},
       {t:"Searching for gold in West Africa", b:0, why:"Gold was wealth, and the crowns took a share of it."},
       {t:"Spreading Christianity to new peoples", b:1, why:"This is a religious motive. Priests sailed on many voyages."},
       {t:"Getting ahead of a rival kingdom’s claims", b:2, why:"Spain and Portugal competed for claims, which is why they made the Treaty of Tordesillas."},
       {t:"Capturing a port such as Ceuta to gain a base", b:2, why:"Taking a fortified port was about military power and position."}
     ]},
-    {id:"e2u27-l1-x4", after:4, type:"spot", q:"A museum label says this. Tap the parts that repeat the old, biased way of telling the story.", ask:"repeats the old bias", parts:[
+    {id:"e2u27-l1-x4", after:5, type:"spot", q:"A museum label says this. Tap the parts that repeat the old, biased way of telling the story.", ask:"repeats the old bias", parts:[
       {t:"In 1492 Columbus discovered the New World,", flag:true, why:"“Discovered” ignores the millions of people who already lived there."},
       " ",
       {t:"sailing for the Spanish crown with three ships.", flag:false, why:"This is accurate and neutral."},
@@ -109,13 +126,13 @@ ICA.addUnit({
       " ",
       {t:"Spanish settlers later forced Taíno people to work in mines.", flag:false, why:"This sentence is accurate and names who did what."}
     ]},
-    {id:"e2u27-l1-x5", after:4, type:"mcq", q:"Why do most historians avoid saying that Columbus “discovered America”?", options:[
+    {id:"e2u27-l1-x5", after:5, type:"mcq", q:"Why do most historians avoid saying that Columbus “discovered America”?", options:[
       {t:"Because Columbus did not reach any land in the Americas", why:"He did reach the Caribbean islands, and later the coasts of Central and South America."},
       {t:"Because millions of people already lived there", ok:true, why:"Right. “Contact” or “encounter” describes a meeting of peoples, not the finding of empty land."},
       {t:"Because the word is too hard for students", why:"The issue is accuracy, not difficulty. The word gives a false picture of the event."},
       {t:"Because historians think the voyages had no lasting effects on the Americas, Europe or anywhere else", why:"The voyages had huge effects, as lesson 2 shows. The problem is the word, not the importance of the event."}
     ]},
-    {id:"e2u27-l1-x6", after:5, type:"explain", q:"A friend says: “Before Columbus and da Gama, the world’s oceans were empty and unknown.” Explain, using two examples from this lesson, why this is not accurate.", size:"3–4 sentences", model:"The oceans were not empty. The Indian Ocean already had busy trade between India, Arabia, East Africa, Southeast Asia and China, run by Asian and African merchants who used the monsoon winds. Zheng He’s Ming fleets crossed it with hundreds of ships between 1405 and 1433, decades before da Gama. Da Gama even needed a local pilot to cross it. What was new after 1492 was that the Atlantic and the Americas became linked to these older networks.", points:["Mentions Indian Ocean trade run by Asian and African merchants","Uses Zheng He’s voyages as evidence","Notes local knowledge, such as da Gama’s pilot","Says what was actually new (linking the Atlantic and the Americas)"]}
+    {id:"e2u27-l1-x6", after:7, type:"explain", q:"A friend says: “Before Columbus and da Gama, the world’s oceans were empty and unknown.” Explain, using two examples from this lesson, why this is not accurate.", size:"3–4 sentences", model:"The oceans were not empty. The Indian Ocean already had busy trade between India, Arabia, East Africa, Southeast Asia and China, run by Asian and African merchants who used the monsoon winds. Zheng He’s Ming fleets crossed it with hundreds of ships between 1405 and 1433, decades before da Gama. Da Gama even needed a local pilot to cross it. What was new after 1492 was that the Atlantic and the Americas became linked to these older networks.", points:["Mentions Indian Ocean trade run by Asian and African merchants","Uses Zheng He’s voyages as evidence","Notes local knowledge, such as da Gama’s pilot","Says what was actually new (linking the Atlantic and the Americas)"]}
    ],
    apply:{
     intro:"These tasks use free, public sources. Keep your notes for yourself.",
@@ -148,6 +165,13 @@ ICA.addUnit({
      "Explain the debates about causes and about words, such as “genocide”. Report where historians disagree without taking sides"
    ],
    learn:[
+    {h:"A sickness in Tenochtitlan", body:[
+      {lead:"In late 1520, a disease that no one in Mexico had seen before spread through Tenochtitlan, the island capital of the Mexica (Aztec) state."},
+      "It was smallpox. A few months earlier, the city’s people had driven out Hernán Cortés and his soldiers.",
+      "Decades later, Nahua elders who had lived through the epidemic described it to scholars working with the Spanish friar Bernardino de Sahagún. According to their account, sores covered people’s faces and bodies, and many could not walk or even turn over in bed. Many died of hunger, because no one was well enough to care for them.",
+      "Among the dead was Cuitláhuac, the new Mexica ruler. Cortés and his Indigenous allies came back and took the weakened city in 1521.",
+      "Their words survive because Nahua scholars wrote them down in their own language. This lesson follows what crossed the ocean after 1492, and what it cost the people of the Americas."
+    ]},
     {h:"Two halves of the world meet", body:[
       {lead:"For thousands of years, the Americas and Afro-Eurasia developed separately. After 1492, their plants, animals and germs met."},
       "The historian Alfred Crosby called this meeting the [[columbian-exchange|Columbian Exchange]], in a book of that name published in 1972. The term covers everything living that crossed the Atlantic after Columbus: crops, animals, weeds and diseases. People moved too, many of them by force, and lessons 4 and 5 look at that.",
@@ -172,9 +196,13 @@ ICA.addUnit({
     {h:"Not only germs: who did what", body:[
       "Older accounts often said that the population collapse was caused “by disease”, as if it were an accident of nature. Most historians now reject that picture. Disease killed most of the victims, but people and policies made the epidemics far deadlier.",
       "The record names those responsible. On Hispaniola, Columbus and the Spanish settlers forced Taíno people to pay tribute in gold and to work for them. Under the [[encomienda]] system, the Spanish crown gave colonists the labor of Indigenous communities. In return, colonists were supposed to protect them and teach them Christianity. In practice it often meant forced labor. In Mexico, Hernán Cortés led a war against the Mexica (Aztec) state. His soldiers and tens of thousands of Indigenous allies, such as the Tlaxcalans, took its capital Tenochtitlan in 1521. A smallpox epidemic had struck the city in 1520. In the Andes, Francisco Pizarro’s forces captured the Inca ruler Atahualpa in 1532 and later killed him.",
+      "The Nahua account in the opening scene shows how the two worked together: the epidemic struck a city already at war, and hunger followed sickness.",
       "From the 1570s, Spanish colonial officials used the [[mita]] to force Indigenous men to work in the silver mines of Potosí. The mita was an older Andean system of labor duty. UNESCO notes that in the 1600s about 13,500 Indigenous people were forced to work there under it.",
       "Wars, forced labor, enslavement and the destruction of farms caused hunger and moved people from their homes. Hungry, overworked and displaced people die more easily from disease, and they have fewer children. So conquest and disease worked together.",
-      "Some Europeans protested at the time. The Spanish priest Bartolomé de las Casas, who had himself held an encomienda, wrote *A Short Account of the Destruction of the Indies* (1552). The Spanish crown’s New Laws of 1542 banned enslaving Indigenous people, but colonists resisted them, and forced labor continued in other forms."
+      "Some Europeans protested at the time. The Spanish priest Bartolomé de las Casas, who had himself held an encomienda, wrote *A Short Account of the Destruction of the Indies* (1552). The Spanish crown’s New Laws of 1542 banned enslaving Indigenous people, but colonists resisted them, and forced labor continued in other forms.",
+      {h:"A source by survivors: the Florentine Codex"},
+      {table:[["Question","Answer"],["Who made it?","Nahua scholars and artists, many trained at the College of Santa Cruz in Tlatelolco, working with the Franciscan friar Bernardino de Sahagún"],["When?","It was finished in the late 1570s."],["In what languages?","Nahuatl and Spanish, side by side in two columns, with more than 2,000 pictures"],["What does it cover?","Twelve books on Nahua religion, society, medicine, plants and animals. Book 12 tells the Spanish conquest from the Mexica side."],["Where is it now?","In the Laurentian Library in Florence, Italy, which is why it is called the Florentine Codex"]]},
+      "Unit 21 asked who made a source, and why. Here the answer is mixed. The Nahua authors kept their community’s memory. But a Spanish friar led the project, and his aim was to help missionaries understand, and change, Nahua beliefs. The Spanish column is not a full translation of the Nahuatl, so historians read the two together and notice where they differ."
     ]},
     {h:"Words and debates", body:[
       "Historians agree on the scale of the collapse and on the facts of conquest and forced labor. They still disagree on two questions.",
@@ -186,6 +214,10 @@ ICA.addUnit({
       {ex:"Vague: “Millions of Native Americans died after Europeans arrived.”\n\n1. Name the actors where the record shows them: the Spanish crown, conquistadors such as Cortés and Pizarro, colonists who held encomiendas.\n2. Name the causes: epidemics, made worse by war, forced labor and famine.\n3. Give the scale as a range with a source.\n\nRewrite: “Between 1492 and about 1600, the Indigenous population of the Americas fell by about 90 percent, from an estimated 45–78 million (Koch et al., 2019). Epidemics caused most deaths, made worse by the wars, forced labor and enslavement imposed by Spanish and other European conquerors and colonists.”", label:"Example: writing with accountability"},
       "The collapse even left a mark on the planet. The Koch study argued that forests grew back on abandoned farmland, taking in carbon dioxide and helping to cool the climate around 1600. Other scientists debate the size of this effect."
     ]},
+    {h:"Where you’ll see this: food, and a codex online", body:[
+      {table:[["Where","What connects it to this lesson"],["Your plate","The potato, first farmed in the Andes, is now one of the world’s most important food crops after rice and wheat, according to the International Potato Center in Lima. Chili peppers, tomatoes and maize are everywhere too."],["Korean kimchi","Chili peppers reached Korea only around 1600. The bright red kimchi that most people know today developed later."],["Your browser","The Getty Research Institute’s Digital Florentine Codex, launched in 2023, lets anyone read the whole codex free, in Nahuatl and Spanish with English translations, and see its pictures."]]},
+      "When a food is called “traditional”, it is worth asking: since when? Many traditional dishes are only a few centuries old."
+    ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["The Columbian Exchange was mostly about food.","Food mattered, but the deadliest part was disease, and enslaved people were moved by force."],["Disease alone explains the population collapse.","Disease killed most victims, but conquest, forced labor, enslavement and famine made it far worse."],["We know exactly how many people lived in the Americas in 1492.","Estimates range widely. A 2019 study gives about 60 million, with a middle range of about 45–78 million."],["Chili peppers and tomatoes are “traditional” only in the Americas.","They became central to cuisines across Asia, Africa and Europe after 1492."],["Nobody objected at the time.","Las Casas and others protested, and the Spanish crown passed the New Laws of 1542, though colonists resisted them."]]}
     ]},
@@ -194,7 +226,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u27-l2-x1", after:1, type:"sort", q:"Where did each of these first come from, before 1492?", buckets:["The Americas","Afro-Eurasia"], items:[
+    {id:"e2u27-l2-x1", after:2, type:"sort", q:"Where did each of these first come from, before 1492?", buckets:["The Americas","Afro-Eurasia"], items:[
       {t:"Potatoes", b:0, why:"Potatoes were first grown in the Andes of South America."},
       {t:"Cassava", b:0, why:"Cassava came from South America and later became a staple food in Africa."},
       {t:"Cacao", b:0, why:"Cacao, the source of chocolate, was grown in Mesoamerica."},
@@ -202,27 +234,27 @@ ICA.addUnit({
       {t:"Horses", b:1, why:"Horses had died out in the Americas thousands of years earlier. Europeans brought them back."},
       {t:"Smallpox", b:1, why:"Smallpox had spread in Afro-Eurasia for centuries. It was unknown in the Americas."}
     ]},
-    {id:"e2u27-l2-x2", after:2, type:"number", q:"Suppose a region had 2.5 million people in 1520 and lost 90 percent of them by 1600. How many people were left? Give your answer in millions.", answer:0.25, tol:0.01, unit:"million", why:"90% of 2.5 million is 0.9 × 2.5 = 2.25 million. Subtract: 2.5 − 2.25 = 0.25 million, or 250,000 people.", wrongs:[{v:2.25, tol:0.01, why:"2.25 million is the number who died (90%), not the number left. Subtract it from 2.5 million."},{v:2.4, tol:0.01, why:"It looks as if you took away 0.1 million. A 90% fall removes 0.9 × 2.5 = 2.25 million."},{v:0.9, tol:0.01, why:"0.9 is the share lost, not a number of people. Multiply 2.5 by 0.1 to find the 10% that remained."}]},
-    {id:"e2u27-l2-x3", after:3, type:"mcq", q:"Which statement about the fall in population in the Americas fits this lesson best?", options:[
+    {id:"e2u27-l2-x2", after:3, type:"number", q:"Suppose a region had 2.5 million people in 1520 and lost 90 percent of them by 1600. How many people were left? Give your answer in millions.", answer:0.25, tol:0.01, unit:"million", why:"90% of 2.5 million is 0.9 × 2.5 = 2.25 million. Subtract: 2.5 − 2.25 = 0.25 million, or 250,000 people.", wrongs:[{v:2.25, tol:0.01, why:"2.25 million is the number who died (90%), not the number left. Subtract it from 2.5 million."},{v:2.4, tol:0.01, why:"It looks as if you took away 0.1 million. A 90% fall removes 0.9 × 2.5 = 2.25 million."},{v:0.9, tol:0.01, why:"0.9 is the share lost, not a number of people. Multiply 2.5 by 0.1 to find the 10% that remained."}]},
+    {id:"e2u27-l2-x3", after:4, type:"mcq", q:"Which statement about the fall in population in the Americas fits this lesson best?", options:[
       {t:"It happened only because of disease, so no person or government was responsible.", why:"Disease killed most victims, but conquest, forced labor and enslavement by named actors made it far worse."},
       {t:"Epidemics caused most deaths, and conquest made them far worse.", ok:true, why:"Right. Historians now stress that disease and human actions worked together."},
       {t:"Historians agree on an exact figure of 75 million deaths.", why:"There is no agreed exact figure. Estimates of the population in 1492 alone range widely."},
       {t:"The population grew after 1492 because new animals arrived.", why:"New animals did arrive, but the population fell by about 90% in the following century."}
     ]},
-    {id:"e2u27-l2-x4", after:3, type:"match", q:"Match each person or institution with what the record shows they did.", pairs:[
+    {id:"e2u27-l2-x4", after:4, type:"match", q:"Match each person or institution with what the record shows they did.", pairs:[
       ["Hernán Cortés","Led the Spanish conquest of Tenochtitlan, with Indigenous allies, in 1521","Cortés’s forces, including tens of thousands of Tlaxcalan and other allies, took the Mexica capital."],
       ["Francisco Pizarro","Captured the Inca ruler Atahualpa in 1532","Pizarro’s forces seized Atahualpa and later killed him."],
       ["The encomienda","Gave colonists the labor of Indigenous communities","In law it came with duties of protection; in practice it often meant forced labor."],
       ["Bartolomé de las Casas","Wrote a book in 1552 condemning Spanish cruelty","He had held an encomienda himself before he became a critic."],
       ["Spanish colonial officials in Peru","Forced Indigenous men to work in the Potosí mines under the mita","They adapted an older Andean labor system to supply the silver mines."]
     ]},
-    {id:"e2u27-l2-x5", after:4, type:"mcq", q:"Why do some historians, such as David Jones, criticize the idea of “virgin soil epidemics”?", options:[
+    {id:"e2u27-l2-x5", after:5, type:"mcq", q:"Why do some historians, such as David Jones, criticize the idea of “virgin soil epidemics”?", options:[
       {t:"Because they think European diseases never reached the Americas", why:"No historian argues this. The disagreement is about what else made the epidemics so deadly."},
       {t:"Because it can hide the role of war, slavery and hunger", ok:true, why:"Right. They argue that social conditions created by conquest made people far more likely to die."},
       {t:"Because they think the population of the Americas was very small", why:"The critique is about causes, not about the size of the population."},
       {t:"Because smallpox was first found in the Americas", why:"Smallpox came from Afro-Eurasia. The critique is about how its effects are explained."}
     ]},
-    {id:"e2u27-l2-x6", after:5, type:"explain", q:"Rewrite this sentence so that it is accurate and names who was responsible: “After 1492, many Indigenous people died of disease.” Then explain in one or two sentences why your version is better.", size:"3–4 sentences", model:"After 1492, the Indigenous population of the Americas fell by about 90 percent within a century. It had been an estimated 45 to 78 million people. Epidemics caused most deaths. But war, forced labor and enslavement by Spanish conquerors, colonists and crown officials made them far deadlier. This version is better because it gives the scale as a range with a source. It also names the actors and policies, instead of treating the deaths as a natural accident.", points:["Gives the scale as a range, not one exact number","Names actors (for example the Spanish crown, conquistadors or colonists)","Names policies such as forced labor or enslavement","Explains that the vague sentence hides responsibility"]}
+    {id:"e2u27-l2-x6", after:7, type:"explain", q:"Rewrite this sentence so that it is accurate and names who was responsible: “After 1492, many Indigenous people died of disease.” Then explain in one or two sentences why your version is better.", size:"3–4 sentences", model:"After 1492, the Indigenous population of the Americas fell by about 90 percent within a century. It had been an estimated 45 to 78 million people. Epidemics caused most deaths. But war, forced labor and enslavement by Spanish conquerors, colonists and crown officials made them far deadlier. This version is better because it gives the scale as a range with a source. It also names the actors and policies, instead of treating the deaths as a natural accident.", points:["Gives the scale as a range, not one exact number","Names actors (for example the Spanish crown, conquistadors or colonists)","Names policies such as forced labor or enslavement","Explains that the vague sentence hides responsibility"]}
    ],
    apply:{
     intro:"These tasks use public sources and your own kitchen. Nothing needs to be bought.",
@@ -256,6 +288,13 @@ ICA.addUnit({
      "Explain how silver from the Americas and Japan tied the world’s trade together after 1571"
    ],
    learn:[
+    {h:"An English envoy at the Mughal court", body:[
+      {lead:"In January 1616, an English diplomat, Sir Thomas Roe, stood before the Mughal emperor Jahangir at Ajmer, in northern India."},
+      "King James I of England had sent him for the English East India Company. The company wanted a treaty to protect its traders in Mughal ports such as Surat.",
+      "Roe spent about three years with the emperor’s court. According to his own journal, his gifts often failed to impress. Jahangir was more interested in an English painting, and his court artists copied it so well that Roe had trouble telling which picture was the original.",
+      "Roe never got the full treaty he wanted. He left with permissions for the company’s traders, granted on Mughal terms.",
+      "In 1616 the English came to ask favors of one of the richest states on Earth. About 140 years later, the same company conquered Bengal. This lesson looks at the empires of the time, and at the trade and silver that linked them."
+    ]},
     {h:"A world of empires", body:[
       {lead:"Around 1600, most of the world’s people lived under large empires. Most of the biggest and richest were in Asia."},
       "Unit 22 showed how early [[empire|empires]] held together through roads, taxes, armies, religion and law. The empires of 1450–1750 used the same tools, plus two new ones: gunpowder weapons and long-distance sea trade.",
@@ -279,6 +318,7 @@ ICA.addUnit({
       "Spain built a land empire in the Americas (lesson 2) and in 1571 founded Manila as the capital of its rule in the Philippines. Portugal built a chain of fortified trading posts: Goa in India (1510), Malacca (1511) and Macau in China (from 1557). In the 1500s Portugal also began to colonize Brazil, where its sugar plantations came to depend on enslaved Africans (lesson 4).",
       "Around 1600, Dutch and English merchants formed new kinds of business: the English East India Company (1600) and the Dutch East India Company, or VOC (1602). Each was a [[joint-stock-company|joint-stock company]], owned by many investors who shared profits and risks. Their governments gave them powers that we usually think belong to states: to build forts, keep armies, make treaties and wage war.",
       "These companies used those powers. In 1621 the VOC’s governor-general, Jan Pieterszoon Coen, led the conquest of the Banda Islands in present-day Indonesia, the world’s only source of nutmeg at the time. VOC forces killed, enslaved or drove out most of the islands’ people. The company then ran nutmeg plantations with enslaved workers. Historians writing in *The Cambridge World History of Genocide* describe these events as genocide. The English company later conquered much of India, starting with Bengal after the Battle of Plassey in 1757. Lesson 11 returns to company rule.",
+      "Compare this with the opening scene. In 1616 the company’s envoy had to ask the Mughal emperor for permission to trade. By 1757 it had an army strong enough to defeat the ruler of Bengal.",
       {key:"A trading company with its own army could be both a business and a conquering power. Its shareholders received the profits."}
     ]},
     {h:"Silver: the metal that linked the world", body:[
@@ -286,7 +326,13 @@ ICA.addUnit({
       "Why did so much of it go to China? In the 1500s the Ming government began collecting more and more taxes in silver instead of in grain or labor. China’s economy was huge, and its demand for silver raised the metal’s value there. Merchants could buy silver cheaply in the Americas and exchange it for Chinese silk and porcelain, which sold for high prices in Europe and the Americas.",
       "In 1571, Spain founded Manila. From then until 1815, Spanish ships called [[manila-galleon|Manila galleons]] crossed the Pacific between Acapulco in Mexico and Manila. Chinese merchants met them in Manila. In 1995 the historians Dennis Flynn and Arturo Giráldez argued that world trade began in 1571. For the first time, all the continents where people lived were linked by steady, direct trade.",
       {fig:'<svg viewBox="0 0 340 320"><defs><marker id="e2u27-l3-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><rect class="d-sage" x="10" y="10" width="150" height="56" rx="8" stroke-width="2"/><text x="85" y="34" text-anchor="middle">Potosí and Mexico</text><text class="s" x="85" y="54" text-anchor="middle">silver mined</text><rect class="d-soft" x="180" y="10" width="150" height="56" rx="8" stroke-width="2"/><text x="255" y="34" text-anchor="middle">Seville, Europe</text><text class="s" x="255" y="54" text-anchor="middle">silver arrives</text><rect class="d-lup" x="10" y="132" width="150" height="56" rx="8" stroke-width="2"/><text x="85" y="156" text-anchor="middle">Manila</text><text class="s" x="85" y="176" text-anchor="middle">from 1571</text><rect class="d-soft" x="180" y="132" width="150" height="56" rx="8" stroke-width="2"/><text x="255" y="156" text-anchor="middle">India, Middle East</text><text class="s" x="255" y="176" text-anchor="middle">trade routes</text><rect class="d-gold" x="70" y="250" width="200" height="60" rx="10" stroke-width="2"/><text x="170" y="276" text-anchor="middle">China</text><text class="s" x="170" y="296" text-anchor="middle">taxes paid in silver</text><path class="d-ink" d="M162 38 L176 38" stroke-width="2" marker-end="url(#e2u27-l3-ar)"/><path class="d-ink" d="M85 68 L85 128" stroke-width="2" marker-end="url(#e2u27-l3-ar)"/><path class="d-ink" d="M255 68 L255 128" stroke-width="2" marker-end="url(#e2u27-l3-ar)"/><path class="d-ink" d="M100 190 L140 246" stroke-width="2" marker-end="url(#e2u27-l3-ar)"/><path class="d-ink" d="M240 190 L200 246" stroke-width="2" marker-end="url(#e2u27-l3-ar)"/><text class="s" x="96" y="104">galleons</text><text class="s" x="96" y="118">via Acapulco</text></svg>', alt:"A flow diagram of silver. Silver mined at Potosí and in Mexico goes two ways. One arrow goes to Seville in Europe, then on through India and the Middle East. Another goes by galleon via Acapulco to Manila, from 1571. Both routes end in China, where taxes were paid in silver.", cap:"Two main routes carried American silver to China. Japanese silver also flowed there."},
-      {ex:"Question: why would a merchant carry silver halfway around the world?\n\n1. Compare prices. Silver was cheap where it was mined and valuable in China, where demand was high.\n2. Compare goods. Chinese silk and porcelain were expensive in Europe and the Americas.\n3. Put it together. A merchant who bought silver in the Americas, traded it for silk in Manila and sold the silk in Mexico or Europe made a profit at each step.\n\nCommon mistake: explaining the flow only from the European side. Chinese demand and Chinese tax policy drove much of it.", label:"Example: following the silver"}
+      {ex:"Question: why would a merchant carry silver halfway around the world?\n\n1. Compare prices. Silver was cheap where it was mined and valuable in China, where demand was high.\n2. Compare goods. Chinese silk and porcelain were expensive in Europe and the Americas.\n3. Put it together. A merchant who bought silver in the Americas, traded it for silk in Manila and sold the silk in Mexico or Europe made a profit at each step.\n\nCommon mistake: explaining the flow only from the European side. Chinese demand and Chinese tax policy drove much of it.", label:"Example: following the silver"},
+      {h:"A galleon’s year"},
+      {table:[["Route","Time at sea","What it carried"],["Acapulco → Manila (west)","About three months, with the trade winds","Silver from the Americas, plus officials, soldiers and missionaries"],["Manila → Acapulco (east)","About four to six months, far to the north across the Pacific","Chinese silk and porcelain, spices and other Asian goods"]]},
+      "The return route was found in 1565 by the navigator Andrés de Urdaneta, who sailed north to catch westerly winds. Usually only one or two galleons sailed each year, so each one carried a huge cargo, and the loss of a ship was a disaster for Manila’s merchants."
+    ]},
+    {h:"Where you’ll see this: money and shares", body:[
+      {table:[["What you see","Where it comes from"],["The names *yuan*, *yen* and *won*","All three come from the same Chinese word, meaning “round”. They go back to round silver coins, above all the Spanish silver dollar, that circulated in East Asia because of the silver trade."],["The word *dollar*","It comes from *thaler*, a large silver coin from central Europe. English speakers also used it for the Spanish silver coin, which was the model for the first US dollar."],["Share prices on a stock app","Joint-stock companies such as the VOC sold shares to investors. VOC shares were bought and sold in Amsterdam, and it is often called the first company with publicly traded shares."]]}
     ]},
     {h:"Common misconceptions", body:[
       "**Your turn 1, compared.** The Ottomans used officials recruited by force (devshirme) and also let religious communities run their own affairs. The Safavids used religion. The Mughals used salaried officials and marriage alliances. The Tokugawa used tight control of lords and trade. Every empire mixed several methods.",
@@ -297,20 +343,20 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u27-l3-x1", after:1, type:"match", q:"Match each empire with one fact from this lesson.", pairs:[
+    {id:"e2u27-l3-x1", after:2, type:"match", q:"Match each empire with one fact from this lesson.", pairs:[
       ["Ottoman","Captured Constantinople in 1453","Mehmed II’s army took the city, which became Istanbul."],
       ["Safavid","Made Twelver Shi’a Islam the state religion","Shah Ismail I did this after taking power in 1501."],
       ["Mughal","Ruled by Akbar, who abolished the jizya in 1564","Akbar ruled from 1556 to 1605."],
       ["Qing","Founded by the Manchus in 1644","The Manchus took Beijing after rebels toppled the Ming."],
       ["Tokugawa","Confined Dutch traders to Dejima","Trade with the Dutch continued, but only on that small island in Nagasaki."]
     ]},
-    {id:"e2u27-l3-x2", after:1, type:"mcq", q:"Why do many historians now find the label “gunpowder empires” too narrow?", options:[
+    {id:"e2u27-l3-x2", after:2, type:"mcq", q:"Why do many historians now find the label “gunpowder empires” too narrow?", options:[
       {t:"Because these empires never used guns", why:"They did use guns, often very effectively. The question is whether guns explain enough."},
       {t:"Because many states used guns, and taxes and religion mattered too", ok:true, why:"Right. Guns alone cannot explain why these three states grew strong while others did not."},
       {t:"Because the term was invented by the Ottomans to praise themselves", why:"The term comes from 20th-century historians, not from the Ottomans."},
       {t:"Because gunpowder was invented in Europe", why:"Gunpowder was invented in China and spread west."}
     ]},
-    {id:"e2u27-l3-x3", after:2, type:"spot", q:"A travel guide says this about Tokugawa Japan. Tap the parts that are inaccurate.", ask:"inaccurate", parts:[
+    {id:"e2u27-l3-x3", after:3, type:"spot", q:"A travel guide says this about Tokugawa Japan. Tap the parts that are inaccurate.", ask:"inaccurate", parts:[
       {t:"In 1603 Tokugawa Ieyasu became shogun.", flag:false, why:"This is correct."},
       " ",
       {t:"For more than 200 years, Japan had no contact at all with other countries.", flag:true, why:"Japan traded with Chinese and Dutch merchants at Nagasaki, with Korea and with the Ryukyu Kingdom."},
@@ -321,20 +367,20 @@ ICA.addUnit({
       " ",
       {t:"No foreign goods entered the country until 1868.", flag:true, why:"Foreign goods, including Chinese silk and books, entered through the controlled ports."}
     ]},
-    {id:"e2u27-l3-x4", after:3, type:"mcq", q:"What made the VOC and the English East India Company different from an ordinary trading business?", options:[
+    {id:"e2u27-l3-x4", after:4, type:"mcq", q:"What made the VOC and the English East India Company different from an ordinary trading business?", options:[
       {t:"They sold only goods made in their home countries, such as English wool and Dutch cheese.", why:"They mostly bought Asian goods, such as spices, tea and cloth, and sold them in Europe."},
       {t:"They were owned by a single family.", why:"They were joint-stock companies with many investors."},
       {t:"They could keep armies and wage war.", ok:true, why:"Right. They acted like states, as the VOC’s conquest of the Banda Islands in 1621 shows."},
       {t:"They refused to trade with China.", why:"Both companies traded with China, especially for tea, silk and porcelain."}
     ]},
-    {id:"e2u27-l3-x5", after:4, type:"order", q:"Put the steps in the silver trade via Manila in order.", items:[
+    {id:"e2u27-l3-x5", after:5, type:"order", q:"Put the steps in the silver trade via Manila in order.", items:[
       {t:"Silver is mined at Potosí or in Mexico, much of it by forced Indigenous labor", why:"The chain starts at the mines."},
       {t:"A Manila galleon carries the silver from Acapulco across the Pacific", why:"From 1571 these ships linked Mexico and the Philippines."},
       {t:"Chinese merchants in Manila exchange silk and porcelain for the silver", why:"Manila was the meeting point."},
       {t:"The silver enters China, where taxes are paid in silver", why:"Chinese demand drew the silver in."},
       {t:"The galleon returns to Mexico with Chinese silk to sell in the Americas and Europe", why:"The return trip carried Asian goods east across the Pacific."}
     ]},
-    {id:"e2u27-l3-x6", after:5, type:"explain", q:"Flynn and Giráldez argued that world trade began in 1571. Explain what happened in that year and why it could count as a starting point.", size:"3–4 sentences", model:"In 1571 Spain founded Manila in the Philippines. From then on, galleons carried American silver across the Pacific from Acapulco to Manila, where Chinese merchants traded silk and porcelain for it. Together with the Atlantic and Indian Ocean routes, this meant that all the inhabited continents were linked by continuous, direct trade for the first time. Chinese demand for silver, driven by Ming taxes paid in silver, kept the whole system running.", points:["Names the founding of Manila in 1571","Describes the Pacific galleon trade between Acapulco and Manila","Explains that all inhabited continents were now linked","Mentions Chinese demand for silver"]}
+    {id:"e2u27-l3-x6", after:7, type:"explain", q:"Flynn and Giráldez argued that world trade began in 1571. Explain what happened in that year and why it could count as a starting point.", size:"3–4 sentences", model:"In 1571 Spain founded Manila in the Philippines. From then on, galleons carried American silver across the Pacific from Acapulco to Manila, where Chinese merchants traded silk and porcelain for it. Together with the Atlantic and Indian Ocean routes, this meant that all the inhabited continents were linked by continuous, direct trade for the first time. Chinese demand for silver, driven by Ming taxes paid in silver, kept the whole system running.", points:["Names the founding of Manila in 1571","Describes the Pacific galleon trade between Acapulco and Manila","Explains that all inhabited continents were now linked","Mentions Chinese demand for silver"]}
    ],
    apply:{
     intro:"These tasks use free museum and library websites.",
@@ -368,6 +414,14 @@ ICA.addUnit({
      "Describe what enslaved people lived through, from capture to plantation, with facts and no graphic detail"
    ],
    learn:[
+    {h:"Taken from home: Olaudah Equiano’s account", body:[
+      {lead:"In his autobiography, published in London in 1789, Olaudah Equiano described the day his childhood ended."},
+      "He wrote that he was born in Essaka, an Igbo village in today’s southeastern Nigeria. When he was about eleven, two men and a woman climbed over the wall of his family’s compound while the adults were out working, and carried off him and his sister.",
+      "The kidnappers soon separated the two children. Equiano was sold several times on a journey of months to the coast. There, according to his account, the sight of the slave ship and its crew frightened him so much that he fainted on the deck.",
+      "He survived the crossing to Barbados and was later sold to a British naval officer. He bought his own freedom in 1766 and became a leading campaigner against the trade (lesson 5).",
+      "The historian Vincent Carretta found a baptism record and a navy record that give Equiano’s birthplace as South Carolina, so some scholars question whether he was born in Africa. Others argue that his account fits what is known of Igbo life. Either way, his book gave British readers an account of the trade from the side of the people it was done to.",
+      "This lesson gives the numbers of the Atlantic slave trade. Behind each number was a person like Equiano."
+    ]},
     {h:"Slavery before the Atlantic trade", body:[
       {lead:"Slavery existed in many societies long before 1500. The Atlantic system was different in scale, in law and in its link to race."},
       "Ancient Rome, China, the Islamic world, many African states and many societies in the Americas all held enslaved people. Two large slave trades were already old when Portuguese ships reached West Africa. One crossed the Sahara to North Africa and the Middle East. Another crossed the Indian Ocean from East Africa. Historians’ estimates for these trades vary widely, partly because records are scarce.",
@@ -414,8 +468,17 @@ ICA.addUnit({
         "**The Middle Passage.** Crossings took from several weeks to a few months. Ships were crowded, and disease spread fast. Olaudah Equiano, who wrote about his own capture as a child, described a ship “so crowded that each had scarcely room to turn himself” (*The Interesting Narrative*, 1789).",
         "**Sale and labor.** In the Americas, enslaved people were sold, often separated from family members. Most were forced to work on plantations, above all sugar plantations, where the work was hard and death rates were very high. Others worked in mines, in towns, at sea and in homes."
       ]},
+      "Equiano’s story, from the opening scene, follows these same stages: capture, a long journey to the coast, the crossing and sale.",
+      {h:"A voice from Brazil: Mahommah Gardo Baquaqua"},
+      "Almost half of all captives went to Brazil, yet very few of them were ever able to write their own stories. One who did was Mahommah Gardo Baquaqua.",
+      {table:[["When","What happened"],["About 1824","Born in Djougou, a trading town in today’s Benin, to a Muslim family"],["About 1845","Captured, taken to the coast and shipped to Pernambuco, in northeast Brazil"],["1845–1847","Enslaved by a baker, then by a ship’s captain in Rio de Janeiro"],["1847","His ship sails to New York. With help from local abolitionists, he escapes."],["1854","Publishes his life story in Detroit, with the help of an editor, Samuel Moore"]]},
+      "Historians describe his book as the only known life story written by a person who had been enslaved in Brazil.",
       "Enslaved people were not only victims. They built families and communities under extreme limits. They kept and reshaped languages, religions, music and foods from West and Central Africa. Religions such as Candomblé in Brazil and Vodou in Haiti, and many foods and musical forms across the Americas, grew from these traditions. Lesson 5 looks at how they resisted.",
       {tip:"The SlaveVoyages site also has an African Names Database, built from records of people freed from slave ships in the 1800s. It gives some of the people back their names."}
+    ]},
+    {h:"Where you’ll see this: memory and data", body:[
+      {table:[["Where","What it is"],["SlaveVoyages.org","The free database used in this lesson. You can search voyages, see maps and timelines, and use the African Names Database."],["Enslaved.org","A free site, led by Michigan State University, that links records about individual enslaved people from many archives"],["March 25","The UN’s International Day of Remembrance of the Victims of Slavery and the Transatlantic Slave Trade"],["The Ark of Return","A permanent memorial at UN headquarters in New York, unveiled in 2015 and designed by the architect Rodney Leon"]]},
+      "Online, numbers about the slave trade are often misquoted, for example in the claim that most captives went to the United States. You can check such claims yourself in the database."
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Most enslaved Africans were taken to the United States.","About 388,000 of about 10.7 million arrived in mainland North America. Brazil and the Caribbean received far more."],["Europeans captured most people themselves.","Most captives were sold at the coast by African rulers and merchants. European and American demand, money and laws drove the system."],["The trade was a simple triangle.","Many voyages, above all to Brazil, went straight between the Americas and Africa."],["Africa as a whole sold Africans.","Particular rulers and merchants did. Others resisted. Blaming whole peoples is inaccurate."],["We know the exact death toll.","Estimates of deaths at sea range from about 1.5 to 2 million, and deaths before embarkation are poorly recorded."]]}
@@ -425,21 +488,21 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u27-l4-x1", after:0, type:"mcq", q:"What made chattel slavery in the Americas different from many older kinds of slavery?", options:[
+    {id:"e2u27-l4-x1", after:1, type:"mcq", q:"What made chattel slavery in the Americas different from many older kinds of slavery?", options:[
       {t:"Enslaved people were paid wages.", why:"Enslaved people were not paid. This is not what made the system different."},
       {t:"People were property, and their children were born enslaved.", ok:true, why:"Right. Hereditary, legal ownership linked to race was the core of the system."},
       {t:"It lasted only a few years.", why:"It lasted more than three centuries."},
       {t:"Only prisoners of war could be enslaved.", why:"People were enslaved through raids, kidnappings, courts and birth, not only war."}
     ]},
-    {id:"e2u27-l4-x2", after:2, type:"number", q:"The SlaveVoyages estimates are 12.5 million people embarked and 10.7 million arrived. What percentage did not arrive alive? Round to the nearest whole number.", answer:14, tol:0.6, unit:"%", why:"12.5 − 10.7 = 1.8 million. 1.8 ÷ 12.5 = 0.144, which is about 14%.", wrongs:[{v:86, tol:1, why:"86% is the share who arrived (10.7 ÷ 12.5). The question asks for the share who did not."},{v:17, tol:0.6, why:"It looks as if you divided 1.8 by 10.7. Divide by the number who embarked, 12.5 million."},{v:18, tol:0.6, why:"1.8 is in millions. Divide it by 12.5 million, not by 10."}]},
-    {id:"e2u27-l4-x3", after:2, type:"sort", q:"Sort each statement by whether it is supported by the SlaveVoyages estimates in this lesson.", buckets:["Supported","Not supported"], items:[
+    {id:"e2u27-l4-x2", after:3, type:"number", q:"The SlaveVoyages estimates are 12.5 million people embarked and 10.7 million arrived. What percentage did not arrive alive? Round to the nearest whole number.", answer:14, tol:0.6, unit:"%", why:"12.5 − 10.7 = 1.8 million. 1.8 ÷ 12.5 = 0.144, which is about 14%.", wrongs:[{v:86, tol:1, why:"86% is the share who arrived (10.7 ÷ 12.5). The question asks for the share who did not."},{v:17, tol:0.6, why:"It looks as if you divided 1.8 by 10.7. Divide by the number who embarked, 12.5 million."},{v:18, tol:0.6, why:"1.8 is in millions. Divide it by 12.5 million, not by 10."}]},
+    {id:"e2u27-l4-x3", after:3, type:"sort", q:"Sort each statement by whether it is supported by the SlaveVoyages estimates in this lesson.", buckets:["Supported","Not supported"], items:[
       {t:"Nearly half of those who arrived went to Brazil.", b:0, why:"About 4.8 million of about 10.7 million: nearly half."},
       {t:"Ships under the Portuguese or Brazilian flag carried the most people.", b:0, why:"About 5.8 million, almost half of all people embarked."},
       {t:"Most enslaved Africans went to the United States.", b:1, why:"Under 4 percent went to mainland North America."},
       {t:"The numbers include deaths during capture in Africa.", b:1, why:"The estimates count people embarked and landed. Deaths before embarkation are not included."},
       {t:"The estimates cover the years 1501 to 1866.", b:0, why:"This is the period the database estimates cover."}
     ]},
-    {id:"e2u27-l4-x4", after:3, type:"spot", q:"A student wrote this summary. Tap the parts that are inaccurate or hide who was responsible.", ask:"inaccurate or hides responsibility", parts:[
+    {id:"e2u27-l4-x4", after:4, type:"spot", q:"A student wrote this summary. Tap the parts that are inaccurate or hide who was responsible.", ask:"inaccurate or hides responsibility", parts:[
       {t:"Millions of Africans ended up in the Americas.", flag:true, why:"“Ended up” hides that people were captured, sold and shipped by named actors."},
       " ",
       {t:"Portuguese, British, French, Dutch and other merchants carried them across the Atlantic.", flag:false, why:"This names the carriers accurately."},
@@ -450,14 +513,14 @@ ICA.addUnit({
       " ",
       {t:"Planters in the Americas bought them to grow sugar and tobacco.", flag:false, why:"This is accurate and names who created the demand."}
     ]},
-    {id:"e2u27-l4-x5", after:4, type:"order", q:"Put the stages of an enslaved person’s journey in order.", items:[
+    {id:"e2u27-l4-x5", after:5, type:"order", q:"Put the stages of an enslaved person’s journey in order.", items:[
       {t:"Captured in a war, raid or kidnapping, or sentenced by a court", why:"Enslavement began inland."},
       {t:"Marched to the coast", why:"Many walked for weeks to reach the trading ports."},
       {t:"Held in a coastal fort such as Elmina or Cape Coast", why:"Captives often waited weeks or months for a ship."},
       {t:"Forced across the Atlantic on the Middle Passage", why:"The crossing took weeks or months."},
       {t:"Sold in the Americas and forced to work, often on a plantation", why:"Sale often separated families."}
     ]},
-    {id:"e2u27-l4-x6", after:5, type:"explain", q:"Someone says: “Africans sold Africans, so Europeans were not responsible.” Using this lesson, explain why this is inaccurate.", size:"3–5 sentences", model:"Some African rulers and merchants did sell captives, and historians record that. But the system existed because European and American states, companies, merchants and planters created the demand. They paid for captives, built the ships and forts, and wrote laws that made enslaved people and their children property. Portugal, Britain, France, the Netherlands and others ran the voyages and made money from them. Responsibility belongs to all who ran the trade and made money from it. Blaming “Africans” as a whole is wrong, since many African rulers and peoples resisted it.", points:["Accepts that particular African rulers and merchants sold captives","Explains that European and American demand, money and laws drove the system","Names at least one state or company that ran the voyages","Rejects blaming whole peoples"]}
+    {id:"e2u27-l4-x6", after:7, type:"explain", q:"Someone says: “Africans sold Africans, so Europeans were not responsible.” Using this lesson, explain why this is inaccurate.", size:"3–5 sentences", model:"Some African rulers and merchants did sell captives, and historians record that. But the system existed because European and American states, companies, merchants and planters created the demand. They paid for captives, built the ships and forts, and wrote laws that made enslaved people and their children property. Portugal, Britain, France, the Netherlands and others ran the voyages and made money from them. Responsibility belongs to all who ran the trade and made money from it. Blaming “Africans” as a whole is wrong, since many African rulers and peoples resisted it.", points:["Accepts that particular African rulers and merchants sold captives","Explains that European and American demand, money and laws drove the system","Names at least one state or company that ran the voyages","Rejects blaming whole peoples"]}
    ],
    apply:{
     intro:"These tasks use the free SlaveVoyages website and museum pages. The topic is painful; take breaks when you need them.",
@@ -490,6 +553,13 @@ ICA.addUnit({
      "Explain the debate about why abolition happened, and who gained and lost from its terms"
    ],
    learn:[
+    {h:"Samuel Sharpe’s last words", body:[
+      {lead:"On May 23, 1832, Samuel Sharpe was hanged in the town square of Montego Bay, Jamaica."},
+      "Sharpe was enslaved, a Baptist deacon and a respected preacher. He could read, and he followed the news from Britain about the debate over slavery.",
+      "In late 1831 he planned a strike: after Christmas, enslaved workers would refuse to work unless they were paid. The strike became a revolt across western Jamaica. Colonial forces crushed it, and colonial courts sentenced hundreds of people to death.",
+      "In prison, Sharpe spoke with Henry Bleby, a Methodist missionary. According to Bleby, who later published their talks, Sharpe said: “I would rather die upon yonder gallows than live in slavery.”",
+      "In 1833 the British Parliament passed the act that ended slavery in its colonies. Jamaica now honors Sharpe as a national hero. This lesson follows the people who fought slavery, on ships, on plantations and in courts, and how it ended."
+    ]},
     {h:"Resistance from the start", body:[
       {lead:"Enslaved people resisted slavery wherever it existed, from the first voyages to the last."},
       "Resistance took many forms. Most were small and daily, because open revolt was very dangerous. People worked slowly, broke tools, pretended not to understand orders, or kept their own languages, names, religions and songs. These acts protected their dignity and their communities.",
@@ -508,6 +578,7 @@ ICA.addUnit({
         "**Nat Turner’s rebellion**, Virginia, 1831.",
         "**The Malê revolt**, Salvador, Brazil, 1835, led by enslaved and free Muslim Africans."
       ]},
+      "Samuel Sharpe, from the opening scene, was among those executed after the Christmas Rebellion. His plan began as a strike for wages, a form of protest that workers would use again in the industrial world (lesson 9).",
       "The greatest revolt of all, in the French colony of Saint-Domingue from 1791, destroyed slavery there and created the independent state of Haiti in 1804. Lesson 7 tells that story. For enslavers everywhere, Haiti became a warning. For enslaved people, it became a hope.",
       {key:"Abolition was not a gift from above. Enslaved people’s resistance made slavery costly and dangerous, and it pushed governments to act."}
     ]},
@@ -519,7 +590,12 @@ ICA.addUnit({
         "**Mass campaigns.** In 1787, Thomas Clarkson, Granville Sharp and others founded the Society for Effecting the Abolition of the Slave Trade in London. Campaigners collected petitions with hundreds of thousands of names. In the 1790s, many families refused to buy sugar grown by enslaved people. Women formed many of the anti-slavery societies.",
         "**In the Americas.** Frederick Douglass, who escaped slavery in Maryland, became a leading speaker and writer in the United States. Harriet Tubman guided people out of slavery. In Brazil, Luiz Gama, who had been illegally enslaved as a child, became a lawyer who freed hundreds of people in court. André Rebouças and Joaquim Nabuco led the Brazilian campaign of the 1880s."
       ]},
-      "[[abolitionism|Abolitionism]] is the name for these movements. Some aimed first at ending the trade; others demanded immediate freedom for all enslaved people."
+      "[[abolitionism|Abolitionism]] is the name for these movements. Some aimed first at ending the trade; others demanded immediate freedom for all enslaved people.",
+      {h:"A campaign emblem"},
+      "In 1787, the potter Josiah Wedgwood, a member of the London abolition society, made a small medallion for the campaign. It showed a kneeling African man in chains and the words “Am I not a man and a brother?” Supporters wore it as jewelry and set it into snuffboxes. Historians note that the image showed enslaved people kneeling and asking for help, not as people who were already fighting for their own freedom, as the first part of this lesson showed.",
+      {h:"In court: Luiz Gama"},
+      {table:[["When","What happened"],["1830","Born free in Salvador, Brazil. His mother was a free African woman."],["1840","At about ten, he is sold illegally into slavery by his father, and taken to São Paulo."],["1847–1848","Learns to read, proves that he was born free and leaves slavery"],["1860s–1882","Works as a self-taught lawyer in São Paulo, winning freedom in court for enslaved people"],["2015","The Brazilian Bar Association recognizes him as a lawyer, 133 years after his death."]]},
+      "Gama used the empire’s own laws, such as the law of 1831 that had banned the slave trade to Brazil, to argue that many people held as slaves had been brought in illegally. Estimates of how many people he helped free vary; the figure most often given is more than 500."
     ]},
     {h:"When did slavery end? A timeline", body:[
       "Abolition came in two steps in most places: first the trade was banned, then slavery itself. Dates differ by country.",
@@ -534,6 +610,9 @@ ICA.addUnit({
       "Most historians now combine these explanations. Resistance, mass campaigns, changing ideas and economic interests all played a part, in different mixes in different countries.",
       "Freedom in law did not bring equality. Many freed people stayed tied to plantations as poorly paid workers or sharecroppers. Planters and colonial governments brought in [[indentured-labour|indentured laborers]], mostly from India and China, to replace them (lesson 12). Racist laws and ideas continued for generations."
     ]},
+    {h:"Where you’ll see this: petitions, boycotts and records", body:[
+      {table:[["Then","Now"],["Petitions with hundreds of thousands of names, sent to Parliament","Online petitions. On the UK Parliament’s petitions website, the government responds to a petition with 10,000 signatures, and Parliament considers it for debate at 100,000."],["Refusing to buy sugar grown by enslaved people","Consumer boycotts, and campaigns that ask buyers to check where products come from"],["Compensation records kept by the British state","UCL’s free Legacies of British Slavery database, where anyone can search who received compensation in the 1830s"],["The news of freedom reaching enslaved people in Texas on June 19, 1865","Juneteenth, a US federal holiday since 2021"]]}
+    ]},
     {h:"Common misconceptions", body:[
       "**Your turn 1, completed.** From least to most dangerous: keeping culture and working slowly; breaking tools; escaping; joining a maroon community; revolting on a ship or plantation.",
       {table:[["Misconception","Closer to the truth"],["Enslaved people accepted their condition.","They resisted in many ways, from daily acts to large revolts and free maroon communities."],["A few British politicians ended slavery.","Many things mattered. Enslaved people resisted, Black writers spoke out, and people signed petitions and joined boycotts. Interests changed too."],["Abolition of the trade ended slavery.","Slavery continued for decades after the trade was banned, until 1888 in Brazil."],["Freed people were compensated.","In the British Empire, the owners were compensated with £20 million; freed people received nothing."],["Slavery ended because it stopped making money.","Drescher and others showed it was still profitable. Economic interests were only one factor."]]}
@@ -543,7 +622,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u27-l5-x1", after:1, type:"sort", q:"Sort each act of resistance into the best category.", buckets:["Daily resistance","Escape","Open revolt"], items:[
+    {id:"e2u27-l5-x1", after:2, type:"sort", q:"Sort each act of resistance into the best category.", buckets:["Daily resistance","Escape","Open revolt"], items:[
       {t:"Keeping a West African language alive in secret", b:0, why:"Keeping culture was a daily form of resistance."},
       {t:"Working slowly and breaking tools", b:0, why:"These acts reduced the owners’ profits without open confrontation."},
       {t:"Founding Palmares in the forests of Brazil", b:1, why:"Palmares was a maroon community formed by people who escaped."},
@@ -551,14 +630,14 @@ ICA.addUnit({
       {t:"The Christmas Rebellion in Jamaica, 1831–32", b:2, why:"Tens of thousands rose against slavery."},
       {t:"A revolt by captives on a slave ship", b:2, why:"Revolts at sea were open, armed resistance."}
     ]},
-    {id:"e2u27-l5-x2", after:2, type:"match", q:"Match each person with their role in the fight against slavery.", pairs:[
+    {id:"e2u27-l5-x2", after:3, type:"match", q:"Match each person with their role in the fight against slavery.", pairs:[
       ["Samuel Sharpe","Led the Christmas Rebellion in Jamaica","He planned a strike that became a revolt, and he was executed in 1832."],
       ["Ottobah Cugoano","Published an attack on slavery in London in 1787","He was one of the Sons of Africa."],
       ["Luiz Gama","Freed hundreds of people through the courts in Brazil","He had been illegally enslaved as a child."],
       ["Nanny of the Maroons","Led Maroon resistance in Jamaica","She is now a national hero of Jamaica."],
       ["Thomas Clarkson","Co-founded the London society against the slave trade in 1787","He collected evidence and organized petitions."]
     ]},
-    {id:"e2u27-l5-x3", after:3, type:"order", q:"Put these steps toward abolition in time order.", items:[
+    {id:"e2u27-l5-x3", after:4, type:"order", q:"Put these steps toward abolition in time order.", items:[
       {t:"France abolishes slavery for the first time", why:"1794. Napoleon restored it in 1802."},
       {t:"Haiti declares independence", why:"January 1, 1804."},
       {t:"Britain bans the slave trade", why:"1807."},
@@ -566,19 +645,19 @@ ICA.addUnit({
       {t:"The United States abolishes slavery", why:"1865, with the Thirteenth Amendment."},
       {t:"Brazil’s Golden Law ends slavery", why:"May 13, 1888."}
     ]},
-    {id:"e2u27-l5-x4", after:3, type:"mcq", q:"Under Britain’s 1833 Act, what happened to most formerly enslaved people right away?", options:[
+    {id:"e2u27-l5-x4", after:4, type:"mcq", q:"Under Britain’s 1833 Act, what happened to most formerly enslaved people right away?", options:[
       {t:"They received land and money.", why:"They received neither. The owners received the compensation."},
       {t:"They became unpaid “apprentices” until 1838.", ok:true, why:"Right. Full freedom came only in 1838."},
       {t:"They were sent back to Africa.", why:"The Act did not do this."},
       {t:"They were given the right to vote.", why:"The Act did not give voting rights."}
     ]},
-    {id:"e2u27-l5-x5", after:4, type:"mcq", q:"What did Seymour Drescher’s book *Econocide* (1977) argue against Eric Williams?", options:[
+    {id:"e2u27-l5-x5", after:5, type:"mcq", q:"What did Seymour Drescher’s book *Econocide* (1977) argue against Eric Williams?", options:[
       {t:"That slavery never existed in British colonies", why:"No historian argues this."},
       {t:"That British slavery was still profitable when it was abolished", ok:true, why:"Right. Abolition destroyed a profitable system, which is why he called it “econocide”."},
       {t:"That enslaved people played no role in abolition", why:"Drescher’s argument was about profits, not about resistance."},
       {t:"That abolition happened first in Brazil", why:"Brazil was the last country in the Americas to abolish slavery."}
     ]},
-    {id:"e2u27-l5-x6", after:5, type:"explain", q:"Why do many historians say that abolition was not simply a gift from European governments? Use two kinds of evidence from this lesson.", size:"3–5 sentences", model:"Enslaved people resisted all the time. They used daily acts, escape to maroon communities and revolts such as the Haitian Revolution and the Christmas Rebellion of 1831–32. These made slavery dangerous and costly and pushed governments to act. Black writers and organizers such as Equiano and Cugoano shaped public opinion. Governments did pass the laws, but they set terms that protected owners. Examples are Britain’s £20 million payment to owners and unpaid apprenticeship.", points:["Gives resistance by enslaved people as evidence","Mentions Black writers or organizers","Notes that the terms of abolition protected owners","Uses at least one specific example (Haiti, 1831 Jamaica, Equiano, compensation)"]}
+    {id:"e2u27-l5-x6", after:7, type:"explain", q:"Why do many historians say that abolition was not simply a gift from European governments? Use two kinds of evidence from this lesson.", size:"3–5 sentences", model:"Enslaved people resisted all the time. They used daily acts, escape to maroon communities and revolts such as the Haitian Revolution and the Christmas Rebellion of 1831–32. These made slavery dangerous and costly and pushed governments to act. Black writers and organizers such as Equiano and Cugoano shaped public opinion. Governments did pass the laws, but they set terms that protected owners. Examples are Britain’s £20 million payment to owners and unpaid apprenticeship.", points:["Gives resistance by enslaved people as evidence","Mentions Black writers or organizers","Notes that the terms of abolition protected owners","Uses at least one specific example (Haiti, 1831 Jamaica, Equiano, compensation)"]}
    ],
    apply:{
     intro:"These tasks use free public sources. They include UCL’s database on British slavery, Project Gutenberg and museum websites.",
@@ -612,6 +691,13 @@ ICA.addUnit({
      "Describe the limits of the Enlightenment. Most of its thinkers left out women and enslaved people, and some used “science” to justify racism"
    ],
    learn:[
+    {h:"Four new lights near Jupiter", body:[
+      {lead:"On the night of January 7, 1610, in Padua, Italy, Galileo Galilei pointed a telescope he had built himself at the planet Jupiter."},
+      "Next to it he saw three small, bright points in a line, which he first took for stars. Night after night he drew their positions, and they moved. By January 13 he had counted four.",
+      "He concluded that they were moons going around Jupiter. That was strong evidence that not everything in the sky goes around the Earth.",
+      "In March 1610 he published his observations in a short book, *Sidereus Nuncius* (“The Starry Messenger”). He named the moons after the Medici family, the rulers of Florence, whose support he wanted.",
+      "His method was simple and new: look carefully, write down what you see, and let others check it with their own telescopes. This lesson follows that method, where it came from, and the ideas about society that grew from it."
+    ]},
     {h:"A new way of studying nature", body:[
       {lead:"Between about 1540 and 1700, a group of scholars in Europe changed how people studied the natural world."},
       "Historians call this change the [[scientific-revolution|Scientific Revolution]]. Its main idea was that knowledge about nature should come from careful observation, tests and math. It should not come only from old authorities.",
@@ -621,6 +707,7 @@ ICA.addUnit({
         "**1609 and 1619**: Johannes Kepler showed that the planets move in ellipses, not perfect circles.",
         "**1687**: Isaac Newton’s *Principia* explained the motion of planets and falling objects with the same laws of motion and gravity."
       ]},
+      "Galileo’s notes on Jupiter’s moons, from the opening scene, show the new method at work: repeated observation, careful records and results that others could test.",
       "Scholars also built new institutions: scientific societies such as London’s Royal Society (1660) and the French Academy of Sciences (1666), journals, and networks of letters across countries. They shared results so that others could test them.",
       {h:"Your turn 1"},
       "Think of one belief you hold about nature, such as why the seasons change. Write down how you know it: from a teacher, a book, your own observation, or an experiment. Keep the note for the next part."
@@ -650,7 +737,10 @@ ICA.addUnit({
         "In Japan, rangaku scholars studied Dutch books on medicine, the stars and maps, as the warm-up question described.",
         "In the Americas, rebels used Enlightenment ideas against European rulers (lesson 7). In Saint-Domingue, Black rebels took the idea of rights for all more seriously than the French government did."
       ]},
-      {ex:"Claim: “The Enlightenment was a purely European event that others later copied.”\n\n1. Find evidence against it: Müteferrika’s press in Istanbul; rangaku in Japan; revolutionaries in Haiti and Latin America who changed the ideas.\n2. Find what is true in the claim: many core texts were written in Europe.\n3. Write a balanced sentence: “Many key Enlightenment texts were written in Europe. But its ideas were debated, changed and extended in many places. Sometimes people took them further than their authors meant.”\n\nCommon mistake: jumping to the opposite claim, that Europe played no special role.", label:"Example: testing a big claim"}
+      {ex:"Claim: “The Enlightenment was a purely European event that others later copied.”\n\n1. Find evidence against it: Müteferrika’s press in Istanbul; rangaku in Japan; revolutionaries in Haiti and Latin America who changed the ideas.\n2. Find what is true in the claim: many core texts were written in Europe.\n3. Write a balanced sentence: “Many key Enlightenment texts were written in Europe. But its ideas were debated, changed and extended in many places. Sometimes people took them further than their authors meant.”\n\nCommon mistake: jumping to the opposite claim, that Europe played no special role.", label:"Example: testing a big claim"},
+      {h:"Istanbul’s first Ottoman Turkish press"},
+      "İbrahim Müteferrika was born in Transylvania, in today’s Romania, and served the Ottoman state as an official and diplomat. He wrote an essay arguing that printing would help preserve knowledge and strengthen the state.",
+      {table:[["Question","Answer"],["Who allowed it?","Sultan Ahmed III, with the approval of the empire’s chief religious official, the Şeyhülislam"],["What could he print?","Books on history, geography, language and science, but not religious texts"],["First book","An Arabic–Turkish dictionary, printed in 1729"],["How many?","About 17 titles in his lifetime"]]}
     ]},
     {h:"The limits of the Enlightenment", body:[
       "Enlightenment writers spoke of universal rights, but most did not apply them to everyone.",
@@ -662,6 +752,10 @@ ICA.addUnit({
       "Historians do not agree on how to judge this. Some argue that the Enlightenment’s ideas of equal rights gave later movements, from abolitionists to anti-colonial leaders, their strongest arguments. Others argue that its ideas of reason and progress were also used to rank peoples and justify empire. Both can be true at once.",
       {fig:'<svg viewBox="0 0 340 250"><rect class="d-sage" x="10" y="10" width="155" height="230" rx="10" stroke-width="2"/><text x="87" y="36" text-anchor="middle">Promised</text><text class="s" x="22" y="66">reason over authority</text><text class="s" x="22" y="90">natural rights</text><text class="s" x="22" y="114">consent of the people</text><text class="s" x="22" y="138">toleration</text><text class="s" x="22" y="162">free inquiry</text><rect class="d-rose" x="175" y="10" width="155" height="230" rx="10" stroke-width="2"/><text x="252" y="36" text-anchor="middle">Often denied</text><text class="s" x="187" y="66">rights for women</text><text class="s" x="187" y="90">freedom for the</text><text class="s" x="187" y="106">enslaved</text><text class="s" x="187" y="130">equality of peoples</text><text class="s" x="187" y="154">(race hierarchies)</text><text class="s" x="187" y="178">self-rule for</text><text class="s" x="187" y="194">colonized peoples</text></svg>', alt:"Two columns. Promised: reason over authority, natural rights, consent of the people, toleration and free inquiry. Often denied: rights for women, freedom for the enslaved, equal treatment of peoples, and self-rule for colonized peoples.", cap:"The Enlightenment’s promises and the people to whom they were often denied."}
     ]},
+    {h:"Where you’ll see this: science you can check", body:[
+      {table:[["What you see","How it links to this lesson"],["“A study published in a peer-reviewed journal”","Scientific journals began in this period. The Royal Society’s *Philosophical Transactions*, first published in 1665, is still published today."],["Online encyclopedias","The *Encyclopédie* tried to collect all useful knowledge. The University of Chicago’s ARTFL project puts it online free, in French."],["Jupiter in the night sky","With binoculars held steady, you can often see up to four of Jupiter’s largest moons as tiny dots. They are the moons Galileo saw, and they are still called the Galilean moons."]]},
+      "When a post online says “science proves…”, ask Galileo’s questions: who observed this, how, and can others check it?"
+    ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Before 1500, no one did science.","Scholars in the Islamic world, India, China and medieval Europe made key discoveries that later work built on."],["The Scientific Revolution happened suddenly.","It took about 150 years and grew from older ideas. Some historians question the word “revolution”."],["Enlightenment thinkers were all against religion.","Many were religious believers. Most opposed forced belief and the power of churches, not faith itself."],["The Enlightenment gave rights to everyone.","Most of its thinkers excluded women, enslaved people and colonized peoples. Some wrote racist ideas."],["Enlightenment ideas stayed in Europe.","They were debated and adapted in Istanbul, Japan, the Americas and Haiti."]]}
     ]},
@@ -670,39 +764,39 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u27-l6-x1", after:0, type:"order", q:"Put these works and events of the Scientific Revolution in time order.", items:[
+    {id:"e2u27-l6-x1", after:1, type:"order", q:"Put these works and events of the Scientific Revolution in time order.", items:[
       {t:"Copernicus publishes his argument that the Earth goes around the Sun", why:"1543."},
       {t:"Galileo sees moons around Jupiter through a telescope", why:"1609–1610."},
       {t:"The Inquisition tries Galileo", why:"1633."},
       {t:"The Royal Society is founded in London", why:"1660."},
       {t:"Newton publishes the *Principia*", why:"1687."}
     ]},
-    {id:"e2u27-l6-x2", after:1, type:"match", q:"Match each scholar with their contribution.", pairs:[
+    {id:"e2u27-l6-x2", after:2, type:"match", q:"Match each scholar with their contribution.", pairs:[
       ["Ibn al-Haytham","Tested ideas about light and vision by experiment","His *Book of Optics* was translated into Latin and read for centuries."],
       ["Ibn al-Shatir","Built planetary models similar to some of Copernicus’s tools","Historians debate whether Copernicus knew his work."],
       ["Madhava","Worked with infinite series in Kerala","He led the Kerala school of mathematics around 1400."],
       ["Steven Shapin","Questioned whether the change was a “revolution”","His 1996 book begins by saying there was no such thing as the Scientific Revolution."]
     ]},
-    {id:"e2u27-l6-x3", after:2, type:"sort", q:"Which Enlightenment idea does each sentence express?", buckets:["Separation of powers","Consent and natural rights","Toleration"], items:[
+    {id:"e2u27-l6-x3", after:3, type:"sort", q:"Which Enlightenment idea does each sentence express?", buckets:["Separation of powers","Consent and natural rights","Toleration"], items:[
       {t:"Judges should be independent of the ruler who makes the laws.", b:0, why:"Dividing powers between branches is Montesquieu’s idea."},
       {t:"No single person or body should hold all power.", b:0, why:"This is the core of separation of powers."},
       {t:"A government that abuses people’s rights to life and liberty may be replaced.", b:1, why:"This is Locke’s idea of government based on consent."},
       {t:"Rulers get their authority from the people they govern.", b:1, why:"Consent of the governed is the basis of legitimacy here."},
       {t:"The state should not force anyone to follow a religion.", b:2, why:"This is religious toleration."}
     ]},
-    {id:"e2u27-l6-x4", after:4, type:"mcq", q:"Why did Olympe de Gouges write a *Declaration of the Rights of Woman and of the Female Citizen* in 1791?", options:[
+    {id:"e2u27-l6-x4", after:5, type:"mcq", q:"Why did Olympe de Gouges write a *Declaration of the Rights of Woman and of the Female Citizen* in 1791?", options:[
       {t:"To support the idea that only men should have political rights", why:"She argued the opposite."},
       {t:"Because the revolution’s rights left women out", ok:true, why:"Right. She showed that “universal” rights left women out. The revolutionary government executed her in 1793."},
       {t:"To end the slave trade in Brazil", why:"Her declaration was about women’s rights in France."},
       {t:"To praise Rousseau’s views on women", why:"Rousseau argued that women should be educated mainly to serve men. Writers such as Wollstonecraft answered him."}
     ]},
-    {id:"e2u27-l6-x5", after:4, type:"mcq", q:"Which statement about the Enlightenment and race is best supported by this lesson?", options:[
+    {id:"e2u27-l6-x5", after:5, type:"mcq", q:"Which statement about the Enlightenment and race is best supported by this lesson?", options:[
       {t:"No Enlightenment thinker wrote anything racist.", why:"Hume and Kant, among others, wrote racist ideas."},
       {t:"All Enlightenment thinkers supported slavery.", why:"Some, such as Diderot and the authors of Raynal’s *History*, attacked slavery strongly."},
       {t:"Some wrote racist ideas, while others attacked slavery.", ok:true, why:"Right. The record shows both, and historians debate how to weigh them."},
       {t:"Race was not discussed until the 20th century.", why:"Writers discussed and ranked races in the 1700s, as Hume’s footnote shows."}
     ]},
-    {id:"e2u27-l6-x6", after:5, type:"explain", q:"Explain how Enlightenment ideas could be used both to support slavery and empire and to fight against them. Give one example of each.", size:"3–5 sentences", model:"Some Enlightenment writers, such as Hume and Kant, ranked human races. Later writers turned such claims into “scientific racism” that was used to justify slavery and colonial rule. Ideas of reason and progress were also used to claim that some peoples should be ruled by others. At the same time, the idea of natural rights for all gave opponents a strong argument: if all people have rights, slavery is wrong. The revolutionaries of Saint-Domingue and the campaigners against slavery used this language.", points:["Gives an example of racist or imperial use (for example Hume, Kant or scientific racism)","Gives an example of use against slavery, such as Haiti or the campaigners against slavery","Explains that universal rights could be turned against exclusion","Avoids saying the Enlightenment was only good or only bad"]}
+    {id:"e2u27-l6-x6", after:7, type:"explain", q:"Explain how Enlightenment ideas could be used both to support slavery and empire and to fight against them. Give one example of each.", size:"3–5 sentences", model:"Some Enlightenment writers, such as Hume and Kant, ranked human races. Later writers turned such claims into “scientific racism” that was used to justify slavery and colonial rule. Ideas of reason and progress were also used to claim that some peoples should be ruled by others. At the same time, the idea of natural rights for all gave opponents a strong argument: if all people have rights, slavery is wrong. The revolutionaries of Saint-Domingue and the campaigners against slavery used this language.", points:["Gives an example of racist or imperial use (for example Hume, Kant or scientific racism)","Gives an example of use against slavery, such as Haiti or the campaigners against slavery","Explains that universal rights could be turned against exclusion","Avoids saying the Enlightenment was only good or only bad"]}
    ],
    apply:{
     intro:"These tasks use free digitized books and museum pages.",
@@ -735,6 +829,13 @@ ICA.addUnit({
      "Describe how Latin America won independence. Compare who gained rights in each revolution"
    ],
    learn:[
+    {h:"“The tree of liberty”", body:[
+      {lead:"In June 1802, French officers in Saint-Domingue invited Toussaint Louverture to a meeting, then arrested him."},
+      "Toussaint had been born enslaved in the colony. He had become the leading general of the revolution against slavery, and in 1801 he issued a constitution for the colony that banned slavery forever.",
+      "Napoleon’s government saw him as an obstacle to restoring French control. As he was put on a ship to France, according to accounts of the time, Toussaint said: “In overthrowing me, you have cut down in Saint-Domingue only the trunk of the tree of liberty. It will spring up again by the roots, for they are numerous and deep.”",
+      "He died in a cold prison cell in the Jura Mountains of France in April 1803. Within a year, the army of formerly enslaved people that he had led defeated the French and founded Haiti.",
+      "This lesson compares four revolutions of this age, and asks of each: who gained freedom, and who did not?"
+    ]},
     {h:"An age of revolutions", body:[
       {lead:"Between the 1770s and the 1820s, revolutions changed the governments of most of the Atlantic world."},
       "Historians call these the [[atlantic-revolutions|Atlantic revolutions]], or the age of revolutions. They included the American Revolution (1775–1783) and the French Revolution (from 1789). They also included the Haitian Revolution (1791–1804) and the wars of independence in Spanish America (1808–1826). Brazil split from Portugal in 1822.",
@@ -758,8 +859,12 @@ ICA.addUnit({
     {h:"The Haitian Revolution (1791–1804)", body:[
       "Saint-Domingue was France’s richest colony. According to OpenStax, it produced about 40 percent of the sugar and nearly half the coffee that Europe imported. Around 1789 it held about 500,000 enslaved people, about 40,000 white people and about 30,000 free people of color.",
       "In August 1791, enslaved people in the north planned a rising at a meeting at Bois Caïman, and the revolt spread fast. François-Dominique Toussaint Louverture, who had been enslaved, became its leading general. France abolished slavery in 1794. Toussaint defeated British and Spanish invasions and governed the colony. In 1802, Napoleon sent a large army to restore French control and slavery. French forces seized Toussaint, who died in a French prison in April 1803. His successor, Jean-Jacques Dessalines, defeated the French, and on January 1, 1804 declared the independent state of [[haitian-revolution|Haiti]], taking a Taíno name for the island.",
+      "The arrest in the opening scene was part of Napoleon’s plan to restore French control and slavery. Toussaint’s words proved right: the fight went on without him.",
       "Haiti was the first state in the Americas created by people who had freed themselves from slavery. The cost was high. Many countries refused to recognize it; the United States waited until 1862. In 1825, King Charles X of France demanded 150 million francs to compensate former colonists, backed by warships. France later reduced the sum to 90 million. Haiti finished paying this debt in 1878, according to the National Library of France, and paid off the loans it took to pay it in the 20th century. Historians and economists debate how much this debt held back Haiti’s development, but they agree it took a large share of its revenue for decades.",
-      {ex:"Task: compare the French demand with Haiti’s means.\n\n1. Find the sum: 150 million francs in 1825, cut to 90 million in 1838.\n2. Find a comparison: the National Library of France notes that 150 million francs was equal to about 15 percent of France’s yearly revenue, and at least ten times Haiti’s.\n3. Conclude: a new state was asked to pay its former colonizer more than ten years of its own revenue for its freedom.\n\nCommon mistake: describing the payment as a normal debt. It was imposed under threat of force as a condition of recognition.", label:"Example: the price of recognition"}
+      {ex:"Task: compare the French demand with Haiti’s means.\n\n1. Find the sum: 150 million francs in 1825, cut to 90 million in 1838.\n2. Find a comparison: the National Library of France notes that 150 million francs was equal to about 15 percent of France’s yearly revenue, and at least ten times Haiti’s.\n3. Conclude: a new state was asked to pay its former colonizer more than ten years of its own revenue for its freedom.\n\nCommon mistake: describing the payment as a normal debt. It was imposed under threat of force as a condition of recognition.", label:"Example: the price of recognition"},
+      {h:"A lost document found"},
+      "Haiti’s Act of Independence was read aloud on January 1, 1804, and printed soon after. But for two centuries, historians knew of no original printed copy in any archive.",
+      {table:[["Year","What happened"],["1804","Dessalines’s government prints the declaration as a short pamphlet and sends copies abroad."],["2010","Julia Gaffield, a graduate student at Duke University, finds a printed copy among British government papers in the UK National Archives."],["Today","The National Archives shows it online, so anyone can read it."]]}
     ]},
     {h:"Independence in Latin America (1808–1826)", body:[
       "In 1808, Napoleon invaded Spain and removed its king. In Spanish America, local councils took power in the king’s name, and many soon declared independence. Most leaders were [[criollo|criollos]] (creoles): people of Spanish descent born in the Americas, who resented that top posts went to people born in Spain.",
@@ -772,6 +877,10 @@ ICA.addUnit({
       "**Who did not?** Many Indigenous communities lost land under new laws, and most people of African and Indigenous descent remained poor and without political power.",
       {table:[["Revolution","Who gained most","Who was left out"],["American","White men with property","Enslaved people, Indigenous nations, women"],["French","Male citizens, peasants, religious minorities","Women; slavery restored in colonies in 1802"],["Haitian","Formerly enslaved people","Paid a heavy price; isolated for decades"],["Latin American","Criollo elites","Many Indigenous and Afro-descended people"]]}
     ]},
+    {h:"Where you’ll see this: holidays and documents", body:[
+      {table:[["Date","What people mark"],["January 1","Haiti’s Independence Day. Many Haitian families eat *soup joumou*, a pumpkin soup that, according to tradition, enslaved people had not been allowed to eat. UNESCO added it to its list of intangible cultural heritage in 2021."],["July 4","Independence Day in the United States, the date of the 1776 Declaration"],["July 14","France’s national day, which recalls the storming of the Bastille"],["September 15–16","In Mexico, the president repeats Hidalgo’s call, *el Grito*, on the night of September 15. The 16th is Independence Day."]]},
+      "Many documents in this lesson are online free. The US National Archives shows the Declaration of Independence, and France’s Constitutional Council publishes the text of the Declaration of the Rights of Man."
+    ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["The American Revolution gave equal rights to everyone.","It protected slavery and excluded women and Indigenous nations."],["The French Revolution ended slavery for good.","France ended slavery in 1794, under pressure from Saint-Domingue. Napoleon brought it back in 1802, until 1848."],["The Haitian Revolution was a copy of the French one.","Enslaved people led it against slavery itself, and it went further than France on equality."],["Latin American independence freed everyone.","Mainly criollo elites gained power. Slavery ended slowly, and many Native communities lost land."],["Revolutions happen because of one cause.","Long-term causes (ideas, debts, inequality) and short-term triggers worked together."]]}
     ]},
@@ -780,20 +889,20 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u27-l7-x1", after:0, type:"sort", q:"Is each one a long-term cause or a short-term trigger of the Atlantic revolutions?", buckets:["Long-term cause","Short-term trigger"], items:[
+    {id:"e2u27-l7-x1", after:1, type:"sort", q:"Is each one a long-term cause or a short-term trigger of the Atlantic revolutions?", buckets:["Long-term cause","Short-term trigger"], items:[
       {t:"Enlightenment ideas about natural rights", b:0, why:"These ideas developed over decades."},
       {t:"Debts from the Seven Years’ War", b:0, why:"The debts built up over years and shaped tax policy for decades."},
       {t:"Laws that excluded people of color and enslaved people", b:0, why:"These inequalities were long-standing."},
       {t:"Napoleon’s invasion of Spain in 1808", b:1, why:"This sudden event set off the crisis in Spanish America."},
       {t:"The king calling the Estates-General in 1789", b:1, why:"This meeting opened the way to the French Revolution."}
     ]},
-    {id:"e2u27-l7-x2", after:2, type:"mcq", q:"How did the US Constitution of 1787 treat slavery?", options:[
+    {id:"e2u27-l7-x2", after:3, type:"mcq", q:"How did the US Constitution of 1787 treat slavery?", options:[
       {t:"It abolished slavery in every state.", why:"Slavery was abolished in the US only in 1865."},
       {t:"It protected slavery, for example with the three-fifths clause.", ok:true, why:"Right. It also allowed the slave trade until 1808."},
       {t:"It did not apply to any state with slavery.", why:"It applied to all states, and it contained clauses that protected slavery."},
       {t:"It gave enslaved people the right to vote.", why:"Enslaved people had no political rights."}
     ]},
-    {id:"e2u27-l7-x3", after:3, type:"order", q:"Put these events of the Haitian Revolution in order.", items:[
+    {id:"e2u27-l7-x3", after:4, type:"order", q:"Put these events of the Haitian Revolution in order.", items:[
       {t:"Enslaved people plan a rising at Bois Caïman", why:"August 1791."},
       {t:"France abolishes slavery in its colonies", why:"1794, under pressure from the revolt."},
       {t:"Napoleon sends an army to restore French control and slavery", why:"1802."},
@@ -801,15 +910,15 @@ ICA.addUnit({
       {t:"Dessalines declares Haiti independent", why:"January 1, 1804."},
       {t:"France demands 150 million francs from Haiti", why:"1825, under King Charles X."}
     ]},
-    {id:"e2u27-l7-x4", after:3, type:"number", q:"France demanded 150 million francs in 1825 and reduced it to 90 million in 1838. By what percentage was the demand reduced?", answer:40, tol:0.5, unit:"%", why:"150 − 90 = 60 million. 60 ÷ 150 = 0.4, which is 40%.", wrongs:[{v:60, tol:0.5, why:"60 is the reduction in millions of francs, not the percentage. Divide 60 by 150."},{v:67, tol:1, why:"It looks as if you divided 60 by 90. Divide by the original sum, 150."},{v:166.7, tol:1, why:"It looks as if you divided 150 by 90. The reduction is 60 out of 150."}]},
-    {id:"e2u27-l7-x5", after:4, type:"match", q:"Match each leader with their revolution and role.", pairs:[
+    {id:"e2u27-l7-x4", after:4, type:"number", q:"France demanded 150 million francs in 1825 and reduced it to 90 million in 1838. By what percentage was the demand reduced?", answer:40, tol:0.5, unit:"%", why:"150 − 90 = 60 million. 60 ÷ 150 = 0.4, which is 40%.", wrongs:[{v:60, tol:0.5, why:"60 is the reduction in millions of francs, not the percentage. Divide 60 by 150."},{v:67, tol:1, why:"It looks as if you divided 60 by 90. Divide by the original sum, 150."},{v:166.7, tol:1, why:"It looks as if you divided 150 by 90. The reduction is 60 out of 150."}]},
+    {id:"e2u27-l7-x5", after:5, type:"match", q:"Match each leader with their revolution and role.", pairs:[
       ["Toussaint Louverture","Formerly enslaved general who led the Saint-Domingue revolution","He died in a French prison in 1803."],
       ["Jean-Jacques Dessalines","Declared Haiti’s independence in 1804","He defeated Napoleon’s army."],
       ["Miguel Hidalgo","Priest who called for revolt in Mexico in 1810","He was captured and executed; independence came in 1821."],
       ["Simón Bolívar","Led independence campaigns in northern South America","Haiti’s president Pétion helped him on condition that he free enslaved people."],
       ["Maximilien Robespierre","Leading member of the Committee of Public Safety during the Terror","About 17,000 people were officially executed in 1793–1794."]
     ]},
-    {id:"e2u27-l7-x6", after:5, type:"explain", q:"Compare the American and Haitian Revolutions: who led each one, and who gained freedom or rights?", size:"3–5 sentences", model:"White colonists led the American Revolution. Many of them owned property, and some owned enslaved people. It gave white men with property new political rights. But it kept slavery and left out women and Indigenous nations. People who were or had been enslaved, such as Toussaint Louverture and Dessalines, led the Haitian Revolution. It ended slavery and created the first state in the Americas founded by people who had freed themselves. Haiti then paid a heavy price, including the payment France demanded in 1825.", points:["Names who led each revolution","Says the American Revolution kept slavery","Says the Haitian Revolution ended slavery","Mentions a cost or limit of each"]}
+    {id:"e2u27-l7-x6", after:7, type:"explain", q:"Compare the American and Haitian Revolutions: who led each one, and who gained freedom or rights?", size:"3–5 sentences", model:"White colonists led the American Revolution. Many of them owned property, and some owned enslaved people. It gave white men with property new political rights. But it kept slavery and left out women and Indigenous nations. People who were or had been enslaved, such as Toussaint Louverture and Dessalines, led the Haitian Revolution. It ended slavery and created the first state in the Americas founded by people who had freed themselves. Haiti then paid a heavy price, including the payment France demanded in 1825.", points:["Names who led each revolution","Says the American Revolution kept slavery","Says the Haitian Revolution ended slavery","Mentions a cost or limit of each"]}
    ],
    apply:{
     intro:"These tasks compare primary sources, all free online.",
@@ -841,6 +950,13 @@ ICA.addUnit({
      "Describe how industry spread to other regions, including Meiji Japan, and what it did to the environment"
    ],
    learn:[
+    {h:"A young woman at the Tomioka mill", body:[
+      {lead:"In 1873, a teenager named Wada Ei left her home in Matsushiro, in today’s Nagano Prefecture, to work at the new Tomioka Silk Mill."},
+      "The Meiji government had opened the mill the year before, with French machines and French experts. It needed young women to learn the new methods and then teach them in other parts of Japan.",
+      "Finding them was hard. According to Wada’s later memoir, the *Tomioka Diary*, many families feared a rumor that the foreigners drank the blood of young women. The rumor probably began because the French staff drank red wine. Her father, a local official, sent her partly to show other families that the mill was safe.",
+      "Later she went home and helped start a silk mill in Matsushiro.",
+      "Her story shows that the Industrial Revolution was not only about British inventors. It was also about workers, many of them young women, in many countries. This lesson asks how industry began in Britain and how it spread."
+    ]},
     {h:"What changed", body:[
       {lead:"For most of history, almost all energy came from human and animal muscle, wind, water and wood. The Industrial Revolution added coal."},
       "The [[industrial-revolution|Industrial Revolution]] was a shift in how goods were made. It started in Britain around the 1760s. Before it, people made goods by hand at home or in small workshops. After it, machines in factories made them, using new sources of power. It spread to other regions in the 1800s and is still spreading today.",
@@ -863,7 +979,11 @@ ICA.addUnit({
         "**The Americas.** British mills needed raw cotton. From the early 1800s, most of it came from the southern United States, where enslaved people grew and picked it. The historian Sven Beckert calls this system “war capitalism”: industry built on land taken from Indigenous peoples and on enslaved labor.",
         "**Britain.** Mills in Lancashire spun and wove the cotton with machines, and sold the cloth around the world, including in India."
       ]},
-      "So the new factories were not separate from slavery and empire. They were connected to them through the raw material they used and the markets they sold to. Lesson 11 returns to what this meant for Indian weavers."
+      "So the new factories were not separate from slavery and empire. They were connected to them through the raw material they used and the markets they sold to. Lesson 11 returns to what this meant for Indian weavers.",
+      {h:"When the cotton stopped: Lancashire, 1861–1865"},
+      "During the US Civil War (1861–1865), the Union navy blockaded the ports of the Southern states, and little raw cotton reached Britain. In 1861 many Southern planters and officials had also held back cotton on purpose, hoping to pressure Britain to support the Confederacy. Many Lancashire mills closed or cut hours, and hundreds of thousands of workers lost all or part of their pay. Historians call this the Lancashire Cotton Famine.",
+      {table:[["Date","Event"],["December 31, 1862","At a meeting in Manchester’s Free Trade Hall, workers vote to support the Union and the end of slavery, though the blockade had cost many of them their work."],["January 19, 1863","President Abraham Lincoln writes to the “working-men of Manchester”, praising their stand."],["Today","A statue of Lincoln in Manchester carries words from his letter."]]},
+      "Not all workers shared this view, and some meetings in Lancashire called for Britain to help the South. But the Manchester letter shows how closely cotton tied British workers to enslaved people in the Americas."
     ]},
     {h:"Why Britain first? The main explanations", body:[
       "Historians and economists have debated this question for a long time. They agree on what happened. They disagree on which causes mattered most.",
@@ -882,11 +1002,15 @@ ICA.addUnit({
         "**Russia** freed its serfs in 1861 and built heavy industry and railways, especially in the 1890s."
       ]},
       "**Japan** is a striking case. After the [[meiji-restoration|Meiji Restoration]] of 1868, the new government set out to build industry quickly. One aim was to make Japan strong enough to resist Western powers, which had forced unequal treaties on it in the 1850s. It sent officials abroad to study, hired foreign experts and built model factories. In 1872 it opened the Tomioka Silk Mill with French machinery and expertise. UNESCO notes that Tomioka helped make Japan the world’s leading exporter of raw silk. Japan’s first railway also opened in 1872. Many state factories were later sold to private companies.",
+      "Wada Ei, from the opening scene, was one of the first women trained at Tomioka.",
       "From about 1870, a [[second-industrial-revolution|Second Industrial Revolution]] brought steel, new chemicals, electric power, the telephone and the oil engine. Germany and the United States led it."
     ]},
     {h:"The costs to the environment", body:[
       "Coal smoke filled industrial cities. Factories and mines poured waste into rivers. In Japan, waste from the Ashio copper mine poisoned rivers and farmland in the 1880s and 1890s. A member of parliament, Tanaka Shōzō, campaigned for the farmers for years. Such conflicts were early versions of today’s debates about pollution and who pays for it.",
       "Burning coal also began the long rise in carbon dioxide in the atmosphere that drives climate change today."
+    ]},
+    {h:"Where you’ll see this: watts and carbon", body:[
+      {table:[["What you see","How it links to this lesson"],["“W” on a charger or a light bulb","The watt, the unit of power, is named after James Watt."],["“Horsepower” for cars and engines","Watt used this unit to compare his engines with the horses they replaced."],["News about carbon dioxide","Scientists have measured carbon dioxide in the air at Mauna Loa, Hawaiʻi, since 1958, and NOAA, a US government agency, puts the data online free. Levels have passed 420 parts per million, up from about 280 before the Industrial Revolution."],["World Heritage lists","Both the Tomioka Silk Mill and the Derwent Valley Mills of Cromford are UNESCO World Heritage sites."]]}
     ]},
     {h:"Common misconceptions", body:[
       "**Your turn 1, checked.** Almost every object in a modern room was made by machine, and most of the energy came from fossil fuels or electricity. In 1700 the answer would have been the opposite.",
@@ -897,26 +1021,26 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u27-l8-x1", after:0, type:"order", q:"Put these steps of early industrialization in Britain in order.", items:[
+    {id:"e2u27-l8-x1", after:1, type:"order", q:"Put these steps of early industrialization in Britain in order.", items:[
       {t:"Newcomen’s steam engine pumps water from mines", why:"1712."},
       {t:"Hargreaves’s spinning jenny appears", why:"The 1760s."},
       {t:"Watt patents his more efficient steam engine", why:"1769."},
       {t:"Arkwright opens his mill at Cromford", why:"1771."},
       {t:"The Liverpool and Manchester Railway opens", why:"1830."}
     ]},
-    {id:"e2u27-l8-x2", after:1, type:"mcq", q:"How was British cotton manufacturing linked to slavery?", options:[
+    {id:"e2u27-l8-x2", after:2, type:"mcq", q:"How was British cotton manufacturing linked to slavery?", options:[
       {t:"British mills used no imported raw cotton.", why:"Cotton does not grow in Britain’s climate; it was all imported."},
       {t:"Their raw cotton was grown by enslaved people in the US South.", ok:true, why:"Right. Factories in Britain depended on enslaved labor in the Americas."},
       {t:"Enslaved people worked in the British mills themselves.", why:"Mill workers in Britain were waged, often children. The link was through raw cotton."},
       {t:"Cotton was grown only in India.", why:"India grew cotton, but most of Britain’s raw cotton came from the US South."}
     ]},
-    {id:"e2u27-l8-x3", after:2, type:"match", q:"Match each historian with their main explanation for why Britain industrialized first.", pairs:[
+    {id:"e2u27-l8-x3", after:3, type:"match", q:"Match each historian with their main explanation for why Britain industrialized first.", pairs:[
       ["Robert Allen","High wages and cheap coal made labor-saving machines profitable","His 2009 book argues it “paid to invent it there”."],
       ["Joel Mokyr","An “industrial Enlightenment” spread useful knowledge","His 2009 book is *The Enlightened Economy*."],
       ["Kenneth Pomeranz","Coal and colonies released Britain from limits on land and energy","His 2000 book made the term “Great Divergence” widely used."],
       ["Eric Williams","Profits from slavery helped finance industry","His 1944 book is *Capitalism and Slavery*."]
     ]},
-    {id:"e2u27-l8-x4", after:2, type:"spot", q:"A student wrote this summary of the debate. Tap the parts that misrepresent it.", ask:"misrepresents the debate", parts:[
+    {id:"e2u27-l8-x4", after:3, type:"spot", q:"A student wrote this summary of the debate. Tap the parts that misrepresent it.", ask:"misrepresents the debate", parts:[
       {t:"Historians agree on what happened in Britain after 1760.", flag:false, why:"This is fair; the debate is about causes."},
       " ",
       {t:"Allen has proved that coal was the only cause.", flag:true, why:"Allen stresses high wages and cheap energy together, and others add more causes."},
@@ -927,14 +1051,14 @@ ICA.addUnit({
       " ",
       {t:"Slavery had nothing to do with industry, as everyone now agrees.", flag:true, why:"Historians still debate how much slavery’s profits mattered. Many stress the cotton that enslaved people grew."}
     ]},
-    {id:"e2u27-l8-x5", after:3, type:"sort", q:"Sort these examples of industrial growth by region.", buckets:["Asia","Africa or the Middle East","Europe or the Americas"], items:[
+    {id:"e2u27-l8-x5", after:4, type:"sort", q:"Sort these examples of industrial growth by region.", buckets:["Asia","Africa or the Middle East","Europe or the Americas"], items:[
       {t:"The Tomioka Silk Mill opens with French machinery (1872)", b:0, why:"Tomioka is in Japan."},
       {t:"Bombay’s first cotton mill opens (1854)", b:0, why:"Bombay (Mumbai) is in India."},
       {t:"Muhammad Ali’s state textile factories (1820s–1830s)", b:1, why:"These were in Egypt."},
       {t:"New England textile mills (1810s–1820s)", b:2, why:"New England is in the United States."},
       {t:"Belgium’s first railways and ironworks (1830s)", b:2, why:"Belgium is in Europe. It was one of the first countries to industrialize after Britain."}
     ]},
-    {id:"e2u27-l8-x6", after:5, type:"explain", q:"Explain why many historians say the Industrial Revolution in Britain was a world event, not only a British one.", size:"3–5 sentences", model:"British factories depended on other parts of the world. The cotton industry copied Indian cloth, which Parliament had kept out of Britain with the Calico Acts. Its raw cotton came mostly from the southern United States, grown by enslaved people on land taken from Indigenous peoples. British cloth was then sold in markets around the world, including India. Some historians, such as Pomeranz, also argue that colonial resources were a key reason Britain could grow beyond its own limits of land and energy.", points:["Mentions India (Indian cloth or the Calico Acts)","Mentions raw cotton grown by enslaved people","Mentions world markets","Refers to at least one historian’s argument"]}
+    {id:"e2u27-l8-x6", after:7, type:"explain", q:"Explain why many historians say the Industrial Revolution in Britain was a world event, not only a British one.", size:"3–5 sentences", model:"British factories depended on other parts of the world. The cotton industry copied Indian cloth, which Parliament had kept out of Britain with the Calico Acts. Its raw cotton came mostly from the southern United States, grown by enslaved people on land taken from Indigenous peoples. British cloth was then sold in markets around the world, including India. Some historians, such as Pomeranz, also argue that colonial resources were a key reason Britain could grow beyond its own limits of land and energy.", points:["Mentions India (Indian cloth or the Calico Acts)","Mentions raw cotton grown by enslaved people","Mentions world markets","Refers to at least one historian’s argument"]}
    ],
    apply:{
     intro:"These tasks use free public sources and your own surroundings.",
@@ -967,6 +1091,14 @@ ICA.addUnit({
      "Explain how governments began to regulate work and provide social insurance"
    ],
    learn:[
+    {h:"Six farm workers from Tolpuddle", body:[
+      {lead:"In March 1834, six farm workers from the village of Tolpuddle, in Dorset, England, stood in court for swearing a secret oath."},
+      "Their wages had been cut, and they had formed a society to bargain for better pay. Their leader, George Loveless, was a Methodist preacher.",
+      "Unions were no longer banned, so the prosecutors used an old law against secret oaths. The judge sentenced all six to seven years’ transportation to the penal colonies in Australia.",
+      "After the sentence, Loveless wrote a short hymn on a scrap of paper. Its chorus ran: “We will, we will, we will be free.”",
+      "Tens of thousands of people marched in London in their support, and petitions gathered hundreds of thousands of signatures. In 1836 the government pardoned them, and over the next few years they came home.",
+      "Today they are remembered as the Tolpuddle Martyrs. This lesson looks at industrial work and at the movements, like theirs, that tried to change it."
+    ]},
     {h:"Industrial cities", body:[
       {lead:"Industry pulled people from the countryside into fast-growing towns."},
       "By the British census of 1851, more than half of the people of England and Wales lived in towns, a first for any large country. Manchester grew from a market town into a city of hundreds of thousands. The same pattern followed in Belgium, Germany, the United States and Japan.",
@@ -999,8 +1131,12 @@ ICA.addUnit({
         "**United States.** After a deadly clash at a labor rally in Haymarket Square, Chicago, in 1886, an international socialist congress in 1889 called for workers’ demonstrations on May 1. May Day became International Workers’ Day in many countries.",
         "**Japan.** In 1886, women workers at silk mills in Kōfu stopped work over longer hours and lower pay, one of Japan’s first recorded strikes. Unions formed in the late 1890s, and the government restricted them with a police law in 1900."
       ]},
+      "The Tolpuddle case in the opening scene shows a pattern. Unions were legal on paper, but courts and employers could still punish workers who organized.",
       {fig:'<svg viewBox="0 0 340 330"><defs><marker id="e2u27-l9-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><rect class="d-rose" x="20" y="10" width="300" height="54" rx="10" stroke-width="2"/><text x="170" y="34" text-anchor="middle">A problem</text><text class="s" x="170" y="52" text-anchor="middle">long hours, child labor, accidents</text><rect class="d-gold" x="20" y="92" width="300" height="54" rx="10" stroke-width="2"/><text x="170" y="116" text-anchor="middle">Pressure</text><text class="s" x="170" y="134" text-anchor="middle">unions, strikes, petitions, reports</text><rect class="d-soft" x="20" y="174" width="300" height="54" rx="10" stroke-width="2"/><text x="170" y="198" text-anchor="middle">A law</text><text class="s" x="170" y="216" text-anchor="middle">for example, the Factory Act of 1833</text><rect class="d-sage" x="20" y="256" width="300" height="64" rx="10" stroke-width="2"/><text x="170" y="280" text-anchor="middle">Enforcement</text><text class="s" x="170" y="298" text-anchor="middle">inspectors; weak at first, so</text><text class="s" x="170" y="314" text-anchor="middle">pressure starts again</text><path class="d-ink" d="M170 66 L170 88" stroke-width="2" marker-end="url(#e2u27-l9-ar)"/><path class="d-ink" d="M170 148 L170 170" stroke-width="2" marker-end="url(#e2u27-l9-ar)"/><path class="d-ink" d="M170 230 L170 252" stroke-width="2" marker-end="url(#e2u27-l9-ar)"/></svg>', alt:"Four boxes joined by arrows going down. A problem: long hours, child labor and accidents. Pressure: unions, strikes, petitions and reports. A law, for example the Factory Act of 1833. Enforcement: inspectors, weak at first, so pressure starts again.", cap:"How many labor reforms came about. The cycle often repeated for decades."},
-      "Employers and governments often opposed unions with dismissals, police, courts and soldiers. Strikes could end in violence on both sides. Over time, most industrial countries legalized unions."
+      "Employers and governments often opposed unions with dismissals, police, courts and soldiers. Strikes could end in violence on both sides. Over time, most industrial countries legalized unions.",
+      {h:"The matchwomen’s strike, 1888"},
+      {table:[["Question","Answer"],["Where?","The Bryant & May match factory in Bow, East London"],["Who?","About 1,400 women and girls, many of them teenagers"],["Why?","Low pay, heavy fines for small faults, and white phosphorus, which caused a disfiguring bone disease of the jaw called “phossy jaw”"],["What set it off?","In June 1888 the writer Annie Besant published an article, “White Slavery in London”, about the factory. According to accounts of the strike, the company then pressed workers to deny her story, and they refused."],["Result","After about two weeks, the company agreed to end the fines and improve conditions, and the workers formed a union."]]},
+      "Britain banned white phosphorus in matches in 1910."
     ]},
     {h:"Socialism and other responses", body:[
       "People offered very different answers to the problems of industrial life. Political Science, Unit 13, compares these ideas in detail. Here is their history.",
@@ -1008,6 +1144,10 @@ ICA.addUnit({
       "Supporters of [[socialism]] saw it as a way to end exploitation and share the wealth that industry created. Critics argued that shared ownership would weaken the reasons to work hard and give too much power to the state. To many people, the [[communism|communist]] states of the 20th century later seemed to confirm this (Unit 24). Supporters of social democracy argued that reform could combine markets with security for workers.",
       "Otto von Bismarck, Germany’s chancellor, was openly opposed to the socialists. He introduced [[social-insurance|social insurance]] partly to win workers away from them. His programs became a model for welfare systems in many countries.",
       {key:"Many rights that workers in many countries take for granted, such as limits on hours, bans on child labor and accident insurance, were won through long struggles in this period."}
+    ]},
+    {h:"Where you’ll see this: at work today", body:[
+      {table:[["What you see","Where it comes from"],["May Day or Labor Day holidays","The campaigns for an eight-hour day in the 1880s, and the call of 1889"],["Limits on working hours, paid leave and weekends","Rights won step by step through laws and union bargaining, as in this lesson"],["Social insurance on a pay slip","Health, accident and pension contributions, a model that began with Bismarck’s laws in the 1880s"],["News about child labor","The ILO and UNICEF estimated that 160 million children were in child labor at the start of 2020."]]},
+      "When you see a very cheap product, it is fair to ask the question that factory inspectors asked in 1833: who made it, and under what conditions?"
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Child labor began with factories.","Children always worked, but factories made their work longer, more dangerous and separate from their families."],["The first labor laws ended child labor.","The 1833 Act still allowed nine-year-olds to work nine hours, and enforcement was weak."],["All socialists wanted the same thing.","Socialists of different kinds, and anarchists, disagreed sharply about goals and methods."],["Only socialists supported social insurance.","Bismarck, a conservative opponent of socialism, created Germany’s system."],["Historians agree that workers were worse off.","The standard of living debate continues; the answer depends on the period and the group."]]}
@@ -1017,34 +1157,34 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u27-l9-x1", after:1, type:"number", q:"A 12-year-old mill worker in 1830 works 13 hours a day, six days a week. The 1833 Act limits children of this age to nine hours a day. How many fewer hours per week would the child work under the Act?", answer:24, tol:0.1, unit:"hours", why:"Daily difference: 13 − 9 = 4 hours. Weekly: 4 × 6 = 24 hours.", wrongs:[{v:4, tol:0.1, why:"4 is the daily difference. Multiply by six working days."},{v:54, tol:0.1, why:"54 is the weekly total under the Act (9 × 6), not the difference."},{v:28, tol:0.1, why:"It looks as if you multiplied by seven. The example uses six working days."}]},
-    {id:"e2u27-l9-x2", after:1, type:"mcq", q:"What did the UK Factory Act of 1833 require, according to the National Archives?", options:[
+    {id:"e2u27-l9-x1", after:2, type:"number", q:"A 12-year-old mill worker in 1830 works 13 hours a day, six days a week. The 1833 Act limits children of this age to nine hours a day. How many fewer hours per week would the child work under the Act?", answer:24, tol:0.1, unit:"hours", why:"Daily difference: 13 − 9 = 4 hours. Weekly: 4 × 6 = 24 hours.", wrongs:[{v:4, tol:0.1, why:"4 is the daily difference. Multiply by six working days."},{v:54, tol:0.1, why:"54 is the weekly total under the Act (9 × 6), not the difference."},{v:28, tol:0.1, why:"It looks as if you multiplied by seven. The example uses six working days."}]},
+    {id:"e2u27-l9-x2", after:2, type:"mcq", q:"What did the UK Factory Act of 1833 require, according to the National Archives?", options:[
       {t:"No child under 16 could work in a factory.", why:"The minimum age in textile mills was nine."},
       {t:"No child under nine, and nine hours a day for ages 9 to 13.", ok:true, why:"Right. It also required two hours of school a day and created four inspectors."},
       {t:"An eight-hour day for all workers.", why:"The eight-hour day was a later demand of labor movements."},
       {t:"A ban on women working underground.", why:"That was the Mines Act of 1842."}
     ]},
-    {id:"e2u27-l9-x3", after:3, type:"match", q:"Match each event with its place in labor history.", pairs:[
+    {id:"e2u27-l9-x3", after:4, type:"match", q:"Match each event with its place in labor history.", pairs:[
       ["Tolpuddle, 1834","Farm workers sentenced to transportation for joining a union","Mass protests won them a pardon."],
       ["Rochdale, 1844","A shop owned by its members, which shared its profits","The start of the modern cooperative movement."],
       ["Haymarket, Chicago, 1886","A deadly clash at a labor rally, later remembered on May Day","An international socialist congress in 1889 called for May 1 demonstrations."],
       ["Kōfu, 1886","Women silk workers stopped work over hours and pay","One of Japan’s first recorded strikes."],
       ["London, 1888","Women and girls at a match factory struck and won","They protested pay, fines and dangerous chemicals."]
     ]},
-    {id:"e2u27-l9-x4", after:4, type:"sort", q:"Which response to industrial society does each statement fit best?", buckets:["Marxist socialism","Social democracy","Conservative or liberal reform"], items:[
+    {id:"e2u27-l9-x4", after:5, type:"sort", q:"Which response to industrial society does each statement fit best?", buckets:["Marxist socialism","Social democracy","Conservative or liberal reform"], items:[
       {t:"Class conflict will lead workers to replace capitalism with common ownership.", b:0, why:"This is the core of Marx and Engels’s argument."},
       {t:"History is the history of class struggles.", b:0, why:"This idea opens *The Communist Manifesto*."},
       {t:"Win elections and pass laws to reform capitalism step by step.", b:1, why:"Social democrats chose reform through elections and unions."},
       {t:"Use unions and a workers’ party in parliament to win better conditions.", b:1, why:"This was the strategy of parties like Germany’s SPD."},
       {t:"Introduce state accident insurance to win workers away from socialism.", b:2, why:"This was Bismarck’s aim in the 1880s."}
     ]},
-    {id:"e2u27-l9-x5", after:4, type:"mcq", q:"Why did Otto von Bismarck introduce social insurance in Germany in the 1880s?", options:[
+    {id:"e2u27-l9-x5", after:5, type:"mcq", q:"Why did Otto von Bismarck introduce social insurance in Germany in the 1880s?", options:[
       {t:"Because he was the leader of Germany’s socialist party and wanted to put its program into law", why:"He was a conservative and an opponent of the socialists."},
       {t:"Partly to win workers’ loyalty away from the socialists", ok:true, why:"Right. He combined laws against socialists with insurance for workers."},
       {t:"Because the Communist Manifesto required it", why:"The Manifesto was a political pamphlet, not a law, and Bismarck opposed its ideas."},
       {t:"Because Britain forced Germany to do it", why:"Germany acted first; its system became a model for others."}
     ]},
-    {id:"e2u27-l9-x6", after:5, type:"explain", q:"Choose two responses to industrial society from this lesson. Explain fairly how each saw the problem and what it proposed, and give one criticism of each.", size:"4–6 sentences", model:"Marxist socialists saw the problem as class exploitation: owners of capital profited from workers who had only their labor to sell. They proposed replacing capitalism with common ownership. Critics argued this would weaken incentives and concentrate power in the state. Social democrats agreed that workers needed protection but wanted to reform capitalism through elections, unions and laws. Critics on the left said this left the system of ownership unchanged, while critics on the right said regulation and taxes would slow growth.", points:["Describes each response as its supporters saw it","States what each proposed","Gives a fair criticism of each","Avoids saying one response was simply right"]}
+    {id:"e2u27-l9-x6", after:7, type:"explain", q:"Choose two responses to industrial society from this lesson. Explain fairly how each saw the problem and what it proposed, and give one criticism of each.", size:"4–6 sentences", model:"Marxist socialists saw the problem as class exploitation: owners of capital profited from workers who had only their labor to sell. They proposed replacing capitalism with common ownership. Critics argued this would weaken incentives and concentrate power in the state. Social democrats agreed that workers needed protection but wanted to reform capitalism through elections, unions and laws. Critics on the left said this left the system of ownership unchanged, while critics on the right said regulation and taxes would slow growth.", points:["Describes each response as its supporters saw it","States what each proposed","Gives a fair criticism of each","Avoids saying one response was simply right"]}
    ],
    apply:{
     intro:"These tasks use free archives and your own surroundings.",
@@ -1077,6 +1217,14 @@ ICA.addUnit({
      "Explain how nationalism could both free peoples and exclude minorities"
    ],
    learn:[
+    {h:"A poem in a lamp", body:[
+      {lead:"On the night of December 29, 1896, in Fort Santiago, Manila, José Rizal wrote a farewell poem."},
+      "Spanish colonial authorities had found him guilty of rebellion. He was to be shot the next morning.",
+      "Rizal was a doctor and a writer. His novels criticized Spanish rule and the power of the friars in the Philippines. He had called for reform, not armed revolt, but the colonial government blamed him for the revolution that began that year.",
+      "He hid the poem inside a small alcohol lamp, which was given to his family. On December 30, a Spanish firing squad executed him at Bagumbayan, the field now called Rizal Park.",
+      "The untitled poem became known as *Mi último adiós* (“My Last Farewell”). In it, he says goodbye to his homeland.",
+      "His death made him a national symbol. This lesson asks how nations were imagined and built in the 1800s, in Europe and beyond."
+    ]},
     {h:"Nations, nationalism and a debate", body:[
       {lead:"A nation is a large group of people who see themselves as one community. Nationalism is the belief that such a nation should govern itself."},
       "International Relations, Unit 5, defined a [[nation]], [[nationalism]] and the [[nation-state]]: a state whose borders match one nation. In practice, few states fit that ideal exactly.",
@@ -1091,7 +1239,10 @@ ICA.addUnit({
         "**Greece** fought for independence from the Ottoman Empire from 1821. Britain, France and Russia intervened, and they recognized an independent Greek state in 1830.",
         "**Serbia** won self-rule within the Ottoman Empire in stages from 1815, and full independence in 1878.",
         "In **1848**, revolutions broke out in France, the German states, the Austrian Empire and the Italian states. Many demanded constitutions and national rights. Most were defeated within a year, but they spread national ideas widely. Historians call them the [[revolutions-of-1848|revolutions of 1848]]."
-      ]}
+      ]},
+      {h:"Collecting a nation’s stories: the Brothers Grimm"},
+      {table:[["Question","Answer"],["Who?","Jacob and Wilhelm Grimm, scholars of language in the German states"],["What?","*Children’s and Household Tales*, a collection of folk tales, first published in 1812"],["Why?","They hoped to preserve German folk culture at a time when there was no German state, and when French armies controlled much of the German lands."],["How did it grow?","The first volume had 86 tales. The last edition in their lifetime (1857) had more than 200."]]},
+      "Many of the tales were also told in other versions across Europe, and some of the Grimms’ storytellers came from families of French origin. So even a “national” collection had international roots."
     ]},
     {h:"Making Italy and Germany", body:[
       "In 1815, the Italian peninsula and the German-speaking lands were divided into many states. By 1871, each was one state. Both were unified mainly by one strong kingdom, through diplomacy and war.",
@@ -1117,7 +1268,11 @@ ICA.addUnit({
         "**Egypt.** In 1879–1882, an army officer, Ahmed Urabi, led a movement against foreign control of Egypt’s finances. Britain invaded and occupied Egypt in 1882.",
         "**China.** Sun Yat-sen founded the Revive China Society in 1894, calling for an end to Qing rule and resistance to foreign powers."
       ]},
+      "Rizal’s farewell poem, from the opening scene, was soon copied and shared, and it helped make him a symbol of the new nation.",
       {fig:'<svg viewBox="0 0 340 280"><rect class="d-sage" x="10" y="10" width="155" height="260" rx="10" stroke-width="2"/><text x="87" y="36" text-anchor="middle">Nationalism can…</text><text class="s" x="22" y="68">unite people across</text><text class="s" x="22" y="84">regions and classes</text><text class="s" x="22" y="112">demand self-rule</text><text class="s" x="22" y="128">from empires</text><text class="s" x="22" y="156">build schools,</text><text class="s" x="22" y="172">railways, rights</text><text class="s" x="22" y="200">resist colonial rule</text><rect class="d-rose" x="175" y="10" width="155" height="260" rx="10" stroke-width="2"/><text x="252" y="36" text-anchor="middle">…and can</text><text class="s" x="187" y="68">exclude minorities</text><text class="s" x="187" y="96">force one language</text><text class="s" x="187" y="112">on everyone</text><text class="s" x="187" y="140">justify wars and</text><text class="s" x="187" y="156">expansion</text><text class="s" x="187" y="184">rank peoples by</text><text class="s" x="187" y="200">“race” or nation</text></svg>', alt:"Two columns. Nationalism can unite people across regions and classes, demand self-rule from empires, build schools, railways and rights, and resist colonial rule. It can also exclude minorities, force one language on everyone, justify wars and expansion, and rank peoples by race or nation.", cap:"Nationalism has two faces. The same movement can do both."}
+    ]},
+    {h:"Where you’ll see this: nations around you", body:[
+      {table:[["What you see","How it links to this lesson"],["Animated films of fairy tales","Many, such as *Snow White* (1937), are based on stories from the Grimm collection."],["National anthems at sports events","Anthems, like flags and national holidays, were mostly created or made official in the last two centuries."],["The Philippine one-peso coin","It shows José Rizal. December 30 is Rizal Day, a national holiday in the Philippines."]]}
     ]},
     {h:"Common misconceptions", body:[
       "**Your turn 1, checked.** Most national flags, anthems and holidays in use today were created in the 1800s or 1900s. Even very old symbols were often given new meanings then.",
@@ -1128,13 +1283,13 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u27-l10-x1", after:0, type:"mcq", q:"What did Benedict Anderson mean by calling nations “imagined communities”?", options:[
+    {id:"e2u27-l10-x1", after:1, type:"mcq", q:"What did Benedict Anderson mean by calling nations “imagined communities”?", options:[
       {t:"That nations are fake and do not matter", why:"Anderson did not say nations are unimportant. Imagined communities can be very strong."},
       {t:"That members feel connected to people they never meet", ok:true, why:"Right. Shared newspapers, books and schools help people imagine this community."},
       {t:"That only writers of fiction belong to nations, because nations exist only in novels", why:"The term is about how all members imagine their community."},
       {t:"That nations existed only in the Middle Ages", why:"Anderson was a modernist: he linked nations to modern print culture."}
     ]},
-    {id:"e2u27-l10-x2", after:2, type:"sort", q:"Was each step part of Italian or German unification?", buckets:["Italy","Germany"], items:[
+    {id:"e2u27-l10-x2", after:3, type:"sort", q:"Was each step part of Italian or German unification?", buckets:["Italy","Germany"], items:[
       {t:"Garibaldi’s volunteer campaign in the south (1860)", b:0, why:"Garibaldi’s “Thousand” took Sicily and Naples."},
       {t:"The leadership of Count Cavour of Piedmont-Sardinia", b:0, why:"Cavour led Piedmont’s diplomacy toward unification."},
       {t:"Rome added to the kingdom (1870)", b:0, why:"Rome became part of Italy in 1870."},
@@ -1142,20 +1297,20 @@ ICA.addUnit({
       {t:"The new empire proclaimed at Versailles (1871)", b:1, why:"The German Empire was proclaimed there on January 18, 1871."},
       {t:"Bismarck’s leadership as Prussia’s chief minister", b:1, why:"Bismarck directed Prussia’s path to unification."}
     ]},
-    {id:"e2u27-l10-x3", after:2, type:"order", q:"Put these events in time order.", items:[
+    {id:"e2u27-l10-x3", after:3, type:"order", q:"Put these events in time order.", items:[
       {t:"Greek war of independence begins", why:"1821."},
       {t:"Revolutions break out across Europe", why:"1848."},
       {t:"Kingdom of Italy proclaimed", why:"March 17, 1861."},
       {t:"Austria-Hungary created by compromise", why:"1867."},
       {t:"German Empire proclaimed at Versailles", why:"January 18, 1871."}
     ]},
-    {id:"e2u27-l10-x4", after:4, type:"match", q:"Match each movement or policy outside Europe with what it did.", pairs:[
+    {id:"e2u27-l10-x4", after:5, type:"match", q:"Match each movement or policy outside Europe with what it did.", pairs:[
       ["Meiji government, Japan","Built national schools and conscription, and absorbed the Ryukyu Kingdom in 1879","It built a nation-state from above, including peoples who had not been part of it."],
       ["José Rizal, Philippines","Criticized Spanish rule in a novel and was executed in 1896","His work inspired the revolution that began that year."],
       ["Indian National Congress","Founded in 1885, later demanded self-rule","It began by asking for a larger role in government."],
       ["Ahmed Urabi, Egypt","Led a movement against foreign financial control, 1879–1882","Britain invaded and occupied Egypt in 1882."]
     ]},
-    {id:"e2u27-l10-x5", after:4, type:"spot", q:"A school poster says this. Tap the parts that are inaccurate or one-sided.", ask:"inaccurate or one-sided", parts:[
+    {id:"e2u27-l10-x5", after:5, type:"spot", q:"A school poster says this. Tap the parts that are inaccurate or one-sided.", ask:"inaccurate or one-sided", parts:[
       {t:"Our nation has existed unchanged for thousands of years.", flag:true, why:"Scholars debate how old nations are, and national identities change over time."},
       " ",
       {t:"The national language was standardized and taught in schools in the 1800s.", flag:false, why:"This is the kind of nation-building described in the lesson."},
@@ -1164,7 +1319,7 @@ ICA.addUnit({
       " ",
       {t:"The flag was adopted in the 19th century.", flag:false, why:"Many flags were adopted in this period; this statement is the kind of fact you can check."}
     ]},
-    {id:"e2u27-l10-x6", after:5, type:"explain", q:"Explain the “two faces” of nationalism in the 1800s, with one example of each from this lesson.", size:"3–5 sentences", model:"Nationalism could free peoples and unite them. For example, Filipino nationalists such as José Rizal challenged Spanish rule. Greek nationalists won independence from the Ottoman Empire. But nationalism could also shut out or pressure minorities. The Meiji government took over the Ryukyu Kingdom and pressed Ryukyuan and Ainu people to give up their languages. The Russian Empire pushed Russification on other peoples. The same idea, that a nation should have its own state, could support both freedom and rule over others.", points:["Gives an example of liberation or unity","Gives an example of exclusion or forced assimilation","Uses specific cases from the lesson","Explains that one idea can have both effects"]}
+    {id:"e2u27-l10-x6", after:7, type:"explain", q:"Explain the “two faces” of nationalism in the 1800s, with one example of each from this lesson.", size:"3–5 sentences", model:"Nationalism could free peoples and unite them. For example, Filipino nationalists such as José Rizal challenged Spanish rule. Greek nationalists won independence from the Ottoman Empire. But nationalism could also shut out or pressure minorities. The Meiji government took over the Ryukyu Kingdom and pressed Ryukyuan and Ainu people to give up their languages. The Russian Empire pushed Russification on other peoples. The same idea, that a nation should have its own state, could support both freedom and rule over others.", points:["Gives an example of liberation or unity","Gives an example of exclusion or forced assimilation","Uses specific cases from the lesson","Explains that one idea can have both effects"]}
    ],
    apply:{
     intro:"These tasks use public sources about national symbols. Describe what you find; there is no need to share your own views.",
@@ -1197,6 +1352,13 @@ ICA.addUnit({
      "Describe resistance to colonial rule in Africa, Asia and the Pacific. Explain how historians debate the effects of colonial rule"
    ],
    learn:[
+    {h:"One word in a treaty", body:[
+      {lead:"In 1889, Emperor Menelik II of Ethiopia and the Italian government signed the Treaty of Wuchale."},
+      "It had two official versions, one in Amharic and one in Italian. In Article 17, the Amharic text said that Ethiopia *could* use Italy to deal with other foreign powers. The Italian text said that Ethiopia *agreed to* do so.",
+      "On the strength of its own wording, the Italian government told the European powers that Ethiopia was an Italian protectorate. Menelik protested to them, and in 1893 he announced that he rejected the treaty.",
+      "Italy’s government answered with war. On March 1, 1896, at Adwa, Menelik’s army defeated the Italian invasion force under General Oreste Baratieri. Empress Taytu Betul, who had opposed the treaty, led her own troops in the campaign.",
+      "Ethiopia kept its independence. This lesson looks at how most other states in Africa, Asia and the Pacific lost theirs, and how people resisted."
+    ]},
     {h:"What was new about the new imperialism?", body:[
       {lead:"Empires were old. What changed after about 1870 was the speed and scale of conquest."},
       "[[imperialism|Imperialism]] means extending a state’s power over other peoples. Historians use the term [[new-imperialism|new imperialism]] for the rapid expansion of European powers, the United States and Japan from about 1870 to 1914. In those years they took control of most of Africa, Southeast Asia and the Pacific islands. Some ruled directly as [[colonialism|colonies]]; others controlled weaker states through loans and treaties, a form called [[informal-empire|informal empire]].",
@@ -1228,7 +1390,10 @@ ICA.addUnit({
         "**Southeast Asia.** France took Vietnam, Cambodia and Laos. The Netherlands fought a long war in Aceh, Sumatra (1873–1904). Britain took Burma. Siam (Thailand) stayed independent by playing rivals against each other and giving up territory.",
         "**The Pacific.** In 1893, American businessmen, backed by US Marines, overthrew Queen Liliʻuokalani of Hawaiʻi. The United States took over the islands in 1898. Britain, France, Germany and the United States divided most other Pacific islands.",
         "**Central Asia.** The Russian Empire conquered the region’s Muslim states. Its armies took Tashkent in 1865, and by 1873 the emirate of Bukhara and the khanate of Khiva had become Russian protectorates. In 1881, Russian forces under General Mikhail Skobelev stormed the Turkmen fortress of Geok Tepe. They killed thousands of its defenders and of the people who fled.","**Japan** also became an imperial power. It took Taiwan from Qing China in 1895, after a war, and its army fought Taiwanese resistance for years. It took control of Korea after its war with Russia in 1905 and annexed Korea in 1910. International Studies, Unit 1, follows this story."
-      ]}
+      ]},
+      {h:"“Kūʻē”: Hawaiians petition against annexation"},
+      "After the overthrow of 1893, Queen Liliʻuokalani gave up her authority under protest, “to avoid any collision of armed forces and perhaps the loss of life”, and asked the US government to undo what its representatives had done.",
+      {table:[["When","What happened"],["1897","A treaty to annex Hawaiʻi goes to the US Senate."],["1897","Hawaiian groups gather more than 21,000 signatures against annexation. The petitions are headed *Kūʻē*, “to oppose”."],["1897–1898","The petitions are presented in Washington, and the treaty does not win enough votes."],["1898","Congress annexes Hawaiʻi by a joint resolution instead, during the war with Spain."],["1996","The scholar Noenoe Silva finds the petitions in the US National Archives, and they become widely known in Hawaiʻi again."]]}
     ]},
     {h:"Resistance", body:[
       "Colonized peoples resisted in many ways. They used war, talks, religion, strikes and writing.",
@@ -1238,6 +1403,7 @@ ICA.addUnit({
         "**East Africa.** The Maji Maji rising (1905–1907) united many peoples against German forced cotton growing. German troops destroyed crops and villages, and most of the deaths, estimated at between 75,000 and 300,000, came from the famine that followed.",
         "**Asia and the Pacific.** Filipino forces fought the United States from 1899. In China, the Boxer movement (1899–1901) attacked foreigners and Chinese Christians; an eight-nation foreign army crushed it. Māori communities fought British and colonial forces in the New Zealand Wars (1845–1872)."
       ]},
+      "As the opening scene showed, Adwa began with a fight over words. Menelik’s government read the treaty in Amharic and refused the meaning that Italy gave it.",
       "Many people also used colonial tools to resist: newspapers, courts, schools, churches and political parties. These efforts grew into the independence movements of the 20th century (Unit 24)."
     ]},
     {h:"How do historians judge colonialism’s effects?", body:[
@@ -1251,6 +1417,9 @@ ICA.addUnit({
       "Some popular writers present colonialism as a “balance sheet”, adding up railways and schools against killings and famines. Most historians reject this. The railways and schools mainly served colonial purposes, colonized people did not choose them, and atrocities cannot be cancelled out by building projects. A better question is: who decided, who benefited, and who paid?",
       {fig:'<svg viewBox="0 0 340 250"><rect class="d-gold" x="10" y="10" width="320" height="56" rx="10" stroke-width="2"/><text x="170" y="34" text-anchor="middle">Who decided?</text><text class="s" x="170" y="54" text-anchor="middle">governments, rulers, companies, officers</text><rect class="d-sage" x="10" y="96" width="320" height="56" rx="10" stroke-width="2"/><text x="170" y="120" text-anchor="middle">Who benefited?</text><text class="s" x="170" y="140" text-anchor="middle">shareholders, settlers, states, some local elites</text><rect class="d-rose" x="10" y="182" width="320" height="56" rx="10" stroke-width="2"/><text x="170" y="206" text-anchor="middle">Who paid?</text><text class="s" x="170" y="226" text-anchor="middle">forced laborers, taxpayers, famine victims</text></svg>', alt:"Three stacked boxes with questions. Who decided? Governments, rulers, companies, officers. Who benefited? Shareholders, settlers, states, some local elites. Who paid? Forced laborers, taxpayers, famine victims.", cap:"Three questions to ask about any colonial policy, instead of a “balance sheet”."}
     ]},
+    {h:"Where you’ll see this: museums and memory", body:[
+      {table:[["What you see","How it links to this lesson"],["News about museums returning objects","In 1897, British forces attacked Benin City, in today’s Nigeria, and took thousands of bronze and ivory works. Since 2022, Germany and other countries have transferred ownership of many of them to Nigeria."],["Digital Benin","A free website, launched in 2022, that brings together records of more than 5,000 objects from Benin held in museums around the world"],["Adwa Victory Day","A public holiday in Ethiopia each March"],["Straight-line borders on a map of Africa","Many were drawn in agreements between colonial powers after the Berlin Conference, as this lesson explained."]]}
+    ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["The Berlin Conference drew Africa’s borders.","It set rules for claiming land; borders came from later treaties between colonial powers."],["Africans did not resist.","Resistance was widespread, from Adwa and Samori Touré to Maji Maji and Yaa Asantewaa."],["Famines in colonial India were purely natural disasters.","Droughts set them off, but colonial policies on exports, taxes and relief made them far deadlier. These policies are on record."],["Colonialism can be judged as a balance sheet.","Most historians reject this; they ask who decided, who benefited and who paid."],["Only European states built empires.","The United States and Japan also took colonies in this period."]]}
     ]},
@@ -1259,7 +1428,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u27-l11-x1", after:0, type:"sort", q:"Is each item a motive for the new imperialism or a means that made it possible?", buckets:["Motive","Means"], items:[
+    {id:"e2u27-l11-x1", after:1, type:"sort", q:"Is each item a motive for the new imperialism or a means that made it possible?", buckets:["Motive","Means"], items:[
       {t:"Demand for rubber and copper", b:0, why:"Raw materials were a reason to seek colonies."},
       {t:"Rivalry for strategic bases", b:0, why:"Strategic competition was a reason to expand."},
       {t:"National prestige", b:0, why:"Many leaders and newspapers treated colonies as a sign of national greatness."},
@@ -1267,20 +1436,20 @@ ICA.addUnit({
       {t:"The Maxim gun", b:1, why:"Machine guns gave colonial armies great firepower."},
       {t:"The telegraph", b:1, why:"Fast communication let capitals direct colonial wars."}
     ]},
-    {id:"e2u27-l11-x2", after:1, type:"mcq", q:"What did the Berlin Conference of 1884–1885 actually do?", options:[
+    {id:"e2u27-l11-x2", after:2, type:"mcq", q:"What did the Berlin Conference of 1884–1885 actually do?", options:[
       {t:"It drew the borders of every African colony on one map.", why:"The German Foreign Office archive notes that it drew no specific borders."},
       {t:"It set rules for claiming African land.", ok:true, why:"Right. Borders were drawn later in treaties between colonial powers."},
       {t:"It gave African rulers a vote on their future.", why:"No African ruler was invited."},
       {t:"It ended the slave trade within Africa for good.", why:"The Act promised to suppress the slave trade, but this was not achieved, and that was not its main effect."}
     ]},
-    {id:"e2u27-l11-x3", after:2, type:"match", q:"Match each atrocity or famine with those the record shows were responsible.", pairs:[
+    {id:"e2u27-l11-x3", after:3, type:"match", q:"Match each atrocity or famine with those the record shows were responsible.", pairs:[
       ["Rubber quotas in the Congo Free State, 1885–1908","King Leopold II’s administration, the Force Publique and concession companies such as ABIR","Leopold owned the state personally until Belgium took it over in 1908."],
       ["Killings and camps in Southwest Africa, 1904–1908","German colonial troops under General Lothar von Trotha","Germany officially recognized these events as genocide in 2021."],
       ["Famine in British India, 1876–1878","The colonial government under Viceroy Lytton, which kept exports going and cut relief","A drought triggered the famine; policy made it far deadlier."],
       ["The destruction after the Maji Maji rising, 1905–1907","German forces who destroyed crops and villages","Most deaths came from the famine that followed."]
     ]},
-    {id:"e2u27-l11-x4", after:2, type:"number", q:"Estimates of the population loss in the Congo Free State range from about 1 million to about 10 million. How many times larger is the highest estimate than the lowest?", answer:10, tol:0.1, unit:"times", why:"10 million ÷ 1 million = 10. The highest estimate is ten times the lowest, which shows how uncertain the figures are without a census.", wrongs:[{v:9, tol:0.1, why:"9 million is the difference (10 − 1), not the ratio. Divide 10 by 1."},{v:0.1, tol:0.01, why:"You divided the lowest by the highest. Divide the highest by the lowest."}]},
-    {id:"e2u27-l11-x5", after:4, type:"spot", q:"A website on colonial Africa says this. Tap the parts that are inaccurate.", ask:"inaccurate", parts:[
+    {id:"e2u27-l11-x4", after:3, type:"number", q:"Estimates of the population loss in the Congo Free State range from about 1 million to about 10 million. How many times larger is the highest estimate than the lowest?", answer:10, tol:0.1, unit:"times", why:"10 million ÷ 1 million = 10. The highest estimate is ten times the lowest, which shows how uncertain the figures are without a census.", wrongs:[{v:9, tol:0.1, why:"9 million is the difference (10 − 1), not the ratio. Divide 10 by 1."},{v:0.1, tol:0.01, why:"You divided the lowest by the highest. Divide the highest by the lowest."}]},
+    {id:"e2u27-l11-x5", after:5, type:"spot", q:"A website on colonial Africa says this. Tap the parts that are inaccurate.", ask:"inaccurate", parts:[
       {t:"By 1914 only Ethiopia and Liberia were independent.", flag:false, why:"This is accurate."},
       " ",
       {t:"African peoples accepted colonial rule without resistance.", flag:true, why:"Resistance was widespread. Adwa, Samori Touré, Yaa Asantewaa and Maji Maji are examples."},
@@ -1289,7 +1458,7 @@ ICA.addUnit({
       " ",
       {t:"The railways built under colonial rule cancel out the deaths it caused.", flag:true, why:"Most historians reject this “balance sheet” thinking. Building projects cannot cancel out atrocities."}
     ]},
-    {id:"e2u27-l11-x6", after:5, type:"explain", q:"Why do most historians reject a “balance sheet” approach to colonialism, and what questions do they ask instead?", size:"3–5 sentences", model:"A balance sheet adds up gains such as railways and schools against harms such as killings and famines. It treats them as if they could cancel each other out. Historians reject this. Building projects cannot cancel atrocities. The projects mostly served colonial goals, and colonized people had no say in them. Instead, historians ask who decided each policy, who gained from it and who paid for it. They also debate long-term effects using evidence, such as studies of colonial institutions or of the slave trades.", points:["Describes what the balance-sheet approach does","Gives at least one reason historians reject it","States the alternative questions (who decided, benefited, paid)","Mentions evidence-based debate about long-term effects"]}
+    {id:"e2u27-l11-x6", after:6, type:"explain", q:"Why do most historians reject a “balance sheet” approach to colonialism, and what questions do they ask instead?", size:"3–5 sentences", model:"A balance sheet adds up gains such as railways and schools against harms such as killings and famines. It treats them as if they could cancel each other out. Historians reject this. Building projects cannot cancel atrocities. The projects mostly served colonial goals, and colonized people had no say in them. Instead, historians ask who decided each policy, who gained from it and who paid for it. They also debate long-term effects using evidence, such as studies of colonial institutions or of the slave trades.", points:["Describes what the balance-sheet approach does","Gives at least one reason historians reject it","States the alternative questions (who decided, benefited, paid)","Mentions evidence-based debate about long-term effects"]}
    ],
    apply:{
     intro:"These tasks use museum, archive and government pages. The subject includes atrocities; the sources you choose need not include graphic images.",
@@ -1321,6 +1490,14 @@ ICA.addUnit({
      "Connect the unit’s themes, from 1400 to 1914, and say how they lead into the 20th century"
    ],
    learn:[
+    {h:"Twenty-one years in Fiji", body:[
+      {lead:"In 1893, a young man from northern India named Totaram Sanadhya met a recruiter who promised him easy, well-paid work."},
+      "According to his own account, he did not understand that he was signing a contract to work for five years in Fiji, a British colony in the South Pacific, thousands of kilometers away.",
+      "He was taken to a sugar plantation. There, he wrote, the work was hard, the overseers were harsh, and workers who broke the rules were fined or jailed.",
+      "Totaram finished his contract and stayed on in Fiji as a free man for many years. He returned to India in 1914.",
+      "That year he published a book in Hindi about his 21 years in Fiji, with help from the journalist Benarsidas Chaturvedi. It became part of the campaign in India that ended indentured emigration a few years later.",
+      "His journey was one of millions in the first globalization. This lesson follows those journeys, the technology that made them possible, and the laws that tried to stop some of them."
+    ]},
     {h:"A shrinking world", body:[
       {lead:"By 1900, world markets set prices for a farmer in Argentina, a factory worker in Germany and a tea picker in Sri Lanka."},
       "Historians and economists use the term [[first-globalization|first globalization]] for the years from about 1870 to 1914. In those years, trade, investment and migration between continents grew faster than ever before. In *Globalization and History* (1999), Kevin O’Rourke and Jeffrey Williamson studied prices. They showed that prices for goods such as wheat moved closer together across oceans, as transport became cheaper. Sociology, Unit 2, defined [[globalization]] in general. This lesson shows its first modern wave.",
@@ -1342,8 +1519,12 @@ ICA.addUnit({
     ]},
     {h:"Indentured labor and closed doors", body:[
       "After slavery was abolished, planters and colonial governments looked for new workers. They recruited [[indentured-labour|indentured laborers]]. These workers signed contracts that bound them to one employer for several years, usually five, in return for the journey and wages. From the 1830s to 1917, British colonial governments organized the hiring of Indian workers for Mauritius, Trinidad, British Guiana, Fiji and Natal. Chinese workers went under contract to Cuba, Peru and Southeast Asia. Recruiters often used pressure or lies to get signatures, and employers could treat workers harshly. But the system was legally different from slavery, and many workers chose to stay on as free residents.",
+      "Totaram Sanadhya, from the opening scene, was one of the Indian workers sent to Fiji under this system.",
       "As Asian migration grew, several governments passed laws to stop it. The United States passed the **Chinese Exclusion Act** in 1882. Australia’s new federal parliament passed the **Immigration Restriction Act** in 1901, the basis of the “White Australia” policy. Canada and New Zealand imposed special taxes on Chinese arrivals. These laws were based on race. Historians have called the dividing line they drew a [[global-colour-line|global color line]]: open doors for Europeans, closed ones for Asians.",
-      {warn:"Be careful with the word “free” migration. Many Europeans also traveled on borrowed money, and many Asian migrants moved freely without contracts. Indenture was one important system among several."}
+      {warn:"Be careful with the word “free” migration. Many Europeans also traveled on borrowed money, and many Asian migrants moved freely without contracts. Indenture was one important system among several."},
+      {h:"Poems on the walls: Angel Island"},
+      "From 1910, US officials held many arriving Chinese migrants at an immigration station on Angel Island, in San Francisco Bay, while they questioned them under the Chinese Exclusion Act. Some waited for weeks or months.",
+      {table:[["Question","Answer"],["What did they leave?","Poems in classical Chinese, carved or written on the wooden walls of the barracks"],["What do the poems say?","They speak of homesickness, anger at being held, and hope for a better life."],["When were they found again?","In 1970, a park ranger noticed the carvings in the old building, which was about to be torn down."],["Today","The station is a museum, and the poems have been collected and translated."]]}
     ]},
     {h:"Who gained, who lost, and how it ended", body:[
       "Global markets raised incomes in many places and created new inequalities.",
@@ -1355,6 +1536,9 @@ ICA.addUnit({
       ]},
       "Governments disagreed about trade. Britain followed [[free-trade|free trade]] after repealing its tariffs on grain, the Corn Laws, in 1846. Germany raised tariffs in 1879, and the United States kept high tariffs to protect its new industries. International Relations, Unit 7, and Economics, Units 9–12, explain the arguments on each side.",
       "The first globalization ended with World War I in 1914. War closed borders and cut trade, and most countries suspended the gold standard. World trade then took decades to recover: in 1950 its share of world output was still below the 1913 level, and only by 1973 was it well above it. Unit 24 tells that story."
+    ]},
+    {h:"Where you’ll see this: cables and clocks", body:[
+      {table:[["What you see","How it links to this lesson"],["Messages and videos from another continent","Most data between continents still travels through cables on the sea floor, the successors of the telegraph cables of the 1860s and 1870s. TeleGeography’s free Submarine Cable Map shows where they run."],["The time on your phone","In 1884, delegates from 25 countries met in Washington, D.C., and chose Greenwich, in London, as the prime meridian. World time zones are still counted from it."],["Fruit and meat from far away","Refrigerated ships, first used in the 1870s and 1880s, began the long-distance food trade you see in supermarkets."]]}
     ]},
     {h:"Looking back: Unit 23 in one view", body:[
       "This unit followed five centuries in which the world became one connected system.",
@@ -1371,33 +1555,33 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u27-l12-x1", after:0, type:"match", q:"Match each technology or institution with what it did for the first globalization.", pairs:[
+    {id:"e2u27-l12-x1", after:1, type:"match", q:"Match each technology or institution with what it did for the first globalization.", pairs:[
       ["Suez Canal (1869)","Shortened the sea route between Europe and Asia","Ships no longer had to sail around Africa."],
       ["Transatlantic telegraph cable (1866)","Sent news and prices across the ocean in hours","Markets on both sides could react almost at once."],
       ["Refrigerated ships","Carried meat and fruit across oceans","In 1882 frozen meat traveled from New Zealand to Britain."],
       ["The gold standard","Kept exchange rates stable","Most major economies tied their currencies to gold by about 1900."]
     ]},
-    {id:"e2u27-l12-x2", after:1, type:"number", q:"Use the midpoints of McKeown’s estimates: 56.5 million (Europe to the Americas), 50 million (India and southern China) and 48.5 million (northeast Asia and Russia). What percentage of the total was the India and southern China flow? Round to the nearest whole number.", answer:32, tol:0.6, unit:"%", why:"Total: 56.5 + 50 + 48.5 = 155 million. Share: 50 ÷ 155 = 0.32, about 32%.", wrongs:[{v:50, tol:0.6, why:"50 is the number in millions, not the percentage. Divide 50 by the total, 155."},{v:47, tol:1, why:"It looks as if you divided 50 by 106.5, leaving out one flow. Use all three: 155 million."},{v:36, tol:0.6, why:"36% is the share of the Europe-to-Americas flow. The question asks about India and southern China."}]},
-    {id:"e2u27-l12-x3", after:2, type:"mcq", q:"What did the Chinese Exclusion Act (1882) and Australia’s Immigration Restriction Act (1901) have in common?", options:[
+    {id:"e2u27-l12-x2", after:2, type:"number", q:"Use the midpoints of McKeown’s estimates: 56.5 million (Europe to the Americas), 50 million (India and southern China) and 48.5 million (northeast Asia and Russia). What percentage of the total was the India and southern China flow? Round to the nearest whole number.", answer:32, tol:0.6, unit:"%", why:"Total: 56.5 + 50 + 48.5 = 155 million. Share: 50 ÷ 155 = 0.32, about 32%.", wrongs:[{v:50, tol:0.6, why:"50 is the number in millions, not the percentage. Divide 50 by the total, 155."},{v:47, tol:1, why:"It looks as if you divided 50 by 106.5, leaving out one flow. Use all three: 155 million."},{v:36, tol:0.6, why:"36% is the share of the Europe-to-Americas flow. The question asks about India and southern China."}]},
+    {id:"e2u27-l12-x3", after:3, type:"mcq", q:"What did the Chinese Exclusion Act (1882) and Australia’s Immigration Restriction Act (1901) have in common?", options:[
       {t:"Both encouraged Asian migration.", why:"Both restricted it."},
       {t:"Both used race to keep Asian migrants out.", ok:true, why:"Right. Historians call this dividing line a global color line."},
       {t:"Both ended indentured labor in the Caribbean.", why:"They were about entry to the United States and Australia."},
       {t:"Both were passed by the British Parliament.", why:"One was passed by the US Congress, the other by Australia’s federal parliament."}
     ]},
-    {id:"e2u27-l12-x4", after:3, type:"sort", q:"In the first globalization, did each group mostly gain or face losses from global markets?", buckets:["Mostly gained","Faced losses"], items:[
+    {id:"e2u27-l12-x4", after:4, type:"sort", q:"In the first globalization, did each group mostly gain or face losses from global markets?", buckets:["Mostly gained","Faced losses"], items:[
       {t:"Landowners exporting wheat and beef in Argentina", b:0, why:"New markets in Europe raised their incomes."},
       {t:"Factory workers in Britain buying cheaper imported bread", b:0, why:"Cheap imported food raised the value of their wages."},
       {t:"Farmers in Europe competing with cheap imported grain", b:1, why:"Falling prices hurt them, and many emigrated."},
       {t:"Indigenous peoples whose land was taken for export farming", b:1, why:"Export booms in Argentina, Canada and Australia used land taken from them."},
       {t:"Colonies tied to one export crop when its price fell", b:1, why:"Depending on one crop left them exposed to price falls."}
     ]},
-    {id:"e2u27-l12-x5", after:4, type:"mcq", q:"Which question from this unit best helps you judge any account of the period 1400–1914?", options:[
+    {id:"e2u27-l12-x5", after:6, type:"mcq", q:"Which question from this unit best helps you judge any account of the period 1400–1914?", options:[
       {t:"“Which empire was the greatest?”", why:"Ranking empires does not help you judge evidence or responsibility."},
       {t:"“Who decided, who benefited and who paid?”", ok:true, why:"Right. These questions apply to voyages, slavery, industry and empire alike."},
       {t:"“Which date is the most important?”", why:"Dates matter, but they do not tell you whether an account is fair or accurate."},
       {t:"“Which country is to blame for everything?”", why:"The unit names specific actors and avoids blaming whole peoples."}
     ]},
-    {id:"e2u27-l12-x6", after:5, type:"explain", q:"Explain how events from at least two earlier lessons of this unit prepared the way for the first globalization of 1870–1914.", size:"4–5 sentences", model:"The voyages and the silver trade of lessons 1 to 3 had already linked every inhabited continent by 1571. The Industrial Revolution of lesson 8 produced steamships, railways and telegraphs. These made trade and migration much cheaper and faster after 1870. The end of slavery (lesson 5) led planters and colonial governments to hire indentured workers from India and China. The new empires of lesson 11 gave a few powers control of large regions, which they organized around exports. Together these made a world economy with very uneven gains.", points:["Links at least two earlier lessons to the first globalization","Mentions technology from industrialization","Mentions labor or migration systems (for example indenture after abolition)","Notes that gains were uneven"]}
+    {id:"e2u27-l12-x6", after:7, type:"explain", q:"Explain how events from at least two earlier lessons of this unit prepared the way for the first globalization of 1870–1914.", size:"4–5 sentences", model:"The voyages and the silver trade of lessons 1 to 3 had already linked every inhabited continent by 1571. The Industrial Revolution of lesson 8 produced steamships, railways and telegraphs. These made trade and migration much cheaper and faster after 1870. The end of slavery (lesson 5) led planters and colonial governments to hire indentured workers from India and China. The new empires of lesson 11 gave a few powers control of large regions, which they organized around exports. Together these made a world economy with very uneven gains.", points:["Links at least two earlier lessons to the first globalization","Mentions technology from industrialization","Mentions labor or migration systems (for example indenture after abolition)","Notes that gains were uneven"]}
    ],
    apply:{
     intro:"These tasks close the unit by using what you learned on real sources.",

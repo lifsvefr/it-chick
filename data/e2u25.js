@@ -24,13 +24,23 @@ ICA.addUnit({
      "Say what Units 21–24 of the Social Science Primers cover"
    ],
    learn:[
+    {h:"Letters from a Roman fort", body:[
+      {lead:"In 1973, at Vindolanda, a Roman fort near Hadrian’s Wall in northern England, the archaeologist Robin Birley lifted some thin, dark pieces of wood out of wet ground."},
+      "At first they looked like rubbish. Then he saw ink on them. They were letters and lists, written around 100 CE on thin wooden leaves about the size of a postcard. The wet ground had no air in it, so the wood had not rotted for about 1,900 years.",
+      "One of them is an invitation. A woman called Claudia Severa wrote to her friend Sulpicia Lepidina, the wife of the fort’s commander, and asked her to come to her birthday party on September 11. A scribe wrote most of the letter, but Claudia added the last lines herself. According to the British Museum, which holds the tablet, these lines are probably the earliest known writing in Latin by a woman.",
+      "Nobody wrote that invitation for historians. It was an ordinary note about an ordinary day. That is exactly why it matters: it shows a part of the past that no official history recorded. This lesson explains the difference between the past and history, and the tablets come back as an example."
+    ]},
     {h:"The past and history are not the same", body:[
       {lead:"Everything that has ever happened is the past. History is the part of it we can know and explain."},
       "Think about one ordinary day, a thousand years ago, in a busy market town anywhere in the world. Thousands of people woke up, cooked, traded, argued, prayed, sang and fell asleep. Almost none of it was written down. A few objects may survive: a broken pot, a coin, the stones of a wall. Perhaps a tax record lists who paid what.",
       "The **past** is all of those lives and events. It is gone, and it does not change. **History** is our account of the past. People build it today from the traces the past left behind. So history can grow, improve and change, even though the past itself stays fixed.",
       "This is why historians use the word **evidence** so often. Evidence is any trace that helps us answer a question about the past. A letter, a grave, a photograph and a song are all evidence. Without evidence, a story about the past is only a guess.",
       {key:"The past is everything that happened. History is what we can find out about it from evidence, and how we explain it."},
-      {ex:"Two friends argue about when their town’s first school opened.\nAmara says 1902, because her grandmother told her so.\nKenji says 1898, because a website says so.\nA historian would ask: what is the evidence? They might check the school’s own records, an old newspaper, a government report or a date carved on the building. If the building says 1898 but the first class list is from 1902, both friends may be partly right: the building may be older than the school.", label:"Example: from a guess to evidence"}
+      {ex:"Two friends argue about when their town’s first school opened.\nAmara says 1902, because her grandmother told her so.\nKenji says 1898, because a website says so.\nA historian would ask: what is the evidence? They might check the school’s own records, an old newspaper, a government report or a date carved on the building. If the building says 1898 but the first class list is from 1902, both friends may be partly right: the building may be older than the school.", label:"Example: from a guess to evidence"},
+      {h:"What the Vindolanda tablets added"},
+      "Before 1973, historians knew Roman Britain mostly from Roman writers far away, from words carved in stone and from objects. The tablets in the opening scene added everyday voices, and excavations have found many more since then.",
+      {table:[["Tablet","What it says","What it shows"],["Claudia Severa’s invitation","Come to my birthday party on September 11","Friendships between officers’ wives, and a woman’s own handwriting"],["A letter to a soldier","Socks, two pairs of sandals and two pairs of underpants have been sent","Soldiers far from home depended on packages"],["A military note","It calls the local people *Brittunculi*, “little Britons”","How some Roman soldiers saw the people they ruled"]]},
+      "None of this was new to the people at Vindolanda. The past did not change in 1973. History did, because new evidence came out of the ground."
     ]},
     {h:"History as inquiry", body:[
       "The English word *history* comes from the ancient Greek word *historia*, which meant “inquiry” or “finding out by asking”. The Greek writer **Herodotus**, who wrote in the 400s BCE, used this word at the start of his book about the wars between Greeks and Persians. He traveled, asked people questions and compared their stories. Sometimes he reported stories he did not believe, and said so.",
@@ -71,6 +81,11 @@ ICA.addUnit({
       "This unit is a toolkit. Units 22–24 use its tools on real periods. Each history unit uses examples from Africa, Asia, the Americas, Europe, the Middle East and Oceania. No region is treated as the center of the story.",
       {key:"This primer does not ask you to remember every date. It shows you how historians find out about the past, so you can read any history with a careful eye."}
     ]},
+    {h:"Where you’ll see this", body:[
+      "The difference between the past and history shows up in your own digital life.",
+      {table:[["Where","What it shows"],["**Old photos on your phone**","Each photo usually stores the date and time it was taken. That is evidence, like the date on a letter. But a photo shows only what someone chose to photograph."],["**The Internet Archive’s Wayback Machine**","A free service that has saved copies of web pages since 1996. In 2025 it passed one trillion saved pages. It shows what a website said in the past, even after the page changed."],["**The “View history” tab on Wikipedia**","Changes to an article are saved, with their dates. You can watch an account of the past being written, argued over and corrected."],["**Vindolanda Tablets Online**","A free website from the University of Oxford with photos, texts and translations of many of the tablets from the opening scene."]]},
+      "In each case, ask the historian’s question: what is the evidence, and who made it?"
+    ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["History is everything that happened.","That is the past. History is what we can know about it from evidence, and how we explain it."],["If something isn’t written down, we can’t know anything about it.","Objects, bones, buildings, landscapes and spoken traditions are evidence too."],["History was invented in ancient Greece.","Careful history began in many places, such as China, North Africa and West Africa."],["Historians agree on one true story.","They agree on many facts but often disagree about explanations. They argue with evidence."]]}
     ]},
@@ -79,35 +94,35 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u25-l1-x1", after:0, type:"mcq", q:"Which sentence describes the difference between “the past” and “history” as this lesson uses the words?", options:[
+    {id:"e2u25-l1-x1", after:1, type:"mcq", q:"Which sentence describes the difference between “the past” and “history” as this lesson uses the words?", options:[
       {t:"The past is what happened; history is our evidence-based account of it.", ok:true, why:"Right. The past is fixed and gone. History is built today from the traces it left, so it can grow and change."},
       {t:"The past is recent events; history is events that happened more than 100 years ago.", why:"The difference is not about age. Yesterday is part of the past, and historians write about recent decades too."},
       {t:"They mean exactly the same thing.", why:"In everyday speech people often mix them. Historians separate them because our knowledge of the past is always partial."},
       {t:"History is what really happened; the past is what people remember.", why:"This turns the two words around. What really happened is the past. History is our attempt to know and explain it."}]},
-    {id:"e2u25-l1-x2", after:1, type:"match", q:"Match each person or group with what they contributed to history-writing.", pairs:[
+    {id:"e2u25-l1-x2", after:2, type:"match", q:"Match each person or group with what they contributed to history-writing.", pairs:[
       ["Herodotus","Called his work *historia*, “inquiry”, and compared people’s stories","He wrote in the 400s BCE. The English word history comes from the Greek word he used."],
       ["Sima Qian","Wrote the *Records of the Grand Historian* in China, using court records","He worked about 2,100 years ago."],
       ["Ibn Khaldun","Warned historians to test reports instead of repeating them","His *Muqaddimah* dates from 1377."],
       ["Griots (jeli)","Kept the histories of families and kingdoms in West Africa through speech and song","Spoken tradition carried, for example, the epic of Sundiata."]]},
-    {id:"e2u25-l1-x3", after:2, type:"order", q:"Put the steps of a historian’s work in the usual order.", items:[
+    {id:"e2u25-l1-x3", after:3, type:"order", q:"Put the steps of a historian’s work in the usual order.", items:[
       {t:"Ask a specific question", why:"A clear question tells you which sources to look for."},
       {t:"Find sources", why:"Next, gather documents, objects, interviews or data."},
       {t:"Question each source: who, when, why, for whom", why:"Sources must be checked before you rely on them."},
       {t:"Interpret: build an explanation from the evidence", why:"Only after checking do you put the pieces together."},
       {t:"Share it with notes so others can check", why:"Citations let other people test the argument, which may start the cycle again."}]},
-    {id:"e2u25-l1-x4", after:3, type:"sort", q:"Can a historian answer each question with evidence?", buckets:["Yes, with sources","No: it is a prediction or a matter of taste"], items:[
+    {id:"e2u25-l1-x4", after:4, type:"sort", q:"Can a historian answer each question with evidence?", buckets:["Yes, with sources","No: it is a prediction or a matter of taste"], items:[
       {t:"Why did the town’s market close in 1880?", b:0, why:"Records, newspapers and maps can show what changed."},
       {t:"Which century had the most beautiful music?", b:1, why:"This is a matter of taste. A historian can describe the music, but “most beautiful” is not a question evidence can settle."},
       {t:"How did families in a port city earn a living around 1700?", b:0, why:"Tax lists, guild records and ship records can answer this."},
       {t:"Will this country still exist in 500 years?", b:1, why:"This is about the future. History studies the past, so it can inform the guess but not answer it."},
       {t:"What did a ruler’s letters say about raising taxes?", b:0, why:"If the letters survive, a historian can read and interpret them."},
       {t:"Which empire was the greatest of all time?", b:1, why:"“Greatest” depends on what you value. Historians can compare size or length of rule, but not settle “greatest”."}]},
-    {id:"e2u25-l1-x5", after:3, type:"mcq", q:"Mei’s friend says, “History is finished. We already know what happened, so historians have nothing left to do.” What is the best reply?", options:[
+    {id:"e2u25-l1-x5", after:4, type:"mcq", q:"Mei’s friend says, “History is finished. We already know what happened, so historians have nothing left to do.” What is the best reply?", options:[
       {t:"The past is fixed, but new evidence and questions keep changing our accounts.", ok:true, why:"Right. Archaeologists find new sites, archives open, and historians ask about people who were left out. All of this changes history."},
       {t:"That’s right. Historians now only repeat what earlier historians wrote, in new words.", why:"Historians publish new research every year, often based on new evidence."},
       {t:"History changes because the past itself keeps changing.", why:"The past does not change. Our knowledge and explanations of it change."},
       {t:"Historians just choose the story they like best.", why:"Historians must support their claims with evidence that others can check."}]},
-    {id:"e2u25-l1-x6", after:5, type:"explain", q:"A friend says, “History is just a list of dates to memorize.” Explain to your friend what history really is and how historians work.", size:"3–5 sentences", model:"History is not the past itself but our account of it, built from evidence that survives, such as documents, objects and memories. Dates give the order of events, but historians ask how and why things happened. They start with a question, find sources, check who made each source and why, and then build an explanation. They cite their sources so others can check the argument, and new evidence can change it.", points:["Separates the past from history (an account built from evidence)","Says historians ask how and why, as well as when","Mentions checking sources","Mentions citing sources or that accounts can change with new evidence"]}
+    {id:"e2u25-l1-x6", after:6, type:"explain", q:"A friend says, “History is just a list of dates to memorize.” Explain to your friend what history really is and how historians work.", size:"3–5 sentences", model:"History is not the past itself but our account of it, built from evidence that survives, such as documents, objects and memories. Dates give the order of events, but historians ask how and why things happened. They start with a question, find sources, check who made each source and why, and then build an explanation. They cite their sources so others can check the argument, and new evidence can change it.", points:["Separates the past from history (an account built from evidence)","Says historians ask how and why, as well as when","Mentions checking sources","Mentions citing sources or that accounts can change with new evidence"]}
    ],
    apply:{intro:"These tasks help you notice history around you. They are private: keep your notes to yourself unless you choose to share them.",
     tasks:[
@@ -127,6 +142,12 @@ ICA.addUnit({
      "Follow a trail of citations from a tertiary source back to primary sources"
    ],
    learn:[
+    {h:"A sealed room in the desert", body:[
+      {lead:"In 1900, near the town of Dunhuang in western China, a Daoist monk named Wang Yuanlu was clearing sand from a cave temple."},
+      "The Mogao Caves are hundreds of Buddhist temples cut into a cliff on the old Silk Roads. Behind a painted wall in one of them, Wang found a small hidden room. It was packed with scrolls, paintings and printed sheets.",
+      "Someone had sealed the room around the year 1000 CE. No one knows for certain why. Inside were tens of thousands of documents in Chinese, Tibetan, Sanskrit and other languages: prayers, contracts, letters, school exercises, calendars, and the oldest dated printed book in the world, the *Diamond Sutra* of 868 CE.",
+      "For historians, the room was full of **primary sources**: papers written by monks, traders, officials and students who lived along the Silk Roads. This lesson explains what makes a source primary, secondary or tertiary. The Library Cave, as the room is now called, comes back later in the lesson."
+    ]},
     {h:"How close is the source to the event?", body:[
       {lead:"Historians sort sources by one simple question: how close is this source to the thing I want to know about?"},
       "A [[primary-source|primary source]] was made at the time you are studying, or by someone who took part or saw it. Letters, diaries, laws, tax lists, speeches, photographs, tools, coins, buildings and recorded interviews can all be primary sources. A memoir written years later by someone who was there is also primary, though memory can fade.",
@@ -156,6 +177,10 @@ ICA.addUnit({
     ]},
     {h:"Where to find each kind", body:[
       "**Primary sources** are kept in archives, libraries and museums. A [[historical-archive|historical archive]] is a place, or an organization, that keeps original records so people can study them. Many national archives and libraries now put scans online. UNESCO’s *Memory of the World* program lists documents of special importance from every region.",
+      {h:"One cave, many archives"},
+      "The Library Cave from the opening scene shows why primary sources can be hard to reach. Wang Yuanlu sold large parts of the collection to foreign expeditions. In 1907 the Hungarian-born British archaeologist Aurel Stein bought thousands of manuscripts from him for a small sum. In 1908 the French scholar Paul Pelliot bought thousands more. Today the documents are spread across several countries.",
+      {table:[["Where many of the documents are now","How they got there"],["British Library, London","Bought by Aurel Stein in 1907 and on a later trip"],["National Library of France, Paris","Bought by Paul Pelliot in 1908"],["National Library of China, Beijing","Most of what was left, moved to Beijing by order of the Chinese government in 1910"],["Collections in Russia and Japan","Taken by Russian and Japanese expeditions in the 1910s"]]},
+      "Many people in China see the removals as a great loss, and some call them theft. Others have argued that the documents were better protected abroad. Historians describe both views. Since 1994 the **International Dunhuang Project**, begun at the British Library with partners in China and other countries, has put photos of many of the documents online for free. A reader anywhere can now see them side by side.",
       "**Secondary sources** are history books and journal articles. University libraries and free services such as Google Scholar help you find them. Research Skills explains how to {{evaluating-scholarly-sources|judge scholarly sources}}.",
       "**Tertiary sources** are everywhere: in books, on websites and on museum labels. Start with them, then follow the sources they list.",
       {ex:"Lucía reads an encyclopedia article about the Mali Empire (tertiary).\nAt the bottom, it cites a book by a historian (secondary).\nThat book’s notes cite the account of the traveler Ibn Battuta, who visited Mali in the 1350s (primary).\nLucía now knows the source of a famous claim, and can read a translation of Ibn Battuta herself.", label:"Example: follow the footnotes"},
@@ -167,6 +192,10 @@ ICA.addUnit({
       {ex:"A town floods in 2024. Which sources might a historian in 2100 use?\nPrimary: residents’ photos and messages, the city council’s emergency notices, weather service data, news reports from that week.\nSecondary: a study written in 2030 that compares the flood with earlier ones.\nTertiary: an encyclopedia entry on floods in the region.\nRisk: if nobody saves the photos and notices, the future historian may have only the official reports, and so only one side of the story.", label:"Example: tomorrow’s primary sources"},
       {tip:"When you save an important document or photo, add the date and a short note about what it shows. You are helping a future historian."}
     ]},
+    {h:"Where you’ll see this", body:[
+      "Primary, secondary and tertiary sources are all around you online.",
+      {table:[["Where","Kind of source","Tip"],["**A video filmed by someone at an event**","Primary","Ask who filmed it, and what is outside the frame."],["**A documentary or long article made later from many sources**","Secondary","Look for the primary sources it quotes or links to."],["**A Wikipedia article, or an AI chatbot’s summary**","Tertiary","Use it to start. Then follow its references to the sources it summarizes."],["**Digitized archives, such as the International Dunhuang Project**","Primary sources, online","Free photos of real documents, with notes on where each one is kept."]]}
+    ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Primary sources are always true.","They show what someone recorded. They can be wrong, one-sided or false."],["Old means primary.","An old book can be secondary or tertiary for one question and primary for another."],["Secondary sources are second-rate.","They bring many primary sources together. Good history needs both kinds."],["A source is primary only if it was written on the day of the event.","Later accounts by people who were there, such as memoirs or collected memories, are also primary."]]}
     ]},
@@ -175,39 +204,39 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u25-l2-x1", after:0, type:"sort", q:"A historian asks: “What was daily life like on a sugar estate in the Caribbean in the 1700s?” Sort each source.", buckets:["Primary","Secondary","Tertiary"], items:[
+    {id:"e2u25-l2-x1", after:1, type:"sort", q:"A historian asks: “What was daily life like on a sugar estate in the Caribbean in the 1700s?” Sort each source.", buckets:["Primary","Secondary","Tertiary"], items:[
       {t:"The estate’s account book from 1760, listing supplies and workers", b:0, why:"Made at the time by people who ran the estate."},
       {t:"A 2015 journal article that compares account books from twenty estates", b:1, why:"A later study that analyzes primary sources."},
       {t:"An online encyclopedia entry on Caribbean sugar", b:2, why:"A summary of secondary work."},
       {t:"A memoir published in 1789 by a man who had been enslaved in the Caribbean", b:0, why:"A first-person account by someone who lived through that time."},
       {t:"A university textbook chapter on the Atlantic economy", b:2, why:"Textbooks summarize many studies for students."},
       {t:"A historian’s book on resistance by enslaved people on the island", b:1, why:"A later interpretation built from primary sources."}]},
-    {id:"e2u25-l2-x2", after:1, type:"mcq", q:"Why is Book 12 of the *Florentine Codex* called a primary source, even though it was gathered years after 1521?", options:[
+    {id:"e2u25-l2-x2", after:2, type:"mcq", q:"Why is Book 12 of the *Florentine Codex* called a primary source, even though it was gathered years after 1521?", options:[
       {t:"It records the memories of people who lived through the events.", ok:true, why:"Right. “Primary” means close to the people or time studied, not always written on the same day."},
       {t:"It was written by Cortés himself.", why:"Cortés wrote letters to the king. The Codex records Nahua accounts, gathered by Sahagún."},
       {t:"Every source written in Nahuatl is primary.", why:"Language does not decide the kind. A modern history written in Nahuatl would be secondary."},
       {t:"It is primary because it is kept in a famous library.", why:"Where a source is kept does not decide its kind."}]},
-    {id:"e2u25-l2-x3", after:2, type:"mcq", q:"Kenji studies what children in his country were taught about a 1950s war. He finds a 1965 school history textbook. For **his** question, what kind of source is it?", options:[
+    {id:"e2u25-l2-x3", after:3, type:"mcq", q:"Kenji studies what children in his country were taught about a 1950s war. He finds a 1965 school history textbook. For **his** question, what kind of source is it?", options:[
       {t:"Tertiary, because all textbooks are tertiary", why:"For a question about the war, yes. But Kenji asks what children were taught, so the label changes."},
       {t:"Primary, because it shows what schools taught at the time", ok:true, why:"Right. The textbook is direct evidence of what pupils read in 1965."},
       {t:"Secondary, because it was written after the war", why:"It was written after the war, but Kenji’s question is about teaching in the 1960s, not the war itself."},
       {t:"Not useful, because textbooks simplify", why:"The simplifications are part of what Kenji wants to study."}]},
-    {id:"e2u25-l2-x4", after:3, type:"match", q:"Match each source with its main strength.", pairs:[
+    {id:"e2u25-l2-x4", after:4, type:"match", q:"Match each source with its main strength.", pairs:[
       ["A soldier’s letter home in 1916","Shows what one person saw and felt at the time","Primary sources give direct views from the time."],
       ["A historian’s book using 300 soldiers’ letters","Puts many views together and explains the pattern","Secondary sources combine and interpret."],
       ["An encyclopedia entry on the war","Gives a quick overview with names and dates","Tertiary sources are fast starting points."],
       ["The army’s official casualty lists","Gives numbers recorded at the time by the institution","Official records are primary, though they show the institution’s view."]]},
-    {id:"e2u25-l2-x5", after:3, type:"mcq", q:"A student writes: “This diary is a primary source, so everything in it is true.” What is the problem?", options:[
+    {id:"e2u25-l2-x5", after:4, type:"mcq", q:"A student writes: “This diary is a primary source, so everything in it is true.” What is the problem?", options:[
       {t:"Diaries are secondary sources, not primary ones.", why:"A diary written at the time is a classic primary source. The problem is elsewhere."},
       {t:"Primary means close to the time, not accurate; the diarist may be wrong.", ok:true, why:"Right. Every primary source still has to be questioned."},
       {t:"Only official records can be trusted.", why:"Official records also have authors with purposes. No kind of source is automatically true."},
       {t:"Nothing: primary sources are always reliable, because their writers were there.", why:"Primary sources can contain mistakes, lies or a narrow view."}]},
-    {id:"e2u25-l2-x6", after:4, type:"order", q:"Fatima wants to trace a claim back to its first source. Put her steps in order.", items:[
+    {id:"e2u25-l2-x6", after:5, type:"order", q:"Fatima wants to trace a claim back to its first source. Put her steps in order.", items:[
       {t:"Read an encyclopedia article to learn the main names and dates", why:"A tertiary source is a fast starting point."},
       {t:"Look at the article’s references and choose a historian’s book", why:"Next, move to the secondary source it cites."},
       {t:"Check the book’s notes to see which documents it used", why:"The notes point to the primary evidence."},
       {t:"Find and read the primary document itself", why:"Now she can judge the claim against the original."}]},
-    {id:"e2u25-l2-x7", after:5, type:"explain", q:"Explain why the same old book can be a primary source for one historian and a secondary source for another. Use an example.", size:"3–4 sentences", model:"Whether a source is primary or secondary depends on the question you ask. A book written in 1880 about ancient Rome is secondary for a question about Rome, because it was written long afterwards from other evidence. But for a question about how people in the 1880s thought about Rome, the same book is primary, because it comes from that time and shows their ideas. So you should write your question first and then label the source.", points:["Says the label depends on the question","Gives an example of one source with two questions","Explains why it is secondary for one question","Explains why it is primary for the other"]}
+    {id:"e2u25-l2-x7", after:6, type:"explain", q:"Explain why the same old book can be a primary source for one historian and a secondary source for another. Use an example.", size:"3–4 sentences", model:"Whether a source is primary or secondary depends on the question you ask. A book written in 1880 about ancient Rome is secondary for a question about Rome, because it was written long afterwards from other evidence. But for a question about how people in the 1880s thought about Rome, the same book is primary, because it comes from that time and shows their ideas. So you should write your question first and then label the source.", points:["Says the label depends on the question","Gives an example of one source with two questions","Explains why it is secondary for one question","Explains why it is primary for the other"]}
    ],
    apply:{intro:"These tasks use free online collections. You don’t need an account.",
     tasks:[
@@ -227,6 +256,12 @@ ICA.addUnit({
      "Show how historians combine different kinds of evidence to check a claim"
    ],
    learn:[
+    {h:"A tsunami with no earthquake", body:[
+      {lead:"In late January 1700, a tsunami struck villages and towns on the Pacific coast of Japan. No one there had felt an earthquake."},
+      "Officials and merchants wrote down what the waves did: flooded fields and damaged houses. Because there was no shaking first, scientists later called it the “orphan tsunami”, a wave without a parent earthquake.",
+      "Nearly 300 years later, researchers found its parent on the other side of the Pacific. In 1996 the Japanese seismologist Kenji Satake and his colleagues used the Japanese records to show that a huge earthquake had struck the Cascadia coast of North America, today’s British Columbia, Washington and Oregon. They dated it to about 9 p.m. on January 26, 1700, local time.",
+      "No one on that coast had written it down. But the earthquake left other kinds of evidence: sunken marshes, dead forests and the spoken histories of the Indigenous nations who lived there. This lesson explains these kinds of evidence, and the earthquake of 1700 comes back to show how they fit together."
+    ]},
     {h:"Written records", body:[
       {lead:"Most people picture history as old documents. Writing is one important kind of evidence among several."},
       "Written records include letters, diaries, laws, court cases, tax lists, chronicles, newspapers and religious texts. They also include **inscriptions**: words carved into stone or metal. In South Asia, the emperor Ashoka had his edicts carved on rocks and pillars in the 200s BCE. In England, King William I ordered a great survey of land and property in 1086, now called the *Domesday Book*.",
@@ -267,12 +302,20 @@ ICA.addUnit({
       "The strongest history uses several kinds of evidence that point the same way. Checking one source against others is called [[corroboration]]. Research Skills calls the same idea [[triangulation]].",
       {fig:'<svg viewBox="0 0 340 330"><rect class="d-gold" x="95" y="135" width="150" height="56" rx="10" stroke-width="2"/><text x="170" y="158" text-anchor="middle">Was there a</text><text x="170" y="176" text-anchor="middle">flood in 1850?</text><rect class="d-lup" x="10" y="10" width="150" height="56" rx="8" stroke-width="2"/><text x="85" y="33" text-anchor="middle">Written</text><text class="s" x="85" y="51" text-anchor="middle">newspaper report</text><rect class="d-sage" x="180" y="10" width="150" height="56" rx="8" stroke-width="2"/><text x="255" y="33" text-anchor="middle">Data</text><text class="s" x="255" y="51" text-anchor="middle">burials jump in register</text><rect class="d-rose" x="10" y="264" width="150" height="56" rx="8" stroke-width="2"/><text x="85" y="287" text-anchor="middle">Object</text><text class="s" x="85" y="305" text-anchor="middle">flood mark on bridge</text><rect class="d-soft" x="180" y="264" width="150" height="56" rx="8" stroke-width="2"/><text x="255" y="287" text-anchor="middle">Voice</text><text class="s" x="255" y="305" text-anchor="middle">story told by elders</text><rect class="d-panel" x="10" y="137" width="74" height="52" rx="8" stroke-width="2"/><text x="47" y="160" text-anchor="middle">Image</text><text class="s" x="47" y="178" text-anchor="middle">a sketch</text><rect class="d-panel" x="256" y="137" width="74" height="52" rx="8" stroke-width="2"/><text x="293" y="160" text-anchor="middle">Earth</text><text class="s" x="293" y="178" text-anchor="middle">silt layer</text><path class="d-ink" d="M110 66 L140 135 M230 66 L200 135 M110 264 L140 191 M230 264 L200 191 M84 163 L95 163 M256 163 L245 163" stroke-width="2"/></svg>', alt:"A question in the middle: was there a flood in 1850? Six kinds of evidence are joined to it by lines. Written: a newspaper report. Data: burials jump in the church register. Object: a flood mark on a bridge. Voice: a story told by elders. Image: a sketch. Earth: a layer of silt.", cap:"When separate kinds of evidence agree, a claim becomes much stronger."},
       {ex:"Question: Was there a great flood in a river town in 1850?\n1. A newspaper from June 1850 reports a flood. (written)\n2. The parish register shows three times the usual number of burials that summer. (data)\n3. A line carved on the old bridge reads “High water 1850”. (object)\n4. Elders repeat a story about “the year the river came into the church”. (voice)\n5. Archaeologists find a thick layer of river silt in the soil, dated to that period. (environmental evidence)\nEach source alone could be wrong. Five independent sources that agree make the flood very likely.", label:"Example: five kinds of evidence, one question"},
+      {h:"Four kinds of evidence, one earthquake"},
+      "The Cascadia earthquake from the opening scene is a real case of the same method. Researchers from several fields put four kinds of evidence together.",
+      {table:[["Kind of evidence","What researchers found","What it shows"],["Landscape and soil","Along the coast, the geologist Brian Atwater of the US Geological Survey found marsh soils that had suddenly sunk and been buried by sand from the sea","The coast dropped in a great earthquake, and a tsunami followed"],["Tree rings","Dead “ghost forests” of red cedar still stand in coastal marshes. Their last rings show that the trees died between the growing seasons of 1699 and 1700","The land sank, and salt water killed the trees, in that winter"],["Written records","Japanese records of the orphan tsunami of January 1700","The exact day, and a size of about magnitude 9"],["Voices","Oral traditions of Indigenous nations on the coast, such as the Huu-ay-aht and the Makah, tell of a great shaking and flooding at night","People there lived through it and remembered it"]]},
+      "No single source settles the question. Together, the soil, the trees, the Japanese records and the oral traditions point to one event on one night.",
       {key:"Different kinds of evidence have different blind spots. Used together, they cover more of the past and check one another."}
     ]},
     {h:"Words and names as evidence", body:[
       "Language itself can be evidence. Place names often keep traces of the people who named them, long after those people are gone.",
       "In northern and eastern England, many town names end in *-by* or *-thorpe*. These endings come from Old Norse, the language of Scandinavian settlers who arrived from the 800s CE. Historians use the map of these names, together with archaeology and written records, to see where Norse speakers settled.",
       "Words borrowed between languages also show contact. A language that borrows many words for trade goods or crops from another language suggests trade or migration between the two groups. Like all evidence, names and words need checking: a name can be given long after an event, or changed by later speakers."
+    ]},
+    {h:"Where you’ll see this", body:[
+      "Every kind of evidence in this lesson is also made today, often on your phone.",
+      {table:[["Kind","In daily life"],["Written","Messages, emails and posts: rich, but they show what the writer chose to say"],["Images","Photos and videos, which also store the date, the time and sometimes the place"],["Voices","Recorded interviews. With the free StoryCorps app, two people can record a conversation. StoryCorps says it keeps interviews in its archive at the US Library of Congress"],["Numbers","Step counts, bank records and online maps of data, such as earthquake maps built from reports by the public"],["Names","Place names on online maps, which can keep traces of older languages, like the *-by* endings in England"]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Only written documents count as real evidence.","Objects, bones, images, data and spoken memory are evidence too."],["Spoken memory is always less reliable than writing.","Both are made by people with purposes. Both must be checked."],["Photos show exactly what happened.","Photos show what the photographer chose, and can be posed or edited."],["Numbers are neutral facts.","Someone decided what to count, how and why, and some records are lost."]]}
@@ -282,7 +325,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u25-l3-x1", after:1, type:"sort", q:"Sort each piece of evidence by its kind.", buckets:["Written","Object or archaeology","Spoken","Image or map"], items:[
+    {id:"e2u25-l3-x1", after:2, type:"sort", q:"Sort each piece of evidence by its kind.", buckets:["Written","Object or archaeology","Spoken","Image or map"], items:[
       {t:"A tax list from a city in 1620", b:0, why:"A written administrative record."},
       {t:"A cooking pot found in a grave", b:1, why:"A physical object, an artifact."},
       {t:"A recorded interview with a retired miner", b:2, why:"Spoken evidence: oral history."},
@@ -290,17 +333,17 @@ ICA.addUnit({
       {t:"A genealogy recited by a trained keeper over generations", b:2, why:"Spoken evidence: oral tradition."},
       {t:"A stone wall with a carved date", b:1, why:"A structure is physical evidence. (The carved date is also an inscription, a written element.)"},
       {t:"A sailor’s chart of a coastline from 1700", b:3, why:"A map: it shows what its maker knew and cared about."}]},
-    {id:"e2u25-l3-x2", after:1, type:"mcq", q:"Why do written records from before about 1800 mostly show the views of officials, priests, scholars and merchants?", options:[
+    {id:"e2u25-l3-x2", after:2, type:"mcq", q:"Why do written records from before about 1800 mostly show the views of officials, priests, scholars and merchants?", options:[
       {t:"These were the main groups who could write and had reasons to keep records.", ok:true, why:"Right. Literacy was limited, and records were usually made for taxes, law, religion or trade."},
       {t:"Other people had no opinions worth recording.", why:"Everyone had views. They were rarely written down because few people could write."},
       {t:"All records written by other people were destroyed on purpose by later governments.", why:"Some records were destroyed, but the main reason is who could write in the first place."},
       {t:"Historians choose to read only official records.", why:"Historians search hard for other voices. The problem is what was written and kept."}]},
-    {id:"e2u25-l3-x3", after:2, type:"mcq", q:"Sione’s aunt recites the names of her family’s ancestors over ten generations, as her own elders taught her. What kind of evidence is this?", options:[
+    {id:"e2u25-l3-x3", after:3, type:"mcq", q:"Sione’s aunt recites the names of her family’s ancestors over ten generations, as her own elders taught her. What kind of evidence is this?", options:[
       {t:"Oral history, because it is spoken", why:"Oral history is a recorded interview about the speaker’s own life. This knowledge was passed down through generations."},
       {t:"Oral tradition", ok:true, why:"Right. Knowledge passed down by speech over many generations is oral tradition."},
       {t:"A secondary source", why:"It is spoken knowledge kept within the community, not a later study by a historian."},
       {t:"Not evidence, because it was never written", why:"Spoken tradition is real evidence. Historians compare it with other sources, as they do with writing."}]},
-    {id:"e2u25-l3-x4", after:3, type:"spot", q:"A student wrote this paragraph about evidence. Tap the claims that are **wrong**.", ask:"wrong claims", parts:[
+    {id:"e2u25-l3-x4", after:4, type:"spot", q:"A student wrote this paragraph about evidence. Tap the claims that are **wrong**.", ask:"wrong claims", parts:[
       "Historians use many kinds of evidence. ",
       {t:"Objects made of wood and cloth survive as well as stone.", flag:true, why:"Wood, cloth and leather usually rot. Stone, metal, pottery and bone survive much better."},
       " ",
@@ -311,17 +354,17 @@ ICA.addUnit({
       {t:"Maps can show what their makers knew and cared about.", flag:false, why:"Correct: a map reflects its maker’s knowledge and view."},
       " ",
       {t:"Census numbers are neutral facts that nobody shaped.", flag:true, why:"Officials chose what to count, and some people avoided being counted."}]},
-    {id:"e2u25-l3-x5", after:4, type:"mcq", q:"A historian finds that a town’s burial register shows four times the usual number of burials in 1832. What is the best next step?", options:[
+    {id:"e2u25-l3-x5", after:5, type:"mcq", q:"A historian finds that a town’s burial register shows four times the usual number of burials in 1832. What is the best next step?", options:[
       {t:"Conclude that a war must have taken place in or near the town in 1832", why:"Many things raise deaths: epidemics, famine, floods or war. The register alone can’t say which."},
       {t:"Look for other sources, such as letters or newspapers, to explain it", ok:true, why:"Right. The data show a pattern. Other sources can show the cause."},
       {t:"Ignore it, because registers are often wrong", why:"Registers can have gaps, but a fourfold jump is a strong signal worth checking."},
       {t:"Assume the clerk made a counting mistake", why:"That is possible but unlikely for such a big change. Check other sources first."}]},
-    {id:"e2u25-l3-x6", after:5, type:"match", q:"Match each kind of evidence with a typical blind spot.", pairs:[
+    {id:"e2u25-l3-x6", after:6, type:"match", q:"Match each kind of evidence with a typical blind spot.", pairs:[
       ["Written records","Mostly show people who could write","Literacy was limited for most of history."],
       ["Objects","Materials like cloth and wood rarely survive","The record favors stone, metal, pottery and bone."],
       ["Oral evidence","Memories change and interviewers shape answers","Spoken accounts need checking like any other source."],
       ["Data","Only what someone chose to count, and what survived","Numbers have authors and gaps."]]},
-    {id:"e2u25-l3-x7", after:5, type:"explain", q:"Explain why historians try to use several different kinds of evidence to answer one question. Use an example.", size:"3–5 sentences", model:"Each kind of evidence has its own blind spots. Written records mostly show people who could write. Objects made of cloth or wood rarely survive, and memories change. When independent kinds of evidence agree, the claim becomes much stronger. Take a newspaper report, a jump in burials in a register and a flood mark on a bridge. Together they make a flood in 1850 very likely, even if one source alone might be wrong.", points:["Says each kind of evidence has limits or blind spots","Explains corroboration: independent sources that agree","Gives an example with at least two kinds of evidence"]}
+    {id:"e2u25-l3-x7", after:6, type:"explain", q:"Explain why historians try to use several different kinds of evidence to answer one question. Use an example.", size:"3–5 sentences", model:"Each kind of evidence has its own blind spots. Written records mostly show people who could write. Objects made of cloth or wood rarely survive, and memories change. When independent kinds of evidence agree, the claim becomes much stronger. Take a newspaper report, a jump in burials in a register and a flood mark on a bridge. Together they make a flood in 1850 very likely, even if one source alone might be wrong.", points:["Says each kind of evidence has limits or blind spots","Explains corroboration: independent sources that agree","Gives an example with at least two kinds of evidence"]}
    ],
    apply:{intro:"These tasks help you see evidence of the past around you. They are harmless and free.",
     tasks:[
@@ -341,6 +384,12 @@ ICA.addUnit({
      "Analyze a short real extract from a public-domain source"
    ],
    learn:[
+    {h:"Sixty notebooks", body:[
+      {lead:"On April 25, 1983, the German magazine *Stern* held a press conference in Hamburg to show the world Adolf Hitler’s secret diaries."},
+      "Through one of its reporters, Gerd Heidemann, the magazine had paid millions of marks for about 60 small notebooks. It said they had been saved from a plane crash in 1945 and hidden in East Germany ever since. A well-known British historian, Hugh Trevor-Roper, had at first said he believed they were real. At the press conference, he told reporters he now had doubts.",
+      "On May 6, less than two weeks later, West Germany’s Federal Archives announced the results of its tests. The paper, the bindings and the glue contained materials that were not made until after the war. Much of the text had been copied from a published book of Hitler’s speeches. The diaries were forgeries, made by a dealer in fake Nazi objects, Konrad Kujau.",
+      "Experts were fooled for a while because the usual questions were not asked in time. Who made this source? Where has it been since? Can the story of how it was found be checked? This lesson teaches those questions, and the diaries come back when you meet provenance."
+    ]},
     {h:"Five questions for any source", body:[
       {lead:"A source does not speak for itself. You have to question it, like a careful journalist questions a witness."},
       "Historians call this [[source-criticism|source criticism]]. You met a version of it in Digital Foundations, where you checked news posts. With old sources, the same questions work, but the answers need more digging.",
@@ -352,7 +401,13 @@ ICA.addUnit({
         "**For whom?** A letter to a king, a speech to a crowd, a private diary and a tax list are written differently, because their readers differ.",
         "**What does it leave out?** Every source is partial. Ask whose voices and which events are missing, and why."
       ]},
-      "Historians also ask about a source’s [[provenance]]: where it has been since it was made. Has it been copied, translated or edited? Is it what it claims to be?"
+      "Historians also ask about a source’s [[provenance]]: where it has been since it was made. Has it been copied, translated or edited? Is it what it claims to be?",
+      "Provenance was the weak point of the diaries in the opening scene. *Stern* had only Heidemann’s word, passed on from Kujau, about where they had been since 1945. Tests on the materials finally exposed them.",
+      {h:"A museum checks its own collection"},
+      "Provenance problems are not only old news. In 2017 the Museum of the Bible opened in Washington, D.C. It displayed fragments said to be pieces of the Dead Sea Scrolls, ancient Jewish texts first found in caves near the Dead Sea from 1947.",
+      "Doubts grew. In 2018 the museum said that five of its 16 fragments were probably fakes. It then paid for an outside investigation, led by the art fraud investigator Colette Loll. In March 2020 her team reported that all 16 fragments were modern forgeries.",
+      {table:[["Question","What the investigators found"],["What is it made of?","Probably ancient leather, perhaps from old sandals or shoes, not the prepared skins used for the real scrolls"],["How was it written?","With modern ink, which had run into cracks in the old leather. So the cracks were already there when the writing was added"],["Where has it been?","The fragments appeared on the antiquities market from about 2002, with no clear record of where they had been before"]]},
+      "Notice that the museum asked for the tests and published the result. Checking provenance is part of a museum’s job."
     ]},
     {h:"An example with an invented letter", body:[
       "Here is a short letter, invented for practice. It is written in the style of a real kind of source: a manager’s report to company owners far away.",
@@ -378,6 +433,11 @@ ICA.addUnit({
       {table:[["Source","Unreliable for…","Useful for…"],["A king’s victory inscription","How the battle really went","How the king presented himself"],["A wartime propaganda poster","What the enemy was really like","What the government wanted citizens to feel"],["The mine manager’s letter","Whether workers were content","Output figures, and what the manager wanted the directors to believe"]]},
       {warn:"Don’t throw a source away because it is biased. Every source has a point of view. Ask what it can show, given that point of view."}
     ]},
+    {h:"Where you’ll see this", body:[
+      "Every viral photo, quote or document has a provenance. These habits help you check it.",
+      {table:[["Tool or habit","What it helps you check"],["**Reverse image search** (free: Google Lens, TinEye)","Where else a photo has appeared, and when. An old photo shared as “today’s news” often shows up years earlier."],["**The account or site that first posted it**","Who made it, and why. A screenshot of a post is not the post itself."],["**The date on a page or file**","When it was made. An undated claim is like a document with no provenance."],["**Labels on AI-made or edited images**","Some apps and sites now label images made or changed with AI. A missing label proves nothing either way, so still ask where the image came from."]]},
+      "These are the five questions of this lesson, used on your own screen."
+    ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["An eyewitness account is always accurate.","Witnesses see part of an event, may write years later, and have their own aims."],["A biased source is useless.","It can be very useful, especially as evidence of its maker’s views and aims."],["If a source is old, its words mean what they mean today.","Words, values and ideas change. Read with context."],["Source criticism means finding reasons to reject sources.","It means understanding what each source can and cannot tell you."]]}
     ]},
@@ -386,13 +446,13 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u25-l4-x1", after:0, type:"match", q:"Match each checklist question with what it helps you notice.", pairs:[
+    {id:"e2u25-l4-x1", after:1, type:"match", q:"Match each checklist question with what it helps you notice.", pairs:[
       ["Who made it?","Whether the maker could see the events, and which side they were on","Role and position shape what a person knows and says."],
       ["When was it made?","Whether memory or later events may have changed the account","A source written years later can differ from one written at the time."],
       ["Why was it made?","Whether it aims to record, persuade, praise or defend","Purpose shapes what is included."],
       ["For whom?","How the expected readers shaped the wording","A report to a boss differs from a private diary."],
       ["What does it leave out?","Missing voices and events","Every source is partial."]]},
-    {id:"e2u25-l4-x2", after:1, type:"spot", q:"Read the invented mine manager’s letter again. Tap the claims that a historian should treat with the **most** caution, given who wrote it and why.", ask:"claims to treat with caution", parts:[
+    {id:"e2u25-l4-x2", after:2, type:"spot", q:"Read the invented mine manager’s letter again. Tap the claims that a historian should treat with the **most** caution, given who wrote it and why.", ask:"claims to treat with caution", parts:[
       "*Port Esperanza, March 3, 1891.* ",
       {t:"The new working hours have been introduced without difficulty.", flag:true, why:"The manager wants to look successful, and he also mentions a disturbance. Check this against other sources."},
       " ",
@@ -403,28 +463,28 @@ ICA.addUnit({
       {t:"There was a small disturbance last week.", flag:false, why:"He admits something that does not help him, which makes it more likely to be true."},
       " ",
       {t:"It was caused by a few outside agitators.", flag:true, why:"Blaming outsiders moves the blame away from the mine and its rules. Check it with other sources."}]},
-    {id:"e2u25-l4-x3", after:2, type:"mcq", q:"A shop record from 1820 lists a coat for “2 pounds”. Why can’t a historian say whether the coat was cheap or expensive from this alone?", options:[
+    {id:"e2u25-l4-x3", after:3, type:"mcq", q:"A shop record from 1820 lists a coat for “2 pounds”. Why can’t a historian say whether the coat was cheap or expensive from this alone?", options:[
       {t:"They need context: what people earned and what other goods cost", ok:true, why:"Right. A price means little until you compare it with wages and other prices of the time."},
       {t:"Because old records from before 1900 almost always give wrong prices", why:"Records can contain errors, but the main problem is missing context."},
       {t:"Because money did not exist in 1820", why:"Money certainly existed. The question is what the amount meant then."},
       {t:"Because prices should be ignored in history", why:"Prices are useful evidence once you have context."}]},
-    {id:"e2u25-l4-x4", after:3, type:"mcq", q:"Which detail most limits Pliny the Younger’s letter as evidence of exactly how his uncle died?", options:[
+    {id:"e2u25-l4-x4", after:4, type:"mcq", q:"Which detail most limits Pliny the Younger’s letter as evidence of exactly how his uncle died?", options:[
       {t:"He wrote it in Latin.", why:"Latin was the normal language of the time. Language alone is not the limit."},
       {t:"He did not see his uncle’s last hours and relies partly on others’ reports.", ok:true, why:"Right. Pliny says he reports what he saw or heard from others. For the death itself, he depends on witnesses."},
       {t:"He was a Roman, so he could not describe a Roman disaster fairly or accurately.", why:"Being Roman does not make him unreliable. Who he was matters through what he could see and why he wrote."},
       {t:"Vesuvius never erupted.", why:"The eruption is confirmed by excavations at Pompeii and Herculaneum."}]},
-    {id:"e2u25-l4-x5", after:3, type:"sort", q:"Is Pliny’s letter strong or weak evidence for each claim?", buckets:["Fairly strong evidence","Weak evidence on its own"], items:[
+    {id:"e2u25-l4-x5", after:4, type:"sort", q:"Is Pliny’s letter strong or weak evidence for each claim?", buckets:["Fairly strong evidence","Weak evidence on its own"], items:[
       {t:"A huge cloud rose over the mountain on the day of the eruption.", b:0, why:"Pliny saw it himself, and later science and archaeology fit his description."},
       {t:"Pliny the Elder behaved with great calm and courage.", b:1, why:"Pliny wanted to honor his uncle and did not see his last hours."},
       {t:"Ash and stones fell for many hours.", b:0, why:"He describes it, and excavations confirm deep layers of ash and pumice."},
       {t:"The exact calendar date of the eruption", b:1, why:"Copies of the letter disagree, and other evidence suggests a later date."},
       {t:"How the people of Pompeii felt during the eruption", b:1, why:"Pliny was across the bay. He tells us little about the people of Pompeii."}]},
-    {id:"e2u25-l4-x6", after:4, type:"mcq", q:"A 1942 government poster shows smiling factory workers under the words “Victory through work!” For which question is it **most** useful?", options:[
+    {id:"e2u25-l4-x6", after:5, type:"mcq", q:"A 1942 government poster shows smiling factory workers under the words “Victory through work!” For which question is it **most** useful?", options:[
       {t:"Were factory workers in 1942 happy?", why:"A poster made to persuade is weak evidence of how workers really felt."},
       {t:"What did the government want citizens to feel about factory work?", ok:true, why:"Right. Propaganda is excellent evidence of a government’s aims and messages."},
       {t:"How many factories were working in 1942?", why:"The poster gives no numbers. Production records would help here."},
       {t:"Did the country win the war?", why:"A poster made during the war cannot show the outcome."}]},
-    {id:"e2u25-l4-x7", after:5, type:"explain", q:"Explain the difference between a source being **reliable** and a source being **useful**. Use one example of a biased source that is still useful.", size:"3–4 sentences", model:"A source is reliable for a claim if we have good reason to believe what it says about that claim. It is useful if it helps answer our question. A biased source can be unreliable on one point but very useful on another. For example, a king’s victory inscription is unreliable about how the battle went, but it is very useful evidence of how the king wanted people to see him.", points:["Defines reliable as trustworthy for a specific claim","Defines useful as helping answer the question","Gives an example of a biased but useful source","Says what the example is and isn’t good evidence of"]}
+    {id:"e2u25-l4-x7", after:7, type:"explain", q:"Explain the difference between a source being **reliable** and a source being **useful**. Use one example of a biased source that is still useful.", size:"3–4 sentences", model:"A source is reliable for a claim if we have good reason to believe what it says about that claim. It is useful if it helps answer our question. A biased source can be unreliable on one point but very useful on another. For example, a king’s victory inscription is unreliable about how the battle went, but it is very useful evidence of how the king wanted people to see him.", points:["Defines reliable as trustworthy for a specific claim","Defines useful as helping answer the question","Gives an example of a biased but useful source","Says what the example is and isn’t good evidence of"]}
    ],
    apply:{intro:"These tasks use free digitized sources. Take your time with one source rather than skimming many.",
     tasks:[
@@ -444,6 +504,12 @@ ICA.addUnit({
      "Describe other calendars in use today and convert simple examples"
    ],
    learn:[
+    {h:"A new millennium in September", body:[
+      {lead:"On the night of September 11, 2007, crowds filled the streets of Addis Ababa, the capital of Ethiopia, to welcome a new millennium."},
+      "Most of the world had celebrated the year 2000 more than seven years earlier. But by the Ethiopian calendar, the year 2000 was only now beginning. Ethiopia’s new year comes in September, and its year numbers run seven or eight years behind the Gregorian calendar.",
+      "The difference is not a mistake. The Ethiopian calendar counts its years from a different calculation of the year Jesus was born. It also has 13 months: twelve of 30 days, and a short one of five or six days.",
+      "So on the same day, people in Addis Ababa could write two different years, and both were right. This lesson explains how calendars count, and why a historian always asks which calendar a date belongs to."
+    ]},
     {h:"Counting from a starting point", body:[
       {lead:"Every calendar that numbers years needs a starting point, called an epoch."},
       "The system used most widely today counts from a year that a monk in Rome, Dionysius Exiguus, calculated in 525 CE as the birth of Jesus. He called the years after it *anno Domini*, Latin for “in the year of the Lord”, shortened to **AD**. The English historian Bede used AD dates in a famous history he finished in 731, and the system spread across Europe over the following centuries. Years before the starting point were later called **BC**, “before Christ”.",
@@ -475,6 +541,7 @@ ICA.addUnit({
       "Other countries adopted it much later: Great Britain and its colonies in 1752, Japan in 1873, the Republic of China in 1912, Russia in 1918, Greece in 1923 and Turkey in 1926. This creates traps. Russia’s October Revolution of 1917 took place in November by the Gregorian calendar.",
       "Many other calendars are still used today, often for religious life and festivals:",
       {table:[["Calendar","How it counts","Example"],["Islamic (Hijri)","Starts in 622 CE, the year of the Prophet Muhammad’s move from Mecca to Medina; 12 lunar months, 354 or 355 days","1448 AH began on June 16 or 17, 2026, depending on the country"],["Chinese","A lunisolar calendar: months follow the moon, with extra months added to keep up with the sun","The new year falls between January 21 and February 20"],["Japanese era names","Years are counted within each emperor’s era; the current era, Reiwa, began on May 1, 2019","Reiwa 8 is 2026"],["Thai solar calendar","Counts from the Buddhist Era, 543 years ahead of CE","2569 BE is 2026"],["Indian national calendar (Saka era)","Counts from 78 CE; India adopted it officially in 1957, beside the Gregorian","Saka 1948 began on March 22, 2026"],["Ethiopian","13 months; the year number is 7 or 8 behind the Gregorian","The new year falls on September 11 or 12"]]},
+      "The last row explains the opening scene. The Ethiopian year 2000 began on September 12, 2007.",
       "An [[hijri-calendar|Islamic (Hijri) year]] is about 11 days shorter than a solar year. So its months move through the seasons, and you cannot convert Hijri years by simply adding a fixed number. Use a conversion table or tool.",
       {ex:"Era-name conversion: year = first year of the era + era year − 1.\nReiwa began in 2019. Reiwa 5 = 2019 + 5 − 1 = 2023.\n\nThai conversion: CE = BE − 543.\n2560 BE = 2560 − 543 = 2017 CE.", label:"Example: converting simple calendars"},
       {key:"Dates are human counting systems. Before you compare two dates from old sources, check which calendar each one uses."}
@@ -482,7 +549,16 @@ ICA.addUnit({
     {h:"Reading dates in old sources", body:[
       "Old documents often give dates in a calendar other than the Gregorian one. A historian notes the calendar first, then converts.",
       {ex:"A trade letter is dated in the year 1300 of the Islamic (Hijri) calendar. Roughly when was it written?\nA rough rule: CE year ≈ (Hijri year × 0.97) + 622.\nStep 1: 1300 × 0.97 = 1261.\nStep 2: 1261 + 622 = 1883.\nSo the letter was written around 1882–1883 CE.\nCheck with a known date: 1448 × 0.97 + 622 is about 2026.6, and 1448 AH did begin in June 2026.\nFor an exact day, use a conversion table, because Hijri years begin on different Gregorian dates each year.", label:"Example: a rough Hijri conversion"},
-      "The same care applies to dates written in words. “The third century BCE” means 300 to 201 BCE. “The early 1800s” usually means about 1800 to 1830. “The turn of the century” depends on which century the writer meant. When a source is vague, a historian writes the date as a range, not as a single year."
+      "The same care applies to dates written in words. “The third century BCE” means 300 to 201 BCE. “The early 1800s” usually means about 1800 to 1830. “The turn of the century” depends on which century the writer meant. When a source is vague, a historian writes the date as a range, not as a single year.",
+      {h:"Same date, different days"},
+      "UNESCO marks World Book and Copyright Day on April 23. It chose the date partly because two great writers, William Shakespeare in England and Miguel de Cervantes in Spain, are both recorded as dying on April 23, 1616. But they did not die on the same day.",
+      {table:[["","Shakespeare","Cervantes"],["Where","Stratford-upon-Avon, England","Madrid, Spain"],["Calendar in use there","Julian (England kept it until 1752)","Gregorian (Spain adopted it in 1582)"],["Date in the records","Died April 23, 1616","Died April 22, 1616, and buried April 23"],["The same day in the Gregorian calendar","May 3, 1616","April 22, 1616"]]},
+      "So Shakespeare died about 11 days after Cervantes. The same written date can mean two different days when two places use different calendars."
+    ]},
+    {h:"Where you’ll see this", body:[
+      "Calendars and counting systems are built into your devices.",
+      {table:[["Where","What happens"],["**Date formats**","03/04/2026 means March 4 in the United States, but April 3 in many other countries. The international standard ISO 8601 writes dates as year-month-day, such as 2026-04-03, to avoid this."],["**Your phone’s calendar**","Apple’s and Google’s calendar apps can show a second calendar, such as the Chinese, Hebrew or Islamic calendar, beside the Gregorian one."],["**Computer time**","Many computer systems count time in seconds from a starting point, or epoch: midnight on January 1, 1970 (UTC). Systems that store this count in an old, small format will run out of numbers in January 2038 unless they are updated. This is called the year 2038 problem."]]},
+      "Like Dionysius Exiguus, the people who designed these systems had to choose a starting point and a way of counting."
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["There is a year zero between BCE and CE.","1 BCE is followed directly by 1 CE."],["“The 1800s” is the 18th century.","The 1800s is the 19th century. Add one to the hundreds."],["BCE/CE and BC/AD give different years.","They use the same numbers. Only the labels differ."],["Everyone has always used the same calendar.","Countries took up the Gregorian calendar at different times. Many other calendars are still used today."]]}
@@ -492,28 +568,28 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u25-l5-x1", after:1, type:"order", q:"Put these dates in order, from earliest to latest.", items:[
+    {id:"e2u25-l5-x1", after:2, type:"order", q:"Put these dates in order, from earliest to latest.", items:[
       {t:"2500 BCE", why:"The largest BCE number is the earliest."},
       {t:"776 BCE", why:"Still BCE, but closer to the line."},
       {t:"1 BCE", why:"The last year before the line. There is no year zero."},
       {t:"1 CE", why:"The first year after the line."},
       {t:"622 CE", why:"CE years count up."},
       {t:"1453 CE", why:"The latest date here."}]},
-    {id:"e2u25-l5-x2", after:1, type:"number", q:"How many years passed between 200 BCE and 300 CE?", answer:499, tol:0, unit:"years", why:"One date is BCE and one is CE, so add and subtract 1. 200 + 300 = 500. 500 − 1 = 499 years, because there is no year zero.", wrongs:[{v:500, tol:0, why:"You added correctly but forgot that there is no year zero. Subtract 1."},{v:100, tol:0, why:"You subtracted 200 from 300. When one date is BCE and one is CE, add the numbers instead."},{v:501, tol:0, why:"You added 1 instead of subtracting it. With no year zero, the count is one less."}], hint2:"Add the two numbers, then subtract 1."},
-    {id:"e2u25-l5-x3", after:2, type:"match", q:"Match each year with its century.", pairs:[
+    {id:"e2u25-l5-x2", after:2, type:"number", q:"How many years passed between 200 BCE and 300 CE?", answer:499, tol:0, unit:"years", why:"One date is BCE and one is CE, so add and subtract 1. 200 + 300 = 500. 500 − 1 = 499 years, because there is no year zero.", wrongs:[{v:500, tol:0, why:"You added correctly but forgot that there is no year zero. Subtract 1."},{v:100, tol:0, why:"You subtracted 200 from 300. When one date is BCE and one is CE, add the numbers instead."},{v:501, tol:0, why:"You added 1 instead of subtracting it. With no year zero, the count is one less."}], hint2:"Add the two numbers, then subtract 1."},
+    {id:"e2u25-l5-x3", after:3, type:"match", q:"Match each year with its century.", pairs:[
       ["1066","11th century","Hundreds 10, plus 1."],
       ["1492","15th century","Hundreds 14, plus 1."],
       ["1850","19th century","Hundreds 18, plus 1: “the 1800s” is the 19th century."],
       ["2026","21st century","Hundreds 20, plus 1."],
       ["450 BCE","5th century BCE","The 5th century BCE runs from 500 to 401 BCE."]]},
-    {id:"e2u25-l5-x4", after:2, type:"number", q:"A sign says a temple was built “in the 1300s”. Which century is that? Type the number only.", answer:14, tol:0, unit:"th century", why:"Take the hundreds, 13, and add 1. The 1300s are the 14th century.", wrongs:[{v:13, tol:0, why:"You used the hundreds without adding 1. The years 1301–1400 make up the 14th century."},{v:15, tol:0, why:"You added 2. Add only 1 to the hundreds."}]},
-    {id:"e2u25-l5-x5", after:3, type:"number", q:"A Japanese document is dated Heisei 10. The Heisei era began in 1989. Which CE year is that?", answer:1998, tol:0, unit:"CE", why:"Year = first year of the era + era year − 1. 1989 + 10 − 1 = 1998.", wrongs:[{v:1999, tol:0, why:"You added 10 to 1989 but forgot to subtract 1. Heisei 1 was 1989 itself."},{v:1979, tol:0, why:"You subtracted instead of adding. The era began in 1989, so later era years are later CE years."}]},
-    {id:"e2u25-l5-x6", after:3, type:"mcq", q:"A Russian newspaper is dated October 25, 1917. A British newspaper describing the same events is dated November 7, 1917. What is the most likely reason?", options:[
+    {id:"e2u25-l5-x4", after:3, type:"number", q:"A sign says a temple was built “in the 1300s”. Which century is that? Type the number only.", answer:14, tol:0, unit:"th century", why:"Take the hundreds, 13, and add 1. The 1300s are the 14th century.", wrongs:[{v:13, tol:0, why:"You used the hundreds without adding 1. The years 1301–1400 make up the 14th century."},{v:15, tol:0, why:"You added 2. Add only 1 to the hundreds."}]},
+    {id:"e2u25-l5-x5", after:4, type:"number", q:"A Japanese document is dated Heisei 10. The Heisei era began in 1989. Which CE year is that?", answer:1998, tol:0, unit:"CE", why:"Year = first year of the era + era year − 1. 1989 + 10 − 1 = 1998.", wrongs:[{v:1999, tol:0, why:"You added 10 to 1989 but forgot to subtract 1. Heisei 1 was 1989 itself."},{v:1979, tol:0, why:"You subtracted instead of adding. The era began in 1989, so later era years are later CE years."}]},
+    {id:"e2u25-l5-x6", after:4, type:"mcq", q:"A Russian newspaper is dated October 25, 1917. A British newspaper describing the same events is dated November 7, 1917. What is the most likely reason?", options:[
       {t:"Russia still used the older Julian calendar in 1917, which was 13 days behind.", ok:true, why:"Right. Russia adopted the Gregorian calendar only in 1918. This is why the October Revolution happened in November by Gregorian dates."},
       {t:"One of the newspapers printed the wrong date by mistake.", why:"A 13-day difference has a known cause: the two countries used different calendars."},
       {t:"The news took about two weeks to travel from Russia to Britain by telegraph and post.", why:"Both papers describe the same day. The gap comes from different calendars."},
       {t:"Russia counted years from a different starting point.", why:"The year number was the same (1917). The difference was in the days, from the Julian calendar."}]},
-    {id:"e2u25-l5-x7", after:4, type:"explain", q:"A friend thinks “the 1700s” means the 17th century. Explain why it is the 18th century, and how to find the century of any year.", size:"3–4 sentences", model:"Centuries are counted from the start of the count. The years 1 to 100 are the 1st century, so the 1st century already used up the first hundred. That pushes every later century one number ahead of its hundreds. So the years in the 1700s belong to the 18th century. To find the century of most years, take the hundreds and add 1: 1066 is in the 11th century.", points:["Says the 1st century is the years 1 to 100","Explains that the century number is one ahead of the hundreds","Gives the rule: hundreds plus 1","Gives a correct example"]}
+    {id:"e2u25-l5-x7", after:5, type:"explain", q:"A friend thinks “the 1700s” means the 17th century. Explain why it is the 18th century, and how to find the century of any year.", size:"3–4 sentences", model:"Centuries are counted from the start of the count. The years 1 to 100 are the 1st century, so the 1st century already used up the first hundred. That pushes every later century one number ahead of its hundreds. So the years in the 1700s belong to the 18th century. To find the century of most years, take the hundreds and add 1: 1066 is in the 11th century.", points:["Says the 1st century is the years 1 to 100","Explains that the century number is one ahead of the hundreds","Gives the rule: hundreds plus 1","Gives a correct example"]}
    ],
    apply:{intro:"These tasks are about dates around you. No special tools are needed.",
     tasks:[
@@ -533,6 +609,12 @@ ICA.addUnit({
      "Describe the limits of each method, and why dates are given as ranges"
    ],
    learn:[
+    {h:"Beam HH-39", body:[
+      {lead:"On June 22, 1929, archaeologists digging a ruined village at Show Low, Arizona, lifted out a piece of charred roof beam. They labeled it HH-39."},
+      "For years, the astronomer A. E. Douglass had been building a tree-ring record for the American Southwest. One part ran back from living trees, year by year, for centuries. A second part came from beams in the great buildings of the Ancestral Puebloans, such as Pueblo Bonito in Chaco Canyon, New Mexico. But there was a gap between the two parts. So the old beams could be put in order, but they could not be given calendar years.",
+      "Douglass studied the rings of HH-39. According to the Laboratory of Tree-Ring Research that he later founded at the University of Arizona, its pattern overlapped with both parts of the record and closed the gap.",
+      "In one step, many ancient buildings received calendar dates. This lesson explains how archaeologists date the past with layers, tree rings and radiocarbon, and the beam comes back in the section on tree rings."
+    ]},
     {h:"Two kinds of answer: older than, or how old", body:[
       {lead:"When archaeologists ask “how old is this?”, they can give two kinds of answer."},
       "[[relative-dating|Relative dating]] puts things in order: this pot is older than that coin; this wall was built after that floor. It does not give a number of years.",
@@ -556,7 +638,8 @@ ICA.addUnit({
       "Many trees grow one ring each year. In good years the ring is wide; in bad years it is narrow. Trees in the same region share the same pattern of wide and narrow rings.",
       "Scientists have matched patterns from living trees, old buildings and buried wood. In some regions, this gives long [[dendrochronology|tree-ring]] records, year by year, back for thousands of years. The American astronomer A. E. Douglass built one of the first such records in the early 1900s.",
       "If a beam from an old house still has its outer ring under the bark, its pattern can be matched to the record. Then we know the **exact year** the tree was cut down. Usually a building went up within a year or two after that.",
-      "Limits: a tree-ring record exists only where scientists have built one for that kind of tree and region. Wood without its outer rings gives only an “after” date, because the missing rings could cover many years."
+      "Limits: a tree-ring record exists only where scientists have built one for that kind of tree and region. Wood without its outer rings gives only an “after” date, because the missing rings could cover many years.",
+      "Beam HH-39, from the opening scene, shows these rules at work. Its rings joined the record from living trees to the record from ancient beams. After that, a beam with its outer ring could give the year its tree was cut, for Pueblo Bonito and many other buildings. According to the US National Park Service, the great houses of Chaco Canyon were built between about 850 and 1150 CE."
     ]},
     {h:"Radiocarbon dating in plain words", body:[
       "In 1960 the American chemist Willard Libby received the Nobel Prize in Chemistry for using carbon-14 to find the age of things. Here is the idea in five steps.",
@@ -584,7 +667,15 @@ ICA.addUnit({
         "**Ranges, not points.** Every date has an uncertainty. Read the whole range and the probability.",
         "**Context.** A good date from a badly recorded layer can still mislead."
       ]},
-      "Other methods exist for other materials and ages, such as methods that date volcanic rock (used for very old human fossils) or fired clay. All of them give ranges, and all depend on careful recording of where a find came from."
+      "Other methods exist for other materials and ages, such as methods that date volcanic rock (used for very old human fossils) or fired clay. All of them give ranges, and all depend on careful recording of where a find came from.",
+      {h:"A date that surprised historians: Igbo-Ukwu"},
+      "Sometimes a date changes what historians think. In 1938 Isaiah Anozie was digging a water tank at his home in Igbo-Ukwu, in what is now southeastern Nigeria. He found finely made bronze objects.",
+      {table:[["Step","What happened"],["Excavation","The British archaeologist Thurstan Shaw dug at Igbo-Ukwu in 1959–1960 and in 1964. He found more bronzes, a burial with rich objects, and many thousands of glass and stone beads."],["The date","Radiocarbon dates from the sites pointed to about the 800s–900s CE."],["The surprise","Many scholars had expected a much later date, because such skilled bronze casting was not known so early in that region. Some doubted the radiocarbon results."],["Today","Further dates and studies have mostly supported the early date, though scholars still discuss the exact range."],["What it shows","Skilled metalworkers worked in West Africa more than 1,000 years ago, and some of the beads suggest trade over long distances."]]},
+      "Notice the method. A surprising date was questioned, and more evidence was gathered before most historians accepted it."
+    ]},
+    {h:"Where you’ll see this", body:[
+      "Dating methods appear in the news, in museums and even in efforts to protect wildlife.",
+      {table:[["Where","What to look for"],["**News stories**","“Carbon-dated to 3,000 years ago” usually means a range, and it dates a plant or animal, not the whole site. Look for the range and for what was sampled."],["**Museum labels and websites**","“c. 1200 CE” or “900–1100 CE” shows that a date is uncertain. An exact year usually rests on a written date or on tree rings."],["**Fighting the illegal ivory trade**","Nuclear weapons tests in the 1950s and 1960s added extra carbon-14 to the air. Scientists use this “bomb pulse” to work out when an elephant died, often to within a year or two. A 2016 study found that most of the seized ivory it tested came from elephants killed less than three years before it was seized."]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Radiocarbon dating can date anything, including stone and metal.","It dates once-living material only, back about 50,000 years."],["A radiocarbon date is one exact year.","It is a range with a probability. Tree rings can sometimes give an exact year."],["Lower layers are always older.","Only if they are undisturbed. Pits, burrows and floods can mix layers."],["A coin in a layer gives the layer’s exact date.","It gives a “no earlier than” date. The layer may be much later."]]}
@@ -594,37 +685,37 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u25-l6-x1", after:0, type:"sort", q:"Is each statement an example of relative dating or absolute dating?", buckets:["Relative dating","Absolute dating"], items:[
+    {id:"e2u25-l6-x1", after:1, type:"sort", q:"Is each statement an example of relative dating or absolute dating?", buckets:["Relative dating","Absolute dating"], items:[
       {t:"The mud layer is older than the burnt floor above it.", b:0, why:"It gives order, not years."},
       {t:"The beam was cut in 1347, according to its tree rings.", b:1, why:"A calendar year: absolute."},
       {t:"This pottery style came after that one.", b:0, why:"An order of styles, without years."},
       {t:"The bone dates to about 2200–2050 BCE.", b:1, why:"A calendar range: absolute."},
       {t:"The wall was built before the road that cuts through it.", b:0, why:"Order only."}]},
-    {id:"e2u25-l6-x2", after:1, type:"order", q:"A dig finds these layers, undisturbed. Put them in order from **oldest** to **newest**.", items:[
+    {id:"e2u25-l6-x2", after:2, type:"order", q:"A dig finds these layers, undisturbed. Put them in order from **oldest** to **newest**.", items:[
       {t:"Bedrock with stone tools on it (bottom)", why:"The lowest undisturbed layer was laid down first."},
       {t:"A layer of ash from a fire", why:"Above the bedrock, so later."},
       {t:"A clay floor with pottery", why:"Laid on top of the ash."},
       {t:"A rubbish layer with a coin", why:"Above the floor."},
       {t:"Modern topsoil (top)", why:"The highest layer is the newest."}]},
-    {id:"e2u25-l6-x3", after:2, type:"mcq", q:"A coin made in 1590 is found inside a sealed layer. What can you say about the layer?", options:[
+    {id:"e2u25-l6-x3", after:3, type:"mcq", q:"A coin made in 1590 is found inside a sealed layer. What can you say about the layer?", options:[
       {t:"It was laid down in exactly 1590.", why:"Coins stay in use for years. The coin gives only an earliest date."},
       {t:"It was laid down no earlier than 1590.", ok:true, why:"Right. A layer cannot be sealed before an object inside it existed."},
       {t:"It was laid down before 1590.", why:"That is impossible if the coin is really sealed inside it."},
       {t:"Nothing at all.", why:"The coin gives a useful earliest date."}]},
-    {id:"e2u25-l6-x4", after:4, type:"sort", q:"Could radiocarbon dating date each item directly?", buckets:["Yes: once alive","No: never alive"], items:[
+    {id:"e2u25-l6-x4", after:5, type:"sort", q:"Could radiocarbon dating date each item directly?", buckets:["Yes: once alive","No: never alive"], items:[
       {t:"A piece of charcoal", b:0, why:"Charcoal is burnt wood, which was once alive."},
       {t:"A clay brick", b:1, why:"Clay is a mineral. (Straw mixed into a brick could be dated, though.)"},
       {t:"An animal bone", b:0, why:"Bone comes from a once-living animal."},
       {t:"An iron nail", b:1, why:"Iron was never alive."},
       {t:"A woven cotton cloth", b:0, why:"Cotton comes from a plant."},
       {t:"A stone statue", b:1, why:"Stone was never alive."}]},
-    {id:"e2u25-l6-x5", after:4, type:"number", q:"Carbon-14 loses half its amount in about 5,730 years. Roughly how many years would pass before only **one quarter** of the original carbon-14 is left?", answer:11460, tol:60, unit:"years", why:"One quarter is half of a half. That takes two half-lives: 5,730 + 5,730 = 11,460 years.", wrongs:[{v:5730, tol:60, why:"After one half-life, one half is left, not one quarter. You need two half-lives."},{v:22920, tol:100, why:"That is four half-lives, which leaves one sixteenth. One quarter needs two."},{v:17190, tol:100, why:"That is three half-lives, which leaves one eighth."}]},
-    {id:"e2u25-l6-x6", after:5, type:"mcq", q:"How did researchers fix the date 1021 CE for wood cut at L’Anse aux Meadows?", options:[
+    {id:"e2u25-l6-x5", after:5, type:"number", q:"Carbon-14 loses half its amount in about 5,730 years. Roughly how many years would pass before only **one quarter** of the original carbon-14 is left?", answer:11460, tol:60, unit:"years", why:"One quarter is half of a half. That takes two half-lives: 5,730 + 5,730 = 11,460 years.", wrongs:[{v:5730, tol:60, why:"After one half-life, one half is left, not one quarter. You need two half-lives."},{v:22920, tol:100, why:"That is four half-lives, which leaves one sixteenth. One quarter needs two."},{v:17190, tol:100, why:"That is three half-lives, which leaves one eighth."}]},
+    {id:"e2u25-l6-x6", after:6, type:"mcq", q:"How did researchers fix the date 1021 CE for wood cut at L’Anse aux Meadows?", options:[
       {t:"They read a date written in a Norse document that archaeologists found buried at the site.", why:"No such document was found. The date came from the wood itself."},
       {t:"They found a solar-storm carbon-14 spike in the rings, then counted rings to the bark.", ok:true, why:"Right. The spike marked a known year, 993 CE. Counting the rings from there out to the bark gave the year of cutting, 1021."},
       {t:"They used the law of superposition alone.", why:"Layers give order, not a single calendar year."},
       {t:"They guessed from the style of the houses.", why:"House styles suggested Norse builders and an 11th-century date, but not an exact year."}]},
-    {id:"e2u25-l6-x7", after:6, type:"explain", q:"A news story says, “Scientists have dated this ancient city to exactly 1185 BCE using carbon dating.” Explain what is probably wrong or missing in this claim.", size:"3–5 sentences", model:"Radiocarbon dating gives a range with a probability, not one exact year, so “exactly 1185 BCE” is probably the middle of a range. It also dates the death of a plant or animal, such as a seed or a piece of wood, not the city itself. The material could be older than the building, for example charcoal from an old tree. A careful report would give the calibrated range, say what was dated, and explain which layer it came from.", points:["Says radiocarbon gives a range, not an exact year","Says it dates once-living material, not the city itself","Mentions a limit such as old wood, contamination or context","Says what a careful report would include"]}
+    {id:"e2u25-l6-x7", after:7, type:"explain", q:"A news story says, “Scientists have dated this ancient city to exactly 1185 BCE using carbon dating.” Explain what is probably wrong or missing in this claim.", size:"3–5 sentences", model:"Radiocarbon dating gives a range with a probability, not one exact year, so “exactly 1185 BCE” is probably the middle of a range. It also dates the death of a plant or animal, such as a seed or a piece of wood, not the city itself. The material could be older than the building, for example charcoal from an old tree. A careful report would give the calibrated range, say what was dated, and explain which layer it came from.", points:["Says radiocarbon gives a range, not an exact year","Says it dates once-living material, not the city itself","Mentions a limit such as old wood, contamination or context","Says what a careful report would include"]}
    ],
    apply:{intro:"These tasks help you notice dating evidence. Never dig at a historic site: that destroys the evidence and is illegal in many places.",
     tasks:[
@@ -644,6 +735,12 @@ ICA.addUnit({
      "Explain contingency: why events could have turned out differently"
    ],
    learn:[
+    {h:"A map of deaths in London", body:[
+      {lead:"In the last days of August 1854, cholera broke out in Soho, a crowded neighborhood in London."},
+      "In about ten days, more than 500 people died. Most doctors at the time thought cholera spread through bad air. The physician John Snow thought it spread through dirty water.",
+      "Snow got a list of the dead and went from house to house, asking where each family fetched its water. The deaths clustered around one public water pump, on Broad Street. Then he looked for cases that did not fit. Workers at a brewery near the pump mostly stayed well; according to Snow, they drank beer and water from the brewery’s own well. A woman who lived miles away died of cholera. She liked the taste of the Broad Street water and had it brought to her.",
+      "On September 7, Snow presented his evidence to local officials, and the next day they had the pump’s handle removed. Later that year he published his famous map of the deaths, which Unit 17 showed. This lesson explains how historians test causes, and Snow’s method comes back at the end."
+    ]},
     {h:"After is not the same as because", body:[
       {lead:"A timeline shows order. It does not show why."},
       "A **chronology** lists events in the order they happened. It is the frame for history. But when one event follows another, it is tempting to think the first caused the second. This mistake is called the [[post-hoc-fallacy|post hoc fallacy]], from the Latin *post hoc, ergo propter hoc*, “after this, therefore because of this”.",
@@ -684,7 +781,12 @@ ICA.addUnit({
         "**Unintended consequences:** results nobody planned. Some Greek scholars moved to Italy, carrying manuscripts. How much this helped the Italian Renaissance is debated. Many scholars point out that Greek learning was already reaching Italy before 1453.",
         "**Short-term and long-term consequences:** some appear at once; others take generations."
       ]},
-      {warn:"Older textbooks often said that the fall of Constantinople “closed the trade routes”. So, they said, Europeans had to sail around Africa. Many historians now doubt this. Trade with the Ottoman Empire went on, and Portuguese ships had sailed along the African coast for decades before 1453. So a neat story about causes did not survive a closer look at the evidence."}
+      {warn:"Older textbooks often said that the fall of Constantinople “closed the trade routes”. So, they said, Europeans had to sail around Africa. Many historians now doubt this. Trade with the Ottoman Empire went on, and Portuguese ships had sailed along the African coast for decades before 1453. So a neat story about causes did not survive a closer look at the evidence."},
+      {h:"Consequences far away: Tambora, 1815"},
+      "In April 1815 Mount Tambora, a volcano on the island of Sumbawa in today’s Indonesia, erupted. It was the largest eruption in recorded history. Tens of thousands of people on Sumbawa and nearby islands died, in the eruption itself and from the hunger and disease that followed. Estimates vary.",
+      "The eruption sent a haze of tiny particles high into the air. The haze spread around the world and cooled the climate. Nobody at the time made the connection; scientists showed it in the 1900s.",
+      {table:[["Place","What happened in 1816–1817"],["New England, United States","Snow and frost in June 1816, and poor harvests"],["Western Europe","A cold, wet summer, failed crops and high food prices. 1816 was called “the year without a summer”"],["Yunnan, southwestern China","Cold summers, failed rice harvests and famine"],["Lake Geneva, Switzerland","Cold rain kept a group of writers indoors in June 1816. There Mary Shelley began *Frankenstein*"]]},
+      "No one intended any of these results. But how much people suffered also depended on human choices, such as how rulers, officials and landowners responded to the shortages."
     ]},
     {h:"Contingency: it didn’t have to happen", body:[
       "**[[contingency|Contingency]]** means that events depend on many things that could have turned out differently: a choice, an accident, the weather, an illness. History is not a machine that had to produce the world we know.",
@@ -704,7 +806,15 @@ ICA.addUnit({
     {h:"Testing a cause: back to the railway", body:[
       "Go back to the hook. A railway station opened in 1870, and the town grew fast from 1871. How would a historian test whether the railway caused the growth?",
       {ex:"1. **Mechanism:** freight records show that the cost of sending timber to the coast fell by half after 1870. Sawmills opened near the station. That is a clear way the railway could have brought jobs.\n2. **Timing:** the sawmills opened in 1871 and 1872, just after the railway, and most new residents arrived in those years.\n3. **Comparison:** a similar town 30 kilometers away, with no station, did not grow in the same years.\n4. **People’s own words:** letters from new residents mention jobs at the sawmills.\n**Conclusion:** the railway was probably an important cause, working through cheaper transport and new jobs. A careful historian would still check other possible causes, such as a new mine or a famine elsewhere that pushed people to move.", label:"Example: four tests for a cause (invented town)"},
-      "Notice that the conclusion says “probably” and “an important cause”, not “the only cause”. Historians usually speak in degrees of confidence, because the evidence is rarely complete."
+      "Notice that the conclusion says “probably” and “an important cause”, not “the only cause”. Historians usually speak in degrees of confidence, because the evidence is rarely complete.",
+      {h:"The same tests in 1854"},
+      "John Snow, in the opening scene, used the same four tests.",
+      {table:[["Test","Snow’s evidence"],["Mechanism","Cholera spread through water made dirty by the waste of sick people. Later, a local clergyman, Henry Whitehead, traced the outbreak to a cesspool next to the well, where a sick baby’s diapers had been washed."],["Timing","The deaths came in a sudden burst, among people who had drunk water from the pump."],["Comparison","The brewery workers, and a nearby workhouse with its own well, had very few deaths."],["People’s own words","Families told Snow where they had fetched their water."]]},
+      "Snow was careful about the result. He noted that the outbreak was already falling when the handle was removed, so the removal alone could not prove his case. His argument rested on all the evidence together."
+    ]},
+    {h:"Where you’ll see this", body:[
+      "Confusing “after” with “because” is one of the most common mistakes online.",
+      {table:[["Where","What to ask"],["**Health headlines** (“People who drink coffee live longer”)","Is this a cause, or only a link? Could something else explain both?"],["**Charts shared on social media**","Two lines rising together do not prove that one causes the other. The website *Spurious Correlations*, by Tyler Vigen, shows many funny examples of numbers that rise and fall together by chance."],["**Maps of data**","Like Snow’s map, a map can show a pattern. You still need a mechanism and a comparison to show a cause."]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["If B happened after A, A caused B.","Order is not cause. Look for a mechanism and evidence."],["Big events have one cause.","They usually have many causes over different time spans."],["The trigger is the most important cause.","A trigger sets off an event that deeper causes had made likely."],["What happened was bound to happen.","Contingency: choices, chance and timing could have changed the outcome."]]}
@@ -714,7 +824,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u25-l7-x1", after:0, type:"spot", q:"A blog post explains a town’s history. Tap the claims that confuse “after” with “because”.", ask:"post hoc mistakes", parts:[
+    {id:"e2u25-l7-x1", after:1, type:"spot", q:"A blog post explains a town’s history. Tap the claims that confuse “after” with “because”.", ask:"post hoc mistakes", parts:[
       "Our town has a long story. ",
       {t:"The new mayor took office in 1902, so the factory that opened in 1903 was her achievement.", flag:true, why:"The factory opened after she took office, but the post gives no evidence that she brought it."},
       " ",
@@ -723,33 +833,33 @@ ICA.addUnit({
       {t:"A comet was seen in 1910, and that year the harvest failed, so the comet ruined the harvest.", flag:true, why:"Two events in one year do not show cause. Weather records would be better evidence."},
       " ",
       {t:"Letters from 1925 show families moving here because the new railway made jobs easier to reach.", flag:false, why:"People’s own words give a reason, which is real evidence for a cause."}]},
-    {id:"e2u25-l7-x2", after:1, type:"sort", q:"For the fall of Constantinople in 1453, sort each item.", buckets:["Long-term cause","Short-term cause","Trigger"], items:[
+    {id:"e2u25-l7-x2", after:2, type:"sort", q:"For the fall of Constantinople in 1453, sort each item.", buckets:["Long-term cause","Short-term cause","Trigger"], items:[
       {t:"The Byzantine Empire had shrunk over centuries", b:0, why:"A slow loss of land and strength over a long time."},
       {t:"The looting of the city by crusader armies in 1204", b:0, why:"Two and a half centuries earlier, it weakened the empire for good."},
       {t:"Mehmed II became sultan in 1451 and prepared a siege", b:1, why:"A decision in the years just before."},
       {t:"Large cannons were brought to break the walls", b:1, why:"Preparations in the months before."},
       {t:"The final assault of May 29, 1453", b:2, why:"The event that set off the fall."}]},
-    {id:"e2u25-l7-x3", after:2, type:"mcq", q:"A textbook says, “In the 1840s, a famine spread across the region.” Which question best follows this lesson’s advice about causes?", options:[
+    {id:"e2u25-l7-x3", after:3, type:"mcq", q:"A textbook says, “In the 1840s, a famine spread across the region.” Which question best follows this lesson’s advice about causes?", options:[
       {t:"Which actors and policies, if any, made the famine worse, and what is the evidence?", ok:true, why:"Right. Conditions such as crop disease matter, but historians also ask who made decisions and what those decisions did."},
       {t:"How many words does the textbook use for the famine, compared with other events in the chapter?", why:"Word count says little about causes."},
       {t:"Was the famine before or after 1800?", why:"The date is already given. The question is why it happened and who acted."},
       {t:"Is it sad?", why:"It is, but that question does not help explain causes."}]},
-    {id:"e2u25-l7-x4", after:3, type:"sort", q:"Sort these consequences of the fall of Constantinople.", buckets:["Intended by Mehmed II","Unintended or debated"], items:[
+    {id:"e2u25-l7-x4", after:4, type:"sort", q:"Sort these consequences of the fall of Constantinople.", buckets:["Intended by Mehmed II","Unintended or debated"], items:[
       {t:"The city became the Ottoman capital", b:0, why:"This was Mehmed’s aim."},
       {t:"The Ottomans controlled the straits between the Black Sea and the Mediterranean", b:0, why:"Controlling shipping was part of his plan, as his new fortress shows."},
       {t:"Some Greek scholars moved to Italy with manuscripts", b:1, why:"Not planned by Mehmed; its effect on the Renaissance is debated."},
       {t:"Europeans looked for sea routes to Asia", b:1, why:"Older textbooks linked this to 1453, but many historians now doubt a direct link."}]},
-    {id:"e2u25-l7-x5", after:4, type:"mcq", q:"What does **contingency** mean in history?", options:[
+    {id:"e2u25-l7-x5", after:5, type:"mcq", q:"What does **contingency** mean in history?", options:[
       {t:"Every event was bound to happen exactly as it did, so studying causes is not really needed.", why:"That is the opposite of contingency."},
       {t:"Outcomes depended on things that could have gone differently.", ok:true, why:"Right. Choices, chance and timing all mattered."},
       {t:"Only individuals, not conditions, cause events.", why:"Contingency is about uncertainty in outcomes, not about which kind of cause matters."},
       {t:"Historians cannot explain anything.", why:"Contingency makes explanation more careful, not impossible."}]},
-    {id:"e2u25-l7-x6", after:4, type:"mcq", q:"Which is the **best** counterfactual question for weighing the causes of the failed invasion of 1281?", options:[
+    {id:"e2u25-l7-x6", after:5, type:"mcq", q:"Which is the **best** counterfactual question for weighing the causes of the failed invasion of 1281?", options:[
       {t:"What if the Yuan fleet had had modern aircraft?", why:"This changes too much and moves far from the evidence."},
       {t:"What if the 1281 typhoon had arrived a few weeks later?", ok:true, why:"Right. It changes one thing and helps weigh the storm against the defenses."},
       {t:"What if Japan had been in a different ocean?", why:"Changing geography this much tells us nothing useful about real causes."},
       {t:"What if nobody had lived in Japan?", why:"This removes the whole situation, so it cannot help weigh causes."}]},
-    {id:"e2u25-l7-x7", after:5, type:"explain", q:"Explain the difference between a long-term cause and a trigger. Use the fall of Constantinople in 1453, or another example, and say why historians need both.", size:"3–5 sentences", model:"A long-term cause builds up over a long time and makes an event possible or likely. A trigger is the final event that sets it off. For Constantinople, two long-term causes were the Byzantine Empire’s slow loss of strength since the sack of 1204 and the growth of the Ottoman state. The final assault of May 29, 1453 was the trigger. Historians need both. A trigger alone would not have been enough without the deeper causes. And the deeper causes don’t explain why it happened at that moment.", points:["Defines a long-term cause","Defines a trigger","Gives an example of each","Explains why both are needed"]}
+    {id:"e2u25-l7-x7", after:6, type:"explain", q:"Explain the difference between a long-term cause and a trigger. Use the fall of Constantinople in 1453, or another example, and say why historians need both.", size:"3–5 sentences", model:"A long-term cause builds up over a long time and makes an event possible or likely. A trigger is the final event that sets it off. For Constantinople, two long-term causes were the Byzantine Empire’s slow loss of strength since the sack of 1204 and the growth of the Ottoman state. The final assault of May 29, 1453 was the trigger. Historians need both. A trigger alone would not have been enough without the deeper causes. And the deeper causes don’t explain why it happened at that moment.", points:["Defines a long-term cause","Defines a trigger","Gives an example of each","Explains why both are needed"]}
    ],
    apply:{intro:"These tasks practice causal thinking on events you choose. Pick events that are well documented.",
     tasks:[
@@ -769,6 +879,12 @@ ICA.addUnit({
      "Explain periodization and why period labels differ between regions"
    ],
    learn:[
+    {h:"A book in a Paris library", body:[
+      {lead:"In 1972, Park Byeong-seon, a Korean historian working at the National Library of France in Paris, put a small, worn book on display."},
+      "Its short title is *Jikji*. It is a collection of Buddhist teachings, and a note at the end says it was printed with metal type at Heungdeok Temple, in Cheongju, Korea, in 1377. Only the second of its two volumes survives.",
+      "A French diplomat had collected the book in Korea in the late 1800s, and it came to the library in 1950. Park studied it with care. She showed it at an exhibition for UNESCO’s International Book Year, and it became known as the oldest surviving book printed with movable metal type: 78 years older than Gutenberg’s Bible.",
+      "The find changed the story of printing. It also raises this lesson’s questions: what changed, what stayed the same, and for whom?"
+    ]},
     {h:"Two questions at once", body:[
       {lead:"Historians ask what changed. They also ask what stayed the same."},
       "**Change** is a difference between one time and another: a new technology, a new law, a new ruler, new ideas. **[[historical-continuity|Continuity]]** is what stayed the same across the same period: a language, a way of farming, a religious practice, a family structure.",
@@ -779,14 +895,19 @@ ICA.addUnit({
       "Printing is often told as a sudden revolution. The evidence shows a longer, more connected story.",
       {fig:'<svg viewBox="0 0 340 360"><path class="d-ink" d="M40 20 L40 340" stroke-width="3"/><circle class="d-gold" cx="40" cy="40" r="7" stroke-width="2"/><text x="60" y="38">868 CE, China</text><text class="s" x="60" y="56">Diamond Sutra: oldest dated</text><text class="s" x="60" y="72">printed book (woodblocks)</text><circle class="d-gold" cx="40" cy="110" r="7" stroke-width="2"/><text x="60" y="108">1040s, China</text><text class="s" x="60" y="126">Bi Sheng’s movable clay type,</text><text class="s" x="60" y="142">described by Shen Kuo</text><circle class="d-gold" cx="40" cy="180" r="7" stroke-width="2"/><text x="60" y="178">1377, Korea</text><text class="s" x="60" y="196">Jikji: oldest surviving book</text><text class="s" x="60" y="212">printed with metal type</text><circle class="d-gold" cx="40" cy="250" r="7" stroke-width="2"/><text x="60" y="248">1452–1455, Germany</text><text class="s" x="60" y="266">Gutenberg’s 42-line Bible</text><rect class="d-sage" x="20" y="292" width="310" height="48" rx="8" stroke-width="2"/><text class="s" x="34" y="312">Continuity: hand-copied manuscripts</text><text class="s" x="34" y="330">and spoken teaching went on for centuries</text></svg>', alt:"A timeline of printing, from top to bottom. In 868 CE in China, the Diamond Sutra was printed from wooden blocks. It is the oldest printed book with a date. In the 1040s in China, Bi Sheng made type from clay, as Shen Kuo wrote. In 1377 in Korea, the Jikji was printed with metal type. From 1452 to 1455 in Germany, Gutenberg printed his Bible. A box at the bottom says that copying books by hand, and teaching by speech, went on for centuries.", cap:"Printing developed over about 600 years, in several places. Older ways of sharing knowledge continued alongside it."},
       {ex:"**What changed:** books could be copied faster and in larger numbers. In Europe after the 1450s, printing spread quickly to many cities.\n**What stayed the same:** in many places, scribes went on copying manuscripts for centuries. Most people still could not read, so speech, songs, sermons and pictures remained the main ways most people learned.\n**For whom:** printing changed life fast for scholars, merchants and officials. For many farmers, daily life changed much more slowly.\n**Pace:** the change was gradual and uneven. It took centuries, not years, for printed books to reach most people.", label:"Example: change and continuity in printing"},
-      "Notice that much of this story is Asian. Printing had a long history in East Asia before it reached Europe. Historians still debate whether East Asian methods influenced European printers, and how much."
+      "Notice that much of this story is Asian. Printing had a long history in East Asia before it reached Europe. Historians still debate whether East Asian methods influenced European printers, and how much.",
+      "The *Jikji*, from the opening scene, is part of this story. It was printed in Korea and is now kept in France, so a historian of printing needs evidence from more than one country."
     ]},
     {h:"Pace, direction and progress", body:[
       "Change can be described in several ways:",
       {table:[["Question","Possible answers"],["How fast?","Sudden (a revolution, a disaster) or gradual (over generations)"],["How widespread?","Everywhere, or only in some places or groups"],["Which direction?","Improvement for some, decline for others, or simply different"],["Lasting?","Permanent, or later reversed"]]},
       "A common mistake is to assume that change always means **progress**: that history moves steadily toward something better, and that the present is the goal. Historians are careful with this idea. A change can make life better for some people and worse for others at the same time. A new road can bring trade to a town and destroy a forest that another community depended on.",
       "How do historians spot continuity in the evidence? They look for things that repeat. The same tools may appear in layer after layer at a site. The same place names may appear in records centuries apart. Tax lists may show the same crops, grown on the same fields, for generations. Wills and contracts may use the same phrases for hundreds of years. Repetition like this is easy to miss, because it is not dramatic. But it shows how most people lived most of the time.",
-      {warn:"Don’t judge every past society by how close it came to today’s world. Historians call that way of thinking teleological history: it treats the present as the goal the past was moving toward. It hides the choices and alternatives that people really had."}
+      {warn:"Don’t judge every past society by how close it came to today’s world. Historians call that way of thinking teleological history: it treats the present as the goal the past was moving toward. It hides the choices and alternatives that people really had."},
+      {h:"Lost, kept and revived: Pacific wayfinding"},
+      "Change does not always go one way. For centuries, Pacific Islanders sailed great distances by reading the stars, the waves and the birds. By the 1900s this knowledge had almost disappeared in Hawaiʻi. But it was still passed down in a few places, such as the island of Satawal in Micronesia.",
+      {table:[["Year","What happened"],["1973","People in Hawaiʻi started the Polynesian Voyaging Society to build a traditional double-hulled canoe"],["1976","The canoe, *Hōkūleʻa*, sailed from Hawaiʻi to Tahiti, about 4,000 km, without modern instruments. The navigator was Mau Piailug of Satawal"],["1980","Nainoa Thompson, who learned from Piailug, became the first Hawaiian in centuries to navigate the same voyage in the traditional way"]]},
+      "The voyage also tested an interpretation. Some writers had argued that the first Pacific Islanders reached their islands mostly by drifting. *Hōkūleʻa* showed that planned voyages with traditional navigation were possible. Continuity, loss and revival all belong to this one story."
     ]},
     {h:"Turning points", body:[
       "A **turning point** in history is a moment after which things went in a clearly different direction. Historians often name events as turning points: a battle, a revolution, an invention, a pandemic.",
@@ -815,6 +936,11 @@ ICA.addUnit({
       {ex:"An invented country builds a national railway between 1880 and 1900.\n**Merchants in the port city:** gain a great deal. Goods reach the coast faster and more cheaply.\n**Farmers near the line:** many can now sell crops in distant markets. Some grow richer; others lose out to cheaper grain brought from elsewhere.\n**Wagon drivers and river boat crews:** many lose their work.\n**People whose land was taken for the line:** lose homes and fields. Records show whether the government paid them, and how much.\n**Villages far from the line:** for decades, daily life changes little.\nOne change, at least five experiences. A history that says only “the railway brought progress” tells the merchants’ story and leaves out the rest.", label:"Example: one change, many experiences"},
       "Asking “for whom?” also helps you notice who made the change happen. In this example, the government and the railway companies chose the route. Their decisions decided who gained and who lost."
     ]},
+    {h:"Where you’ll see this", body:[
+      "Old habits survive inside new technology. That is continuity.",
+      {table:[["What you see","Where it came from"],["**The QWERTY keyboard** on your phone","The letter layout of the Sholes and Glidden typewriter, sold from 1874"],["**The “save” icon** in many apps","A floppy disk, a way of storing files that most young people have never used"],["**“Cc” in an email**","“Carbon copy”: a copy made with carbon paper on a typewriter"],["**“Dialing” a number**","Telephones with a turning dial, used for much of the 1900s"]]},
+      "Each one is a small continuity inside a big change. Ask this lesson’s questions: what changed, what stayed, and for whom?"
+    ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["History is only about change.","Continuity is just as important. Many things change slowly or not at all."],["Change always means progress.","A change can help some people and harm others. It can also be reversed."],["Turning points are facts everyone agrees on.","They are interpretations, and may apply only to some places or groups."],["Periods like “the Middle Ages” exist naturally.","People made them up, and they fit some regions better than others."]]}
     ]},
@@ -823,39 +949,39 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u25-l8-x1", after:1, type:"sort", q:"A town between 1850 and 1950. Sort each item.", buckets:["Change","Continuity"], items:[
+    {id:"e2u25-l8-x1", after:2, type:"sort", q:"A town between 1850 and 1950. Sort each item.", buckets:["Change","Continuity"], items:[
       {t:"A railway reached the town in 1880.", b:0, why:"Something new appeared."},
       {t:"Most families still grew rice on the same fields.", b:1, why:"The main way of farming stayed the same."},
       {t:"The local language was still spoken at home.", b:1, why:"Language continued."},
       {t:"A primary school opened, and more children learned to read.", b:0, why:"New schooling and literacy are changes."},
       {t:"The spring festival was held every year, as before.", b:1, why:"A tradition that continued."},
       {t:"Electric lights reached the main street in 1930.", b:0, why:"A new technology."}]},
-    {id:"e2u25-l8-x2", after:1, type:"order", q:"Put these steps in the history of printing in order.", items:[
+    {id:"e2u25-l8-x2", after:2, type:"order", q:"Put these steps in the history of printing in order.", items:[
       {t:"The Diamond Sutra is printed from woodblocks in China", why:"868 CE: the oldest surviving dated printed book."},
       {t:"Bi Sheng makes movable type from clay", why:"The 1040s, according to the scholar Shen Kuo."},
       {t:"The Jikji is printed with metal type in Korea", why:"1377."},
       {t:"Gutenberg’s 42-line Bible is printed in Germany", why:"1452–1455."}]},
-    {id:"e2u25-l8-x3", after:2, type:"mcq", q:"A new dam brings electricity to a city in 1960 and floods the valley where several villages had farmed for centuries. How would a historian describe this change?", options:[
+    {id:"e2u25-l8-x3", after:3, type:"mcq", q:"A new dam brings electricity to a city in 1960 and floods the valley where several villages had farmed for centuries. How would a historian describe this change?", options:[
       {t:"As progress, because electricity is modern", why:"This ignores the people whose land was flooded."},
       {t:"As a change with gains for some and losses for others", ok:true, why:"Right. Ask “for whom?”: the city gained power, while the villagers lost homes and land."},
       {t:"As decline, because villages were lost", why:"This ignores the gains for the city. Both sides belong in the account."},
       {t:"As continuity, because farming went on elsewhere", why:"The flooding was a major change for the villages."}]},
-    {id:"e2u25-l8-x4", after:3, type:"mcq", q:"A documentary calls one battle “the turning point that changed the whole world”. What is the best question to test this?", options:[
+    {id:"e2u25-l8-x4", after:4, type:"mcq", q:"A documentary calls one battle “the turning point that changed the whole world”. What is the best question to test this?", options:[
       {t:"Did the direction of change differ before and after, and for whom?", ok:true, why:"Right. A turning point must change direction, and it may apply only to some places or groups."},
       {t:"How many soldiers fought in it?", why:"Size alone does not make an event a turning point."},
       {t:"Is the documentary well made and enjoyable to watch from start to finish?", why:"Quality of filming doesn’t test the claim."},
       {t:"Was it on a famous date?", why:"Fame does not show a change of direction."}]},
-    {id:"e2u25-l8-x5", after:4, type:"match", q:"Match each period label with a note about it.", pairs:[
+    {id:"e2u25-l8-x5", after:5, type:"match", q:"Match each period label with a note about it.", pairs:[
       ["Edo period","Japan under the Tokugawa shoguns, 1603–1868","Named after Edo, the seat of the shoguns."],
       ["Ming dynasty","A period of Chinese history named after a ruling family","Chinese history is often divided by dynasty."],
       ["Middle Ages","A European label for the time between ancient Rome and the early modern period","It fits Europe better than other regions."],
       ["Bronze Age","A period named after a material, which began at different times in different regions","Some regions never had a Bronze Age."]]},
-    {id:"e2u25-l8-x6", after:4, type:"mcq", q:"Why do many historians avoid calling early medieval Europe “the Dark Ages”?", options:[
+    {id:"e2u25-l8-x6", after:5, type:"mcq", q:"Why do many historians avoid calling early medieval Europe “the Dark Ages”?", options:[
       {t:"The label suggests nothing of value happened, which the evidence does not support", ok:true, why:"Right. Learning, trade and art continued, and other regions had great centers of learning at the same time."},
       {t:"Because the period did not exist", why:"The centuries existed. The problem is the judgment in the label."},
       {t:"Because there are no written sources at all from Europe in those centuries, only objects", why:"Many written sources survive from those centuries."},
       {t:"Because the label is too long", why:"Length is not the issue."}]},
-    {id:"e2u25-l8-x7", after:5, type:"explain", q:"Explain why historians study continuity as well as change. Use an example from this lesson or your own.", size:"3–4 sentences", model:"If you look only at change, the past seems like a series of sudden breaks, and you miss how most people lived. Continuity shows what stayed the same, often for most people. For example, after printing spread in Europe, scribes still copied manuscripts and most people still learned through speech and pictures, because they could not read. Asking what changed, what stayed and for whom gives a more accurate picture.", points:["Explains that change alone gives a misleading picture","Defines or describes continuity","Gives an example with both change and continuity","Mentions “for whom” or uneven change"]}
+    {id:"e2u25-l8-x7", after:6, type:"explain", q:"Explain why historians study continuity as well as change. Use an example from this lesson or your own.", size:"3–4 sentences", model:"If you look only at change, the past seems like a series of sudden breaks, and you miss how most people lived. Continuity shows what stayed the same, often for most people. For example, after printing spread in Europe, scribes still copied manuscripts and most people still learned through speech and pictures, because they could not read. Asking what changed, what stayed and for whom gives a more accurate picture.", points:["Explains that change alone gives a misleading picture","Defines or describes continuity","Gives an example with both change and continuity","Mentions “for whom” or uneven change"]}
    ],
    apply:{intro:"These tasks use public sources about places and objects around you.",
     tasks:[
@@ -875,6 +1001,12 @@ ICA.addUnit({
      "Name the actors in an account, and spot wording that hides who did what"
    ],
    learn:[
+    {h:"Eighty million pages", body:[
+      {lead:"In July 2005, staff from the office of Guatemala’s human rights ombudsman went to a police compound in Guatemala City to check a report about stored explosives."},
+      "In run-down buildings there, they found something else: rooms full of paper, piled in heaps and bundles, damp and damaged. It was the lost archive of Guatemala’s National Police, about 80 million pages of records.",
+      "During Guatemala’s civil war, from 1960 to 1996, more than 200,000 people were killed or disappeared. In 1999 a UN-backed truth commission found that the army and other state forces were responsible for the great majority of these crimes. For years, families looking for missing relatives had been told there were no police records to help them.",
+      "The archive showed that the records had existed all along. This lesson is about whose voices survive in the record, and who decides. The archive comes back in the section on silences."
+    ]},
     {h:"Where you stand shapes what you see", body:[
       {lead:"Two people at the same event can describe it in very different ways, and both can be honest."},
       "**[[historical-perspective|Perspective]]** is the position from which someone sees an event: their place, role, interests, beliefs and what they could know. A general on a hill, a soldier in a trench and a farmer whose field became a battlefield each saw a different battle.",
@@ -905,8 +1037,12 @@ ICA.addUnit({
         "**Objects and places:** houses, tools and graves of people who left no writing.",
         "**Data:** names and numbers in lists that can be traced and connected."
       ]},
+      {h:"Reading against the grain: London’s court records"},
+      "From 1674 to 1913, accounts of trials at the Old Bailey, London’s main criminal court, were printed and sold to the public. They were made for readers who enjoyed crime stories, and the publishers often shortened them. Yet they record the words of thousands of people who left no other trace.",
+      {table:[["Question","Answer"],["Who made the records?","Court reporters and publishers, for sale"],["Who appears in them?","Servants, sailors, shopkeepers, enslaved and free Black Londoners and children, as witnesses, victims and accused"],["What can a historian learn, reading against the grain?","How poor people spoke, worked and moved around the city, in their own words as the reporters wrote them down"],["Where can you see them?","The Old Bailey Online, a free website with almost 200,000 trials that anyone can search"]]},
       {ex:"A historian studies a cotton mill in 1850 using its own papers.\n1. **Who made the records?** The owners and managers.\n2. **Who is missing?** The workers’ own views, many of them women and children.\n3. **Where might their voices be?** In court cases, in letters to newspapers, in union records, in songs, and in later interviews with their children.\n4. **What can the mill’s papers still show?** Wages, hours, fines and accidents, which say a lot about workers’ lives, read against the grain.", label:"Example: finding missing voices"},
       {warn:"A silence is not proof that nothing happened. If no record mentions a protest, that may mean nobody was allowed to write about it."},
+      "The Guatemalan police archive, from the opening scene, is a clear case. Families had been told there were no records. The silence came not from a lack of writing but from records kept out of sight. Since 2005 the archive has been cleaned, scanned and opened to the public. In 2010 its documents helped convict two former police officers for the 1984 disappearance of Edgar Fernando García, a student and labor leader.",
       {ex:"In the 1950s and 1960s, as British colonies became independent, the British Colonial Office told colonial officials to destroy or remove files that might embarrass the British government. In Kenya and elsewhere, officials burned many files or dumped them at sea. Others were secretly shipped to Britain.\nIn 2009 a group of Kenyans took the British government to court. They said British colonial forces had tortured them during the Mau Mau war (1952–1960). In 2011, during the case, the Foreign Office admitted that it held about 8,800 such files from 37 former colonies at Hanslope Park, a government site in England. They were moved to the National Archives in 2012–2013. In 2013 the British government agreed to pay £19.9 million to 5,228 Kenyans and said that it “sincerely regrets that these abuses took place”.\nHistorians still debate how much was destroyed and how much the hidden files change the story. But the actor is clear: a government chose which records future historians would be allowed to see.", label:"Real example: a government that destroyed and hid its own records"}
     ]},
     {h:"Who did it? Naming the actor", body:[
@@ -927,6 +1063,10 @@ ICA.addUnit({
       ]},
       "Avoiding presentism does not mean that every past action was acceptable “by the standards of the time”. People at the time often disagreed. Enslaved people resisted slavery, and critics spoke against conquests and massacres when they happened. Their voices are part of the standards of the time too."
     ]},
+    {h:"Where you’ll see this", body:[
+      "Perspectives and silences are built into digital life too.",
+      {table:[["Where","What to notice"],["**Your news feed**","Apps choose what to show you, based on what you and people like you clicked before. You see the world from one position, often without noticing."],["**Gaps in Wikipedia**","Volunteers write about what they know and care about. In 2015 a group of editors started **Women in Red** to write missing articles about women, because far fewer of the site’s biographies were about women than about men."],["**Deleted posts and closed websites**","When posts are deleted or a site closes, part of the record is lost. Ask whose posts are most likely to be saved, and whose to disappear."],["**Search results**","The first results are not the whole record. Try other languages and other kinds of sources."]]}
+    ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["A source with a perspective is useless.","Every source has one. Ask what it can show from where it stands."],["If there are no records, nothing happened.","Silences come from who wrote, what was kept and what was found."],["Being neutral means not saying who was responsible.","Neutral means accurate and fair. Name actors where the evidence shows them."],["“By the standards of the time” settles every question.","People at the time disagreed, and the harmed often protested."]]}
     ]},
@@ -935,22 +1075,22 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u25-l9-x1", after:0, type:"mcq", q:"Spanish and Nahua accounts of the 1520 attack at the festival of Toxcatl disagree. On what do they **agree**?", options:[
+    {id:"e2u25-l9-x1", after:1, type:"mcq", q:"Spanish and Nahua accounts of the 1520 attack at the festival of Toxcatl disagree. On what do they **agree**?", options:[
       {t:"That Alvarado’s soldiers attacked the people gathered for the festival", ok:true, why:"Right. They agree on the actors and the attack; they disagree about why it happened."},
       {t:"That the Mexica were planning an uprising", why:"That was the Spanish claim. Nahua accounts describe an attack on unarmed celebrants."},
       {t:"That nobody was killed", why:"Both sides describe many deaths."},
       {t:"That the attack happened in a different city, far from the Great Temple of Tenochtitlan", why:"Both place it at the Great Temple courtyard in Tenochtitlan."}]},
-    {id:"e2u25-l9-x2", after:2, type:"order", q:"Following Trouillot, put the stages where silences can enter the record in order.", items:[
+    {id:"e2u25-l9-x2", after:3, type:"order", q:"Following Trouillot, put the stages where silences can enter the record in order.", items:[
       {t:"Records are made, or not made", why:"First, someone decides what to write down, and about whom."},
       {t:"Archives keep, sort or destroy records", why:"Then archives save some records and not others."},
       {t:"Historians choose which records to use in their accounts", why:"Then historians build stories from some records and pass over others."},
       {t:"Later societies decide which stories matter", why:"Last, later people decide which accounts are important, for example in schools and anniversaries."}]},
-    {id:"e2u25-l9-x3", after:2, type:"mcq", q:"A colonial court record from 1890 says a woman was punished for “refusing to work and insulting the officer”. How can a historian read it **against the grain**?", options:[
+    {id:"e2u25-l9-x3", after:3, type:"mcq", q:"A colonial court record from 1890 says a woman was punished for “refusing to work and insulting the officer”. How can a historian read it **against the grain**?", options:[
       {t:"As evidence of resistance to forced labor, seen through the court’s words", ok:true, why:"Right. The court called it a crime; the historian sees a person refusing orders."},
       {t:"As proof that she was a criminal, because the court said so", why:"That reads the record only as its makers intended."},
       {t:"As useless, because it is the colonizers’ record", why:"Colonial records can still show the actions of colonized people."},
       {t:"As evidence that the officer was always polite and fair to everyone in the colony", why:"Nothing in the record supports this."}]},
-    {id:"e2u25-l9-x4", after:3, type:"spot", q:"Tap the sentences that **hide** who acted, even though the record shows the actor.", ask:"sentences that hide the actor", parts:[
+    {id:"e2u25-l9-x4", after:4, type:"spot", q:"Tap the sentences that **hide** who acted, even though the record shows the actor.", ask:"sentences that hide the actor", parts:[
       "From a museum display: ",
       {t:"“In 1885 the land was taken from the farmers.”", flag:true, why:"Who took it? If records show the government or a company, the sentence should say so."},
       " ",
@@ -961,18 +1101,18 @@ ICA.addUnit({
       {t:"“The governor ordered the farmers to leave by June.”", flag:false, why:"The actor and the action are both clear."},
       " ",
       {t:"“Some families returned years later.”", flag:false, why:"The families are the actors, and they are named as such."}]},
-    {id:"e2u25-l9-x5", after:3, type:"mcq", q:"Which sentence names responsibility most accurately?", options:[
+    {id:"e2u25-l9-x5", after:4, type:"mcq", q:"Which sentence names responsibility most accurately?", options:[
       {t:"“The British were always cruel to everyone.”", why:"This blames a whole people for all time. It hides the people who made the decisions, and it ignores those who opposed them."},
       {t:"“In 1919, British troops under General Dyer fired on a crowd in Amritsar.”", ok:true, why:"Right. It names the specific actors, time and place, as the record shows."},
       {t:"“A tragedy happened in Amritsar.”", why:"This hides who acted."},
       {t:"“Mistakes were made by someone in 1919.”", why:"This hides the actor completely."}]},
-    {id:"e2u25-l9-x6", after:4, type:"sort", q:"Is each sentence presentism, anachronism, or careful historical empathy?", buckets:["Presentism","Anachronism","Historical empathy"], items:[
+    {id:"e2u25-l9-x6", after:5, type:"sort", q:"Is each sentence presentism, anachronism, or careful historical empathy?", buckets:["Presentism","Anachronism","Historical empathy"], items:[
       {t:"“At the feast in 1200, the English knights ate roast potatoes.”", b:1, why:"Potatoes reached Europe from the Americas only in the 1500s. The sentence puts them in the wrong time."},
       {t:"“The emperor checked the news on his phone before the battle.”", b:1, why:"A modern device in the wrong time."},
       {t:"“People in 1600 were stupid because they didn’t know about germs.”", b:0, why:"It judges them by today’s knowledge, without asking what they could know."},
       {t:"“Using the official’s letters, we can see why he believed the policy was right, and from the villagers’ petitions, what it did to them.”", b:2, why:"It understands the official’s view and still shows the harm."},
       {t:"“To understand the pilgrims’ fears, we need to know what they believed about disease.”", b:2, why:"It tries to see their world on its own terms."}]},
-    {id:"e2u25-l9-x7", after:5, type:"explain", q:"A textbook says, “Many villages were destroyed during the war.” The records show that a named army destroyed them on its commander’s orders. Explain why a historian would rewrite the sentence, and how.", size:"3–5 sentences", model:"The sentence uses the passive voice, so it hides who destroyed the villages. Since the records show the actor, a good history should name the army and the commander who gave the orders, and when. For example: “In 1862, the army of the province destroyed the villages on its commander’s orders.” Naming actors is part of explaining causes and holding them accountable. It should name the specific army and leaders, not blame a whole people.", points:["Notices the passive voice hides the actor","Rewrites the sentence naming the army or commander","Says naming actors is part of accurate history","Avoids blaming a whole people"]}
+    {id:"e2u25-l9-x7", after:7, type:"explain", q:"A textbook says, “Many villages were destroyed during the war.” The records show that a named army destroyed them on its commander’s orders. Explain why a historian would rewrite the sentence, and how.", size:"3–5 sentences", model:"The sentence uses the passive voice, so it hides who destroyed the villages. Since the records show the actor, a good history should name the army and the commander who gave the orders, and when. For example: “In 1862, the army of the province destroyed the villages on its commander’s orders.” Naming actors is part of explaining causes and holding them accountable. It should name the specific army and leaders, not blame a whole people.", points:["Notices the passive voice hides the actor","Rewrites the sentence naming the army or commander","Says naming actors is part of accurate history","Avoids blaming a whole people"]}
    ],
    apply:{intro:"These tasks train your eye for perspective and silence. They never ask about your own family or identity.",
     tasks:[
@@ -992,6 +1132,12 @@ ICA.addUnit({
      "Tell evidence-based revision from denial of well-established facts"
    ],
    learn:[
+    {h:"Bones in a dry lake", body:[
+      {lead:"In 1968 the geologist Jim Bowler was studying the shores of Lake Mungo, a lake in New South Wales, Australia, that had dried up long ago."},
+      "In a bank of sand, he noticed burnt bones. They were the remains of a young woman who had been cremated. In 1974, nearby, he found the skeleton of a man, buried with his hands crossed and covered with red ochre. They became known as Mungo Lady and Mungo Man.",
+      "Their age became a long argument. Different teams used different methods on different samples and reached very different answers. In 2003 Bowler and his colleagues published new dates in the journal *Nature*: about 40,000 years for both. They are among the oldest known human remains in Australia.",
+      "For the Aboriginal peoples of the Willandra Lakes, the remains are ancestors. In 2017 Mungo Man was returned to the land where he had been buried, after more than 40 years in a university collection in Canberra. This lesson explains why historians disagree and revise, and Mungo Man’s age comes back as a case."
+    ]},
     {h:"Facts and interpretations", body:[
       {lead:"Historians agree on a great many facts. They often disagree about what the facts mean."},
       "A **fact** is something the evidence clearly shows: Constantinople fell to Mehmed II’s army in 1453. An **[[historical-interpretation|interpretation]]** is an explanation or judgment built on facts: why it fell, what mattered most, whether it was a turning point.",
@@ -1007,6 +1153,10 @@ ICA.addUnit({
         "**Different approaches.** The OpenStax book shows how history-writing moved away from “great men”, meaning rulers and generals. It moved toward the history of ordinary people, of social classes, of women and men, and of colonized peoples. Each approach asks new questions.",
         "**Different times.** Every generation brings its own concerns to the past."
       ]},
+      {h:"How old is Mungo Man?"},
+      "Mungo Man, from the opening scene, shows how new methods and new samples can change an answer.",
+      {table:[["When","Estimate","Based on"],["1970s","About 30,000 years","Early dates from the layers near the burials"],["1999","About 62,000 years","Several dating methods, used on the bones and nearby sand by a team that included the anthropologist Alan Thorne"],["2003","About 40,000 years","A study by Bowler and others that dated the sand layers above and below the burials with luminescence dating, a method that measures when sand grains last saw sunlight"]]},
+      "The 2003 date is now the most widely accepted. Notice what changed: not the bones, but the methods, the samples and how carefully the layers were matched. That is ordinary revision.",
       "The study of how historians have interpreted a subject, and how those interpretations changed, is called [[historiography]]. International Studies uses it to trace debates about the Cold War. Here it helps you see that history is an ongoing conversation, not a closed book.",
       {key:"Changing interpretations are a sign that history is working. New evidence and new questions should change what we think."}
     ]},
@@ -1032,6 +1182,10 @@ ICA.addUnit({
       "When you meet two historians who disagree, you don’t need to pick a side at once. Work through the disagreement step by step.",
       {ex:"Question: Did life in former Roman provinces get worse after Roman rule ended?\n1. **List the claims.** One historian stresses that law, religion and city life continued in new forms. Another stresses fewer coins, simpler pottery and smaller buildings.\n2. **Find what they agree on.** Both accept that Roman rule ended in the west in the 400s, and that many changes followed.\n3. **Name the kind of disagreement.** It is mostly about weight and words (“transformation” or “decline”), not about basic facts.\n4. **Look at the evidence each uses.** The first uses texts written by educated people; the second uses archaeology from ordinary sites. Different evidence shows different parts of society.\n5. **Write a fair summary.** “Historians debate whether ‘decline’ or ‘transformation’ fits better. The answer may differ by region and by social group.”\n**Common mistake:** deciding that the newest book must be right.", label:"Example: reading a debate"}
     ]},
+    {h:"Where you’ll see this", body:[
+      "Revision shows up in the news and online all the time.",
+      {table:[["Where","What to notice"],["**Headlines that say a find “rewrites history”**","Usually one new study changes one part of an account. Look for what other experts say, and whether the new date or claim has been checked."],["**Wikipedia’s “Talk” pages**","Behind each article, editors argue about sources and wording. You can watch an interpretation being debated."],["**Google Scholar’s “Cited by” link**","It shows later studies that used or challenged a study. A claim that many later studies have tested is stronger than a single new paper."]]}
+    ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["If historians disagree, any view is as good as another.","Views must fit the evidence. Some are much better supported than others."],["Revising history means rewriting it to suit politics.","Honest revision follows new evidence. Denial bends evidence to suit politics."],["Old interpretations were simply stupid.","Some rested on prejudice; others on the evidence then available. Historiography asks which."],["Once a debate starts, nothing is certain.","Many facts are certain. Debates are usually about meaning and weight."]]}
     ]},
@@ -1040,42 +1194,42 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u25-l10-x1", after:0, type:"sort", q:"Fact or interpretation?", buckets:["Fact","Interpretation"], items:[
+    {id:"e2u25-l10-x1", after:1, type:"sort", q:"Fact or interpretation?", buckets:["Fact","Interpretation"], items:[
       {t:"Constantinople fell to Mehmed II’s army in 1453.", b:0, why:"The evidence clearly shows this."},
       {t:"The fall of Constantinople was the most important event of the 1400s.", b:1, why:"“Most important” is a judgment."},
       {t:"Great Zimbabwe was built between about 1100 and 1450 CE.", b:0, why:"Shown by excavation and dating, and accepted by UNESCO."},
       {t:"Great Zimbabwe declined mainly because its land was worn out.", b:1, why:"One of several debated explanations."},
       {t:"Gibbon wrote about the “decline and fall” of Rome.", b:0, why:"His books exist and can be checked."},
       {t:"Rome’s end was more a transformation than a fall.", b:1, why:"A view argued by some historians, debated by others."}]},
-    {id:"e2u25-l10-x2", after:1, type:"match", q:"Match each reason with an example of interpretations changing.", pairs:[
+    {id:"e2u25-l10-x2", after:2, type:"match", q:"Match each reason with an example of interpretations changing.", pairs:[
       ["New evidence","Radiocarbon dates from wood at Great Zimbabwe","A new method produced new evidence."],
       ["New questions","Historians in the 1960s study the lives of factory workers","Social history asked about people earlier histories ignored."],
       ["Different weights","Two historians agree on the causes of a war but rank them differently","They agree on facts but disagree on importance."],
       ["Different approach","A gender historian studies women’s work in a famous trading city","A new lens brings new questions and sources."]]},
-    {id:"e2u25-l10-x3", after:2, type:"order", q:"Put the main stages of research on Great Zimbabwe in order.", items:[
+    {id:"e2u25-l10-x3", after:3, type:"order", q:"Put the main stages of research on Great Zimbabwe in order.", items:[
       {t:"Shona ancestors build the city", why:"About 1100–1450 CE."},
       {t:"Bent credits Phoenicians, without good evidence", why:"He dug in 1891 and published in 1892."},
       {t:"Randall-MacIver excavates and concludes the city is African and medieval", why:"1905, published in 1906."},
       {t:"Caton-Thompson’s excavation confirms his conclusion", why:"1929, published in 1931."},
       {t:"Radiocarbon dates support a medieval date", why:"The 1950s."}]},
-    {id:"e2u25-l10-x4", after:2, type:"mcq", q:"Why did the claim that outsiders built Great Zimbabwe lose support among scholars?", options:[
+    {id:"e2u25-l10-x4", after:3, type:"mcq", q:"Why did the claim that outsiders built Great Zimbabwe lose support among scholars?", options:[
       {t:"Because excavations and dating showed it was African and medieval", ok:true, why:"Right. The theory fell because the evidence was against it."},
       {t:"Because it became unfashionable", why:"Fashion did not decide it. Excavation and radiocarbon dating did."},
       {t:"Because the Rhodesian government officially supported it in the 1960s and 1970s", why:"The government held to the outsider claim and censored the evidence; scholars still rejected it."},
       {t:"Because no one ever studied the site", why:"The site was studied many times, which is how the evidence built up."}]},
-    {id:"e2u25-l10-x5", after:3, type:"mcq", q:"Gibbon, Brown and Ward-Perkins describe the end of Roman rule in the west differently. What is the best summary?", options:[
+    {id:"e2u25-l10-x5", after:4, type:"mcq", q:"Gibbon, Brown and Ward-Perkins describe the end of Roman rule in the west differently. What is the best summary?", options:[
       {t:"Only one of them uses evidence", why:"All three use evidence; they weigh it differently."},
       {t:"They weigh and describe the evidence differently, so the debate is still open", ok:true, why:"Right. They agree on many facts but disagree on whether “fall” or “transformation” fits better."},
       {t:"Brown proved Gibbon wrong, so the debate ended in the 1970s and no one has reopened it", why:"Later archaeologists such as Ward-Perkins reopened the case for decline."},
       {t:"Ward-Perkins denies that Rome existed", why:"He argues there was a real decline in living standards."}]},
-    {id:"e2u25-l10-x6", after:4, type:"sort", q:"Does each behavior fit honest revision or denial?", buckets:["Honest revision","Denial"], items:[
+    {id:"e2u25-l10-x6", after:5, type:"sort", q:"Does each behavior fit honest revision or denial?", buckets:["Honest revision","Denial"], items:[
       {t:"Changes the account after new archives are opened", b:0, why:"Following new evidence is the heart of revision."},
       {t:"Starts from a conclusion and attacks any evidence against it", b:1, why:"Denial works backward from a goal."},
       {t:"Shows all sources so others can check them", b:0, why:"Openness lets others test the work."},
       {t:"Misquotes documents and ignores the perpetrators’ own records", b:1, why:"Twisting or ignoring evidence is a mark of denial."},
       {t:"Never changes, whatever new evidence appears", b:1, why:"Honest historians change their minds when evidence requires it."},
       {t:"Engages with other historians’ arguments", b:0, why:"Revision is part of a scholarly conversation."}]},
-    {id:"e2u25-l10-x7", after:4, type:"explain", q:"A friend says, “Historians keep revising history, so it’s all just opinion.” Explain why revision does not make history just opinion, and how it differs from denial.", size:"4–5 sentences", model:"Historians revise accounts when new evidence or better arguments appear, as when excavations and radiocarbon dating showed that Great Zimbabwe was built by African people. That makes history more accurate, not less. Interpretations must still fit well-established facts, and historians show their sources so others can check them. Denial is different: it starts from a conclusion, ignores or twists evidence, and does not change. So some views are much better supported than others.", points:["Says revision follows new evidence or arguments","Gives an example of a revision","Says interpretations must fit facts and show sources","Explains how denial differs"]}
+    {id:"e2u25-l10-x7", after:5, type:"explain", q:"A friend says, “Historians keep revising history, so it’s all just opinion.” Explain why revision does not make history just opinion, and how it differs from denial.", size:"4–5 sentences", model:"Historians revise accounts when new evidence or better arguments appear, as when excavations and radiocarbon dating showed that Great Zimbabwe was built by African people. That makes history more accurate, not less. Interpretations must still fit well-established facts, and historians show their sources so others can check them. Denial is different: it starts from a conclusion, ignores or twists evidence, and does not change. So some views are much better supported than others.", points:["Says revision follows new evidence or arguments","Gives an example of a revision","Says interpretations must fit facts and show sources","Explains how denial differs"]}
    ],
    apply:{intro:"These tasks help you see historians disagreeing in public, with evidence.",
     tasks:[
@@ -1096,6 +1250,12 @@ ICA.addUnit({
      "Notice who is named, and who is missing, in public memory"
    ],
    learn:[
+    {h:"Sacks of torn paper", body:[
+      {lead:"On December 4, 1989, people in the East German city of Erfurt saw dark smoke rising from the offices of the Stasi, the state’s secret police."},
+      "For decades the Stasi had watched millions of East Germans, with tens of thousands of officers and a much larger network of informers. Now East Germany’s communist government was losing power, and Stasi officers were destroying their files: burning them, shredding them and, when the machines broke down, tearing them up by hand.",
+      "That day a group of local women, with other citizens, went into the Erfurt building and stopped them. Over the next weeks, citizens occupied Stasi offices across the country, and on January 15, 1990, protesters entered the Stasi headquarters in Berlin. They saved most of the files, along with more than 15,000 sacks of torn paper.",
+      "Since 1995, a small team of archive workers has been putting the torn pages back together by hand, piece by piece. According to the Stasi Records Archive, they have rebuilt more than a million pages. This lesson is about how societies remember, and the Stasi files are both a memory and a source for history."
+    ]},
     {h:"History and memory are not the same", body:[
       {lead:"Every society remembers its past. Memory and history overlap, but they do different jobs."},
       "**[[collective-memory|Collective memory]]** is the way a group remembers its past together: through stories, holidays, songs, monuments, museums, films and school lessons. In 1925 the French sociologist Maurice Halbwachs argued that the groups we belong to shape even our own memories.",
@@ -1110,7 +1270,8 @@ ICA.addUnit({
         "**What people are allowed to say.** Where open discussion is punished, memories survive only in private, or not at all.",
         "**Present-day needs.** A group may stress its own suffering to win support, or play down harms its own leaders caused, to protect its pride or those leaders."
       ]},
-      "Knowing these reasons helps you understand each group’s view. It does not make every view equally true. Each one still has to be tested against the evidence."
+      "Knowing these reasons helps you understand each group’s view. It does not make every view equally true. Each one still has to be tested against the evidence.",
+      "The Stasi files, from the opening scene, join both ideas. The citizens who saved them wanted what the state had done to be remembered, so the files are part of memory. They are also primary sources that historians question and use, and read with care, because the secret police wrote them. Since January 1992, a German law has let people read the files that the Stasi kept on them. Since 2021 the files have been part of Germany’s Federal Archives."
     ]},
     {h:"Monuments and commemoration", body:[
       "**[[commemoration|Commemoration]]** means remembering a person or event in public. Examples are a statue, a plaque, a holiday, a ceremony or a minute of silence.",
@@ -1122,7 +1283,11 @@ ICA.addUnit({
         "**What words** are used? “Fell”, “were killed”, “were murdered by”: the choice of verb tells you whether actors are named."
       ]},
       "Societies make different choices about monuments from earlier regimes. Budapest moved communist-era statues to Memento Park, which opened in 1993. Some cities remove statues, some add new plaques that explain the history, some leave monuments unchanged, and some build new memorials beside the old ones. These choices are debated inside each society. A historian describes the choices and the arguments for them; it is not this primer’s job to say which is right.",
-      {ex:"Since the 1990s, the German artist Gunter Demnig has placed small brass plaques, called *Stolpersteine* (“stumbling stones”), in the pavement outside homes in many European countries.\nEach one names a single person whom the Nazi German state persecuted. It gives dates and what was done to them, for example “deported and murdered”.\nThe project shows one way to remember. It names single people and states what was done to them. It does not use one large monument with no names.", label:"Example: a memorial that names people"}
+      {ex:"Since the 1990s, the German artist Gunter Demnig has placed small brass plaques, called *Stolpersteine* (“stumbling stones”), in the pavement outside homes in many European countries.\nEach one names a single person whom the Nazi German state persecuted. It gives dates and what was done to them, for example “deported and murdered”.\nThe project shows one way to remember. It names single people and states what was done to them. It does not use one large monument with no names.", label:"Example: a memorial that names people"},
+      {h:"One monument, three statements"},
+      "In December 1996 UNESCO added the Hiroshima Peace Memorial, or Genbaku Dome, to its World Heritage List. It is the ruin of a building close to the point where the US atomic bomb exploded over Hiroshima on August 6, 1945. Japan proposed it as a symbol of peace and of the hope that nuclear weapons will never be used again. Two other governments put their own views on record.",
+      {table:[["Government","What it said, according to UNESCO’s record of the meeting"],["Japan","Proposed the site as a symbol of peace and of the wish to end nuclear weapons"],["United States","Did not join the decision. It said that the site needed the historical context of the war to be understood"],["China","Expressed reservations, saying that a few people might use the site to deny history"]]},
+      "The ruin is the same for everyone. What it means is remembered differently. A historian records each statement and the reasons given, and tests them against the evidence about the war."
     ]},
     {h:"Museums choose too", body:[
       "A museum cannot show everything. Curators choose which objects to display, in what order, with which labels. A label can name who made an object, who used it, and how the museum got it.",
@@ -1163,6 +1328,10 @@ ICA.addUnit({
       "Many countries mark November 11, the day in 1918 when an armistice ended the fighting of World War I on the Western Front. It has names such as Armistice Day or Remembrance Day. The end of World War II in Europe is marked on May 8 in many western European countries and on May 9 in Russia and some other countries. The German surrender took effect late on May 8 in central Europe, when it was already May 9 in Moscow.",
       "Countries that were colonies often mark their own independence day instead of the dates that former colonial powers remember. Each choice of date says something about which story a society tells about itself. A historian notes which events get a holiday, which get a ceremony, and which are not marked at all."
     ]},
+    {h:"Where you’ll see this", body:[
+      "Your devices take part in memory too.",
+      {table:[["Where","What to notice"],["**“Memories” in photo apps**","Apps choose which old photos to show you on an anniversary. Like a museum, they select, and they leave things out."],["**“On this day” features**","News sites and Wikipedia’s main page list events that happened on today’s date. Notice which events are chosen and which are not."],["**Street View and museum websites**","You can visit monuments and read museum labels online. Use the checklist above: who built it, when, who is named, and who is missing."]]}
+    ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["A monument shows what really happened.","It shows what its makers wanted remembered, at the time it was built."],["If my country’s textbook says it, it is the whole story.","Every national textbook selects. Others may tell the same events differently."],["Studying memory means taking sides in disputes.","Historians describe how groups remember and why, and test memory against evidence."],["Museums simply show the past.","Museums choose what to display and how to label it, and how they acquired objects is part of the story."]]}
     ]},
@@ -1171,18 +1340,18 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u25-l11-x1", after:0, type:"sort", q:"Is each statement more typical of collective memory or of history as a discipline?", buckets:["Collective memory","History"], items:[
+    {id:"e2u25-l11-x1", after:1, type:"sort", q:"Is each statement more typical of collective memory or of history as a discipline?", buckets:["Collective memory","History"], items:[
       {t:"Celebrates a nation’s founders every year with a holiday", b:0, why:"Holidays build shared identity: memory."},
       {t:"Checks the founders’ letters against other sources, including critics", b:1, why:"Testing claims against evidence is history’s job."},
       {t:"Leaves out a painful episode because it doesn’t fit the story", b:0, why:"Memory tends to select what a group wants to remember."},
       {t:"Changes its account when new archives open", b:1, why:"History changes with evidence."},
       {t:"Tells the story through a song passed down in a community", b:0, why:"Songs and stories keep shared memory alive."}]},
-    {id:"e2u25-l11-x2", after:1, type:"mcq", q:"A statue of a general was put up in 1935 to honor his victory in 1885. What does it tell a historian **most** directly?", options:[
+    {id:"e2u25-l11-x2", after:2, type:"mcq", q:"A statue of a general was put up in 1935 to honor his victory in 1885. What does it tell a historian **most** directly?", options:[
       {t:"Exactly how the battle of 1885 was fought", why:"A statue made 50 years later is weak evidence about the battle itself."},
       {t:"How people in 1935 wanted the general and his victory to be remembered", ok:true, why:"Right. Monuments are strong evidence about the time that built them."},
       {t:"That everyone in 1885 admired the general", why:"The statue was built later and shows the builders’ views, not everyone’s in 1885."},
       {t:"Nothing at all, because statues are art", why:"Art is evidence, especially of values and memory."}]},
-    {id:"e2u25-l11-x3", after:1, type:"spot", q:"Read this memorial plaque. Tap the phrases that **hide** who acted or who suffered.", ask:"phrases that hide actors or people", parts:[
+    {id:"e2u25-l11-x3", after:2, type:"spot", q:"Read this memorial plaque. Tap the phrases that **hide** who acted or who suffered.", ask:"phrases that hide actors or people", parts:[
       "“",
       {t:"In 1921 the old quarter was cleared", flag:true, why:"Cleared by whom? And who lived there? The plaque hides both the actors and the people removed."},
       {t:" to make way for the new avenue, ", flag:false, why:"This states the purpose. It is not where the actors are hidden."},
@@ -1190,22 +1359,22 @@ ICA.addUnit({
       " ",
       {t:"Some losses occurred.", flag:true, why:"Whose losses? Of what? The passive wording hides both who lost and who caused the loss."},
       "”"]},
-    {id:"e2u25-l11-x4", after:2, type:"mcq", q:"A museum label for a carved mask says only: “Mask, 19th century, West Africa.” What important question does the label leave unanswered?", options:[
+    {id:"e2u25-l11-x4", after:3, type:"mcq", q:"A museum label for a carved mask says only: “Mask, 19th century, West Africa.” What important question does the label leave unanswered?", options:[
       {t:"How did the museum acquire it, and from whom?", ok:true, why:"Right. Acquisition history matters, especially for objects taken during colonial rule."},
       {t:"What color is it?", why:"Visitors can see the color. The label hides how it got there."},
       {t:"Is it old?", why:"The label gives a century."},
       {t:"Is it from Africa?", why:"The label says West Africa, though it could be more specific about the people who made it."}]},
-    {id:"e2u25-l11-x5", after:3, type:"order", q:"Put the steps for comparing two national textbooks on one event in a sensible order.", items:[
+    {id:"e2u25-l11-x5", after:4, type:"order", q:"Put the steps for comparing two national textbooks on one event in a sensible order.", items:[
       {t:"List the facts both textbooks share", why:"Start with common ground."},
       {t:"Compare word choices and judgments", why:"Words like “defended” and “occupied” carry interpretations."},
       {t:"Note who is named and who is left out", why:"Naming shows whose story is told."},
       {t:"Test each account against primary sources from both sides", why:"Evidence, not wording, is how you check the accounts."}]},
-    {id:"e2u25-l11-x6", after:3, type:"mcq", q:"What is the main idea behind joint history textbooks such as the Franco-German *Histoire/Geschichte*?", options:[
+    {id:"e2u25-l11-x6", after:4, type:"mcq", q:"What is the main idea behind joint history textbooks such as the Franco-German *Histoire/Geschichte*?", options:[
       {t:"Historians from both countries tell a shared past, showing where views differ", ok:true, why:"Right. Joint books let students meet both countries’ perspectives on the same events."},
       {t:"One country’s version of events replaces the other country’s version completely", why:"The point is a shared account, not one side winning."},
       {t:"History is removed from schools", why:"The project is a history textbook for schools."},
       {t:"Only events after 2000 are covered", why:"The volumes cover history from ancient times to the present."}]},
-    {id:"e2u25-l11-x7", after:4, type:"explain", q:"Explain why a historian treats a monument as evidence about the time it was built, as well as about the event it shows. Use an example.", size:"3–5 sentences", model:"A monument is made by particular people, at a particular time, for a purpose. It shows what they wanted remembered and how, which may say more about them than about the event. For example, a statue built in 1935 to honor an 1885 victory shows how people in 1935 saw the general, and perhaps what they wanted to teach then. A historian asks who paid for it, who is named or missing, and compares it with evidence about the event itself.", points:["Says a monument is made by people with a purpose at a later time","Gives an example","Mentions questions such as who made it or who is named","Says it should be compared with evidence about the event"]}
+    {id:"e2u25-l11-x7", after:5, type:"explain", q:"Explain why a historian treats a monument as evidence about the time it was built, as well as about the event it shows. Use an example.", size:"3–5 sentences", model:"A monument is made by particular people, at a particular time, for a purpose. It shows what they wanted remembered and how, which may say more about them than about the event. For example, a statue built in 1935 to honor an 1885 victory shows how people in 1935 saw the general, and perhaps what they wanted to teach then. A historian asks who paid for it, who is named or missing, and compares it with evidence about the event itself.", points:["Says a monument is made by people with a purpose at a later time","Gives an example","Mentions questions such as who made it or who is named","Says it should be compared with evidence about the event"]}
    ],
    apply:{intro:"These tasks look at public memory. Describe what you find; you don’t need to share your own opinion of any dispute.",
     tasks:[
@@ -1225,6 +1394,12 @@ ICA.addUnit({
      "Use a short toolkit to check a claim about the past, and say how this unit prepares you for Unit 22"
    ],
    learn:[
+    {h:"A map that fooled the experts", body:[
+      {lead:"In October 1965 Yale University announced that it owned a world map from about 1440, drawn more than 50 years before Columbus crossed the Atlantic."},
+      "Far to the west, across the ocean, the map showed an island labeled *Vinland*, the name that Norse sagas gave to a land the Norse had reached. Yale made the announcement the day before Columbus Day, and it made news around the world.",
+      "But no one could say where the map had been before the 1950s. In 1974 the scientist Walter McCrone tested its ink and found a form of titanium dioxide, a pigment that was made only from the 1920s. Defenders of the map disputed his result for decades.",
+      "In 2021 Yale’s own conservation scientists tested the map again with modern equipment. They found the same modern pigment throughout the lines, and found that an old note on the back had been altered to match. Yale announced that the map was a forgery. This lesson explains how myths and forgeries spread, and how to check them."
+    ]},
     {h:"What a history myth is", body:[
       {lead:"Some stories about the past are repeated so often that they feel true."},
       "A **[[historical-myth|history myth]]** is a popular belief about the past that the evidence does not support. Myths are a kind of [[misinformation]]: usually shared by people who believe them. Digital Foundations explained the wider family ({{misinformation-types}}).",
@@ -1251,6 +1426,7 @@ ICA.addUnit({
         "**Denial:** rejecting well-established facts, often about atrocities (Lesson 10).",
         "**Blaming a whole people:** treating everyone of one country or faith as guilty for what some rulers, armies or groups did. This is wrong even when it is about events long ago (Lesson 9)."
       ]},
+      "The Vinland Map, from the opening scene, shows one more point. Norse people really did reach North America: the site at L’Anse aux Meadows, dated to 1021 CE in Lesson 6, proves it. A forgery built around a true story is harder to spot.",
       {warn:"When a claim about the past is used to justify hostility toward a group today, check it with special care. Ask who is making the claim, and what they want you to do."}
     ]},
     {h:"A myth-checking toolkit", body:[
@@ -1262,7 +1438,9 @@ ICA.addUnit({
         "**Question the source** with the five questions of Lesson 4.",
         "**Check the experts:** what do historians who work on this period say? Is the point settled, debated, or a known myth?"
       ]},
-      {ex:"A post says: “Marie Antoinette, queen of France, said ‘Let them eat cake’ about starving people.”\n1. **Read sideways:** history sites and encyclopedias say there is no evidence she said it.\n2. **Trace it back:** a similar line appears in the *Confessions* of Jean-Jacques Rousseau, written in the 1760s. There it is said by an unnamed “great princess”, when Marie Antoinette was still a child in Austria.\n3. **Question the source:** the post gives no source from her time.\n4. **Historians’ view:** the quote is generally treated as a myth.\n**Verdict:** false as a quote of hers. The post is still evidence of how the story is used today.\n**Common mistake:** stopping at step 1 because many sites repeat the quote.", label:"Example: checking a famous quote"}
+      {ex:"A post says: “Marie Antoinette, queen of France, said ‘Let them eat cake’ about starving people.”\n1. **Read sideways:** history sites and encyclopedias say there is no evidence she said it.\n2. **Trace it back:** a similar line appears in the *Confessions* of Jean-Jacques Rousseau, written in the 1760s. There it is said by an unnamed “great princess”, when Marie Antoinette was still a child in Austria.\n3. **Question the source:** the post gives no source from her time.\n4. **Historians’ view:** the quote is generally treated as a myth.\n**Verdict:** false as a quote of hers. The post is still evidence of how the story is used today.\n**Common mistake:** stopping at step 1 because many sites repeat the quote.", label:"Example: checking a famous quote"},
+      {h:"Checking a famous claim: the Great Wall from space"},
+      {table:[["Step","What you find"],["The claim","“The Great Wall of China is the only human-made object you can see from space.”"],["Trace it back","Versions of the claim were printed long before anyone went to space. In 1932 *Ripley’s Believe It or Not!* said the wall could be seen from the Moon."],["Check the experts","NASA says the wall is very hard or impossible to see with the naked eye from orbit, because it is narrow and close in color to the land around it. It cannot be seen from the Moon."],["Find a witness","In 2003 Yang Liwei, China’s first astronaut, said after his flight that he had not been able to see the wall."],["Verdict","A myth, though a famous one. It is still evidence of how a striking claim can travel."]]}
     ]},
     {h:"What you can do now, and what comes next", body:[
       "In this unit you built a historian’s toolkit. You can now:",
@@ -1277,6 +1455,11 @@ ICA.addUnit({
       "**Unit 22, “Big changes: farming, cities and empires”**, uses these tools on the deep past. You will see radiocarbon dates for the first farming, in several parts of the world that started farming on their own. You will meet the first cities and the first writing, invented more than once. You will look at early empires and the roads, taxes, armies and beliefs that held them together, from Africa, Asia, the Americas, Europe and the Middle East. Each time, ask the questions from this unit: How do we know? Who made this source? Whose voices are missing? Who did what?",
       {key:"History is not a list to memorize. It is a way of asking questions about the past, and of checking the answers."}
     ]},
+    {h:"Where you’ll see this", body:[
+      "Free tools make myth-checking easier.",
+      {table:[["Tool","What it does"],["**Google Fact Check Explorer**","Searches fact-checks published by news organizations and fact-checking groups around the world"],["**Reverse image search** (Google Lens, TinEye)","Finds where a photo appeared before, which helps catch an old photo shared with a false story"],["**Wikipedia’s “List of common misconceptions”**","Collects popular false beliefs, including many about history, with sources you can follow"],["**Your public library’s website**","Many libraries give members free online access to encyclopedias and history databases"]]},
+      "Whatever the tool, use the same steps: read sideways, trace the claim back, and check the experts."
+    ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["If a story is in many places, it must be true.","Many sites copy one another. Trace the claim to its first source."],["Average life expectancy of 30 means adults died at 30.","Child deaths pull the average down; many adults lived much longer."],["Exposing forgeries needs special machines.","In 1440 Valla showed that the *Donation of Constantine* was fake, just by reading its words with care."],["Myths are harmless fun.","Some are, but some are used to mislead or to blame whole groups."]]}
     ]},
@@ -1285,32 +1468,32 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u25-l12-x1", after:1, type:"mcq", q:"What was the real disagreement between Columbus and his critics?", options:[
+    {id:"e2u25-l12-x1", after:2, type:"mcq", q:"What was the real disagreement between Columbus and his critics?", options:[
       {t:"Whether the Earth was round or flat", why:"Educated people on both sides knew the Earth was round. That is the myth."},
       {t:"How big the Earth was", ok:true, why:"Right. Columbus thought the Earth was much smaller than it is, and his critics were right."},
       {t:"Whether ships could sail at all", why:"Ships had sailed long distances for centuries."},
       {t:"Whether Asia existed", why:"Asia was well known to Europeans through trade."}]},
-    {id:"e2u25-l12-x2", after:1, type:"number", q:"An invented village: 10 people are born. 4 die as babies at age 1. The other 6 live to 65. What is the average age at death? Give one decimal place.", answer:39.4, tol:0.05, unit:"years", why:"Total years: 4 × 1 + 6 × 65 = 4 + 390 = 394. Average: 394 ÷ 10 = 39.4. Yet nobody died at 39: the average hides babies who died very young and adults who lived to 65.", wrongs:[{v:65, tol:0.5, why:"That is the age the adults reached, not the average for everyone born."},{v:33, tol:0.5, why:"You may have averaged 1 and 65 without weighting by how many people were in each group."},{v:39, tol:0.04, why:"Almost: the question asks for one decimal place. 394 ÷ 10 = 39.4."}], hint2:"Multiply each age by the number of people, add, then divide by 10."},
-    {id:"e2u25-l12-x3", after:1, type:"match", q:"Match each myth with what the evidence shows.", pairs:[
+    {id:"e2u25-l12-x2", after:2, type:"number", q:"An invented village: 10 people are born. 4 die as babies at age 1. The other 6 live to 65. What is the average age at death? Give one decimal place.", answer:39.4, tol:0.05, unit:"years", why:"Total years: 4 × 1 + 6 × 65 = 4 + 390 = 394. Average: 394 ÷ 10 = 39.4. Yet nobody died at 39: the average hides babies who died very young and adults who lived to 65.", wrongs:[{v:65, tol:0.5, why:"That is the age the adults reached, not the average for everyone born."},{v:33, tol:0.5, why:"You may have averaged 1 and 65 without weighting by how many people were in each group."},{v:39, tol:0.04, why:"Almost: the question asks for one decimal place. 394 ÷ 10 = 39.4."}], hint2:"Multiply each age by the number of people, add, then divide by 10."},
+    {id:"e2u25-l12-x3", after:2, type:"match", q:"Match each myth with what the evidence shows.", pairs:[
       ["Medieval people thought the Earth was flat","Medieval scholars accepted a round Earth; the myth grew in the 1800s","Irving, Draper and White spread the story."],
       ["Vikings wore horned helmets","No Viking-age helmet with horns has been found","The image grew in the 1800s, helped by opera costumes."],
       ["Everyone in the Middle Ages died at 30","Low averages came from child deaths; many adults lived much longer","Averages can hide very different groups."]]},
-    {id:"e2u25-l12-x4", after:2, type:"mcq", q:"How did Lorenzo Valla show in 1440 that the *Donation of Constantine* was a forgery?", options:[
+    {id:"e2u25-l12-x4", after:3, type:"mcq", q:"How did Lorenzo Valla show in 1440 that the *Donation of Constantine* was a forgery?", options:[
       {t:"He found the original document and showed it was in a different, later handwriting.", why:"His main method was not handwriting but the language of the text."},
       {t:"He showed that its Latin used words and forms from a later time.", ok:true, why:"Right. Anachronisms in the language showed it could not come from the 300s."},
       {t:"He used radiocarbon dating.", why:"Radiocarbon dating was developed in the 1900s."},
       {t:"The pope admitted it was fake.", why:"Valla’s argument came from his own study of the text."}]},
-    {id:"e2u25-l12-x5", after:2, type:"sort", q:"Which kind of misuse of history is each example?", buckets:["Cherry-picking","False analogy","Blaming a whole people"], items:[
+    {id:"e2u25-l12-x5", after:3, type:"sort", q:"Which kind of misuse of history is each example?", buckets:["Cherry-picking","False analogy","Blaming a whole people"], items:[
       {t:"A speech quotes only the letters of a ruler that praise him, and hides the critical ones.", b:0, why:"Choosing only the supporting evidence."},
       {t:"“This trade dispute is exactly like the start of a world war, so we must act now.”", b:1, why:"It claims two very different situations are the same, to push a decision."},
       {t:"“That nation has always been cruel, for a thousand years.”", b:2, why:"It blames everyone in a nation across centuries for what particular rulers or armies did."},
       {t:"An article lists three bad harvests under a king but leaves out ten good ones.", b:0, why:"Selecting evidence to support a point."}]},
-    {id:"e2u25-l12-x6", after:3, type:"order", q:"Put the myth-checking steps in order.", items:[
+    {id:"e2u25-l12-x6", after:4, type:"order", q:"Put the myth-checking steps in order.", items:[
       {t:"Stop and read sideways: see what other sources say", why:"First, don’t trust the page alone."},
       {t:"Trace the claim to its first source", why:"Find where and when the story began."},
       {t:"Question that source: who, when, why, for whom", why:"Judge the first source with Lesson 4’s questions."},
       {t:"Check what historians say, then decide", why:"Last, see whether experts treat it as settled, debated or a myth."}]},
-    {id:"e2u25-l12-x7", after:4, type:"explain", q:"A friend shares a post: “People in the Middle Ages died at 30.” Explain to your friend what is wrong with it, and how you would check a claim like this.", size:"4–5 sentences", model:"The post mixes up average life expectancy at birth with a normal adult lifespan. Many babies and young children died, which pulls the average down, but many adults who survived childhood lived into their 50s, 60s or older. For example, if 3 of 10 people die as babies and 7 live to 60, the average is about 42, though nobody died at 42. To check a claim like this, I would read what other sources say, trace it to its first source, question that source and see what historians say.", points:["Explains that child deaths lower the average","Says many adults lived much longer","Gives a simple numerical example or explanation of averages","Names steps for checking a claim"]}
+    {id:"e2u25-l12-x7", after:5, type:"explain", q:"A friend shares a post: “People in the Middle Ages died at 30.” Explain to your friend what is wrong with it, and how you would check a claim like this.", size:"4–5 sentences", model:"The post mixes up average life expectancy at birth with a normal adult lifespan. Many babies and young children died, which pulls the average down, but many adults who survived childhood lived into their 50s, 60s or older. For example, if 3 of 10 people die as babies and 7 live to 60, the average is about 42, though nobody died at 42. To check a claim like this, I would read what other sources say, trace it to its first source, question that source and see what historians say.", points:["Explains that child deaths lower the average","Says many adults lived much longer","Gives a simple numerical example or explanation of averages","Names steps for checking a claim"]}
    ],
    apply:{intro:"These tasks use the whole toolkit from this unit.",
     tasks:[
