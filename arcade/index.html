@@ -21,8 +21,8 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=1">
 <link rel="stylesheet" href="../shared/style.css?v=v254">
-<script src="../shared/catalog.js?v=v265"></script>
-<script src="../shared/engine.js?v=v265"></script>
+<script src="../shared/catalog.js?v=v266"></script>
+<script src="../shared/engine.js?v=v266"></script>
 <script src="../shared/kanjilab.js?v=v255"></script>
 <script src="../shared/jpgames.js"></script>
 <script src="../shared/theme.js?v=2"></script>
@@ -166,10 +166,20 @@
 .lb .nm{font-size:.8em;letter-spacing:.02em}
 .lb .sub{font-size:.74em;line-height:1.25;color:#3b2419}
 .lb{grid-template-columns:minmax(0,1fr)}
+/* the tiles' little pictures (Dec 2026): ChickPix scenes at 2 screen px a pixel, like the Play and learn ones but shorter
+   (drawTile sets the size); Japanese letters on them are crisp text (.tj), as in the games */
+.lb{grid-template-rows:auto auto 1fr auto;padding-top:6px}
+.lb .pic{display:block;justify-self:stretch;position:relative;height:56px;margin:0 2px 2px;border:2px solid var(--hEdge);border-radius:4px;overflow:hidden;background:#a9d18e}
+.lb .pic canvas{display:block;width:100%;height:100%;image-rendering:pixelated}
+.lb .tj{position:absolute;transform:translate(-50%,-50%);font-family:var(--body);font-weight:700;line-height:1;color:#3b2419;white-space:nowrap;pointer-events:none}
+.lb .nm{overflow-wrap:normal;word-break:normal;hyphens:none}
+/* titles never split mid-word: on narrow tiles (six to a row from 600 px) the title shrinks to fit the tile (cqi: % of its width) */
+.lb{container-type:inline-size}
+@media (min-width:600px){.lb .nm{font-size:min(.8em,10.5cqi)}}
 .lb .hi{justify-self:center;font-size:.76em;padding:3px 5px;flex-direction:column;gap:2px;white-space:normal;text-align:center;max-width:100%}
 .lb .hi i,.lb .hi b{white-space:nowrap}
 @media (max-width:599px){.lb .nm{font-size:.72em;letter-spacing:0;overflow-wrap:normal;word-break:normal}.lb .hi{font-size:.7em}}
-@media (max-width:380px){.lb .nm{font-size:.64em}}   /* FLASHCARDS fits its card on a 360 px phone */
+@media (max-width:380px){.lb .nm{font-size:min(.64em,10.5cqi)}}   /* FLASHCARDS fits its card on a 360 px phone */
 .c1{--lbc:#8fd0cc}.c2{--lbc:#b9e19c}.c3{--lbc:#f2a58a}.c4{--lbc:#ffd65c}.c5{--lbc:#f6968c}.c6{--lbc:#cfe7f7}
 /* the small game screens keep the arcade's display colours */
 .gc .art{--acc:var(--ink2);--accT:var(--scr2);--panel:var(--scr2);--panel2:var(--scr2);--ink:var(--scrInk);--soft:var(--scrSoft);--line:var(--scrLine);--gold:var(--gY);--rose:var(--gR);--ok:var(--gG);--okTint:var(--scr);position:relative}
@@ -623,7 +633,7 @@ function art(g){ return '<svg viewBox="0 0 120 70" preserveAspectRatio="xMidYMid
 function plate(key, o, id){ return key ? hiRow(key, id) : '<span class="hi"'+(id ? ' id="'+id+'"' : '')+'><span class="fp">'+((o && o.row) || "No score")+'</span></span>'; }
 function card(mode, name, key, sub, c, o){
   o = o || {}; var tag = o.href ? 'a' : 'button', at = o.href ? ' href="'+o.href+'"' : ' type="button" data-mode="'+mode+'"', id = "lb-"+mode;
-  return '<'+tag+' class="gc lb '+c+'"'+at+' aria-labelledby="'+id+'-n" aria-describedby="'+id+'-s '+id+'-p"><span class="nm" id="'+id+'-n">'+esc(name)+'</span><span class="sub" id="'+id+'-s">'+sub+'</span>'+plate(key, o, id+'-p')+'</'+tag+'>';
+  return '<'+tag+' class="gc lb '+c+'"'+at+' aria-labelledby="'+id+'-n" aria-describedby="'+id+'-s '+id+'-p"><span class="pic" aria-hidden="true"><canvas width="'+TC+'" height="'+TH+'" data-tile="'+mode+'"></canvas></span><span class="nm" id="'+id+'-n">'+esc(name)+'</span><span class="sub" id="'+id+'-s">'+sub+'</span>'+plate(key, o, id+'-p')+'</'+tag+'>';
 }
 function learnCard(mode, name, key, sub, acc, tag, o){
   var at = ' href="'+o.href+'"'+(o.retro ? ' data-retro="'+o.retro+'"' : ''), id = "lc-"+mode;
@@ -958,6 +968,186 @@ function bugCode(c, left){
       X += f[0].length + 1; } });
   o.style.backgroundImage = "url(" + cv.toDataURL() + ")"; o.style.backgroundSize = Wd + "px " + Hd + "px";
 }
+/* Lesson games and Japanese tiles (Dec 2026): a small picture on top of each compact tile, one set with the Play and learn
+   pictures: ChickPix scenes at 2 screen px a pixel (TS), TH art px high and as wide as the tile (about 43 px on a 360 px
+   phone); the scene sits in a TC px core in the middle and its background runs on to the edges. Nothing here is new art:
+   the chick (with the Prize Counter hat, worn()) and Mugi are ChickPix's; the sky, hills, fence and path are Kana Keys'
+   and Particle Pop's (kanakeys.js scene(), fence()); the barn wall and straw, eggs, baby chick, nest box, music note and
+   sparkle are Pair Up's (pairup.js barn(), EGG, EGG_CRACK, SHADES, BABY, FLUFF, NOTE, SPARK, nestBox()); the fox is Kana
+   Keys' (FOX_TOP, FOX_LEGS.idle, FOX_PAL); the soap bubbles are Particle Pop's (pop.js bubble()); the parchment sign is
+   Kana Keys' (sign()); the crates and count-in lamps are Syllable Stomp's; the night screen is the arcade's (lnight);
+   Nori the tuxedo cat is Coop Corners' (CAT_FRONT with CAT_PAL[2]); the subject icons are Which Came First?'s (ICONS);
+   the time bar is the hub's own (.tbar). Japanese letters are crisp HTML over the picture, as in the games. */
+var TS = 2, TH = 28, TC = 42;
+var T_FOX = [".............KK....KK...", "............KdK....KdK..", "...........KdAAK..KAAdK.", "..........KAAAAAKKAAAAAK", ".KKKK.....KAAAAAAAAAAAAK",
+  "KwwwwKK...KAAEEAAAAEEAAK", "KwwwwAAKK.KwAEHAAAAEHAwK", "KwwAAAAaK.KwPwAAKKAAwPwK", ".KKAAAAaKKKwwwwwwwwwwwK.", "...KKAAAAAAKwwwwwwwwwK..",
+  "...KAAAAAAAAKwwwwwwwK...", "..KAAAAAAAAAAwwwwwwwK...", "..KAAAAAAAAAAAwwwwwAK...", "...KAAAAAAAAAAAAAAAK....", "...KAAAKKKKKKKAAAAAK....",
+  "...KAAKAAK...KAAKAAK....", "...KddKddK...KddKddK....", "...KKKKKKK...KKKKKKK...."];
+var T_FOXPAL = {A: "#ec7a3c", a: "#cf5f2a", w: "#fff6e0", d: "#5a3328", E: "#2b1a12", H: "#fffcf0", P: "#f6968c", K: "#3b2419"};
+var T_EGG = ["...OOOO...", "..OHBBBO..", ".OHHBBBBO.", ".OHBBBBSO.", "OHBBBBBBSO", "OBBBBDBBSO", "OBBBBBBBSO", "ODBBBBBDSO", "OBBBBBBSSO", "OBBBDBBSSO", ".OSBBBSSO.", "..OSSSSO..", "...OOOO..."];
+var T_CRACK = T_EGG.map(function(r, y){ return y === 5 ? "OBOBOBOBSO" : y === 6 ? "OOBOBOBOOO" : r; });
+var T_SHADES = [{B: "#fff7e3", H: "#ffffff", S: "#e6d3b3", D: "#fff7e3"}, {B: "#d7f0f2", H: "#f2feff", S: "#a8d2d6", D: "#d7f0f2"},
+  {B: "#f4dcc0", H: "#fff2e0", S: "#d9b48f", D: "#f4dcc0"}, {B: "#efe2cc", H: "#fcf5e8", S: "#d4bfa0", D: "#b89670"}];
+var T_BABY = ["......OO.O......", ".....OYYOYO.....", "......OYYO......", "....OOOYYOOO....", "...OYYYYYYYYO...", "..OYYYYYYYYYYO..", ".OYYYYYYYYYYYYO.", ".OYYEWYYYYEWYYO.", ".OYYEEYYYYEEYYO.", ".OCYYYYBBYYYYCO.", "OYOYYYYBBYYYYOYO", ".OYOYYYYYYYYOYO."];
+var T_BASE = {O: "#3b2419", E: "#2b1a12", B: "#f28434", C: "#f6968c", W: "#fffcf0"};
+var T_NOTE = ["..OOO", "..O.O", "..O.O", "OOO..", "OOO.."], T_SPARK = ["..G..", "..O..", "GOOOG", "..O..", "..G.."];
+var T_Q = [".###.", "#...#", "....#", "...#.", "..#..", ".....", "..#.."];   /* the shell's "?" (retro.js, 5 x 7) */
+var T_NORI = {A: "#4a3c3c", a: "#3a2e2e", w: "#fff6e0", E: "#f0c040", H: "#fff6c0", P: "#f6968c", K: "#1e1414"};
+var T_ICON = {code: ["............", "............", "...+....+...", "..+....+.+..", ".+....+...+.", "+....+.....+", ".+..+.....+.", "..++.....+..", "...+....+..."],
+  paint: ["............", "...######...", "..#......#..", ".#.--..++.#.", ".#.--..++.#.", ".#........#.", ".#.**...#..", ".#.**..#....", "..#....#....", "...#####...."],
+  book: ["............", ".**.....**..", ".*###.###*..", ".*###.###*..", ".*#s#.#s#*..", ".*###.###*..", ".*#s#.#s#*..", ".*###.###*..", ".*###.###*..", ".****.****.."]};
+function tpal(o){ var p = {}, k; for (k in T_BASE) p[k] = T_BASE[k]; for (k in o) p[k] = o[k]; return p; }
+/* a pixel grid mirrored left to right (the fox comes in from the right, as in Kana Keys) */
+function tgridR(CP, rows, X, Y, pal){ rows.forEach(function(r, j){ for (var i = 0; i < r.length; i++){ var col = pal[r[i]]; if (col) CP.px(X + r.length - 1 - i, Y + j, 1, 1, col); } }); }
+function tchick(CP, x, X, Y, spr){ CP.shadow(X + 10, Y + 19, 7, 1); worn(x, spr || CP.sprites().chick, X, Y); }
+/* Kana Keys' and Particle Pop's day: the sky from blue to pale in steps, two hills, the grass; path: Kana Keys' dirt path */
+function tday(CP, W, gy, path){
+  var S = ["#8fd0f0", "#a6daf3", "#bde3f6", "#d1ecf8", "#e3f4fb"], b = Math.ceil(gy / S.length);
+  S.forEach(function(c, i){ CP.px(0, i * b, W, b, c); });
+  for (var X = 0; X < W; X++){ var h2 = Math.round(4 + 2 * Math.sin(X / 9)), h1 = Math.round(2 + 2 * Math.sin(X / 7 + 2)); CP.px(X, gy - h2, 1, h2, "#8cc477"); if (h1 > 0) CP.px(X, gy - h1, 1, h1, "#a9d68c"); }
+  CP.px(0, gy, W, TH - gy, "#5e9a4c"); CP.px(0, gy, W, 2, "#7fb069");
+  for (X = 2; X < W; X += 7){ CP.px(X, gy - 1, 1, 2, "#a9d18e"); CP.px(X + 2, gy - 2, 1, 3, "#a9d18e"); }
+  if (path){ CP.px(0, path, W, 4, "#c9a874"); for (X = 3; X < W; X += 9) CP.px(X, path + 1 + (X % 2), 2, 1, "#b08d5c"); }
+  for (X = 5; X < W; X += 11) CP.px(X, TH - 2 - (X % 3), 2, 1, "#4c8640");
+}
+/* Kana Keys' fence: two rails and posts every 16 px */
+function tfence(CP, W, y){ var K = CP.C.K; CP.px(0, y + 3, W, 3, K); CP.px(0, y + 9, W, 3, K); CP.px(0, y + 3, W, 2, "#a87650"); CP.px(0, y + 9, W, 2, "#a87650");
+  for (var X = 4; X < W; X += 16){ CP.px(X - 1, y - 1, 5, 16, K); CP.px(X, y, 3, 15, "#c08a5c"); CP.px(X + 2, y, 1, 15, "#8c5c3e"); } }
+/* Pair Up's coop: the plank wall, the beam, the straw floor */
+function tbarn(CP, W, wall){
+  CP.px(0, 0, W, wall, "#7a4e34"); for (var y = 5; y < wall; y += 7) CP.px(0, y, W, 1, "#66402a");
+  for (var X = 9; X < W; X += 24) CP.px(X, 0, 1, wall, "rgba(43,26,18,.25)");
+  CP.px(0, wall, W, 1, "#3b2419"); CP.px(0, wall + 1, W, 1, "#8c5c3e"); CP.px(0, wall + 2, W, TH - wall - 2, "#e6ca85");
+  CP.px(0, wall + 6, W, 1, "#d9ba71"); for (var i = 0; i < 8; i++) CP.px((i * 23 + 5) % (W - 3), wall + 3 + (i * 5) % (TH - wall - 4), 3, 1, "#c9a557");
+}
+/* the arcade's night screen with its dotted sky, Syllable Stomp's fence and grass */
+function tnight(CP, W, fence){ var wood = "#8c5c3e", woodDk = "#6e4630";
+  CP.px(0, 0, W, TH, "#2b1a12"); for (var y = 2; y < TH; y += 6) for (var d = 2 + ((y / 6) % 2) * 4; d < W; d += 8) CP.px(d, y, 1, 1, "#3f2a1f");
+  if (fence){ CP.px(0, 15, W, 2, woodDk); CP.px(0, 21, W, 2, woodDk); for (var p = 3; p < W; p += 16){ CP.px(p, 12, 3, 14, woodDk); CP.px(p + 1, 13, 1, 1, wood); } }
+  CP.px(0, 25, W, 2, "#5e9e58"); CP.px(0, 27, W, 1, "#3f7a46"); for (var gx = 1; gx < W; gx += 5) CP.px(gx, 24, 1, 1, "#86c072"); }
+/* Kana Keys' parchment sign in its wooden frame (w x h), on two ropes from the top when hung */
+function tsign(CP, X, Y, w, h, hung){ var K = CP.C.K;
+  if (hung){ CP.px(X + 3, 0, 1, Y, "#6b4a36"); CP.px(X + w - 4, 0, 1, Y, "#6b4a36"); }
+  CP.px(X, Y + 1, w, h, "#1a0f0a"); CP.px(X, Y, w, h, K); CP.px(X + 1, Y + 1, w - 2, h - 2, "#a87650"); CP.px(X + 1, Y + 1, w - 2, 1, "#c08a5c");
+  CP.px(X + 2, Y + 2, w - 4, h - 4, "#f6ead2"); CP.px(X + 2, Y + h - 3, w - 4, 1, "#e8d6b6");
+  if (hung){ CP.px(X + 2, Y - 1, 3, 2, "#e9c46a"); CP.px(X + w - 5, Y - 1, 3, 2, "#e9c46a"); } }
+/* Particle Pop's soap bubble */
+function tbubble(x, X, Y, r, tint){
+  function circ(cx, cy, rr){ x.beginPath(); x.arc(Math.round(cx), Math.round(cy), rr, 0, Math.PI * 2); x.fill(); }
+  x.fillStyle = tint[1]; circ(X, Y, r); x.fillStyle = tint[0]; circ(X, Y, r - 1.5);
+  x.fillStyle = "rgba(255,255,255,.35)"; circ(X - r * .15, Y - r * .15, r * .62); x.fillStyle = tint[0]; circ(X + r * .08, Y + r * .1, r * .55);
+  x.fillStyle = "#ffffff"; x.fillRect(Math.round(X - r * .55), Math.round(Y - r * .5), 2, 1); x.fillRect(Math.round(X - r * .62), Math.round(Y - r * .36), 1, 2);
+}
+var T_TINTS = [["#bfe8f5", "#5fb3c9"], ["#ffd3e1", "#d87a9a"], ["#fff1b0", "#d6ad3c"], ["#c9f0d4", "#5fae7a"], ["#e3d7ff", "#8f78c9"]];
+/* Syllable Stomp's crate (gold when it is the one) */
+function tcrate(CP, X, Y, w, h, on){ var K = CP.C.K; CP.px(X, Y, w, h, on ? "#ecaa3e" : K); CP.px(X + 1, Y + 1, w - 2, h - 2, on ? "#ffd65c" : "#8c5c3e"); CP.px(X + 2, Y + h - 3, w - 4, 1, on ? "#ecaa3e" : "#6e4630"); }
+/* an egg on Pair Up's straw ring */
+function tegg(CP, X, Y, rows, shade){ CP.px(X - 2, Y + 12, 14, 3, "#c99b3b"); CP.px(X, Y + 11, 10, 2, "#ffd65c"); pgrid(CP, rows, X, Y, tpal(T_SHADES[shade])); }
+/* Pair Up's answer plate (gold when picked) */
+function tplate(CP, X, Y, w, h, on){ CP.px(X, Y, w, h, on ? "#ffd65c" : "#3b2419"); CP.px(X + 1, Y + 1, w - 2, h - 2, on ? "#fff8db" : "#fffaf2"); }
+function tnote(CP, X, Y){ pgrid(CP, T_NOTE, X, Y, {O: "#ffd65c"}); }
+function tspark(CP, X, Y){ pgrid(CP, T_SPARK, X, Y, {O: "#fffcf0", G: "#ffd65c"}); }
+var TPIC = {
+  /* Practice: the chick beside a question card on a post */
+  practice: function(CP, x, W, x0){ tday(CP, W, 19);
+    CP.px(x0 + 31, 14, 3, 11, CP.C.K); CP.px(x0 + 32, 14, 1, 10, "#8a5636");
+    tsign(CP, x0 + 24, 2, 17, 13); pgrid(CP, T_Q, x0 + 30, 5, {"#": "#8a3a22"});
+    tchick(CP, x, x0 + 1, 7, CP.sprites().happy); },
+  /* Flashcards: a fanned stack of parchment cards on the coop wall, the front one asking "?" */
+  cards: function(CP, x, W, x0){ tbarn(CP, W, 21);
+    tsign(CP, x0 + 3, 6, 15, 18); CP.px(x0 + 6, 11, 8, 1, "#a99d95"); CP.px(x0 + 6, 14, 6, 1, "#a99d95");
+    tsign(CP, x0 + 24, 5, 15, 18); CP.px(x0 + 27, 10, 8, 1, "#a99d95"); CP.px(x0 + 27, 13, 9, 1, "#a99d95");
+    tsign(CP, x0 + 13, 2, 16, 20); pgrid(CP, T_Q, x0 + 19, 8, {"#": "#8a3a22"});
+    tspark(CP, x0 + 35, 0); },
+  /* Blitz: the hub's time bar running down, the chick dashing along Kana Keys' path */
+  blitz: function(CP, x, W, x0){ tday(CP, W, 17, 21); var K = CP.C.K, bw = W - 4, f = Math.round((bw - 2) * .6);
+    CP.px(2, 1, bw, 5, K); CP.px(3, 2, bw - 2, 3, "#22140e");
+    for (var X = 3; X < 3 + f; X += 5) CP.px(X, 2, Math.min(4, 3 + f - X), 3, "#7fb069");
+    [[13, 7], [17, 9], [21, 6]].forEach(function(l){ CP.px(x0 + 9 - l[1], l[0], l[1], 1, "#fffcf0"); });
+    CP.px(x0 + 9, 24, 3, 2, "#e8d6b6"); CP.px(x0 + 6, 23, 2, 2, "#e8d6b6");
+    tchick(CP, x, x0 + 13, 7, CP.sprites().step); tspark(CP, x0 + 36, 10); },
+  /* Survival: three eggs on the coop's straw, the last one cracked */
+  survival: function(CP, x, W, x0){ tbarn(CP, W, 15);
+    tegg(CP, x0 + 3, 10, T_EGG, 0); tegg(CP, x0 + 16, 10, T_EGG, 1); tegg(CP, x0 + 29, 10, T_CRACK, 3); },
+  /* Boss Battle: the chick faces Nori, the tuxedo cat, at night; the boss's bar is nearly empty */
+  boss: function(CP, x, W, x0){ tnight(CP, W); var K = CP.C.K;
+    CP.px(x0 + 22, 1, 19, 4, K); CP.px(x0 + 23, 2, 17, 2, "#3f2a1f"); CP.px(x0 + 23, 2, 6, 2, "#e0583a");
+    CP.shadow(x0 + 31, 25, 8, 1); pgrid(CP, PIC_CAT, x0 + 22, 6, T_NORI);
+    tspark(CP, x0 + 19, 8); tchick(CP, x, x0, 6); },
+  /* Course Mix: cards from different subjects (the subject tags' colors, Which Came First?'s icons) */
+  mix: function(CP, x, W, x0){ var K = CP.C.K;
+    for (var X = 0, n = 0; X < W; X += 20, n++){ CP.grass(X, -6, n); CP.grass(X, 14, n + 9); }
+    [["code", "#a9d18e", 1, 6], ["paint", "#c0a8cc", 13, 3], ["book", "#86b9e0", 25, 7]].forEach(function(c){ var X = x0 + c[2], Y = c[3];
+      CP.px(X + 1, Y + 18, 15, 1, "rgba(59,36,25,.25)"); CP.px(X, Y, 16, 18, K); CP.px(X + 1, Y + 1, 14, 16, c[1]); CP.px(X + 1, Y + 1, 14, 1, "#fffcf0");
+      pgrid(CP, T_ICON[c[0]], X + 2, Y + 4, {"#": K, "+": K, "*": K, "-": K, "s": K}); }); },
+  /* Kana Rain: kana bubbles drift down past the chick, who holds up the Dye Shed basket */
+  rain: function(CP, x, W, x0, J){ tday(CP, W, 19); var K = CP.C.K, cx = x0 + 21, by = 3;
+    tbubble(x, x0 + 5, 8, 5.5, T_TINTS[0]); tbubble(x, x0 + 37, 14, 5.5, T_TINTS[1]); J("あ", x0 + 5, 8, 12); J("か", x0 + 37, 14, 12);
+    tchick(CP, x, cx - 10, 8);
+    CP.px(cx - 9, by, 18, 5, "#b0773f"); for (var w = cx - 7; w < cx + 8; w += 3) CP.px(w, by + 1, 1, 3, "#8a5636"); CP.px(cx - 8, by + 2, 16, 1, "#8a5636");
+    CP.px(cx - 9, by, 18, 1, K); CP.px(cx - 9, by + 4, 18, 1, K); CP.px(cx - 9, by, 1, 5, K); CP.px(cx + 8, by, 1, 5, K); },
+  /* Kana Keys: the chick fires a seed at the fox trotting in along the path */
+  type: function(CP, x, W, x0){ tday(CP, W, 17, 22);
+    tchick(CP, x, x0 - 1, 7); CP.px(x0 + 15, 13, 2, 2, "rgba(255,214,92,.55)"); CP.px(x0 + 18, 12, 3, 3, "#f2cf6b"); CP.px(x0 + 19, 13, 1, 1, CP.C.K);
+    CP.shadow(x0 + 32, 26, 9, 1); tgridR(CP, T_FOX, x0 + 20, 8, T_FOXPAL); },
+  /* Word Sprint: a word on Kana Keys' hanging sign, the chick racing to answer */
+  sprint: function(CP, x, W, x0, J){ tday(CP, W, 18, 22);
+    tsign(CP, x0, 3, 24, 13, true); J("ことば", x0 + 12, 9.5, 10);
+    [[15, 5], [19, 7]].forEach(function(l){ CP.px(x0 + 22 - l[1], l[0] + 3, l[1], 1, "#fffcf0"); });
+    tchick(CP, x, x0 + 22, 6, CP.sprites().step); },
+  /* Kanji Match: a kanji card and its readings on Pair Up's plates, the right one picked */
+  match: function(CP, x, W, x0, J){ tbarn(CP, W, 22);
+    tsign(CP, x0 + 1, 3, 19, 19); J("字", x0 + 10.5, 12, 22);
+    tplate(CP, x0 + 23, 2, 18, 7, false); tplate(CP, x0 + 23, 10, 18, 7, true); tplate(CP, x0 + 23, 18, 18, 7, false);
+    CP.px(x0 + 27, 5, 10, 1, "#a99d95"); CP.px(x0 + 27, 21, 10, 1, "#a99d95"); J("じ", x0 + 32, 13.5, 11); },
+  /* Pair Up: a nest box with a baby chick peeking out and its kanji on the nameplate, an egg on the straw */
+  pairs: function(CP, x, W, x0, J){ tbarn(CP, W, 17); var K = CP.C.K, bx = x0 + 1, bw = 22;
+    CP.px(bx - 1, 0, bw + 2, 20, K); CP.px(bx, 0, bw, 19, "#a8744f"); CP.px(bx + 2, 1, bw - 4, 15, "#2b1a12"); CP.px(bx + 2, 1, bw - 4, 1, "#1e120c");
+    pgrid(CP, T_BABY, bx + 3, 2, tpal({Y: "#ffd65c", S: "#ecaa3e", H: "#fff3b8"}));
+    CP.px(bx + 2, 14, bw - 4, 2, "#d9a640"); for (var sx = bx + 3; sx < bx + bw - 3; sx += 5) CP.px(sx, 13, 3, 2, "#ffd65c");
+    CP.px(bx + 2, 19, 18, 9, K); CP.px(bx + 3, 20, 16, 7, "#fffaf2"); J("山", bx + 11, 23.5, 12);
+    tegg(CP, x0 + 29, 9, T_EGG, 2); tspark(CP, x0 + 36, 1); },
+  /* Particle Pop: は and が bubbles over the chick */
+  pop: function(CP, x, W, x0, J){ tday(CP, W, 19);
+    tbubble(x, x0 + 6, 9, 6.5, T_TINTS[0]); tbubble(x, x0 + 36, 7, 6.5, T_TINTS[1]); tbubble(x, x0 + 21, 3, 2.5, T_TINTS[4]);
+    J("は", x0 + 6, 9, 13); J("が", x0 + 36, 7, 13); tchick(CP, x, x0 + 11, 8, CP.sprites().happy); },
+  /* Sentence Builder: word crates in a row, the middle one hopping into its place (Syllable Stomp's crates and hop) */
+  build: function(CP, x, W, x0, J){ tday(CP, W, 17); tfence(CP, W, 9);
+    tcrate(CP, x0, 17, 15, 9, false); tcrate(CP, x0 + 27, 17, 15, 9, false); tcrate(CP, x0 + 16, 7, 10, 9, true);
+    CP.px(x0 + 16, 25, 10, 1, "rgba(59,36,25,.35)");
+    for (var t = .2; t < .9; t += .2) CP.px(Math.round(x0 + 15 - 6 * Math.cos(Math.PI * t)), Math.round(16 - 6 * Math.sin(Math.PI * t)), 1, 1, "#ffd65c");
+    J("ねこ", x0 + 7.5, 21.5, 10); J("が", x0 + 21, 11.5, 10); J("いる", x0 + 34.5, 21.5, 10); },
+  /* Listening Booth: music notes over the chick, and the answer plates, the right one picked */
+  listen: function(CP, x, W, x0, J){ tbarn(CP, W, 21);
+    tchick(CP, x, x0, 8, CP.sprites().happy); tnote(CP, x0 + 15, 1); tnote(CP, x0 + 19, 6);
+    tplate(CP, x0 + 25, 4, 16, 8, false); tplate(CP, x0 + 25, 14, 16, 8, true); J("いぬ", x0 + 33, 8, 10); J("ねこ", x0 + 33, 18, 10); },
+  /* Echo Booth: Mugi says a line from behind Kana Keys' fence, the chick says it back */
+  echo: function(CP, x, W, x0){ tday(CP, W, 17);
+    x.drawImage(CP.sprites().mugi, x0 + 1, 1); tfence(CP, W, 13);
+    tnote(CP, x0 + 20, 2); tnote(CP, x0 + 15, 7); tchick(CP, x, x0 + 22, 8, CP.sprites().wings); },
+  /* Beat Challenge: Syllable Stomp's count-in lamps (1, 2, 3 lit, 4 orange) and the chick hopping on the beat */
+  beat: function(CP, x, W, x0){ tnight(CP, W, true); var K = CP.C.K;
+    for (var i = 0; i < 4; i++){ var X = x0 + 21 + i * 5; CP.px(X, 3, 5, 6, K); CP.px(X + 1, 4, 3, 4, i === 3 ? "#f28434" : "#ffd65c"); }
+    tnote(CP, x0 + 25, 13); tnote(CP, x0 + 33, 16);
+    CP.shadow(x0 + 10, 25, 6, 1); worn(x, CP.sprites().wings, x0, 3); },
+  /* Kanji Lab: a missed kanji on its card and the cracked egg from Pair Up, with a sparkle (it comes back to learn) */
+  lab: function(CP, x, W, x0, J){ tbarn(CP, W, 18);
+    tsign(CP, x0 + 1, 2, 21, 20); J("漢", x0 + 11.5, 12, 22);
+    tegg(CP, x0 + 28, 10, T_CRACK, 3); tspark(CP, x0 + 35, 2); }
+};
+function drawTile(CP, c){
+  var box = c.parentNode, bw = box && box.clientWidth, f = TPIC[c.getAttribute("data-tile")], x = c.getContext && c.getContext("2d");
+  if (!bw || !f || !x) return;
+  var W = Math.max(TC, Math.ceil(bw / TS)), ml = Math.floor((bw - W * TS) / 2), x0 = Math.floor((W - TC) / 2), J = [];
+  c.width = W; c.height = TH; c.style.width = (W * TS) + "px"; c.style.height = (TH * TS) + "px"; c.style.marginLeft = ml + "px";
+  CP.use(x); x.clearRect(0, 0, W, TH);
+  f(CP, x, W, x0, function(t, X, Y, sz){ J.push('<span class="tj" lang="ja" style="left:'+(ml + X * TS)+'px;top:'+(Y * TS)+'px;font-size:'+sz+'px">'+t+'</span>'); });
+  var o = box.querySelector(".tjs"); if (o) o.parentNode.removeChild(o);
+  if (J.length){ o = document.createElement("span"); o.className = "tjs"; o.setAttribute("aria-hidden", "true"); o.innerHTML = J.join(""); box.appendChild(o); }
+  c._w = bw;
+}
+function drawTiles(force){ var CP = window.ChickPix; if (!CP) return;
+  try { ICA.$$("canvas[data-tile]").forEach(function(c){ var w = c.parentNode && c.parentNode.clientWidth; if (w && (force || w !== c._w)) drawTile(CP, c); }); } catch(e){} }
 function drawPics(){
   var CP = window.ChickPix; if (!CP) return;
   try {
@@ -966,12 +1156,14 @@ function drawPics(){
       if (c.hasAttribute("data-learn")) return drawLearn(CP, c);
       CP.use(x); ({coop: picCoop, color: picColor}[c.getAttribute("data-pic")] || picColor)(CP, x, c); });
   } catch(e){}
+  drawTiles(true);
 }
 var fenceW = 0, learnW = 0;
 window.addEventListener("resize", function(){ var CP = window.ChickPix; if (!CP) return;
   var f = document.getElementById("fence"); if (f && Math.abs(f.clientWidth - fenceW) > 8){ fenceW = f.clientWidth; try { drawFence(CP, f); } catch(e){} }
   var l = document.querySelector("canvas[data-learn]"), w = l && l.parentNode.clientWidth;
-  if (w && w !== learnW){ learnW = w; try { ICA.$$("canvas[data-learn]").forEach(function(c){ drawLearn(CP, c); }); } catch(e){} } });
+  if (w && w !== learnW){ learnW = w; try { ICA.$$("canvas[data-learn]").forEach(function(c){ drawLearn(CP, c); }); } catch(e){} }
+  drawTiles(); });
 /* a game group's open/closed state, remembered on this device. Japanese starts open for learners of Japanese. */
 function grpOpen(k){ try { var v = localStorage.getItem("itchick-arcade-grp-" + k); if (v) return v === "1"; } catch(e){} return k !== "jp" || (ICA.load().tracks || []).indexOf("e3") > -1 || !(ICA.load().tracks || []).length; }
 function topicsLabel(){ var n = picked.length; return n ? String(n) : "none yet"; }
@@ -2454,7 +2646,7 @@ app.addEventListener("click", function(e){
   if (!furiOn() && (t = e.target.closest(".stage")) && t.querySelector(".qsub") && !e.target.closest("button")){ t.querySelector(".qsub").classList.toggle("peek"); return; }
   if ((t = e.target.closest("[data-grp]"))){ var gk = t.getAttribute("data-grp"), on = t.getAttribute("aria-expanded") !== "true", gb = document.getElementById(t.getAttribute("aria-controls"));
     try { localStorage.setItem("itchick-arcade-grp-" + gk, on ? "1" : "0"); } catch(x){}
-    t.setAttribute("aria-expanded", String(on)); t.querySelector("span").textContent = on ? "Hide" : "Show 11 games"; if (gb) gb.hidden = !on; beep("tap"); return; }
+    t.setAttribute("aria-expanded", String(on)); t.querySelector("span").textContent = on ? "Hide" : "Show 11 games"; if (gb) gb.hidden = !on; if (on) drawTiles(); beep("tap"); return; }
   if (e.target.closest("[data-today]")){ startToday(); return; }
   if (e.target.closest("#tk-practice")){ launch("practice"); return; }
   if (e.target.closest("#tk-cards")){ launch("cards"); return; }
