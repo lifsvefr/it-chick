@@ -21,8 +21,8 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=1">
 <link rel="stylesheet" href="../shared/style.css?v=v254">
-<script src="../shared/catalog.js?v=v267"></script>
-<script src="../shared/engine.js?v=v267"></script>
+<script src="../shared/catalog.js?v=v268"></script>
+<script src="../shared/engine.js?v=v268"></script>
 <script src="../shared/kanjilab.js?v=v255"></script>
 <script src="../shared/jpgames.js"></script>
 <script src="../shared/theme.js?v=2"></script>
@@ -1234,7 +1234,7 @@ function grpLabel(open){ var n = LANG_N[langNow()]; return open ? "Hide" : "Show
 function langSwitch(){ var l = langNow();
   return '<div class="lsw"><div class="lseg" role="group" aria-label="Language to learn">'+
     '<button type="button" data-lang="ja" aria-pressed="'+(l === "ja")+'">Japanese</button><button type="button" data-lang="en" aria-pressed="'+(l === "en")+'">English</button></div>'+
-    '<p class="lvl" id="lang-lvl"'+(l === "en" ? '' : ' hidden')+'>Upper-intermediate (B2) English, made for adult learners. <span lang="ja">英検準1級レベル</span></p></div>'; }
+    '<p class="lvl" id="lang-lvl"'+(l === "en" ? '' : ' hidden')+'>Upper-intermediate (B2) English. <span lang="ja">英検準1級レベル</span></p></div>'; }
 function langTiles(){
   if (langNow() === "en") return card("stress","Syllable Stomp","stress",'<span aria-hidden="true">REcord or reCORD?</span><span class="sr-only">Record, the noun, or record, the verb?</span> Tap the strong syllable',"c6",{href:"stress.html"})+
     '<p class="lsoon">More English games are coming: Spelling Keys, Preposition Pop, Word Sprint, Pair Up, Collocation Match and more.</p>';
