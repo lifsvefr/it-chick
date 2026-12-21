@@ -24,8 +24,8 @@
 <link rel="stylesheet" href="../shared/fonts.css?v=1">
 <link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&family=Zen+Kurenaido&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../shared/style.css?v=v254">
-<script src="../shared/catalog.js?v=v270"></script>
-<script src="../shared/engine.js?v=v270"></script>
+<script src="../shared/catalog.js?v=v271"></script>
+<script src="../shared/engine.js?v=v271"></script>
 <script src="../shared/theme.js?v=2"></script>
 <script src="../shared/prizes.js?v=7"></script>
 <script src="props.js?v=145"></script>
@@ -82,7 +82,6 @@ var curPart = "learn";
 
 function setTitle(t){ document.title = t === "Courses" ? "Courses · IT CHICK Academy" : t + " · Courses"; bar.querySelector(".title").textContent = t; }
 function trackOf(id){ return ICA.tracks[id]; }
-function tlabel(t){ return t.elective ? "Elective" : "Track "+t.n; }
 function lessonIndex(l){ var ls = ICA.unitLessons(l.unit); return ls.indexOf(l); }
 
 /* ---------- track list ---------- */
@@ -155,14 +154,14 @@ app.addEventListener("click", function(e){
 function track(id){
   var t = trackOf(id); setTitle(t.name);
   var units = ICA.units.filter(function(u){ return u.track === id; });
-  var h = '<div class="stack"><a href="#" class="small">← All tracks</a><div><span class="chip '+t.cls+'">'+tlabel(t)+'</span><h1 style="margin-top:6px">'+esc(t.name)+'</h1><p class="muted">'+esc(t.blurb)+'</p><p class="small muted" style="margin-top:6px"><b>Built from:</b> '+esc(t.basis)+'</p></div>';
+  var h = '<div class="stack"><a href="#" class="small">← All tracks</a><div><h1>'+esc(t.name)+'</h1><p class="muted">'+esc(t.blurb)+'</p><p class="small muted" style="margin-top:6px"><b>Built from:</b> '+esc(t.basis)+'</p></div>';
   if (id === "e3" && storyList().length) h += '<a class="tile storytile" href="#story"><span class="ic" aria-hidden="true"><img src="../shared/cast/cat/smug.webp" alt="" width="34" style="width:34px;height:auto"></span><span class="tx"><span class="tt">Kamome House: the story so far</span><span class="st">One short, optional episode per unit, written by Mugi. '+storyList().filter(function(e){ return storyRead(e.unit); }).length+' of '+storyList().length+' read.</span></span></a>';
   if (id === "e3" && window.JLAB_COUNT !== 0) h += '<a class="tile" href="../labs/jlpt.html"><span class="ic" aria-hidden="true">📝</span><span class="tx"><span class="tt">JLPT Practice Room</span><span class="st">Short practice tests in the JLPT format (N5–N3), with explanations. In the Labs.</span></span></a>';
   if (id === "t2") h += '<a class="tile" href="../labs/chick.html"><span class="ic" aria-hidden="true">🐥</span><span class="tx"><span class="tt">Chick Code</span><span class="st">New to code? Watch each idea run, one line at a time, then try it yourself by guiding the IT Chick. From arrow buttons to typed Python. In the Labs.</span></span></a>';
   if (units.length && ICA.checkpointQs(units[0].id).length) h += placeTile(id);
   var pl = placed(id), outN = pl && pl.tested ? pl.n : 0;
   var G = t.groups || [], gi = function(u){ for (var i = 0; i < G.length; i++) if (u.n >= G[i].from && u.n <= G[i].to) return i; return -1; }, lastG = -2;
-  if (units.length) h += '<div class="stack">'+units.map(function(u){ var g = gi(u), head = ''; if (G.length && g !== lastG) { lastG = g; if (g >= 0) head = '<h2 class="ugrp">'+esc(G[g].name)+' <span class="small muted">· Units '+G[g].from+'–'+G[g].to+'</span></h2>'; } var p = ICA.unitProgress(u.id), pct = p.total ? Math.round(p.done/p.total*100) : 0; return head+'<a class="tile" href="#'+u.id+'"><span class="ic" aria-hidden="true">'+u.icon+'</span><span class="tx"><span class="tt">Unit '+u.n+' · '+esc(u.title)+'</span><span class="st">'+esc(u.blurb)+'</span><span class="st">'+p.done+' of '+p.total+' lessons done'+(u.n < outN ? ' · <b>tested out</b>' : pl && u.n === pl.n ? ' · <b>your starting point</b>' : '')+'</span></span><span class="ring" style="--p:'+pct+'"><span>'+pct+'%</span></span></a>'; }).join("")+'</div>';
+  if (units.length) h += '<div class="stack">'+units.map(function(u){ var g = gi(u), head = ''; if (G.length && g !== lastG) { lastG = g; if (g >= 0) head = '<h2 class="ugrp">'+esc(G[g].name)+'</h2>'; } var p = ICA.unitProgress(u.id), pct = p.total ? Math.round(p.done/p.total*100) : 0; return head+'<a class="tile" href="#'+u.id+'"><span class="ic" aria-hidden="true">'+u.icon+'</span><span class="tx"><span class="tt">Unit '+u.n+' · '+esc(u.title)+'</span><span class="st">'+esc(u.blurb)+'</span><span class="st">'+p.done+' of '+p.total+' lessons done'+(u.n < outN ? ' · <b>tested out</b>' : pl && u.n === pl.n ? ' · <b>your starting point</b>' : '')+'</span></span><span class="ring" style="--p:'+pct+'"><span>'+pct+'%</span></span></a>'; }).join("")+'</div>';
   var cap = ICA.capstones[id];
   if (cap){ var cs = ICA.load().lessons[cap.id] || {}, cdone = Object.keys(cs.apply || {}).filter(function(k){ return cs.apply[k]; }).length;
     h += '<h2>Capstone project</h2><a class="tile" href="#'+cap.id+'"><span class="ic" aria-hidden="true">'+(cs.done ? "🏆" : cap.icon || "🎓")+'</span><span class="tx"><span class="tt">'+esc(cap.title)+'</span><span class="st">'+esc(cap.blurb)+'</span><span class="st">'+(cs.done ? "finished" : cdone ? cdone+" of "+cap.stages.length+" stages done" : "best after "+capAfter(cap))+'</span></span>'+(cs.done ? '<span class="chip done">✓ Done</span>' : '')+'</a>'; }
@@ -274,7 +273,7 @@ function capAfter(c){ var us = (c.after || []).map(function(x){ return ICA.unitB
 function capstone(c){
   var t = trackOf(c.track), s = ICA.lessonState(c.id), notes = s.notes || {}, rub = s.rubric || {}; setTitle(c.title);
   var unitLink = function(x){ var u = ICA.unitById[x]; return u ? '<a href="#'+u.id+'">Unit '+u.n+'</a>' : ''; };
-  var h = '<div class="stack"><a href="#'+c.track+'" class="small">← '+esc(t.name)+'</a><div class="unithero"><span class="icon" aria-hidden="true">'+(c.icon || "🎓")+'</span><div><span class="chip '+t.cls+'">'+tlabel(t)+' · Capstone</span><h1 style="margin-top:6px">'+esc(c.title)+'</h1></div><p>'+md(c.blurb)+'</p><span class="small muted">Work on it over as many sittings as you like · best after '+(c.after || []).map(unitLink).join(", ")+'</span></div>';
+  var h = '<div class="stack"><a href="#'+c.track+'" class="small">← '+esc(t.name)+'</a><div class="unithero"><span class="icon" aria-hidden="true">'+(c.icon || "🎓")+'</span><div><span class="chip '+t.cls+'">Capstone</span><h1 style="margin-top:6px">'+esc(c.title)+'</h1></div><p>'+md(c.blurb)+'</p><span class="small muted">Work on it over as many sittings as you like · best after '+(c.after || []).map(unitLink).join(", ")+'</span></div>';
   h += '<div class="card stack">'+(c.brief || []).map(function(p){ return '<p>'+md(p)+'</p>'; }).join("")+'</div>';
   if (c.deliver) h += '<div class="callout key"><b class="h">What you will end with</b>'+md(c.deliver)+'</div>';
   h += '<h2>Stages</h2><div class="stack">'+c.stages.map(function(st, i){
@@ -326,7 +325,7 @@ function bookRef(r){
 function unit(id){
   var u = ICA.unitById[id], t = trackOf(u.track); setTitle("Unit "+u.n+" · "+u.title);
   var p = ICA.unitProgress(u.id);
-  var h = '<div class="stack"><a href="#'+u.track+'" class="small">← '+esc(t.name)+'</a><div class="unithero"><span class="icon" aria-hidden="true">'+u.icon+'</span><div><span class="chip '+t.cls+'">'+tlabel(t)+' · Unit '+u.n+'</span><h1 style="margin-top:6px">'+esc(u.title)+'</h1></div><p>'+md(u.blurb)+'</p>'+(u.goals ? '<div><b>By the end you can:</b><ul class="goals">'+u.goals.map(function(g){ return "<li>"+md(g)+"</li>"; }).join("")+'</ul></div>' : '')+'<div class="bar" aria-label="'+p.done+' of '+p.total+' lessons done"><i style="width:'+(p.total?p.done/p.total*100:0)+'%"></i></div><span class="small muted">'+p.done+' of '+p.total+' lessons done</span></div>';
+  var h = '<div class="stack"><a href="#'+u.track+'" class="small">← '+esc(t.name)+'</a><div class="unithero"><span class="icon" aria-hidden="true">'+u.icon+'</span><div><span class="chip '+t.cls+'">Unit '+u.n+'</span><h1 style="margin-top:6px">'+esc(u.title)+'</h1></div><p>'+md(u.blurb)+'</p>'+(u.goals ? '<div><b>By the end you can:</b><ul class="goals">'+u.goals.map(function(g){ return "<li>"+md(g)+"</li>"; }).join("")+'</ul></div>' : '')+'<div class="bar" aria-label="'+p.done+' of '+p.total+' lessons done"><i style="width:'+(p.total?p.done/p.total*100:0)+'%"></i></div><span class="small muted">'+p.done+' of '+p.total+' lessons done</span></div>';
   h += '<h2>Lessons</h2><div class="stack">'+u.lessons.map(function(l){ var d = ICA.lessonDone(l.id), s = ICA.load().lessons[l.id]; var started = s && (s.learn || Object.keys(s.tries||{}).length); return '<a class="tile lessonrow" href="#'+l.id+'"><span class="ic"><span class="num">'+l.n+'</span></span><span class="tx"><span class="tt">'+esc(l.title)+'</span><span class="st">'+(d ? 'Done' : started ? 'In progress' : 'Not started yet')+'</span>'+(l.read && l.read.length ? '<span class="st">📖 '+md(l.read[0].where)+(l.read.length > 1 ? ' + '+(l.read.length-1)+' more' : '')+'</span>' : '')+'</span>'+(d ? '<span class="chip done">✓ Done</span>' : '')+'</a>'; }).join("")+'</div>';
   var ep = storyEp(u.id);
   if (ep && !ep.draft) h += '<h2>Story <span class="small muted">(optional)</span></h2><a class="tile storytile" href="#story-'+u.id+'"><span class="ic" aria-hidden="true"><img src="../shared/cast/cat/smug.webp" alt="" width="34" style="width:34px;height:auto"></span><span class="tx"><span class="tt">Episode '+ep.n+' · '+md(ep.title)+'</span><span class="st">Kamome House · '+esc(ep.month)+' · '+esc(ep.level)+(storyRead(u.id) ? ' · read' : ' · best after the lessons')+'</span></span>'+(storyRead(u.id) ? '<span class="chip done">✓ Read</span>' : '')+'</a>';
