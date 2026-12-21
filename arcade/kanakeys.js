@@ -677,7 +677,7 @@ function results(){
   var n = G.log.length, acc = n ? Math.round(100 * G.right / n) : 0, grade = AFX.grade(G.right, n, 10), base = "../";
   AFX.sfx(isBest ? "best" : G.right === n ? "clear" : "end");
   var mood = (isBest && !first) || grade === "S" || grade === "A" ? "yay" : grade === "B" ? "hello" : "think";
-  var line = grade === "S" ? "Every word typed right. Great work!" + (isBest && !first ? " And a new best!" : "") : first ? "First score saved! Play again to beat it." : isBest ? "New best! Your typing is getting fast." :
+  var line = grade === "S" ? "Every word typed right. Your fingers know their kana!" + (isBest && !first ? " And a new best!" : "") : first ? "First score saved! Play again to beat it." : isBest ? "New best! Your typing is getting fast." :
     grade === "A" ? "So close! Listen to the word or two above." : grade === "B" ? "Nice work. Tap 🔊 to hear the tricky ones again." : "Good practice. Say each word out loud as you type it.";
   var rows = G.log.map(function(x, i){ var w = x.w;
     return '<li class="' + (x.ok ? "ok" : "no") + '"><span class="kk-rw" lang="ja">' + esc(w.w) + '</span><span class="kk-rr"><span lang="ja">' + esc(w.r) + '</span>' + (w.kana ? ' · ' + esc(w.ro) : '') + (w.m ? ' · ' + esc(w.m) : '') + '</span>' +

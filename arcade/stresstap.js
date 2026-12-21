@@ -705,7 +705,7 @@ function results(){
   var judged = G.log.length, acc = judged ? Math.round(100 * G.right / judged) : 0, grade = AFX.grade(G.right, judged, 10);
   AFX.sfx(isBest ? "best" : G.misses === 0 ? "clear" : "end");
   var mood = (isBest && !first) || grade === "S" || grade === "A" ? "yay" : grade === "B" ? "hello" : "think";
-  var line = grade === "S" ? (G.mode === "normal" ? "Every strong syllable found. Great work!" : "Every strong syllable, right on the beat. You’ve got rhythm!") + (first ? " First score saved, too." : isBest ? " And a new best!" : "") :
+  var line = grade === "S" ? (G.mode === "normal" ? "Every strong syllable found. Great ear!" : "Every strong syllable, right on the beat. You’ve got rhythm!") + (first ? " First score saved, too." : isBest ? " And a new best!" : "") :
     first ? "First score saved! Play again to beat it." : isBest ? "New best! You’re finding the rhythm!" :
     grade === "A" ? "So close to perfect! Check the one or two words above." : grade === "B" ? "Nice work. The patterns above explain the tricky ones." : "Good practice. Look for the clues: noun or verb? Which ending?";
   /* notes: patterns you slipped on first, then the others in the order played; three at most */

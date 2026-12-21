@@ -5,7 +5,7 @@
 (function(){
 "use strict";
 var ICA = window.ICA = window.ICA || {};
-ICA.version = "v272";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
+ICA.version = "v273";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
 ICA.tracks = {}; ICA.units = []; ICA.unitById = {}; ICA.lessons = {}; ICA.codex = {}; ICA.terms = {}; ICA.bank = []; ICA.bankById = {}; ICA.books = {};
 ICA.base = /\/(quests|arcade|codex|labs|forge|reader)\//.test(location.pathname) ? "../" : "./"; ICA.figs = [];  /* pages in a subfolder link home with ../ */
 
@@ -1355,6 +1355,14 @@ function glossKeys(g, idx){
   opts.forEach(function(o){ if (new RegExp("\\b" + o[0] + "\\b").test(gl) && ks.indexOf(o[1]) < 0 && idx.ja[o[1]]) ks.push(o[1]); });
   return ks.length ? ks : null;
 }
+/* a bubble's text as recorded clips: the whole line, or (Arcade, 22 Dec 2026) consecutive sentences that each have a clip,
+   such as a result line followed by "And a new best!". Any sentence without a clip: none, so nothing plays half a line. */
+function mugiPieces(t, m){
+  if (m[t]) return [t];
+  var ss = t.split(/(?<=[.!?…])\s+/), out = [], i = 0;
+  while (i < ss.length){ var j = ss.length, hit = null; for (; j > i; j--){ var c = ss.slice(i, j).join(" "); if (m[c]){ hit = c; break; } } if (!hit) return []; out.push(hit); i = j; }
+  return out;
+}
 ICA.voiceScan = function(root){
   var idx = ICA.audioIndex(); if (!root || !root.querySelectorAll) return;
   if (idx.ja && Object.keys(idx.ja).length) ICA.sayGroups(root).forEach(function(g){
@@ -1373,7 +1381,8 @@ ICA.voiceScan = function(root){
     if (bub.querySelector(".ttsb.mugib")) return;
     var clean = function(t){ return t.replace(/\s+/g, " ").replace(/^Mugi:\s*/, "").trim(); };
     var ps = ICA.$$("p", bub), lines = bub.getAttribute("data-say-lines");
-    var keys = (lines ? lines.split("\u0001") : ps.length ? ps.map(function(p){ return clean(p.textContent); }) : [clean(bub.textContent)]).filter(function(k){ return idx.mugi[k]; });
+    var keys = [];
+    (lines ? lines.split("\u0001") : ps.length ? ps.map(function(p){ return clean(p.textContent); }) : [clean(bub.textContent)]).forEach(function(k){ keys = keys.concat(mugiPieces(k, idx.mugi)); });
     if (!keys.length) return;
     var b = ttsBtn("mugi", keys.join("\u0001"), "Hear Mugi"); b.classList.add("mugib");
     (ps.length ? ps[ps.length - 1] : bub).appendChild(b);

@@ -268,14 +268,14 @@ AFX.mugiScore = function(st, key){
   return L[r.r];
 };
 AFX.mugiBeaten = function(st, key, score){ return score != null && score > 0 && better(key, score, AFX.mugiScore(st, key)); };
-var BEAT_LINES = ["Hmph. Enjoy it… for today.", "You beat me? Fine. Enjoy the top spot… for today.", "Hmph. A lucky run. I’ll be back tomorrow.", "Okay, you’re number one. For now. I’m going to practice tonight."];
+var BEAT_LINES = ["Well played. Enjoy it… for today.", "You beat me? Fine. Enjoy the top spot… for today.", "Good run. I’ll be back tomorrow.", "Okay, you’re number one. For now. I’m going to practice tonight."];   /* owner’s vibe check, 22 Dec: no “Hmph”, never “lucky” */
 /* Mugi's results line: her reaction when the run beats her, her news the first time after she climbs, else the game's line */
 AFX.mugiSay = function(st, key, score, line){
   var r = AFX.mugiRec(st, key), m = AFX.mugiScore(st, key);
   if (AFX.mugiBeaten(st, key, score)) return BEAT_LINES[Math.abs(Math.round(score)) % BEAT_LINES.length];
-  if (score === m) return "A tie? Ties go to me. Hmph! " + line;
+  if (score === m) return "A tie? Ties go to me! " + line;
   if (r.d === AFX.day() && !r.t){ r.t = 1; try { if (root.ICA && root.ICA.save) root.ICA.save(); } catch(e){}
-    return "I practiced last night. My new best is " + AFX.fmt(key, m) + ". " + line; }
+    return "I practiced last night, and I set a new best. " + line; }   /* no number, so it can be voiced; the board shows it */
   return line;
 };
 function escH(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;"}[c]; }); }

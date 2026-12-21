@@ -459,7 +459,7 @@ function results(){
   var n = G.right + G.slips, acc = n ? Math.round(100 * G.right / n) : 0, grade = AFX.grade(G.right, n, 10), base = "../";
   AFX.sfx(isBest ? "best" : G.slips === 0 ? "clear" : "end");
   var mood = (isBest && !first) || grade === "S" || grade === "A" ? "yay" : grade === "B" ? "hello" : "think";
-  var line = G.slips === 0 && G.right ? "Not one wrong pair. Great work!" + (isBest && !first ? " And a new best!" : "") : first ? "First score saved! Play again to beat it." : isBest ? "New best! Those readings are sticking." :
+  var line = G.slips === 0 && G.right ? "Not one wrong pair. Sharp memory!" + (isBest && !first ? " And a new best!" : "") : first ? "First score saved! Play again to beat it." : isBest ? "New best! Those readings are sticking." :
     G.missed.length ? "Nice work. The kanji you mixed up are waiting in the Kanji Lab." : "Good practice!";
   var rows = G.log.map(function(x){ return '<li class="' + (x.ok ? "ok" : "no") + '"><span class="pu-rk" lang="ja">' + esc(x.it.c) + '</span><span class="pu-rr"><span lang="ja">' + esc(x.r) + '</span>' + (meaning(x.it) ? ' · ' + esc(meaning(x.it)) : '') + '</span></li>'; }).join("");
   var miss = G.missed.length ? '<div class="rg-rules pu-miss"><h3>SENT TO THE KANJI LAB</h3><p class="small">Tapped the wrong one by accident? Tap <b>I knew this</b> and it won’t be sent.</p>' +
