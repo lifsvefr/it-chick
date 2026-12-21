@@ -5,7 +5,7 @@
 (function(){
 "use strict";
 var ICA = window.ICA = window.ICA || {};
-ICA.version = "v274";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
+ICA.version = "v275";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
 ICA.tracks = {}; ICA.units = []; ICA.unitById = {}; ICA.lessons = {}; ICA.codex = {}; ICA.terms = {}; ICA.bank = []; ICA.bankById = {}; ICA.books = {};
 ICA.base = /\/(quests|arcade|codex|labs|forge|reader)\//.test(location.pathname) ? "../" : "./"; ICA.figs = [];  /* pages in a subfolder link home with ../ */
 
@@ -1376,7 +1376,7 @@ ICA.voiceScan = function(root){
     w.appendChild(ttsBtn("ja", g.key, "Listen: " + label));
   });
   /* Mugi's speech bubbles: one button per bubble, playing its lines in turn (data-say-lines, or its paragraphs) */
-  var BUB = ".sbub,.ssay,.bub,.mugi .bubble,.mline";
+  var BUB = ".sbub,.ssay,.bub,.mugi .bubble,.mline,.bsay";
   if (idx.mugi && Object.keys(idx.mugi).length) ICA.$$(BUB, root.matches && root.matches(BUB) ? root.parentNode : root).forEach(function(bub){
     if (bub.querySelector(".ttsb.mugib")) return;
     var clean = function(t){ return t.replace(/\s+/g, " ").replace(/^Mugi:\s*/, "").trim(); };
