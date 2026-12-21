@@ -1,1590 +1,1588 @@
-/* International Studies · Unit 19 · Japan in the world */
+/* International Studies · Unit 18 · The SDGs and the politics of global development */
 ICA.addUnit({
-  id:"e4u18", track:"e4", n:19, title:"Japan in the world", icon:"🗾",
-  blurb:"Japan’s foreign policy at seminar level. The unit covers the postwar traditions and the schools that argue over them. It covers the security reforms of 2014–15 and 2022, and the debates on arms exports and spending. It covers the US alliance, Okinawa, the Free and Open Indo-Pacific and Japan’s new security partners. It tells Japan’s relations with China, the Koreas and Russia neutrally. It also looks at Japan as a donor, UN member, trade actor and climate actor, with a method for writing about it. Facts as of November 2026.",
+  id:"e4u18", track:"e4", n:18, title:"The SDGs and the politics of global development", icon:"🎯",
+  blurb:"This is the last unit of the sustainable development cluster. It covers how the world moved from the Millennium Development Goals to the 2030 Agenda, and who shaped it. It shows how progress is measured, reviewed and localized, and what the latest UN and independent reports say. It looks at gender and development, from WID to GAD, with empowerment, unpaid care and the microfinance evidence. It treats food, water and health as development issues. Last, it shows how development work and research are done, from logframes and evaluation to participation, ethics and the policy brief.",
   goals:[
-    "Explain the main traditions of postwar Japanese foreign policy. Explain the schools of thought that interpret them (mercantile and reluctant realism, normal nation, middle power, antimilitarism)",
-    "Describe the 2014–15 security reforms, the 2022 security documents and the arms-export changes up to 2026, with the arguments for and against each",
-    "Analyze how these parts fit together: the US–Japan alliance, host-nation support, Okinawa, the Free and Open Indo-Pacific and Japan’s other partnerships",
-    "Present Japan’s relations with China, South Korea, North Korea and Russia neutrally. Attribute every position, and use all the names of disputed places",
-    "Assess Japan as a development, UN, trade and climate actor. Write a well-sourced seminar paper on Japanese foreign policy"
+    "Explain how the MDGs were made, how the SDGs were negotiated, what changed between them, and the main critiques of global goal-setting",
+    "Read SDG progress figures critically. Look at targets, indicators, data gaps and composite indices. Explain how the HLPF and the voluntary national and local reviews check progress",
+    "Trace gender and development thinking from WID to GAD, use Kabeer’s framework of empowerment, and weigh the evidence on unpaid care and microfinance",
+    "Analyze famine, food security, water and health as development problems. Use Sen’s entitlement approach. Follow the debates over the Green Revolution and the humanitarian–development nexus",
+    "Describe the project cycle, logframes and the OECD-DAC evaluation criteria. Discuss participation, localization and the ethics of working in other countries",
+    "Link the four units of the sustainable development cluster in a seminar argument or a development policy brief"
   ],
   read:[
-    {book:"dbb", where:"Chapter 2 “Japan’s Foreign Policy by Region” and Chapter 3 “Japan’s Foreign Policy to Promote National and Global Interests”", note:"Japan’s government states its own positions here. Read it as a primary source next to other governments’ statements and scholars’ analyses."},
-    {book:"doj26", where:"Part II “Japan’s Security and Defense Policy” and Part III “Three Approaches to Achieve the Defense Objectives”", note:"The Ministry of Defense’s own short account of the security documents, the budget, the alliance and partnerships. Official, so read it critically."},
-    {book:"eir", where:"Chapter 17 “Managing Global Security Beyond ‘Pax Americana’” (Harvey M. Sapolsky)", note:"Background on the US alliance system that Japan belongs to."}
+    {book:"sdgr26", where:"Foreword, Overview and the progress chart, then the goal chapters that match each lesson", note:"The UN’s own annual assessment, released on July 7, 2026. Free, short chapters with charts."},
+    {book:"sdr26", where:"Executive Summary and Part 2 “The SDG Index and Dashboards”", note:"An independent assessment by the UN Sustainable Development Solutions Network (SDSN). Read it next to the UN report and compare the methods."},
+    {book:"eir", where:"Chapter 10 “Global Poverty and Wealth” (James Arvanitakis & David J. Hornsby)", note:"A short, free background chapter. The lessons go further."},
+    {book:"ospol", where:"Section 16.6 “Considering Poverty, Inequality, and the Environmental Crisis”", note:"A gentle introduction to the same debates from a political science textbook."}
   ],
   lessons:[
-  {id:"e4u18-l1", title:"Postwar traditions and the schools that argue about them", minutes:60,
-   hook:{q:"During the 1990–91 Gulf crisis Japan paid about 13 billion US dollars toward the US-led coalition. In March 1991 Kuwait placed a full-page advertisement in major US newspapers thanking the countries that had helped it. How did Japan appear in it?", options:["At the top of the list","In the middle of a long list","It was not named at all","It had its own separate thank-you"], answer:2, reveal:"**Japan was not named.** Whatever the reason for the omission, in Tokyo it became a symbol: money without people did not seem to earn respect. The episode, often called the “Gulf War trauma”, opened a debate about what kind of international role Japan should play. That debate, and the older traditions it challenged, are the subject of this lesson."},
+  /* ===================== LESSON 1 ===================== */
+  {id:"e4u18-l1", title:"From the MDGs to the SDGs: how the 2030 Agenda was made", minutes:60,
+   hook:{q:"The UN working group that drafted the Sustainable Development Goals had 30 seats. How many countries took part as members?", options:["30, one per seat","54","70","All 193 UN members"], answer:2, reveal:"**Seventy.** Countries shared most of the 30 seats in pairs, trios and one group of four. This creative fix let far more governments into a small room. The Open Working Group agreed its proposal of **17 goals and 169 targets** on July 19, 2014, after an all-night session. This lesson follows how the goals were made and what changed from the Millennium Development Goals. It also asks why some scholars think the result is too big to steer anything."},
    goals:[
-     "Name the self-restraining principles that grew around the Yoshida Doctrine and explain what each one limited",
-     "Map Japan’s security debate with Mochizuki’s and Samuels’ schools of thought",
-     "Compare four explanations of Japanese behavior: mercantile realism, reluctant realism, civilian power and antimilitarism",
-     "Explain comprehensive security and the normal-nation and middle-power proposals",
-     "Judge the “change or continuity?” debate using stated indicators"
+     "Explain why governments and UN agencies set global goals, and what “governing by goals” means",
+     "Describe how the MDGs were made, what they achieved by 2015 and why their record is debated",
+     "Trace the SDG negotiations from Rio+20 through the Open Working Group to the 2030 Agenda",
+     "Compare the MDGs and SDGs on scope, universality, integration and “leave no one behind”",
+     "Weigh the main critiques of the SDGs and the replies of their defenders"
    ],
    learn:[
-    {h:"From a doctrine to a set of habits", body:[
-      {lead:"Every country’s foreign policy carries habits from its past. Japan’s postwar habits were unusually explicit: they were written down as principles and budget rules."},
-      "A reminder from Unit 4: the [[yoshida-doctrine|Yoshida Doctrine]] relied on the US alliance for security, kept Japan’s own forces light and put the economy first ({{yoshida-doctrine}}). Around that core, governments added self-restraining principles. Each one answered domestic critics who feared a return to militarism.",
-      {table:[
-        ["Principle","Since","What it limited"],
-        ["[[exclusively-defence-oriented-policy|Exclusively defense-oriented policy]] ([専守防衛]{せんしゅぼうえい})","Long-standing government policy","Force only in response to an attack, to the minimum needed; no capabilities designed to threaten others"],
-        ["[[three-non-nuclear-principles|Three Non-Nuclear Principles]]","Satō Eisaku 1967; Diet resolution 1971","Not possessing, not producing, not permitting the introduction of nuclear weapons"],
-        ["Arms-export restrictions","1967, widened in 1976","Almost all weapons exports"],
-        ["[[one-percent-ceiling|1% guideline]]","Miki cabinet 1976 to 1987","Defense spending kept to about 1% of GNP"]
-      ]},
-      "Inside the ruling Liberal Democratic Party (LDP), a mainstream “Yoshida school” defended this package. Revisionist conservatives in the tradition of Kishi Nobusuke wanted constitutional revision and more autonomy. Much of the later debate replays that contest.",
-      "One institution mattered as much as any party. The Cabinet Legislation Bureau ([内閣法制局]{ないかくほうせいきょく}), the government’s in-house legal office, gave the official reading of [[article-9|Article 9]] for decades. In its reading, the SDF were constitutional as a minimum force for self-defense. Sending them to fight abroad or helping allies in combat, it held, were not. Because each new reading built on earlier answers in the Diet, these interpretations worked like a body of case law. Changing them became the main route to changing policy (Lesson 2)."
+    {h:"Governing by goals", body:[
+      {lead:"A treaty binds governments; a goal only names a destination. Why would anyone bother?"},
+      "The IR primer introduced the [[millennium-development-goals|Millennium Development Goals]] and the [[sustainable-development-goals|Sustainable Development Goals]] in a few lines (see {{development-ir}}). This lesson asks the seminar questions: who wrote them, how, and with what effects.",
+      "Global goals are a form of governance without law. They are not enforced by any court. Instead they work in three ways. They **set the agenda** (what counts as a development problem). They **create numbers** that let people compare countries. And they **mobilize money and attention**. Scholars call this “governing by goals”.",
+      "Sakiko Fukuda-Parr and David Hulme (“International Norm Dynamics and the ‘End of Poverty’”, *Global Governance*, 2011) read the MDGs through Finnemore and Sikkink’s [[norm-life-cycle|norm life cycle]] (Unit 2). In their reading, ending poverty became a global norm, and the MDGs were the moment it “cascaded” into donors’ and governments’ plans. The numbers, they argue, helped it stick.",
+      {key:"Goals have no legal force. Their power is to frame problems, set yardsticks and steer money, which is exactly why their wording is fought over."}
     ]},
-    {h:"Mapping the schools of thought", body:[
-      "Scholars map Japan’s debate by sorting its participants. In “Japan’s Search for Strategy” (*International Security*, 1983) Mike Mochizuki identified four schools. Unarmed neutralists stood on the left. Political realists backed the Yoshida line. Military realists wanted a bigger defense role within the alliance. And “Japanese Gaullists” wanted autonomy and rearmament.",
-      "Richard Samuels ({{richard-samuels}}) updated the map in *Securing Japan* (2007). He placed groups by two questions: how close Japan should stay to the United States, and how willing it should be to use force.",
-      {fig:'<svg viewBox="0 0 340 360"><defs><marker id="e4u18l1a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><text x="170" y="18" text-anchor="middle">Willing to use force</text><path class="d-ink" d="M170,330 V30" stroke-width="2" marker-end="url(#e4u18l1a)"/><path class="d-ink" d="M20,180 H322" stroke-width="2" marker-end="url(#e4u18l1a)"/><text class="s" x="170" y="348" text-anchor="middle">Reluctant to use force</text><text class="s" x="22" y="200">Close to the US</text><text class="s" x="318" y="200" text-anchor="end">More autonomy</text><rect class="d-gold" x="24" y="50" width="134" height="76" rx="8" stroke-width="2"/><text x="91" y="80" text-anchor="middle">Normal</text><text x="91" y="98" text-anchor="middle">nationalists</text><rect class="d-rose" x="182" y="50" width="134" height="76" rx="8" stroke-width="2"/><text x="249" y="80" text-anchor="middle">Neo-</text><text x="249" y="98" text-anchor="middle">autonomists</text><rect class="d-sage" x="24" y="226" width="134" height="76" rx="8" stroke-width="2"/><text x="91" y="256" text-anchor="middle">Middle-power</text><text x="91" y="274" text-anchor="middle">internationalists</text><rect class="d-lup" x="182" y="226" width="134" height="76" rx="8" stroke-width="2"/><text x="249" y="264" text-anchor="middle">Pacifists</text></svg>', alt:"A square divided by two arrows. The vertical arrow runs from reluctant to use force at the bottom to willing to use force at the top. The horizontal arrow runs from close to the US on the left to more autonomy on the right. Top left: normal nationalists. Top right: neo-autonomists. Bottom left: middle-power internationalists. Bottom right: pacifists.", cap:"Samuels’ map of Japan’s security debate, simplified. Positions are approximate, and individuals move between groups over time."},
-      "Normal nationalists want a stronger military role inside the alliance. Middle-power internationalists stress the alliance plus multilateral and Asian diplomacy with restraint on force. Neo-autonomists want more independence and more military power. Pacifists question both the alliance and the military. Samuels argued that leaders sought a “Goldilocks consensus”: a strategy “not too hard but not too soft, not too Asian and not too Western”."
-    ]},
-    {h:"Realism with adjectives", body:[
-      "Why did a rich country stay militarily light for so long? Realists answer with qualified versions of [[realism]].",
+    {h:"The MDGs: made in a small room", body:[
+      "At the Millennium Summit, the General Assembly adopted the **Millennium Declaration** (September 8, 2000). From it, a small group of officials drew up eight goals with numerical targets. They came from the UN Secretariat, UN agencies, the World Bank, the IMF and the OECD. Most targets were for 2015, measured against a 1990 baseline. Several came from targets the OECD’s donor committee had set in 1996.",
+      "The eight goals covered poverty and hunger, primary schooling, gender equality, and child and maternal mortality. They also covered HIV, malaria and other diseases, the environment, and a “global partnership” for aid, trade and debt. They were short, countable and easy to put on a poster.",
+      "The UN’s final *Millennium Development Goals Report 2015* recorded large gains. The number of people in extreme poverty fell from **1.9 billion in 1990 to 836 million in 2015**. The share of people in developing regions living in extreme poverty fell from **47% to 14%**. Under-five mortality fell from **90 to 43 deaths per 1,000 live births**. The report also said progress had been “uneven across regions and countries”.",
+      "Three debates surround that record:",
       {list:[
-        "**[[mercantile-realism|Mercantile realism]]** (Eric Heginbotham and Richard Samuels, *International Security*, 1998): Japan pursued **techno-economic security**. It treated technology and markets as core security interests, as well as weapons.",
-        "**[[reluctant-realism|Reluctant realism]]** (Michael Green, *Japan’s Reluctant Realism*, 2001). In Green’s account, Tokyo became more assertive and independent, though reluctantly, as economic power stopped guaranteeing influence and as China rose.",
-        "**Reactive state** (Kent Calder, 1988, from Unit 4): policy moved mainly under [[gaiatsu|outside pressure]] ([外圧]{がいあつ}, *gaiatsu*), above all from Washington."
+        "**Attribution.** Much of the fall in poverty came from growth in China and India, driven by policies that owed little to the MDGs. Did the goals cause progress, or count it? (This is the [[attribution-problem|attribution problem]] from Unit 8.)",
+        "**Fairness.** William Easterly (“How the Millennium Development Goals are Unfair to Africa”, *World Development*, 2009) argued that the targets were framed as proportional cuts from 1990. In his view, this made many African countries look like failures even when they improved fast, because they started from worse positions (higher child mortality, deeper poverty).",
+        "**Narrowness.** Critics, including many feminist scholars, said the goals left out inequality, human rights, jobs and governance. They also said the goals treated development as something rich countries fund for poor ones."
       ]},
-      "Liberal and constructivist scholars disagree. Hanns Maull (1990) called Japan and West Germany [[civilian-power|civilian powers]] that chose trade and institutions over force. Peter Katzenstein (1996) and Thomas Berger (1998) traced a culture of [[antimilitarism]] built after defeat (Unit 4). Andrew Oros (*Normalizing Japan*, 2008) described a “security identity” of domestic antimilitarism. Political leaders kept renegotiating it and did not simply follow it.",
-      {tip:"In a paper, do not ask “is Japan realist or not?”. Ask which mechanism, material pressure, outside demands or domestic norms, explains a **specific** decision better, and what evidence would show it."},
-      {ex:"Take the 1992 peacekeeping law (below). A **mercantile realist** reads it as a cheap way to protect Japan’s standing with trading partners after the Gulf War. A **reactive-state** reading stresses US and international criticism as the trigger. An **antimilitarist** reading notices the limits written into the law: participants needed a ceasefire and the consent of the parties, and could use weapons only in self-defense. Each reading predicts something different about what Japan would do next, which is how you test them.", label:"Example: one law, three readings"},
-      {ex:"**Task.** Why did Japan pass the International Peace Cooperation Act in June 1992, and why in that form? Test two readings against the evidence.\n\n1. **First I turn each reading into something I could observe.** A theory that predicts nothing is decoration. If outside pressure ([[gaiatsu]]) drove the law, it should follow foreign criticism closely. If domestic [[antimilitarism]] shaped it, the law should carry limits that answer fears at home.\n2. **Then I check the timing.** The law passed the year after the Gulf War. At that time people at home and abroad criticized Japan’s large financial contribution as “checkbook diplomacy”. Soon after, minesweepers went to the Gulf in 1991. That fits outside pressure.\n3. **Next I check the content.** Japan’s Foreign Ministry lists Five Principles for taking part. First, the parties have agreed a ceasefire. Second, the host country and the parties consent. Third, the mission is strictly impartial. Fourth, Japan can end the mission if these conditions stop holding. Fifth, weapons are used only at the minimum needed to protect the lives of personnel. That fits antimilitarism.\n4. **I ask what each reading cannot explain.** Pressure alone does not explain such strict limits. Norms alone do not explain why Japan acted in 1992 and not earlier.\n5. **Finally I give each mechanism its share.**\n\n**Finished paragraph:** “Outside pressure explains the timing of the 1992 law. It passed a year after people criticized Japan’s Gulf War payments as ‘checkbook diplomacy’. Domestic antimilitarism explains its form. The Five Principles required a ceasefire and consent, and limited weapons to the minimum needed to protect personnel. Neither reading alone accounts for both the decision and its design.”\n\n**Common mistake:** listing which theories “fit” without saying what evidence would count against each one.", label:"Example: testing two readings against the evidence"}
+      {ex:"**Task.** Test Easterly’s fairness argument with two invented countries and MDG target 4.A, which asked for a cut of two thirds in the under-five mortality rate between 1990 and 2015.\n\n1. **First I write down the starting points**, because a proportional target depends on them. Norland: 180 deaths per 1,000 live births in 1990. Westmark: 30.\n2. **Then I work out each target.** Two thirds off 180 leaves 60; two thirds off 30 leaves 10.\n3. **Next I compare the 2015 results.** Norland reached 105, a fall of 75 deaths per 1,000 (42%). Westmark reached 10, a fall of 20 (67%).\n4. **I check the yardstick itself.** Meeting the target needed a fall of about 4.3% a year for 25 years. Norland managed about 2.1% a year; Westmark about 4.3%.\n5. **Finally I say what the numbers show and what they don’t.** Norland saved far more lives per 1,000 births, yet it is scored “off track”.\n\n**Finished paragraph:** “A proportional target rewards countries that start from low levels. In this example, Norland cut child deaths by 75 per 1,000 births but missed the target, while Westmark cut them by 20 and met it. This supports Easterly’s (2009) claim that the MDG design made many African countries look like failures. It does not show that the target caused worse policy, only that it judged progress unevenly.”\n\n**Common mistake:** reading “off track” as “did not improve”. Always check the absolute change as well as the percentage.", label:"Example: is a proportional target fair?"}
     ]},
-    {h:"Comprehensive security: beyond the military", body:[
-      "The oil shocks of 1973 and 1979 showed how exposed a resource-poor trading state was. A study group set up by Prime Minister Ōhira Masayoshi reported in 1980 on [[comprehensive-security|comprehensive security]] ([総合安全保障]{そうごうあんぜんほしょう}). In this view, security also meant energy, food, economic stability and disaster preparedness. Japan would pursue them through diplomacy, aid and the alliance together.",
-      "The idea fitted the Yoshida line and the [[fukuda-doctrine|Fukuda Doctrine]] of 1977 (Unit 4): influence through aid and trust rather than arms. It also prepared the ground for Japan’s later championing of [[human-security|human security]] (Lesson 5), and today’s economic security policy echoes it (Lesson 3)."
+    {h:"Negotiating the SDGs", body:[
+      "The successor process was very different. At the Rio+20 conference (June 2012), governments agreed to develop **sustainable development goals**. Colombia and Guatemala had first pushed the idea. Governments gave the job to an [[open-working-group|Open Working Group]] of the General Assembly.",
+      "Its membership was set by General Assembly decision 67/555 (January 22, 2013). The five regional groups divided **30 seats among 70 countries**. Single countries held 6 seats, pairs held 9 and trios (often called “troikas”) held 14. Four North African states shared the last one. The co-chairs were the ambassadors of Kenya (Macharia Kamau) and Hungary (Csaba Kőrösi). Sessions were open to other states and to civil society.",
+      "Other processes ran around it. A High-level Panel of Eminent Persons, co-chaired by the leaders of Indonesia, Liberia and the United Kingdom, reported in 2013. There were also UN-led national and thematic consultations, and an online global survey. The OWG adopted its proposal by acclamation on **July 19, 2014**: 17 goals and 169 targets, 62 of them on the [[means-of-implementation|means of implementation]] (money, technology, trade, capacity).",
+      "As the *Earth Negotiations Bulletin* reported, the hardest fights were over four issues. The first was over Goal 16 on peaceful societies and institutions, which some governments thought did not belong in a development agenda. The second was over how far [[cbdr-rc|common but differentiated responsibilities]] should apply beyond climate. The third was over where to put the means of implementation. The fourth was over sexual and reproductive rights, settled by a compromise in target 5.6.",
+      "After another year of talks, all UN members adopted resolution 70/1, *Transforming our world: the 2030 Agenda for Sustainable Development*, on **September 25, 2015**. Kamau, Pamela Chasek and David O’Connor tell the inside story in *Transforming Multilateral Diplomacy* (2018).",
+      {fig:'<svg viewBox="0 0 340 420"><path class="d-ink" d="M70,24 V398" stroke-width="2"/><circle class="d-soft" cx="70" cy="30" r="8" stroke-width="2"/><text x="54" y="35" text-anchor="end">2000</text><text x="88" y="30">Millennium Declaration</text><text class="s" x="88" y="48">8 MDGs, mostly for 2015</text><circle class="d-soft" cx="70" cy="90" r="8" stroke-width="2"/><text x="54" y="95" text-anchor="end">2012</text><text x="88" y="90">Rio+20 conference</text><text class="s" x="88" y="108">launches an SDG process</text><circle class="d-gold" cx="70" cy="150" r="8" stroke-width="2"/><text x="54" y="155" text-anchor="end">2013</text><text x="88" y="150">Open Working Group</text><text class="s" x="88" y="168">30 seats shared by 70 countries</text><circle class="d-gold" cx="70" cy="210" r="8" stroke-width="2"/><text x="54" y="215" text-anchor="end">2014</text><text x="88" y="210">OWG proposal (July)</text><text class="s" x="88" y="228">17 goals, 169 targets</text><circle class="d-sage" cx="70" cy="270" r="8" stroke-width="2"/><text x="54" y="275" text-anchor="end">2015</text><text x="88" y="270">2030 Agenda adopted</text><text class="s" x="88" y="288">September 25, all UN members</text><circle class="d-sage" cx="70" cy="330" r="8" stroke-width="2"/><text x="54" y="335" text-anchor="end">2017</text><text x="88" y="330">Indicator framework</text><text class="s" x="88" y="348">adopted by the General Assembly</text><circle class="d-rose" cx="70" cy="390" r="8" stroke-width="2"/><text x="54" y="395" text-anchor="end">2030</text><text x="88" y="390">Deadline</text><text class="s" x="88" y="408">debate on what comes next</text></svg>', alt:"A vertical timeline. 2000: Millennium Declaration, eight MDGs mostly for 2015. 2012: Rio+20 conference launches an SDG process. 2013: Open Working Group, 30 seats shared by 70 countries. 2014: the OWG proposal in July, 17 goals and 169 targets. 2015: all UN members adopt the 2030 Agenda on September 25. 2017: the General Assembly adopts the indicator framework. 2030: the deadline, with debate on what comes next.", cap:"Fifteen years from a short list drafted by officials to a long agenda negotiated by governments."}
     ]},
-    {h:"The Gulf War shock and the normal-nation debate", body:[
-      "When Iraq invaded Kuwait in 1990, Japan ultimately contributed about 13 billion dollars but no personnel during the fighting. Critics at home and abroad called it [[checkbook-diplomacy|checkbook diplomacy]]. After the war, in 1991, Maritime Self-Defense Force minesweepers went to the Gulf. In 1992 the Diet passed the [[international-peace-cooperation-act|International Peace Cooperation Act]], and the SDF joined UN peacekeeping in Cambodia.",
-      "In 1993 the LDP politician Ozawa Ichirō published *Nihon kaizō keikaku*, translated in 1994 as *Blueprint for a New Japan*. He argued that Japan should become a [[normal-nation|normal nation]] ([普通の国]{ふつうのくに}). In his view, such a nation takes on international security responsibilities, especially under the UN, and has stronger political leadership at home.",
-      "Critics answered from several sides. Pacifists rejected any military role abroad. Others objected that the word “normal” suggests postwar Japan was abnormal. Neighbors remembered the war. Soeya Yoshihide proposed a [[middle-power|middle-power]] strategy (2005): accept limits, work with like-minded states and multilateral bodies, and leave great-power ambitions aside.",
-      "The 1990s also widened the meaning of “contribution”. Japan became the largest aid donor by volume in 1989 (Unit 4) and funded refugee and reconstruction work. In 1998 Prime Minister Obuchi Keizō made [[human-security|human security]] a theme of its diplomacy (Unit 12; Lesson 5). Supporters of this path argued that aid, peacekeeping and mediation were Japan’s comparative advantage. Critics on the right replied that they were a way of avoiding harder choices about defense.",
-      {key:"The postwar debate is less “pacifism versus militarism” than a choice among several ways of being a responsible power: through the alliance, through the UN, through Asia, or through aid and trade."}
-    ]},
-    {h:"Change or continuity?", body:[
-      "Since the 1990s Japan has sent the SDF on peacekeeping and support missions, changed its laws (Lesson 2) and raised spending. Scholars disagree about how deep the change goes.",
+    {h:"What changed: universality, integration, leaving no one behind", body:[
       {table:[
-        ["Reading","Example","Main claim"],
-        ["Radical change","Christopher Hughes, *Japan’s Remilitarisation* (2009)","Japan is steadily shedding postwar restraints and becoming a more “normal” military power."],
-        ["Evolution","Adam Liff, *Washington Quarterly* (2015)","Changes are real but incremental and still constrained by law, budgets and opinion."],
-        ["Renegotiated identity","Andrew Oros (2008, 2017)","Leaders reinterpret antimilitarist principles rather than abandon them."]
+        ["","MDGs (2000–2015)","SDGs (2015–2030)"],
+        ["Made by","Mainly officials of the UN, the World Bank, the IMF and the OECD","Member states in an open working group, with wide consultation"],
+        ["Scope","8 goals, mainly social","17 goals and 169 targets: social, economic, environmental, institutional"],
+        ["Who must act","Developing countries, with donor aid","Every country: [[universality-sdgs|universality]]"],
+        ["Inequality","Averages; no inequality goal","Goal 10 on inequality and the pledge to [[leave-no-one-behind|leave no one behind]]"]
       ]},
-      "The disagreement is partly about **indicators**. Spending as a share of GDP, legal authority to use force, actual deployments, arms exports and public opinion can point in different directions. A strong seminar answer says which indicators it uses and why.",
-      {table:[
-        ["Indicator","Where to find it"],
-        ["Spending","Ministry of Defense budget pages; SIPRI’s Military Expenditure Database (with its own definitions)"],
-        ["Legal authority","Cabinet decisions, laws and Diet answers; the Cabinet Legislation Bureau’s readings"],
-        ["Deployments","Ministry of Defense white paper (*Defense of Japan*), UN peacekeeping contributor lists"],
-        ["Public opinion","The Cabinet Office’s regular surveys on diplomacy and on the SDF; newspaper polls (note the wording)"]
-      ]},
-      "A good companion for all five lessons is a textbook by four authors: Glenn Hook, Julie Gilson, Christopher Hughes and Hugo Dobson. Its title is *Japan’s International Relations: Politics, Economics and Security* (3rd edition, 2012). It follows Japan’s relations region by region (the United States, East Asia, Europe, global institutions). It asks how competing norms shape each one. Some norms come from Japan’s international ties (bilateralism with Washington, internationalism, Asianism). Others come from home (antimilitarism, developmentalism). Those tensions return in every lesson of this unit.",
-      {terms:["exclusively-defence-oriented-policy","three-non-nuclear-principles","one-percent-ceiling","mercantile-realism","reluctant-realism","gaiatsu","civilian-power","antimilitarism","comprehensive-security","checkbook-diplomacy","international-peace-cooperation-act","normal-nation","middle-power"]}
-    ]}
-   ],
-   try:[
-    {id:"e4u18-l1-x1", type:"match", q:"Match each self-restraining principle to what it limited.", pairs:[
-      ["Exclusively defense-oriented policy","Using force only in response to an attack, to the minimum needed","[専守防衛]{せんしゅぼうえい}: a long-standing principle that shaped which weapons Japan bought."],
-      ["Three Non-Nuclear Principles","Possessing, producing or permitting the introduction of nuclear weapons","Stated by Satō Eisaku in 1967 and affirmed by a Diet resolution in 1971."],
-      ["The 1976 guideline","Defense spending above about 1% of GNP","Set by the Miki cabinet and replaced in 1987."],
-      ["Arms-export restrictions of 1967 and 1976","Selling weapons abroad","They amounted to a near-ban until 2014 (Lesson 2)."]
+      "The preamble groups the agenda under [[five-ps|five Ps]]: people, planet, prosperity, peace and partnership. It calls the goals “integrated and indivisible”: progress on one depends on others, a feature called [[sdg-integration|integration]]. Måns Nilsson, Dave Griggs and Martin Visbeck (*Nature*, 2016) proposed a seven-point scale to map such links, from **+3 “indivisible”** through **0 “consistent”** to **−3 “canceling”**.",
+      "The 2015 agenda came in a package. It included the Sendai Framework for disaster risk reduction (March) and the Addis Ababa Action Agenda on financing (July; see {{financing-for-development}} in Unit 15). It also included the Paris Agreement (December; see {{unfccc-regime}} in Unit 17). Fukuda-Parr (2016) argued that the shift was political as well as bigger. In her view, it moved from an aid agenda that donors steered to a universal agenda that developing countries had shaped."
     ]},
-    {id:"e4u18-l1-x2", type:"sort", q:"Place each position in Samuels’ map of Japan’s security debate.", buckets:["Normal nationalists","Middle-power internationalists","Neo-autonomists","Pacifists"], items:[
-      {t:"Japan should take a bigger military role, side by side with the United States", b:0, why:"Close to the US and willing to use force: the normal-nationalist corner."},
-      {t:"Japan should keep the alliance but invest mainly in Asian and multilateral diplomacy, with restraint on force", b:1, why:"Close to the US, reluctant on force, multilateral: middle-power internationalists."},
-      {t:"Japan should rearm and rely less on Washington", b:2, why:"Autonomy plus willingness to use force: neo-autonomists."},
-      {t:"Japan should reduce both its military and its dependence on US bases", b:3, why:"Distance from the US and reluctance about force: the pacifist corner."}
-    ]},
-    {id:"e4u18-l1-x3", type:"mcq", q:"Which argument is the core of **mercantile realism** (Heginbotham and Samuels, 1998)?", options:[
-      {t:"Japan treated technology and economic strength as central security interests, as well as military power", ok:true, why:"Right: “techno-economic security” is the key idea."},
-      {t:"Japan’s policy follows antimilitarist norms built after defeat", why:"That is the constructivist argument of Katzenstein and Berger."},
-      {t:"Japan acts mainly when the United States pushes it", why:"That is Calder’s “reactive state” argument about gaiatsu."},
-      {t:"Japan should become a normal nation under the UN", why:"That is Ozawa’s policy proposal, not an explanation of past behavior."}
-    ]},
-    {id:"e4u18-l1-x4", type:"order", q:"Put these steps in Japan’s post-1945 security story in time order.", items:[
-      {t:"The Three Non-Nuclear Principles are stated by Prime Minister Satō", why:"1967; a Diet resolution followed in 1971."},
-      {t:"The Miki cabinet sets the 1% of GNP guideline", why:"1976."},
-      {t:"A study group for Prime Minister Ōhira reports on comprehensive security", why:"1980, after the oil shocks."},
-      {t:"Japan pays about 13 billion dollars toward the Gulf War coalition", why:"1990–91."},
-      {t:"The International Peace Cooperation Act lets the SDF join UN peacekeeping", why:"1992, first in Cambodia."},
-      {t:"Ozawa’s *Blueprint for a New Japan* appears in English", why:"1994; the Japanese original came out in 1993."}
-    ]},
-    {id:"e4u18-l1-x5", type:"mcq", q:"Kenji writes: “Japan’s 1980 idea of comprehensive security meant only that the SDF should cover land, sea and air.” What is wrong?", options:[
-      {t:"It went beyond the military, to energy, food and disasters", ok:true, why:"Right: energy, food, economic stability and disaster preparedness, pursued through diplomacy, aid and the alliance. The point was that a resource-poor trading state faces non-military threats too."},
-      {t:"Nothing; that is the definition", why:"The concept was explicitly broader than military coverage."},
-      {t:"The idea came from the United States, not Japan", why:"It came from a Japanese study group set up by Prime Minister Ōhira."},
-      {t:"It was adopted only in 2022", why:"It dates from around 1980; the 2022 documents are much later."}
-    ]},
-    {id:"e4u18-l1-x6", type:"spot", q:"A student’s paragraph on the normal-nation debate. Tap each sentence that is **inaccurate or one-sided**.", ask:"is inaccurate or one-sided", parts:[
-      {t:"Ozawa Ichirō argued in 1993 that Japan should become a “normal nation” that takes on international security roles, especially under the UN.", flag:false, why:"Accurate summary of *Blueprint for a New Japan*."},
-      " ",
-      {t:"Everyone agreed that this was the only reasonable path for Japan.", flag:true, why:"One-sided and wrong. Pacifists, middle-power advocates and neighboring governments objected for different reasons."},
-      " ",
-      {t:"Soeya Yoshihide later proposed a middle-power strategy as an alternative.", flag:false, why:"Accurate: his 2005 book argued for restraint and multilateralism."},
-      " ",
-      {t:"Japan sent no personnel at all after the Gulf War because the Constitution forbids the SDF to leave Japan.", flag:true, why:"Inaccurate. Minesweepers went to the Gulf in 1991 after the fighting, and peacekeepers went to Cambodia from 1992."}
-    ]},
-    {id:"e4u18-l1-x7", type:"mcq", q:"Two scholars disagree: one says Japan is remilitarizing fast, the other that change is incremental. What would best move their seminar debate forward?", options:[
-      {t:"Agreeing which indicators count (spending, legal authority, deployments, exports, opinion) and checking each one over time", ok:true, why:"Right: much of the disagreement comes from using different indicators."},
-      {t:"Counting how many newspaper articles use the word “remilitarization”", why:"Word counts measure media framing, not policy change."},
-      {t:"Deciding which scholar is more famous", why:"Reputation is not evidence."},
-      {t:"Looking only at the text of Article 9, which has not changed", why:"The text is unchanged, but interpretation, laws and budgets have changed; one indicator is not enough."}
-    ]},
-    {id:"e4u18-l1-x8", type:"explain", q:"For decades a rich Japan stayed militarily light. Compare one realist and one constructivist explanation of this, and say what evidence would help you tell them apart.", size:"3–5 sentences", hint:"Turn each explanation into something you could observe in a specific decision, such as the 1992 peacekeeping law.", model:"Heginbotham and Samuels’ mercantile realism says Japan treated technology and markets as core security interests. It sought techno-economic security as well as weapons. Calder’s reactive-state reading adds that policy moved mainly under outside pressure. Constructivists such as Katzenstein and Berger trace a culture of antimilitarism built after defeat. Oros says leaders keep renegotiating it. To tell these readings apart, I would test a specific decision. If pressure drives policy, change should follow foreign criticism closely. If norms shape it, laws should carry limits that answer fears at home. The 1992 peacekeeping law fits both: pressure explains its timing, antimilitarism its strict limits.", points:["Gives a realist explanation and attributes it (mercantile realism or the reactive state)", "Gives a constructivist explanation and attributes it (a culture of antimilitarism)", "Turns each explanation into something observable", "Tests them on a specific decision, such as the 1992 law", "Avoids a national-character explanation"]}
-   ],
-   apply:{
-    intro:"Work with the arguments and with primary sources. Everything here is free online.",
-    tasks:[
-     {t:"Place three politicians on Samuels’ map", how:[
-       "Choose three Japanese politicians from different parties. For example, pick one each from the LDP, the Constitutional Democratic Party and the Japanese Communist Party, or another party.",
-       "From their own speeches, party platforms or interviews (with dates), note what each says about the US alliance and about the SDF’s role.",
-       "Place each on the two-question map and explain the placement in one sentence. Note where the map does not fit."
-     ], write:"Politician 1, party, source and date… Alliance view… Force view… Placement… Politician 2… Politician 3… Where the map fails…"},
-     {t:"One decision, rival explanations", how:[
-       "Pick one decision from this lesson: the 1992 peacekeeping law, the 1976 spending guideline or the Three Non-Nuclear Principles.",
-       "Write one paragraph each from mercantile realism, the reactive-state argument and antimilitarism.",
-       "Name one piece of evidence that would favor each explanation over the others."
-     ], write:"Decision… Mercantile realist reading… Reactive-state reading… Antimilitarist reading… Evidence that would decide…"},
-     {t:"Seminar questions", how:[
-       "Choose one and write 150–250 words with a position and a counter-argument.",
-       "1. Was the Yoshida Doctrine a strategy or a constraint that leaders later called a strategy?",
-       "2. Does the idea of a “normal nation” help or hinder analysis of Japan?",
-       "3. Which better explains Japan’s restraint before 2000: material interests or norms?"
-     ], write:"My question… My position… Evidence… Counter-argument… My reply…"}
-    ],
-    proof:"Three politicians placed on the map, with dated sources. Three rival explanations of one decision. A seminar paragraph with a counter-argument."
-   },
-   read:[
-    {book:"eirt", where:"Chapter 16 “Asian Perspectives” (Pichamon Yeophantong)", note:"Read after this lesson: how theorizing from Asia challenges imported labels such as “normal”."},
-    {book:"dbb", where:"Chapter 3, Section 1 “Efforts for Peace and Stability of Japan and the International Community”", note:"The government’s current description of its security policy, to compare with the traditions in this lesson."},
-    {book:"eir", where:"Chapter 17 “Managing Global Security Beyond ‘Pax Americana’” (Harvey M. Sapolsky)", note:"The US alliance system in which Japan’s choices were made."}
-   ]
-  },
-  {id:"e4u18-l2", title:"Security policy transformed, 2013–2026", minutes:60,
-   hook:{q:"Japan’s 2022 National Security Strategy set a target: spending on defense and related items should reach 2% of GDP by fiscal year 2027. When did the government say it had reached that level?", options:["Fiscal year 2023","Fiscal year 2025","Fiscal year 2027, as planned","It has not reached it"], answer:1, reveal:"**Fiscal year 2025**, two years early. In her first policy speech in October 2025, Prime Minister Takaichi Sanae pledged to bring the target forward. A supplementary budget added about 1.1 trillion yen. The Ministry of Defense’s 2026 white paper says the 2% level was reached as the total of the initial and supplementary budgets. How Japan got from a 1% habit to this point, and how people argue about it, is this lesson."},
-   goals:[
-     "Describe the institutions created in 2013 and the idea of “Proactive Contribution to Peace”",
-     "Explain what the 2014 cabinet decision and the 2015 laws changed, including the three new conditions and the situation types",
-     "Summarize the 2022 security documents. Cover the threat assessments, counterstrike capabilities and the spending target, and say what their status is as of November 2026",
-     "Trace arms-export rules from the near-ban to the April 2026 revision",
-     "Lay out the arguments for and against these changes, attributing each, and follow the 2026 review of the security documents"
-   ],
-   learn:[
-    {h:"A security state at the center", body:[
-      {lead:"For decades Japan’s security policy was made ministry by ministry. The Foreign Ministry and the Defense Agency (a ministry only from 2007) often pulled apart. From 2013 it was pulled into the Prime Minister’s Office."},
-      "In December 2013 the second Abe Shinzō government created a [[national-security-council-japan|National Security Council]] (NSC, [国家安全保障会議]{こっかあんぜんほしょうかいぎ}), and added a secretariat in 2014. It also adopted Japan’s first National Security Strategy. Its slogan was [[proactive-contribution-to-peace|Proactive Contribution to Peace]] ([積極的平和主義]{せっきょくてきへいわしゅぎ}): Japan should contribute more actively to international peace, not only stay out of war.",
-      "This fits a wider shift toward government led by the Kantei (the Prime Minister’s Office). Unit 4 described this shift ({{japanese-political-system}})."
-    ]},
-    {h:"Reinterpreting Article 9: the 2014 decision", body:[
-      "Earlier governments held that Japan, like every state, has the right of [[collective-self-defence|collective self-defense]] under Article 51 of the UN Charter. But they held that [[article-9|Article 9]] does not allow Japan to exercise it. On July 1, 2014, the cabinet changed that interpretation. Force may now be used under **three new conditions**:",
-      {ol:[
-        "An armed attack occurs against Japan, **or** against a foreign country in a close relationship with Japan. That attack threatens Japan’s survival and poses a clear danger of fundamentally overturning people’s right to life, liberty and the pursuit of happiness.",
-        "There is no other appropriate means to repel the attack and protect the people.",
-        "Force is limited to the minimum extent necessary."
-      ]},
-      {fig:'<svg viewBox="0 0 340 380"><defs><marker id="e4u18l2a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><text class="s" x="12" y="20">More serious</text><path class="d-ink" d="M22,360 V34" stroke-width="2" marker-end="url(#e4u18l2a)"/><rect class="d-rose" x="40" y="30" width="290" height="70" rx="8" stroke-width="2"/><text x="185" y="54" text-anchor="middle">Armed attack on Japan</text><text class="s" x="185" y="74" text-anchor="middle">Individual self-defense</text><text class="s" x="185" y="90" text-anchor="middle">(allowed before 2014 too)</text><rect class="d-gold" x="40" y="114" width="290" height="80" rx="8" stroke-width="2"/><text x="185" y="138" text-anchor="middle">Survival-threatening situation</text><text class="s" x="185" y="158" text-anchor="middle">Limited collective self-defense,</text><text class="s" x="185" y="174" text-anchor="middle">only under the three conditions</text><rect class="d-sage" x="40" y="208" width="290" height="70" rx="8" stroke-width="2"/><text x="185" y="232" text-anchor="middle">Important influence situation</text><text class="s" x="185" y="252" text-anchor="middle">Logistic support to the US</text><text class="s" x="185" y="268" text-anchor="middle">and other forces, no combat</text><rect class="d-panel" x="40" y="292" width="290" height="70" rx="8" stroke-width="2"/><text x="185" y="316" text-anchor="middle">Gray zone, no armed attack</text><text class="s" x="185" y="336" text-anchor="middle">Police and coast guard first,</text><text class="s" x="185" y="352" text-anchor="middle">faster SDF orders</text></svg>', alt:"Four stacked boxes along an arrow pointing up toward more serious situations. Bottom: gray zone with no armed attack, handled by police and coast guard first with faster SDF orders. Next: important influence situation, logistic support to US and other forces without combat. Next: survival-threatening situation, limited collective self-defense only under the three conditions. Top: armed attack on Japan, individual self-defense, allowed before 2014 too.", cap:"The ladder of situations in the 2015 legislation, simplified. Each step up allows more."},
-      {ex:"**Task.** An invented scenario. Warships of “Country B”, a state in a close relationship with Japan, are attacked at sea near Japan by a third state. Does the post-2014 framework allow Japan to use force?\n\n1. **First I find the rung of the ladder.** Each rung allows different things. The attack is on Country B, not on Japan, so individual self-defense does not apply. I must test for a [[survival-threatening-situation|survival-threatening situation]].\n2. **Condition 1.** Is Country B in a close relationship with Japan? Does the attack threaten Japan’s survival and pose a clear danger of fundamentally overturning people’s rights to life, liberty and the pursuit of happiness? The government must make and defend this judgment. The scenario alone does not settle it.\n3. **Condition 2.** Are there no other appropriate means? I note the alternatives: diplomacy, or logistic support as an [[important-influence-situation|important influence situation]].\n4. **Condition 3.** Any force must stay at the minimum necessary.\n5. **Finally I separate the legal answer from the political debate.**\n\n**Finished paragraph:** “Under the 2014 cabinet decision and the 2015 laws, an attack on Country B would allow Japan to use force only under three conditions. The government must judge that the attack threatened Japan’s survival, as in the first condition. No other means must do. Force must stay at the minimum. Otherwise Japan could still give logistic support without combat. Critics argue that the first condition gives the government wide discretion. Supporters reply that its wording is deliberately strict.”\n\n**Common mistake:** writing that Japan “now has full collective self-defense”. It has a right limited by three conditions.", label:"Example: applying the three conditions"}
-    ]},
-    {h:"The 2015 laws and the protests", body:[
-      "The [[legislation-for-peace-and-security|Legislation for Peace and Security]] put the decision into law: one new act on international peace support and amendments to ten existing laws. The House of Councillors passed it early on September 19, 2015, and it came into force in March 2016. It defines a [[survival-threatening-situation|survival-threatening situation]] ([存立危機事態]{そんりつききじたい}) and an [[important-influence-situation|important influence situation]] ([重要影響事態]{じゅうようえいきょうじたい}).",
-      "The debate was fierce. Prime Minister Abe argued that the legislation was needed to protect people’s lives and to deter war. In June 2015 three constitutional scholars testifying to a Diet committee, including one invited by the ruling parties, called the bills unconstitutional. Protesters gathered outside the Diet night after night, and media polls showed majorities opposed. Supporters replied that the conditions are strict and that deterrence prevents war. They added that Japan could not stand aside if a US ship defending it were attacked nearby."
-    ]},
-    {h:"The 2022 documents", body:[
-      "On December 16, 2022, the Kishida Fumio government adopted [[three-security-documents|three documents]] ([安保三文書]{あんぽさんぶんしょ}): a new National Security Strategy, a National Defense Strategy and a Defense Buildup Program. Their threat assessments in the government’s words:",
+    {h:"Too many goals? The critiques", body:[
+      "The SDGs drew criticism from several directions, and each critic wanted something different:",
       {list:[
-        "China’s external stance and military activities are “an unprecedented and the greatest strategic challenge”.",
-        "North Korea is “an even more grave and imminent threat than ever before”.",
-        "Russia’s military activities in the Indo-Pacific, with its strategic coordination with China, are “of strong security concern”."
+        "**Too many to prioritize.** *The Economist* called them “The 169 commandments” (March 28, 2015). The Copenhagen Consensus Center, led by Bjørn Lomborg, used cost–benefit studies to argue for a short list of the best-value targets.",
+        "**Hard to measure.** Many targets lacked agreed indicators or data in 2015 (Lesson 2), and vague wording such as “substantially reduce” makes success hard to judge.",
+        "**Growth versus ecology.** Target 8.1 asks for at least 7% annual GDP growth in the least developed countries, while other goals ask for less resource use. Jason Hickel (“The contradiction of the sustainable development goals”, *Sustainable Development*, 2019) argued that the goals cannot all be met without abandoning growth as a target. Supporters of [[green-growth|green growth]] reply that growth can be decoupled from environmental damage. Unit 17 covers the [[degrowth]] debate.",
+        "**Voluntary and easy to claim.** Nothing obliges anyone to act, and firms and governments can attach SDG logos to business as usual, sometimes called [[sdg-washing|SDG-washing]]."
       ]},
-      "The most debated item was [[counterstrike-capability|counterstrike capabilities]] ([反撃能力]{はんげきのうりょく}). This is the ability to strike an opponent’s territory after an armed attack such as a missile strike. It uses [[stand-off-defence|stand-off missiles]] such as upgraded Japanese Type-12 missiles and US Tomahawks. The government says they must meet the three new conditions, stay at the minimum necessary, and exclude pre-emptive strikes. Critics say the line between deterrence and the ability to attack is thin, and that the capability strains the [[exclusively-defence-oriented-policy|exclusively defense-oriented]] principle.",
-      "The money: about 43 trillion yen for defense over fiscal years 2023–2027. The target was that defense plus “complementary initiatives” should reach 2% of GDP in fiscal 2027. These initiatives cover the coast guard, research, infrastructure, cyber and similar items. A [[jjoc|JSDF Joint Operations Command]] (JJOC) to command all three services together opened on March 24, 2025."
+      "Defenders answer that the length is the price of legitimacy. In their view, 193 states wrote the list together, so they own it in a way they never owned the MDGs. They add that integration is the point, since poverty, climate and institutions really are linked. A good seminar answer separates the critiques. Some attack the **content** (growth), some the **form** (too many, vague), some the **politics** (who decides, who pays).",
+      {terms:["open-working-group","agenda-2030","means-of-implementation","universality-sdgs","leave-no-one-behind","five-ps","sdg-integration","sdg-washing"]}
     ]},
-    {h:"From target to schedule (as of November 2026)", body:[
-      {table:[
-        ["Date","Step"],
-        ["FY2025 initial budget","About 9.9 trillion yen of defense plus related spending (Defense Minister Koizumi Shinjirō)"],
-        ["October 2025","In her first policy speech, Prime Minister Takaichi Sanae pledges to reach 2% in fiscal 2025, two years early"],
-        ["Late 2025","A supplementary budget adds about 1.1 trillion yen; the total, about 11 trillion yen, is what the government counts as the 2% level"],
-        ["FY2026 budget","Defense-related expenditures, counting costs for SACO and US force realignment, exceed 9 trillion yen for the first time"],
-        ["2026","The government planned to revise the three documents ahead of schedule, within 2026. In mid-December drafts were ready, and cabinet approval was expected by the end of the year"]
-      ]},
-      {warn:"A revision announced is not a revision adopted. Before you write about “the new strategy”, check the Cabinet Secretariat and Ministry of Defense websites for what has actually been adopted. Then give the date of the version you quote."},
-      "Two points of method. First, “2% of GDP” in Japan includes related items that some other countries count differently, so compare with care. Second, SIPRI and NATO use their own definitions; say whose figure you use.",
-      {ex:"**Task.** A news report says Japan “reached 2% of GDP” in fiscal 2025. Work out what the claim means before you repeat it.\n\n1. **First I find the numerator.** Defense can be counted narrowly or widely. The total of about 11 trillion yen for fiscal 2025 is defense plus related items, such as the coast guard and defense-related research and infrastructure.\n2. **Then I find the denominator.** The government set the target in late 2022. It defined it as 2% of the GDP of that time, which meant about 11 trillion yen (*Yomiuri Shimbun*, November 30, 2022). It did not promise 2% of the GDP of fiscal 2027.\n3. **Next I try the other denominator.** Nippon.com (June 27, 2025) calculated that the 9.9 trillion yen in the fiscal 2025 initial budget was 1.8% of fiscal 2022 GDP but only 1.6% of projected fiscal 2025 GDP. Nominal GDP has grown, so the same yen are a smaller share of today’s economy.\n4. **Finally I check whose definition any comparison uses.** SIPRI and NATO count military spending in their own ways, so their figure for Japan will differ again.\n\n**Finished sentence:** “By the government’s definition, defense and related spending reached the 2% level in fiscal 2025, measured against 2022 GDP. Measured against current GDP, the share was lower: by our rough calculation, about 1.8%.”\n\n**Common mistake:** comparing Japan’s “2%” directly with a NATO member’s 2%, as if both used the same numerator and the same year’s GDP.", label:"Example: is it really 2%?"}
-    ]},
-    {h:"Arms exports: from near-ban to case by case", body:[
-      "From 1967, and more strictly from 1976, Japan exported almost no weapons. In April 2014 the [[three-principles-defence-equipment|Three Principles on Transfer of Defense Equipment and Technology]] replaced the near-ban with case-by-case rules. Finished equipment could go abroad only in [[five-categories-rule|five categories]]: rescue, transport, warning, surveillance and minesweeping. Later steps allowed co-development, such as the [[gcap|Global Combat Air Programme]] fighter with the United Kingdom and Italy. Australia chose an upgraded Japanese Mogami-class design for its new frigates.",
-      "On April 21, 2026, the Takaichi cabinet adopted revised guidelines that abolished the five categories (Ministry of Defense, *Defense of Japan 2026*). As reported at the time, the new rules have four main parts. First, exports of lethal equipment are limited to 17 countries. These are the countries that have signed a defense equipment and technology transfer agreement with Japan, including the United States, Australia, India and the Philippines. Second, each export needs approval by the National Security Council. Third, in principle, lethal weapons are not exported to countries at war. Fourth, the government says it will monitor how exported weapons are managed.",
-      {table:[
-        ["Supporters argue","Critics argue"],
-        ["Exports strengthen partners’ deterrence and keep Japan’s defense industry alive","Opponents say the change violates the spirit of the pacifist Constitution"],
-        ["Shared production helps partners maintain the same equipment","It could raise regional tensions and pull Japan into others’ conflicts"],
-        ["Screening, transfer agreements and monitoring remain","China’s government criticized the change"]
+    {h:"Example: one target, two readings", body:[
+      {ex:"Target 8.1: “Sustain per capita economic growth in accordance with national circumstances and, in particular, at least 7 percent gross domestic product growth per annum in the least developed countries.”\n\n• **Reading as reinforcing (+2):** growth raises tax revenue for schools and clinics (Goals 3 and 4) and jobs that reduce poverty (Goal 1).\n• **Reading as constraining (−1) or worse:** growth without new technology raises emissions and material use, which works against Goals 12 and 13.\n• **What decides it:** the kind of growth (energy mix, who gains). That is a policy choice and a question for evidence, not a matter of definition.", label:"Example"},
+      "This is the habit graduate seminars expect. Do not ask whether the SDGs are good or bad in general. Ask how a particular target interacts with others in a particular place, and what evidence would settle it.",
+      {h:"Common misconceptions"},
+      {list:[
+        "“The SDGs are a treaty.” They are a General Assembly resolution: politically weighty, legally non-binding.",
+        "“The SDGs are for poor countries.” They are universal; rich countries report on them too, and often score badly on consumption and climate.",
+        "“The MDGs were a success, so the SDGs will be.” The MDG record is debated (attribution, fairness), and the SDGs are far broader.",
+        "“Everyone wanted fewer goals.” Many developing countries and civil society groups fought to add goals on inequality, institutions and the environment."
       ]}
-    ]},
-    {h:"The 2026 review: debates for and against", body:[
-      "Each step since 2013 has been argued over in similar terms. It helps to sort the arguments by the theory behind them.",
-      {list:[
-        "**Deterrence (realist) case:** In this view, China’s and North Korea’s growing missile and naval forces mean that a lightly armed Japan invites pressure. Credible capabilities and a stronger alliance, the argument runs, make war less likely. This is the government’s stated logic.",
-        "**[[security-dilemma|Security-dilemma]] case:** what Tokyo sees as defense, Beijing or Pyongyang may see as threat. So, on this argument, each side’s build-up feeds the other’s (Unit 2). Critics in Japan and officials in China make versions of this argument.",
-        "**Constitutional and democratic case:** major changes came through cabinet reinterpretation and budgets rather than constitutional amendment. Critics say this weakens the rule of law. Supporters reply that governments have always interpreted the Constitution, and that the Diet passed the laws.",
-        "**Fiscal case:** economists and some politicians ask how a country with high public debt will pay for permanent increases. The government has linked part of the funding to tax measures and spending reviews."
-      ]},
-      "The 2026 review has reopened even the oldest principles. In June 2026 the LDP and the Japan Innovation Party (Ishin) submitted separate proposals. The LDP set no spending target but pointed to allies aiming higher (NATO members at 3.5% of GDP by 2035, Australia at 3% by 2033). It asked for faster capability changes, including submarines with vertical launch systems. Ishin called for more than 3% of GDP in the medium to long term. It also called for a “realistic” review of the [[three-non-nuclear-principles|Three Non-Nuclear Principles]] and a study of nuclear sharing (Jiji Press, June 24, 2026). Survivors’ groups such as Nihon Hidankyo (Unit 12) and several opposition parties have long defended those principles.",
-      {key:"In a seminar, separate three questions: what Japan can now do legally, what it has the capability to do, and what it has actually done. The three often move at different speeds."},
-      {terms:["national-security-council-japan","proactive-contribution-to-peace","legislation-for-peace-and-security","survival-threatening-situation","important-influence-situation","three-security-documents","counterstrike-capability","stand-off-defence","jjoc","three-principles-defence-equipment","five-categories-rule","gcap"]}
     ]}
    ],
    try:[
-    {id:"e4u18-l2-x1", type:"order", q:"Put these steps in Japan’s security reforms in time order.", items:[
-      {t:"A National Security Council and Japan’s first National Security Strategy", why:"December 2013."},
-      {t:"Three Principles on Transfer of Defense Equipment and Technology replace the near-ban on exports", why:"April 2014."},
-      {t:"Cabinet decision reinterpreting Article 9 to allow limited collective self-defense", why:"July 1, 2014."},
-      {t:"The Diet passes the Legislation for Peace and Security", why:"September 19, 2015."},
-      {t:"New National Security Strategy, National Defense Strategy and Defense Buildup Program", why:"December 16, 2022."},
-      {t:"The five-categories limit on arms exports is abolished", why:"April 21, 2026."}
+    {id:"e4u18-l1-x1", type:"order", q:"Put these steps in time order, earliest first.", items:[
+      {t:"The General Assembly adopts the Millennium Declaration", why:"September 2000; the MDGs were drawn from it."},
+      {t:"Rio+20 agrees to develop sustainable development goals", why:"June 2012."},
+      {t:"General Assembly decision 67/555 sets the Open Working Group’s membership", why:"January 22, 2013: 30 seats, 70 countries."},
+      {t:"The Open Working Group adopts its proposal of 17 goals and 169 targets", why:"July 19, 2014, by acclamation."},
+      {t:"All UN members adopt the 2030 Agenda (resolution 70/1)", why:"September 25, 2015."},
+      {t:"The General Assembly adopts the global indicator framework", why:"July 6, 2017 (resolution 71/313), the subject of Lesson 2."}
     ]},
-    {id:"e4u18-l2-x2", type:"sort", q:"Under the 2015 legislation, which situation does each scenario most likely fall into? (Real decisions depend on the government’s assessment at the time.)", buckets:["Armed attack on Japan","Survival-threatening situation","Important influence situation"], items:[
-      {t:"Missiles strike Japanese cities", b:0, why:"A direct armed attack on Japan: individual self-defense."},
-      {t:"A US warship defending Japan near its waters is attacked, and the government judges that Japan’s survival is threatened", b:1, why:"An attack on a close partner that meets the three conditions: limited collective self-defense."},
-      {t:"A regional crisis far from Japan where the SDF supplies fuel to US forces but does not fight", b:2, why:"Logistic support without combat fits an important influence situation."},
-      {t:"Enemy forces land on a remote Japanese island", b:0, why:"An attack on Japanese territory."}
+    {id:"e4u18-l1-x2", type:"sort", q:"Does each feature describe the **MDGs**, the **SDGs**, or **both**?", buckets:["MDGs","SDGs","Both"], items:[
+      {t:"Drafted mainly by officials of the UN, the World Bank, the IMF and the OECD", b:0, why:"The MDGs were drawn from the Millennium Declaration by a small group of officials."},
+      {t:"Apply to every country, rich and poor", b:1, why:"Universality is one of the SDGs’ main innovations."},
+      {t:"Include a goal on reducing inequality within and among countries", b:1, why:"Goal 10; the MDGs had no inequality goal."},
+      {t:"Are a political commitment, not a binding treaty", b:2, why:"Neither set has legal force."},
+      {t:"Have numerical targets with a deadline", b:2, why:"Both use time-bound targets: 2015 for most MDGs, 2030 for the SDGs."},
+      {t:"Eight goals, mainly social", b:0, why:"The SDGs have 17, covering economic, environmental and institutional issues too."}
     ]},
-    {id:"e4u18-l2-x3", type:"mcq", q:"Which statement about **counterstrike capabilities** matches how the government itself describes them in the 2022 documents?", options:[
-      {t:"Strikes only after an armed attack, excluding pre-emptive ones", ok:true, why:"Right: strikes on an opponent’s territory after an armed attack, under the three new conditions, at the minimum necessary. That is how the documents frame them; critics dispute whether the line holds in practice."},
-      {t:"They allow Japan to strike first whenever it expects an attack soon", why:"The government explicitly says they exclude pre-emptive strikes."},
-      {t:"They are nuclear weapons for deterrence", why:"They rely on conventional stand-off missiles; the Three Non-Nuclear Principles remain."},
-      {t:"They are cyber tools only", why:"They are mainly missile capabilities, such as Type-12 upgrades and Tomahawks."}
+    {id:"e4u18-l1-x3", type:"mcq", q:"Why did the Open Working Group share most of its 30 seats among pairs and trios of countries?", options:[
+      {t:"To keep the group small enough to negotiate while letting far more governments (70) take part as members", ok:true, why:"Right. Seat-sharing within the regional groups let 70 countries in, and sessions were also open to other states and civil society."},
+      {t:"Because the UN Charter limits working groups to 30 states", why:"There is no such Charter rule; the size was a political choice made at Rio+20."},
+      {t:"Because only countries that had met the MDGs were allowed a seat of their own", why:"Seats were allocated through the regional groups, not by MDG performance."},
+      {t:"To give the permanent members of the Security Council a veto over the goals", why:"The OWG was a General Assembly body with no veto; it adopted its proposal by acclamation."}
     ]},
-    {id:"e4u18-l2-x4", type:"number", q:"Defense Minister Koizumi said in December 2025 that the fiscal 2025 initial budget for defense and related spending was about 9.9 trillion yen. He said that with the supplementary budget the total would be about 11 trillion yen. The government counts this level as 2% of GDP. Roughly how many trillion yen did the supplementary budget add?", answer:1.1, tol:0.15, unit:"trillion yen", why:"11 − 9.9 = 1.1 trillion yen, which matches the reported size of the supplementary addition (about 1.1 trillion yen).", wrongs:[{v:20.9, tol:0.5, why:"You added the two figures instead of subtracting."},{v:2, tol:0.1, why:"2 is the target percentage of GDP, not an amount in yen."}]},
-    {id:"e4u18-l2-x5", type:"match", q:"Match each Japanese term to its usual English translation.", pairs:[
-      ["[存立危機事態]{そんりつききじたい}","Survival-threatening situation","The trigger for limited collective self-defense."],
-      ["[反撃能力]{はんげきのうりょく}","Counterstrike capability","The government’s 2022 term; older debates spoke of “enemy base strike capability”."],
-      ["[積極的平和主義]{せっきょくてきへいわしゅぎ}","Proactive Contribution to Peace","The slogan of the 2013 strategy."],
-      ["[安保三文書]{あんぽさんぶんしょ}","The three security documents","The NSS, NDS and Defense Buildup Program of 2022."]
+    {id:"e4u18-l1-x4", type:"match", q:"Match each work to its argument.", pairs:[
+      ["Fukuda-Parr & Hulme (2011)","The MDGs show how a global norm against poverty spread and stuck through numbers and targets","They used the norm life cycle to explain the MDGs’ influence."],
+      ["Easterly (2009)","Proportional targets from a 1990 baseline made African progress look like failure","His “unfair to Africa” argument about how targets were framed."],
+      ["Hickel (2019)","The goals’ growth target conflicts with their ecological goals","“The contradiction of the sustainable development goals”."],
+      ["The Economist (2015)","169 targets are too many to set priorities","“The 169 commandments”."],
+      ["Kamau, Chasek & O’Connor (2018)","An insider account of how the SDGs were negotiated","*Transforming Multilateral Diplomacy*, by a co-chair and two close observers."]
     ]},
-    {id:"e4u18-l2-x6", type:"mcq", q:"Ana writes in November 2026: “Japan’s new National Security Strategy, adopted this year, says…”. What should she check first?", options:[
-      {t:"Whether a revised strategy has actually been adopted by the cabinet, and its exact date and wording", ok:true, why:"Right. In 2026 the government announced an early revision, and an expert panel was due to report in the autumn. Announced is not adopted, so she must find the document and date it."},
-      {t:"Nothing: a revision was announced, so it exists", why:"Announcements and party proposals are not the strategy. Quote only documents you can find and date."},
-      {t:"Whether the 2013 strategy still applies", why:"The 2013 strategy was replaced in December 2022."},
-      {t:"Whether the Diet voted on it", why:"Security strategies are cabinet decisions, not laws; check the cabinet decision and its date."}
+    {id:"e4u18-l1-x5", type:"mcq", q:"Use Nilsson, Griggs and Visbeck’s scale. How would you score this link? Irrigated farmland is expanded to end hunger (Goal 2). The basin’s groundwater is already falling (Goal 6, sustainable water use).", options:[
+      {t:"Negative (constraining or worse): progress on one target makes the other harder", ok:true, why:"Right. More irrigation from a falling aquifer works against sustainable water withdrawals. The exact score depends on context, which is the scale’s point."},
+      {t:"+3, indivisible: one cannot happen without the other", why:"Ending hunger does not require depleting groundwater; other paths exist (rain-fed yields, efficiency, imports)."},
+      {t:"0, consistent: there is no link", why:"There is a clear link through water use."},
+      {t:"It cannot be scored, because the SDGs are indivisible by definition", why:"The Agenda calls the goals indivisible as a principle; Nilsson and colleagues show that in practice specific targets can conflict."}
     ]},
-    {id:"e4u18-l2-x7", type:"spot", q:"A news summary of the April 2026 export change. Tap each sentence that is **inaccurate**.", ask:"is inaccurate", parts:[
-      {t:"On April 21, 2026, Japan abolished the rule limiting exports of finished equipment to five categories.", flag:false, why:"Accurate: the Ministry of Defense’s 2026 white paper records the abolition of the “five categories” in April 2026."},
+    {id:"e4u18-l1-x6", type:"spot", q:"A student blog summarizes the SDGs. Tap each sentence that is **wrong**.", ask:"wrong", parts:[
+      {t:"The 2030 Agenda was adopted by all UN members on September 25, 2015.", flag:false, why:"Correct."},
       " ",
-      {t:"Japan may now sell weapons to any country that asks.", flag:true, why:"Inaccurate. Lethal exports are limited to the countries with a defense equipment and technology transfer agreement with Japan (17 at the time)."},
+      {t:"Like the MDGs, the SDGs apply only to developing countries.", flag:true, why:"Wrong: universality is a key difference. The SDGs apply to every country."},
       " ",
-      {t:"Each export still needs approval by the National Security Council.", flag:false, why:"Accurate: screening case by case remains."},
+      {t:"Countries that miss their targets can be taken to the International Court of Justice.", flag:true, why:"Wrong: the SDGs are a political commitment in a General Assembly resolution, not a treaty, and there is no court enforcement."},
       " ",
-      {t:"Japan will now export lethal weapons to countries at war as a matter of course.", flag:true, why:"Inaccurate. In principle Japan does not export lethal weapons to countries at war."}
+      {t:"The Open Working Group proposed 17 goals and 169 targets.", flag:false, why:"Correct (July 19, 2014)."},
+      " ",
+      {t:"Goal 16 on peaceful societies and institutions was one of the most contested.", flag:false, why:"Correct: some governments argued it did not belong in a development agenda."}
     ]},
-    {id:"e4u18-l2-x8", type:"explain", q:"A classmate writes: “Since 2014 Japan has full collective self-defense, like any other US ally.” Explain what is wrong with this sentence. Then give one argument for and one against the change, attributing each.", size:"3–5 sentences", hint:"Look at the three new conditions in the 2014 cabinet decision.", model:"Earlier governments held that Japan has the right of collective self-defense under the UN Charter, but that Article 9 does not allow Japan to use that right. The 2014 cabinet decision allowed force only under three conditions. First, there is an attack on Japan, or on a country in a close relationship with Japan that threatens Japan’s survival and clearly endangers people’s basic rights. Second, there is no other appropriate means. Third, force stays at the minimum necessary. So the right is limited, not full. Prime Minister Abe argued that the change was needed to protect lives and deter war. Critics, including three constitutional scholars at a Diet committee in 2015, called the bills unconstitutional.", points:["Explains the earlier view: Japan had the right but could not exercise it", "Gives the three conditions, or their core: a threat to Japan’s survival, no other means, minimum force", "Concludes that the right is limited, not full", "Gives the government’s argument and attributes it", "Gives a critics’ argument and attributes it"]}
+    {id:"e4u18-l1-x7", type:"mcq", q:"Tomás argues in a seminar: “The SDGs failed because there are too many of them.” Which reply is the most precise?", options:[
+      {t:"He must show that the number of targets, not other factors, slowed progress", ok:true, why:"Right. He mixes a critique of form with a claim about outcomes. He would need to show that the number of targets caused slow progress, and not money, conflict or growth. That causal claim needs evidence."},
+      {t:"He is wrong, because the SDGs are on track", why:"The UN’s own 2026 report says most targets are off track (Lesson 2); the issue is whether the number of goals explains it."},
+      {t:"He is right, because the MDGs had only eight goals and all of them were met", why:"Not all MDG targets were met, and their record is itself debated."},
+      {t:"The number of goals is irrelevant because the goals are integrated", why:"Integration is a reason to have many goals, but prioritization is still a fair question."}
+    ]},
+    {id:"e4u18-l1-x8", type:"explain", q:"Global goals have no legal force. Explain how goals such as the SDGs can still shape what governments do, and why their wording is fought over. Then give one difference between how the MDGs and the SDGs were made.", size:"3–5 sentences", hint:"Think of three things goals do without a court: agenda, numbers, money.", model:"Global goals work without courts in three ways. They set the agenda by deciding what counts as a development problem. They create numbers that let people compare countries. They also mobilize money and attention. Fukuda-Parr and Hulme argue that the MDGs helped ending poverty spread as a global norm. Goals frame problems and steer money, so governments fight over their wording. They did this over Goal 16 on institutions. The MDGs were drawn up by a small group of officials from the UN, the World Bank, the IMF and the OECD. The SDGs were negotiated by member states in an open working group, with wide consultation.", points:["Explains agenda-setting: goals decide what counts as a problem", "Explains that goals create numbers for comparison", "Explains that goals mobilize money and attention", "Links these effects to why wording is contested", "Contrasts who made the MDGs with who made the SDGs"]}
    ],
    apply:{
-    intro:"Read the official texts and the critics side by side.",
+    intro:"Go to the primary sources. Everything here is free on the UN’s websites.",
     tasks:[
-     {t:"Read the government’s own summary", how:[
-       "Open the Ministry of Defense’s *Defense of Japan 2026* pamphlet (free PDF). Read Part II, Chapter 2 on the three documents and defense-related expenditures.",
-       "Copy three claims, each with page number: one on threats, one on capabilities, one on spending.",
-       "For each, write what a critic might ask, and what evidence would answer the question."
-     ], write:"Claim 1, page… Critic’s question… Evidence… Claim 2… Claim 3…"},
-     {t:"Two voices on one law", how:[
-       "Choose the 2015 security legislation or the April 2026 export change.",
-       "Find one statement by the government (a press conference or speech) and one by a critic (an opposition party, a bar association or a scholars’ group), each dated.",
-       "Summarize each neutrally in two sentences that start “X argues that…”."
-     ], write:"Issue… Government statement, date, summary… Critic’s statement, date, summary… Where they actually disagree…"},
+     {t:"Read the 2030 Agenda’s opening", how:[
+       "Open resolution 70/1, *Transforming our world*, on the UN’s SDG website or the UN Digital Library.",
+       "Read the preamble and the first ten paragraphs of the Declaration.",
+       "Copy the sentences that express universality, integration and “leave no one behind”, and note one thing the text leaves vague."
+     ], write:"Universality is in… Integration is in… Leave no one behind is in… What is vague…"},
+     {t:"One MDG, its SDG successors", how:[
+       "Pick one MDG (for example, MDG 3 on gender equality or MDG 7 on the environment).",
+       "Find the SDG goals and targets that took its place.",
+       "List what was added, what was dropped, and what that shows about the politics of the negotiation."
+     ], write:"The MDG… Its SDG successors… Added… Dropped… What it shows…"},
      {t:"Seminar questions", how:[
        "Choose one and write 150–250 words with a position and a counter-argument.",
-       "1. Did the 2014 reinterpretation change the Constitution in substance without amending its text?",
-       "2. Does counterstrike capability strengthen deterrence or make the region less stable?",
-       "3. Should arms exports require prior parliamentary approval?"
-     ], write:"My question… My position… Evidence… Counter-argument… My reply…"}
+       "1. Was the SDGs’ length the price of legitimacy, or a failure of priority-setting?",
+       "2. Can the growth target (8.1) and the environmental goals be reconciled? On what evidence?",
+       "3. Did the MDGs change outcomes, or only measure them?"
+     ], write:"My question… My position… Evidence… Counter-argument…"}
     ],
-    proof:"Three dated claims from the white paper with critics’ questions, two attributed positions on one law, and a seminar paragraph with a counter-argument."
+    proof:"Notes that quote the Agenda’s key principles. A comparison of one MDG with its SDG successors. A seminar paragraph with a counter-argument."
    },
    read:[
-    {book:"doj26", where:"Part II, Chapter 2 “The Three Documents, including the National Security Strategy of Japan, and Defense-Related Expenditures” and Part IV, Chapter 3 “Promotion of Defense Equipment Transfer and Technology Cooperation”", note:"Read after this lesson: the government’s account of exactly what this lesson covers."},
-    {book:"dbb", where:"Chapter 3, Section 1 “Efforts for Peace and Stability of Japan and the International Community”", note:"The Foreign Ministry’s framing of the same changes."},
-    {book:"pilmpa", where:"Chapter 13 “Use of Force”", note:"Background on Article 51 and collective self-defense in international law, as Unit 10 used it."}
+    {book:"eir", where:"Chapter 10 “Global Poverty and Wealth” (James Arvanitakis & David J. Hornsby)", note:"Background on poverty and global goals."},
+    {book:"sdgr26", where:"Foreword and Overview", note:"How the UN itself sums up ten years of the SDGs, with the progress chart."},
+    {book:"ospol", where:"Section 16.6 “Considering Poverty, Inequality, and the Environmental Crisis”", note:"A gentle second voice on the same debates."}
    ]
   },
-  {id:"e4u18-l3", title:"The alliance, Okinawa and the Indo-Pacific", minutes:60,
-   hook:{q:"In August 2016 Prime Minister Abe Shinzō first presented Japan’s idea of a “Free and Open Indo-Pacific”. Where did he give that speech?", options:["Washington, to the US Congress","New Delhi, to India’s parliament","Nairobi, at a conference on African development","Canberra, to Australia’s parliament"], answer:2, reveal:"**Nairobi**, at the sixth Tokyo International Conference on African Development (TICAD VI), the first TICAD held in Africa. Abe spoke of joining two free and open oceans, the Pacific and the Indian, and two continents, Asia and Africa. The setting matters: Japan framed its regional vision as connecting two oceans and two continents, not only as an alliance project. This lesson looks at the alliance, the vision and the partnerships around them."},
+  /* ===================== LESSON 2 ===================== */
+  {id:"e4u18-l2", title:"Measuring progress: indicators, data, review and localization", minutes:60,
+   hook:{q:"The UN’s *Sustainable Development Goals Report 2026* assessed the 139 targets that have enough trend data. What share were on track or already met?", options:["About 15%","About 36%","About 50%","About 70%"], answer:0, reveal:"**About 15%.** Another 21% showed moderate progress, so the UN’s headline is that 36% are on track or moving moderately. Of the rest, 32% show marginal progress, 17% have stagnated and 15% have gone backward. An independent report by the UN Sustainable Development Solutions Network, using a different method, projected that only about 16% of targets will be achieved by 2030. This lesson shows where such numbers come from, why they differ, and how governments are held to account for them."},
    goals:[
-     "Explain how host-nation support works and why burden-sharing is debated",
-     "Describe the Okinawa base question with the national government’s, the prefecture’s and residents’ views, as of November 2026",
-     "Trace Japan’s Free and Open Indo-Pacific policy from 2016 through the 2023 “new plan” to the 2026 update, with its critics",
-     "Describe Japan’s growing security ties with Australia, the Philippines, the United Kingdom and others. Describe Official Security Assistance",
-     "Explain Japan’s economic security policy and how it links to the alliance"
+     "Explain how goals, targets and indicators fit together, and who produces SDG data",
+     "Summarize the headline findings of the UN SDG Report 2026 and the Sustainable Development Report 2026, and explain why they differ",
+     "Identify the main data gaps and why disaggregated data matter for “leave no one behind”",
+     "Evaluate composite indices such as the SDG Index",
+     "Describe the HLPF, voluntary national reviews and SDG localization, with their strengths and critiques"
    ],
    learn:[
-    {h:"An alliance that keeps changing", body:[
-      {lead:"The treaty text of 1960 has never changed. Almost everything around it has."},
-      "Unit 4 covered the basics: Article 5 (defense of territories under Japan’s administration), Article 6 (US bases) and the asymmetry between them ({{us-japan-alliance}}). Since then the alliance has been rebuilt through practice. There were defense guidelines in 1978, 1997 and 2015, and joint planning. There is also a regular dialogue on [[extended-deterrence|extended deterrence]], the US nuclear umbrella (Unit 12).",
-      "Glenn Snyder’s pair of fears from Unit 4 still frames Japanese debate: **abandonment** (Washington will not help) and **entrapment** (Japan is dragged into a US war). Changes in US policy, such as tariff measures in 2025 (Unit 16), tend to revive fears of abandonment. A crisis over Taiwan raises fears of entrapment."
+    {h:"Goals, targets, indicators", body:[
+      {lead:"“End poverty” is a goal. “How many people live on less than $3.00 a day?” is a measurement. Between the two comes a long chain of choices."},
+      "Each of the 17 goals breaks into [[sdg-target|targets]] (169 in all), and each target is tracked by one or more [[sdg-indicator|indicators]]. The **global indicator framework** was adopted by the General Assembly on July 6, 2017 (resolution 71/313). As of 2026 it lists **234 unique indicators** (251 in total, because some appear under more than one target).",
+      "The [[iaeg-sdgs|Inter-agency and Expert Group on SDG Indicators (IAEG-SDGs)]] maintains the framework under the UN Statistical Commission. Its members are national statistical offices. It refines the framework every year, with larger comprehensive reviews (the latest in 2025). Each indicator has a [[custodian-agency|custodian agency]] that sets the method and compiles national data. Examples are the World Bank for extreme poverty, the FAO for undernourishment, WHO and UNICEF for drinking water.",
+      "Indicators are classed into [[indicator-tier|tiers]]. **Tier I** means an agreed method and regular data for at least half of countries and people in every region. **Tier II** means an agreed method but irregular data. In 2015 many indicators had no agreed method at all (the old Tier III); since 2020 none remain in that group. As of March 30, 2026, 165 indicators were Tier I, 61 Tier II and 8 mixed.",
+      {fig:'<svg viewBox="0 0 340 400"><defs><marker id="e4u18l2a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 Z"/></marker></defs><text x="82" y="22" text-anchor="middle">Measuring</text><text x="258" y="22" text-anchor="middle">Reviewing</text><rect class="d-lup" x="8" y="34" width="148" height="50" rx="8" stroke-width="2"/><text x="82" y="55" text-anchor="middle">Surveys, censuses</text><text class="s" x="82" y="73" text-anchor="middle">and admin records</text><rect class="d-lup" x="8" y="106" width="148" height="50" rx="8" stroke-width="2"/><text x="82" y="127" text-anchor="middle">National statistics</text><text class="s" x="82" y="145" text-anchor="middle">office</text><rect class="d-lup" x="8" y="178" width="148" height="50" rx="8" stroke-width="2"/><text x="82" y="199" text-anchor="middle">Custodian agency</text><text class="s" x="82" y="217" text-anchor="middle">e.g. FAO, WHO</text><rect class="d-lup" x="8" y="250" width="148" height="50" rx="8" stroke-width="2"/><text x="82" y="271" text-anchor="middle">Global SDG</text><text class="s" x="82" y="289" text-anchor="middle">database</text><rect class="d-gold" x="8" y="322" width="148" height="50" rx="8" stroke-width="2"/><text x="82" y="343" text-anchor="middle">UN SDG Report</text><text class="s" x="82" y="361" text-anchor="middle">each July</text><rect class="d-sage" x="184" y="34" width="148" height="50" rx="8" stroke-width="2"/><text x="258" y="55" text-anchor="middle">Government, cities,</text><text class="s" x="258" y="73" text-anchor="middle">civil society</text><rect class="d-sage" x="184" y="106" width="148" height="50" rx="8" stroke-width="2"/><text x="258" y="127" text-anchor="middle">Voluntary national</text><text class="s" x="258" y="145" text-anchor="middle">or local review</text><rect class="d-gold" x="184" y="178" width="148" height="50" rx="8" stroke-width="2"/><text x="258" y="199" text-anchor="middle">HLPF, New York</text><text class="s" x="258" y="217" text-anchor="middle">each July</text><rect class="d-sage" x="184" y="250" width="148" height="50" rx="8" stroke-width="2"/><text x="258" y="271" text-anchor="middle">Ministerial</text><text class="s" x="258" y="289" text-anchor="middle">declaration</text><rect class="d-rose" x="184" y="322" width="148" height="50" rx="8" stroke-width="2"/><text x="258" y="343" text-anchor="middle">SDG Summit</text><text class="s" x="258" y="361" text-anchor="middle">every four years</text><path class="d-ink" d="M82,85 V102" stroke-width="2" marker-end="url(#e4u18l2a)"/><path class="d-ink" d="M82,157 V174" stroke-width="2" marker-end="url(#e4u18l2a)"/><path class="d-ink" d="M82,229 V246" stroke-width="2" marker-end="url(#e4u18l2a)"/><path class="d-ink" d="M82,301 V318" stroke-width="2" marker-end="url(#e4u18l2a)"/><path class="d-ink" d="M258,85 V102" stroke-width="2" marker-end="url(#e4u18l2a)"/><path class="d-ink" d="M258,157 V174" stroke-width="2" marker-end="url(#e4u18l2a)"/><path class="d-ink" d="M258,229 V246" stroke-width="2" marker-end="url(#e4u18l2a)"/><path class="d-ink" d="M258,301 V318" stroke-width="2" marker-end="url(#e4u18l2a)"/><path class="d-ink" d="M157,340 L181,212" stroke-width="2" fill="none" marker-end="url(#e4u18l2a)"/><text class="s" x="170" y="392" text-anchor="middle">Data feed the review; no court enforces it</text></svg>', alt:"Two columns. Measuring, on the left: surveys, censuses and administrative records feed the national statistics office. Then comes a custodian agency such as FAO or WHO, then the global SDG database, then the UN SDG Report each July. Reviewing, on the right: governments, cities and civil society prepare a voluntary national or local review. It is presented at the HLPF in New York each July, which ends with a ministerial declaration. An SDG Summit meets every four years. An arrow runs from the UN SDG Report to the HLPF.", cap:"The two chains of SDG follow-up. Data feed the review; no court enforces it."}
     ]},
-    {h:"Paying for the alliance: host-nation support", body:[
-      "Since 1978 Japan has paid part of the cost of stationing US forces, known as [[host-nation-support|host-nation support]] ([思いやり予算]{おもいやりよさん}, literally “sympathy budget”). That is still the popular name. Since 2022 the government’s own nickname has been the “alliance resilience budget” ([同盟強靱化予算]{どうめいきょうじんかよさん}). Since 1987 the details have been set in [[special-measures-agreement|Special Measures Agreements]], most of them covering five years. The current agreement covers fiscal 2022–2026: 1,055.1 billion yen over five years, ending in March 2027.",
-      "Working-level talks on the next agreement began in late July 2026, with a deal targeted by the end of the year (Jiji Press, August 5, 2026). US officials signaled that they would ask Japan to pay more, for example for base protection and facilities. Japanese officials were expected to point to Japan’s own fast-rising defense budget. Check the Foreign Ministry’s host-nation-support page for the outcome before you cite a figure for 2027 onward.",
-      "Burden-sharing arguments come in two forms. One counts money: who pays for bases, salaries and utilities. The other counts contributions: territory, risk and capabilities. Each side tends to choose the measure that favors it."
-    ]},
-    {h:"Okinawa: whose security, whose burden?", body:[
-      "Okinawa Prefecture makes up about 0.6% of Japan’s land. But it hosts about 70% of the area of facilities used exclusively by US forces in Japan (70.3% on January 1, 2025, by the prefecture’s figures). The share was higher before some land was returned. Okinawa stayed under US administration until 1972. In 1995 three US servicemen raped a 12-year-old girl. The protests that followed led to a US–Japan committee, [[saco|SACO]], which in 1996 agreed to return Marine Corps Air Station Futenma once a replacement was built.",
-      "The replacement became the [[futenma-relocation|Futenma relocation]] plan: a new facility at Henoko, on reclaimed land in Oura Bay, also in Okinawa. Positions, attributed:",
-      {list:[
-        "**The national government** has long called Henoko “the only solution”. In its view, the move removes the danger of Futenma, in a crowded city, while keeping Marines in a strategic location.",
-        "**Okinawa’s governors** Onaga Takeshi (2014–18) and Tamaki Denny (2018–26) opposed it. They cited the prefecture’s burden, the environment (including dugong habitat) and local democracy. In a non-binding referendum on February 24, 2019, 72.15% of voters opposed the landfill. Turnout was 52.48%.",
-        "**Residents** are not one bloc. Some depend on base-related jobs, rents and subsidies; others live with noise, accidents and crime. Many care most about the economy."
+    {h:"What the reports say, as of November 2026", body:[
+      "Two annual reports dominate the debate, and a seminar paper should know which one it is citing.",
+      {table:[
+        ["","UN *SDG Report 2026*","*Sustainable Development Report 2026*"],
+        ["Who","UN DESA with the UN statistical system (released July 7, 2026)","The SDSN, an independent network (Sachs, Lafortune, Fuller & Iablonovski; released June 23, 2026)"],
+        ["Unit","Each target, worldwide","Each country, through an index"],
+        ["Headline","Of 139 assessable targets: 15% on track or met, 21% moderate, 32% marginal, 17% stagnant, 15% regressed","Only 16% of targets projected to be met by 2030; Finland, Sweden and Denmark top the index"]
       ]},
-      "On September 13, 2026, Koja Genta, a former deputy mayor of Naha backed by the LDP, defeated Tamaki by 423,124 votes to 276,060 (prefectural count). He campaigned mainly on incomes, tourism and childcare, and he accepts the national government’s relocation plan. He is the first governor in twelve years to do so. Reports at the time expected the result to make Tokyo’s plans easier. Whether it changes local opinion on the base itself is a separate question that polls and later elections will answer.",
-      "Meanwhile the [[southwest-islands-defence|SDF has expanded its own presence]] on islands such as Yonaguni, Miyako and Ishigaki, closer to Taiwan. Residents there are also divided. Some welcome jobs and protection; others fear becoming a target.",
-      {ex:"Not neutral: “Okinawans are forced to host bases they all reject.” Not neutral either: “Okinawa’s objections are just local politics.” Neutral: “The national government argues that Henoko is the only way to close Futenma while keeping deterrence. Successive prefectural governments from 2014 to 2026 opposed it, citing the prefecture’s share of bases and environmental harm. In 2019 a non-binding referendum rejected the landfill. In 2026 voters elected a governor who accepts the plan.”", label:"Writing it neutrally"}
+      "The UN report adds figures that show the stakes. About **826 million people** (10% of the world) were still in extreme poverty in 2026 at the [[international-poverty-line|$3.00-a-day line]] (see Unit 16). **645 million** were chronically undernourished in 2025. Official aid fell by a record **23.1% in 2025**, to $174.3 billion or 0.26% of donors’ combined national income, and a further fall is projected for 2026.",
+      "The SDSN report finds that East and South Asia have progressed fastest since 2015, and it ranks 169 countries. It also adds an index of support for UN-based multilateralism, which in 2026 ranked Barbados first and the United States last. Any such index reflects its authors’ choice of what counts as support, so cite it as their judgment, not a neutral fact."
     ]},
-    {h:"The Free and Open Indo-Pacific", body:[
-      "The [[free-and-open-indo-pacific|Free and Open Indo-Pacific]] (FOIP) grew from Abe’s 2007 speech in India on the “confluence of the two seas”. (Unit 22 covers the Indo-Pacific as an idea.) Abe launched it as policy at TICAD VI in Nairobi in August 2016. Its core values: freedom, the rule of law and open markets across the Pacific and Indian Oceans.",
-      "On March 20, 2023, in New Delhi, Prime Minister Kishida Fumio announced a “new plan” with four pillars:",
-      {ol:["Principles for peace and rules for prosperity.","Addressing challenges in an Indo-Pacific way (climate, food, health, cyber).","Multi-layered connectivity.","Extending efforts for security and safe use of the “sea” to the “air”."]},
-      "He pledged to mobilize more than 75 billion US dollars of public and private funds for infrastructure in the region by 2030. He also stressed “inclusiveness” and “openness” as well as the rule of law.",
-      "On May 2, 2026, in a speech in Hanoi, Prime Minister Takaichi presented an **updated FOIP**, “to be more resilient and prosperous together”. It keeps the 2016 principles and names three priority areas (Foreign Ministry). The first is economic infrastructure for the age of AI and data, including energy and critical-mineral supply chains. The second is growth through public–private collaboration and shared rules, including enlarging the [[cptpp|CPTPP]]. The third is security cooperation, including maritime security, Official Security Assistance and equipment transfers. The shift is visible: from values and connectivity in 2016 to resilience, supply chains and security in 2026.",
-      "Readings differ. China’s government has described Indo-Pacific strategies as attempts to contain it. ASEAN adopted its own *Outlook on the Indo-Pacific* (2019) to keep ASEAN at the center. Japanese officials present FOIP as open to any country that respects its principles. Realists see balancing; liberals see rules and connectivity; constructivists see Japan defining itself as a maritime democracy (see {{foip-policy}}).",
-      {ex:"**Task.** Compare three versions of FOIP (2016, 2023, 2026). Say what changed, and do not claim more than the texts show.\n\n1. **First I make sure I compare like with like.** I use the government’s own speeches and Foreign Ministry summaries. I do not compare a newspaper’s paraphrase of one version with the original of another.\n2. **Then I list the key terms in each.** 2016: freedom, the rule of law, open markets across two oceans. 2023: four pillars, “inclusiveness” and “openness”, connectivity, more than 75 billion US dollars of public and private funds by 2030. 2026: resilience, infrastructure for AI and data, critical minerals, a larger CPTPP, maritime security, Official Security Assistance and equipment transfers.\n3. **Next I sort what stays from what is new.** The founding principles stay in every version. Supply chains and security cooperation move to the front in 2026.\n4. **Then I connect the change to context, carefully.** The 2026 text names tools that did not exist in 2016: Official Security Assistance (2023) and looser export rules (April 2026, Lesson 2).\n5. **Finally I limit the claim.** New wording shows new priorities in what the government says; results need other evidence.\n\n**Finished paragraph:** “Between 2016 and 2026 FOIP kept its founding principles but shifted its emphasis. The 2016 vision stressed freedom, the rule of law and open markets. The 2023 plan added connectivity and a pledge of over 75 billion dollars by 2030. The 2026 update put supply chains, critical minerals and security cooperation at the center. The texts show changing priorities. Whether the policy delivers needs evidence on spending, agreements and projects.”\n\n**Common mistake:** treating a new word in a speech as a new policy without checking whether money, agreements or deployments changed too.", label:"Example: comparing three versions of a policy"}
+    {h:"The data gap", body:[
+      "Behind every global figure are national statistics, and many are thin. The UN report looks at the goals on gender equality, cities, climate action, and peace and justice. It says that for these, **fewer than one third** of indicators have enough trend data. Of 135 national statistical plans being implemented, only **80 were fully funded**, down from 95 the year before, and the aid cuts threaten more. This is the [[sdg-data-gap|SDG data gap]].",
+      "The gap matters most for the pledge to leave no one behind. National averages hide who is left out. So the framework calls for [[data-disaggregation|disaggregated data]]: by income, sex, age, race and ethnicity, migratory status, disability and location. Small groups are exactly where surveys are weakest.",
+      "Statistics are also political. Morten Jerven’s *Poor Numbers* (2013) showed that GDP estimates for many African countries rested on old base years and guesswork. As a result, he showed, a technical revision could move a country into a new income group overnight. Indicators also shape behavior. [[goodharts-law|Goodhart’s law]] warns that when a measure becomes a target, it stops being a good measure. Fukuda-Parr and others have shown how the choice of targets and indicators can narrow a goal. Goal 10 promises to reduce inequality. But its first target (10.1) and that target’s indicator track income growth of the poorest 40%, not the gap between the richest and the poorest."
     ]},
-    {h:"From hub-and-spoke to a lattice", body:[
-      "Unit 12 described the [[hub-and-spoke|hub-and-spoke]] system of separate US alliances. Japan now builds ties directly with other US partners, a [[security-latticework|latticework]].",
-      {fig:'<svg viewBox="0 0 340 400"><rect class="d-gold" x="115" y="170" width="110" height="56" rx="10" stroke-width="2"/><text x="170" y="203" text-anchor="middle">Japan</text><path class="d-ink" d="M170,170 V92" stroke-width="5"/><rect class="d-rose" x="95" y="30" width="150" height="60" rx="8" stroke-width="2"/><text x="170" y="54" text-anchor="middle">United States</text><text class="s" x="170" y="74" text-anchor="middle">treaty ally since 1951</text><path class="d-ink" d="M115,190 L80,150" stroke-width="2"/><rect class="d-sage" x="8" y="104" width="110" height="46" rx="8" stroke-width="2"/><text x="63" y="124" text-anchor="middle">Australia</text><text class="s" x="63" y="141" text-anchor="middle">RAA; frigates</text><path class="d-ink" d="M225,190 L260,150" stroke-width="2"/><rect class="d-sage" x="222" y="104" width="110" height="46" rx="8" stroke-width="2"/><text x="277" y="124" text-anchor="middle">Philippines</text><text class="s" x="277" y="141" text-anchor="middle">RAA; OSA</text><path class="d-ink" d="M115,212 L80,262" stroke-width="2"/><rect class="d-sage" x="8" y="262" width="110" height="46" rx="8" stroke-width="2"/><text x="63" y="282" text-anchor="middle">UK, Italy</text><text class="s" x="63" y="299" text-anchor="middle">RAA (UK); GCAP</text><path class="d-ink" d="M225,212 L260,262" stroke-width="2"/><rect class="d-sage" x="222" y="262" width="110" height="46" rx="8" stroke-width="2"/><text x="277" y="282" text-anchor="middle">India</text><text class="s" x="277" y="299" text-anchor="middle">Quad partner</text><path class="d-ink" d="M170,226 V328" stroke-width="2" stroke-dasharray="5 4"/><rect class="d-panel" x="70" y="328" width="200" height="56" rx="8" stroke-width="2"/><text x="170" y="350" text-anchor="middle">South Korea</text><text class="s" x="170" y="370" text-anchor="middle">GSOMIA; trilateral with US</text></svg>', alt:"Japan in the center. A thick line runs up to the United States, a treaty ally since 1951. Thinner lines run to Australia (reciprocal access agreement and frigates), the Philippines (reciprocal access agreement and Official Security Assistance), the UK and Italy (reciprocal access agreement with the UK and the GCAP fighter) and India (Quad partner). A dashed line runs down to South Korea (intelligence-sharing agreement and trilateral cooperation with the US).", cap:"Japan’s security ties beyond the US alliance, simplified (as of November 2026). None of the thinner lines is a mutual defense treaty."},
+    {h:"Indices and rankings", body:[
+      "A composite index such as the SDSN’s [[sdg-index|SDG Index]] turns about a hundred indicators into one score per country. It rescales each indicator to 0–100 and averages them, with equal weight for each goal. Rankings are easy to report, which is why governments and media quote them.",
+      "Three cautions, all familiar from Unit 8’s discussion of soft power indices:",
       {list:[
-        "**Australia**: security declarations in 2007 and 2022. A [[reciprocal-access-agreement|Reciprocal Access Agreement]] (RAA), signed in January 2022, sets rules for each side’s forces visiting the other. Australia’s new frigates are based on Japan’s upgraded Mogami design, with contracts for the first three signed on April 18, 2026 (Australian Department of Defence).",
-        "**The Philippines**: an RAA signed on July 8, 2024, and in force from September 11, 2025. Manila describes it as a kind of visiting-forces agreement. It is not a basing agreement and gives neither side a right to set up military facilities (Philippine government, 2025).",
-        "**The United Kingdom**: an RAA signed in January 2023, and the GCAP fighter with the UK and Italy.",
-        "**India and the [[quad|Quad]]** (Unit 12), plus [[acsa|logistics agreements]] with several partners.",
-        "**[[official-security-assistance|Official Security Assistance]]** (OSA, from April 2023): grants of equipment, such as coastal radars, to partners’ armed forces. It is kept separate from development aid. Recipients so far include the Philippines, Malaysia, Bangladesh, Fiji, Indonesia, Sri Lanka, Tonga and Djibouti (Foreign Ministry, 2026)."
+        "**Weights are choices.** Equal weighting assumes a point of clean water matters as much as a point of press freedom.",
+        "**Averages hide trade-offs.** A country can score high overall while failing on climate and consumption. The SDSN reports exactly this pattern for its top-ranked countries on Goals 12–15.",
+        "**Borders hide spillovers.** Rich countries’ consumption can cause deforestation, emissions or unsafe work elsewhere. The SDSN’s separate [[international-spillovers|spillover index]] tries to capture this. The SDSN reports that rich countries, which top the main index, generate the lion’s share of the negative spillovers it records."
       ]},
-      "Many Southeast Asian states welcome the activity but practice [[strategic-hedging|hedging]] and avoid choosing sides."
+      {ex:"**Task.** See how a composite index is built, and how much its ranking depends on weights. Use two invented countries and three goals.\n\n1. **First I rescale one raw indicator to 0–100**, because indicators come in different units. Safe drinking water reaches 60% of people in Norland. If the index sets the lower bound at 20% and the target at 100%, the score is (60 − 20) ÷ (100 − 20) × 100 = **50**.\n2. **I do the same for every indicator.** Then I average them within each goal. Norland: water 50, schooling 80, climate 40. Southmark: water 70, schooling 60, climate 45.\n3. **Then I average the goals with equal weights**, as the SDG Index does. Norland: (50 + 80 + 40) ÷ 3 = 56.7. Southmark: (70 + 60 + 45) ÷ 3 = 58.3. Southmark ranks higher.\n4. **Now I test the weights.** If schooling counted twice as much as each other goal, Norland would score 62.5 and Southmark 58.75. The order flips.\n5. **Finally I write only what the ranking can carry.**\n\n**Finished sentence for a paper:** “Southmark ranks just above Norland on an equally weighted index (58.3 against 56.7). The order reverses if schooling is weighted more heavily. Both countries score lowest on climate action.”\n\n**Common mistake:** treating a small gap in rank as a real difference. Check how close the scores are and whether another reasonable weighting would change the order.", label:"Example: how weights can flip a ranking"}
     ]},
-    {h:"Economic security", body:[
-      "[[economic-security|Economic security]] (Unit 16, {{geoeconomics}}) is now a pillar of Japanese policy. It echoes the comprehensive security of 1980 (Lesson 1). The [[economic-security-promotion-act|Economic Security Promotion Act]] (May 2022) has four pillars. They are a stable supply of critical materials, secure critical infrastructure, support for critical technologies, and secret patents for sensitive inventions. A 2024 law created a [[security-clearance-system|security clearance system]] for economic security information.",
-      "Experience shapes the policy. In 2010, after a collision near the Senkaku Islands, Japanese firms reported a halt in Chinese rare-earth shipments. China’s government denied any official ban. In 2025–26 Chinese restrictions on rare-earth exports to Japan were again reported. Supporters of the law stress resilience. Critics in business warn of costs and red tape. Some scholars warn that “security” can justify almost any industrial subsidy (see {{japan-economic-security}}).",
-      {terms:["host-nation-support","special-measures-agreement","saco","futenma-relocation","southwest-islands-defence","security-latticework","reciprocal-access-agreement","acsa","official-security-assistance","economic-security-promotion-act","security-clearance-system"]}
+    {h:"Follow-up and review: the HLPF and voluntary reviews", body:[
+      "The 2030 Agenda has no enforcement, only **follow-up and review**. Its center is the [[hlpf|High-level Political Forum on Sustainable Development (HLPF)]], created in 2013 to replace the Commission on Sustainable Development. It meets every July under the Economic and Social Council. Every four years it also meets at summit level under the General Assembly (the SDG Summits of 2019 and 2023).",
+      "At each forum, governments present [[voluntary-national-review|voluntary national reviews (VNRs)]] of their progress. In 2026 (July 7–15), **36 countries** presented, and the forum reviewed Goals 6, 7, 9, 11 and 17 in depth. UN DESA counts **437 reviews since 2016** by 190 countries and the European Union.",
+      "Supporters see peer learning and a reason for ministries to talk to each other and to statisticians. Critics call it “soft” accountability: governments choose what to report, presentations are short, and no one is sanctioned. Civil society groups therefore publish their own “spotlight” or shadow reports, the same move that human rights NGOs make before treaty bodies (Unit 11)."
+    ]},
+    {h:"Localization: cities and regions", body:[
+      "Much of the agenda (water, transport, housing, waste) is delivered by local governments. [[sdg-localisation|SDG localization]] means adapting the goals to local plans and data. Its signature tool is the [[voluntary-local-review|voluntary local review (VLR)]], which has no official status but copies the VNR format.",
+      "The first VLRs were released in 2018 by three Japanese municipalities, **Kitakyushu, Toyama and Shimokawa**, and by **New York City**. UN DESA’s online collection now lists over 400. Japan’s Cabinet Office has selected “SDGs FutureCities” every year since fiscal 2018 to model local SDG strategies. India’s government think tank NITI Aayog has ranked all states and union territories in an SDG India Index since 2018. Cities in every region, from Bristol in the United Kingdom to Buenos Aires, have followed with their own reviews.",
+      "Supporters say local ownership makes the goals concrete. Critics warn of rebranding existing plans and of cherry-picking easy goals. They also warn of a gap between well-resourced cities and the many municipalities with no statisticians at all."
+    ]},
+    {h:"Example: reading one headline number", body:[
+      {ex:"“About 826 million people still live in extreme poverty.” (UN, *SDG Report 2026*)\n\n• **Which line?** Under $3.00 a day in 2021 purchasing-power-parity dollars, the World Bank line since June 2025 (Unit 16). An older line gives a different number.\n• **Which year?** 2026, so the UN calls it an estimate. Few countries have survey data that recent, so the figure is projected forward from older surveys.\n• **Which unit?** The world. Regional and national figures can move in the opposite direction.\n• **Who measured it?** The World Bank, as custodian agency, from national household surveys of varying age and quality.\n• **What does it hide?** Who is poor within countries, by gender, age, disability or location.", label:"Example"},
+      "Asking these five questions before quoting any SDG figure is the quickest way to sound like a graduate student rather than a press release. When the figure is a trend, add one more: is the change in percent or percentage points, and over how many years? {{growth-arithmetic}} (Unit 14) shows the calculations.",
+      {terms:["sdg-target","sdg-indicator","iaeg-sdgs","custodian-agency","indicator-tier","sdg-data-gap","data-disaggregation","goodharts-law","sdg-index","international-spillovers","hlpf","voluntary-national-review","sdg-localisation","voluntary-local-review"]}
     ]}
    ],
    try:[
-    {id:"e4u18-l3-x1", type:"number", q:"Okinawa has about 0.6% of Japan’s land and about 70% of the area of facilities used exclusively by US forces in Japan. How many times its “proportional share” (the share it would host if the bases were spread evenly by land area) is that?", answer:117, tol:5, unit:"times", why:"70 ÷ 0.6 ≈ 117. If bases were spread evenly by land area, Okinawa would host about 0.6% of them; it hosts over a hundred times that. This is the figure behind the prefecture’s argument about an unequal burden.", wrongs:[{v:69.4, tol:0.6, why:"You subtracted (70 − 0.6). The question asks for a ratio."},{v:0.0086, tol:0.002, why:"You divided the wrong way around (0.6 ÷ 70)."}]},
-    {id:"e4u18-l3-x2", type:"sort", q:"Attribute each argument about the Henoko plan to the side that usually makes it.", buckets:["National government","Okinawa Prefecture under Onaga and Tamaki"], items:[
-      {t:"Henoko is the only solution for removing the danger of Futenma", b:0, why:"The government’s long-standing phrase."},
-      {t:"Okinawa already carries a hugely unequal share of the bases", b:1, why:"The prefecture’s core argument (0.6% of land, about 70% of exclusive-use area)."},
-      {t:"The Marines’ location matters for deterrence in the region", b:0, why:"The government’s strategic argument."},
-      {t:"Voters rejected the landfill in the 2019 referendum", b:1, why:"72.15% opposed it, though the vote was not binding."},
-      {t:"Reclamation threatens dugong habitat and coral in Oura Bay", b:1, why:"An environmental argument the prefecture raised with both governments."}
+    {id:"e4u18-l2-x1", type:"order", q:"Put the chain from household to headline in order.", items:[
+      {t:"A household survey records income, food and water use", why:"Most social indicators start with surveys, censuses or administrative records."},
+      {t:"The national statistics office compiles and validates the data", why:"National systems are the primary producers."},
+      {t:"A custodian agency applies the agreed method and builds comparable series", why:"For example, FAO for undernourishment."},
+      {t:"The figures enter the global SDG database", why:"The UN Statistics Division hosts it."},
+      {t:"The UN SDG Report states how many targets are on track", why:"The global aggregate is the last step, and every weakness upstream carries into it."}
     ]},
-    {id:"e4u18-l3-x3", type:"mcq", q:"Hana reads that Japan’s host-nation support is called [思いやり予算]{おもいやりよさん}. What is it?", options:[
-      {t:"Japan’s payments toward the cost of US forces in Japan", ok:true, why:"Right: set since 1987 in Special Measures Agreements, usually for five years. The current agreement, for fiscal 2022–2026, totals 1,055.1 billion yen."},
-      {t:"US payments to Okinawa’s landowners for renting base land", why:"Host-nation support is paid by Japan, the host."},
-      {t:"Japan’s aid budget for Asia", why:"That is ODA, a different budget."},
-      {t:"A fund for victims of base accidents", why:"Compensation exists but is not what the term means."}
+    {id:"e4u18-l2-x2", type:"number", q:"In the UN’s 2026 assessment of 139 targets, 15% were on track or met and 21% showed moderate progress. Roughly how many **targets** is that combined? (Round to the nearest whole target.)", answer:50, tol:1, unit:"targets", why:"15% + 21% = 36%. 36% of 139 = 0.36 × 139 = 50.04, so about 50 targets. The rest, about 89, were marginal, stagnant or regressing.", wrongs:[
+      {v:36, tol:0, why:"36 is the percentage, not the number of targets. Multiply 0.36 by 139."},
+      {v:21, tol:0, why:"That uses only the 15% on track (15% of 139 ≈ 21). Add the 21% with moderate progress."},
+      {v:61, tol:1, why:"That would be 36% of 169, all targets. The UN assessed only the 139 with enough trend data."}
+    ], hint2:"Add the two percentages, then multiply by 139."},
+    {id:"e4u18-l2-x3", type:"mcq", q:"A newspaper says: “The UN says 15% of SDG targets are on track; a think tank says 16%. The two reports confirm each other.” What is the best correction?", options:[
+      {t:"They measure different things in different ways", ok:true, why:"Right. The UN assesses global trends target by target; the SDSN projects country-level progress with its own index, so similar figures are partly coincidence. Always check the unit (world or country), the method and the denominator before comparing figures."},
+      {t:"The SDSN report is unreliable because it is not from the UN", why:"Independence is not unreliability; the point is that the methods differ, not that one is wrong."},
+      {t:"The UN figure is 36%, so the newspaper is wrong", why:"36% includes targets with moderate progress; 15% on track or met is also correct. The real issue is comparability."},
+      {t:"Both reports measure the same 169 targets in the same way", why:"The UN assessed only 139 targets with trend data, and the SDSN uses a country index."}
     ]},
-    {id:"e4u18-l3-x4", type:"order", q:"Put these steps in Japan’s Indo-Pacific policy in time order.", items:[
-      {t:"Abe’s “confluence of the two seas” speech in India", why:"August 2007."},
-      {t:"Abe launches the Free and Open Indo-Pacific at TICAD VI in Nairobi", why:"August 2016."},
-      {t:"ASEAN adopts its own Outlook on the Indo-Pacific", why:"2019."},
-      {t:"Kishida announces the “new plan” for FOIP in New Delhi", why:"March 20, 2023."},
-      {t:"The Japan–Philippines Reciprocal Access Agreement enters into force", why:"September 11, 2025."},
-      {t:"Takaichi presents the updated FOIP in Hanoi", why:"May 2, 2026."}
+    {id:"e4u18-l2-x4", type:"match", q:"Match each term to its meaning.", pairs:[
+      ["Custodian agency","The international agency that sets how an indicator is measured and collects comparable data","For example, WHO and UNICEF for drinking water."],
+      ["Tier II indicator","An agreed method exists, but countries do not produce the data regularly","Tier I also requires regular data for at least half of countries and people."],
+      ["Data disaggregation","Breaking figures down by sex, age, income, disability, location and other groups","Needed to see who is left behind."],
+      ["Voluntary local review","A city’s or region’s self-assessment of SDG progress, with no official status","First released in 2018 by Kitakyushu, Toyama, Shimokawa and New York City."],
+      ["Spillover","Effects of one country’s actions, such as consumption, on other countries’ ability to meet the goals","Measured separately by the SDSN."]
     ]},
-    {id:"e4u18-l3-x5", type:"match", q:"Match each instrument to what it does.", pairs:[
-      ["Reciprocal Access Agreement","Sets the legal rules for one side’s forces visiting the other for training and exercises","Japan’s include those with Australia, the UK and the Philippines."],
-      ["Official Security Assistance","Grants equipment such as coastal radars to partners’ armed forces","Created in April 2023, separate from ODA."],
-      ["Special Measures Agreement","Fixes Japan’s payments for US forces for several years","Usually five; the current one ends in March 2027."],
-      ["Economic Security Promotion Act","Secures supply chains, infrastructure, technologies and sensitive patents","Passed in May 2022."]
+    {id:"e4u18-l2-x5", type:"sort", q:"Is each statement a **strength** that supporters claim for the VNR and HLPF system, or a **weakness** that critics point to?", buckets:["Strength claimed by supporters","Weakness raised by critics"], items:[
+      {t:"Preparing a review makes ministries and statisticians work together", b:0, why:"A common finding: the process itself builds coordination."},
+      {t:"Governments choose what to report and what to leave out", b:1, why:"Self-reporting invites selective, positive accounts."},
+      {t:"Countries learn from each other’s policies in an open forum", b:0, why:"Peer learning is the stated purpose."},
+      {t:"No one is sanctioned for going backward", b:1, why:"Accountability is soft; that is why shadow reports exist."},
+      {t:"Civil society can comment and publish shadow reports", b:0, why:"Openness to non-state actors is a claimed strength."},
+      {t:"Presentations are short and the questions are rarely hard", b:1, why:"A common critique of the forum’s format."}
     ]},
-    {id:"e4u18-l3-x6", type:"mcq", q:"Which description of Japan’s ties with Australia and the Philippines is accurate as of November 2026?", options:[
-      {t:"Security partnerships, but not mutual defense treaties", ok:true, why:"Right: access agreements and defense cooperation. Japan’s only treaty ally is the United States."},
-      {t:"Japan has mutual defense treaties with both", why:"Neither RAA contains a mutual defense commitment."},
-      {t:"They are trade agreements only", why:"They include training, access and equipment cooperation."},
-      {t:"Japan has stationed permanent military bases in both countries", why:"RAAs cover visits for training and exercises, not permanent bases."}
+    {id:"e4u18-l2-x6", type:"mcq", q:"Mei’s country ranks fifth in the SDG Index. Which question would most improve her seminar paper?", options:[
+      {t:"How does it score on spillovers and Goals 12–15?", ok:true, why:"Right. A high average can hide poor performance on consumption and climate and harm abroad; she could also test how sensitive the rank is to the weights."},
+      {t:"Which country ranked first?", why:"The rank of others says nothing about the strengths and weaknesses behind her country’s score."},
+      {t:"Has the government publicized the ranking abroad?", why:"Publicity is about politics, not about what the index measures."},
+      {t:"Is the index produced every year?", why:"Frequency matters less than what the index includes and how it weights it."}
     ]},
-    {id:"e4u18-l3-x7", type:"spot", q:"A blog post about Okinawa, written in October 2026. Tap each sentence that is **inaccurate or not neutral**.", ask:"is inaccurate or not neutral", parts:[
-      {t:"Okinawa hosts about 70% of the area used exclusively by US forces in Japan on about 0.6% of the land.", flag:false, why:"Accurate (Ministry of Defense and prefecture figures)."},
+    {id:"e4u18-l2-x7", type:"spot", q:"A ministry press release. Tap each claim that is **wrong or misleading**.", ask:"wrong or misleading", parts:[
+      {t:"Our voluntary national review, presented at the HLPF in July, shows our progress on the SDGs.", flag:false, why:"Fine as a description of what a VNR is."},
       " ",
-      {t:"All Okinawans want every base closed tomorrow.", flag:true, why:"A sweeping claim. Residents are divided; some depend on base-related jobs and rents, and the 2026 campaign focused largely on the economy."},
+      {t:"The UN has certified that we are fully on track on all 17 goals.", flag:true, why:"Misleading: the UN does not certify countries; VNRs are self-assessments."},
       " ",
-      {t:"In 2019, 72.15% of referendum voters opposed the Henoko landfill.", flag:false, why:"Accurate; the vote was not binding."},
+      {t:"Our national average poverty rate fell, so no group has been left behind.", flag:true, why:"Wrong inference: averages can fall while some groups fall behind. That is why disaggregated data are needed."},
       " ",
-      {t:"The September 2026 election was won by Tamaki Denny for a third term.", flag:true, why:"Inaccurate. Koja Genta, backed by the LDP, defeated Tamaki on September 13, 2026, and accepts the relocation plan."}
+      {t:"We report on the indicators for which we have data and list the gaps.", flag:false, why:"Good practice: transparency about data gaps."},
+      " ",
+      {t:"Our rise in an SDG index proves our new policy worked.", flag:true, why:"An index rise can come from data revisions, other policies or other countries’ changes: the attribution problem."}
     ]},
-    {id:"e4u18-l3-x8", type:"explain", q:"Explain why moving Futenma air station to Henoko is contested. Give the national government’s and the prefectural governments’ positions, and explain why Okinawa’s residents should not be described as one bloc.", size:"3–5 sentences", hint:"Start with Okinawa’s share of land and of US-only facilities. Then attribute each position.", model:"Okinawa makes up about 0.6% of Japan’s land but hosts about 70% of the area of facilities used only by US forces. In 1996 the two governments agreed to return Futenma once a replacement was built. The plan became a new facility at Henoko, also in Okinawa. The national government calls Henoko “the only solution”. It removes Futenma’s danger to a crowded city while keeping Marines in a strategic place. Governors Onaga and Tamaki opposed it. They cited the prefecture’s burden, the environment and local democracy. But residents are divided. In 2026 voters elected Koja Genta, who campaigned mainly on incomes and accepts the plan.", points:["Gives Okinawa’s share of land and of US-only facilities", "States the national government’s position and attributes it", "States the opposing prefectural position and attributes it", "Explains that residents hold different views, for example over jobs or the 2026 election", "Uses neutral wording, without loaded words in the writer’s own voice"]}
+    {id:"e4u18-l2-x8", type:"explain", q:"A newspaper says Country A is “more sustainable” than Country B because it ranks two places higher on the SDG Index. Explain why you should be careful with this claim, and what you would check.", size:"3–5 sentences", hint:"Think about how the index is built: rescaling, weights and averages.", model:"The SDG Index rescales about a hundred indicators to 0–100 and averages them, with equal weight for each goal. But weights are choices. Equal weighting assumes a point of clean water matters as much as a point of press freedom. Another reasonable weighting can flip the order of two close countries. Averages also hide trade-offs. A country can score high overall while failing on climate and consumption, as the SDSN reports for its own top-ranked countries. Borders also hide spillovers, such as harm caused abroad by rich countries’ consumption. So I would check how close the scores are and look at the separate goals.", points:["Explains that the index averages rescaled indicators", "Says the weights are a choice that can change the ranking", "Says an average can hide poor scores on some goals", "Mentions spillovers that a country’s own score leaves out", "Says what to check, such as the score gap or the separate goals"]}
    ],
    apply:{
-    intro:"Look at the alliance from Tokyo, Washington and Okinawa.",
+    intro:"Work with the real reports and databases. All are free; none needs an account.",
     tasks:[
-     {t:"Three viewpoints on one base decision", how:[
-       "Find three statements on Henoko. One is from the national government (the Chief Cabinet Secretary’s press conference). One is from Okinawa Prefecture’s website. One is from a US official or US Forces Japan.",
-       "Note the date of each and the main reason it gives.",
-       "Write a neutral paragraph that a reader in Tokyo, Naha and Washington would all accept as fair."
-     ], write:"Government statement, date, reason… Prefecture statement, date, reason… US statement, date, reason… My neutral paragraph…"},
-     {t:"Follow one partnership", how:[
-       "Choose Australia, the Philippines, the United Kingdom or India.",
-       "Build a dated timeline of five steps in its security ties with Japan, using both governments’ official sites.",
-       "Note one area where the two governments describe the relationship differently."
-     ], write:"Partner… Five dated steps… How each government describes it… Difference…"},
+     {t:"Two reports, one goal", how:[
+       "Choose one goal. Read its chapter in the UN *SDG Report 2026* and its global or regional dashboard in the *Sustainable Development Report 2026*.",
+       "Note each report’s headline for that goal, its indicators, its years and its method.",
+       "Write three sentences on why they agree or differ."
+     ], write:"Goal… UN report says… SDSN report says… Why they differ…"},
+     {t:"Read one VNR or VLR", how:[
+       "Open the HLPF website’s list of voluntary national reviews, or UN DESA’s collection of voluntary local reviews. Pick a country or city outside your own region.",
+       "Read the main messages or summary.",
+       "List what it measures, what data it admits are missing, and one claim you would want to check."
+     ], write:"Country or city… What it measures… Data gaps it admits… A claim to check…"},
      {t:"Seminar questions", how:[
        "Choose one and write 150–250 words with a position and a counter-argument.",
-       "1. Is the Free and Open Indo-Pacific a vision for the region or a strategy against China?",
-       "2. Does Japan’s latticework of partners reduce its dependence on the United States?",
-       "3. How should the burden of hosting bases be shared within a democracy?"
-     ], write:"My question… My position… Evidence… Counter-argument… My reply…"}
+       "1. Is soft accountability through the HLPF a weakness, or the only realistic option for a universal agenda?",
+       "2. Do indicators distort the goals they measure? Use one target as an example.",
+       "3. Should rich countries be ranked on their spillovers as well as their domestic progress?"
+     ], write:"My question… My position… Evidence… Counter-argument…"}
     ],
-    proof:"A neutral paragraph built from three dated viewpoints on Henoko. A timeline of one partnership. A seminar paragraph with a counter-argument."
+    proof:"Notes comparing two reports on one goal, a short critical reading of one VNR or VLR, and a seminar paragraph with a counter-argument."
    },
    read:[
-    {book:"doj26", where:"Part III, Chapter 2 “Japan-U.S. Alliance” and Chapter 3 “Cooperation with Like-Minded Countries and Others”", note:"Read after this lesson: the government’s account of the alliance and partnerships, including figures you can check."},
-    {book:"dbb", where:"Chapter 2, Section 1 “Promotion of a ‘Free and Open Indo-Pacific (FOIP)’ Based on the Rule of Law”", note:"The official statement of FOIP. Compare it with ASEAN’s Outlook and with Chinese statements."},
-    {book:"eir", where:"Chapter 17 “Managing Global Security Beyond ‘Pax Americana’” (Harvey M. Sapolsky)", note:"The US perspective on alliances and burden-sharing."}
+    {book:"sdgr26", where:"The progress chart and the “Note to the reader” on data and methods", note:"How the UN assesses targets, and what it says about data gaps."},
+    {book:"sdr26", where:"Part 2 “The SDG Index and Dashboards” and the Methodology section", note:"How the SDSN builds its index, weights and spillover measures."},
+    {book:"datafem", where:"Chapter 1, “The Power Chapter”", note:"Background on who collects data and whose lives go uncounted."}
    ]
   },
-  {id:"e4u18-l4", title:"Japan and its neighbors: China, the Koreas and Russia", minutes:65,
-   hook:{q:"Japan and the Soviet Union ended their state of war and restored diplomatic relations in 1956. When did Japan and Russia sign a peace treaty?", options:["In 1956, at the same time","In 1993, after the Soviet Union ended","In 2018, after a summit in Singapore","They have not signed one"], answer:3, reveal:"**They have not signed one**, as of November 2026. The 1956 Joint Declaration restored relations. But the two sides never agreed on the islands that Japan calls the Northern Territories and Russia the Southern Kurils. In March 2022 Russia announced it would not continue peace treaty talks. Unfinished business from 1945 runs through all of Japan’s relations with its neighbors, alongside dense trade and travel. This lesson takes them one by one, with each government’s position attributed."},
+  /* ===================== LESSON 3 ===================== */
+  {id:"e4u18-l3", title:"Gender and development: from WID to GAD, care and microfinance", minutes:65,
+   hook:{q:"In 2018 the International Labour Organization estimated how much **unpaid** care work (cooking, cleaning, looking after children and older people) is done worldwide each day. Roughly how many hours?", options:["About 1.6 billion hours","About 16.4 billion hours","About 164 billion hours","About 4 billion hours"], answer:1, reveal:"**About 16.4 billion hours a day**, based on time-use data from 64 countries, with women doing **76.2%** of it, more than three times as much as men. Valued at an hourly minimum wage, the ILO put it at about 9% of global GDP, yet GDP does not count it. Making that kind of work visible is one thread of this lesson, which follows how development thinking learned to see gender."},
    goals:[
-     "Trace Japan–China relations from 1972 to the dispute that began in November 2025. Keep economic interdependence and political tension apart",
-     "Set out the Japanese, Chinese and Taiwanese positions on the Senkaku/Diaoyu/Diaoyutai Islands neutrally",
-     "Explain the 1965 Japan–Korea settlement, the 2018 court rulings and the 2023 rapprochement, with the positions of both governments and of critics",
-     "Describe Japan–North Korea relations, including the abduction issue. Describe Japan–Russia relations, including the Northern Territories/Southern Kurils",
-     "Write about territorial and history disputes. Use all the names and attribute every claim"
+     "Distinguish Women in Development (WID), Women and Development (WAD) and Gender and Development (GAD), with their key thinkers",
+     "Use Molyneux’s and Moser’s distinction between practical and strategic gender needs",
+     "Apply Kabeer’s framework of resources, agency and achievements to a real case",
+     "Explain why unpaid care work matters for development and how the SDGs address it",
+     "Weigh the evidence on microfinance, including the 2015 randomized evaluations"
    ],
    learn:[
-    {h:"Hot economics, cold politics", body:[
-      {lead:"Japan’s neighbors are among its largest trading partners and sources of visitors. They are also where its hardest disputes lie."},
-      "Commentators call this mix [[seirei-keinetsu|“cold politics, hot economics”]] ([政冷経熱]{せいれいけいねつ}). It is a real puzzle for theory. Liberals expect interdependence to restrain conflict; realists expect rivalry to limit cooperation; constructivists point to memory and identity, the [[history-problem|history issues]] of Unit 4 ({{japan-and-neighbours}}). Unit 20 covers the region from China’s and Korea’s side; here the focus is Japan’s diplomacy.",
-      {warn:"For every disputed place, use all the names on first mention, say who administers it, and attribute each claim to the government that makes it."}
+    {h:"Women in Development: making women visible", body:[
+      {lead:"A 1960s farm project trains men to use new seeds and tools. In the region, most of the farming is done by women. What happens?"},
+      "That was the pattern the Danish economist {{wid-wad-gad|Ester Boserup}} documented in *Woman’s Role in Economic Development* (1970). Colonial administrators and development planners, she argued, assumed that men were the farmers. So they gave men the land titles, training and technology. In her account, modernization therefore often lowered women’s status, especially in parts of Africa where women grew much of the food.",
+      "Her book helped launch [[women-in-development|Women in Development (WID)]]. In the 1970s donors created WID offices. The UN held its first world conference on women in Mexico City (1975) and declared a Decade for Women (1976–1985). WID’s argument was largely about **efficiency**. Development fails if it ignores half the workforce, WID argued, so bring women in through projects for income, credit and skills.",
+      "Critics answered that WID added women to a model it never questioned. They said “women’s projects” often became small side-activities with too little money."
     ]},
-    {h:"Japan and China: from normalization to crisis", body:[
-      "In the [[japan-china-joint-communique|Joint Communiqué]] of September 29, 1972, Japan recognized the government of the People’s Republic of China (PRC) as China’s sole legal government. It also said it “fully understands and respects” the PRC’s position that Taiwan is an inalienable part of its territory (Unit 12). Japan ended official relations with Taipei but kept unofficial ties. The [[japan-china-peace-treaty|Treaty of Peace and Friendship]] followed in 1978, with a clause opposing “hegemony”.",
-      "From 1979 Japan lent China large sums in yen for ports, railways and power plants, and Japanese firms built supply chains there. In 2006 the two governments agreed to pursue a [[mutually-beneficial-strategic-relationship|“mutually beneficial relationship based on common strategic interests”]], set out in a joint statement in 2008. Tension grew in parallel. In 2010 a Chinese fishing boat collided with Japan Coast Guard vessels near the Senkakus. In 2012 Japan bought three of the islands from a private owner, which China protested as “nationalization”. In 2013 China declared an [[air-defence-identification-zone|air defense identification zone]] covering them.",
-      "Prime Minister Takaichi Sanae met Xi Jinping at the APEC summit in South Korea. A week later, on November 7, 2025, she told the Diet that a Taiwan contingency could become a [[survival-threatening-situation|survival-threatening situation]] for Japan (Lesson 2). China’s government demanded that she retract the remarks. It urged Chinese citizens to avoid Japan and curbed seafood imports. It also put Japanese firms on lists restricting their access to dual-use goods and restricted rare-earth exports to Japan. Takaichi did not retract. Japan’s government says its position on Taiwan, as set out in the 1972 Communiqué, is unchanged. It rejects Beijing’s charge that Japan is returning to militarism.",
-      "One year on, China’s Foreign Ministry said that “the responsibility lies entirely with the Japanese side”. It added that Japan must “correct its erroneous words and deeds on the Taiwan question” (CGTN, November 6, 2026). Reuters described ties as at one of their lowest points since 1972. The two leaders had not met since the dispute began. Trade ministers spoke only briefly at an APEC meeting in May 2026. Both leaders attended the APEC leaders’ meeting in Shenzhen on November 18–19, 2026, but they held no formal talks. Takaichi said afterwards that she still wanted dialogue with Xi (Jiji Press via Nippon.com, November 19, 2026)."
+    {h:"From WAD to GAD: gender relations and power", body:[
+      "Two responses followed. [[women-and-development|Women and Development (WAD)]], influenced by Marxist feminism, argued that women had always been integrated into development, but on unequal terms. In this view, they were cheap labor in a global economy that also exploited poor men. In 1984 women researchers and activists from the Global South founded DAWN (Development Alternatives with Women for a New Era). Gita Sen and Caren Grown’s *Development, Crises, and Alternative Visions* (1987) set out its view from the South.",
+      "[[gender-and-development|Gender and Development (GAD)]], from the 1980s, shifted attention from women to **gender relations**. These are the power between women and men in households, markets and states, and the ways institutions reproduce it. Maxine Molyneux (*Feminist Studies*, 1985), writing on Nicaragua, distinguished practical from strategic gender interests. Caroline Moser (*World Development*, 1989) turned this into a planning tool of [[practical-strategic-gender-needs|practical and strategic gender needs]]:",
+      {table:[
+        ["","Practical gender needs","Strategic gender needs"],
+        ["What","Needs arising from women’s current roles","Needs to change the unequal relations themselves"],
+        ["Examples","Water closer to home; a health clinic; a child-care center","Land rights in women’s names; laws against violence; equal pay; a say in decisions"],
+        ["Risk","Can fix women’s burdens in place","Contested, slower, politically harder"]
+      ]},
+      {ex:"**Task.** Use Moser’s tool to classify four SDG targets, working from their own words.\n\n1. **First I decide what to look for**: does the target ease a burden women carry now, or change the relations that create the burden? I classify by effect, not by topic.\n2. **Target 6.2** (sanitation for all, “paying special attention to the needs of women and girls”). It makes daily life safer and easier without changing who holds power. **Practical.**\n3. **Target 5.a** (reforms to give women “equal rights to economic resources, as well as access to ownership and control over land”). It changes who owns things, and so who can bargain. **Strategic.**\n4. **Target 5.5** (women’s “full and effective participation and equal opportunities for leadership at all levels of decision-making”). It changes who decides. **Strategic.**\n5. **Target 5.4** (unpaid care recognized through “public services, infrastructure and social protection” and “shared responsibility within the household”). The first half eases the burden; the second asks others to share it. **Both.**\n6. **Finally I add Moser’s warning**, because the point of the tool is consequences, not labels.\n\n**Finished paragraph:** “Goal 5 mixes practical and strategic targets. Sanitation (6.2) meets a practical need; land rights (5.a) and decision-making (5.5) address strategic ones. Target 5.4 does both, but its qualifier ‘as nationally appropriate’ lets a government stop at the practical half.”\n\n**Common mistake:** sorting by topic (“water is practical”). A water committee where women hold half the seats also serves a strategic interest.", label:"Example: practical or strategic?"},
+      "The Beijing Platform for Action (1995) made [[gender-mainstreaming|gender mainstreaming]] official policy: checking how every policy affects women and men, and not only women’s projects. Critics later warned that mainstreaming can become box-ticking. Gender appears everywhere in reports but nowhere in budgets."
     ]},
-    {h:"Islands: three disputes, mirror-image positions", body:[
-      {fig:'<svg viewBox="0 0 340 420"><text x="170" y="20" text-anchor="middle">North</text><rect class="d-panel" x="8" y="32" width="324" height="112" rx="8" stroke-width="2"/><text x="170" y="54" text-anchor="middle">Northern Territories (Japan)</text><text x="170" y="72" text-anchor="middle">Southern Kurils (Russia)</text><rect class="d-sage" x="18" y="84" width="146" height="50" rx="6" stroke-width="2"/><text class="s" x="91" y="104" text-anchor="middle">Administered by</text><text x="91" y="124" text-anchor="middle">Russia</text><rect class="d-rose" x="176" y="84" width="146" height="50" rx="6" stroke-width="2"/><text class="s" x="249" y="104" text-anchor="middle">Also claimed by</text><text x="249" y="124" text-anchor="middle">Japan</text><rect class="d-panel" x="8" y="156" width="324" height="112" rx="8" stroke-width="2"/><text x="170" y="178" text-anchor="middle">Takeshima (Japan)</text><text x="170" y="196" text-anchor="middle">Dokdo (South Korea)</text><rect class="d-sage" x="18" y="208" width="146" height="50" rx="6" stroke-width="2"/><text class="s" x="91" y="228" text-anchor="middle">Administered by</text><text x="91" y="248" text-anchor="middle">South Korea</text><rect class="d-rose" x="176" y="208" width="146" height="50" rx="6" stroke-width="2"/><text class="s" x="249" y="228" text-anchor="middle">Also claimed by</text><text x="249" y="248" text-anchor="middle">Japan</text><rect class="d-panel" x="8" y="280" width="324" height="112" rx="8" stroke-width="2"/><text x="170" y="302" text-anchor="middle">Senkaku (Japan) / Diaoyu (PRC)</text><text x="170" y="320" text-anchor="middle">/ Diaoyutai (Taiwan)</text><rect class="d-sage" x="18" y="332" width="146" height="50" rx="6" stroke-width="2"/><text class="s" x="91" y="352" text-anchor="middle">Administered by</text><text x="91" y="372" text-anchor="middle">Japan</text><rect class="d-rose" x="176" y="332" width="146" height="50" rx="6" stroke-width="2"/><text class="s" x="249" y="352" text-anchor="middle">Also claimed by</text><text x="249" y="372" text-anchor="middle">PRC and Taiwan</text><text x="170" y="412" text-anchor="middle">South</text></svg>', alt:"Three panels from north to south. First: Northern Territories, Japan’s name, or Southern Kurils, Russia’s name; administered by Russia, also claimed by Japan. Second: Takeshima, Japan’s name, or Dokdo, South Korea’s name; administered by South Korea, also claimed by Japan. Third: Senkaku, Japan’s name, Diaoyu, the PRC’s name, or Diaoyutai, Taiwan’s name; administered by Japan, also claimed by the PRC and Taiwan.", cap:"Japan’s three island disputes. Where Japan administers, it says there is no dispute; where South Korea administers, Seoul says the same."},
-      "On the **[[senkaku-diaoyu-islands|Senkaku/Diaoyu Islands]]**, Japan’s government says it incorporated the islands in 1895 after surveys showed they were [[terra-nullius|terra nullius]] (unclaimed). It says China and Taiwan began to claim them only in the 1970s. That, in Japan’s account, came after a 1968 survey carried out with a UN regional commission pointed to possible oil under the seabed. The PRC’s 2012 white paper *Diaoyu Dao, an Inherent Territory of China* cites records from a Ming envoy’s account of 1534 on. It argues that Japan took the islands secretly near the end of the 1894–95 war, and with Taiwan under the Treaty of Shimonoseki. It says the Cairo and Potsdam declarations required their return. China also says leaders reached an understanding in the 1970s to leave the issue for later. Japan’s Foreign Ministry denies any agreement to “shelve” it. Taiwan’s authorities make a claim of their own, on similar historical grounds. Chinese coast guard ships now patrol near the islands regularly. Unit 10’s method for maritime law applies here too ({{south-china-sea-arbitration}})."
+    {h:"Empowerment: Kabeer’s framework", body:[
+      "“Empowerment” became a buzzword. {{naila-kabeer|Naila Kabeer}} gave it analytical shape in “Resources, Agency, Achievements: Reflections on the Measurement of Women’s Empowerment” (*Development and Change*, 1999). She defined [[womens-empowerment|empowerment]] as the expansion of people’s ability to make **strategic life choices** in a context where this ability was previously denied. Choices about marriage, work, children and movement count; choosing between two brands of soap does not.",
+      {fig:'<svg viewBox="0 0 340 352"><defs><marker id="e4u18l3a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 Z"/></marker></defs><rect class="d-lup" x="60" y="10" width="220" height="80" rx="10" stroke-width="2"/><text x="170" y="36" text-anchor="middle">Resources</text><text class="s" x="170" y="56" text-anchor="middle">preconditions: land, income,</text><text class="s" x="170" y="72" text-anchor="middle">education, networks</text><rect class="d-gold" x="60" y="130" width="220" height="80" rx="10" stroke-width="2"/><text x="170" y="156" text-anchor="middle">Agency</text><text class="s" x="170" y="176" text-anchor="middle">process: deciding, bargaining,</text><text class="s" x="170" y="192" text-anchor="middle">resisting, acting together</text><rect class="d-sage" x="60" y="250" width="220" height="80" rx="10" stroke-width="2"/><text x="170" y="276" text-anchor="middle">Achievements</text><text class="s" x="170" y="296" text-anchor="middle">outcomes: well-being,</text><text class="s" x="170" y="312" text-anchor="middle">voice, valued ways of living</text><path class="d-ink" d="M170,92 V126" stroke-width="2" marker-end="url(#e4u18l3a)"/><path class="d-ink" d="M170,212 V246" stroke-width="2" marker-end="url(#e4u18l3a)"/><path class="d-ink" d="M282,290 C324,290 324,50 286,50" stroke-width="2" fill="none" marker-end="url(#e4u18l3a)"/><text class="s" x="20" y="344">Outcomes can become new resources</text></svg>', alt:"Three boxes from top to bottom joined by arrows. Resources: preconditions such as land, income, education and networks. Agency: the process of deciding, bargaining, resisting and acting together. Achievements: outcomes such as well-being, voice and valued ways of living. A curved arrow runs from achievements back up to resources, labeled: outcomes can become new resources.", cap:"Kabeer’s three dimensions. A resource only empowers if it feeds agency, and only achievements show whether it did."}
+      ,"The framework warns against easy indicators. A loan in a woman’s name is a resource, but if her husband controls it, agency has not changed. A survey answer such as “I decide on household purchases” means different things in different places. Kabeer later criticized the MDG gender goal on these grounds (*Gender & Development*, 2005). In her view, school enrollment, wage jobs and parliamentary seats are resources and achievements, but they say little about agency.",
+      {ex:"**Task.** Code this invented field note with Kabeer’s three dimensions: “Rehana, 34, took a small loan from a women’s savings group last year. Her husband used it to buy a second-hand rickshaw. She repays from his earnings and from selling eggs. She now goes to the group’s weekly meeting, and neighbors ask her advice.”\n\n1. **First I list the resources**, because they are the easiest part to see: the loan, membership of the group, her egg income.\n2. **Then I ask who decided**, because that is where agency shows. Her husband chose how to use the loan, so her control over money did not grow. But she now speaks in a new space, the group, and others ask her views.\n3. **Next I look for achievements.** The loan is being repaid and the household owns a rickshaw. The note says nothing about her well-being or her say over spending.\n4. **I check the links between the dimensions.** A resource only empowers if it feeds agency. Here the loan did not; the group may have.\n5. **Finally I name the missing evidence**: who controls the rickshaw income, and whether she wanted the loan.\n\n**Coded result:**\n• Resources: loan (controlled by husband); group membership; egg income.\n• Agency: low over the loan; some new voice through the group.\n• Achievements: unclear; repayment is not well-being.\n\n**Finished sentence:** “On this evidence the loan was a resource her husband controlled, so it did little for Rehana’s agency over money; the group seems to have widened her voice. Asking Rehana herself would test this reading. Kabeer (2001) did this with women borrowers in Bangladesh.”\n\n**Common mistake:** treating a high repayment rate, or a loan in a woman’s name, as proof of empowerment.", label:"Example: coding a case with Kabeer’s framework"}
     ]},
-    {h:"Japan and South Korea: a settlement and its limits", body:[
-      "The 1965 [[treaty-on-basic-relations-1965|Treaty on Basic Relations]] came with a [[claims-agreement-1965|Claims Agreement]]: Japan provided grants and loans, and both sides declared property and claims problems settled “completely and finally”. Japan’s government holds that this closed all claims. In 2018 South Korea’s Supreme Court ruled in [[forced-labour-rulings|wartime forced-labor cases]]. It held that victims’ claims for compensation arising from unlawful colonial rule were not extinguished, and ordered Japanese firms to pay. Japan called the rulings a breach of the agreement. Trade measures and a near-collapse of intelligence sharing followed in 2019 (Unit 16).",
-      "On March 6, 2023, President Yoon Suk Yeol’s government announced a [[third-party-compensation|third-party compensation plan]]. A Korean government-backed foundation would pay the plaintiffs from voluntary donations. Japanese firms would not pay. Prime Minister Kishida said Japan upheld “in its entirety” the position of previous cabinets on history. He said that position includes the 1998 Obuchi–Kim declaration that expressed “deep remorse and heartfelt apology”. At a Tokyo summit on March 16, 2023, the leaders restored [[shuttle-diplomacy|shuttle diplomacy]]. They ended the export dispute and fully normalized the [[gsomia|GSOMIA]] intelligence pact.",
-      "Reactions show that rapprochement is contested at home. A Gallup Korea poll (March 2023) found 59% opposed and 35% supported the plan. An *Asahi Shimbun* poll in Japan found 55% positive. Some surviving victims refused the payments. By mid-April 2023, ten of the fifteen plaintiffs or their families had accepted. The opposition leader Lee Jae-myung called the plan “the biggest humiliation and stain in diplomatic history”. Yet as president (from June 2025) he kept up shuttle diplomacy. He visited Prime Minister Takaichi’s home prefecture, Nara, in January 2026, and she visited his home town, Andong, in May 2026. Since taking office Lee has avoided statements on the most divisive history issues, and Takaichi has not visited Yasukuni Shrine. A Japanese official still said that “seeds of history-related issues still exist” (Jiji Press, May 2026). The 2015 agreement on the “comfort women” issue, and its later review in Seoul, are covered in Unit 4. South Korea administers **[[takeshima-dokdo|Takeshima/Dokdo]]**. Japan says it incorporated the islets in 1905, and it has proposed going to the International Court of Justice. South Korea says they are historically Korean and that the 1905 step was part of colonization. It also says there is no dispute."
+    {h:"Unpaid care: the work that GDP ignores", body:[
+      "GDP counts a meal bought in a restaurant but not the same meal cooked at home. Marilyn Waring’s *If Women Counted* (1988) made this a classic feminist critique of national accounts. [[unpaid-care-work|Unpaid care work]] is measured instead through [[time-use-survey|time-use surveys]], in which people record what they do through the day.",
+      "The ILO’s *Care Work and Care Jobs for the Future of Decent Work* (2018) found that unpaid care took 16.4 billion hours a day, 76.2% of it done by women. It also found that **606 million** working-age women, against 41 million men, were outside the labor force because of unpaid care. Care also crosses borders, as the migration primer showed with the [[global-care-chain|global care chain]].",
+      "The [[triple-r-framework|“three Rs”]], associated with the feminist economist Diane Elson, became the policy shorthand. **Recognize** unpaid care (count it). **Reduce** its drudgery (water, electricity, transport). **Redistribute** it (from women to men, and from households to the state and employers through services and leave). SDG target 5.4 adopts this language. It asks countries to recognize and value unpaid care through public services, infrastructure and social protection. It also asks them to promote shared responsibility within the household, “as nationally appropriate”."
     ]},
-    {h:"North Korea: abductions, missiles and no relations", body:[
-      "Japan has no diplomatic relations with North Korea. At a summit on September 17, 2002, Kim Jong Il admitted that North Korean agents had abducted Japanese citizens, and the two leaders signed the [[pyongyang-declaration|Pyongyang Declaration]]. Japan’s government officially identifies 17 abductees; five returned in October 2002. North Korea said eight had died and that the [[abduction-issue|abduction issue]] was resolved. Japan rejects that account. It demands the return of all abductees, the truth and the handover of those responsible. A 2014 agreement in Stockholm on a new investigation collapsed in 2016.",
-      "North Korea’s missiles, some flying over Japan, and its nuclear program shape Japan’s missile defense and counterstrike plans (Lesson 2; {{korean-peninsula-security}}). Rallies demanding the abductees’ return continue, attended by the Prime Minister."
+    {h:"Microfinance: promise and evidence", body:[
+      "[[microcredit|Microcredit]], small loans without collateral, became the best-known gender-and-development tool. Muhammad Yunus began lending in Bangladesh in the 1970s. The Grameen Bank became a formal bank in 1983, and Yunus and the bank shared the Nobel Peace Prize in 2006. The model used [[joint-liability|group lending]]. Borrowers, mostly women, formed small groups whose members were responsible for each other’s repayment. Peer pressure replaced collateral.",
+      "The claims were large: loans would lift families out of poverty and empower women. The evidence is more modest. In 2015 the *American Economic Journal: Applied Economics* published six [[randomised-controlled-trial|randomized evaluations]] of microcredit expansion. They covered Bosnia and Herzegovina, Ethiopia, India, Mexico, Mongolia and Morocco (see {{development-rcts}} in Unit 16). Banerjee, Karlan and Zinman summarized the results as “modestly positive, but not transformative”. In their summary, some people started or expanded businesses. But there was no consistent rise in household income and little evidence of transformed women’s empowerment.",
+      "Critics went further. In Andhra Pradesh, India, rapid commercial growth led to over-indebtedness and a crisis in 2010, when the state government restricted lenders. Defenders reply that credit is a useful service rather than a cure, and many now speak of broader [[microfinance]]: savings, insurance and mobile money. Kabeer’s own fieldwork (“Conflicts over Credit”, *World Development*, 2001) found both: some women lost control of their loans, while others gained standing in the household.",
+      {key:"Read microfinance through Kabeer: a loan is a resource. Whether it becomes agency and achievement is an empirical question, and the answer differs by place and person."}
     ]},
-    {h:"Russia: the islands and the missing peace treaty", body:[
-      "The 1956 [[joint-declaration-1956|Joint Declaration]] ended the state of war, and the Soviet Union agreed to hand over the Habomai islets and Shikotan after a peace treaty. Japan claims all four island groups, including Etorofu (Iturup) and Kunashiri (Kunashir), as the [[northern-territories|Northern Territories]]. In Japan’s view they are inherent Japanese territory, not part of the Kurils it renounced in 1951. In its government’s words they are “illegally occupied”. Russia’s government says the islands became its territory lawfully as a result of the Second World War.",
-      "Abe Shinzō met Vladimir Putin more than twenty times and in 2018 agreed to speed up talks on the basis of the 1956 declaration. Then Japan joined sanctions over Russia’s invasion of Ukraine. On March 21, 2022, Russia announced that it would not continue peace treaty talks, citing Japan’s “explicitly unfriendly position”. It also suspended visa-free visits to the islands by Japanese citizens, including former residents and their families.",
-      "Russia’s statement of March 21, 2022, also withdrew from talks on joint economic activities on the islands. Japan’s government continues to call for the return of all four islands and a peace treaty."
+    {h:"Two cases: collective agency and cash transfers", body:[
+      "Two cases from the Global South show the frameworks at work.",
+      "**Collective agency in India.** The Self-Employed Women’s Association (SEWA), founded by Ela Bhatt in Ahmedabad in 1972, organized women in informal work (street vendors, home-based workers, head-loaders) into a trade union. It later built its own cooperative bank. In Kabeer’s terms it works on agency directly, through collective bargaining and voice, not only through individual resources.",
+      "**Cash transfers in Latin America.** Conditional cash transfers, such as Mexico’s Progresa (1997) and Brazil’s Bolsa Família (2003), pay poor families if children attend school and health checks. The money usually goes through mothers. Evaluations found gains in schooling and health. Maxine Molyneux (*Social Policy & Administration*, 2006) asked a GAD question. The programs made mothers responsible for meeting the conditions. Did this add to women’s unpaid work? And did it treat them as instruments of their children’s welfare rather than as people with their own needs?",
+      "Neither case settles the debate, which is the point: GAD asks who gains voice and who carries the extra work."
     ]},
-    {h:"Writing about neighbors: a method", body:[
-      "These relationships are where student papers most often slip into taking sides without noticing. Three habits help.",
+    {h:"Gender in the SDGs", body:[
+      "Women’s movements and UN Women campaigned for a stand-alone goal plus gender targets in other goals, and won both. Goal 5 has nine targets, from ending violence, child marriage and female genital mutilation to unpaid care (5.4), participation in decision-making (5.5) and reproductive rights (5.6).",
+      "The UN’s 2026 report shows slow change. Women hold **27.4%** of seats in national parliaments. They held **30.5%** of managerial positions in 2025, only 3.6 points more than in 2015. Nearly one in five young women was married before 18. The report also admits that fewer than a third of Goal 5’s indicators have enough trend data, a reminder of Lesson 2. Feminist critics add that the agenda says little about macroeconomic policies, such as tax and public spending. These policies, they point out, decide whether care services are funded at all.",
+      {terms:["women-in-development","women-and-development","gender-and-development","practical-strategic-gender-needs","gender-mainstreaming","womens-empowerment","unpaid-care-work","time-use-survey","triple-r-framework","microcredit","joint-liability","microfinance"]}
+    ]}
+   ],
+   try:[
+    {id:"e4u18-l3-x1", type:"sort", q:"Which approach does each statement express best?", buckets:["WID","WAD","GAD"], items:[
+      {t:"Projects fail when they ignore women farmers; give women credit and training so development is more efficient", b:0, why:"WID’s efficiency case: integrate women into existing development."},
+      {t:"Women have always been part of development, but as cheap labor in an unequal global economy", b:1, why:"WAD’s Marxist-feminist argument."},
+      {t:"Look at power between women and men in households, markets and states, and change the institutions that reproduce it", b:2, why:"GAD’s focus on gender relations."},
+      {t:"Create a women’s unit in each donor agency to run income projects", b:0, why:"A typical 1970s WID measure."},
+      {t:"Ask how a project changes who decides, not only who receives", b:2, why:"GAD looks at relations and decision-making."}
+    ]},
+    {id:"e4u18-l3-x2", type:"sort", q:"Practical or strategic gender need (Moser)?", buckets:["Practical gender need","Strategic gender need"], items:[
+      {t:"A water pump closer to the village", b:0, why:"Eases a burden of women’s current role without changing who fetches the water."},
+      {t:"A law giving wives equal rights to inherit land", b:1, why:"Changes the unequal relation over assets."},
+      {t:"A child-care center at the market", b:0, why:"Practical support for current roles, though it can also open new options."},
+      {t:"Quotas for women on village councils", b:1, why:"Changes who holds decision-making power."},
+      {t:"A campaign against domestic violence", b:1, why:"Challenges the power relation itself."},
+      {t:"A mobile health clinic", b:0, why:"Meets an immediate need."}
+    ]},
+    {id:"e4u18-l3-x3", type:"mcq", q:"Fatima receives a business loan in her own name. Her husband decides how it is spent and keeps the profits. In Kabeer’s terms, what has happened?", options:[
+      {t:"She has gained a resource, but not agency, so the loan has not empowered her", ok:true, why:"Right. Resources are preconditions; empowerment needs the ability to make strategic choices with them."},
+      {t:"She is empowered, because the loan is in her name", why:"That reads a resource as if it were agency, the exact error Kabeer warns against."},
+      {t:"She has an achievement but no resource", why:"The loan is the resource; there is no evidence of a valued achievement for her."},
+      {t:"Kabeer’s framework cannot be applied to credit", why:"Kabeer applied it to credit herself, in “Conflicts over Credit” (2001)."}
+    ]},
+    {id:"e4u18-l3-x4", type:"number", q:"The ILO estimated 16.4 billion hours of unpaid care work a day, 76.2% of it done by women. About how many **billion hours** a day is done by women? (One decimal place.)", answer:12.5, tol:0.1, unit:"billion hours", why:"76.2% of 16.4 = 0.762 × 16.4 = 12.50 billion hours a day. Men do the remaining 3.9 billion.", wrongs:[
+      {v:3.9, tol:0.1, why:"That is men’s share (23.8% of 16.4). The question asks for women’s."},
+      {v:76.2, tol:0.1, why:"76.2 is the percentage. Multiply 0.762 by 16.4."},
+      {v:21.5, tol:0.2, why:"That divides instead of multiplying (16.4 ÷ 0.762). Take 76.2% of the total."}
+    ], hint2:"Women’s hours = 0.762 × 16.4."},
+    {id:"e4u18-l3-x5", type:"mcq", q:"What did six randomized evaluations of microcredit find overall? They were published together in 2015.", options:[
+      {t:"Modestly positive but not transformative effects", ok:true, why:"Right: some business expansion, no consistent rise in household income, little evidence of transformed empowerment. That is how Banerjee, Karlan and Zinman summarized the six studies."},
+      {t:"Microcredit lifted most borrowing households out of poverty within two years", why:"The studies found no consistent income gains of that size."},
+      {t:"Microcredit made borrowers poorer in every country studied", why:"Effects were small and mixed, not uniformly negative."},
+      {t:"The studies could not be done because microcredit cannot be randomized", why:"They randomized access, for example by area or by applicant, which is what made them possible."}
+    ]},
+    {id:"e4u18-l3-x6", type:"match", q:"Match each thinker to the idea.", pairs:[
+      ["Ester Boserup (1970)","Modernization bypassed women farmers and could lower their status","*Woman’s Role in Economic Development*, a founding text of WID."],
+      ["Caroline Moser (1989)","A planning distinction between practical and strategic gender needs","Building on Molyneux (1985)."],
+      ["Naila Kabeer (1999)","Empowerment: being able to make strategic life choices, through resources, agency and achievements","*Development and Change*."],
+      ["Marilyn Waring (1988)","National accounts leave out women’s unpaid work","*If Women Counted*."],
+      ["Gita Sen & Caren Grown (1987)","A Global South feminist view of development and crisis, for the DAWN network","*Development, Crises, and Alternative Visions*."]
+    ]},
+    {id:"e4u18-l3-x7", type:"spot", q:"A charity’s appeal. Tap each claim that **overstates the evidence or misuses a concept**.", ask:"overstates or misuses", parts:[
+      {t:"Women do most of the world’s unpaid care work, according to the ILO.", flag:false, why:"Supported: 76.2% in the ILO’s 2018 estimate."},
+      " ",
+      {t:"Research proves that a microloan lifts a woman’s family out of poverty.", flag:true, why:"Overstated: the 2015 randomized evaluations found modest effects and no consistent income rise."},
+      " ",
+      {t:"Every loan in a woman’s name is, by definition, empowerment.", flag:true, why:"Misuses the concept: in Kabeer’s terms a loan is a resource; empowerment needs agency and achievement."},
+      " ",
+      {t:"Goal 5 includes a target on recognizing and valuing unpaid care work.", flag:false, why:"Correct: target 5.4."},
+      " ",
+      {t:"We ask borrowers how decisions about the money are made at home.", flag:false, why:"Good practice: it looks for agency, not only resources."}
+    ]},
+    {id:"e4u18-l3-x8", type:"explain", q:"A program gives Lucía a small loan in her own name and reports that she has been “empowered”. Use Kabeer’s framework to explain why the loan alone does not show this, and what evidence you would look for.", size:"3–5 sentences", hint:"Kabeer has three dimensions. Which one is the loan?", model:"Kabeer defines empowerment as a bigger ability to make strategic life choices where this was denied before. Her framework has three dimensions: resources, agency and achievements. The loan is only a resource. If someone else, such as her husband, decides how it is spent, Lucía’s agency over money has not grown. Repaying the loan is also not the same as an achievement such as better well-being or more voice. So I would ask who decided how the money was used, who controls the income from it, whether she gained a say in decisions at home or in her community, and what Lucía herself says.", points:["Defines empowerment as the ability to make strategic life choices", "Names Kabeer’s three dimensions: resources, agency, achievements", "Identifies the loan as a resource only", "Explains that control by someone else means agency has not grown", "Names evidence to look for, such as who decides or Lucía’s own view"]}
+   ],
+   apply:{
+    intro:"Observation and reading tasks. Be respectful: anyone you talk to can skip any question.",
+    tasks:[
+     {t:"A one-day time-use diary", how:[
+       "For one ordinary day, note in half-hour blocks what you do: paid work, study, unpaid care and housework, rest.",
+       "If someone in your household agrees, ask them to keep one too (they can stop at any time).",
+       "Compare the totals and note what a GDP figure would count and miss."
+     ], write:"My hours of paid work… unpaid care… What GDP would count… What it misses…"},
+     {t:"Kabeer on a real program", how:[
+       "Find the description of a women’s empowerment program by a government, an NGO or a development bank.",
+       "Sort its activities and indicators into resources, agency and achievements.",
+       "Note which dimension it measures least, and propose one better indicator."
+     ], write:"Program… Resources… Agency… Achievements… Weakest dimension… Better indicator…"},
+     {t:"Seminar questions", how:[
+       "Choose one and write 150–250 words with a position and a counter-argument.",
+       "1. Has gender mainstreaming changed development, or diluted it?",
+       "2. After the 2015 evaluations, is microfinance still a gender-equality tool?",
+       "3. Should unpaid care be counted in GDP?"
+     ], write:"My question… My position… Evidence… Counter-argument…"}
+    ],
+    proof:"A one-day time-use diary with reflections. A program sorted with Kabeer’s framework. A seminar paragraph with a counter-argument."
+   },
+   read:[
+    {book:"soc", where:"Chapter 12, Section 12.2 “Gender and Gender Inequality”", note:"Background on gender as a social relation, with mostly US examples."},
+    {book:"eirt", where:"Chapter 8 “Feminism”", note:"How feminist IR asks “where are the women?”, the question GAD asks of development."},
+    {book:"sdgr26", where:"The Goal 5 chapter", note:"The latest UN figures on gender equality and the data gaps behind them."}
+   ]
+  },
+  /* ===================== LESSON 4 ===================== */
+  {id:"e4u18-l4", title:"Food, water and health as development", minutes:65,
+   hook:{q:"In *Poverty and Famines* (1981), Amartya Sen re-examined the Bengal famine of 1943. How did he find the food supply in Bengal that year compared with earlier years?", options:["Far lower than in any year of the previous decade","Not exceptionally low: by his estimates, higher than in 1941, when there was no famine","About half the normal level","Impossible to know: no records survived"], answer:1, reveal:"**Not exceptionally low.** Sen’s estimates put the 1943 supply slightly below the average of the preceding years but above 1941, a year without famine. Millions died because wartime inflation sent food prices far above what rural laborers and artisans could earn. Famine, he argued, is about people losing the ability to command food, not only about too little food. This lesson starts there and moves to food security, water and health."},
+   goals:[
+     "Explain Sen’s entitlement approach to famine and the main critiques of it",
+     "Use the IPC scale and the four dimensions of food security accurately",
+     "Weigh the arguments of defenders and critics of the Green Revolution",
+     "Describe the main debates in water governance, from the Dublin Principles to the human right to water",
+     "Explain health as development, universal health coverage, and the humanitarian–development–peace nexus (the link between emergency aid, development and peace work)"
+   ],
+   learn:[
+    {h:"Famine is not just a lack of food", body:[
+      {lead:"A market full of rice, and people starving outside it. How can both be true?"},
+      "Before Sen, famine was usually explained by **food availability decline**: drought or war shrinks the harvest, so people starve. In *Poverty and Famines: An Essay on Entitlement and Deprivation* (1981), {{amartya-sen|Amartya Sen}} argued that this view misses who can get the food. His [[entitlement-approach|entitlement approach]] asks what each person can command through legal means:",
+      {fig:'<svg viewBox="0 0 340 356"><defs><marker id="e4u18l4a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 Z"/></marker></defs><rect class="d-lup" x="10" y="10" width="200" height="70" rx="8" stroke-width="2"/><text x="110" y="38" text-anchor="middle">Endowment</text><text class="s" x="110" y="58" text-anchor="middle">land, labor, livestock</text><rect class="d-gold" x="10" y="120" width="200" height="70" rx="8" stroke-width="2"/><text x="110" y="142" text-anchor="middle">Exchange</text><text class="s" x="110" y="160" text-anchor="middle">harvest, wages, prices,</text><text class="s" x="110" y="176" text-anchor="middle">trade, transfers</text><rect class="d-sage" x="10" y="230" width="200" height="70" rx="8" stroke-width="2"/><text x="110" y="252" text-anchor="middle">Entitlement</text><text class="s" x="110" y="270" text-anchor="middle">the food a household</text><text class="s" x="110" y="286" text-anchor="middle">can command</text><path class="d-ink" d="M110,82 V116" stroke-width="2" marker-end="url(#e4u18l4a)"/><path class="d-ink" d="M110,192 V226" stroke-width="2" marker-end="url(#e4u18l4a)"/><rect class="d-rose" x="228" y="96" width="104" height="40" rx="6" stroke-width="2"/><text class="s" x="280" y="112" text-anchor="middle">Drought:</text><text class="s" x="280" y="128" text-anchor="middle">own crop fails</text><rect class="d-rose" x="228" y="146" width="104" height="40" rx="6" stroke-width="2"/><text class="s" x="280" y="162" text-anchor="middle">Prices up,</text><text class="s" x="280" y="178" text-anchor="middle">wages down</text><rect class="d-sage" x="228" y="236" width="104" height="40" rx="6" stroke-width="2"/><text class="s" x="280" y="252" text-anchor="middle">Job schemes,</text><text class="s" x="280" y="268" text-anchor="middle">food aid</text><path class="d-ink" d="M226,116 H214" stroke-width="2" marker-end="url(#e4u18l4a)"/><path class="d-ink" d="M226,166 H214" stroke-width="2" marker-end="url(#e4u18l4a)"/><path class="d-ink" d="M226,256 H214" stroke-width="2" marker-end="url(#e4u18l4a)"/><text class="s" x="170" y="326" text-anchor="middle">Supply view: less food in total</text><text class="s" x="170" y="344" text-anchor="middle">Sen: some people lose command over food</text></svg>', alt:"On the left, three stacked boxes joined by arrows: endowment (land, labor, livestock), exchange (harvest, wages, prices, trade, transfers), and entitlement (the food a household can command). On the right, two shocks point at the exchange box: drought, when one’s own crop fails, and prices up with wages down. A protective box, job schemes and food aid, points at the entitlement box. Below: supply view, less food in total; Sen, some people lose command over food.", cap:"Sen’s entitlement approach. Famine can strike one group while food is still on sale."}
+      ,"In Bengal in 1943, wartime inflation raised rice prices far faster than wages. Landless laborers, fishers and artisans lost their entitlement even though food was in the markets. In Bangladesh in 1974, floods destroyed jobs before they destroyed crops. The policy lesson is that famine relief can work through **incomes** (public works, cash) as well as food deliveries.",
+      "That lesson shaped policy. India’s National Rural Employment Guarantee Act (2005) promises rural households up to 100 days of paid public work a year. This is a standing guarantee of exchange entitlement. Ethiopia’s Productive Safety Net Programme (2005) pays chronically food-insecure households for public works. Debates about such schemes turn on cost, corruption and whether they reach the poorest, not on the principle.",
+      {ex:"**Task.** An invented case. In Norland’s eastern district the harvest is close to normal, yet feeding centers are filling. Use Sen’s entitlement approach to explain why. Then suggest a response.\n\n1. **First I check availability**, because the supply view is the obvious suspect. Markets are stocked and the harvest is near normal, so a fall in total food is not the main cause.\n2. **Then I trace one group’s exchange entitlement.** A day laborer used to earn 60 crowns a day when rice cost 12 crowns a kilo: 5 kg of rice for a day’s work. Rice now costs 36 crowns. With fewer farms hiring, wages have fallen to 45 crowns: 1.25 kg. Her command over food has fallen by three quarters.\n3. **Next I ask who is protected and who is not.** Farmers who grow their own rice keep a direct entitlement; traders gain from higher prices; landless laborers and artisans lose.\n4. **Then I match the response to the failure.** The problem is income, so relief should restore income. Use cash, or public works wages that keep pace with prices. Use food deliveries where markets stop working.\n\n**Finished paragraph:** “The eastern district faces an entitlement failure, not a supply failure: food is on sale, but laborers’ wages now buy a quarter of the rice they bought before. Relief should therefore protect incomes. One way is public works that pay enough to buy food at current prices.”\n\n**Common mistake:** concluding “there is enough food, so there is no crisis”. Sen’s point is that a crisis can hit one group while the market is full.", label:"Example: diagnosing a food crisis with Sen"}
+    ]},
+    {h:"Democracy, politics and the critics", body:[
+      "Sen later argued that serious famines do not occur in working democracies with a free press. He made this case in *Development as Freedom* (1999) and, earlier with Jean Drèze, in *Hunger and Public Action* (1989). His reason is that governments facing elections and criticism have strong reasons to act. India, he noted, had no major famine after independence in 1947. China’s famine of 1959–61 happened under a government that faced neither.",
+      "Critics refine rather than reject him. Stephen Devereux (“Sen’s Entitlement Approach: Critiques and Counter-critiques”, *Oxford Development Studies*, 2001) noted that it struggles with famines caused by war. There, he noted, force rather than markets destroys entitlements. Alex de Waal (*Mass Starvation*, 2018) argues that most modern famines are political: caused or prolonged by conflict, sieges and blocked aid.",
+      "Today famine is classified, not declared by any one agency. The [[ipc-classification|Integrated Food Security Phase Classification (IPC)]] places areas in five phases. **Phase 5, Famine**, has three conditions. At least 20% of households face an extreme lack of food. At least 30% of children are acutely malnourished. And two people in every 10,000 die each day. An independent Famine Review Committee checks the evidence. Famine has been classified, among other cases, in Somalia (2011) and South Sudan (2017). It has also been classified in Sudan (Zamzam camp in North Darfur in August 2024, and El Fasher and Kadugli in November 2025). And it was classified in Gaza Governorate in August 2025, a finding Israel’s government rejected. After the October 2025 ceasefire and more aid access, the IPC’s December 2025 analysis no longer classified famine there. A classification describes a period, and later analyses can change it. Each case involved armed conflict, which supports de Waal’s point.",
+      {ex:"**Task.** Decide whether two invented areas meet the IPC test for Phase 5, Famine.\n• Area A: 24% of households face an extreme lack of food; 21% of children are acutely malnourished; 1.1 deaths per 10,000 people a day.\n• Area B: 26% of households face an extreme lack of food; 33% of children are acutely malnourished. Fighting has prevented a mortality survey, but burial counts and clinic reports suggest deaths are very high.\n\n1. **First I write down the three thresholds**, because Famine is a measured finding. They are: at least 20% of households with an extreme lack of food, 30% of children acutely malnourished, and 2 deaths per 10,000 people a day.\n2. **Area A: I check each in turn.** Food: met. Malnutrition: not met (21%). Deaths: not met (1.1). Only one of three is met, so it is not Famine, although the area is clearly in a severe crisis.\n3. **Area B: two thresholds are met with clear data.** Deaths are not measured, but other evidence points above the threshold. IPC rules allow “Famine with reasonable evidence” when two thresholds are clearly met and the evidence suggests the third is probably met.\n4. **Finally I state what the finding means.** It describes an area over a period of time. The Famine Review Committee checks it. A later analysis can change it.\n\n**Finished sentence:** “On these figures Area B would meet the IPC test for Famine with reasonable evidence. Area A would not, despite widespread hunger.”\n\n**Common mistake:** using “famine” loosely for any severe hunger. In the IPC it is a threshold test, and missing data can delay a classification even when people are dying.", label:"Example: applying the IPC famine test"}
+    ]},
+    {h:"Food security and food sovereignty", body:[
+      "The 1996 World Food Summit defined [[food-security|food security]]. It exists, in this definition, when all people, at all times, have physical and economic access to sufficient, safe and nutritious food for an active and healthy life. Analysts break it into four dimensions: **availability**, **access** (Sen’s question), **utilization** (nutrition, clean water, health) and **stability** over time.",
+      "The UN’s 2026 report estimates that **645 million people** (7.8% of the world) were chronically undernourished in 2025. It estimates that **2.1 billion** faced moderate or severe food insecurity, 527 million more than in 2015.",
+      "Farmers’ movements answer with a rival frame. The international peasant movement La Vía Campesina put forward [[food-sovereignty|food sovereignty]] in 1996. It is the right of peoples to define their own food and farming policies. It challenges trade liberalization in agriculture (see Unit 15 on the WTO) and large agribusiness. It is often set against “food security”, which says nothing about who produces the food."
+    ]},
+    {h:"The Green Revolution and its critics", body:[
+      "From the mid-1960s, new [[high-yielding-variety|high-yielding varieties]] of wheat and rice spread across South and Southeast Asia and Latin America. Norman Borlaug’s team in Mexico bred the wheat. The rice included IR8, released by the International Rice Research Institute in the Philippines in 1966. Farmers grew them with fertilizer and irrigation. A US aid official named it the [[green-revolution|Green Revolution]] in 1968. Borlaug won the Nobel Peace Prize in 1970.",
+      {table:[
+        ["","Defenders","Critics"],
+        ["Key voice","Prabhu Pingali, *PNAS* (2012)","Vandana Shiva, *The Violence of the Green Revolution* (1991)"],
+        ["Food and poverty","Higher yields, lower food prices, less poverty, less land cleared","Benefits went first to larger farmers with water and credit"],
+        ["Environment","Spared land that would otherwise have been plowed","Falling groundwater, soil damage, lost crop diversity"],
+        ["Lesson","Science and public investment work","Input-heavy models create dependence"]
+      ]},
+      "Most researchers now accept parts of both columns. They accept large gains in output and poverty reduction, and also real environmental costs, such as falling water tables in north-west India. A live debate asks why sub-Saharan Africa had no comparable revolution. It also asks whether foundation-backed programs such as the Alliance for a Green Revolution in Africa (founded 2006) repeat the model or adapt it."
+    ]},
+    {h:"Water governance", body:[
+      "Goal 6 shows real progress. Between 2015 and 2024, the share of people using safely managed drinking water rose from 68% to 74%, safely managed sanitation from 48% to 58%, and basic hygiene from 66% to 80%. Even so, about **2.1 billion people** still lack safely managed drinking water. Practitioners call the field [[wash|WASH]] (water, sanitation and hygiene).",
+      "The governance debate turns on what water is. The **Dublin Statement** (1992) said water has an economic value and should be recognized as an economic good, which supported pricing and private concessions. When a privatized concession in Cochabamba, Bolivia, raised bills in 2000, mass protests forced it out, and the case became a symbol for critics of privatization. In 2010 the General Assembly recognized a [[human-right-to-water|human right to water and sanitation]] (resolution 64/292), adopted by vote with a large group of abstentions.",
+      "Most experts now favor [[iwrm|integrated water resources management]], which coordinates water, land and users across a whole basin. Many draw on Ostrom’s work on commons (see {{commons-governance}} in Unit 17). Shared rivers such as the Mekong (Unit 12) show the international side. On low-lying Pacific atolls, such as those of Kiribati and Tuvalu, households rely on rainwater and thin lenses of fresh groundwater. Drought and seawater can spoil these, so water security there is also climate adaptation (Unit 17)."
+    ]},
+    {h:"Health as development, and the nexus", body:[
+      "The Alma-Ata Declaration (1978) made [[primary-health-care|primary health care]] the route to “health for all”. In the MDG era, money flowed instead to **vertical** programs for single diseases, through new funds such as the Global Fund and Gavi (Unit 13). These saved many lives. But, critics argued, they left general health systems weak. The SDGs returned to systems through target 3.8 on [[universal-health-coverage|universal health coverage]]. The UN’s 2026 report finds the coverage index up only from 68 to 71 between 2015 and 2023, with 4.6 billion people lacking essential services. Middle-income countries offer contrasting routes. Thailand’s universal coverage scheme was launched in 2001–02 and is financed mainly from taxes. It is often cited as an example of reaching near-universal coverage before becoming rich.",
+      "Famine, cholera and displacement fall between emergency aid and long-term development. At the World Humanitarian Summit (Istanbul, 2016), donors and agencies signed the [[grand-bargain|Grand Bargain]]. It included a promise to work more closely across that divide. In February 2019 the OECD’s development committee adopted a Recommendation on the [[hdp-nexus|humanitarian–development–peace nexus]]. It asks for joint analysis, joint programming and multi-year financing.",
+      "Supporters say crises last for years, so separating emergency relief from development wastes money. Critics, including some humanitarian NGOs, warn that working with governments on development can compromise **neutrality and independence**. In their view, these are what give humanitarians access in wars where the government is a party.",
+      {h:"Common misconceptions"},
+      {list:[
+        "“Famine means there is no food.” Often food is on sale; some groups cannot get it.",
+        "“The Green Revolution was simply good” or “simply bad”. The evidence shows large gains and real costs.",
+        "“Water privatization always fails” or “always works”. Outcomes depend on regulation, contracts and capacity.",
+        "“Health aid means building hospitals.” Most gains come from primary care, vaccines, clean water and sanitation."
+      ]},
+      {terms:["entitlement-approach","ipc-classification","food-security","food-sovereignty","green-revolution","high-yielding-variety","wash","human-right-to-water","iwrm","primary-health-care","universal-health-coverage","grand-bargain","hdp-nexus"]}
+    ]}
+   ],
+   try:[
+    {id:"e4u18-l4-x1", type:"mcq", q:"A drought hits a farming region. Food prices in the regional market stay stable because traders bring grain from elsewhere, but landless laborers lose their farm jobs and begin to starve. What does Sen’s approach say?", options:[
+      {t:"An entitlement failure: they lost the wages they used to buy food", ok:true, why:"Right, even though food was available. Their endowment (labor) could no longer be exchanged for food. Public works or cash transfers would restore entitlements."},
+      {t:"It cannot be a famine, because food is still on sale", why:"That is the food availability view Sen criticized."},
+      {t:"The cause is overpopulation", why:"Nothing in the case concerns population; the mechanism is lost wages."},
+      {t:"Only food aid can help, because the markets in the region have failed", why:"Markets supplied food; the problem is purchasing power, so income support can work."}
+    ]},
+    {id:"e4u18-l4-x2", type:"sort", q:"Which dimension of food security does each problem mainly concern?", buckets:["Availability","Access","Utilization","Stability"], items:[
+      {t:"A national harvest falls by a third", b:0, why:"Less food is produced: availability."},
+      {t:"Food is in the stores, but a family’s income has collapsed", b:1, why:"Economic access: Sen’s central question."},
+      {t:"Children eat enough calories but suffer from diarrhea from unsafe water", b:2, why:"The body cannot use the food well: utilization."},
+      {t:"Every few years a price spike pushes households into hunger", b:3, why:"Food security varies over time: stability."},
+      {t:"A remote village has no road, so its people cannot reach the nearest market", b:1, why:"Physical access: the food exists, but people cannot get to it."}
+    ]},
+    {id:"e4u18-l4-x3", type:"mcq", q:"Which statement about the IPC is accurate?", options:[
+      {t:"Phase 5 needs thresholds for food gaps, malnutrition and deaths", ok:true, why:"Right: at least 20% of households with extreme food gaps, 30% of children acutely malnourished, and two deaths per 10,000 people a day. An independent review committee checks the finding."},
+      {t:"Famine is declared by the UN Secretary-General", why:"No single agency declares famine; it is classified through the IPC process."},
+      {t:"Famine is defined as any national harvest that falls below the average", why:"The IPC uses household, nutrition and mortality evidence, not harvest size."},
+      {t:"The IPC has never classified famine since it began", why:"It has classified famine several times, for example in Somalia (2011), South Sudan (2017), parts of Sudan (2024 and 2025) and Gaza Governorate (2025)."}
+    ]},
+    {id:"e4u18-l4-x4", type:"sort", q:"Is each claim one that **defenders** or **critics** of the Green Revolution typically make?", buckets:["Defenders","Critics"], items:[
+      {t:"Higher yields lowered food prices for poor consumers", b:0, why:"A central defense (Pingali 2012)."},
+      {t:"It replaced diverse local varieties with a few uniform ones", b:1, why:"A critique of lost biodiversity (Shiva 1991)."},
+      {t:"It spared forests and grasslands that would otherwise have been plowed", b:0, why:"The land-sparing argument."},
+      {t:"It drained groundwater through heavy irrigation", b:1, why:"An environmental critique, for example in north-west India."},
+      {t:"Larger farmers with credit and water gained first", b:1, why:"A distributional critique."}
+    ]},
+    {id:"e4u18-l4-x5", type:"match", q:"Match each document or event to what it did.", pairs:[
+      ["Dublin Statement (1992)","Said water should be recognized as an economic good","Used to justify pricing and private concessions."],
+      ["Resolution 64/292 (2010)","Recognized a human right to water and sanitation","Adopted by vote in the General Assembly."],
+      ["Alma-Ata Declaration (1978)","Made primary health care the route to “health for all”","The foundation of the systems approach."],
+      ["Grand Bargain (2016)","Committed donors and agencies to reforms, including more funding for local responders","Signed at the World Humanitarian Summit in Istanbul."],
+      ["La Vía Campesina (1996)","Put forward food sovereignty","A rival frame to food security."]
+    ]},
+    {id:"e4u18-l4-x6", type:"mcq", q:"Why are some humanitarian NGOs worried about the humanitarian–development–peace nexus?", options:[
+      {t:"Working with a warring government can compromise their neutrality", ok:true, why:"Right, and their independence. Access in conflict depends on being seen as neutral; development work usually goes through the state."},
+      {t:"They think crises are always short, so long-term planning is unnecessary", why:"Most agree crises are often protracted; the worry is about principles, not duration."},
+      {t:"The nexus bans humanitarian aid in conflict zones", why:"It does no such thing; it seeks coordination."},
+      {t:"It moves all humanitarian funding to development banks", why:"The Grand Bargain itself says the aim is not to shift funding but to work across boundaries."}
+    ]},
+    {id:"e4u18-l4-x7", type:"spot", q:"A seminar handout on food and water. Tap each **error**.", ask:"is an error", parts:[
+      {t:"Sen argued that famines can occur even when food availability has not fallen much.", flag:false, why:"Correct: the core of the entitlement approach."},
+      " ",
+      {t:"The Green Revolution began in sub-Saharan Africa in the 1940s.", flag:true, why:"Wrong: it spread mainly across South and Southeast Asia and Latin America from the mid-1960s, and Africa’s lack of one is a debate in itself."},
+      " ",
+      {t:"About 2.1 billion people still lack safely managed drinking water, according to the UN’s 2026 report.", flag:false, why:"Correct."},
+      " ",
+      {t:"Food sovereignty and food security mean the same thing.", flag:true, why:"Wrong: food sovereignty is about who controls food and farming policy, a rival frame to food security."},
+      " ",
+      {t:"Universal health coverage is SDG target 3.8.", flag:false, why:"Correct."}
+    ]},
+    {id:"e4u18-l4-x8", type:"explain", q:"Explain to a friend how people can starve while the markets are full of food, using Sen’s entitlement approach. What does this mean for famine relief, and what do critics such as de Waal add?", size:"3–5 sentences", hint:"Ask not how much food there is, but what each person can command with what they have.", model:"Before Sen, people usually explained famine by a fall in the food supply. Sen asked instead what each person can command by legal means. This means what they own, such as land or their labor, and what they can get for it through wages, prices, trade or transfers. If food prices rise much faster than wages, landless laborers lose their command over food even while it is on sale, as in Bengal in 1943. So relief can work through incomes, such as cash or public works that pay enough to buy food. Critics such as de Waal add that most modern famines are political, caused or prolonged by conflict.", points:["Contrasts the food-supply view with Sen’s entitlement approach", "Explains entitlement: what a person owns and can exchange for food", "Gives an example of prices rising faster than wages, such as Bengal 1943", "Draws the relief lesson: protect incomes, not only deliver food", "Adds de Waal’s point that modern famines are mostly political"]}
+   ],
+   apply:{
+    intro:"Analysis tasks with free official sources.",
+    tasks:[
+     {t:"Read an IPC analysis", how:[
+       "Open the IPC website (ipcinfo.org) and choose a recent country analysis.",
+       "Note the phases reported, the population in each, and the drivers named (conflict, prices, weather, disease).",
+       "Write three sentences on which of Sen’s and de Waal’s explanations fits better, and why."
+     ], write:"Country and date… Phases and numbers… Drivers… Sen or de Waal…"},
+     {t:"Map one water or health system", how:[
+       "Choose a city or district with data you can find. Sources include the WHO/UNICEF Joint Monitoring Programme, a national statistics office or a utility report.",
+       "Note who supplies water or primary health care, who pays, and who is left out.",
+       "Classify the arrangement: public, private, community or mixed."
+     ], write:"Place… Supplier… Who pays… Who is left out… Type…"},
+     {t:"Seminar questions", how:[
+       "Choose one and write 150–250 words with a position and a counter-argument.",
+       "1. Does Sen’s link between democracy and famine still hold for famines caused by war?",
+       "2. Was the Green Revolution a model to repeat in Africa, or a warning?",
+       "3. Should humanitarian agencies join the nexus, or stay apart?"
+     ], write:"My question… My position… Evidence… Counter-argument…"}
+    ],
+    proof:"Notes on one IPC analysis read through Sen and de Waal, a map of one water or health system, and a seminar paragraph with a counter-argument."
+   },
+   read:[
+    {book:"sdgr26", where:"The Goal 2, Goal 3 and Goal 6 chapters", note:"The latest figures on hunger, health coverage and water."},
+    {book:"soc", where:"Sections 19.1 “The Social Construction of Health”, 19.2 “Global Health”, 19.4 “Comparative Health and Medicine” and 19.5 “Theoretical Perspectives on Health and Medicine”", note:"Background on health as a social and global issue."},
+    {book:"eir", where:"Chapter 10 “Global Poverty and Wealth”", note:"Short background on poverty and hunger in IR."}
+   ]
+  },
+  /* ===================== LESSON 5 ===================== */
+  {id:"e4u18-l5", title:"Doing development work and research", minutes:65,
+   hook:{q:"In 2019 the OECD’s Development Assistance Committee revised the criteria that most aid agencies use to evaluate projects. It added one new criterion to the five it had used since 1991. Which one?", options:["Coherence","Equity","Participation","Innovation"], answer:0, reveal:"**Coherence**: how well an intervention fits with other policies and programs in the same place. These include the donor’s own trade or migration policies. The six criteria are now relevance, coherence, effectiveness, efficiency, impact and sustainability. This lesson walks through how development projects are designed, evaluated and criticized, and closes the cluster on sustainable development."},
+   goals:[
+     "Describe the project cycle and read or build a logframe",
+     "Use the six OECD-DAC evaluation criteria and match evaluation methods to questions",
+     "Explain participation and localization, and the main critiques of each",
+     "Apply “do no harm”, safeguarding and research ethics to work in another country",
+     "Plan a development policy brief",
+     "Connect the four units of the sustainable development cluster"
+   ],
+   learn:[
+    {h:"The project cycle", body:[
+      {lead:"Most development money is spent through projects: a well-defined set of activities, with a budget, a schedule and a promise of results."},
+      "Almost every agency, from development banks to small NGOs, uses a version of the [[project-cycle|project cycle]]:",
+      {fig:'<svg viewBox="0 0 340 310"><defs><marker id="e4u18l5a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 Z"/></marker></defs><rect class="d-lup" x="108" y="8" width="124" height="46" rx="8" stroke-width="2"/><text x="170" y="27" text-anchor="middle">Identify</text><text class="s" x="170" y="44" text-anchor="middle">problem, context</text><rect class="d-lup" x="208" y="80" width="124" height="46" rx="8" stroke-width="2"/><text x="270" y="99" text-anchor="middle">Design</text><text class="s" x="270" y="116" text-anchor="middle">logframe, checks</text><rect class="d-gold" x="208" y="190" width="124" height="46" rx="8" stroke-width="2"/><text x="270" y="209" text-anchor="middle">Approve</text><text class="s" x="270" y="226" text-anchor="middle">budget, financing</text><rect class="d-gold" x="108" y="256" width="124" height="46" rx="8" stroke-width="2"/><text x="170" y="275" text-anchor="middle">Implement</text><text class="s" x="170" y="292" text-anchor="middle">with partners</text><rect class="d-sage" x="8" y="190" width="124" height="46" rx="8" stroke-width="2"/><text x="70" y="209" text-anchor="middle">Monitor</text><text class="s" x="70" y="226" text-anchor="middle">indicators, risks</text><rect class="d-sage" x="8" y="80" width="124" height="46" rx="8" stroke-width="2"/><text x="70" y="99" text-anchor="middle">Evaluate</text><text class="s" x="70" y="116" text-anchor="middle">DAC criteria</text><path class="d-ink" d="M234,40 L262,76" stroke-width="2" marker-end="url(#e4u18l5a)"/><path class="d-ink" d="M270,128 V186" stroke-width="2" marker-end="url(#e4u18l5a)"/><path class="d-ink" d="M262,238 L234,264" stroke-width="2" marker-end="url(#e4u18l5a)"/><path class="d-ink" d="M106,264 L78,238" stroke-width="2" marker-end="url(#e4u18l5a)"/><path class="d-ink" d="M70,188 V130" stroke-width="2" marker-end="url(#e4u18l5a)"/><path class="d-ink" d="M78,76 L106,40" stroke-width="2" marker-end="url(#e4u18l5a)"/><text x="170" y="150" text-anchor="middle">Lessons feed</text><text x="170" y="170" text-anchor="middle">the next project</text></svg>', alt:"A cycle of six boxes joined by arrows: identify (problem, context), design (logframe, checks), approve (budget, financing), implement (with partners), monitor (indicators, risks), evaluate (DAC criteria), and back to identify. In the center: lessons feed the next project.", cap:"The project cycle. In practice the stages overlap, and the loop from evaluation back to design is the one most often broken."}
+      ,"The cycle looks neutral, but each stage has politics: who identifies the problem, whose knowledge counts in design, and who reads the evaluation."
+    ]},
+    {h:"Logframes and theories of change", body:[
+      "The classic design tool is the [[logical-framework|logical framework (logframe)]], drawn up in 1969–70 by Leon Rosenberg and colleagues for the US Agency for International Development. Many other donors later adopted it, in versions such as Germany’s ZOPP. It is a four-by-four matrix. Here is a cut-down example for a rural water project:",
+      {table:[
+        ["Level","Summary","Indicator (verified by)","Assumption"],
+        ["Goal","Better child health in the district","Diarrhea cases fall (clinic records)","No major epidemic"],
+        ["Purpose","Households use safe water","Share using safe water (survey)","Water is affordable"],
+        ["Outputs","Wells built; committees trained","40 wells working (site visits)","Groundwater holds up"],
+        ["Activities","Drill wells; train committees","Budget spent on time (accounts)","Permits granted"]
+      ]},
+      "Read it from the bottom: **if** the activities happen **and** the assumptions hold, **then** the outputs follow, and so on up. The assumptions column is the most important and the most neglected.",
+      "Des Gasper (“Evaluating the ‘Logical Framework Approach’ toward Learning-oriented Development Evaluation”, *Public Administration and Development*, 2000) listed the critiques. They include the “lock-frame” that is frozen at approval, “tunnel vision” that ignores side effects, box-filling, and donors who force the format on partners. Many agencies now pair logframes with a [[theory-of-change|theory of change]] (Unit 8). It maps the causal pathways and assumptions more flexibly. Both belong to wider [[results-based-management|results-based management]]."
+    ]},
+    {h:"Evaluation: criteria and methods", body:[
+      "The OECD’s Development Assistance Committee first set out evaluation criteria in 1991 and revised them in 2019. The six [[dac-criteria|DAC criteria]] each ask one question:",
+      {table:[
+        ["Criterion","Question"],
+        ["Relevance","Is the intervention doing the right things?"],
+        ["Coherence","How well does it fit with other interventions and policies?"],
+        ["Effectiveness","Is it achieving its objectives?"],
+        ["Efficiency","How well are resources being used?"],
+        ["Impact","What difference does it make?"],
+        ["Sustainability","Will the benefits last?"]
+      ]},
+      "The DAC adds two principles: apply the criteria **thoughtfully**, and **not mechanistically**. An evaluation need not cover all six.",
+      "Methods follow the question. [[formative-summative-evaluation|Formative evaluations]] help improve a project while it runs; summative ones judge it at the end. Impact questions need a [[counterfactual]], often from a randomized trial or a quasi-experiment (see {{development-rcts}} in Unit 16 and {{regression-causal-inference}} in Unit 3). Ray Pawson and Nick Tilley’s *Realistic Evaluation* (1997) argued that the better question is “what works, for whom, in what circumstances, and why?” That question usually needs qualitative evidence as well, which is a case for {{mixed-methods|mixed methods}}."
+    ]},
+    {h:"Participation and localization", body:[
+      "Robert Chambers’s *Rural Development: Putting the Last First* (1983) attacked “rural development tourism”. On these brief visits, he argued, experts saw villages near roads, in the dry season, and met mostly men and the better-off. So the poorest stayed unseen. In that book and in *Whose Reality Counts?* (1997) he championed {{participation-localisation|participatory}} methods. In [[participatory-rural-appraisal|participatory rural appraisal]], villagers draw their own maps, seasonal calendars and wealth rankings, so outsiders learn from them.",
+      "Participation became official policy. Then it became the target of a famous critique. Bill Cooke and Uma Kothari’s edited book *Participation: The New Tyranny?* (2001) argued that participatory exercises can make decisions already taken look legitimate. They can let local elites speak for everyone. They can also hide power behind a language of consensus. James Ferguson’s idea of the [[anti-politics-machine|anti-politics machine]] (Unit 16) makes a similar point about development as a whole.",
+      "The newer debate is about [[aid-localisation|localization]]: shifting money and decisions to local and national organizations. In the Grand Bargain (2016), donors and agencies committed to give at least 25% of humanitarian funding to local and national responders “as directly as possible” by 2020. Independent reviews have reported that direct funding stayed far below that level. Movements to “shift the power” and “decolonize aid” argue that the barriers are structural, from risk rules to the language of reports. Skeptics stress accountability for public money. Unit 12’s [[local-turn|local turn]] in peacebuilding is the same argument in another field."
+    ]},
+    {h:"Ethics of working in other countries", body:[
+      "Mary B. Anderson’s *Do No Harm: How Aid Can Support Peace — or War* (1999) showed that aid entering a conflict becomes part of it. In her account, goods can be stolen to feed fighters. Hiring from one group can deepen divisions, and working through warlords can lend them legitimacy. She asked agencies to map **dividers** and **connectors** in every context. Research ethics uses the same phrase, [[do-no-harm|do no harm]], for a related principle (Unit 3).",
+      "After a series of scandals, agencies adopted [[safeguarding-aid|safeguarding]] policies to prevent sexual exploitation and abuse by their own staff. The scandals are a reminder that power gaps between aid workers and recipients are large.",
+      "For researchers and volunteers the practical rules are the ones from {{fieldwork-ethics}}. Get local ethics approval and permits. Protect data. Obtain [[informed-consent|informed consent]] in the local language. Think about your [[positionality|positionality]]. Pay and credit local partners as co-researchers rather than as “fixers”. And be wary of short-term volunteering that does work local people could be paid to do."
+    ]},
+    {h:"Writing a development policy brief", body:[
+      "Unit 8 set out the structure of a [[policy-brief|policy brief]] (see {{writing-a-policy-brief}}). Development briefs add four habits:",
       {ol:[
-        "**Name and attribute.** Use every name on first mention (Takeshima/Dokdo) and say who administers the place. Attach every claim to a government: “Japan’s Foreign Ministry says…”, “China’s white paper argues…”.",
-        "**Separate facts from claims.** That Japan’s cabinet decided to incorporate the Senkakus on January 14, 1895, is a fact both sides cite. Whether the islands were *terra nullius* is the disputed legal claim.",
-        "**Date everything that moves.** Relations change fast: a sentence true in March 2023 (a Japan–Korea thaw) or November 2025 (a Japan–China crisis) needs its date."
+        "**Name the decision and the decision-maker**: a ministry, a donor’s country office, an NGO board.",
+        "**Grade the evidence and its context**: a trial in one country may not transfer ([[external-validity|external validity]]).",
+        "**Show costs and distribution**: cost per person reached, and who gains or loses, by gender, place and income.",
+        "**Test feasibility**: who must implement it, and who might block it."
       ]},
-      {ex:"Not neutral: “Japan stole the islands in 1895.” Not neutral either: “China invented its claim in the 1970s.” Neutral: “Japan’s government says it incorporated the islands in 1895 after finding them unclaimed. The PRC’s government says Japan took them during the 1894–95 war and that they should have been returned in 1945.”", label:"Example"},
-      {ex:"**Task.** Write one neutral paragraph on the Japan–Russia island dispute for a seminar paper, using the three habits.\n\n1. **First I name the place both ways and say who administers it.** A single name already takes a side. Japan calls the islands the Northern Territories. Russia calls them the Southern Kurils. Russia administers them.\n2. **Then I separate facts from claims.** Facts both sides cite: the 1956 Joint Declaration ended the state of war. The Soviet Union agreed to hand over Habomai and Shikotan after a peace treaty. No treaty has been signed. Claims: Japan says all four island groups are inherent Japanese territory, “illegally occupied”. Russia says they became Russian lawfully as a result of the Second World War.\n3. **Next I attach every claim to a government**, quoting its own words where I can.\n4. **Then I date what moves**: Russia’s statement of March 21, 2022, ending peace-treaty talks.\n5. **Finally I reread for loaded words** such as “return”, “occupied” or “liberated”, and keep them inside quotations.\n\n**Finished paragraph:** “Japan and Russia dispute four island groups that Japan calls the Northern Territories and Russia the Southern Kurils, all administered by Russia. In the 1956 Joint Declaration the Soviet Union agreed to hand over Habomai and Shikotan after a peace treaty, but none has been signed. Japan’s government regards all four as inherent Japanese territory that is ‘illegally occupied’. Russia’s government says they became Russian territory lawfully as a result of the Second World War. On March 21, 2022, after Japan joined sanctions over the invasion of Ukraine, Russia said it would not continue peace-treaty talks.”\n\n**Common mistake:** using one side’s name alone (“the Kurils”) or a verb that takes sides (“the return of the islands”) in your own voice.", label:"Example: a neutral paragraph, step by step"},
-      {terms:["seirei-keinetsu","japan-china-joint-communique","japan-china-peace-treaty","mutually-beneficial-strategic-relationship","air-defence-identification-zone","senkaku-diaoyu-islands","treaty-on-basic-relations-1965","claims-agreement-1965","forced-labour-rulings","third-party-compensation","shuttle-diplomacy","gsomia","takeshima-dokdo","pyongyang-declaration","abduction-issue","joint-declaration-1956","northern-territories"]}
+      {ex:"Title: Cash first? Responding to rising food prices in the northern districts\nKey messages:\n• Food is available in local markets, but laborers’ wages have fallen behind prices: an entitlement problem.\n• Evidence from several countries suggests cash transfers can reach people faster and more cheaply than food deliveries where markets work. Results vary.\n• We recommend cash through existing mobile-money agents, with food deliveries where markets fail, and monthly price monitoring.", label:"Example: the opening of a brief"},
+      {ex:"**Task.** An invented case. Norland’s Ministry of Education must decide by March whether to extend a school-meals pilot from 40 to 400 rural schools. Draft the opening of a brief using the four habits.\n\n1. **First I name the decision and who makes it**, because a brief addressed to “the government” advises no one: the Minister, before the March budget round.\n2. **Then I grade the evidence.** The pilot was randomized. Attendance rose by 6 percentage points compared with similar schools without meals. That is strong evidence for those 40 schools. But they were all near roads and markets, so the result may not hold in remote schools ([[external-validity|external validity]]).\n3. **Next I show costs and who gains.** Meals cost about 25 crowns per student per school day. The largest gains in attendance were among girls and the poorest households.\n4. **Then I test feasibility.** Remote schools lack kitchens and reliable supply roads. The farmers’ union backs buying food locally. The finance ministry worries about a cost that comes back every year.\n5. **Finally I write a recommendation that follows from steps 1–4**, not from enthusiasm for the pilot.\n\n**Finished opening:**\n“Recommendation: extend school meals to 150 schools in 2027, including 50 remote schools, and evaluate before going further.\n• In the pilot, attendance rose by 6 percentage points, most for girls.\n• Remote schools differ from the pilot schools, so the gain may be smaller there.\n• Cost: about 25 crowns per student per day; buying from local farmers spreads the benefit.”\n\n**Common mistake:** recommending the full scale-up because the pilot “worked”. A good brief says where the evidence stops.", label:"Example: writing a brief step by step"}
+    ]},
+    {h:"Synthesis: the sustainable development cluster", body:[
+      "This unit closes the four-unit cluster. Each unit took one angle on the same question: how can people everywhere live better lives within the planet’s limits, and who decides?",
+      {fig:'<svg viewBox="0 0 340 362"><rect class="d-lup" x="8" y="10" width="156" height="100" rx="8" stroke-width="2"/><text class="s" x="86" y="32" text-anchor="middle">Unit 16</text><text x="86" y="54" text-anchor="middle">Ideas, measures</text><text class="s" x="86" y="76" text-anchor="middle">growth, capabilities,</text><text class="s" x="86" y="92" text-anchor="middle">aid, institutions</text><rect class="d-gold" x="176" y="10" width="156" height="100" rx="8" stroke-width="2"/><text class="s" x="254" y="32" text-anchor="middle">Unit 15</text><text x="254" y="54" text-anchor="middle">Trade, money, debt</text><text class="s" x="254" y="76" text-anchor="middle">who pays, on</text><text class="s" x="254" y="92" text-anchor="middle">what terms</text><rect class="d-sage" x="8" y="120" width="156" height="100" rx="8" stroke-width="2"/><text class="s" x="86" y="142" text-anchor="middle">Unit 17</text><text x="86" y="164" text-anchor="middle">Planet, climate</text><text class="s" x="86" y="186" text-anchor="middle">limits, justice,</text><text class="s" x="86" y="202" text-anchor="middle">energy transition</text><rect class="d-rose" x="176" y="120" width="156" height="100" rx="8" stroke-width="2"/><text class="s" x="254" y="142" text-anchor="middle">Unit 18</text><text x="254" y="164" text-anchor="middle">Goals, practice</text><text class="s" x="254" y="186" text-anchor="middle">SDGs, gender, food,</text><text class="s" x="254" y="202" text-anchor="middle">projects</text><rect class="d-panel" x="8" y="234" width="324" height="120" rx="8" stroke-width="2"/><text x="170" y="258" text-anchor="middle">Debates across all four</text><text class="s" x="24" y="282">1 Growth, or limits to growth?</text><text class="s" x="24" y="302">2 States, markets or communities?</text><text class="s" x="24" y="322">3 Who decides, and who pays?</text><text class="s" x="24" y="342">4 What counts as evidence?</text></svg>', alt:"Four boxes in a grid. Unit 16: ideas and measures, growth, capabilities, aid and institutions. Unit 15: trade, money and debt, who pays and on what terms. Unit 17: planet and climate, limits, justice and the energy transition. Unit 18: goals and practice, the SDGs, gender, food and projects. Below, a panel lists four debates across all four units: growth or limits to growth; states, markets or communities; who decides and who pays; what counts as evidence.", cap:"One cluster, four angles, four debates that run through all of them."}
+      ,{list:[
+        "**Growth or limits?** Sen’s capabilities and the HDI (Unit 16), [[planetary-boundaries|planetary boundaries]] (Unit 17) and the tension inside the SDGs between target 8.1 and Goals 12–13 (Lesson 1).",
+        "**States, markets or communities?** The developmental state and the Washington Consensus (Unit 16), value chains and debt (Unit 15), Ostrom’s commons (Unit 17), water concessions and microfinance (Lessons 3–4).",
+        "**Who decides and who pays?** See country ownership and new donors (Unit 16), voice in the IMF and debt talks (Unit 15), common but differentiated responsibilities and climate finance (Unit 17), and the Open Working Group and localization (this unit).",
+        "**What counts as evidence?** Poverty lines and randomized trials (Unit 16), IPCC assessments (Unit 17), SDG indicators, the IPC and the DAC criteria (this unit)."
+      ]},
+      {key:"A strong seminar argument on development names which of these debates it joins, uses evidence from more than one unit, and says honestly what its evidence cannot show."},
+      {h:"Common misconceptions about development practice"},
+      {list:[
+        "“A completed logframe proves the project works.” It states a hypothesis; only monitoring and evaluation test it.",
+        "“Participation is always empowering.” It can be captured by local elites (Cooke and Kothari).",
+        "“Local organizations are neutral.” They have their own politics, which is a reason to understand them, not to bypass them.",
+        "“Randomized trials answer every question.” They answer some impact questions well and say less about why, for whom and at what scale."
+      ]},
+      {terms:["project-cycle","logical-framework","results-based-management","dac-criteria","formative-summative-evaluation","participatory-rural-appraisal","aid-localisation","safeguarding-aid"]}
     ]}
    ],
    try:[
-    {id:"e4u18-l4-x1", type:"match", q:"Match each disputed island group to the government that administers it (as of November 2026).", pairs:[
-      ["Northern Territories / Southern Kurils","Russia","Administered by the Soviet Union from 1945, then Russia; claimed by Japan."],
-      ["Takeshima / Dokdo","South Korea","Claimed by Japan; South Korea says there is no dispute."],
-      ["Senkaku / Diaoyu / Diaoyutai","Japan","Claimed by the PRC and by the authorities in Taiwan; Japan says there is no dispute."]
+    {id:"e4u18-l5-x1", type:"order", q:"Put the project cycle in order, starting from the first step.", items:[
+      {t:"Identify the problem and its context", why:"Everything starts with whose problem, defined by whom."},
+      {t:"Design the project, often with a logframe, and appraise it", why:"Design sets objectives, indicators and assumptions."},
+      {t:"Approve the budget and financing", why:"A board or ministry signs off."},
+      {t:"Implement with partners", why:"Activities happen."},
+      {t:"Monitor indicators and risks", why:"Monitoring runs alongside implementation."},
+      {t:"Evaluate, and feed lessons into the next project", why:"The step most often skipped or ignored."}
     ]},
-    {id:"e4u18-l4-x2", type:"sort", q:"Attribute each argument about the Senkaku/Diaoyu Islands to the government that makes it.", buckets:["Japan’s government","The PRC’s government"], items:[
-      {t:"The islands were terra nullius when incorporated in 1895", b:0, why:"Japan’s core legal argument."},
-      {t:"Records from the Ming dynasty, such as an envoy’s account of 1534, show the islands were Chinese", b:1, why:"Made in the 2012 white paper."},
-      {t:"China and Taiwan began to claim the islands only in the 1970s, after a 1968 survey pointed to possible oil", b:0, why:"Japan’s argument about the timing of the claims."},
-      {t:"The Cairo and Potsdam declarations required their return", b:1, why:"China’s argument linking the islands to Taiwan."},
-      {t:"Leaders reached an understanding in the 1970s to leave the issue for later", b:1, why:"China’s claim; Japan’s Foreign Ministry denies any agreement to “shelve” it."}
+    {id:"e4u18-l5-x2", type:"match", q:"A school-meals project. Match each logframe entry to its row or column.", pairs:[
+      ["Goal","Better learning outcomes in the region","The long-term change the project contributes to."],
+      ["Purpose","Children attend school regularly and eat a daily meal","The change the project itself is responsible for."],
+      ["Output","Kitchens running in 60 schools","What the project delivers."],
+      ["Activity","Buy food from local farmers; train cooks","What the project does."],
+      ["Assumption","Food prices stay within the budget","A condition outside the project’s control that must hold."]
     ]},
-    {id:"e4u18-l4-x3", type:"order", q:"Put these steps in Japan–China relations in time order.", items:[
-      {t:"Joint Communiqué normalizes relations", why:"September 29, 1972."},
-      {t:"Treaty of Peace and Friendship", why:"1978."},
-      {t:"Agreement on a “mutually beneficial relationship based on common strategic interests”", why:"Codified in 2008."},
-      {t:"Japan buys three of the Senkaku Islands from a private owner", why:"2012."},
-      {t:"China declares an air defense identification zone over the East China Sea", why:"2013."},
-      {t:"Prime Minister Takaichi’s Diet remarks on a Taiwan contingency", why:"November 7, 2025."}
+    {id:"e4u18-l5-x3", type:"match", q:"Match each evaluation question to the DAC criterion it belongs to.", pairs:[
+      ["Did the clinics still run two years after funding ended?","Sustainability","Will the benefits last?"],
+      ["Did the project fit with the health ministry’s own program and other donors’ work?","Coherence","The criterion added in 2019."],
+      ["Could the same results have been reached at lower cost?","Efficiency","How well resources were used."],
+      ["Did child mortality fall because of the project?","Impact","What difference it made, which needs a counterfactual."],
+      ["Did the project address what communities saw as their main need?","Relevance","Doing the right things."]
     ]},
-    {id:"e4u18-l4-x4", type:"mcq", q:"What did South Korea’s 2023 third-party compensation plan provide?", options:[
-      {t:"A Korean foundation would pay, so Japanese firms would not", ok:true, why:"Right: a Korean government-backed foundation would pay the plaintiffs from voluntary donations. Critics objected that Japanese firms did not contribute; supporters said it unblocked relations."},
-      {t:"Japan’s government would pay all victims directly from its budget", why:"Japan holds that the 1965 agreement settled claims; it did not pay under the plan."},
-      {t:"The Japanese firms would pay under court order", why:"The plan was designed so they would not have to."},
-      {t:"The 1965 treaty would be canceled", why:"The treaty remains in force."}
+    {id:"e4u18-l5-x4", type:"mcq", q:"At a participatory village meeting, the headman and two large landowners do most of the talking, and the plan agreed matches what the donor proposed beforehand. Which critique does this illustrate?", options:[
+      {t:"Cooke and Kothari’s “new tyranny”", ok:true, why:"Right. Participation can legitimize decisions already made and let local elites speak for everyone; both features of “the new tyranny” appear here."},
+      {t:"Chambers’s critique of rural development tourism", why:"Chambers criticized experts who never listened; here a meeting happened, but it was captured."},
+      {t:"Anderson’s critique of aid feeding war", why:"There is no conflict dynamic in the case."},
+      {t:"Gasper’s critique of the lock-frame", why:"That concerns rigid matrices, not who speaks in meetings."}
     ]},
-    {id:"e4u18-l4-x5", type:"mcq", q:"Which statement about the abduction issue matches the official record?", options:[
-      {t:"Japan names 17 abductees, five of whom returned in 2002", ok:true, why:"Right, according to Japan’s Headquarters for the Abduction Issue: five returned in October 2002, and Japan rejects North Korea’s claim that the issue is resolved."},
-      {t:"All abductees have returned", why:"Only five returned (with family members later); Japan says the others’ fate is unknown."},
-      {t:"North Korea has always denied any abductions", why:"Kim Jong Il admitted them at the 2002 summit."},
-      {t:"Japan and North Korea established diplomatic relations in 2002", why:"They have no diplomatic relations."}
+    {id:"e4u18-l5-x5", type:"mcq", q:"In a district split between two communities, an agency hands out food only through the leaders of one of them, and hires all its drivers from that group. What would Anderson’s “do no harm” analysis say?", options:[
+      {t:"The aid is acting as a divider and should be redesigned", ok:true, why:"Right: it may deepen grievances, so it should be redesigned to work across both groups. Anderson asks agencies to spot how distributions and hiring map onto conflict lines."},
+      {t:"It is fine as long as the food reaches hungry people in the district", why:"Delivery is necessary but not enough; the side effects on the conflict matter."},
+      {t:"The agency should stop all aid immediately", why:"Anderson’s approach is to redesign, not automatically to withdraw."},
+      {t:"It is a question of efficiency only", why:"Efficiency does not capture the conflict effects."}
     ]},
-    {id:"e4u18-l4-x6", type:"spot", q:"A draft paragraph on Japan–Russia relations. Tap each sentence that is **inaccurate or takes a side**.", ask:"is inaccurate or takes a side", parts:[
-      {t:"In the 1956 Joint Declaration the Soviet Union agreed to hand over Habomai and Shikotan after a peace treaty.", flag:false, why:"Accurate."},
+    {id:"e4u18-l5-x6", type:"sort", q:"Does each practice **advance** localization or **work against** it?", buckets:["Advances localization","Works against it"], items:[
+      {t:"Multi-year funding given directly to a local women’s organization", b:0, why:"Direct, predictable funding is the core of localization."},
+      {t:"A local NGO used only as a subcontractor to carry out an international agency’s design", b:1, why:"Money passes through, but decisions stay outside."},
+      {t:"Covering local partners’ overhead costs, not only project costs", b:0, why:"Lets local organizations build their own capacity."},
+      {t:"Reports and meetings only in a language local partners do not use", b:1, why:"A structural barrier to local leadership."},
+      {t:"Local staff in senior decision-making roles", b:0, why:"Shifts decision power."},
+      {t:"Risk rules that only large international bodies can meet", b:1, why:"A common reason funding does not flow directly."}
+    ]},
+    {id:"e4u18-l5-x7", type:"spot", q:"A draft development policy brief. Tap each sentence that **weakens** it.", ask:"weakens it", parts:[
+      {t:"This brief advises the health ministry on whether to fund community health workers in two provinces.", flag:false, why:"Good: it names the decision and the reader."},
       " ",
-      {t:"The Southern Kurils are obviously Russian, and Japan should accept that.", flag:true, why:"Takes Russia’s side and uses only one name. Use both names and attribute each position."},
+      {t:"A trial in one country proved this works everywhere.", flag:true, why:"Overclaims: one trial cannot show it works everywhere (external validity)."},
       " ",
-      {t:"Russia announced in March 2022 that it would not continue peace treaty talks, citing Japan’s sanctions.", flag:false, why:"Accurate: statement of March 21, 2022."},
+      {t:"Cost per person reached is estimated from the pilot budget.", flag:false, why:"Good: costs make options comparable."},
       " ",
-      {t:"Japan and Russia signed a peace treaty in 2018 in Singapore.", flag:true, why:"Inaccurate. In 2018 Abe and Putin agreed only to speed up talks; no treaty has been signed."}
+      {t:"Everyone will benefit equally, so distribution need not be discussed.", flag:true, why:"Weak: development briefs should show who gains and who may lose."},
+      " ",
+      {t:"The main risk is that trained workers leave for cities; we propose a retention allowance.", flag:false, why:"Good: names a risk and a response."}
     ]},
-    {id:"e4u18-l4-x7", type:"mcq", q:"Tomás writes that “interdependence keeps Japan–China relations calm”. Which evidence from 2025–26 most challenges his claim?", options:[
-      {t:"China used travel, seafood and rare-earth measures in the dispute", ok:true, why:"Right: after a political dispute in November 2025, China used travel advisories, seafood suspensions and rare-earth restrictions. Economic ties became a form of pressure. A liberal might reply that both sides still avoided escalation to force."},
-      {t:"Japan and China both signed RCEP in 2020, deepening their trade ties", why:"That supports, rather than challenges, the interdependence story."},
-      {t:"The 1978 treaty is still in force", why:"Its survival says little about whether interdependence calms tension."},
-      {t:"Japanese firms still invest in China", why:"That is evidence of continued interdependence, not of its limits."}
-    ]},
-    {id:"e4u18-l4-x8", type:"explain", q:"Explain why a seminar paper on the islands that Japan calls the Senkakus should use all three names and attribute every claim. Then state Japan’s and the PRC’s positions in one neutral sentence each.", size:"3–5 sentences", hint:"A single name already takes a side. Separate facts both sides cite from the disputed legal claim.", model:"A single name already takes a side, because each government uses its own: Senkaku (Japan), Diaoyu (the PRC) and Diaoyutai (Taiwan). So I give all three on first mention and say that Japan administers the islands. I also separate facts both sides cite, such as Japan’s cabinet decision of January 14, 1895, from the disputed legal claim, such as whether the islands were unclaimed. Japan’s government says it incorporated the islands in 1895 after surveys showed they were unclaimed. The PRC’s government says Japan took them during the 1894–95 war and that they should have been returned after 1945.", points:["Explains that one name alone takes a side", "Gives all three names and says who administers the islands", "Separates facts both sides cite from disputed claims", "States Japan’s position, attributed to its government", "States the PRC’s position, attributed to its government"]}
+    {id:"e4u18-l5-x8", type:"explain", q:"Explain why Robert Chambers championed participatory methods in development, and what Cooke and Kothari warned could go wrong with them.", size:"3–4 sentences", hint:"Who did visiting experts usually meet, and who did they miss?", model:"Chambers attacked “rural development tourism”. This means brief expert visits to villages near roads, in the dry season, where experts meet mostly men and the better-off, so the poorest stay unseen. He supported participatory methods, such as villagers drawing their own maps, seasonal calendars and wealth rankings, so that outsiders learn from them. Cooke and Kothari’s book *Participation: The New Tyranny?* (2001) warned that participatory exercises can make decisions already taken look legitimate. They can let local elites speak for everyone. They can also hide power behind a language of consensus. So participation is not automatically empowering: it depends on who speaks and who decides.", points:["Explains Chambers’s critique of brief expert visits that miss the poorest", "Gives an example of a participatory method", "Gives Cooke and Kothari’s warning about decisions already taken or elite capture", "Concludes that participation depends on who speaks and who decides"]}
    ],
    apply:{
-    intro:"Practice neutral writing on the hardest topics in Japan’s diplomacy.",
+    intro:"Practical design and evaluation tasks, then the closing synthesis.",
     tasks:[
-     {t:"One dispute, three official voices", how:[
-       "Choose one island dispute.",
-       "Find the official position page of each government involved. Japan’s Foreign Ministry and Cabinet Secretariat publish theirs. The other governments do too, often in English.",
-       "List each government’s three main arguments, each in neutral words, and note which facts all sides accept."
-     ], write:"Dispute… Government A’s three arguments… Government B’s… (Government C’s)… Facts all sides accept… Facts in dispute…"},
-     {t:"Track a relationship through one year", how:[
-       "Choose Japan–China or Japan–South Korea.",
-       "Using both governments’ foreign ministry press releases, list the five most important contacts or disputes of the past twelve months, with dates.",
-       "Write three sentences on the trend, attributing each judgment to its source."
-     ], write:"Relationship… Five dated events… Trend, with sources…"},
-     {t:"Seminar questions", how:[
-       "Choose one and write 150–250 words with a position and a counter-argument.",
-       "1. Why did economic interdependence not prevent the Japan–China crisis of 2025–26?",
-       "2. Can a settlement such as the 1965 agreement ever be “complete and final” for history issues?",
-       "3. Should Japan link progress with North Korea on missiles to the abduction issue?"
-     ], write:"My question… My position… Evidence… Counter-argument… My reply…"}
+     {t:"Build a mini logframe", how:[
+       "Pick a real or imagined project you know about (a community library, a clinic, a cooperative).",
+       "Fill in a four-row logframe: goal, purpose, outputs, activities, each with an indicator, a source and an assumption.",
+       "Underline the weakest assumption and say how you would monitor it."
+     ], write:"Goal… Purpose… Outputs… Activities… Indicators and sources… Assumptions… Weakest assumption…"},
+     {t:"Read a real evaluation", how:[
+       "Find a published evaluation from a development agency’s evaluation office or from an NGO. Most publish summaries online.",
+       "Note which DAC criteria it uses, which methods, and whether it has a counterfactual.",
+       "Write two sentences on what it can and cannot show."
+     ], write:"Evaluation… Criteria used… Methods… Counterfactual?… What it can and cannot show…"},
+     {t:"Seminar questions for the whole cluster", how:[
+       "Choose one and write 200–300 words, drawing on at least two of Units 15–18.",
+       "1. Is “sustainable development” a coherent goal, or a compromise between growth and limits?",
+       "2. Who should decide development priorities? National governments, donors, communities or global bodies?",
+       "3. What kind of evidence should count most in development policy, and what does each kind miss?"
+     ], write:"My question… Units I draw on… My position… Evidence… Counter-argument…"}
     ],
-    proof:"Three governments’ positions on one dispute, in neutral words. A dated twelve-month timeline of one relationship. A seminar paragraph with a counter-argument."
+    proof:"A mini logframe with its weakest assumption marked. Notes on one real evaluation. A seminar paragraph that links several units, with a counter-argument."
    },
    read:[
-    {book:"dbb", where:"Chapter 2, Section 2 “Asia and Oceania” and Section 6 “Russia and Belarus, Central Asia and the Caucasus”", note:"Japan’s official positions. Read them next to the other governments’ official statements."},
-    {book:"pilmpa", where:"Chapter 15 “Law of the Sea” and Chapter 12 “Peaceful Settlement of International Disputes”", note:"Background on how island and maritime disputes are argued and settled in international law."},
-    {book:"eir", where:"Chapter 2 “Diplomacy” (Stephen McGlinchey)", note:"Short background on how states manage relations through talks, summits and signals."}
-   ]
-  },
-  {id:"e4u18-l5", title:"Japan as a development and global actor", minutes:60,
-   hook:{q:"Japan was the world’s largest aid donor by volume in 1989. Where did it rank among the donors of the OECD’s Development Assistance Committee (DAC) by ODA volume in 2025 (preliminary figures)?", options:["First","Second","Fourth","Twelfth"], answer:2, reveal:"**Fourth**, behind Germany, the United States and the United Kingdom, with about 16.2 billion US dollars. Measured against the size of its economy, 0.35% of gross national income, Japan ranked thirteenth (Foreign Ministry, April 2026). Japan is still a large donor, but the way it uses aid has changed. This lesson follows aid, the UN, trade rules and climate diplomacy, and ends with a method for writing about all of it."},
-   goals:[
-     "Explain how Japan’s 2023 Development Cooperation Charter changed the purpose and methods of its aid. Explain how it differs from Official Security Assistance",
-     "Describe Japan’s roles in human security, TICAD and the United Nations, including its Security Council record and reform aims",
-     "Explain Japan’s leadership on CPTPP and other trade rules",
-     "Present Japan’s climate and energy diplomacy and the controversies around it, with each side attributed",
-     "Design a well-sourced seminar paper on Japanese foreign policy. Avoid explanations based on a national character"
-   ],
-   learn:[
-    {h:"From aid to “development cooperation”", body:[
-      {lead:"Unit 4 told the story of Japan’s aid from war reparations to the 2015 Charter ({{japan-development-cooperation}}). Here the question is what aid is for now."},
-      {table:[
-        ["Measure (2025, preliminary)","Japan"],
-        ["ODA, grant equivalent","About 16.2 billion US dollars"],
-        ["Rank among DAC donors by volume","4th (after Germany, the US and the UK)"],
-        ["ODA as a share of GNI","0.35% (13th); the UN target is 0.7%"]
-      ]},
-      {ex:"**Task.** Use the table to answer a seminar question: is Japan a generous donor?\n\n1. **First I notice that the two measures disagree.** Volume and effort are different things. By volume Japan ranks 4th; by share of national income it ranks 13th.\n2. **Then I check how the money is counted.** Since 2018 data, the OECD’s headline figure counts a concessional loan only by its “grant equivalent”, the part that is a gift. The more generous the loan, the more it counts. This matters for Japan, which gives a large share of its bilateral aid as yen loans.\n3. **Next I add the benchmark.** The UN target is 0.7% of gross national income; Japan gives half of that.\n4. **Then I check the status of the data.** The 2025 figures are preliminary and can be revised, so I say so.\n5. **Finally I choose wording that reports both measures** and lets the reader judge “generous”.\n\n**Finished sentence:** “On preliminary 2025 figures, Japan was the fourth-largest DAC donor by volume (about 16.2 billion US dollars in grant-equivalent terms), but its aid equaled 0.35% of gross national income. That is 13th among DAC members and half the UN target of 0.7%.”\n\n**Common mistake:** settling the question with one measure, or drawing a trend line that mixes grant-equivalent figures with the older cash-flow figures used before 2018.", label:"Example: is Japan a generous donor?"},
-      "In June 2023 the cabinet revised the [[development-cooperation-charter|Development Cooperation Charter]]. It has four basic policies. In the government’s words, the first three are “contribution to peace and prosperity”, “human security in the new era” and “co-creation of social values through dialogue and collaboration with developing countries”. The fourth is leadership in spreading international rules. These rules are based on “inclusiveness, transparency, and fairness”. It also says openly that development cooperation serves “Japan’s national interests”.",
-      "Two methods stand out. Japanese aid long followed a [[request-based-principle|request-based principle]]: projects started from the partner government’s request, in the spirit of “self-help”. The 2023 Charter adds [[offer-type-cooperation|offer-type cooperation]]: Japan “proactively proposes attractive cooperation menus”, packages built on its own strengths, to partner countries (Diplomatic Bluebook 2026). And Japan promotes [[quality-infrastructure|quality infrastructure]]. Such projects are judged on life-cycle cost, resilience to disasters, environmental and social standards and debt sustainability, not only on price. The G20 endorsed the idea at Osaka in 2019.",
-      "The Charter keeps aid **non-military**. Support for partners’ armed forces goes through the separate [[official-security-assistance|Official Security Assistance]] created in April 2023 (Lesson 3).",
-      {fig:'<svg viewBox="0 0 340 430"><text x="170" y="20" text-anchor="middle">Three channels, three rulebooks</text><rect class="d-sage" x="10" y="34" width="320" height="112" rx="10" stroke-width="2"/><text x="24" y="58">Development cooperation (ODA)</text><text class="s" x="24" y="80">To: governments, civilian agencies,</text><text class="s" x="24" y="96">including coast guards</text><text class="s" x="24" y="116">Rule: Development Cooperation</text><text class="s" x="24" y="132">Charter, non-military use only</text><rect class="d-gold" x="10" y="160" width="320" height="112" rx="10" stroke-width="2"/><text x="24" y="184">Official Security Assistance</text><text class="s" x="24" y="206">To: partners’ armed forces</text><text class="s" x="24" y="222">(radars, patrol boats, drones)</text><text class="s" x="24" y="242">Rule: grants within the Three</text><text class="s" x="24" y="258">Principles on equipment transfer</text><rect class="d-rose" x="10" y="286" width="320" height="112" rx="10" stroke-width="2"/><text x="24" y="310">Defense equipment transfer</text><text class="s" x="24" y="332">To: states with a transfer</text><text class="s" x="24" y="348">agreement with Japan</text><text class="s" x="24" y="368">Rule: Three Principles, NSC review</text><text class="s" x="24" y="384">case by case (Lesson 2)</text><text class="s" x="170" y="420" text-anchor="middle">More military in purpose, further down</text></svg>', alt:"Three stacked boxes. Top: development cooperation or ODA, given to governments and civilian agencies including coast guards, under the Development Cooperation Charter, for non-military use only. Middle: Official Security Assistance, given to partners’ armed forces as radars, patrol boats and drones, as grants within the Three Principles on equipment transfer. Bottom: defense equipment transfer, to states with a transfer agreement with Japan, under the Three Principles with case-by-case National Security Council review. A note says the channels become more military in purpose further down.", cap:"Since 2023 Japan has kept aid, security assistance and arms transfers in separate channels with separate rules. Scholars debate how firm the walls between them are."},
-      "Debates, attributed. Supporters say the Charter is honest about interests and offers partners an alternative to lenders with weaker standards (compare China’s lending, Unit 16, {{china-overseas-lending}}). Some development NGOs and scholars worry that “national interests” and offer-type packages tie aid back to Japanese firms. Critics said the same of tied aid in the 1980s ([[tied-aid]]). The same NGOs and scholars also worry that the line between development and security is blurring."
-    ]},
-    {h:"Human security and Africa", body:[
-      "Japan has made [[human-security|human security]] a signature idea since Prime Minister Obuchi’s speeches of 1998 (Unit 12). It funded the UN Trust Fund for Human Security. Ogata Sadako ({{sadako-ogata}}) co-chaired the Commission on Human Security with Amartya Sen. The commission’s report *Human Security Now* appeared in 2003. Japanese usage leans to the broad “freedom from want” version: health, livelihoods and dignity as well as protection from violence.",
-      "Africa is where these ideas meet Japan’s diplomacy. The Tokyo International Conference on African Development (TICAD), first held in 1993 (Unit 4), is co-organized with the UN, UNDP, the World Bank and the African Union Commission. It met in Africa for the first time in Nairobi in 2016 (Lesson 3). TICAD 9 took place in August 2025 under the theme “Co-create innovative solutions with Africa”.",
-      "Readings differ. Supporters stress TICAD’s multilateral design and its language of African “ownership”. Skeptics ask how far the pledges made at each conference are delivered and how much private Japanese investment follows. Scholars often compare TICAD with China’s Forum on China–Africa Cooperation (Unit 23 compares the Africa–Asia forums)."
-    ]},
-    {h:"Japan at the United Nations", body:[
-      "Japan joined the UN in December 1956. It has been elected a non-permanent member of the Security Council **12 times**, more than any other member. Its latest term ran from January 2023 to December 2024 (Diplomatic Bluebook 2025). In 2023 Japan was reported to have decided to stand next in the 2032 election, for 2033–34, leaving room for other Asia-Pacific candidates (Yomiuri, May 2023).",
-      {list:[
-        "**Reform:** Japan seeks a permanent seat, together with Brazil, Germany and India, in the [[g4-reform-group|G4]]. Rival groups and the politics of reform are in Unit 9 ({{un-security-council-reform}}).",
-        "**Money:** under the 2025–27 scale Japan pays 6.930% of the UN regular budget, the third-largest share after the United States and China.",
-        "**The [[enemy-state-clauses|“enemy state” clauses]]:** Articles 53, 77 and 107 of the Charter still refer to states that were enemies of the Allies in the Second World War. In 2005 the World Summit resolved to delete the references, but the Charter has not been amended. Japan regards them as obsolete, though they still surface now and then in other governments’ arguments about the post-war settlement.",
-        "**People:** Japanese nationals have led UN bodies, such as Ogata Sadako at the UN refugee agency (1991–2000). Iwasawa Yūji became President of the International Court of Justice in 2025 (Unit 10)."
-      ]}
-    ]},
-    {h:"A rule-maker in trade", body:[
-      "When the United States left the Trans-Pacific Partnership in January 2017, Japan led the other ten remaining members to rescue it. They signed the [[cptpp|CPTPP]] in March 2018; the United Kingdom joined in December 2024, making twelve parties (Unit 16). Japan also joined [[rcep|RCEP]], in force from 2022, which includes China and South Korea, and concluded an Economic Partnership Agreement with the EU (in force 2019).",
-      "Scholars read this activism in two ways. One sees a **middle power** filling a gap left by the United States and locking in high-standard rules on state firms, data and investment. The other sees **hedging**: Japan keeps both a US-centered network and a China-inclusive one. Applications to CPTPP from China and from Taiwan (both lodged in 2021) put the question sharply. The CPTPP parties, Japan among them, say that new members must meet the agreement’s high standards. They say applicants must show a record of keeping their trade commitments, and that decisions are taken by consensus.",
-      "Economic security (Lesson 3) now shapes trade policy too. Supply-chain agreements, export controls and the 2026 FOIP’s focus on critical minerals now stand beside free-trade rules ([[economic-security]])."
-    ]},
-    {h:"Climate and energy diplomacy", body:[
-      "Japan’s targets, as submitted to the UN in February 2025: cut greenhouse-gas emissions by 46% by fiscal 2030 (striving for 50%), 60% by fiscal 2035 and 73% by fiscal 2040, all from fiscal 2013 levels. These are on a path to [[net-zero|net zero]] by 2050, a goal declared in October 2020. At home the [[green-transformation|Green Transformation]] (GX) policy funds the shift with transition bonds and an emissions trading scheme (Unit 17).",
-      {list:[
-        "**[[joint-crediting-mechanism|Joint Crediting Mechanism]] (JCM):** Japan funds low-carbon projects in partner countries and counts part of the resulting credits toward its own target. Under its NDC that is about 100 million tonnes of CO₂ by fiscal 2030. This now counts as cooperation under Article 6 of the Paris Agreement (Unit 17).",
-        "**[[azec|Asia Zero Emission Community]] (AZEC):** launched in 2023 with Australia and Southeast Asian partners to promote decarbonization through pathways suited to each country. Supporters say it fits countries that still depend on coal and gas. Environmental groups argue that its support for LNG and for ammonia or hydrogen co-firing in coal plants prolongs fossil fuel use."
-      ]},
-      "One dispute mixes environment, science and neighbors. Since August 2023 Japan has released [[alps-treated-water|treated water]] from the damaged Fukushima Daiichi nuclear plant into the sea. This followed a review by the International Atomic Energy Agency (IAEA), which found the plan consistent with international safety standards. China’s government calls it “nuclear-contaminated water” and banned Japanese seafood imports. It began to lift the ban in June 2025, then halted imports again in November 2025 during the dispute in Lesson 4. South Korea’s government accepted the IAEA’s findings, while many Korean citizens protested. Some Pacific Island leaders asked for more consultation. Name the source of each claim, and keep the scientific review separate from the political reactions."
-    ]},
-    {h:"Writing about Japan’s foreign policy", body:[
-      "A seminar paper on Japan needs the same discipline as any IR paper (Unit 3), plus some Japan-specific habits.",
-      {table:[
-        ["Question type","Good sources"],
-        ["What did the government decide and say?","Cabinet decisions, the Diplomatic Bluebook, *Defense of Japan*, Kantei and ministry press conferences"],
-        ["How was it argued at home?","Diet records (the National Diet Library’s searchable minutes), party platforms, newspapers across the spectrum"],
-        ["How did others see it?","Other governments’ statements, regional media, opinion polls in each country"],
-        ["How do scholars explain it?","Peer-reviewed journals such as *International Relations of the Asia-Pacific*, *The Pacific Review* and *Social Science Japan Journal*"]
-      ]},
-      {list:[
-        "**Use levels of analysis:** the prime minister and Kantei; ministries, coalition partners and public opinion; the US alliance and the regional balance.",
-        "**Avoid national-character explanations.** “Japanese culture is peaceful” and “Japanese always follow America” explain nothing. Ask which actors, institutions and pressures produced a decision.",
-        "**Read official sources as claims.** A white paper tells you what a government wants to say, not what is true. Pair it with independent data and other governments’ statements.",
-        "**Use Japanese terms precisely.** Give the official English and the Japanese ([存立危機事態]{そんりつききじたい}), and cite which translation you use."
-      ]},
-      {ex:"**Task.** Explain why Japan led the rescue of the Trans-Pacific Partnership after the United States withdrew in January 2017, using three levels of analysis.\n\n1. **First I state the decision precisely.** A vague question gets a vague answer. Japan led the other ten countries in concluding the [[cptpp|CPTPP]], signed in March 2018.\n2. **Leader level.** Prime Minister Abe had taken Japan into the TPP talks in 2013 and backed the deal at home. A leader who has put effort into an agreement has reasons to save it.\n3. **Domestic level.** The hardest fight at home, over opening farm markets, had already been fought. Japan signed the TPP in 2016 and the Diet approved it on December 9, 2016. Rescuing the deal cost little new political capital.\n4. **International level.** The US exit left a gap in rule-making on state firms, data and investment. Meanwhile, talks on [[rcep|RCEP]], which included China, went on. Leading the CPTPP kept high-standard rules alive without Washington.\n5. **Finally I weigh the levels.** The international level explains why the question arose. The leader and domestic levels explain why Japan, and not another member, could answer it quickly.\n\n**Finished paragraph:** “Japan’s leadership of the CPTPP is best explained across levels. The US withdrawal in 2017 created the opening. Abe’s commitment to the agreement made Japan willing to fill it. The costly domestic battle over agriculture had already been fought before the Diet’s approval in December 2016, so Japan was also able to fill it. The case also shows Japan acting without, not behind, the United States.”\n\n**Common mistake:** explaining the outcome with one level only, or with a national-character claim such as “Japan always follows America”.", label:"Example: explaining a decision at three levels"},
-      {key:"Across the unit: Japan’s foreign policy is a story of reinterpretation more than rupture. Old principles (aid, restraint, the alliance) keep their names while their content changes. So your job is to show what changed, when, and who argued about it."},
-      {terms:["development-cooperation-charter","request-based-principle","offer-type-cooperation","quality-infrastructure","enemy-state-clauses","joint-crediting-mechanism","azec","alps-treated-water","green-transformation"]}
-    ]}
-   ],
-   try:[
-    {id:"e4u18-l5-x1", type:"number", q:"In 2025 Japan’s ODA was about 16.2 billion US dollars, equal to 0.35% of its gross national income (GNI). Roughly how much ODA, in billions of dollars, would Japan need to give to reach the UN target of 0.7% of GNI, with GNI unchanged?", answer:32.4, tol:1, unit:"billion US dollars", why:"0.7 is twice 0.35, so Japan would need about twice as much: 16.2 × 2 ≈ 32.4 billion dollars.", wrongs:[{v:0.35, tol:0.05, why:"That is the gap in percentage points (0.7 − 0.35), not an amount of money."},{v:8.1, tol:0.5, why:"You halved the figure instead of doubling it: reaching a higher share means giving more."}]},
-    {id:"e4u18-l5-x2", type:"sort", q:"Which channel would Japan normally use for each? (Real cases depend on the decisions taken.)", buckets:["Development cooperation (ODA)","Official Security Assistance","Defense equipment transfer"], items:[
-      {t:"A loan to build an urban railway", b:0, why:"Classic infrastructure aid for a partner government."},
-      {t:"Patrol vessels for a partner’s civilian coast guard", b:0, why:"Coast guards are civilian agencies, so ODA can fund them; Japan has supplied such vessels with aid loans."},
-      {t:"Coastal radar for a partner’s navy, given as a grant", b:1, why:"Grants to armed forces go through OSA, not ODA."},
-      {t:"Frigates built for Australia’s navy under a government deal", b:2, why:"A defense export to a country with a transfer agreement, screened under the Three Principles."},
-      {t:"A health program in rural clinics", b:0, why:"Human-security-type aid through ODA."}
-    ]},
-    {id:"e4u18-l5-x3", type:"mcq", q:"Which of these is **not** one of the four basic policies of the 2023 Development Cooperation Charter?", options:[
-      {t:"Providing weapons to partners’ armed forces through ODA", ok:true, why:"Right: the Charter keeps ODA non-military; security assistance runs through the separate OSA."},
-      {t:"Contribution to peace and prosperity", why:"This is the first basic policy."},
-      {t:"Human security in the new era", why:"This is one of the four."},
-      {t:"Co-creation of social values through dialogue and collaboration with developing countries", why:"This is one of the four."}
-    ]},
-    {id:"e4u18-l5-x4", type:"match", q:"Match each item to what it is.", pairs:[
-      ["TICAD","Japan’s summit-level forum on African development, co-organized with the UN, UNDP, the World Bank and the AU Commission","First held in 1993; TICAD 9 met in August 2025."],
-      ["G4","Brazil, Germany, India and Japan, seeking permanent Security Council seats","They back one another’s bids (Unit 9)."],
-      ["CPTPP","The trade agreement Japan led after the US left the TPP","Signed in 2018; the UK joined in 2024."],
-      ["Joint Crediting Mechanism","Japan funds low-carbon projects abroad and counts part of the credits toward its target","Now operated as cooperation under Article 6 of the Paris Agreement."]
-    ]},
-    {id:"e4u18-l5-x5", type:"order", q:"Put these events in Japan’s global diplomacy in time order.", items:[
-      {t:"Japan joins the United Nations", why:"December 1956."},
-      {t:"The first TICAD meets", why:"1993."},
-      {t:"Prime Minister Obuchi makes human security a theme of Japan’s diplomacy", why:"1998."},
-      {t:"Eleven countries sign the CPTPP", why:"March 2018."},
-      {t:"Japan begins its 12th Security Council term", why:"January 2023."},
-      {t:"The United Kingdom becomes a CPTPP party", why:"December 2024."}
-    ]},
-    {id:"e4u18-l5-x6", type:"mcq", q:"Priya writes about the release of treated water from Fukushima Daiichi. Which sentence is accurate and neutral?", options:[
-      {t:"After an IAEA review, Japan began releases in 2023; China’s government objected", ok:true, why:"Right: dated, sourced, and each position attributed. Japan began releases in August 2023 after an IAEA review found the plan consistent with international safety standards. China’s government calls it “nuclear-contaminated water” and banned Japanese seafood imports."},
-      {t:"Japan is dumping radioactive waste into the Pacific", why:"This adopts one side’s framing as fact and ignores the IAEA review."},
-      {t:"The water is perfectly safe, as the IAEA proved, and all objections are political", why:"This takes Japan’s side and dismisses others’ concerns instead of attributing them."},
-      {t:"All of Japan’s neighbors accepted the release", why:"Inaccurate: China objected strongly, and many South Korean citizens protested even though their government accepted the IAEA’s findings."}
-    ]},
-    {id:"e4u18-l5-x7", type:"spot", q:"A draft seminar paragraph. Tap each sentence that is a **weak argument** for a seminar paper.", ask:"is a weak argument", parts:[
-      {t:"Japan’s 2023 Charter states that development cooperation serves Japan’s national interests (Cabinet decision, June 2023).", flag:false, why:"A sourced, dated statement of what the document says."},
-      " ",
-      {t:"This is because Japanese people are naturally cautious and harmonious.", flag:true, why:"A national-character explanation: it cannot be tested and ignores actors and institutions."},
-      " ",
-      {t:"The Diplomatic Bluebook proves that Japan’s aid has no commercial motives.", flag:true, why:"An official source states the government’s view; it cannot by itself prove motives. Pair it with independent evidence."},
-      " ",
-      {t:"Critics in development NGOs argue that offer-type cooperation could favor Japanese firms, while the government stresses transparency and partners’ needs.", flag:false, why:"Both positions are attributed."}
-    ]},
-    {id:"e4u18-l5-x8", type:"explain", q:"Explain how Japan’s 2023 Development Cooperation Charter changed the purpose and methods of its aid, and how aid is kept apart from support for partners’ armed forces. Why are some NGOs and scholars worried?", size:"3–5 sentences", hint:"Compare “request-based” with “offer-type” cooperation.", model:"The 2023 Charter says openly that development cooperation serves “Japan’s national interests”, alongside peace, human security and co-creation with developing countries. Japanese aid long followed a request-based principle. It started from the partner government’s request. The Charter adds offer-type cooperation, in which Japan proactively proposes packages built on its own strengths. Aid stays non-military. Support for partners’ armed forces goes through the separate Official Security Assistance created in 2023. Supporters say the Charter is open about interests and offers an alternative with higher standards. Some NGOs and scholars worry that offer-type packages could tie aid back to Japanese firms and blur development and security.", points:["Says the Charter openly links aid to Japan’s national interests", "Contrasts request-based with offer-type cooperation", "Explains that support for armed forces goes through separate Official Security Assistance", "Gives the critics’ worries and attributes them", "Gives the supporters’ view as well"]}
-   ],
-   apply:{
-    intro:"Use primary sources from Japan and from partners, all free online.",
-    tasks:[
-     {t:"Follow one project from both ends", how:[
-       "On the website of the Japan International Cooperation Agency (JICA), find one project in a country you are curious about (search by country).",
-       "Note its aim, type (loan, grant or technical cooperation), dates and partners.",
-       "Find how the partner government or local media describe the same project. Compare the two accounts."
-     ], write:"Project, country, type, dates… JICA’s description… Partner’s or local media’s description… Differences… What “quality infrastructure” would mean here…"},
-     {t:"Japan at the UN in its own words and others’", how:[
-       "Read Japan’s most recent statement in the UN General Assembly’s general debate (on the UN’s gadebate site or the Foreign Ministry’s site).",
-       "Read the statement of one other country from a different region in the same year.",
-       "List three themes each one stresses, and one issue on which they would disagree."
-     ], write:"Year… Japan’s three themes… Other country, three themes… One disagreement…"},
-     {t:"Seminar questions", how:[
-       "Choose one and write 150–250 words with a position and a counter-argument.",
-       "1. Has the 2023 Charter made Japan’s aid more effective, or more self-interested, or both?",
-       "2. Is a permanent Security Council seat for Japan a realistic goal, and does it matter?",
-       "3. Is AZEC a bridge for coal-dependent economies or a brake on their transition?"
-     ], write:"My question… My position… Evidence… Counter-argument… My reply…"}
-    ],
-    proof:"One aid project described from both ends, two UN statements compared, and a seminar paragraph with a counter-argument."
-   },
-   read:[
-    {book:"dbb", where:"Chapter 3, Section 2 “Japan’s International Cooperation (Development Cooperation and Response to Global Issues)” and Section 3 “Economic Diplomacy”", note:"Read after this lesson: the government’s own account of aid, the UN, trade and climate. Treat it as a primary source."},
-    {book:"eir", where:"Chapter 10 “Global Poverty and Wealth” (James Arvanitakis & David J. Hornsby)", note:"Background on aid debates beyond Japan."},
-    {book:"eir", where:"Chapter 6 “International Organisations” (Shazelina Z. Abidin)", note:"Background on the UN system in which Japan seeks a larger role."}
+    {book:"bhatt", where:"Chapter 10, “Experimental Research”, and Chapter 16, “Research Ethics”", note:"Background on experiments and research ethics, the foundations of impact evaluation and ethical fieldwork."},
+    {book:"sdgr26", where:"The Goal 17 chapter", note:"Aid, finance and statistical capacity: the means of implementation behind every project."},
+    {book:"eir", where:"Chapter 7 “Global Civil Society”", note:"Background on NGOs and civil society, the actors in much development practice."}
    ]
   }
- ],
+  ],
+  checkpoint:["e4u18-q02","e4u18-q06","e4u18-q11","e4u18-q14","e4u18-q17","e4u18-q21","e4u18-q24","e4u18-q28","e4u18-q31","e4u18-q35","e4u18-q39","e4u18-q43"],
+  cpBank:[
+   {id:"e4u18-cp01", lesson:"e4u18-l1", level:1, q:"No court enforces a global goal on clean cooking fuel. Yet a donor moves money toward it, and newspapers start ranking countries on it. What explains the goal’s influence?", options:[
+     {t:"It is a treaty, so states must comply", why:"Global goals are General Assembly resolutions with no legal force. Their influence comes from elsewhere."},
+     {t:"Goals set the agenda, create numbers to compare, and steer money", ok:true, why:"Yes. Scholars call this governing by goals: power without legal force."},
+     {t:"The IMF makes its loans conditional on meeting every single goal", why:"Nothing in the lesson says this. The goals’ power is to frame problems, set yardsticks and steer money."},
+     {t:"Countries that miss a goal lose their UN vote", why:"There are no such sanctions; follow-up and review are voluntary."}]},
+   {id:"e4u18-cp02", lesson:"e4u18-l1", level:2, q:"A target says: “Halve child mortality from its 1990 level.” Country A cuts it from 200 to 140 per 1,000; Country B from 40 to 20. Which point would Easterly draw from this?", options:[
+     {t:"B did better, because it met the target and A did not", why:"That is the judgment Easterly criticized: it ignores that A saved more lives per 1,000 children."},
+     {t:"The target is fair, because every country faces exactly the same percentage cut from 1990", why:"Easterly argued that the same proportional cut is harder for countries starting from high levels, mostly in Africa."},
+     {t:"Proportional targets can make high starters look like failures despite big gains", ok:true, why:"Right. A cut deaths by 60 per 1,000 but “failed”; B cut 20 and “succeeded”. This was Easterly’s case that the MDGs were unfair to Africa."},
+     {t:"Neither improved, because both still have child deaths", why:"Both improved. The question is how a proportional target judges very different starting points."}]},
+   {id:"e4u18-cp03", lesson:"e4u18-l1", level:2, q:"A think tank argues that the SDGs should be cut to a short list of the best-value targets, chosen by cost–benefit studies. Which kind of critique is this?", options:[
+     {t:"A critique of the form: too many targets to prioritize", ok:true, why:"Yes. This is the Copenhagen Consensus line. It attacks the number of targets, not their aims or who wrote them."},
+     {t:"A critique of the content: growth conflicts with ecology", why:"That is Hickel’s critique of target 8.1 against Goals 12–13, not an argument about the number of targets."},
+     {t:"A critique of the politics: who decides and who pays", why:"The think tank does not question who wrote the goals; it wants fewer of them."},
+     {t:"A charge of SDG-washing", why:"SDG-washing means attaching SDG logos to business as usual, not proposing a shorter list."}]},
+   {id:"e4u18-cp04", lesson:"e4u18-l2", level:1, q:"An SDG indicator has an agreed international method, but regular data exist for only about a third of countries. Which tier is it in?", options:[
+     {t:"Tier I", why:"Tier I needs regular data for at least half of countries and people in every region."},
+     {t:"Tier III", why:"The old Tier III meant no agreed method. Since 2020 no indicator remains there, and this one has a method."},
+     {t:"No tier, because it lacks data", why:"Indicators with an agreed method but irregular data still have a tier."},
+     {t:"Tier II", ok:true, why:"Right. Tier II means an agreed method but irregular data."}]},
+   {id:"e4u18-cp05", lesson:"e4u18-l2", level:3, q:"A country scores well on the indicator for Goal 10’s first target, which tracks income growth of the poorest 40%. Yet the gap between its richest and poorest has widened. Drawing on Lessons 1 and 2, what does this show?", options:[
+     {t:"Goal 10 has been met, because the official indicator moved in the right direction", why:"This treats the indicator as the goal. The lesson warns that the choice of indicator can narrow what a goal promises."},
+     {t:"The data must be wrong, because the two trends cannot happen together", why:"Both can be true: the poorest can gain while the richest gain even more."},
+     {t:"Goal 10 does not mention inequality", why:"Goal 10 is the inequality goal, one of the main additions compared with the MDGs."},
+     {t:"Indicators can narrow a goal: this one tracks the poorest’s growth, not the gap", ok:true, why:"Yes. Fukuda-Parr and others show how indicators can narrow goals, and Goodhart’s law warns what happens when a measure becomes a target."}]},
+   {id:"e4u18-cp06", lesson:"e4u18-l2", level:3, q:"A rich country tops the SDG Index. Critics point out that its imports of beef and timber drive deforestation abroad. Drawing on Lessons 1 and 2, which ideas explain why this matters?", options:[
+     {t:"Means of implementation, and the Tier system", why:"Means of implementation are money, technology and trade; tiers classify indicators by data. Neither captures harm caused abroad."},
+     {t:"Universality, and the spillovers national scores hide", ok:true, why:"Right. The SDGs apply to rich countries too, and borders hide spillovers, which the SDSN tracks in a separate spillover index."},
+     {t:"Food sovereignty, and the IPC famine scale", why:"These are Lesson 4 food concepts and do not explain the problem with a national index."},
+     {t:"Goodhart’s law, which means the index must have been invented", why:"Goodhart’s law is about measures that become targets. The point here is what national averages leave out."}]},
+   {id:"e4u18-cp07", lesson:"e4u18-l3", level:1, q:"A government pipes water close to villages, so women no longer spend hours each day carrying it. Which of the “three Rs” of unpaid care does this mainly serve?", options:[
+     {t:"Recognize", why:"Recognizing care means counting and valuing it, for example in time-use surveys."},
+     {t:"Redistribute", why:"Redistributing care means shifting it from women to men, or from households to the state and employers."},
+     {t:"Reduce", ok:true, why:"Yes. Infrastructure such as water, electricity and transport reduces the drudgery of unpaid care."},
+     {t:"Regulate", why:"This is not one of the three Rs. They are recognize, reduce and redistribute."}]},
+   {id:"e4u18-cp08", lesson:"e4u18-l3", level:2, q:"A cash transfer pays mothers if their children attend health checks. Evaluations show better child health, and also that mothers spend many extra hours waiting in line at clinics. Which question would a GAD scholar such as Molyneux raise?", options:[
+     {t:"Whether the transfers were large enough to raise GDP", why:"GDP is not the GAD question. GAD asks about gender relations, voice and who carries extra work."},
+     {t:"Whether it adds to women’s unpaid work and treats them as tools for their children", ok:true, why:"Right. Molyneux asked exactly this about Progresa and Bolsa Família."},
+     {t:"Whether the mothers formed groups with joint liability", why:"Joint liability belongs to group microcredit, not to cash transfers."},
+     {t:"Whether the program meets a WID efficiency goal by making better use of women’s labor", why:"That is WID’s logic. GAD asks the critical question about the burden on women."}]},
+   {id:"e4u18-cp09", lesson:"e4u18-l4", level:3, q:"A country has competitive elections and a free press. In one region, civil war blocks aid convoys and famine conditions appear. Which reading fits the lesson best?", options:[
+     {t:"This disproves Sen entirely, so democracy and a free press have nothing to do with famine", why:"Critics refine rather than reject Sen. His argument still explains why functioning democracies usually act on hunger."},
+     {t:"Famine cannot occur here, because a free press always prevents it", why:"Sen’s claim concerns functioning democracies. War can destroy entitlements by force in parts of a country."},
+     {t:"The cause must be a fall in total food supply", why:"The scenario points to blocked aid in a war, not a national shortage."},
+     {t:"It fits the refinement: war destroys entitlements by force, and famines are often political", ok:true, why:"Yes. Devereux notes the entitlement approach struggles with war, and de Waal argues most modern famines are caused or prolonged by conflict."}]},
+   {id:"e4u18-cp10", lesson:"e4u18-l4", level:2, q:"An IPC analysis classifies famine in an invented district. Six months later, after aid access improves, a new analysis no longer does. A blogger says the first classification “was wrong”. What is the best reply?", options:[
+     {t:"A classification describes a period; later analyses can change as conditions do", ok:true, why:"Right. The lesson stresses that IPC findings refer to a time, and later analyses can differ without the first being wrong."},
+     {t:"The blogger is right: famine classifications can never be revised once they are made", why:"They can and are revised. Conditions change, as the Gaza Governorate case in the lesson shows."},
+     {t:"Only the WFP can declare famine, so the IPC finding never counted", why:"Famine is classified through the IPC with an independent Famine Review Committee, not declared by one agency."},
+     {t:"A famine classification lasts at least five years by rule", why:"There is no such rule. A classification describes the period it covers."}]},
+   {id:"e4u18-cp11", lesson:"e4u18-l5", level:2, q:"A project hands out fortified flour (output) to cut child anemia (purpose). Anemia does not fall: many households lack clean water, so children keep getting infections. Drawing on Lessons 4 and 5, what went wrong?", options:[
+     {t:"The activities were never carried out", why:"The flour was delivered, so the activities and outputs happened. The chain broke later."},
+     {t:"An output-to-purpose assumption failed: food security also needs people to use food well, for example with clean water", ok:true, why:"Yes. The logframe’s assumptions column matters most, and utilization is one of food security’s four dimensions."},
+     {t:"The project needed more flour, because availability is the only dimension of food security that matters", why:"Availability was not the problem. Utilization (nutrition, clean water, health) is a separate dimension."},
+     {t:"The logframe proves the project worked, because outputs were delivered", why:"A completed logframe states a hypothesis. Only monitoring and evaluation test whether outputs led to the purpose."}]},
+   {id:"e4u18-cp12", lesson:"e4u18-l5", level:3, q:"At a participatory village meeting, only men speak. The agreed plan funds a road that traders wanted, not the water point many women had asked for. Drawing on Lessons 3 and 5, which diagnosis fits best?", options:[
+     {t:"Participation worked, because a plan was agreed by consensus of everyone in the room", why:"Cooke and Kothari warn that consensus language can hide power; agreement does not mean everyone had a voice."},
+     {t:"The meeting met the DAC criterion of efficiency", why:"Efficiency is about how resources are used, not about whose voices shaped the plan."},
+     {t:"Elites can capture participation, and gender relations shape whose needs count", ok:true, why:"Right. This combines the “new tyranny” critique with GAD’s focus on power between women and men."},
+     {t:"This is a WID success, because women were invited to the meeting", why:"Being invited is not the same as having a say. GAD looks at the power relations behind the outcome."}]}
+  ],
   codex:[
-   {id:"japan-foreign-policy-schools", title:"Schools of thought on Japanese foreign policy", aka:["mercantile realism","reluctant realism","normal nation","civilian power","Japanese antimilitarism"], tags:["Japan","theory","security"],
-    summary:"How scholars and Japanese politicians have argued about what Japan’s postwar foreign policy is and should be. The lesson runs from the Yoshida line to normal nationalists, middle-power internationalists and the change-or-continuity debate.",
+   {id:"sdg-negotiations", title:"From the MDGs to the SDGs: how the goals were made", aka:["post-2015 agenda","Open Working Group","2030 Agenda negotiations","Millennium Development Goals"], tags:["development","global governance","SDGs"],
+    summary:"How eight goals drafted by officials in 2000 became 17 goals and 169 targets negotiated by member states and adopted in 2015.",
     levels:{
      starter:[
-      "After 1945 Japan made a bargain: rely on the United States for security, keep its own forces light, and grow rich (the {{yoshida-doctrine|Yoshida Doctrine}}). Around that bargain grew a set of self-restraints: defense only, no nuclear weapons, almost no arms exports, and a habit of spending about 1% of GNP on defense.",
-      "People have argued ever since about two things. First, **why** Japan behaved this way: because it was a clever strategy, because the United States pushed it, or because Japanese people and leaders had come to reject militarism? Second, **what Japan should do now**: stay restrained, do more with the United States, do more through the UN and Asia, or become more independent.",
-      {key:"There is no single “Japanese view”. There is a lasting debate among several camps, and its balance has shifted since the 1990s."}
+      "In 2000 world leaders signed the **Millennium Declaration**, and officials turned it into eight **Millennium Development Goals (MDGs)** for 2015: halve extreme poverty, get every child into primary school, cut child deaths, and so on.",
+      "When 2015 approached, governments wanted a say in what came next. A working group of the UN General Assembly, with 30 seats shared by 70 countries, spent 2013–14 drafting new goals. On **September 25, 2015**, every UN member adopted the **2030 Agenda**, with 17 Sustainable Development Goals (SDGs) and 169 targets.",
+      "Think of the MDGs as a short shopping list written by a few people, and the SDGs as a long household plan written by everyone in the house: more complete, harder to prioritize, but owned by more people.",
+      {key:"The MDGs were made by officials for developing countries; the SDGs were negotiated by governments for every country."}
      ],
      builder:[
-      "**Maps of the debate.** Mike Mochizuki (1983) described four schools: unarmed neutralists, political realists (the Yoshida line), military realists and “Japanese Gaullists”. Richard Samuels (*Securing Japan*, 2007) sorted groups by closeness to the US and willingness to use force: normal nationalists, middle-power internationalists, neo-autonomists and pacifists ({{richard-samuels}}).",
-      "**Explanations of behavior.**",
-      {list:[
-        "Realist variants: [[mercantile-realism|mercantile realism]] (Heginbotham and Samuels 1998), [[reluctant-realism|reluctant realism]] (Green 2001).",
-        "Pressure-based: the “reactive state” responding to [[gaiatsu]] (Calder 1988).",
-        "Liberal: [[civilian-power|civilian power]] (Maull 1990).",
-        "Constructivist: a culture of [[antimilitarism]] (Katzenstein 1996; Berger 1998) or a renegotiated “security identity” (Oros 2008)."
-      ]},
-      "**Policy proposals.** Ozawa’s [[normal-nation|normal nation]] (1993), Soeya’s [[middle-power|middle-power]] diplomacy (2005), and the Abe governments’ “Proactive Contribution to Peace” (2013) are prescriptions, not explanations; keep the two apart in a paper.",
-      "**Change or continuity?** Hughes (2009) argued that Japan was remilitarizing; Liff (2015) called the changes evolutionary; Oros stressed reinterpretation of old principles."
+      "**The MDGs.** Drawn from the Millennium Declaration (September 8, 2000) by officials of the UN, the World Bank, the IMF and the OECD, with several targets taken from the OECD donor committee’s 1996 goals. The UN’s *MDG Report 2015* recorded that extreme poverty fell from 1.9 billion people (1990) to 836 million (2015) and under-five mortality from 90 to 43 per 1,000 live births, with uneven progress.",
+      "**Rio+20 and the OWG.** The 2012 Rio+20 conference launched the SDG process. General Assembly decision 67/555 (January 22, 2013) set up the Open Working Group: 6 single seats, 9 pairs, 14 trios and one seat of four, 70 countries in all, co-chaired by Kenya and Hungary. It adopted its proposal by acclamation on July 19, 2014: 17 goals, 169 targets, 62 on means of implementation.",
+      "**Parallel tracks.** A High-level Panel of Eminent Persons (2013), UN consultations and an online survey fed in. Intergovernmental negotiations in 2015 produced resolution 70/1, adopted on September 25, 2015.",
+      "**Contested points.** Goal 16 (peace and institutions), common but differentiated responsibilities beyond climate, the means of implementation and sexual and reproductive rights (target 5.6)."
      ],
      pro:[
-      "**Indicators decide much of the argument.** Spending (as a share of GDP and in absolute terms), legal authority (Cabinet Legislation Bureau readings, cabinet decisions, laws), capabilities (stand-off missiles, joint command), deployments and public opinion often point different ways. State which you use.",
-      "**Levels of analysis.** System-level accounts (China’s rise, US reliability) explain direction; domestic accounts (LDP factions, coalition partners, the bureaucracy, the Kantei’s growing power after the 1990s reforms) explain timing and form; individual leaders (Yoshida, Nakasone, Koizumi, Abe, Takaichi) explain style and sequence.",
-      "**Critiques of the labels.** “Normal” implies a norm that Japan departed from; postcolonial and Global IR scholars (Unit 2) ask whose normality is meant. “Pacifist” is also imprecise: Japan has had sizeable armed forces since the 1950s.",
-      "**Sources.** Hook, Gilson, Hughes and Dobson, *Japan’s International Relations* (3rd ed., 2012), is the standard survey; for current policy read the Diplomatic Bluebook and *Defense of Japan* as primary sources.",
-      {tip:"A strong paper picks one decision, sets two or three explanations against each other, and says what evidence would favor each."}
+      "**Norm dynamics.** Fukuda-Parr and Hulme (*Global Governance*, 2011) used the norm life cycle to explain how “ending poverty” became a global norm, with the MDGs as its cascade. Their account also shows how numbers made the norm sticky and how they simplified it.",
+      "**From aid agenda to universal agenda.** Fukuda-Parr (2016) argued that the SDGs moved global goal-setting from a donor-led aid framework to a universal agenda shaped by developing countries, with inequality, sustainability and institutions added.",
+      "**Insider accounts.** Kamau, Chasek and O’Connor’s *Transforming Multilateral Diplomacy* (2018) and the *Earth Negotiations Bulletin*’s session summaries are primary-like sources for process tracing (Unit 3) of the negotiations.",
+      "**Debates on the MDG record.** Attribution (growth in China and India), Easterly’s “unfair to Africa” critique of proportional targets (2009), and feminist critiques of the narrow gender goal (Kabeer 2005).",
+      {tip:"For a research project on the negotiations, triangulate the *Earth Negotiations Bulletin*, the OWG’s official documents and interviews or memoirs, and watch for hindsight in insiders’ accounts."}
      ]
     },
-    related:["yoshida-doctrine","richard-samuels","japan-security-reforms-2014-15","japan-defence-buildup","analysing-japanese-foreign-policy","us-japan-alliance"],
-    read:[{book:"dbb", where:"Chapter 3, Section 1 “Efforts for Peace and Stability of Japan and the International Community”"}],
-    sources:[{t:"Diplomatic Bluebook 2025 (Ministry of Foreign Affairs of Japan), table of contents", url:"https://www.mofa.go.jp/policy/other/bluebook/2025/en_html/index.html"},{t:"Ministry of Foreign Affairs of Japan, “Japan’s Contribution to UN Peacekeeping Operations” (1992 Act and the Five Principles)", url:"https://www.mofa.go.jp/fp/ipc/page22e_000683.html"}],
+    related:["sdg-critiques","sdg-indicator-framework","development-ir","sakiko-fukuda-parr","norm-dynamics"],
+    read:[{book:"sdgr26", where:"Foreword and Overview"}],
+    sources:[{t:"UN DESA: The 17 Goals (history of the SDGs)", url:"https://sdgs.un.org/goals"},{t:"Earth Negotiations Bulletin: summary of the 13th session of the OWG, 14–19 July 2014", url:"https://enb.iisd.org/events/13th-session-un-general-assemblys-unga-owg-sdgs/summary-report-14-19-july-2014"},{t:"UN: The Millennium Development Goals Report 2015", url:"https://www.un.org/millenniumgoals/2015_MDG_Report/pdf/MDG%202015%20rev%20(July%201).pdf"}],
     checked:"2026-11"},
 
-   {id:"richard-samuels", title:"Richard J. Samuels", aka:["Samuels","Securing Japan","mercantile realism"], tags:["thinkers","Japan","security"],
-    summary:"US political scientist of Japan whose work on mercantile realism, the Japanese state and Japan’s grand strategy shapes how the field debates Japanese security.",
+   {id:"sdg-critiques", title:"Critiques of the SDGs", aka:["169 commandments","growth versus ecology","SDG-washing","SDG interactions"], tags:["development","SDGs","debates"],
+    summary:"The main criticisms of the SDGs (too many, hard to measure, growth versus ecology, voluntary) and the replies of their defenders.",
     levels:{
      starter:[
-      "Richard J. Samuels is an American political scientist who has written about Japan’s politics, economy and security for decades.",
-      "His big idea is that Japan’s choices make sense as **strategy**, not only as accident or pacifism. Japan treated technology and economic strength as part of its security, and its leaders steered between the risks of relying too much or too little on the United States.",
-      "He also drew a simple map of Japan’s security debate, with four groups sorted by how close to the United States they want to be and how willing they are to use force. Seminar discussions of Japan still use it.",
-      {key:"Samuels reads Japanese security policy as a debate among strategists, not as a fixed national character."}
+      "Nearly everyone supports the aims of the SDGs: less poverty, better health, a safer climate. The arguments are about the **design**.",
+      "Some critics say 17 goals and 169 targets are too many to guide choices. Others say many targets are vague or hard to measure. Others point to a contradiction: one target asks for fast economic growth, while others ask us to use fewer resources.",
+      "Defenders reply that the world’s problems really are connected, and that a long list written by all governments together is more legitimate than a short list written by experts.",
+      {key:"When you criticize the SDGs, say whether you are criticizing their content, their form or their politics."}
      ],
      builder:[
-      "**Key works.**",
-      {list:[
-        "“Rich Nation, Strong Army”: National Security and the Technological Transformation of Japan (1994): technology and security policy from the Meiji era on.",
-        "“Mercantile Realism and Japanese Foreign Policy” (with Eric Heginbotham, *International Security*, 1998): Japan pursued techno-economic security.",
-        "*Securing Japan: Tokyo’s Grand Strategy and the Future of East Asia* (2007): the four camps (normal nationalists, middle-power internationalists, neo-autonomists, pacifists) and the search for a “Goldilocks consensus” that is neither too hard nor too soft, too Asian nor too Western.",
-        "*3.11: Disaster and Change in Japan* (2013): how rival groups used the 2011 disaster to argue for their existing agendas."
-      ]},
-      "**How he is used.** His map is a starting point for placing politicians and parties; his mercantile realism is a standard realist account set against constructivist work on antimilitarism."
+      "**Too many.** *The Economist*’s “The 169 commandments” (March 28, 2015) and the Copenhagen Consensus Center’s cost–benefit case for a short list of best-value targets.",
+      "**Measurement.** In 2015 many indicators lacked agreed methods; vague verbs (“substantially”, “significantly”) make success hard to judge (see {{sdg-indicator-framework}}).",
+      "**Growth versus ecology.** Target 8.1 asks for at least 7% GDP growth a year in the least developed countries. Hickel (*Sustainable Development*, 2019) argued that growth targets and ecological goals cannot all be met; green-growth advocates answer that decoupling is possible. See Unit 17 on degrowth and green growth.",
+      "**Voluntary.** No sanctions, self-reported reviews, and “SDG-washing” by firms and governments that attach the logos to business as usual.",
+      "**Interactions.** Nilsson, Griggs and Visbeck (*Nature*, 2016) proposed a seven-point scale from +3 (indivisible) to −3 (canceling) to map how targets help or hinder each other."
      ],
      pro:[
-      "**Context.** Samuels wrote *Securing Japan* during the Koizumi and first Abe years, when the alliance deepened and the SDF went to the Indian Ocean and Iraq. He argued that a new consensus was forming around a stronger alliance role.",
-      "**Critiques.** Constructivists (Katzenstein, Berger, Oros) reply that norms, not only calculation, kept Japan restrained, and that “strategy” can be read into outcomes after the fact. Others note that his camps are ideal types: real politicians move between them, and parties contain several.",
-      "**Legacy.** Later work on Japan’s “security renaissance” (Oros 2017) and on the Abe-era reforms builds on his question of how Japan balances the fear of abandonment against the fear of entrapment.",
-      {tip:"When you use his map, give dated evidence for each placement, and say where a politician does not fit."}
+      "**Legitimacy versus priority.** The OWG’s inclusive process produced a long list partly because leaving a target out meant someone lost. Scholars of negotiation see this as the classic trade-off between input legitimacy (who decides) and output effectiveness (what gets done).",
+      "**Indicator politics.** A 2019 special issue of *Global Policy* edited by Fukuda-Parr and Desmond McNeill examined how the choice of targets and indicators narrowed the agenda: Goal 10 promises to reduce inequality, but target 10.1 and its indicator track income growth of the bottom 40%, not the gap between rich and poor.",
+      "**Political economy.** Some critics from the left argue the agenda avoids structural issues such as tax havens, debt and trade rules; some from the right argue it expands the role of states and international bodies. Both are positions to attribute, not facts.",
+      "**After 2030.** As of November 2026, debate has begun on what should follow 2030; the SDSN’s 2026 report is titled *Implementing Sustainable Development: 2030 and Beyond*. Arguments for continuity (keep the goals, focus on implementation) compete with calls for a shorter list.",
+      {tip:"A good critique proposes a test: which targets interact, in which country, and what evidence would show a trade-off?"}
      ]
     },
-    related:["japan-foreign-policy-schools","yoshida-doctrine","us-japan-alliance"],
+    related:["sdg-negotiations","sdg-indicator-framework","sustainable-development-idea","development-ir"],
+    sources:[{t:"SEI: Måns Nilsson on mapping SDG interactions", url:"https://www.sei.org/featured/qa-mans-nilsson-on-mapping-sdg-interactions/"},{t:"Hickel (2019), “The contradiction of the sustainable development goals”, Sustainable Development 27(5) (RePEc record)", url:"https://ideas.repec.org/a/wly/sustdv/v27y2019i5p873-884.html"}],
     checked:"2026-11"},
 
-   {id:"japan-security-reforms-2014-15", title:"Japan’s security reforms, 2013–2015", aka:["collective self-defense reinterpretation","Legislation for Peace and Security","National Security Council (Japan)","2015 security laws"], tags:["Japan","security","law"],
-    summary:"The creation of a National Security Council (2013) and the 2014 cabinet reinterpretation of Article 9 allowing limited collective self-defense. It also covers the 2015 laws that put it into effect, with the arguments on each side.",
+   {id:"sdg-indicator-framework", title:"SDG targets, indicators and the data gap", aka:["global indicator framework","IAEG-SDGs","tier classification","SDG Report","Sustainable Development Report","SDG Index"], tags:["data","SDGs","methods"],
+    summary:"How SDG progress is measured: 234 indicators, custodian agencies, tiers, the data gap, and the UN and SDSN reports.",
     levels:{
      starter:[
-      "For decades Japan’s government said that the Constitution’s [[article-9|Article 9]] allowed Japan to defend itself if attacked, but not to help defend an ally ([[collective-self-defence|collective self-defense]]).",
-      "In 2013–15 the Abe Shinzō government changed this in three steps. It created a [[national-security-council-japan|National Security Council]] (2013). It changed the official reading of the Constitution by cabinet decision (July 1, 2014). And it passed laws (September 19, 2015) that let the Self-Defense Forces help defend another country in strictly limited cases.",
-      "Supporters said this made deterrence credible and the alliance fairer. Critics, including many constitutional scholars and tens of thousands of protesters, said the government had changed the Constitution’s meaning without amending it.",
-      {key:"The text of Article 9 did not change; its official interpretation did."}
+      "A goal like “end hunger” needs a yardstick. Each SDG target has one or more **indicators**, such as the share of people who are undernourished.",
+      "Countries collect the data through surveys, censuses and records; international agencies (the **custodian agencies**) turn them into comparable figures; and the UN publishes an annual **SDG Report**. An independent network, the SDSN, publishes a **Sustainable Development Report** that ranks countries.",
+      "Many countries lack good data, especially on the poorest and smallest groups. That **data gap** makes it hard to know who is being left behind.",
+      {key:"Every global SDG figure is only as good as the national statistics under it."}
      ],
      builder:[
-      "**Three new conditions** for using force: (1) an armed attack on Japan, or on a country in a close relationship with Japan that threatens Japan’s survival and poses a clear danger of overturning people’s right to life, liberty and the pursuit of happiness; (2) no other appropriate means; (3) force limited to the minimum necessary.",
-      "**Situation types** in the [[legislation-for-peace-and-security|2015 legislation]]:",
-      {table:[
-        ["Situation","What the SDF may do"],
-        ["Armed attack on Japan","Individual self-defense"],
-        ["[[survival-threatening-situation|Survival-threatening situation]]","Limited collective self-defense"],
-        ["[[important-influence-situation|Important influence situation]]","Logistic support without combat"],
-        ["International peace support","Support for multinational forces under a separate act"]
-      ]},
-      "**Process.** One new act plus amendments to ten laws; passed by the House of Councillors early on September 19, 2015; in force March 2016."
+      "**The framework.** Adopted by the General Assembly on July 6, 2017 (resolution 71/313), refined each year and reviewed comprehensively in 2020 and 2025. As of 2026: 234 unique indicators, 251 listed in total.",
+      "**Tiers.** Tier I: agreed method and regular data for at least 50% of countries and of the population in every relevant region. Tier II: agreed method, irregular data. As of March 30, 2026: 165 Tier I, 61 Tier II, 8 mixed; no Tier III since 2020.",
+      "**UN SDG Report 2026** (July 7, 2026): of 139 assessable targets, 15% on track or met, 21% moderate, 32% marginal, 17% stagnant, 15% regressed. Fewer than one third of indicators have enough trend data for Goals 5, 11, 13 and 16; only 80 of 135 national statistical plans being implemented were fully funded.",
+      "**Sustainable Development Report 2026** (SDSN, June 23, 2026): only 16.5% of targets projected to be met by 2030; Finland, Sweden and Denmark top a 169-country index; East and South Asia progressed fastest since 2015."
      ],
      pro:[
-      "**Legal debate.** The Cabinet Legislation Bureau had held since the 1970s–80s that collective self-defense exceeded the minimum allowed. The government argued in 2014 that a changed security environment justified a new reading within the same logic; critics argued that only a constitutional amendment could do this. Courts have not issued a ruling that settles the question.",
-      "**Politics.** The LDP’s coalition partner at the time, Komeito, negotiated tighter conditions. Media polls in 2015 showed majorities opposed or saying the explanation was insufficient; student and civic groups protested outside the Diet.",
-      "**Practice.** The first tasks under the new laws were modest, such as protecting US ships and aircraft in peacetime (“asset protection”) and new tasks for peacekeepers. Scholars therefore debate whether the change was revolutionary in law but incremental in practice (Liff 2015) or a step in steady remilitarization (Hughes).",
-      {tip:"Quote the three conditions exactly from an official English text and give the date of the cabinet decision."}
+      "**Different units.** The UN assesses global trends target by target; the SDSN builds a country index by rescaling indicators to 0–100 and averaging with equal weight per goal. Their headlines are not directly comparable.",
+      "**Spillovers.** The SDSN’s spillover index measures harm that one country’s consumption, trade and finance cause elsewhere; the 2026 report says high-income countries generate the lion’s share of negative spillovers, though they top the main index.",
+      "**Statistical politics.** Jerven’s *Poor Numbers* (2013) on African GDP estimates; Goodhart’s law on targets distorting measures; the data revolution agenda of *A World That Counts* (2014).",
+      "**Funding.** The UN’s 2026 report warns that cuts to aid in 2024–25 threaten the funding for national statistical systems, after a decade of gains.",
+      {tip:"Cite figures with the report, the year of the data, the unit (world, region, country) and the method. “The UN says 15%” is incomplete without “of 139 assessable targets, in its 2026 report”."}
      ]
     },
-    related:["japan-defence-buildup","japan-foreign-policy-schools","us-japan-alliance","use-of-force-law"],
-    read:[{book:"doj26", where:"Part II, Chapter 4 “Framework for the JSDF Activities”"}],
-    sources:[{t:"Ministry of Defense of Japan, Defense of Japan 2026 (Pamphlet), PDF", url:"https://www.mod.go.jp/j/press/wp/wp2026/pdf/DOJ2026_Digest_EN.pdf"}],
+    related:["hlpf-vnr","sdg-localisation","sdg-critiques","political-economic-datasets"],
+    read:[{book:"sdgr26", where:"The progress chart and the “Note to the reader”"},{book:"sdr26", where:"Part 2 “The SDG Index and Dashboards” and the Methodology"}],
+    sources:[{t:"UN Statistics Division: The Sustainable Development Goals Report 2026", url:"https://unstats.un.org/sdgs/report/2026/"},{t:"UN Statistics Division: Global indicator framework (indicators list)", url:"https://unstats.un.org/sdgs/indicators/indicators-list/"},{t:"IAEG-SDGs: Tier classification for global SDG indicators", url:"https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/"}],
     checked:"2026-11"},
 
-   {id:"japan-defence-buildup", title:"Japan’s defense build-up since 2022", aka:["three security documents","National Security Strategy 2022","counterstrike capability","2% of GDP"], tags:["Japan","security","budgets"],
-    summary:"The December 2022 security documents, counterstrike capabilities, the move to 2% of GDP (reached in fiscal 2025 by the government’s count) and the 2026 review, as of November 2026.",
+   {id:"hlpf-vnr", title:"Follow-up and review: the HLPF and voluntary national reviews", aka:["High-level Political Forum","VNR","SDG Summit"], tags:["global governance","SDGs","accountability"],
+    summary:"The UN forum that reviews SDG progress each July, and the voluntary national reviews that governments present to it.",
     levels:{
      starter:[
-      "In December 2022 Japan adopted [[three-security-documents|three security documents]] that planned the biggest change in its defense in decades: more missiles that can hit targets far away, better command, more ammunition and a much bigger budget.",
-      "The goal was for defense plus related spending to reach **2% of GDP** by fiscal 2027. The Takaichi government brought this forward, and the Ministry of Defense says the 2% level was reached in fiscal 2025, counting a supplementary budget.",
-      "The government says the reason is a worse security environment: China’s military activities, North Korea’s missiles and nuclear program, and Russia’s war in Ukraine and cooperation with China. Critics worry about cost, regional tension and the Constitution.",
-      {key:"Japan now spends roughly twice what its old “1% habit” implied, and in 2026 it began revising the 2022 documents early."}
+      "Nobody can be fined for missing an SDG. Instead, governments **report**. Each July they meet in New York at the **High-level Political Forum on Sustainable Development (HLPF)**, and some present a **voluntary national review (VNR)**: their own account of progress and problems.",
+      "It is a bit like a study group where each member presents their progress: there is no grade, but there is the pressure of being seen and the chance to learn from others.",
+      {key:"SDG accountability is soft: peer review and public reporting, not enforcement."}
      ],
      builder:[
-      "**Threat language** (as summarized in *Defense of Japan 2026*): China, “the greatest strategic challenge”; North Korea, “an even more grave and imminent threat … than ever before”; Russia, with its China partnership, “a strong security concern”.",
-      "**[[counterstrike-capability|Counterstrike capabilities]]**: [[stand-off-defence|stand-off missiles]] (upgraded Type-12, US Tomahawks) usable after an armed attack under the three conditions; the government says pre-emptive strikes are excluded.",
-      "**Money and timeline:**",
-      {table:[
-        ["When","What"],
-        ["Dec 2022","About 43 trillion yen planned for FY2023–27; 2% target for FY2027"],
-        ["Oct 2025","Takaichi pledges 2% in FY2025"],
-        ["FY2025","Initial ~9.9 trillion yen plus ~1.1 trillion supplementary ≈ 11 trillion yen"],
-        ["FY2026","Defense-related spending over 9 trillion yen including SACO and realignment costs"],
-        ["2026","Early revision of the three documents under way"]
-      ]},
-      "**Command.** A JSDF Joint Operations Command ([[jjoc|JJOC]]) now commands the three services together."
+      "**The HLPF.** Created in 2013 to replace the Commission on Sustainable Development. It meets every July under the Economic and Social Council, and every four years at heads-of-state level under the General Assembly (SDG Summits in 2019 and 2023). Each year it reviews several goals in depth and adopts a ministerial declaration.",
+      "**HLPF 2026.** Held July 7–15, 2026; it reviewed Goals 6, 7, 9, 11 and 17, and 36 countries presented VNRs. UN DESA counts 437 VNRs since 2016 by 190 countries and the European Union.",
+      "**What a VNR contains.** Usually: how the government organized SDG work, progress goal by goal, data gaps, the role of civil society and local government, and next steps."
      ],
      pro:[
-      "**Counting.** Japan’s 2% includes “complementary” items such as coast guard, research, infrastructure and cyber spending; NATO and SIPRI use their own definitions. Always say whose number you use and for which year.",
-      "**The 2026 review.** In June 2026 the LDP asked for faster capability change without a numeric target, citing allies’ higher targets; the Japan Innovation Party asked for more than 3% of GDP in the medium to long term and a “realistic” review of the [[three-non-nuclear-principles|Three Non-Nuclear Principles]] (Jiji Press). The government planned to revise the documents earlier than scheduled, after an expert panel’s proposals in the autumn. Check what has been adopted before citing it.",
-      "**Debates.** Deterrence advocates argue that capability prevents war; critics use security-dilemma logic and point to fiscal limits and the [[exclusively-defence-oriented-policy|exclusively defense-oriented]] principle. Beijing has warned of Japanese remilitarization and a “new militarism”, labels Japan’s government rejects (Defense Minister Koizumi, May 2026).",
-      {warn:"Budget figures change every year and differ by definition. Quote the Ministry of Defense’s own budget documents with dates."}
+      "**Assessments.** Supporters point to coordination inside governments, peer learning and openness to civil society. Critics point to self-selection of what is reported, short presentations, few hard questions and no consequences. This is a familiar debate in compliance theory (Unit 10): managerial approaches versus enforcement.",
+      "**Shadow reporting.** NGO coalitions publish “spotlight” reports that challenge official accounts, as human rights NGOs do before treaty bodies (Unit 11).",
+      "**Research uses.** VNRs are rich sources for discourse analysis (how governments frame progress) and for comparing institutional arrangements. Read them as government self-presentation, and triangulate with statistics and independent reports.",
+      {tip:"The HLPF’s online VNR database lets you compare a country’s successive reviews: a simple way to trace change over time."}
      ]
     },
-    related:["japan-security-reforms-2014-15","japan-arms-exports","us-japan-alliance","nuclear-deterrence-debate"],
-    read:[{book:"doj26", where:"Part II, Chapter 2 “The Three Documents, including the National Security Strategy of Japan, and Defense-Related Expenditures”"}],
-    sources:[{t:"Ministry of Defense of Japan, Defense of Japan 2026 (Pamphlet), PDF", url:"https://www.mod.go.jp/j/press/wp/wp2026/pdf/DOJ2026_Digest_EN.pdf"},{t:"Ministry of Defense of Japan, Defense Programs and Budget of Japan, FY2026 (March 2026), PDF", url:"https://www.mod.go.jp/en/d_act/d_budget/pdf/fy2026_20260302a.pdf"},{t:"Jiji Press via Adnkronos, “LDP, JIP Submit Proposals on National Security Paper Revision”, 24 June 2026", url:"https://english.adnkronos.com/2026/06/24/ldp-jip-submit-proposals-on-national-security-paper-revision/"},{t:"Yomiuri Shimbun via Asia News Network, “Japan to increase defense spending to 2% of current GDP target”, 30 November 2022", url:"https://asianews.network/japan-to-increase-defence-spending-to-2-of-current-gdp-target/"},{t:"Nippon.com, “Japan Targets 2% Defense Spending”, 27 June 2025", url:"https://www.nippon.com/en/japan-data/h02457/"}],
+    related:["sdg-indicator-framework","sdg-localisation","sdg-negotiations"],
+    sources:[{t:"HLPF 2026", url:"https://hlpf.un.org/2026"},{t:"HLPF: Voluntary National Reviews", url:"https://hlpf.un.org/vnrs"},{t:"UN DESA: “UN forum concludes with renewed commitment to accelerate action on the SDGs” (July 2026)", url:"https://www.un.org/en/desa/un-forum-concludes-with-renewed-commitment-to-accelerate-action-on-the-sustainable-development-goals"}],
     checked:"2026-11"},
 
-   {id:"japan-arms-exports", title:"Japan’s arms-export rules", aka:["Three Principles on Arms Exports","Three Principles on Transfer of Defense Equipment and Technology","five categories","GCAP"], tags:["Japan","security","trade"],
-    summary:"From a near-ban (1967/1976) to case-by-case rules (2014) and the April 2026 abolition of the five categories, with the arguments for and against.",
+   {id:"sdg-localisation", title:"SDG localization and voluntary local reviews", aka:["localizing the SDGs","VLR","SDGs FutureCities","SDG India Index"], tags:["development","cities","SDGs"],
+    summary:"How cities and regions adapt the SDGs to local plans and report on them through voluntary local reviews.",
     levels:{
      starter:[
-      "For most of the postwar period Japan sold almost no weapons abroad. Rules from 1967, tightened in 1976, amounted to a near-ban.",
-      "In 2014 new [[three-principles-defence-equipment|Three Principles]] allowed exports case by case, but finished equipment only for [[five-categories-rule|five purposes]]: rescue, transport, warning, surveillance and minesweeping. Japan also began building weapons with partners, such as a new fighter ([[gcap|GCAP]]) with the UK and Italy.",
-      "In April 2026 the government abolished the five categories. Lethal weapons can now go to countries that have a defense equipment transfer agreement with Japan, after review.",
-      {key:"Japan moved from “almost never” to “to partners, case by case, with screening”."}
+      "Many SDG targets are delivered locally: clean water, buses, housing, garbage collection, local clinics. **Localization** means turning the global goals into local plans with local data.",
+      "Some cities and regions write a **voluntary local review (VLR)**, a report on their progress that copies the national format. It has no official status, but it gives local leaders a way to set priorities and show results.",
+      {key:"Localization brings the goals closer to the people who deliver them, but also risks becoming a new label for old plans."}
      ],
      builder:[
-      {table:[
-        ["Year","Rule"],
-        ["1967 / 1976","Near-ban: Three Principles on Arms Exports and the 1976 unified government view"],
-        ["2014","Three Principles on Transfer of Defense Equipment and Technology: case by case; finished items only in five categories"],
-        ["2023–24","Revisions allow more transfers, including some co-developed equipment"],
-        ["April 2026","Five categories abolished; lethal exports to the 17 countries with transfer agreements; NSC approval; in principle none to countries at war"]
-      ]},
-      "**Who argues what.** The government and defense industry say exports strengthen partners’ deterrence, keep production lines alive and make joint equipment possible. Opponents say the change betrays the pacifist spirit of the Constitution and could raise tensions; China’s government criticized it."
+      "**Origins.** The first VLRs were released in 2018 by Kitakyushu, Toyama and Shimokawa in Japan and by New York City, for the local and regional governments’ forum at that year’s HLPF. UN DESA’s online collection lists over 400 VLR reports.",
+      "**National programs.** Japan’s Cabinet Office has selected “SDGs FutureCities” every fiscal year since 2018 (nine more in fiscal 2025) to model local SDG strategies linked to regional revitalization. India’s NITI Aayog has ranked all states and union territories in an SDG India Index since its 2018 baseline report.",
+      "**Guidance.** UN DESA’s global guiding elements, UCLG and UN-Habitat guidelines, regional guidelines from UNESCAP and the European Commission’s Joint Research Centre, and the handbook *Shimokawa Method for Voluntary Local Reviews* (2020) from Japan’s Institute for Global Environmental Strategies (IGES)."
      ],
      pro:[
-      "**Process questions.** Decisions are made by the cabinet and the National Security Council through guidelines rather than by new laws, which critics say reduces Diet scrutiny; the government replies that screening and post-export monitoring remain.",
-      "**Industrial logic.** Japan’s defense firms long sold only to the SDF, at high unit costs. Supporters see exports and co-development (GCAP; frigates for Australia based on the Mogami design) as the way to sustain them; skeptics doubt Japanese firms’ interest and competitiveness.",
-      "**Comparisons.** Germany, South Korea and others also tie exports to strategy; South Korea became a large exporter in the 2020s. Comparing rules (end-use checks, parliamentary roles, conflict zones) is a good seminar exercise.",
-      {tip:"Distinguish three things in a paper: what the rules allow, what has actually been exported, and what is merely under discussion."}
+      "**Arguments for.** Local governments control much relevant spending and regulation; local data can reveal inequalities that national averages hide; competition between cities can spread good practice.",
+      "**Arguments against.** Rebranding existing plans; cherry-picking easy goals; uneven capacity, since small municipalities often lack statisticians; and the risk that rankings of regions (as in national SDG indices) reward data availability as much as progress.",
+      "**Research angle.** Localization is a good case for norm localization (Unit 2) and multilevel governance: how a global norm is translated, adapted or resisted by local actors.",
+      {tip:"Compare a VLR with the city’s own budget: do the priorities in the report match where the money goes?"}
      ]
     },
-    related:["japan-defence-buildup","japan-security-partnerships","conventional-arms-control"],
-    read:[{book:"doj26", where:"Part IV, Chapter 3 “Promotion of Defense Equipment Transfer and Technology Cooperation”"}],
-    sources:[{t:"Ministry of Defense of Japan, Defense of Japan 2026 (Pamphlet), PDF", url:"https://www.mod.go.jp/j/press/wp/wp2026/pdf/DOJ2026_Digest_EN.pdf"},{t:"Associated Press via Arab News Pakistan, “Japan lifts ban on lethal weapons exports in break from pacifist policy”, 21 April 2026", url:"https://www.arabnews.pk/node/2640672"}],
-    checked:"2026-11"},
-   {id:"hosting-us-forces-japan", title:"Hosting US forces: host-nation support and Okinawa", aka:["host-nation support","omoiyari yosan","Futenma","Henoko","SACO","Okinawa bases"], tags:["Japan","security","alliances"],
-    summary:"How Japan pays for and hosts US forces, why Okinawa carries much of the burden, and the national, prefectural and local positions on the Futenma–Henoko plan, as of November 2026.",
-    levels:{
-     starter:[
-      "Tens of thousands of US service members are based in Japan under Article 6 of the alliance treaty. Japan provides the land and pays part of the cost: [[host-nation-support|host-nation support]], nicknamed the “sympathy budget”.",
-      "Okinawa, a southern prefecture of islands with about 0.6% of Japan’s land, hosts about 70% of the area used exclusively by US forces. It was under US administration until 1972.",
-      "For thirty years the national government has planned to close the Marine Corps’ Futenma air station, in a crowded city, and build a replacement at Henoko, also in Okinawa. Okinawa’s governors from 2014 to 2026 opposed it; in September 2026 voters elected a governor who accepts it.",
-      {key:"The alliance is a national policy whose costs fall unevenly on one region: that tension drives Okinawa politics."}
-     ],
-     builder:[
-      "**Money.** Japan has paid part of base costs since the late 1970s and, since 1987, under [[special-measures-agreement|Special Measures Agreements]], most of them for five years. The agreement for fiscal 2022–2026 (signed January 2022) averages about 211 billion yen a year, 1,055.1 billion yen in total, covering base workers, utilities, training equipment and facilities. Talks on the next agreement began in July 2026, aiming at a deal by the end of 2026.",
-      "**Okinawa timeline.**",
-      {table:[
-        ["Year","Event"],
-        ["1972","Okinawa returns to Japanese administration"],
-        ["1995–96","A rape by US servicemen sparks protests; [[saco|SACO]] agrees to return Futenma once replaced"],
-        ["2019","Non-binding referendum: 72.15% oppose the Henoko landfill (turnout 52.48%)"],
-        ["Sept 2026","Koja Genta, who accepts the plan, defeats Governor Tamaki Denny"]
-      ]}
-     ],
-     pro:[
-      "**Positions.** The national government calls Henoko “the only solution” to remove Futenma’s danger while keeping Marines in a strategic location. Successive governors (Onaga, Tamaki) argued from unequal burden, environmental harm (coral and dugong habitat) and local democracy, and fought the government in court over reclamation permits; the courts largely sided with the national government. Residents are divided: base-related income and subsidies matter, and the 2026 election turned largely on the economy.",
-      "**Theory.** Scholars use Okinawa to study center–periphery relations in democracies, the politics of base hosting across countries (compare South Korea, the Philippines, Italy), and postcolonial readings of Okinawa’s history as the former Ryūkyū Kingdom.",
-      "**Burden-sharing debates.** Washington periodically asks allies to pay more; Tokyo points to its rising defense budget, base land and risk. Each side tends to pick the measure that favors it.",
-      {tip:"Always give the date of any Okinawa statistic or election result, and attribute positions to the national government, the prefectural government or named groups."}
-     ]
-    },
-    related:["us-japan-alliance","japan-security-partnerships","japan-defence-buildup"],
-    read:[{book:"doj26", where:"Part III, Chapter 2 “Japan-U.S. Alliance” and Chapter 4 “Initiatives on Coexistence with Local Communities and the Environment”"}],
-    sources:[{t:"Ministry of Foreign Affairs of Japan, Host Nation Support (HNS)", url:"https://www.mofa.go.jp/region/n-america/us/security/hns.html"},{t:"Ministry of Foreign Affairs of Japan, press release on the new Special Measures Agreement, 21 December 2021", url:"https://www.mofa.go.jp/press/release/press4e_003074.html"},{t:"Nippon.com, “Okinawans Oppose Government-Backed US Base Move in Nonbinding Referendum”, 2019", url:"https://www.nippon.com/en/japan-data/h00399/"}],
+    related:["hlpf-vnr","sdg-indicator-framework","norm-dynamics"],
+    sources:[{t:"UN DESA: Voluntary Local Reviews", url:"https://sdgs.un.org/topics/voluntary-local-reviews"},{t:"IGES VLR Lab: background", url:"https://www.iges.or.jp/projects/vlr/background"},{t:"Cabinet Office of Japan: FY2025 SDGs FutureCities selection (press materials, in Japanese)", url:"https://www.chisou.go.jp/tiiki/kankyo/teian/2025sdgs_pdf/01_puresushiryou.pdf"}],
     checked:"2026-11"},
 
-   {id:"foip-policy", title:"Japan’s Free and Open Indo-Pacific policy", aka:["FOIP","New Plan for FOIP","updated FOIP 2026"], tags:["Japan","Indo-Pacific","strategy"],
-    summary:"Japan’s regional strategy from Abe’s 2016 launch through Kishida’s 2023 “new plan” to Takaichi’s 2026 update, and how realists, liberals, constructivists and other governments read it.",
+   {id:"sakiko-fukuda-parr", title:"Sakiko Fukuda-Parr", aka:["Fukuda-Parr"], tags:["thinker","development","SDGs"],
+    summary:"Development economist who directed the UNDP’s Human Development Reports and became a leading analyst of the politics of global goals and numbers.",
     levels:{
      starter:[
-      "The **Free and Open Indo-Pacific** (FOIP) is Japan’s name for its vision of the region stretching from the Pacific to the Indian Ocean and on to Africa: freedom of navigation, the rule of law, open markets and good connections.",
-      "Prime Minister Abe Shinzō launched it in August 2016 at a conference on African development in Nairobi. Prime Minister Kishida added a “new plan” in 2023, and Prime Minister Takaichi presented an updated version in Hanoi in May 2026.",
-      "The idea of the Indo-Pacific as a region is covered in Unit 22; this entry covers Japan’s policy.",
-      {key:"FOIP began as a values-and-connectivity vision and has become steadily more about resilience, supply chains and security."}
+      "Sakiko Fukuda-Parr is a development economist who worked for the UN Development Programme from 1980, first on Africa and then as director and lead author of the *Human Development Report* from 1995 to 2004.",
+      "Her big question is simple: what happens when the world governs by numbers? Global goals and indicators are powerful, she argues, because they tell governments and donors what counts, but they can also narrow what development means.",
+      {key:"Fukuda-Parr studies the power of numbers: how goals and indicators shape what the world pays attention to."}
      ],
      builder:[
-      {table:[
-        ["Version","Main content"],
-        ["2016 (Abe, TICAD VI)","Two oceans and two continents; rule of law, open markets, connectivity"],
-        ["2023 new plan (Kishida, New Delhi)","Four pillars: principles for peace and rules for prosperity; Indo-Pacific ways of addressing challenges; multi-layered connectivity; security and safe use of the sea and the air. Over 75 billion US dollars of public and private funds for infrastructure by 2030"],
-        ["2026 update (Takaichi, Hanoi)","“To be more resilient and prosperous together”: infrastructure for the age of AI and data, including energy and critical minerals; growth through public–private collaboration and rule-sharing, including CPTPP expansion; security cooperation, including OSA and equipment transfers"]
-      ]},
-      "Japan works with the US, Australia and India in the [[quad|Quad]] (Unit 12) and with ASEAN, whose 2019 Outlook on the Indo-Pacific keeps ASEAN at the center."
+      "**On the MDGs.** With David Hulme, “International Norm Dynamics and the ‘End of Poverty’: Understanding the Millennium Development Goals” (*Global Governance*, 2011) applied the norm life cycle to the MDGs. With Alicia Ely Yamin she co-edited *The MDGs, Capabilities and Human Rights: The Power of Numbers to Shape Agendas* (2015).",
+      "**On the SDGs.** She argued (2016) that the SDGs marked a shift in the purpose and politics of goal-setting: from a donor-led agenda for poor countries to a universal, transformative agenda, shaped more by developing countries.",
+      "**Human rights and development.** With Terra Lawson-Remer and Susan Randolph she wrote *Fulfilling Social and Economic Rights* (2015), which built an index of how far states meet these rights given their resources. Her other research areas include food security and the capability approach."
      ],
      pro:[
-      "**Readings.** Realists read FOIP as soft balancing against China; liberals as rule-making and connectivity; constructivists as identity-building, Japan as a “maritime democracy”. Its early wording called it a “strategy”; later official texts preferred “vision”, which some scholars read as an effort to reassure ASEAN states.",
-      "**Others’ views.** China’s government describes Indo-Pacific strategies as aimed at containing it; ASEAN states welcome investment but avoid choosing sides; India and Australia have their own Indo-Pacific policies (Unit 22).",
-      "**Evaluating it.** Ask what is new money versus relabeled existing aid, which projects were delivered, and how partners describe them.",
-      {tip:"Quote FOIP from the Foreign Ministry’s own documents, with the version and date, and compare with a partner’s or a critic’s statement."}
+      "**The “power of numbers”.** Her research program with colleagues examined how indicators reshape the targets they measure, for example by simplifying complex goals or leaving out hard-to-measure aims such as inequality and rights.",
+      "**Critics and debates.** Some economists reply that simple, measurable goals are what made the MDGs effective at mobilizing money. Her work is often read alongside Easterly’s and Hulme’s critiques of the MDGs and alongside Sen’s capability approach (Unit 16), which shaped the human development reports she led.",
+      {tip:"Use her work when your paper asks not “did the goals work?” but “what did the goals make visible, and what did they hide?”"}
      ]
     },
-    related:["japan-security-partnerships","japan-development-diplomacy","japan-economic-security","asia-pacific-security-architecture"],
-    read:[{book:"dbb", where:"Chapter 2, Section 1 “Promotion of a ‘Free and Open Indo-Pacific (FOIP)’ Based on the Rule of Law”"}],
-    sources:[{t:"Ministry of Foreign Affairs of Japan, Free and Open Indo-Pacific (policy page)", url:"https://www.mofa.go.jp/policy/page25e_000278.html"},{t:"MOFA, New Plan for a “Free and Open Indo-Pacific (FOIP)” (Overview), March 2023, PDF", url:"https://www.mofa.go.jp/files/100477660.pdf"},{t:"MOFA, The Updated Free and Open Indo-Pacific: to be more resilient and prosperous together (2026), PDF", url:"https://www.mofa.go.jp/files/101022859.pdf"}],
+    related:["sdg-negotiations","sdg-critiques","amartya-sen","norm-dynamics"],
+    sources:[{t:"JICA Ogata Sadako Research Institute: Sakiko Fukuda-Parr (profile)", url:"https://www.jica.go.jp/english/jica_ri/experts/fukuda-parr-sakiko.html"}],
     checked:"2026-11"},
 
-   {id:"japan-security-partnerships", title:"Japan’s security partnerships beyond the US", aka:["security latticework","Reciprocal Access Agreement","Official Security Assistance","Japan–Australia","Japan–Philippines"], tags:["Japan","security","alliances"],
-    summary:"How Japan has built a latticework of security ties with Australia, the Philippines, the UK, India and others: access agreements, logistics pacts, equipment cooperation and Official Security Assistance.",
+   {id:"wid-wad-gad", title:"From WID to GAD: gender and development approaches", aka:["Women in Development","Women and Development","Gender and Development","gender mainstreaming","Ester Boserup","practical and strategic gender needs"], tags:["gender","development","theory"],
+    summary:"How development thinking moved from adding women to projects (WID) to analyzing global inequality (WAD) and gender relations and power (GAD).",
     levels:{
      starter:[
-      "Japan has only one treaty ally, the United States. But since the 2000s it has built close security ties with other countries that are also US partners.",
-      "The tools are practical: agreements that let troops visit for exercises ([[reciprocal-access-agreement|RAAs]]), agreements to share fuel and supplies ([[acsa|ACSAs]]), deals to build equipment together, and grants of equipment such as radars to partners’ forces ([[official-security-assistance|OSA]]).",
-      "Scholars call the result a [[security-latticework|latticework]]: US partners linked to each other, not only to Washington.",
-      {key:"None of these partnerships is a mutual defense treaty; they make cooperation easier and signal shared interests."}
+      "For decades, development planners imagined farmers, workers and household heads as men. In 1970 the Danish economist **Ester Boserup** showed, in *Woman’s Role in Economic Development*, that this blindness could make women worse off.",
+      "Three approaches followed. **Women in Development (WID)** said: include women in projects. **Women and Development (WAD)** said: women are already included, but on unequal terms in the world economy. **Gender and Development (GAD)** said: look at the power relations between women and men, and change them.",
+      {key:"WID asks “where are the women?”; GAD asks “who has power, and how do institutions keep it that way?”"}
      ],
      builder:[
-      {list:[
-        "**Australia:** joint security declarations (2007, 2022); RAA signed January 2022; frigates based on Japan’s upgraded Mogami design (contracts for the first three signed April 2026).",
-        "**The Philippines:** RAA signed July 2024, in force September 11, 2025; Manila calls it a form of visiting-forces agreement, not a basing deal; OSA coastal radars.",
-        "**The United Kingdom and Italy:** RAA with the UK (January 2023); the GCAP fighter.",
-        "**India:** Quad partner (Unit 12); defense dialogues and exercises.",
-        "**South Korea:** intelligence sharing (GSOMIA) and trilateral cooperation with the US, restored in 2023."
-      ]},
-      "**OSA** (from April 2023) is separate from development aid; recipients include the Philippines, Malaysia, Bangladesh, Fiji, Indonesia, Sri Lanka, Tonga and Djibouti (Foreign Ministry, 2026)."
+      "**WID (1970s).** Boserup (1970); donor WID offices; the first UN world conference on women (Mexico City, 1975) and the UN Decade for Women (1976–1985). Mostly an efficiency argument.",
+      "**WAD (late 1970s–1980s).** Marxist-feminist: women’s labor is exploited within global capitalism alongside poor men’s. The DAWN network (founded 1984) and Sen and Grown’s *Development, Crises, and Alternative Visions* (1987) gave a Global South feminist voice.",
+      "**GAD (1980s onward).** Gender as a social relation. Molyneux (1985) distinguished practical from strategic gender interests; Moser (1989) made practical and strategic gender needs a planning tool. Kabeer’s *Reversed Realities* (1994) critiqued the gender blindness of development thought.",
+      "**Mainstreaming.** The Beijing Platform for Action (1995) made gender mainstreaming the official strategy: assess every policy’s effects on women and men."
      ],
      pro:[
-      "**Why now?** Realists point to China’s growth and doubts about US staying power; institutionalists to lower transaction costs; constructivists to a shared identity of maritime democracies. Japanese officials stress rules and deterrence.",
-      "**Limits.** Southeast Asian partners practice [[strategic-hedging|hedging]]; public opinion and legal limits constrain all sides; equipment programs can be slow.",
-      "**Debate.** Some see the latticework as reducing dependence on Washington; others as tying Japan more tightly into US-led planning. Compare it with AUKUS and the Quad (Unit 12).",
-      {tip:"For any partnership, build a dated timeline from both governments’ official statements and note where they describe it differently."}
+      "**Critiques of mainstreaming.** Feminist scholars warn that it can become technocratic box-ticking, absorbing the language of GAD without its politics, and that it can make women-specific funding easier to cut.",
+      "**Intersectionality.** Later work adds class, race, caste, age and disability (see [[intersectionality]]), and questions binary categories of gender.",
+      "**Instrumentalism.** A long-running debate asks whether arguing for gender equality because it raises growth (“smart economics”) helps or harms the case that equality matters for its own sake.",
+      {tip:"In a paper, say which approach a program reflects by looking at its indicators: counting women beneficiaries is WID; measuring changes in decision-making and rights is GAD."}
      ]
     },
-    related:["foip-policy","hosting-us-forces-japan","japan-arms-exports","asia-pacific-security-architecture"],
-    read:[{book:"doj26", where:"Part III, Chapter 3 “Cooperation with Like-Minded Countries and Others”"}],
-    sources:[{t:"Philippine News Agency via GlobalSecurity.org, “PH-Japan military access deal enters into force Sept. 11”, 12 August 2025", url:"https://www.globalsecurity.org/military/library/news/2025/08/mil-250812-pna02.htm"},{t:"MOFA, The Updated Free and Open Indo-Pacific (2026), PDF", url:"https://www.mofa.go.jp/files/101022859.pdf"}],
+    related:["womens-empowerment","unpaid-care-work","naila-kabeer","feminism-ir","gender-stratification"],
+    read:[{book:"soc", where:"Chapter 12, Section 12.2 “Gender and Gender Inequality”"}],
+    sources:[{t:"UN Statistics Division: SDG Report 2026 (Goal 5)", url:"https://unstats.un.org/sdgs/report/2026/"}],
     checked:"2026-11"},
 
-   {id:"japan-economic-security", title:"Japan’s economic security policy", aka:["Economic Security Promotion Act","security clearance","techno-economic security"], tags:["Japan","political economy","security"],
-    summary:"Japan’s turn to economic security: the 2022 law, the 2024 clearance system, supply chains and critical minerals, the experience of Chinese export restrictions, and the debate over costs.",
+   {id:"womens-empowerment", title:"Women’s empowerment: resources, agency, achievements", aka:["Kabeer’s framework","empowerment","strategic life choices"], tags:["gender","development","measurement"],
+    summary:"Naila Kabeer’s definition of empowerment as the expanded ability to make strategic life choices, and her three dimensions for studying it.",
     levels:{
      starter:[
-      "Economic security means protecting the economy from being used as a weapon against you: securing supplies of key materials, protecting infrastructure and keeping sensitive technology safe.",
-      "Japan was early to make this a formal policy. In May 2022 it passed the [[economic-security-promotion-act|Economic Security Promotion Act]], and in 2024 a law on [[security-clearance-system|security clearances]].",
-      "Experience drove it: in 2010 Japanese firms reported a halt in Chinese rare-earth shipments after a clash near the Senkaku Islands, and in 2025–26 Chinese restrictions on rare earths and dual-use goods for Japan were reported again.",
-      {key:"Economic security revives the old Japanese idea of comprehensive security (Lesson 1) for an age of supply chains."}
+      "“Empowerment” appears in almost every development report, often without a clear meaning. Naila Kabeer gave it one: empowerment is the **expansion of people’s ability to make strategic life choices** in a context where that ability was previously denied.",
+      "Strategic choices are the big ones: whether and whom to marry, whether to work for pay, how many children to have, where to live. She describes three linked dimensions: **resources** (what you have), **agency** (what you can decide and do) and **achievements** (the results).",
+      {key:"A resource is not empowerment until it changes what a person can choose and do."}
      ],
      builder:[
-      "**The 2022 Act’s four pillars:** stable supply of critical materials (such as semiconductors, batteries, rare earths); secure critical infrastructure (vetting key equipment); support for critical technologies; and non-disclosure of sensitive patents.",
-      "**Wider toolkit:** export controls coordinated with the US and the Netherlands on chipmaking tools (2023, Unit 16), subsidies for domestic chip plants, and supply-chain agreements with partners; the 2026 FOIP update puts critical minerals at its center.",
-      "Link the general concepts in Unit 16: [[economic-security]], [[weaponised-interdependence|weaponized interdependence]], [[economic-coercion|economic coercion]]."
+      "**The source.** “Resources, Agency, Achievements: Reflections on the Measurement of Women’s Empowerment”, *Development and Change* 30(3), 1999.",
+      "**Resources** are material, human and social: land, income, education, networks. Kabeer stresses the **terms** on which they are obtained, not only access.",
+      "**Agency** includes decision-making but also bargaining, negotiation, resistance and protest, individual or collective.",
+      "**Achievements** are well-being outcomes and valued ways of being and doing, an echo of Sen’s capabilities (see {{capability-approach}} in Unit 16).",
+      "**Using it.** Sort a program’s indicators into the three dimensions. Most measure resources; few capture agency."
      ],
      pro:[
-      "**Debates.** Supporters stress resilience and bargaining power. Business groups worry about compliance costs and lost markets; economists warn that “security” can justify almost any subsidy and invite retaliation; civil-liberties groups raised privacy concerns about clearance checks.",
-      "**Attribution.** In 2010 China’s government denied an official rare-earth ban; scholars still debate whether the halt was policy. In 2025–26 the measures were announced openly as export controls. Keep claims and denials attributed.",
-      "**Research angle.** Economic security is a good test of theories: liberal interdependence predicts restraint, while weaponized-interdependence arguments predict that central nodes will be used for leverage.",
-      {tip:"Use the government’s own law summaries and compare them with business federations’ and other governments’ statements."}
+      "**Measurement problems.** The same answer to a survey question (“who decides on large purchases?”) can mean different things in different settings; choices can reflect internalized norms rather than free agency. Kabeer recommends combining indicators with qualitative evidence.",
+      "**Applied to the MDGs.** Kabeer (2005) argued that the MDG gender goal’s indicators (girls’ schooling, women’s wage employment, parliamentary seats) captured resources and some achievements but not agency.",
+      "**Successors.** Measurement tools such as the Women’s Empowerment in Agriculture Index draw on this framework; critics warn that indices risk turning a political process back into a checklist.",
+      {tip:"Ask of any empowerment claim: which dimension does the evidence show, and for whom?"}
      ]
     },
-    related:["geoeconomics","japan-china-relations","foip-policy","japan-foreign-policy-schools"],
-    read:[{book:"dbb", where:"Chapter 3, Section 3 “Economic Diplomacy”"}],
-    sources:[{t:"Reuters via The Star, “Japan works to shield Takaichi from any Xi snub at China’s APEC summit”, 9 November 2026", url:"https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/09/japan-works-to-shield-takaichi-from-any-xi-snub-at-china039s-apec-summit"},{t:"Jiji Press via Nippon.com, “Japan’s Takaichi Ends APEC Summit without Talks with China’s Xi”, 19 November 2026", url:"https://www.nippon.com/en/articles/-/57742"}],
+    related:["naila-kabeer","wid-wad-gad","microfinance","capability-approach"],
+    sources:[{t:"GSDRC summary: Kabeer, “Resources, Agency, Achievements”", url:"https://gsdrc.org/document-library/resources-agency-achievements-reflections-on-the-measurement-of-womens-empowerment/"},{t:"RePEc record: Development and Change 30(3), 1999, pp. 435–464", url:"https://ideas.repec.org/a/bla/devchg/v30y1999i3p435-464.html"}],
     checked:"2026-11"},
 
-   {id:"japan-china-relations", title:"Japan–China relations", aka:["Sino-Japanese relations","Senkaku/Diaoyu","1972 normalization","seirei keinetsu"], tags:["Japan","China","East Asia"],
-    summary:"From the 1972 normalization and 1978 treaty through deep economic ties and island tensions to the crisis that began in November 2025, with each government’s position attributed.",
+   {id:"unpaid-care-work", title:"Unpaid care work", aka:["care economy","three Rs","time use","SDG target 5.4"], tags:["gender","economics","development"],
+    summary:"The cooking, cleaning and caring done without pay, mostly by women, which GDP leaves out and SDG target 5.4 asks countries to recognize.",
     levels:{
      starter:[
-      "Japan and the People’s Republic of China (PRC) normalized relations in 1972 and signed a peace treaty in 1978. Trade and investment then grew enormously: China became one of Japan’s largest trading partners.",
-      "Politics has often been cold even when economics was hot ([[seirei-keinetsu|seirei keinetsu]]): disputes over history, over the [[senkaku-diaoyu-islands|Senkaku/Diaoyu Islands]] and over military activity.",
-      "In November 2025 relations fell into a deep crisis after Prime Minister Takaichi said in the Diet that a Taiwan contingency could become a survival-threatening situation for Japan. China demanded a retraction and imposed economic measures; as of November 2026 the leaders had not met since.",
-      {key:"Interdependence has not prevented crises; in 2025–26 economic ties became tools in one."}
+      "If you pay someone to cook, clean or look after a child, that work counts in GDP. If a family member does it for free, it doesn’t. Yet this **unpaid care work** keeps every economy running.",
+      "In 2018 the International Labour Organization estimated that people do about **16.4 billion hours** of unpaid care work every day, and that women do **76.2%** of it, more than three times as much as men.",
+      {key:"Unpaid care is work. Who does it shapes who can earn, study or take part in public life."}
      ],
      builder:[
-      {table:[
-        ["Year","Event"],
-        ["1972","[[japan-china-joint-communique|Joint Communiqué]]; Japan “fully understands and respects” the PRC’s position on Taiwan"],
-        ["1978","[[japan-china-peace-treaty|Treaty of Peace and Friendship]]"],
-        ["2006–08","[[mutually-beneficial-strategic-relationship|Mutually beneficial strategic relationship]]"],
-        ["2010–13","Boat collision; Japan buys three islands (2012); China’s [[air-defence-identification-zone|ADIZ]] (2013)"],
-        ["Nov 2025","Takaichi’s Diet remark; travel advisory, seafood curbs, dual-use and rare-earth restrictions"],
-        ["Nov 2026","Both at APEC in Shenzhen (November 18–19), but no formal talks"]
-      ]},
-      "**Island positions.** Japan: incorporated by cabinet decision on January 14, 1895, after finding no sign of Qing control; no territorial issue exists; no “shelving” agreement. PRC (2012 white paper): Chinese since the Ming era, taken with Taiwan, to be returned under Cairo and Potsdam; leaders agreed in the 1970s to leave the issue for later. Taiwan also claims the islands."
+      "**Measuring it.** Time-use surveys ask people to record their activities across a day. The ILO’s *Care Work and Care Jobs for the Future of Decent Work* (June 28, 2018) used data from 64 countries; valued at an hourly minimum wage, unpaid care equaled about 9% of global GDP. It found 606 million working-age women, against 41 million men, outside the labor force because of unpaid care.",
+      "**The three Rs.** Associated with the feminist economist Diane Elson: recognize unpaid care, reduce its drudgery (water, energy, transport), and redistribute it (to men, and to the state and employers through services and leave). The ILO adds decent work for paid care workers.",
+      "**In the SDGs.** Target 5.4: recognize and value unpaid care and domestic work through public services, infrastructure and social protection, and the promotion of shared responsibility within the household, “as nationally appropriate”."
      ],
      pro:[
-      "**Explaining the pattern.** Liberals stress how interdependence and institutions (RCEP, the trilateral process with Korea) limited escalation; realists stress a power shift and the East China Sea; constructivists stress memory and nationalism on both sides (Unit 20 covers memory politics).",
-      "**The 2025–26 crisis.** China’s Foreign Ministry says “the responsibility lies entirely with the Japanese side” and that Japan must “correct its erroneous words and deeds on the Taiwan question”; Japan’s government says its Taiwan position is unchanged and rejects the charge of militarism. Describe the measures as each government describes them, with dates.",
-      "**Sources.** Read both governments’ foreign ministry statements, and data on trade, tourism and coast guard activity from the issuing bodies.",
-      {warn:"Use all names for the islands on first mention, say who administers them, and attribute every legal claim."}
+      "**Intellectual history.** Marilyn Waring’s *If Women Counted* (1988) challenged national accounting; feminist economics developed the idea of a “care economy”. Some statistical offices now produce satellite accounts of household production alongside GDP.",
+      "**Global care chains.** Paid care increasingly moves across borders (see [[global-care-chain]] in the migration primer), shifting the burden rather than removing it.",
+      "**Policy debates.** Public child care, parental leave, pensions credits for carers and infrastructure investment are all argued for on care grounds; opponents raise cost and family autonomy. Treat each as a policy choice with evidence on both sides.",
+      {tip:"When you see “labor force participation” figures, ask what they leave out: they count paid work only."}
      ]
     },
-    related:["japan-economic-security","japan-korea-relations","japan-and-neighbours","cross-strait-relations","south-china-sea-arbitration"],
-    read:[{book:"dbb", where:"Chapter 2, Section 2 “Asia and Oceania”"}],
-    sources:[{t:"Ministry of Foreign Affairs of Japan, Q&A on the Senkaku Islands", url:"https://www.mofa.go.jp/region/asia-paci/senkaku/qa_1010.html"},{t:"Ministry of Foreign Affairs of the PRC, “Diaoyu Dao, an Inherent Territory of China” (white paper, State Council Information Office, September 2012)", url:"https://www.mfa.gov.cn/eng/zy/jj/diaodao_665718/pl/202406/t20240606_11378063.html"},{t:"CGTN, “China slams Japan’s inaction one year after Takaichi’s Taiwan remarks”, 6 November 2026", url:"https://news.cgtn.com/news/2026-11-06/China-slams-Japan-s-inaction-one-year-after-Takaichi-s-Taiwan-remarks-1RQVoCkDoxq/share_amp.html"}],
+    related:["wid-wad-gad","womens-empowerment","gender-and-migration"],
+    sources:[{t:"ILO press release: “ILO calls for urgent action to prevent looming global care crisis” (28 June 2018)", url:"https://www.ilo.org/resource/news/ilo-calls-urgent-action-prevent-looming-global-care-crisis"},{t:"ILO: Care work and care jobs for the future of decent work (2018)", url:"https://www.ilo.org/publications/major-publications/care-work-and-care-jobs-future-decent-work"}],
     checked:"2026-11"},
 
-   {id:"japan-korea-relations", title:"Japan–South Korea relations", aka:["1965 treaty","forced labor rulings","2023 rapprochement","Takeshima/Dokdo","shuttle diplomacy"], tags:["Japan","Korea","East Asia"],
-    summary:"The 1965 settlement and its limits, the 2018 rulings and the 2019 crisis, the 2023 rapprochement and its continuation under President Lee, and the Takeshima/Dokdo positions.",
+   {id:"microfinance", title:"Microfinance and its evidence", aka:["microcredit","Grameen Bank","group lending","joint liability"], tags:["development","finance","gender","evidence"],
+    summary:"Small loans and other financial services for people without collateral: the Grameen model, the big claims, and what randomized evaluations found.",
     levels:{
      starter:[
-      "Japan ruled Korea as a colony from 1910 to 1945. In 1965 Japan and the Republic of Korea signed a [[treaty-on-basic-relations-1965|treaty]] and a [[claims-agreement-1965|claims agreement]]: Japan gave grants and loans, and both sides said claims were settled “completely and finally”.",
-      "Whether that settlement covers individual victims’ claims is the heart of later disputes. In 2018 South Korea’s Supreme Court said it did not, and ordered Japanese firms to compensate wartime laborers. Relations collapsed in 2019, then recovered after a Korean [[third-party-compensation|compensation plan]] in 2023.",
-      "Since 2023 leaders have visited each other regularly ([[shuttle-diplomacy|shuttle diplomacy]]), including President Lee Jae-myung and Prime Minister Takaichi in 2026.",
-      {key:"Security and economic interests pull the two together; history and law pull them apart."}
+      "Banks usually lend only to people with property to pledge. **Microcredit** lends small sums without collateral, often to women in groups whose members back each other’s repayments.",
+      "Muhammad Yunus began lending in Bangladesh in the 1970s; the Grameen Bank became a formal bank in 1983, and Yunus and the bank shared the Nobel Peace Prize in 2006. Microcredit was hailed as a way out of poverty and a tool for women’s empowerment.",
+      "Careful studies later found real but modest benefits. Today most people speak of **microfinance**: savings, insurance, payments and mobile money as well as loans.",
+      {key:"Microfinance is a useful financial service, not a cure for poverty."}
      ],
      builder:[
-      {table:[
-        ["Year","Event"],
-        ["1965","Treaty and Claims Agreement"],
-        ["1998","Obuchi–Kim declaration: “deep remorse and heartfelt apology”"],
-        ["2015","Agreement on the “comfort women” issue (Unit 4)"],
-        ["2018","[[forced-labour-rulings|Forced-labor rulings]]"],
-        ["2019","Japanese export controls on three chemicals; GSOMIA nearly lapses"],
-        ["March 2023","Third-party plan (March 6); Tokyo summit (March 16): shuttle diplomacy, export dispute ended, [[gsomia|GSOMIA]] normalized"],
-        ["2026","Lee in Nara (January); Takaichi in Andong (May)"]
-      ]},
-      "**Opinion in 2023:** Gallup Korea 59% opposed, 35% supported the plan; an *Asahi Shimbun* poll in Japan found 55% positive."
+      "**Group lending.** Joint liability replaces collateral with peer screening and peer pressure. Many lenders later moved to individual liability.",
+      "**The evidence.** In January 2015 the *American Economic Journal: Applied Economics* published six randomized evaluations of expanded access to microcredit (Bosnia and Herzegovina, Ethiopia, India, Mexico, Mongolia, Morocco). Banerjee, Karlan and Zinman summarized “modestly positive, but not transformative” effects: more business activity for some, no consistent rise in household income, little evidence of transformed empowerment. Rachael Meager’s pooled analysis of seven trials (2019) reached a similar conclusion.",
+      "**Crisis.** In Andhra Pradesh, India, rapid commercial growth and over-indebtedness led to a crisis in 2010, when the state government restricted lenders."
      ],
      pro:[
-      "**Legal positions.** Japan’s government: all claims were settled in 1965, and the rulings breach international law. The Korean court: claims for damages arising from unlawful colonial rule were not covered. The 2023 plan sidestepped the legal question rather than settling it.",
-      "**[[takeshima-dokdo|Takeshima/Dokdo]].** Administered by South Korea. Japan says it incorporated the islets in 1905 and has proposed taking the case to the ICJ; South Korea says they are historically Korean, that 1905 was part of colonization, and that there is no dispute.",
-      "**Why the thaw held under Lee.** Scholars point to North Korea, China, US trade pressure and energy security; Lee has avoided statements on the most divisive history issues and Takaichi has not visited Yasukuni Shrine, though a Japanese official spoke in May 2026 of remaining “seeds of history-related issues”.",
-      {tip:"Attribute each position, use both names for the islets, and date polls and statements."}
+      "**Gender.** Kabeer’s “Conflicts over Credit” (*World Development*, 2001) found that some women lost control of loans to male relatives while others gained voice: the effect depends on context and on how “empowerment” is defined.",
+      "**Methods debate.** The trials measure average effects of access over one to three years; critics ask about longer-term effects, effects on the most entrepreneurial borrowers, and external validity. See {{development-rcts}} in Unit 16 for the wider debate on randomized trials.",
+      "**Beyond credit.** Some studies of savings and mobile money find more encouraging effects than the credit trials did, but results vary by country and some findings are disputed, so check each study’s setting.",
+      {tip:"Separate three claims: microfinance reduces poverty; it empowers women; it is a useful service. The evidence differs for each."}
      ]
     },
-    related:["japan-and-neighbours","japan-north-korea-relations","japan-china-relations","korean-peninsula-security"],
-    read:[{book:"dbb", where:"Chapter 2, Section 2 “Asia and Oceania”"}],
-    sources:[{t:"Comparative Connections (Pacific Forum), “Japan–Korea Relations”, May 2023, PDF", url:"https://cc.pacforum.org/wp-content/uploads/2023/05/12-Japan-Korea-Relations.pdf"},{t:"Jiji Press via Adnkronos, “Japan, S. Korea Leaders Promote Ties thru Hometown Visits”, 20 May 2026", url:"https://english.adnkronos.com/2026/05/20/focus-japan-s-korea-leaders-promote-ties-thru-hometown-visits/"}],
-    checked:"2026-11"},
-   {id:"japan-north-korea-relations", title:"Japan–North Korea relations", aka:["abduction issue","Pyongyang Declaration","Stockholm agreement"], tags:["Japan","Korea","security"],
-    summary:"No diplomatic relations, the 2002 summit and Pyongyang Declaration, the abduction issue as Japan’s government describes it, and missiles and nuclear weapons as drivers of Japanese defense policy.",
-    levels:{
-     starter:[
-      "Japan has never had diplomatic relations with the Democratic People’s Republic of Korea (North Korea).",
-      "In 2002 Prime Minister Koizumi Jun’ichirō visited Pyongyang. Kim Jong Il admitted that North Korean agents had kidnapped Japanese citizens in the 1970s and 1980s, and the two signed the [[pyongyang-declaration|Pyongyang Declaration]]. Five abductees came home in October 2002.",
-      "Japan’s government says the [[abduction-issue|abduction issue]] is not resolved; North Korea says it is. Meanwhile North Korea’s missiles, some of which have flown over Japan, and its nuclear tests shape Japan’s defense plans.",
-      {key:"For Japan, North Korea is both a human-rights and sovereignty issue (abductions) and a military threat (missiles and nuclear weapons)."}
-     ],
-     builder:[
-      "**Japan’s official account** (Headquarters for the Abduction Issue): 17 Japanese citizens officially identified as abductees in 12 incidents; five returned on October 15, 2002. In 2002 North Korea said that of 13 people then raised, four were alive, eight had died and one had never entered the country; Japan rejects the account of the deaths as unsupported.",
-      "**Japan’s three demands:** the safe and immediate return of all abductees; a full account of the truth; the handover of those responsible.",
-      "**Stockholm, 2014:** North Korea promised a full investigation and Japan eased some measures. After North Korea’s nuclear test in January 2016 and a missile launch, Japan reimposed measures and North Korea stopped the investigation."
-     ],
-     pro:[
-      "**Linkage debate.** Some argue that Japan’s insistence on the abduction issue has limited its role in nuclear diplomacy (for example in the Six-Party Talks, Unit 12); others argue that no lasting settlement is legitimate without it, and that Japan has kept it on the international agenda through the UN.",
-      "**Security.** North Korea’s program is a central justification in Japan’s 2022 documents and in its missile defense and counterstrike plans (Lesson 2; {{korean-peninsula-security}}).",
-      "**Politics.** Abductees’ families became a powerful civic voice; prime ministers attend the regular national rally.",
-      {tip:"Attribute numbers on abductees to Japan’s government; North Korea’s figures differ."}
-     ]
-    },
-    related:["korean-peninsula-security","japan-korea-relations","japan-defence-buildup"],
-    sources:[{t:"Headquarters for the Abduction Issue, Government of Japan: The Abduction Issue", url:"https://www.rachi.go.jp/en/ratimondai/index.html"}],
+    related:["womens-empowerment","development-rcts","naila-kabeer"],
+    sources:[{t:"Banerjee, Karlan & Zinman (2015), “Six Randomized Evaluations of Microcredit: Introduction and Further Steps”, AEJ: Applied Economics 7(1)", url:"https://www.aeaweb.org/articles?id=10.1257/app.20140287"}],
     checked:"2026-11"},
 
-   {id:"japan-russia-relations", title:"Japan–Russia relations", aka:["Northern Territories","Southern Kurils","1956 Joint Declaration","peace treaty"], tags:["Japan","Russia","territory"],
-    summary:"The 1956 Joint Declaration, the island dispute as each side states it, Abe’s diplomacy with Putin, and the breakdown after Russia’s 2022 invasion of Ukraine.",
+   {id:"naila-kabeer", title:"Naila Kabeer", aka:["Kabeer"], tags:["thinker","gender","development"],
+    summary:"Social economist whose work on gender, empowerment, labor markets and social protection, much of it based on fieldwork in Bangladesh, shaped gender and development.",
     levels:{
      starter:[
-      "Japan and the Soviet Union ended their state of war in 1956 but never signed a peace treaty. The reason is four groups of islands off Japan’s far north-east that the Soviet Union took in 1945.",
-      "Japan calls them the [[northern-territories|Northern Territories]] and says they are illegally occupied. Russia calls them the Southern Kurils and says they became Russian lawfully as a result of the Second World War.",
-      "After Japan joined sanctions over Russia’s invasion of Ukraine in 2022, Russia announced that it would not continue peace-treaty talks.",
-      {key:"Seventy years after 1956, the islands and the treaty remain unresolved."}
+      "Naila Kabeer is a social economist and one of the most cited scholars of gender and development. Much of her research is based on fieldwork with women in Bangladesh.",
+      "She is best known for a clear definition of **empowerment**: the expansion of people’s ability to make strategic life choices where that ability had been denied, studied through **resources, agency and achievements**.",
+      {key:"Kabeer insists on asking what women themselves can choose and do, not only what they receive."}
      ],
      builder:[
-      "**The [[joint-declaration-1956|1956 Joint Declaration]]** (Article 9): the Soviet Union agreed to hand over Habomai and Shikotan after a peace treaty. Japan claims all four: Etorofu (Iturup), Kunashiri (Kunashir), Shikotan and the Habomai islets.",
-      "**Abe’s approach.** Abe Shinzō met Vladimir Putin many times; at Singapore in 2018 they agreed to speed up talks on the basis of the 1956 declaration, which critics in Japan read as settling for two islands.",
-      "**2022.** On March 21, 2022, Russia’s Foreign Ministry said it “does not intend to continue peace treaty talks”, suspended visa-free visits to the islands by Japanese citizens and left talks on joint economic activities, citing Japan’s “explicitly unfriendly position”."
+      "**Key works.** *Reversed Realities: Gender Hierarchies in Development Thought* (1994), a critique of gender blindness in development theory; “Resources, Agency, Achievements” (*Development and Change*, 1999); *The Power to Choose* (2000), on Bangladeshi women garment workers in Dhaka and London; “Conflicts over Credit” (*World Development*, 2001), on microcredit; and a 2005 critique of the MDG gender goal (*Gender & Development*).",
+      "**Themes.** Women’s paid work and its meaning, empowerment and its measurement, social protection, and how gender interacts with class and other inequalities."
      ],
      pro:[
-      "**Legal arguments.** Japan argues that the four islands were never part of the Kurils it renounced in the 1951 San Francisco Peace Treaty, which the Soviet Union did not sign; Russia relies on wartime agreements and the outcome of the war. Scholars of the San Francisco system (Unit 1) note how Cold War drafting left the question open.",
-      "**Explaining the deadlock.** Realists stress military value (access to the Pacific) and Russia–China alignment; domestic accounts stress nationalism and public opinion on both sides; others note that energy ties (Sakhalin projects) kept some economic links alive.",
-      {tip:"Use both names, say Russia administers the islands, and attribute each claim."}
+      "**Against simple stories.** *The Power to Choose* challenged the view that factory work simply exploits women, showing how wages could expand some choices even under poor conditions, while also documenting those conditions.",
+      "**Influence and critics.** Her framework underlies many empowerment indices and evaluations. Some critics say it remains hard to operationalize; Kabeer herself warns that indicators must be read in context and combined with qualitative evidence.",
+      {tip:"Pair Kabeer with Sen’s capability approach (Unit 16): her achievements dimension draws on Sen’s idea of valued ways of being and doing."}
      ]
     },
-    related:["japan-and-neighbours","japan-china-relations","territory-and-boundaries"],
-    sources:[{t:"Ministry of Foreign Affairs of Japan, Japan’s position on the Northern Territories (overview)", url:"https://www.mofa.go.jp/region/europe/russia/territory/overview.html"},{t:"Statement of the Russian Foreign Ministry, 21 March 2022, as republished by GlobalSecurity.org", url:"https://www.globalsecurity.org/wmd/library/news/russia/2022/03/russia-220321-russia-mfa01.htm"}],
+    related:["womens-empowerment","wid-wad-gad","microfinance","amartya-sen"],
+    sources:[{t:"GSDRC summary: Kabeer, “Resources, Agency, Achievements”", url:"https://gsdrc.org/document-library/resources-agency-achievements-reflections-on-the-measurement-of-womens-empowerment/"}],
     checked:"2026-11"},
 
-   {id:"japan-development-diplomacy", title:"Japan’s development diplomacy today", aka:["Development Cooperation Charter 2023","offer-type cooperation","quality infrastructure","TICAD","ODA"], tags:["Japan","development","aid"],
-    summary:"How Japan uses aid in the 2020s: the 2023 Development Cooperation Charter, offer-type cooperation, quality infrastructure, human security, TICAD, and the separation of aid from security assistance.",
+   {id:"famine-entitlements", title:"Famine and Sen’s entitlement approach", aka:["entitlement failure","food availability decline","IPC","Famine Review Committee","Poverty and Famines"], tags:["development","food","theory"],
+    summary:"Sen’s argument that famines happen when groups lose command over food, the critiques that stress war and politics, and how famine is classified today.",
     levels:{
      starter:[
-      "Japan is still one of the world’s largest aid donors: fourth by volume in 2025 (preliminary OECD data), with about 16.2 billion US dollars, or 0.35% of its national income.",
-      "Unit 4 told the history ({{japan-development-cooperation}}). Today Japan says openly that aid serves both partners’ development and Japan’s national interests, and it actively proposes projects rather than only waiting for requests.",
-      "Aid stays non-military; help for partners’ armed forces runs through a separate program, OSA.",
-      {key:"Japan’s aid has moved from “responding to requests” to “co-creating” with partners, with its own interests stated openly."}
+      "We often picture famine as a country running out of food. Amartya Sen showed that people can starve while food is on sale, because they can no longer **get** it: their wages fall, prices soar, or their crops or animals are lost.",
+      "His **entitlement approach** (*Poverty and Famines*, 1981) asks what food each household can command through what it owns, grows, earns, trades or receives.",
+      {key:"Famine is about who can command food, not only how much food exists."}
      ],
      builder:[
-      "**2023 Charter** (cabinet decision, June 9, 2023): four basic policies (contribution to peace and prosperity; human security in the new era; co-creation of social values with developing countries; leadership on rules based on inclusiveness, transparency and fairness).",
-      "**Methods:** [[offer-type-cooperation|offer-type cooperation]] alongside the [[request-based-principle|request-based principle]]; [[quality-infrastructure|quality infrastructure]]; yen loans as a large share of bilateral aid; JICA as the implementing agency.",
-      "**Africa:** TICAD since 1993, co-organized with the UN, UNDP, the World Bank and the AU Commission; TICAD 9 (August 2025) on co-creating solutions with Africa.",
-      "**Human security:** Japan’s signature idea since 1998 ({{sadako-ogata}}; Unit 12)."
+      "**Cases.** Bengal 1943 (wartime inflation outran rural wages; supply was not exceptionally low by Sen’s estimates), Ethiopia in the early 1970s, Bangladesh 1974 (floods destroyed jobs).",
+      "**Democracy.** Sen, with Drèze (*Hunger and Public Action*, 1989) and in *Development as Freedom* (1999), argued that functioning democracies with a free press do not suffer substantial famines, because governments face pressure to act.",
+      "**Classification today.** The IPC’s Phase 5 (Famine) requires at least 20% of households with extreme food gaps, 30% of children acutely malnourished and two deaths per 10,000 people a day, reviewed by an independent Famine Review Committee. Famine has been classified, among other cases, in Somalia (2011), South Sudan (2017), Sudan (Zamzam camp, August 2024; El Fasher and Kadugli, November 2025) and Gaza Governorate (August 2025; Israel’s government rejected the finding, and the IPC’s December 2025 analysis, after the October 2025 ceasefire, no longer classified famine there)."
      ],
      pro:[
-      "**Debates.** Supporters: honesty about interests, high standards, an alternative to lenders with weaker debt and environmental safeguards. Critics: national-interest language and offer-type packages risk tying aid to Japanese firms ([[tied-aid]]), and the line between development and security is thinner after OSA.",
-      "**Measuring.** ODA figures use the OECD’s grant-equivalent method since 2018 data; yen loans count only their grant element. Always say which method and year.",
-      "**Comparisons.** Compare Japan with China’s lending ({{china-overseas-lending}}), Korea’s and the Gulf donors’, and with the EU’s Global Gateway, on terms, sectors and evaluation.",
-      {tip:"Follow one project from JICA’s description to the partner government’s and local media’s accounts."}
+      "**Critiques.** Devereux (*Oxford Development Studies*, 2001) reviewed them: the approach treats legal entitlements and underplays violence, looting and war; it says little about people choosing to go hungry to protect assets; and disease, not starvation, kills most people in famines. De Waal’s *Mass Starvation* (2018) argues that most recent famines are political, caused or prolonged by conflict and sieges.",
+      "**Policy legacy.** Employment guarantee schemes, cash transfers and early-warning systems all reflect entitlement thinking: protect incomes early, not only ship food late.",
+      {tip:"For any famine case, ask four questions: which groups lost entitlements, through which mechanism, who had power to prevent it, and why they did not."}
      ]
     },
-    related:["japan-development-cooperation","japan-at-the-un","foip-policy","aid-effectiveness-debate"],
-    read:[{book:"dbb", where:"Chapter 3, Section 2 “Japan’s International Cooperation (Development Cooperation and Response to Global Issues)”"}],
-    sources:[{t:"MOFA press release on 2025 ODA preliminary figures, 10 April 2026", url:"https://www.mofa.go.jp/press/release/pressite_000001_02258.html"},{t:"MOFA, White Paper on Development Cooperation 2023, policy overview", url:"https://www.mofa.go.jp/policy/oda/white/2023/html/honbun/b0/seisaku.html"},{t:"Donor Tracker, “Japan’s revised Development Cooperation Charter”", url:"https://donortracker.org/publications/japans-revised-development-cooperation-charter-adapting-to-contemporary-challenges"},{t:"OECD, “ODA: what is it and how does it work?” (grant-equivalent measure since 2018)", url:"https://oecd.org/en/data/insights/data-explainers/2024/07/frequently-asked-questions-on-official-development-assistance-oda.html"},{t:"Japan Times, “Diet ratifies TPP trade deal”, 9 December 2016", url:"https://japantimes.co.jp/news/2016/12/09/business/diet-ratifies-ttp-trade-deal-remains-dead-water-without-u-s"}],
+    related:["amartya-sen","green-revolution","humanitarian-development-nexus"],
+    sources:[{t:"IPC: Famine facts", url:"https://www.ipcinfo.org/famine-facts/"},{t:"FAO: Famine conditions confirmed in Sudan’s El Fasher and Kadugli (November 2025)", url:"https://www.fao.org/newsroom/detail/famine-conditions-confirmed-in-sudan-fasher-and-kadugli-as-hunger-and-malnutrition-ease-where-conflict-subsides/en"},{t:"UNICEF: Famine confirmed in Sudan’s North Darfur (1 August 2024)", url:"https://www.unicef.org/press-releases/famine-confirmed-sudans-north-darfur-confirming-un-agencies-worst-fears"},{t:"UN agencies on the IPC’s December 2025 Gaza analysis (19 December 2025)", url:"https://www.unicef.org/press-releases/un-agencies-welcome-news-famine-has-been-pushed-back-gaza-strip-warn-fragile-gains"},{t:"FEWS NET: Integrated Phase Classification (Famine with solid and with reasonable evidence)", url:"https://fews.net/about/integrated-phase-classification"}],
     checked:"2026-11"},
 
-   {id:"japan-at-the-un", title:"Japan at the United Nations", aka:["Security Council membership","G4","enemy state clauses","UN peacekeeping"], tags:["Japan","UN","global governance"],
-    summary:"Japan’s record as the most frequently elected non-permanent Security Council member, its bid for a permanent seat, its budget share, peacekeeping and the “enemy state” clauses.",
+   {id:"green-revolution", title:"The Green Revolution", aka:["high-yielding varieties","Borlaug","IR8"], tags:["development","food","environment"],
+    summary:"The spread of high-yielding crop varieties with fertilizer and irrigation from the 1960s, its gains, its costs, and the debate about Africa.",
     levels:{
      starter:[
-      "Japan joined the United Nations in December 1956 and has made the UN a pillar of its foreign policy.",
-      "It has been elected to the Security Council 12 times, more than any other country, most recently for 2023–24. It wants a permanent seat, together with Brazil, Germany and India (the [[g4-reform-group|G4]]).",
-      "It pays the third-largest share of the UN’s regular budget, after the United States and China.",
-      {key:"Japan is a large contributor and frequent Council member that wants a status to match; reform has stalled for decades."}
+      "In the 1960s, new varieties of wheat and rice that produced much more grain, when given fertilizer and water, spread across Asia and Latin America. Harvests rose sharply, and the change was called the **Green Revolution**.",
+      "The plant scientist Norman Borlaug, whose wheat work began in Mexico, won the Nobel Peace Prize in 1970 “for having given a well-founded hope – the green revolution”.",
+      "People still argue about it: it fed hundreds of millions, but it also damaged soils and water and favored some farmers over others.",
+      {key:"The Green Revolution is a case of large gains and real costs, so the seminar question is how to weigh them."}
      ],
      builder:[
-      {list:[
-        "**Council record:** 12 elected terms, the latest January 2023–December 2024; next candidacy reported to be in the 2032 election for 2033–34 (Yomiuri, 2023).",
-        "**Budget:** 6.930% of the regular budget under the 2025–27 scale.",
-        "**Peacekeeping:** possible since the 1992 [[international-peace-cooperation-act|International Peace Cooperation Act]]; Cambodia was the first mission.",
-        "**People:** Ogata Sadako led the UN refugee agency (1991–2000); Iwasawa Yūji became President of the ICJ in 2025.",
-        "**[[enemy-state-clauses|“Enemy state” clauses]]:** the 2005 World Summit resolved to delete them; the Charter is unchanged."
-      ]}
+      "**Technology package.** Semi-dwarf high-yielding varieties (Borlaug’s wheat; IR8 rice, released by the International Rice Research Institute in the Philippines in 1966), plus fertilizer, irrigation, pesticides, credit and public research and extension.",
+      "**Defenders.** Prabhu Pingali (*PNAS*, 2012) summarized higher yields, lower real food prices, poverty reduction and land spared from clearing.",
+      "**Critics.** Vandana Shiva (*The Violence of the Green Revolution*, 1991) argued it damaged soils and diversity and created dependence on inputs; others stressed early gains to larger farmers, and falling groundwater in north-west India."
      ],
      pro:[
-      "**Reform politics.** The G4 face the Uniting for Consensus group (which includes South Korea and others) and the African Common Position (Unit 9, {{un-security-council-reform}}). China’s government has opposed a permanent seat for Japan; supporters cite Japan’s contributions.",
-      "**Interpretation.** Some scholars read Japan’s UN-centered diplomacy as a substitute for military power (civilian power); others as a way to legitimize a bigger security role (Ozawa’s normal nation).",
-      {tip:"For Council votes and statements, use UN press releases and meeting records, not only national summaries."}
+      "**Africa.** Why sub-Saharan Africa had no comparable revolution (diverse crops, rain-fed farming, weaker infrastructure and markets) is debated, as is whether foundation-led efforts such as the Alliance for a Green Revolution in Africa (founded 2006) repeat or adapt the Asian model.",
+      "**Political economy.** Historians link the Green Revolution to Cold War aims (preventing hunger-driven unrest) and to the developmental state in South and Southeast Asia (Units 1 and 16).",
+      "**Today.** Debates over agroecology, climate-resilient varieties and genetic technologies replay the same questions: who controls seeds, who bears risks, and how to count environmental costs.",
+      {tip:"Use the Green Revolution to practice balanced argument: one paragraph for each side’s best evidence, then your judgment and its limits."}
      ]
     },
-    related:["un-security-council-reform","japan-foreign-policy-schools","japan-development-diplomacy"],
-    read:[{book:"dbb", where:"Chapter 3, Section 1 “Efforts for Peace and Stability of Japan and the International Community”"}],
-    sources:[{t:"Diplomatic Bluebook 2025, “Japan’s Efforts at the United Nations”", url:"https://www.mofa.go.jp/policy/other/bluebook/2025/en_html/chapter3/c030105.html"}],
+    related:["famine-entitlements","water-governance","developmental-state-debate"],
+    sources:[{t:"Nobel Prize: Norman Borlaug, facts (Peace Prize 1970)", url:"https://www.nobelprize.org/prizes/peace/1970/borlaug/facts/"}],
     checked:"2026-11"},
 
-   {id:"japan-climate-energy-diplomacy", title:"Japan’s climate and energy diplomacy", aka:["Japan NDC","JCM","AZEC","GX","Fukushima treated water"], tags:["Japan","climate","energy"],
-    summary:"Japan’s emission targets, the Joint Crediting Mechanism, the Asia Zero Emission Community, GX, and the dispute over treated water from Fukushima Daiichi, with each position attributed.",
+   {id:"water-governance", title:"Water governance", aka:["WASH","Dublin Principles","human right to water","IWRM","water privatization"], tags:["development","environment","governance"],
+    summary:"How water and sanitation are governed: progress on Goal 6, the economic-good versus human-right debate, and integrated management.",
     levels:{
      starter:[
-      "Japan imports most of its energy, so climate policy and energy security are tightly linked.",
-      "Its targets: cut greenhouse-gas emissions by 46% by fiscal 2030 (aiming for 50%), 60% by 2035 and 73% by 2040, from 2013 levels, on the way to net zero by 2050.",
-      "Abroad, Japan funds low-carbon projects and counts some of the credits ([[joint-crediting-mechanism|JCM]]), and leads the [[azec|Asia Zero Emission Community]]. Environmental groups say some of this prolongs fossil fuels; the government says it fits Asia’s realities.",
-      {key:"Japan’s climate diplomacy is shaped by energy import dependence and by its role as a technology and finance provider in Asia."}
+      "Clean water and safe toilets prevent disease, save time (often women’s and girls’ time) and make schools and clinics work. Development workers call the field **WASH**: water, sanitation and hygiene.",
+      "Progress is real: between 2015 and 2024 the share of people with safely managed drinking water rose from 68% to 74%. But about 2.1 billion people still lack it, according to the UN’s 2026 report.",
+      {key:"Water governance is about who pays, who decides and who is left out, not only pipes."}
      ],
      builder:[
-      "**NDC (February 2025):** −60% by FY2035 and −73% by FY2040 versus FY2013; JCM credits of about 100 million tonnes of CO₂ by FY2030 and 200 million by FY2040, counted toward the target.",
-      "**[[green-transformation|GX]]:** transition bonds and a compulsory emissions trading scheme for large emitters (Unit 17).",
-      "**Coalitions:** Japan negotiates in the Umbrella Group of developed countries (Unit 17).",
-      "**[[alps-treated-water|Treated water]]:** releases since August 2023 after an IAEA review found the plan consistent with international safety standards; China’s government calls it “nuclear-contaminated water” and banned Japanese seafood from August 2023, began lifting the ban in June 2025 and halted imports again in November 2025."
+      "**Economic good.** The Dublin Statement (1992) said water has an economic value and should be recognized as an economic good, supporting pricing and private concessions in the 1990s.",
+      "**Backlash.** In Cochabamba, Bolivia, in 2000, protests against price rises under a privatized concession forced the contract out; the case became a symbol for critics of privatization.",
+      "**Human right.** On July 28, 2010, the General Assembly recognized a human right to water and sanitation (resolution 64/292), by vote; the Human Rights Council followed.",
+      "**Goal 6 (2015–2024).** Safely managed drinking water 68% → 74%; safely managed sanitation 48% → 58%; basic hygiene 66% → 80%."
      ],
      pro:[
-      "**Debates.** Climate analysts criticized the 2035 target as below a 1.5 °C pathway; the government calls it ambitious and “aligned with the global 1.5°C goal”. AZEC’s support for LNG and ammonia or hydrogen co-firing is praised by some partners as practical and criticized by environmental groups as delaying coal phase-out.",
-      "**Article 6.** The JCM is now a test case for cooperative approaches under the Paris Agreement: watch for rules on double counting and transparency (Unit 17).",
-      "**Science and politics.** In the treated-water dispute, keep the IAEA’s technical review separate from governments’ political reactions, and note that South Korea’s government accepted the review while many citizens protested.",
-      {tip:"Quote targets from the NDC text on the UNFCCC registry, with base year and fiscal-year basis."}
+      "**Integrated management.** Integrated water resources management (IWRM) coordinates water, land and users across a basin. Ostrom’s work on commons (Unit 17) shows that communities can govern water well under certain design conditions.",
+      "**Transboundary rivers.** Shared basins such as the Mekong, the Nile and the Indus raise questions of international law and security (Units 10 and 12).",
+      "**Evidence.** Research on public versus private provision is mixed; outcomes depend more on regulation, contracts and capacity than on ownership alone. Present each side’s cases.",
+      {tip:"For a case study, map the actors (ministry, utility, regulator, private operator, community groups) and follow the tariff: who pays what, and who is subsidized."}
      ]
     },
-    related:["energy-transition-politics","unfccc-regime","japan-development-diplomacy"],
-    sources:[{t:"Japan’s NDC (2035/2040), UNFCCC NDC registry, PDF", url:"https://unfccc.int/sites/default/files/2025-02/Japans%202035-2040%20NDC.pdf"}],
+    related:["commons-governance","green-revolution","humanitarian-development-nexus"],
+    sources:[{t:"UN: The human right to water and sanitation (International Decade for Action “Water for Life”)", url:"https://www.un.org/waterforlifedecade/human_right_to_water.shtml"},{t:"UN Statistics Division: SDG Report 2026", url:"https://unstats.un.org/sdgs/report/2026/"}],
     checked:"2026-11"},
 
-   {id:"analysing-japanese-foreign-policy", title:"Researching and writing about Japanese foreign policy", aka:["Japan seminar paper","sources on Japanese foreign policy"], tags:["Japan","methods","writing"],
-    summary:"A method for seminar papers on Japan’s foreign policy: questions, levels of analysis, primary and secondary sources, Japanese terms, and pitfalls such as national-character explanations.",
+   {id:"humanitarian-development-nexus", title:"The humanitarian–development–peace nexus", aka:["HDP nexus","triple nexus","New Way of Working","Grand Bargain"], tags:["development","humanitarian","peace"],
+    summary:"Efforts since 2016 to join up emergency relief, long-term development and peacebuilding, and the worries about humanitarian principles.",
     levels:{
      starter:[
-      "Writing about Japan’s foreign policy is like writing about any country’s: ask a clear question, use evidence, and weigh rival explanations.",
-      "Three habits matter especially. Read government documents as **claims**, not facts. Attribute every position on disputes and history. And avoid explaining policy by “Japanese culture” in general.",
-      {key:"Explain decisions by actors, institutions and pressures you can show, not by national character."}
+      "Emergency aid (food, shelter, medicine) is meant to save lives fast. Development aid builds schools, roads and institutions over years. But many crises last for a decade or more, so the two often work side by side in the same places.",
+      "The **nexus** is the idea that humanitarian, development and peace actors should plan and fund together, so that emergency help also reduces future need.",
+      {key:"The nexus tries to end the gap between saving lives today and building resilience for tomorrow."}
      ],
      builder:[
-      {table:[
-        ["Need","Sources"],
-        ["Decisions and positions","Cabinet decisions, Diplomatic Bluebook, *Defense of Japan*, press conferences"],
-        ["Domestic debate","Diet minutes (National Diet Library), party platforms, newspapers across the spectrum"],
-        ["Other countries’ views","Their foreign ministries, regional media, polls"],
-        ["Scholarship","*International Relations of the Asia-Pacific*, *The Pacific Review*, *Social Science Japan Journal*; Hook et al., *Japan’s International Relations*"]
-      ]},
-      "**Levels of analysis:** leaders and the Kantei; ministries, coalition partners and opinion; the alliance and the regional balance."
+      "**World Humanitarian Summit (Istanbul, May 2016).** The Grand Bargain (May 23, 2016) committed donors and agencies to reforms, including 25% of humanitarian funding to local and national responders “as directly as possible” by 2020, and closer engagement between humanitarian and development actors. The IASC’s Grand Bargain page lists 63 signatories (as of 2026).",
+      "**OECD DAC Recommendation (February 22, 2019).** Calls for joint analysis, coordinated programming that prioritizes prevention, and predictable, flexible, multi-year financing. It had 39 adherents as of March 2024: all DAC members and seven UN entities."
      ],
      pro:[
-      "**Design.** Pick one decision or period and two or three explanations (Lesson 1). Use process tracing (Unit 3): what would each explanation predict about timing, actors and arguments?",
-      "**Language.** Japanese sources reward even basic reading skills: official terms, Diet debates and newspaper editorials. Give the Japanese term and the official translation.",
-      "**Pitfalls.** National-character arguments; treating “Japan” as one actor; reading 2026 concerns back into 1960s decisions; quoting announcements as if adopted; using one country’s names for disputed places.",
-      {tip:"End with what would change your mind: the evidence that would support the explanation you rejected."}
+      "**The principles worry.** Humanitarian action rests on humanity, neutrality, impartiality and independence. Development and peace work usually go through governments. Where a government is party to a conflict, joining up can compromise access and trust.",
+      "**Localization link.** The nexus and localization share a premise: national and local actors are present before, during and after crises.",
+      "**Evidence.** Interim reviews report progress in analysis and planning, and slower change in financing. Treat these as self-assessments by the system and look for independent evaluations.",
+      {tip:"In a case study, ask which actor leads, whose analysis is used, and whether money is actually pooled or only plans are."}
      ]
     },
-    related:["japan-foreign-policy-schools","japan-and-neighbours"],
-    read:[{book:"dbb", where:"Chapter 1 “Overview of the International Situation and Outlook for Japan’s Diplomacy”"}],
-    sources:[{t:"Diplomatic Bluebook 2025 (Ministry of Foreign Affairs of Japan)", url:"https://www.mofa.go.jp/policy/other/bluebook/2025/en_html/index.html"}],
+    related:["famine-entitlements","participation-localisation","global-health-architecture","human-security"],
+    sources:[{t:"OECD Legal Instruments: DAC Recommendation on the Humanitarian-Development-Peace Nexus", url:"https://legalinstruments.oecd.org/public/doc/643/643.en.pdf"},{t:"IASC: The Grand Bargain", url:"https://interagencystandingcommittee.org/grand-bargain"}],
+    checked:"2026-11"},
+
+   {id:"project-cycle-logframe", title:"Project cycles, logframes and results", aka:["logical framework approach","LFA","logframe","ZOPP","results-based management"], tags:["development practice","methods","planning"],
+    summary:"The stages through which development projects pass, and the logframe matrix used to design and monitor them, with its critics.",
+    levels:{
+     starter:[
+      "A development project usually moves through a **cycle**: identify a problem, design a response, approve the money, carry it out, monitor it, evaluate it, and learn for next time.",
+      "The most common design tool is the **logframe**, a table with four rows (goal, purpose, outputs, activities) and four columns (summary, indicators, where the data come from, and assumptions). Read from the bottom up: if we do these activities and our assumptions hold, these results should follow.",
+      {key:"A logframe is a chain of “if… then…” claims. Its assumptions are where projects usually fail."}
+     ],
+     builder:[
+      "**Origins.** Prepared in 1969–70 by Leon Rosenberg and others for the US Agency for International Development; Germany’s aid agency developed a participatory variant called ZOPP (objectives-oriented project planning), and by the early 1990s versions were used by Nordic donors, the European Community and many others.",
+      "**Rows.** Goal (the long-term change), purpose or outcome (what the project is responsible for), outputs (what it delivers), activities (what it does).",
+      "**Columns.** Narrative summary; objectively verifiable indicators; means of verification; assumptions.",
+      "**Results-based management.** The wider practice of planning, budgeting and reporting around results; logframes and theories of change (Unit 8) are its main tools."
+     ],
+     pro:[
+      "**Critiques.** Des Gasper (2000) listed the “lock-frame” (matrices frozen at approval), “tunnel vision” (ignoring unintended effects), box-filling, and top-down imposition by donors. Others argue logframes suit simple, predictable projects but not complex social change.",
+      "**Responses.** Adaptive management, outcome mapping and theory-of-change approaches allow revision as a project learns. Many agencies now require a logframe and a theory of change together.",
+      {tip:"When reading a logframe, test each assumption: is it likely, can the project influence it, and is anyone monitoring it?"}
+     ]
+    },
+    related:["dac-evaluation-criteria","participation-localisation","writing-a-policy-brief"],
+    sources:[{t:"Des Gasper, “Logical Frameworks: Problems and Potentials” (2000)", url:"https://repub.eur.nl/pub/50949/Metis_165267.pdf"}],
+    checked:"2026-11"},
+
+   {id:"dac-evaluation-criteria", title:"Evaluation and the OECD-DAC criteria", aka:["DAC criteria","relevance, coherence, effectiveness, efficiency, impact, sustainability","impact evaluation","realist evaluation"], tags:["development practice","evaluation","methods"],
+    summary:"The six criteria most aid agencies use to evaluate interventions, and how evaluation methods fit evaluation questions.",
+    levels:{
+     starter:[
+      "How do you judge whether a development project was any good? Most agencies use six questions set by the OECD’s Development Assistance Committee: was it **relevant**, did it fit with other efforts (**coherence**), did it reach its objectives (**effectiveness**), did it use resources well (**efficiency**), what difference did it make (**impact**), and will the benefits last (**sustainability**)?",
+      {key:"Evaluation starts with a question; the criteria help choose the question, and the question decides the method."}
+     ],
+     builder:[
+      "**History.** First set out in 1991; revised in 2019, when coherence was added and definitions were updated.",
+      "**Two principles.** Apply the criteria thoughtfully to support useful evaluation, and do not apply them mechanistically. An evaluation may focus on a few.",
+      "**Types.** Formative (to improve while running) and summative (to judge at the end); process evaluations (was it implemented as planned?) and impact evaluations (did it cause the change?).",
+      "**Impact needs a counterfactual.** Randomized trials, difference-in-differences and other designs estimate what would have happened without the intervention (Units 3 and 16)."
+     ],
+     pro:[
+      "**Realist evaluation.** Pawson and Tilley’s *Realistic Evaluation* (1997) asks what works, for whom, in what circumstances and why, focusing on mechanisms and context.",
+      "**Politics of evaluation.** Evaluations are commissioned by the funders whose work they judge; independence, publication and learning vary. Southern evaluators and communities increasingly ask to set the questions as well as answer them.",
+      "**Using reports.** Many agencies publish evaluations online; they are excellent sources for research papers, provided you note who commissioned them and what methods they used.",
+      {tip:"Match criterion to method: effectiveness and impact need comparison groups; relevance and coherence need document analysis and interviews; sustainability needs follow-up after funding ends."}
+     ]
+    },
+    related:["project-cycle-logframe","development-rcts","regression-causal-inference","mixed-methods"],
+    sources:[{t:"OECD: Evaluation criteria", url:"https://www.oecd.org/en/topics/sub-issues/development-co-operation-evaluation-and-effectiveness/evaluation-criteria.html"}],
+    checked:"2026-11"},
+
+   {id:"participation-localisation", title:"Participation and localization", aka:["participatory development","participatory rural appraisal","PRA","shift the power","decolonizing aid","do no harm (aid)"], tags:["development practice","power","ethics"],
+    summary:"The movements to let communities shape development and to shift money and power to local organizations, with their critics.",
+    levels:{
+     starter:[
+      "Development projects used to be designed far away and delivered to people. **Participation** means involving the people affected in deciding what to do. **Localization** means giving local and national organizations more of the money and the decisions.",
+      "Both sound obviously good, which is why scholars examine them carefully: who actually speaks, who decides, and who controls the budget?",
+      {key:"Participation and localization are about power: they matter only if decisions really move."}
+     ],
+     builder:[
+      "**Chambers.** *Rural Development: Putting the Last First* (1983) and *Whose Reality Counts? Putting the First Last* (1997) argued that outsiders’ “development tourism” missed the poorest, and promoted participatory rural appraisal: community maps, seasonal calendars and wealth rankings made by local people.",
+      "**The critique.** Cooke and Kothari (eds.), *Participation: The New Tyranny?* (2001): participation can legitimize decisions already taken, reinforce local elites and silence dissent in the name of consensus.",
+      "**Localization.** The Grand Bargain (2016) set a target of 25% of humanitarian funding to local and national responders “as directly as possible” by 2020; independent reviews have found direct funding far below that. “Shift the power” and “decolonizing aid” campaigns argue the barriers are structural.",
+      "**Do no harm.** Mary B. Anderson’s *Do No Harm* (1999) asked agencies to map how aid acts as a divider or a connector in conflict."
+     ],
+     pro:[
+      "**Arguments against rapid localization.** Donors cite fiduciary risk, accountability to taxpayers and the capacity of small organizations; some local actors are themselves partisan in conflicts. Supporters reply that risk rules are designed for large international bodies and that capacity grows with funding.",
+      "**Links.** The local turn in peacebuilding (Unit 12), norm localization (Unit 2) and the anti-politics machine (Unit 16) offer theoretical tools.",
+      {tip:"Follow the money: what share of a program’s budget reaches local organizations directly, and who sets their priorities?"}
+     ]
+    },
+    related:["robert-chambers","humanitarian-development-nexus","project-cycle-logframe","fieldwork-ethics"],
+    sources:[{t:"Grand Bargain (final text, 23 May 2016)", url:"https://gblocalisation.ifrc.org/wp-content/uploads/2018/06/grand_bargain_final_22_may_final-2_0.pdf"}],
+    checked:"2026-11"},
+
+   {id:"robert-chambers", title:"Robert Chambers", aka:["Chambers"], tags:["thinker","development practice","participation"],
+    summary:"Development scholar and practitioner who championed participatory methods and asked “whose reality counts?”",
+    levels:{
+     starter:[
+      "Robert Chambers is a development researcher, long based at the Institute of Development Studies in the United Kingdom, with a background in biology, history and public administration. He is the best-known champion of **participatory** development.",
+      "His key point: outsiders, experts and officials often fail to see poverty clearly, because they visit the wrong places, at the wrong times, and talk to the wrong people. So he asked development to put “the last first”.",
+      {key:"Chambers asks development professionals to learn from poor people before deciding what they need."}
+     ],
+     builder:[
+      "**Key works.** *Rural Development: Putting the Last First* (1983) described the biases of “rural development tourism”: visiting places near roads, in the dry season, meeting men and the better-off. *Whose Reality Counts? Putting the First Last* (1997) turned the critique on professionals themselves.",
+      "**Methods.** He popularized participatory rural appraisal (PRA), later participatory learning and action: villagers make maps, timelines, seasonal calendars and wealth rankings, and analyze their own situation.",
+      "**Later work.** *Revolutions in Development Inquiry* (2008) reviews how the methods of development research changed from the 1970s onward. He has also worked on rural sanitation and hygiene, power, professionalism and the personal dimension of development."
+     ],
+     pro:[
+      "**Critics.** Cooke and Kothari’s *Participation: The New Tyranny?* (2001) argued that participatory methods can be captured by elites and used to legitimize outside agendas. Chambers accepted many of the warnings about misuse while defending the methods when done well.",
+      "**Legacy.** His insistence on reflexivity (see [[reflexivity]]) and on professionals’ blind spots connects to today’s debates about localization and decolonizing aid.",
+      {tip:"Use Chambers’s list of biases as a checklist for your own fieldwork plans: where, when and with whom will you be?"}
+     ]
+    },
+    related:["participation-localisation","fieldwork-ethics"],
+    sources:[{t:"Institute of Development Studies: Robert Chambers (profile)", url:"https://www.ids.ac.uk/people/robert-chambers/"}],
     checked:"2026-11"}
   ],
   terms:[
-   {id:"exclusively-defence-oriented-policy", term:"Exclusively defense-oriented policy", def:"Japan’s long-standing principle (専守防衛, senshu bōei) that force is used only in response to an attack, to the minimum needed, with no capabilities designed to threaten others.", codex:"japan-foreign-policy-schools"},
-   {id:"three-non-nuclear-principles", term:"Three Non-Nuclear Principles", def:"Japan’s policy of not possessing, not producing and not permitting the introduction of nuclear weapons, stated by Prime Minister Satō in 1967 and affirmed by a Diet resolution in 1971.", codex:"japan-foreign-policy-schools"},
-   {id:"one-percent-ceiling", term:"1% ceiling", def:"The guideline, set by the Miki cabinet in 1976 and dropped in 1987, of keeping defense spending to about 1% of GNP; the habit of spending around that level lasted much longer.", codex:"japan-defence-buildup"},
-   {id:"mercantile-realism", term:"Mercantile realism", def:"Heginbotham and Samuels’ (1998) argument that Japan pursued techno-economic security, treating technology and markets as core security interests.", codex:"japan-foreign-policy-schools"},
-   {id:"reluctant-realism", term:"Reluctant realism", def:"Michael Green’s (2001) description of Japan becoming more assertive and power-conscious after the Cold War, especially as China rose, though reluctantly.", codex:"japan-foreign-policy-schools"},
-   {id:"normal-nation", term:"Normal nation", def:"Ozawa Ichirō’s 1993 proposal (普通の国, futsū no kuni) that Japan take on international security roles, especially under the UN, as other states do; critics dispute the word “normal”.", codex:"japan-foreign-policy-schools"},
-   {id:"middle-power", term:"Middle power", def:"A state that is not a great power but has enough capacity to shape rules, often through coalitions and multilateral bodies. Soeya Yoshihide proposed it as a strategy for Japan (2005).", codex:"japan-foreign-policy-schools"},
-   {id:"comprehensive-security", term:"Comprehensive security", def:"The idea, set out by a study group for Prime Minister Ōhira in 1980, that security also means energy, food, economic stability and disaster preparedness. In this idea, they are pursued through diplomacy, aid and the alliance together.", codex:"japan-foreign-policy-schools"},
-   {id:"checkbook-diplomacy", term:"Checkbook diplomacy", def:"Critics’ label for contributing money instead of people, applied above all to Japan’s roughly 13 billion dollars for the 1990–91 Gulf War coalition.", codex:"japan-foreign-policy-schools"},
-   {id:"international-peace-cooperation-act", term:"International Peace Cooperation Act (1992)", def:"The law that first let the SDF join UN peacekeeping (first in Cambodia), under conditions such as a ceasefire, the parties’ consent and limited use of weapons.", codex:"japan-at-the-un"},
-   {id:"civilian-power", term:"Civilian power", def:"Hanns Maull’s (1990) term for states, such as Japan and West Germany, that pursue influence through trade, aid and institutions rather than military force.", codex:"japan-foreign-policy-schools"},
-   {id:"gaiatsu", term:"Gaiatsu", def:"“Outside pressure” (外圧), especially from the United States, which Kent Calder (1988) argued was the main trigger for change in Japan’s foreign economic policy.", codex:"japan-foreign-policy-schools"},
-   {id:"antimilitarism", term:"Antimilitarism (Japan)", def:"The postwar norm, traced by Katzenstein, Berger and Oros, of deep public and elite suspicion of military power, built after defeat and kept alive in law and politics.", codex:"japan-foreign-policy-schools"},
-   {id:"national-security-council-japan", term:"National Security Council (Japan)", def:"The council of the prime minister and key ministers created in December 2013, with a secretariat from 2014, to direct security policy from the Prime Minister’s Office.", codex:"japan-security-reforms-2014-15"},
-   {id:"proactive-contribution-to-peace", term:"Proactive Contribution to Peace", def:"The slogan (積極的平和主義) of Japan’s first National Security Strategy (2013): contributing more actively to international peace, not only staying out of war.", codex:"japan-security-reforms-2014-15"},
-   {id:"survival-threatening-situation", term:"Survival-threatening situation", def:"Under the 2015 legislation (存立危機事態), an armed attack on a country in a close relationship with Japan that threatens Japan’s survival; it allows limited collective self-defense under three conditions.", codex:"japan-security-reforms-2014-15"},
-   {id:"important-influence-situation", term:"Important influence situation", def:"Under the 2015 legislation (重要影響事態), a situation that could seriously affect Japan’s peace and security, in which the SDF may give logistic support to US and other forces without fighting.", codex:"japan-security-reforms-2014-15"},
-   {id:"legislation-for-peace-and-security", term:"Legislation for Peace and Security (2015)", def:"One new act and amendments to ten existing laws, passed on September 19, 2015, and in force from March 2016, that put the 2014 reinterpretation of Article 9 into law.", codex:"japan-security-reforms-2014-15"},
-   {id:"counterstrike-capability", term:"Counterstrike capability", def:"The government’s 2022 term (反撃能力) for the ability to strike an opponent’s territory with stand-off missiles after an armed attack, under the three conditions. The government says pre-emptive strikes are excluded.", codex:"japan-defence-buildup"},
-   {id:"three-security-documents", term:"The three security documents", def:"The National Security Strategy, National Defense Strategy and Defense Buildup Program adopted on December 16, 2022 (安保三文書); in 2026 the government began revising them ahead of schedule.", codex:"japan-defence-buildup"},
-   {id:"stand-off-defence", term:"Stand-off defense capability", def:"Missiles that can hit targets from beyond the reach of an enemy’s weapons, such as upgraded Type-12 missiles and US Tomahawks in Japan’s plans.", codex:"japan-defence-buildup"},
-   {id:"jjoc", term:"JSDF Joint Operations Command (JJOC)", def:"The permanent headquarters that commands the Ground, Maritime and Air Self-Defense Forces together, set up in 2025.", codex:"japan-defence-buildup"},
-   {id:"three-principles-defence-equipment", term:"Three Principles on Transfer of Defense Equipment and Technology", def:"The 2014 rules that replaced Japan’s near-ban on arms exports with case-by-case screening; revised several times, most recently in April 2026.", codex:"japan-arms-exports"},
-   {id:"five-categories-rule", term:"Five categories", def:"The 2014–2026 limit on exporting finished defense equipment to five purposes: rescue, transport, warning, surveillance and minesweeping; abolished in April 2026.", codex:"japan-arms-exports"},
-   {id:"gcap", term:"Global Combat Air Programme (GCAP)", def:"A next-generation fighter jet being developed jointly by Japan, the United Kingdom and Italy, announced in 2022.", codex:"japan-arms-exports"},
-   {id:"host-nation-support", term:"Host-nation support", def:"Japan’s payments toward the cost of stationing US forces (思いやり予算, “sympathy budget”; officially nicknamed the “alliance resilience budget” since 2022), such as base workers’ wages, utilities and facilities.", codex:"hosting-us-forces-japan"},
-   {id:"special-measures-agreement", term:"Special Measures Agreement (SMA)", def:"The US–Japan agreement, usually for five years, that fixes host-nation support; the one for fiscal 2022–2026 totals 1,055.1 billion yen and ends in March 2027.", codex:"hosting-us-forces-japan"},
-   {id:"futenma-relocation", term:"Futenma relocation", def:"The plan to close US Marine Corps Air Station Futenma in Ginowan, Okinawa, and build a replacement at Henoko, in Okinawa’s north. The national government supports it; Okinawa’s governors opposed it from 2014 to 2026.", codex:"hosting-us-forces-japan"},
-   {id:"saco", term:"SACO", def:"The US–Japan Special Action Committee on Okinawa, set up after a 1995 rape case caused mass protests. Its 1996 final report agreed to return Futenma and other land once replacements were built.", codex:"hosting-us-forces-japan"},
-   {id:"southwest-islands-defence", term:"Southwest islands defense", def:"Japan’s build-up of SDF units and missile sites on islands between Kyushu and Taiwan, such as Amami, Miyako, Ishigaki and Yonaguni.", codex:"hosting-us-forces-japan"},
-   {id:"reciprocal-access-agreement", term:"Reciprocal Access Agreement (RAA)", def:"An agreement setting the legal rules for one country’s forces visiting the other for training and exercises; Japan’s include those with Australia, the UK and the Philippines. It is not a basing or mutual defense treaty.", codex:"japan-security-partnerships"},
-   {id:"acsa", term:"ACSA", def:"Acquisition and Cross-Servicing Agreement: lets two militaries supply each other with fuel, food, transport and other logistics during exercises and operations.", codex:"japan-security-partnerships"},
-   {id:"official-security-assistance", term:"Official Security Assistance (OSA)", def:"Japan’s grant program, created in April 2023 and separate from ODA, that provides equipment such as radars and patrol boats to partners’ armed forces.", codex:"japan-security-partnerships"},
-   {id:"security-latticework", term:"Security latticework", def:"The web of direct ties among US allies and partners (for example Japan–Australia or Japan–Philippines), added on top of the older hub-and-spoke system.", codex:"japan-security-partnerships"},
-   {id:"economic-security-promotion-act", term:"Economic Security Promotion Act (2022)", def:"Japan’s May 2022 law with four pillars: stable supply of critical materials, secure critical infrastructure, support for critical technologies and secret patents for sensitive inventions.", codex:"japan-economic-security"},
-   {id:"security-clearance-system", term:"Security clearance system (economic security)", def:"A 2024 Japanese law that vets people who handle sensitive economic security information, partly to make joint work with allies easier.", codex:"japan-economic-security"},
-   {id:"japan-china-joint-communique", term:"Japan–China Joint Communiqué (1972)", def:"The September 29, 1972, statement normalizing relations: Japan recognized the PRC government as China’s sole legal government and said it “fully understands and respects” the PRC’s position on Taiwan.", codex:"japan-china-relations"},
-   {id:"japan-china-peace-treaty", term:"Treaty of Peace and Friendship (1978)", def:"The 1978 Japan–China treaty that confirmed the 1972 principles and included a clause opposing “hegemony”.", codex:"japan-china-relations"},
-   {id:"mutually-beneficial-strategic-relationship", term:"Mutually beneficial strategic relationship", def:"The formula, agreed in 2006 and set out in a 2008 joint statement, under which Japan and China pledged to cooperate on shared interests despite their differences.", codex:"japan-china-relations"},
-   {id:"seirei-keinetsu", term:"Cold politics, hot economics", def:"A phrase (政冷経熱, seirei keinetsu) for relations in which political ties are poor while trade and investment stay strong, used especially of Japan and China.", codex:"japan-china-relations"},
-   {id:"senkaku-diaoyu-islands", term:"Senkaku / Diaoyu / Diaoyutai Islands", def:"Uninhabited islands in the East China Sea, administered by Japan (Senkaku) and claimed by the PRC (Diaoyu Dao) and by Taiwan (Diaoyutai); Japan says no territorial dispute exists.", codex:"japan-china-relations"},
-   {id:"air-defence-identification-zone", term:"Air defense identification zone (ADIZ)", def:"An area of airspace in which a state asks aircraft to identify themselves; China declared one over the East China Sea, including the Senkakus, in 2013. An ADIZ is not sovereign airspace.", codex:"japan-china-relations"},
-   {id:"treaty-on-basic-relations-1965", term:"Treaty on Basic Relations (1965)", def:"The 1965 treaty that established diplomatic relations between Japan and the Republic of Korea.", codex:"japan-korea-relations"},
-   {id:"claims-agreement-1965", term:"Claims Agreement (1965)", def:"The agreement signed with the 1965 treaty under which Japan provided grants and loans and both sides declared property and claims problems settled “completely and finally”. How far it covers individual claims is disputed.", codex:"japan-korea-relations"},
-   {id:"forced-labour-rulings", term:"Forced-labor rulings (2018)", def:"South Korean Supreme Court judgments of 2018 ordering Japanese firms to compensate Koreans mobilized for wartime labor; Japan’s government says they breach the 1965 agreement.", codex:"japan-korea-relations"},
-   {id:"third-party-compensation", term:"Third-party compensation plan (2023)", def:"South Korea’s March 2023 plan under which a Korean government-backed foundation pays the plaintiffs from voluntary donations instead of the Japanese defendant firms.", codex:"japan-korea-relations"},
-   {id:"shuttle-diplomacy", term:"Shuttle diplomacy", def:"Regular reciprocal visits between leaders; Japan and South Korea restored theirs in 2023 and continued them under Presidents Yoon and Lee.", codex:"japan-korea-relations"},
-   {id:"gsomia", term:"GSOMIA", def:"General Security of Military Information Agreement: a pact for sharing classified military intelligence. Japan and South Korea signed one in 2016, nearly let it lapse in 2019 and fully normalized it in 2023.", codex:"japan-korea-relations"},
-   {id:"takeshima-dokdo", term:"Takeshima / Dokdo", def:"Small islets in the Sea of Japan (East Sea in Korean usage), administered by South Korea (Dokdo) and claimed by Japan (Takeshima); South Korea says there is no dispute.", codex:"japan-korea-relations"},
-   {id:"abduction-issue", term:"Abduction issue", def:"North Korea’s abduction of Japanese citizens in the 1970s and 1980s. Japan officially identifies 17 abductees, of whom five returned in 2002. It rejects North Korea’s claim that the issue is resolved.", codex:"japan-north-korea-relations"},
-   {id:"pyongyang-declaration", term:"Japan–DPRK Pyongyang Declaration (2002)", def:"The statement signed at the September 17, 2002, summit of Koizumi Jun’ichirō and Kim Jong Il, setting out steps toward normalizing relations; it has not been implemented.", codex:"japan-north-korea-relations"},
-   {id:"northern-territories", term:"Northern Territories / Southern Kurils", def:"Etorofu (Iturup), Kunashiri (Kunashir), Shikotan and the Habomai islets, administered by Russia since 1945 and claimed by Japan, which calls them its Northern Territories.", codex:"japan-russia-relations"},
-   {id:"joint-declaration-1956", term:"Japan–Soviet Joint Declaration (1956)", def:"The 1956 declaration that ended the state of war and restored relations. In it, the Soviet Union agreed to hand over Habomai and Shikotan after a peace treaty, which has never been signed.", codex:"japan-russia-relations"},
-   {id:"request-based-principle", term:"Request-based principle", def:"The long-standing practice that Japanese aid projects start from a partner government’s request, in the spirit of supporting “self-help”.", codex:"japan-development-diplomacy"},
-   {id:"offer-type-cooperation", term:"Offer-type cooperation", def:"An approach in the 2023 Development Cooperation Charter in which Japan proactively proposes cooperation packages built on its own strengths, instead of only responding to requests.", codex:"japan-development-diplomacy"},
-   {id:"quality-infrastructure", term:"Quality infrastructure", def:"Infrastructure judged on life-cycle cost, resilience to disasters, social and environmental standards and debt sustainability, not just price; promoted by Japan and endorsed in G20 principles in 2019.", codex:"japan-development-diplomacy"},
-   {id:"enemy-state-clauses", term:"“Enemy state” clauses", def:"References in Articles 53, 77 and 107 of the UN Charter to states that fought the Allies in the Second World War. The 2005 World Summit resolved to delete them, but the Charter has not been amended.", codex:"japan-at-the-un"},
-   {id:"joint-crediting-mechanism", term:"Joint Crediting Mechanism (JCM)", def:"A Japanese scheme that funds low-carbon projects in partner countries and counts part of the emission reductions toward Japan’s own target. It is now run as cooperation under Article 6 of the Paris Agreement.", codex:"japan-climate-energy-diplomacy"},
-   {id:"azec", term:"Asia Zero Emission Community (AZEC)", def:"A Japan-led framework launched in 2023 with Australia and Southeast Asian partners to cooperate on decarbonization through pathways suited to each country.", codex:"japan-climate-energy-diplomacy"},
-   {id:"alps-treated-water", term:"ALPS-treated water", def:"Water from the damaged Fukushima Daiichi nuclear plant, treated by the Advanced Liquid Processing System and diluted before release into the sea from August 2023. China calls it “nuclear-contaminated water”.", codex:"japan-climate-energy-diplomacy"},
-   {id:"green-transformation", term:"Green Transformation (GX)", def:"Japan’s policy, set in law in 2023, for decarbonizing the economy while keeping energy supply stable and industry competitive, funded partly by transition bonds.", codex:"japan-climate-energy-diplomacy"}
-  ],
-  checkpoint:["e4u18-q02","e4u18-q06","e4u18-q11","e4u18-q14","e4u18-q17","e4u18-q21","e4u18-q24","e4u18-q29","e4u18-q32","e4u18-q36","e4u18-q39","e4u18-q44"],
-  cpBank:[
-   {id:"e4u18-cp01", lesson:"e4u18-l1", level:1, q:"A policy paper treats stable gas imports, food stockpiles and earthquake preparedness as security issues, to be pursued through diplomacy, aid and the alliance together. Which Japanese idea does it echo?", options:[
-     {t:"The exclusively defense-oriented policy", why:"That principle limits the use of force to responding to an attack. It does not widen security to energy or food."},
-     {t:"Comprehensive security", ok:true, why:"Yes. Ōhira’s study group (1980) defined security to include energy, food, economic stability and disaster preparedness."},
-     {t:"The normal-nation idea", why:"Ozawa’s normal nation means taking on international security duties, especially under the UN."},
-     {t:"Checkbook diplomacy", why:"That was critics’ label for paying money without sending personnel in the Gulf War."}]},
-   {id:"e4u18-cp02", lesson:"e4u18-l1", level:2, q:"An analyst argues: “Once economic weight stopped guaranteeing influence, and a neighbor’s power grew, Tokyo became more assertive and independent, but only reluctantly.” Whose explanation is this?", options:[
-     {t:"Michael Green’s reluctant realism", ok:true, why:"Right. Green (2001) argued that these pressures pushed Japan toward a more assertive realism, reluctantly."},
-     {t:"Heginbotham and Samuels’ mercantile realism", why:"Mercantile realism stresses techno-economic security. It treats technology and markets as core security interests."},
-     {t:"Kent Calder’s reactive state", why:"The reactive-state view says policy moved mainly under outside pressure, above all from Washington."},
-     {t:"Hanns Maull’s civilian power", why:"Maull argued Japan chose trade and institutions over force; he did not describe a turn to assertiveness."}]},
-   {id:"e4u18-cp03", lesson:"e4u18-l1", level:3, q:"A paper concludes that Japan “has remilitarized” because the law now allows limited collective self-defense. Drawing on Lessons 1 and 2, which objection is strongest?", options:[
-     {t:"The relevant law has not changed since 1960, so nothing new has happened in Japan at all", why:"The 2014 decision and 2015 laws did change what Japan may legally do. The question is what that change shows."},
-     {t:"Only public opinion polls matter, so changes in the law are beside the point", why:"No single indicator settles it. The lesson asks you to use several and say why."},
-     {t:"Law is one indicator; capability, deployments and spending can move at other speeds", ok:true, why:"Yes. Scholars disagree partly about indicators, and Lesson 2 asks you to separate what Japan can legally do, can do and has done."},
-     {t:"The objection fails: any change in security law is proof of remilitarization", why:"This is the paper’s own error. Liff and Oros read the same changes as incremental or as renegotiated identity."}]},
-   {id:"e4u18-cp04", lesson:"e4u18-l2", level:1, q:"In a debate on raising defense spending, an economist asks how a country with high public debt will pay for permanent increases. Which of the lesson’s four cases is this?", options:[
-     {t:"The deterrence case", why:"The deterrence case argues that credible capabilities make war less likely. It is not about how to pay."},
-     {t:"The security-dilemma case", why:"That case warns that one side’s defense looks like a threat to the other."},
-     {t:"The constitutional and democratic case", why:"That case is about how changes were made: by reinterpretation rather than amendment."},
-     {t:"The fiscal case", ok:true, why:"Right. The fiscal case asks how permanent increases will be funded; the government has linked part of it to tax measures and spending reviews."}]},
-   {id:"e4u18-cp05", lesson:"e4u18-l2", level:2, q:"An armed attack on a country in a close relationship with Japan threatens Japan’s survival. But other appropriate means to repel the attack are still available. Under the 2014 conditions, may Japan use force?", options:[
-     {t:"Yes, because the first condition is met", why:"All three conditions must be met, not just the first."},
-     {t:"No, because the second condition (no other appropriate means) is not met", ok:true, why:"Yes. Force is allowed only when there is no other appropriate means to repel the attack and protect the people."},
-     {t:"Yes, because collective self-defense has no limits at all after the 2014 decision", why:"The 2014 decision allows only limited collective self-defense, under three strict conditions."},
-     {t:"No, because Japan may never use force for another country", why:"Since 2014, limited collective self-defense is possible when all three conditions are met."}]},
-   {id:"e4u18-cp06", lesson:"e4u18-l2", level:2, q:"Why did changing the official reading of Article 9 become the main route to changing Japan’s security policy? Use Lessons 1 and 2.", options:[
-     {t:"Because Article 9 of the Constitution was formally amended by referendum in 2014", why:"The Constitution has not been amended. The 2014 change was a cabinet reinterpretation."},
-     {t:"Because the 1960 US alliance treaty requires Japan to reinterpret Article 9 every few years", why:"The 1960 treaty text has never changed and does not require reinterpretation."},
-     {t:"Because the Cabinet Legislation Bureau’s readings worked like case law, so new readings set new limits", ok:true, why:"Right. Each reading built on earlier Diet answers, so a new interpretation, as in 2014, was the route to new policy."},
-     {t:"Because the UN Security Council ordered Japan to accept collective self-defense", why:"No UN body ordered this; it was a domestic decision."}]},
-   {id:"e4u18-cp07", lesson:"e4u18-l3", level:1, q:"Japanese commentators worry that if a crisis breaks out over Taiwan, Japan could be dragged into a war the United States is fighting. Which of Snyder’s fears is this?", options:[
-     {t:"Abandonment", why:"Abandonment is the fear that the ally will not help. Here the fear is being pulled into the ally’s war."},
-     {t:"Gaiatsu", why:"Gaiatsu means outside pressure on policy, not a fear about alliance commitments."},
-     {t:"Entrapment", ok:true, why:"Yes. Entrapment is the fear of being dragged into an ally’s war; the lesson notes a Taiwan crisis raises it."},
-     {t:"The security dilemma", why:"The security dilemma is about rivals misreading each other’s defense. This worry is about the ally."}]},
-   {id:"e4u18-cp08", lesson:"e4u18-l3", level:2, q:"In cost-sharing talks, one side’s officials stress how much Japan pays per US soldier. The other side’s officials stress the land, the risk and the capabilities Japan provides. What does the lesson say about this?", options:[
-     {t:"Only the money measure is valid, because it can be counted", why:"The lesson treats both measures as real. Each side tends to choose the one that favors it."},
-     {t:"Each side tends to pick the measure, money or contributions, that favors it", ok:true, why:"Right. One argument counts money; the other counts territory, risk and capabilities."},
-     {t:"Only contributions count, because host-nation support ended", why:"Host-nation support continues under Special Measures Agreements."},
-     {t:"The two sides agree, because both measures always give exactly the same answer", why:"The measures can point in different directions, which is why each side picks its own."}]},
-   {id:"e4u18-cp09", lesson:"e4u18-l3", level:3, q:"A student writes: “Japan’s economic security policy is completely new, starting with the 2022 law.” Drawing on Lessons 1 and 3, which correction is best?", options:[
-     {t:"It echoes comprehensive security (1980) and mercantile realism’s techno-economic security", ok:true, why:"Yes. The lesson links today’s economic security to the 1980 comprehensive security idea. Mercantile realism also treated technology and markets as security interests."},
-     {t:"Japan never treated supply chains, energy or other resources as a security issue before 2022", why:"The oil shocks of the 1970s already showed Japan’s exposure and led to the comprehensive security report."},
-     {t:"Economic security is only about weapons exports, not materials or technology", why:"The 2022 law’s pillars are critical materials, infrastructure, technologies and secret patents, not weapons exports."},
-     {t:"The 2022 law began by repealing the Three Non-Nuclear Principles of 1967", why:"The law has nothing to do with nuclear principles; it concerns economic security."}]},
-   {id:"e4u18-cp10", lesson:"e4u18-l4", level:2, q:"Writing about Takeshima/Dokdo, which statement is a fact that both governments refer to, rather than a disputed claim?", options:[
-     {t:"The islets are inherent Japanese territory", why:"This is Japan’s government’s claim; South Korea rejects it."},
-     {t:"There is no territorial dispute over the islets at all", why:"This is South Korea’s government’s position; Japan says there is a dispute and has proposed going to the ICJ."},
-     {t:"In 1905 Japan took a step to incorporate the islets", ok:true, why:"Right. Japan cites the 1905 incorporation; South Korea calls that step part of colonization. The event is shared; its meaning is disputed."},
-     {t:"The 1905 step was lawful", why:"Whether it was lawful is exactly what is disputed, so it must be attributed."}]},
-   {id:"e4u18-cp11", lesson:"e4u18-l4", level:3, q:"A paper says South Korea’s March 2023 compensation plan “settled the forced-labor issue for good”. Which revision best fits the evidence in the lesson?", options:[
-     {t:"Keep it: Japanese firms paid all the plaintiffs in full, so the issue is closed", why:"Under the plan, a Korean government-backed foundation paid from voluntary donations, without Japanese firms paying."},
-     {t:"Say the plan was rejected by both governments and shuttle diplomacy ended", why:"Both governments embraced it: shuttle diplomacy resumed and the export dispute ended."},
-     {t:"Say the plan was imposed on both countries by a ruling of the International Court of Justice", why:"The ICJ played no part; it was a decision of the Yoon government."},
-     {t:"It restored ties, but most Koreans polled opposed it and some victims refused payment", ok:true, why:"Yes. The thaw was real, yet a Gallup Korea poll found 59% opposed, and some plaintiffs refused the payments."}]},
-   {id:"e4u18-cp12", lesson:"e4u18-l5", level:3, q:"Japan gives coastal radars to a partner country’s navy. A critic says this breaks the Development Cooperation Charter’s non-military rule. Drawing on Lessons 3 and 5, what is the most accurate reply?", options:[
-     {t:"The critic is right: the Charter was amended to allow aid to armed forces", why:"The Charter still keeps ODA non-military. Support for armed forces goes through a separate channel."},
-     {t:"Such grants go through Official Security Assistance, a channel separate from ODA", ok:true, why:"Right. OSA (from April 2023) is kept apart from development aid, and the lesson attributes the blurring concern to some NGOs and scholars."},
-     {t:"Radars are not defense equipment, so no rule on transfers applies to them", why:"Radars for armed forces are exactly the kind of equipment OSA provides, under its own rules."},
-     {t:"Japan cannot give any equipment to foreign armed forces under any of its current rules", why:"OSA was created precisely to provide equipment such as coastal radars to partners’ armed forces."}]}
+   {id:"open-working-group", term:"Open Working Group (OWG) on the SDGs", def:"The General Assembly body that drafted the SDGs in 2013–14: 30 seats shared by 70 countries; it proposed 17 goals and 169 targets on July 19, 2014.", codex:"sdg-negotiations"},
+   {id:"agenda-2030", term:"2030 Agenda for Sustainable Development", def:"The plan adopted by all UN members on September 25, 2015 (resolution 70/1), containing the 17 SDGs, their 169 targets, and commitments on implementation and review.", codex:"sdg-negotiations"},
+   {id:"leave-no-one-behind", term:"Leave no one behind", def:"The 2030 Agenda’s pledge that no group should be excluded from progress, and that the furthest behind should be reached first.", codex:"sdg-negotiations"},
+   {id:"universality-sdgs", term:"Universality (of the SDGs)", def:"The principle that the SDGs apply to every country, rich and poor, unlike the MDGs, which were aimed at developing countries.", codex:"sdg-negotiations"},
+   {id:"sdg-integration", term:"Integration (of the SDGs)", def:"The idea that the goals are “integrated and indivisible”: progress on one depends on others, so targets can reinforce or constrain each other.", codex:"sdg-critiques"},
+   {id:"five-ps", term:"Five Ps", def:"The 2030 Agenda’s grouping of its aims under people, planet, prosperity, peace and partnership.", codex:"sdg-negotiations"},
+   {id:"means-of-implementation", term:"Means of implementation", def:"The money, technology, trade, capacity-building and partnerships needed to reach the SDGs; covered by Goal 17 and by targets within each goal.", codex:"sdg-negotiations"},
+   {id:"sdg-target", term:"SDG target", def:"One of the 169 specific aims under the 17 goals, often with a date and a number, such as target 3.8 on universal health coverage.", codex:"sdg-indicator-framework"},
+   {id:"sdg-indicator", term:"SDG indicator", def:"A measure used to track a target; the global framework has 234 unique indicators as of 2026.", codex:"sdg-indicator-framework"},
+   {id:"iaeg-sdgs", term:"IAEG-SDGs", def:"The Inter-agency and Expert Group on SDG Indicators: national statistical offices that develop and refine the indicators under the UN Statistical Commission.", codex:"sdg-indicator-framework"},
+   {id:"indicator-tier", term:"Indicator tier", def:"A classification of SDG indicators: Tier I has an agreed method and regular data for most countries; Tier II has an agreed method but irregular data.", codex:"sdg-indicator-framework"},
+   {id:"custodian-agency", term:"Custodian agency", def:"The international organization responsible for an SDG indicator’s method and for compiling comparable national data, such as FAO for undernourishment.", codex:"sdg-indicator-framework"},
+   {id:"data-disaggregation", term:"Data disaggregation", def:"Breaking statistics down by groups such as sex, age, income, disability, migratory status and location, to see who is left behind.", codex:"sdg-indicator-framework"},
+   {id:"sdg-data-gap", term:"SDG data gap", def:"The lack of regular, reliable data for many indicators and groups, which makes progress hard to assess.", codex:"sdg-indicator-framework"},
+   {id:"hlpf", term:"High-level Political Forum (HLPF)", def:"The UN forum, created in 2013, that reviews SDG progress every July under ECOSOC and every four years at summit level under the General Assembly.", codex:"hlpf-vnr"},
+   {id:"voluntary-national-review", term:"Voluntary national review (VNR)", def:"A government’s self-assessment of its SDG progress, presented at the HLPF; 437 had been presented by July 2026.", codex:"hlpf-vnr"},
+   {id:"voluntary-local-review", term:"Voluntary local review (VLR)", def:"A city’s or region’s self-assessment of SDG progress, with no official status; the first were released in 2018.", codex:"sdg-localisation"},
+   {id:"sdg-localisation", term:"SDG localization", def:"Adapting the SDGs to local and regional plans, budgets and data, and reporting on them locally.", codex:"sdg-localisation"},
+   {id:"sdg-index", term:"SDG Index", def:"The SDSN’s composite score of each country’s SDG performance, built by rescaling indicators to 0–100 and averaging them with equal weight per goal.", codex:"sdg-indicator-framework"},
+   {id:"international-spillovers", term:"International spillovers", def:"Effects of one country’s consumption, trade, finance or security policies on other countries’ ability to reach the SDGs.", codex:"sdg-indicator-framework"},
+   {id:"goodharts-law", term:"Goodhart’s law", def:"The observation that when a measure becomes a target, it stops being a good measure, because people change behavior to hit the number.", codex:"sdg-indicator-framework"},
+   {id:"sdg-washing", term:"SDG-washing", def:"Using SDG language or logos to present business as usual as sustainable development, without real change.", codex:"sdg-critiques"},
+   {id:"women-in-development", term:"Women in Development (WID)", def:"The 1970s approach, inspired by Boserup, that sought to integrate women into development projects, often on efficiency grounds.", codex:"wid-wad-gad"},
+   {id:"women-and-development", term:"Women and Development (WAD)", def:"A Marxist-feminist response to WID: women were always part of development, but on unequal terms within the global economy.", codex:"wid-wad-gad"},
+   {id:"gender-and-development", term:"Gender and Development (GAD)", def:"The approach, from the 1980s, that analyzes power relations between women and men and the institutions that reproduce them.", codex:"wid-wad-gad"},
+   {id:"practical-strategic-gender-needs", term:"Practical and strategic gender needs", def:"Moser’s planning distinction (1989), building on Molyneux: needs arising within women’s current roles, versus needs to change unequal gender relations.", codex:"wid-wad-gad"},
+   {id:"gender-mainstreaming", term:"Gender mainstreaming", def:"Assessing the effects on women and men of every policy and program; made official strategy by the Beijing Platform for Action (1995).", codex:"wid-wad-gad"},
+   {id:"womens-empowerment", term:"Empowerment (Kabeer)", def:"The expansion of people’s ability to make strategic life choices where this ability was previously denied, studied through resources, agency and achievements.", codex:"womens-empowerment"},
+   {id:"unpaid-care-work", term:"Unpaid care work", def:"Caring for people and households without pay (cooking, cleaning, child and elder care); not counted in GDP and done mostly by women.", codex:"unpaid-care-work"},
+   {id:"triple-r-framework", term:"Recognize, reduce, redistribute (the three Rs)", def:"A policy framework, associated with Diane Elson, for unpaid care: count it, cut its drudgery, and share it more fairly.", codex:"unpaid-care-work"},
+   {id:"time-use-survey", term:"Time-use survey", def:"A survey in which people record how they spend their time over a day, used to measure unpaid work.", codex:"unpaid-care-work"},
+   {id:"microfinance", term:"Microfinance", def:"Financial services (loans, savings, insurance, payments) for people without access to ordinary banks.", codex:"microfinance"},
+   {id:"microcredit", term:"Microcredit", def:"Small loans without collateral, often to women in groups, popularized by the Grameen Bank in Bangladesh.", codex:"microfinance"},
+   {id:"joint-liability", term:"Joint liability (group lending)", def:"A lending method in which members of a small group are responsible for each other’s repayments, replacing collateral with peer pressure.", codex:"microfinance"},
+   {id:"food-security", term:"Food security", def:"A situation in which all people, at all times, have physical and economic access to sufficient, safe and nutritious food for an active and healthy life (World Food Summit, 1996).", codex:"famine-entitlements"},
+   {id:"food-sovereignty", term:"Food sovereignty", def:"The right of peoples to define their own food and farming policies, put forward by La Vía Campesina in 1996 as a rival to food security.", codex:"famine-entitlements"},
+   {id:"entitlement-approach", term:"Entitlement approach", def:"Sen’s analysis of famine (1981): people starve when they lose command over food through what they own, produce, earn, trade or receive, not only when food runs short.", codex:"famine-entitlements"},
+   {id:"ipc-classification", term:"IPC (Integrated Food Security Phase Classification)", def:"A five-phase scale for food insecurity; Phase 5, Famine, requires thresholds for food gaps, child malnutrition and deaths, checked by a Famine Review Committee.", codex:"famine-entitlements"},
+   {id:"green-revolution", term:"Green Revolution", def:"The spread, from the mid-1960s, of high-yielding wheat and rice with fertilizer and irrigation across Asia and Latin America.", codex:"green-revolution"},
+   {id:"high-yielding-variety", term:"High-yielding variety (HYV)", def:"A crop variety bred to produce much more grain when given fertilizer and water, such as IR8 rice (1966).", codex:"green-revolution"},
+   {id:"iwrm", term:"Integrated water resources management (IWRM)", def:"Coordinated management of water, land and related resources across a basin, balancing users and ecosystems.", codex:"water-governance"},
+   {id:"human-right-to-water", term:"Human right to water and sanitation", def:"Recognized by the UN General Assembly on July 28, 2010 (resolution 64/292): everyone’s right to safe, sufficient, affordable water and sanitation.", codex:"water-governance"},
+   {id:"wash", term:"WASH", def:"Water, sanitation and hygiene: the field of development work on drinking water, toilets and handwashing.", codex:"water-governance"},
+   {id:"universal-health-coverage", term:"Universal health coverage (UHC)", def:"Everyone getting the health services they need without financial hardship; SDG target 3.8.", codex:"global-health-architecture"},
+   {id:"primary-health-care", term:"Primary health care", def:"Essential, community-based health care as the first point of contact, made the route to “health for all” by the Alma-Ata Declaration (1978).", codex:"global-health-architecture"},
+   {id:"hdp-nexus", term:"Humanitarian–development–peace nexus", def:"Joint analysis, planning and financing across humanitarian, development and peace actors; the subject of an OECD DAC Recommendation (2019).", codex:"humanitarian-development-nexus"},
+   {id:"grand-bargain", term:"Grand Bargain", def:"An agreement among donors and aid agencies launched at the World Humanitarian Summit (May 2016) to make humanitarian aid more efficient and more local.", codex:"humanitarian-development-nexus"},
+   {id:"aid-localisation", term:"Localization (of aid)", def:"Shifting funding, decisions and leadership to local and national organizations; the Grand Bargain set a 25% target for 2020.", codex:"participation-localisation"},
+   {id:"project-cycle", term:"Project cycle", def:"The stages of a development project: identification, design, approval, implementation, monitoring and evaluation, with lessons fed back.", codex:"project-cycle-logframe"},
+   {id:"logical-framework", term:"Logical framework (logframe)", def:"A four-by-four matrix of goal, purpose, outputs and activities, with indicators, sources of evidence and assumptions; first prepared for USAID in 1969–70.", codex:"project-cycle-logframe"},
+   {id:"results-based-management", term:"Results-based management", def:"Planning, budgeting and reporting organized around intended results rather than activities or spending.", codex:"project-cycle-logframe"},
+   {id:"dac-criteria", term:"DAC evaluation criteria", def:"The OECD Development Assistance Committee’s six criteria (relevance, coherence, effectiveness, efficiency, impact, sustainability), revised in 2019.", codex:"dac-evaluation-criteria"},
+   {id:"formative-summative-evaluation", term:"Formative and summative evaluation", def:"Formative evaluation improves a program while it runs; summative evaluation judges its results at the end.", codex:"dac-evaluation-criteria"},
+   {id:"participatory-rural-appraisal", term:"Participatory rural appraisal (PRA)", def:"Methods, championed by Robert Chambers, in which local people map, rank and analyze their own situation so outsiders learn from them.", codex:"participation-localisation"},
+   {id:"safeguarding-aid", term:"Safeguarding (in aid)", def:"Policies to prevent harm, especially sexual exploitation and abuse, by aid workers and organizations to the people they serve.", codex:"participation-localisation"}
   ],
   bank:[
    /* ---- Lesson 1 ---- */
-   {id:"e4u18-q01", lesson:"e4u18-l1", level:1, q:"What did the Three Non-Nuclear Principles commit Japan to?", options:[
-     {t:"Not possessing, making or letting in nuclear weapons", ok:true, why:"Right: not possessing, not producing and not permitting the introduction of nuclear weapons, stated by Satō in 1967 and affirmed by the Diet in 1971."},
-     {t:"Not using nuclear power for electricity", why:"Japan has used nuclear power since the 1960s; the principles concern weapons."},
-     {t:"Leaving the US nuclear umbrella", why:"Japan relies on US extended deterrence."},
-     {t:"Signing the Treaty on the Prohibition of Nuclear Weapons", why:"Japan has not joined that treaty."}]},
-   {id:"e4u18-q02", lesson:"e4u18-l1", level:2, q:"Kenji argues that Japan’s 1992 peacekeeping law happened mainly because Washington and other governments criticized Japan’s money-only role in the Gulf War. Which explanation is he using?", options:[
-     {t:"The reactive-state argument", ok:true, why:"Right: the reactive-state (gaiatsu) argument. Outside pressure is the trigger in Calder’s account."},
-     {t:"Mercantile realism", why:"That stresses techno-economic security as Japan’s own strategy."},
-     {t:"Antimilitarist norms after defeat", why:"Those would explain the law’s limits rather than its timing."},
-     {t:"Civilian power", why:"That describes a preference for trade and institutions, not a response to pressure."}]},
-   {id:"e4u18-q03", lesson:"e4u18-l1", level:1, q:"In Samuels’ map of Japan’s security debate, which group wants a bigger military role **inside** the US alliance?", options:[
-     {t:"Normal nationalists", ok:true, why:"Right: close to the US and willing to use force."},
-     {t:"Neo-autonomists", why:"They want more independence from Washington as well as more power."},
-     {t:"Pacifists", why:"They are wary of both the alliance and the military."},
-     {t:"Middle-power internationalists", why:"They favor restraint and multilateral diplomacy."}]},
-   {id:"e4u18-q04", lesson:"e4u18-l1", level:1, q:"What did “comprehensive security” (1980) add to the idea of security?", options:[
-     {t:"Non-military threats such as energy and food", ok:true, why:"Right: energy, food, economic stability and disasters. A resource-poor trading state faces threats beyond armed attack."},
-     {t:"Plans for a nuclear deterrent of its own", why:"It did nothing of the kind; Japan kept the non-nuclear principles."},
-     {t:"Collective self-defense with the United States", why:"That came only with the 2014 reinterpretation."},
-     {t:"A gradual withdrawal from the US alliance", why:"The alliance remained one of its tools."}]},
-   {id:"e4u18-q05", lesson:"e4u18-l1", level:2, q:"Which work argued that a culture of antimilitarism, built after defeat, shaped Japan’s security policy?", options:[
-     {t:"Thomas Berger, *Cultures of Antimilitarism* (1998)", ok:true, why:"Right: a constructivist account, alongside Katzenstein (1996)."},
-     {t:"Michael Green, *Japan’s Reluctant Realism* (2001)", why:"Green stresses realist adaptation."},
-     {t:"Ozawa Ichirō, *Blueprint for a New Japan*", why:"That is a policy proposal for a normal nation."},
-     {t:"Heginbotham and Samuels (1998)", why:"They argued for mercantile realism."}]},
-   {id:"e4u18-q06", lesson:"e4u18-l1", level:3, q:"Lucía must decide whether Japan has “fundamentally changed” since 1990. Which plan is strongest?", options:[
-     {t:"Define indicators, track each over time, and say where they diverge", ok:true, why:"Right: indicators such as spending, legal authority, capabilities, deployments and opinion. Scholars mostly disagree about which indicators to use."},
-     {t:"Compare the text of Article 9 in 1990 and today", why:"The text is unchanged; interpretation, laws and budgets changed."},
-     {t:"Quote one prime minister’s speech", why:"One speech shows intentions, not change across indicators."},
-     {t:"Count how many times “normal nation” appears in Japanese newspapers since 1990", why:"That measures framing, not policy."}]},
-   {id:"e4u18-q07", lesson:"e4u18-l1", level:2, q:"Why did critics object to the phrase “normal nation”?", options:[
-     {t:"It implies postwar Japan was abnormal", ok:true, why:"Right: it implies postwar Japan was abnormal and treats one model of military power as the norm, so the label carries a judgment as well as a proposal."},
-     {t:"Because Ozawa wanted Japan to leave the UN", why:"He wanted more UN-centered roles, not less."},
-     {t:"Because it called for nuclear weapons", why:"His proposal did not."},
-     {t:"Because it was proposed by the Communist Party", why:"Ozawa was then an LDP politician."}]},
-   {id:"e4u18-q08", lesson:"e4u18-l1", level:1, q:"Which body gave the government’s official reading of Article 9 for decades?", options:[
-     {t:"The Cabinet Legislation Bureau", ok:true, why:"Right: its interpretations worked like a body of case law."},
-     {t:"The US embassy", why:"Interpretation is a Japanese government function."},
-     {t:"The National Diet Library", why:"It is a library and research service."},
-     {t:"The Bank of Japan", why:"It is the central bank."}]},
-   {id:"e4u18-q09", lesson:"e4u18-l1", level:3, q:"Mei writes: “Japan stayed lightly armed because Japanese people are naturally peaceful.” What is the best criticism?", options:[
-     {t:"It is an untestable national-character claim", ok:true, why:"Right: explain restraint through specific norms, institutions, interests and pressures, with evidence. Scholars such as Berger trace norms historically rather than assuming a fixed character."},
-     {t:"It is fine because constructivists agree", why:"Constructivists study historically built norms, not innate traits."},
-     {t:"It is wrong because Japan has no armed forces", why:"Japan has had the SDF since 1954."},
-     {t:"It is wrong because Japan always followed US orders", why:"That replaces one sweeping claim with another."}]},
+   {id:"e4u18-q01", lesson:"e4u18-l1", level:1, q:"When did all UN members adopt the 2030 Agenda with its 17 SDGs?", options:[
+     {t:"September 25, 2015", ok:true, why:"Right: resolution 70/1, at the UN Sustainable Development Summit in New York."},
+     {t:"September 8, 2000", why:"That is the Millennium Declaration, from which the MDGs were drawn."},
+     {t:"June 2012", why:"Rio+20 launched the process that led to the SDGs; it did not adopt them."},
+     {t:"July 19, 2014", why:"That is when the Open Working Group adopted its proposal; the Agenda itself came in 2015."}]},
+   {id:"e4u18-q02", lesson:"e4u18-l1", level:2, q:"Which feature most clearly distinguishes the SDGs from the MDGs?", options:[
+     {t:"They apply to every country", ok:true, why:"Right: universality. They apply to every country, not only developing ones; this is the central change, alongside a wider scope and negotiation by member states."},
+     {t:"They are legally binding", why:"Neither set is legally binding; both are political commitments."},
+     {t:"They have numerical targets", why:"The MDGs also had numerical targets."},
+     {t:"They focus only on the environment", why:"The SDGs cover social, economic, environmental and institutional issues."}]},
+   {id:"e4u18-q03", lesson:"e4u18-l1", level:1, q:"How were the Open Working Group’s 30 seats filled?", options:[
+     {t:"Shared among 70 countries, mostly in pairs and trios", ok:true, why:"Right: shared within the regional groups, with 6 single seats, 9 pairs, 14 trios and one seat of four."},
+     {t:"By the 30 largest economies", why:"Seats were allocated through the five regional groups, not by economic size."},
+     {t:"By the permanent members of the Security Council and their allies", why:"The OWG was a General Assembly body with regional allocation."},
+     {t:"By 30 experts chosen by the Secretary-General", why:"That describes an expert panel; the OWG was made up of member states."}]},
+   {id:"e4u18-q04", lesson:"e4u18-l1", level:2, q:"William Easterly argued in 2009 that the MDGs were “unfair to Africa”. What was his main point?", options:[
+     {t:"Proportional cuts from 1990 made countries starting low look like failures", ok:true, why:"Right: framing targets as proportional reductions from 1990 made countries starting from low levels look like failures even when they improved fast. The critique is about how targets were framed, not about African performance."},
+     {t:"African governments were excluded from the Millennium Summit and its drafting", why:"African leaders attended; his point was about target design."},
+     {t:"Aid to Africa was cut because of the MDGs", why:"Not his argument; aid to Africa rose in the MDG era."},
+     {t:"The MDGs ignored health", why:"Three MDGs were about health."}]},
+   {id:"e4u18-q05", lesson:"e4u18-l1", level:1, q:"Which work argued that the SDGs’ growth target conflicts with their ecological goals?", options:[
+     {t:"Hickel, “The contradiction of the SDGs” (2019)", ok:true, why:"Right: “The contradiction of the sustainable development goals”. He argued the growth target and ecological goals cannot all be met."},
+     {t:"Kabeer, “Resources, Agency, Achievements” (1999)", why:"That is about women’s empowerment."},
+     {t:"Sen, *Poverty and Famines* (1981)", why:"That is about famine and entitlements."},
+     {t:"Fukuda-Parr and Hulme (2011)", why:"They studied the MDGs as global norms."}]},
+   {id:"e4u18-q06", lesson:"e4u18-l1", level:3, q:"Priya writes: “The MDGs cut extreme poverty from 1.9 billion to 836 million people.” What is the strongest objection a seminar tutor would raise?", options:[
+     {t:"It assumes the goals caused a fall driven largely by China and India", ok:true, why:"Right: that is the attribution problem. The figures are the UN’s and record a fall during the MDG period, but much of it came from growth in China and India; causation needs separate evidence."},
+     {t:"The figures are invented", why:"They come from the UN’s *MDG Report 2015*."},
+     {t:"Poverty actually rose during the MDG period, so the figures are the wrong way around", why:"The UN’s figures show a large fall."},
+     {t:"The MDGs had no poverty goal", why:"MDG 1 was to eradicate extreme poverty and hunger."}]},
+   {id:"e4u18-q07", lesson:"e4u18-l1", level:2, q:"In Nilsson, Griggs and Visbeck’s scale, what does a score of −3 mean?", options:[
+     {t:"Canceling: progress on one target makes the other impossible", ok:true, why:"Right. The scale runs from +3 (indivisible) through 0 (consistent) to −3 (canceling)."},
+     {t:"Indivisible: the targets can only be achieved together", why:"That is the top of the scale, +3."},
+     {t:"Consistent: no significant link", why:"That is the midpoint of the scale, 0."},
+     {t:"The target has been missed by three years", why:"The scale measures interactions between targets, not delays."}]},
+   {id:"e4u18-q08", lesson:"e4u18-l1", level:3, q:"A government says its new coal power plant serves the SDGs because it supports target 7.1 (access to energy) and 8.1 (growth). What is the best analytical response?", options:[
+     {t:"Map the interactions: the plant may help energy and growth but harm climate and air", ok:true, why:"Right: integration means checking trade-offs, not selecting targets that fit. The plant may reinforce energy access and growth while constraining climate (Goal 13) and air quality (target 3.9)."},
+     {t:"The claim is true, because supporting any one target is enough to count as serving the SDGs", why:"The Agenda calls the goals indivisible; cherry-picking ignores conflicts."},
+     {t:"Coal is banned by the SDGs", why:"The SDGs do not ban specific technologies; the issue is interactions."},
+     {t:"Energy is not part of the SDGs", why:"Goal 7 is on energy."}]},
+   {id:"e4u18-q09", lesson:"e4u18-l1", level:2, q:"Which issue was among the most contested in the Open Working Group’s final negotiations?", options:[
+     {t:"Whether Goal 16 on peaceful societies belonged", ok:true, why:"Right: these were the disputed points. One was whether a goal on peaceful societies and institutions belonged in the agenda. The others were common but differentiated responsibilities, means of implementation, and sexual and reproductive rights."},
+     {t:"Whether to include a goal on poverty", why:"Ending poverty was uncontested as Goal 1."},
+     {t:"Whether the goals should run to 2030", why:"The 2030 horizon was not a major dispute."},
+     {t:"Whether to include any targets at all, or only goals", why:"Everyone accepted targets."}]},
    /* ---- Lesson 2 ---- */
-   {id:"e4u18-q10", lesson:"e4u18-l2", level:1, q:"What did the July 1, 2014, cabinet decision change?", options:[
-     {t:"It reinterpreted Article 9 to allow limited collective self-defense under three new conditions", ok:true, why:"Right: the text did not change; the interpretation did."},
-     {t:"It amended Article 9 by referendum", why:"Japan’s Constitution has never been amended."},
-     {t:"It created the Self-Defense Forces", why:"They date from 1954."},
-     {t:"It ended the US alliance", why:"It aimed to strengthen it."}]},
-   {id:"e4u18-q11", lesson:"e4u18-l2", level:2, q:"Under the 2015 legislation, the SDF refuel US ships far from Japan during a crisis but do not fight. Which situation type is this most likely?", options:[
-     {t:"An important influence situation", ok:true, why:"Right: logistic support without combat."},
-     {t:"A survival-threatening situation", why:"That allows limited use of force when Japan’s survival is threatened."},
-     {t:"An armed attack on Japan", why:"No attack on Japan is described."},
-     {t:"A gray-zone situation", why:"Gray zones involve no armed attack and are handled first by police and coast guard."}]},
-   {id:"e4u18-q12", lesson:"e4u18-l2", level:1, q:"Which three documents did Japan adopt on December 16, 2022?", options:[
-     {t:"National Security Strategy, National Defense Strategy, Defense Buildup Program", ok:true, why:"Right: the 安保三文書."},
-     {t:"Peace Constitution, Security Treaty, ODA Charter", why:"These are different documents from different years."},
-     {t:"Three Principles, Five Categories, SMA", why:"These are arms-export rules and a cost-sharing agreement."},
-     {t:"FOIP, CPTPP, RCEP", why:"These are a regional vision and trade agreements."}]},
-   {id:"e4u18-q13", lesson:"e4u18-l2", level:2, q:"How does Japan’s government describe counterstrike capabilities?", options:[
-     {t:"Strikes only after an armed attack, excluding pre-emption", ok:true, why:"Right: strikes on an opponent’s territory after an armed attack, under the three conditions, at the minimum necessary, excluding pre-emptive strikes. Critics question whether the line holds in practice."},
-     {t:"First strikes on enemy bases whenever an attack is expected to come", why:"The government explicitly excludes pre-emptive strikes."},
-     {t:"Nuclear retaliation", why:"They are conventional missiles."},
-     {t:"Cyber operations only", why:"They are mainly stand-off missiles."}]},
-   {id:"e4u18-q14", lesson:"e4u18-l2", level:3, q:"Fatima reads that Japan “reached 2% of GDP in fiscal 2025”. What should her paper add?", options:[
-     {t:"Whose count it is, and how other definitions differ", ok:true, why:"Right: the government’s count includes related items and a supplementary budget, and NATO or SIPRI definitions differ. Defense spending figures depend on definitions."},
-     {t:"Nothing; 2% is 2% everywhere", why:"Definitions differ between governments and databases."},
-     {t:"That the 2% was reached in 2022", why:"2022 set the target for fiscal 2027."},
-     {t:"That the figure excludes all supplementary budget spending", why:"The government’s count combined initial and supplementary budgets."}]},
-   {id:"e4u18-q15", lesson:"e4u18-l2", level:1, q:"What happened to arms exports in April 2026?", options:[
-     {t:"The five-categories limit was abolished", ok:true, why:"Right: lethal exports became possible to countries with transfer agreements, after NSC review. Recorded in the 2026 defense white paper and reported on April 21, 2026."},
-     {t:"All exports were banned again", why:"The change loosened the rules."},
-     {t:"Japan started selling to any buyer", why:"Exports are limited to countries with agreements and screened."},
-     {t:"Exports now need a Diet vote for each sale", why:"Screening is by the National Security Council."}]},
-   {id:"e4u18-q16", lesson:"e4u18-l2", level:2, q:"Which argument uses **security-dilemma** logic?", options:[
-     {t:"Neighbors may see Japan’s missiles as offensive and arm in reply", ok:true, why:"Right: defensive steps read as threats feed a spiral that can leave everyone less secure."},
-     {t:"Stronger deterrence makes war less likely", why:"That is the deterrence argument."},
-     {t:"The changes bypassed constitutional amendment, so they lack legitimacy", why:"That is the constitutional argument."},
-     {t:"High public debt limits spending", why:"That is the fiscal argument."}]},
-   {id:"e4u18-q17", lesson:"e4u18-l2", level:3, q:"In June 2026 the Japan Innovation Party asked for a “realistic” review of the Three Non-Nuclear Principles. How should a neutral paper report this?", options:[
-     {t:"As one party’s dated, attributed proposal, not government policy", ok:true, why:"Right: report it as one party’s proposal in the 2026 review, alongside groups that defend the principles. A party proposal is not a decision."},
-     {t:"As proof that Japan will build nuclear weapons", why:"That leaps from a proposal to a prediction."},
-     {t:"As the government’s new policy", why:"Party proposals are inputs to a review."},
-     {t:"Leave it out, because a neutral paper should avoid controversial topics", why:"Controversial facts can be reported neutrally."}]},
-   {id:"e4u18-q18", lesson:"e4u18-l2", level:1, q:"Which body did the Abe government create in December 2013 to direct security policy from the Prime Minister’s Office?", options:[
-     {t:"A National Security Council", ok:true, why:"Right, with a secretariat added in 2014."},
-     {t:"The Ministry of Defense", why:"The Defense Agency became a ministry in 2007."},
-     {t:"The Japan Coast Guard", why:"It dates from 1948."},
-     {t:"The Cabinet Legislation Bureau", why:"It is much older."}]},
+   {id:"e4u18-q10", lesson:"e4u18-l2", level:1, q:"How many unique indicators does the SDG global indicator framework contain as of 2026?", options:[
+     {t:"234", ok:true, why:"Right; 251 are listed in total because some repeat under more than one target."},
+     {t:"17", why:"That is the number of goals."},
+     {t:"169", why:"That is the number of targets."},
+     {t:"60", why:"That is roughly the number of MDG indicators."}]},
+   {id:"e4u18-q11", lesson:"e4u18-l2", level:2, q:"What does a “custodian agency” do for an SDG indicator?", options:[
+     {t:"Sets how it is measured and collects comparable national data, for example FAO for undernourishment", ok:true, why:"Right: custodians link national statistics to the global database."},
+     {t:"Enforces the target against countries that miss it", why:"There is no enforcement in the SDG system."},
+     {t:"Funds the national statistics office", why:"Some agencies support statistics, but that is not what custodianship means."},
+     {t:"Writes the voluntary national reviews", why:"Governments write their own VNRs."}]},
+   {id:"e4u18-q12", lesson:"e4u18-l2", level:1, q:"According to the UN’s *SDG Report 2026*, what share of the 139 assessable targets showed regression below the 2015 baseline?", options:[
+     {t:"15%", ok:true, why:"Right: 15% regressed, 17% stagnated, 32% made marginal progress, 21% moderate, and 15% were on track or met."},
+     {t:"50%", why:"Nearly half were advancing only marginally or not at all, but regression alone was 15%."},
+     {t:"2%", why:"Too low; the report gives 15%."},
+     {t:"36%", why:"36% is the share on track or making moderate progress."}]},
+   {id:"e4u18-q13", lesson:"e4u18-l2", level:2, q:"Why are the UN SDG Report and the SDSN’s Sustainable Development Report not directly comparable?", options:[
+     {t:"The UN tracks global trends; the SDSN ranks countries", ok:true, why:"Right: different units and methods. The UN assesses global trends target by target; the SDSN scores and ranks countries with a composite index."},
+     {t:"One covers 2015 and the other 2030", why:"Both assess progress since 2015 toward 2030."},
+     {t:"The SDSN report is secret", why:"It is freely available online."},
+     {t:"They use different goals", why:"Both use the same 17 goals."}]},
+   {id:"e4u18-q14", lesson:"e4u18-l2", level:3, q:"Kenji’s country’s average child stunting rate fell by a third, and the minister says no group is being left behind. What should Kenji check first?", options:[
+     {t:"Disaggregated data for the poorest and other groups", ok:true, why:"Right: whether rates fell for the poorest households, rural areas, minorities and children with disabilities. Averages can fall while some groups stagnate."},
+     {t:"Whether the minister was elected", why:"That says nothing about the claim."},
+     {t:"Whether neighboring countries did better", why:"Comparison is useful, but the claim is about groups within the country."},
+     {t:"Whether stunting is an official SDG indicator at all", why:"It is (under target 2.2), but that does not test the claim."}]},
+   {id:"e4u18-q15", lesson:"e4u18-l2", level:1, q:"What is the High-level Political Forum (HLPF)?", options:[
+     {t:"The UN forum that reviews SDG progress each year", ok:true, why:"Right: it meets every July, and every four years at summit level. Created in 2013, it meets under ECOSOC and, every four years, the General Assembly."},
+     {t:"A UN court that rules on disputes over the SDGs", why:"No court enforces the SDGs."},
+     {t:"The World Bank’s board", why:"Unrelated to the HLPF."},
+     {t:"An NGO coalition that monitors governments’ SDG work", why:"It is an intergovernmental UN forum, though civil society takes part."}]},
+   {id:"e4u18-q16", lesson:"e4u18-l2", level:1, q:"Which municipalities released the first voluntary local reviews in 2018?", options:[
+     {t:"Kitakyushu, Toyama and Shimokawa in Japan, and New York City", ok:true, why:"Right, timed for the local and regional governments’ forum at the 2018 HLPF."},
+     {t:"Paris, London and Berlin", why:"European cities followed later."},
+     {t:"Only national capitals", why:"None of the first four was a national capital; Shimokawa is a small town in northern Japan."},
+     {t:"No city has produced one", why:"UN DESA lists over 400."}]},
+   {id:"e4u18-q17", lesson:"e4u18-l2", level:3, q:"A ministry boasts that its country rose ten places in the SDG Index this year. Which is the most important caution?", options:[
+     {t:"Ranks depend on method and others’ changes, and can hide weak spots", ok:true, why:"Right: ranks depend on weights, data revisions and other countries’ changes, and a high score can hide poor results on climate or harmful spillovers. A rank change is not proof of a policy effect."},
+     {t:"The SDG Index is published by the UN, so its ranking cannot be wrong", why:"It is published by the SDSN, and any index reflects methodological choices."},
+     {t:"Rankings never change", why:"They change every year, partly for methodological reasons."},
+     {t:"Only spillovers matter", why:"Spillovers are one caution among several."}]},
+   {id:"e4u18-q18", lesson:"e4u18-l2", level:2, q:"What does Goodhart’s law warn about SDG indicators?", options:[
+     {t:"Once a measure becomes a target, it may stop measuring well", ok:true, why:"Right: people may change behavior to hit the number, so it stops measuring what it was meant to. This is a reason to read indicator gains critically."},
+     {t:"Indicators are unreliable, so governments should never use them at all", why:"The point is caution, not abandonment."},
+     {t:"Every indicator must be Tier I", why:"Tiers concern methods and data availability."},
+     {t:"Targets must have dates", why:"True of many targets, but unrelated to Goodhart’s law."}]},
    /* ---- Lesson 3 ---- */
-   {id:"e4u18-q19", lesson:"e4u18-l3", level:1, q:"What is host-nation support?", options:[
-     {t:"Japan’s payments toward the cost of US forces in Japan", ok:true, why:"Right: set in agreements usually lasting five years; the fiscal 2022–2026 agreement totals 1,055.1 billion yen."},
-     {t:"US payments to Japanese landowners for renting base land", why:"Japan, the host, pays."},
-     {t:"Japan’s aid to Asian countries", why:"That is ODA."},
-     {t:"NATO support for Japan", why:"Japan is not a NATO member."}]},
-   {id:"e4u18-q20", lesson:"e4u18-l3", level:2, q:"Okinawa has about 0.6% of Japan’s land and about 70% of the area used exclusively by US forces. What does this comparison support?", options:[
-     {t:"The prefecture’s argument that its burden is very unequal", ok:true, why:"Right: about 117 times its proportional share by area."},
-     {t:"That Okinawa hosts all US troops in Japan", why:"The figure is about exclusive-use area, not all troops."},
-     {t:"That bases bring no benefits", why:"The figure says nothing about income or jobs."},
-     {t:"That Henoko has been canceled", why:"It does not concern the plan’s status."}]},
-   {id:"e4u18-q21", lesson:"e4u18-l3", level:3, q:"Which sentence about Okinawa is accurate and neutral as of November 2026?", options:[
-     {t:"Tokyo backs Henoko; governors since 2014 opposed it, but the one elected in 2026 accepts it", ok:true, why:"Right: dated and attributed. The national government backs Henoko; governors from 2014 to 2026 opposed it; a 2019 non-binding referendum rejected the landfill; in September 2026 voters elected Koja Genta, who accepts the plan."},
-     {t:"All Okinawans oppose every base", why:"A sweeping claim; residents are divided."},
-     {t:"The base question was settled in 2019, when a binding referendum approved the landfill at Henoko", why:"The 2019 referendum was non-binding, and it rejected the landfill."},
-     {t:"Tamaki Denny won a third term in 2026", why:"He lost to Koja Genta on September 13, 2026."}]},
-   {id:"e4u18-q22", lesson:"e4u18-l3", level:1, q:"Where did Prime Minister Abe launch the Free and Open Indo-Pacific in August 2016?", options:[
-     {t:"At TICAD VI in Nairobi", ok:true, why:"Right: the first TICAD held in Africa."},
-     {t:"At the UN General Assembly", why:"It was launched at an African development conference."},
-     {t:"In the US Congress", why:"No: the setting was an African development conference."},
-     {t:"At an ASEAN summit in Jakarta", why:"No: it was launched in Nairobi, Kenya."}]},
-   {id:"e4u18-q23", lesson:"e4u18-l3", level:2, q:"Which best describes the 2026 update of FOIP?", options:[
-     {t:"It keeps the 2016 principles and stresses resilience and security", ok:true, why:"Right: it focuses on infrastructure for AI and data, supply chains for energy and critical minerals, rule-sharing and security cooperation. It moves from values and connectivity toward resilience and security."},
-     {t:"It replaces FOIP with a formal military alliance of Indo-Pacific states", why:"It is a policy vision, not a treaty."},
-     {t:"It drops the rule of law", why:"It upholds the 2016 principles."},
-     {t:"It excludes trade", why:"It includes CPTPP expansion."}]},
-   {id:"e4u18-q24", lesson:"e4u18-l3", level:2, q:"What is a Reciprocal Access Agreement?", options:[
-     {t:"Rules for one side’s forces visiting the other to train", ok:true, why:"Right: legal rules for training and exercises, not a basing or mutual defense treaty. Japan’s include those with Australia, the UK and the Philippines."},
-     {t:"A mutual defense treaty", why:"RAAs contain no defense commitment."},
-     {t:"A free trade agreement", why:"They concern military visits."},
-     {t:"A permission to build permanent bases in the partner country", why:"The Japan–Philippines RAA says it gives no basis for facilities."}]},
-   {id:"e4u18-q25", lesson:"e4u18-l3", level:1, q:"Official Security Assistance (OSA), created in 2023, provides…", options:[
-     {t:"Grants of equipment to partners’ armed forces", ok:true, why:"Right: equipment such as radars and patrol boats, created in April 2023 separately from ODA, outside the non-military ODA rules."},
-     {t:"Loans for railways and ports in partner countries", why:"That is ODA."},
-     {t:"Payments to US forces", why:"That is host-nation support."},
-     {t:"Peacekeeping troops", why:"Peacekeeping falls under the 1992 law."}]},
-   {id:"e4u18-q26", lesson:"e4u18-l3", level:2, q:"Which is one of the four pillars of the 2022 Economic Security Promotion Act?", options:[
-     {t:"Stable supply of critical materials", ok:true, why:"Right; the others are critical infrastructure, critical technologies and secret patents."},
-     {t:"A ban on all trade with China", why:"The law does not ban trade."},
-     {t:"Nationalizing all chip firms", why:"It supports, not nationalizes."},
-     {t:"Leaving the WTO", why:"Japan remains a WTO member."}]},
-   {id:"e4u18-q27", lesson:"e4u18-l3", level:3, q:"Sione argues that Japan’s latticework of partners makes it less dependent on the United States. What is the best counter-argument?", options:[
-     {t:"Most partners are US allies too, so the network may tie Japan closer to the US", ok:true, why:"Right: most partners are themselves US allies or partners, and none has a mutual defense treaty with Japan. A fair counter, though supporters reply that it adds options."},
-     {t:"Japan has no security partners other than the United States, so the claim is empty", why:"Factually wrong."},
-     {t:"The RAAs are mutual defense treaties", why:"They are not."},
-     {t:"Japan has left the alliance", why:"Untrue: the US alliance remains the core of Japan’s security."}]},
+   {id:"e4u18-q19", lesson:"e4u18-l3", level:1, q:"Which book helped launch the Women in Development (WID) approach?", options:[
+     {t:"Ester Boserup, *Woman’s Role in Economic Development* (1970)", ok:true, why:"Right: it showed how modernization bypassed women farmers."},
+     {t:"Naila Kabeer, *Reversed Realities* (1994)", why:"A later GAD-era critique."},
+     {t:"Amartya Sen, *Poverty and Famines* (1981)", why:"About famine and entitlements."},
+     {t:"Robert Chambers, *Rural Development* (1983)", why:"About participation and rural poverty."}]},
+   {id:"e4u18-q20", lesson:"e4u18-l3", level:2, q:"What most distinguishes GAD from WID?", options:[
+     {t:"GAD analyzes gender relations of power", ok:true, why:"Right: power relations between women and men and the institutions that reproduce them, rather than only adding women to projects. The shift is from “women” to “gender relations”."},
+     {t:"GAD ignores women and studies only men", why:"GAD is about women and men in relation; women’s position remains central."},
+     {t:"WID was about men’s roles in development", why:"WID focused on women."},
+     {t:"GAD rejects all development projects as harmful", why:"GAD changes how projects are designed, not whether they exist."}]},
+   {id:"e4u18-q21", lesson:"e4u18-l3", level:3, q:"A program reports that 10,000 women opened bank accounts and calls this “10,000 women empowered”. Using Kabeer, what is the main problem?", options:[
+     {t:"An account is a resource, not evidence of agency", ok:true, why:"Right: the report gives no evidence of agency (who decides about the money) or achievements. Resources are preconditions, not empowerment itself."},
+     {t:"Bank accounts cannot be resources", why:"They are resources; the problem is treating them as the whole of empowerment."},
+     {t:"Kabeer says only collective action counts as empowerment", why:"She includes individual and collective agency."},
+     {t:"The number is too small to matter", why:"Size is not the issue; the inference is."}]},
+   {id:"e4u18-q22", lesson:"e4u18-l3", level:1, q:"According to the ILO’s 2018 estimate, what share of unpaid care work is done by women?", options:[
+     {t:"76.2%", ok:true, why:"Right: more than three times as much as men."},
+     {t:"50%", why:"The ILO found a large gap, not an equal share."},
+     {t:"25%", why:"That is roughly men’s share."},
+     {t:"99%", why:"Too high; men do about 24%."}]},
+   {id:"e4u18-q23", lesson:"e4u18-l3", level:2, q:"Which is a **strategic** gender need in Moser’s sense?", options:[
+     {t:"Joint land titles for couples", ok:true, why:"Right: joint titles for wives and husbands change unequal relations over assets."},
+     {t:"A well closer to the village", why:"A practical need within women’s current role of fetching water."},
+     {t:"A clinic for mothers and babies", why:"A practical need."},
+     {t:"Cheaper cooking fuel", why:"A practical need."}]},
+   {id:"e4u18-q24", lesson:"e4u18-l3", level:3, q:"Lucía cites microcredit as a proven way to lift women out of poverty. Which revision best fits the evidence?", options:[
+     {t:"Six 2015 trials found modest, not transformative, effects", ok:true, why:"Right: six randomized evaluations found modestly positive but not transformative effects, with no consistent income gains and limited effects on empowerment. That is the summary by Banerjee, Karlan and Zinman."},
+     {t:"Microcredit has been shown to harm all borrowers", why:"The effects were small and mixed, not uniformly harmful."},
+     {t:"There is no evidence either way", why:"There is substantial randomized evidence."},
+     {t:"The Nobel Prize proves that microcredit ends poverty for women", why:"A prize is not evidence of impact."}]},
+   {id:"e4u18-q25", lesson:"e4u18-l3", level:1, q:"Which SDG target asks countries to recognize and value unpaid care and domestic work?", options:[
+     {t:"Target 5.4", ok:true, why:"Right: through public services, infrastructure, social protection and shared responsibility in the household."},
+     {t:"Target 3.8", why:"Universal health coverage."},
+     {t:"Target 8.1", why:"Economic growth."},
+     {t:"Target 10.1", why:"Income growth of the bottom 40%."}]},
+   {id:"e4u18-q26", lesson:"e4u18-l3", level:2, q:"Which description of group lending (joint liability) is correct?", options:[
+     {t:"Group members are responsible for each other’s repayments", ok:true, why:"Right: it replaces collateral with peer screening and pressure, the Grameen model’s key innovation."},
+     {t:"A group of banks lends together to one government borrower", why:"That is a syndicated loan."},
+     {t:"Borrowers pledge their land as security", why:"Joint liability replaces collateral."},
+     {t:"Loans are only given to men", why:"Most Grameen-style borrowers were women."}]},
+   {id:"e4u18-q27", lesson:"e4u18-l3", level:2, q:"According to the UN’s 2026 report, what share of seats in national parliaments (lower or single houses) do women hold?", options:[
+     {t:"About 27%", ok:true, why:"Right: 27.4%, and only seven countries had 50% or more."},
+     {t:"About 50%", why:"Only seven countries have reached parity or more."},
+     {t:"About 10%", why:"Too low for 2026."},
+     {t:"About 40%", why:"Higher than the global figure."}]},
    /* ---- Lesson 4 ---- */
-   {id:"e4u18-q28", lesson:"e4u18-l4", level:1, q:"In the 1972 Joint Communiqué, what did Japan say about the PRC’s position that Taiwan is part of its territory?", options:[
-     {t:"That it “fully understands and respects” it", ok:true, why:"Right: the exact wording matters; Unit 20 compares it with other governments’ formulas."},
-     {t:"That it recognizes Taiwan as an independent state", why:"Japan ended official relations with Taipei."},
-     {t:"That it rejects it", why:"The text does not reject it."},
-     {t:"Nothing", why:"Taiwan is addressed directly."}]},
-   {id:"e4u18-q29", lesson:"e4u18-l4", level:2, q:"Which argument does Japan’s government make about the Senkaku Islands?", options:[
-     {t:"It incorporated them in 1895, finding no Qing control", ok:true, why:"Right: Japan’s Foreign Ministry says it incorporated them by cabinet decision in January 1895, after finding no sign of Qing control. It says no territorial issue exists."},
-     {t:"They were returned to China under the Potsdam Proclamation", why:"That is the PRC’s argument."},
-     {t:"Leaders agreed in the 1970s to leave the issue for later", why:"That is China’s claim; Japan denies it."},
-     {t:"They belong to South Korea", why:"South Korea is not a party to this dispute."}]},
-   {id:"e4u18-q30", lesson:"e4u18-l4", level:3, q:"Which sentence on the 2025–26 Japan–China dispute is best for a seminar paper?", options:[
-     {t:"China demanded a retraction of Takaichi’s 2025 remark; Japan says its Taiwan stance is unchanged", ok:true, why:"Right: dated, attributed, factual. After Takaichi’s Diet remark of November 7, 2025, China demanded a retraction and took economic measures. Japan says its Taiwan position is unchanged. As of November 2026 the leaders had not met."},
-     {t:"Japan provoked China for no reason, and China was right to answer with travel warnings and seafood curbs", why:"Takes one side."},
-     {t:"China’s reaction was illegal", why:"An unattributed legal judgment."},
-     {t:"Relations returned to normal in 2026", why:"Inaccurate as of November 2026."}]},
-   {id:"e4u18-q31", lesson:"e4u18-l4", level:1, q:"What did the 1965 Claims Agreement between Japan and South Korea state?", options:[
-     {t:"That property and claims problems were settled “completely and finally”, with Japanese grants and loans", ok:true, why:"Right; how far it covers individual claims is disputed."},
-     {t:"That Japan would pay each victim directly", why:"Funds went to the Korean government."},
-     {t:"That Takeshima/Dokdo belonged to Japan", why:"The agreement did not settle the islets."},
-     {t:"That the two would form an alliance", why:"They have no alliance with each other."}]},
-   {id:"e4u18-q32", lesson:"e4u18-l4", level:2, q:"How did the March 2023 plan get around the 2018 forced-labor rulings?", options:[
-     {t:"A Korean foundation pays the plaintiffs, so Japanese firms do not", ok:true, why:"Right: a Korean government-backed foundation pays from voluntary donations. It sidestepped rather than settled the legal question."},
-     {t:"Japan’s Supreme Court overturned the rulings on appeal from the firms", why:"A Japanese court cannot overturn Korean rulings."},
-     {t:"The plaintiffs withdrew all cases", why:"Some victims refused the payments."},
-     {t:"The 1965 treaty was renegotiated", why:"No: the treaty and agreement stayed unchanged."}]},
-   {id:"e4u18-q33", lesson:"e4u18-l4", level:1, q:"How many abductees does Japan’s government officially identify, and how many returned in 2002?", options:[
-     {t:"17 identified; 5 returned", ok:true, why:"Right, according to the Headquarters for the Abduction Issue."},
-     {t:"5 identified; all returned", why:"Japan says 12 have not returned."},
-     {t:"100 identified; none returned", why:"Not the official figures."},
-     {t:"13 identified; 13 returned", why:"In 2002 North Korea admitted abducting 13 people; only five returned."}]},
-   {id:"e4u18-q34", lesson:"e4u18-l4", level:2, q:"What did the 1956 Japan–Soviet Joint Declaration provide on the islands?", options:[
-     {t:"The Soviet Union would hand over Habomai and Shikotan after a peace treaty", ok:true, why:"Right; no treaty has been signed."},
-     {t:"All four islands would return immediately", why:"Only two were mentioned, and only after a treaty."},
-     {t:"Japan renounced all four", why:"Japan claims all four."},
-     {t:"The islands would be shared", why:"No joint sovereignty was agreed."}]},
-   {id:"e4u18-q35", lesson:"e4u18-l4", level:3, q:"Amara writes: “The Southern Kurils, which Japan wrongly claims…”. How should she revise it?", options:[
-     {t:"Use both names and attribute each side’s position", ok:true, why:"Right: neutral naming and attribution. Say that Russia administers the islands and Japan claims them, and give each government’s argument."},
-     {t:"Use only the Japanese name, the Northern Territories", why:"That takes the other side."},
-     {t:"Delete the islands from the paper", why:"They can be discussed neutrally."},
-     {t:"Say the dispute was settled in 2018 by Abe and Putin", why:"Abe and Putin only agreed to speed up talks."}]},
-   {id:"e4u18-q36", lesson:"e4u18-l4", level:3, q:"Which evidence most challenges the claim that economic interdependence keeps Japan–China relations stable?", options:[
-     {t:"China used economic measures in a 2025–26 political dispute", ok:true, why:"Right: travel advice, seafood curbs and export restrictions. Economic ties became tools of pressure; a liberal might reply that neither side used force."},
-     {t:"Both joined RCEP", why:"That supports interdependence."},
-     {t:"The 1978 treaty is in force", why:"Says little about the mechanism."},
-     {t:"Japanese firms still invest heavily in China despite tension", why:"That shows continued interdependence."}]},
+   {id:"e4u18-q28", lesson:"e4u18-l4", level:2, q:"What is the core claim of Sen’s entitlement approach?", options:[
+     {t:"Famine is about lost access to food, not only supply", ok:true, why:"Right: famines occur when groups lose the ability to command food, even if total food supply has not fallen much. The focus moves from supply to access."},
+     {t:"Famines are always caused by drought and harvest failure", why:"Sen showed that some famines occurred without major supply falls."},
+     {t:"Famines are caused by overpopulation", why:"Not Sen’s argument."},
+     {t:"Famines only happen in democracies", why:"Sen argued the opposite: functioning democracies avoid substantial famines."}]},
+   {id:"e4u18-q29", lesson:"e4u18-l4", level:1, q:"Which of these is one of the IPC’s three thresholds for Famine (Phase 5)?", options:[
+     {t:"At least 30% of children acutely malnourished", ok:true, why:"Right, together with 20% of households facing extreme food gaps and two deaths per 10,000 people a day."},
+     {t:"A national harvest 10% below average", why:"The IPC uses household, nutrition and mortality evidence."},
+     {t:"A declaration by the Security Council", why:"No single body declares famine; the IPC classifies it."},
+     {t:"Food prices doubling", why:"Prices are a driver, not a threshold."}]},
+   {id:"e4u18-q30", lesson:"e4u18-l4", level:2, q:"How does Alex de Waal’s argument in *Mass Starvation* (2018) differ from Sen’s emphasis?", options:[
+     {t:"De Waal stresses that most modern famines are political, caused or prolonged by war, sieges and blocked aid", ok:true, why:"Right: entitlements destroyed by force, not only by markets."},
+     {t:"De Waal says famines are caused by too little food production", why:"He does not return to the supply view."},
+     {t:"De Waal denies that famines still occur", why:"He documents recent famines."},
+     {t:"De Waal agrees completely with Sen and adds nothing", why:"He shifts the focus to political causes."}]},
+   {id:"e4u18-q31", lesson:"e4u18-l4", level:3, q:"A minister says: “There can be no famine here; our granaries are full.” Using this lesson, what is the best reply?", options:[
+     {t:"Full granaries do not guarantee access, so check incomes and prices too", ok:true, why:"Right: if wages fall or prices rise, some groups can lose their entitlement to food. Bengal 1943 is the classic case."},
+     {t:"The minister is right: famine can only follow a fall in total food supply", why:"That is the view Sen criticized."},
+     {t:"Granaries are irrelevant to food security", why:"Availability matters; it is just not enough."},
+     {t:"Only the IPC can comment, so nothing can be said", why:"The IPC classifies famine, but analysis of risk is open to anyone."}]},
+   {id:"e4u18-q32", lesson:"e4u18-l4", level:1, q:"What does food sovereignty emphasize that food security does not?", options:[
+     {t:"Who controls food and farming policy", ok:true, why:"Right, and the rights of small producers: La Vía Campesina’s 1996 frame."},
+     {t:"How many calories people eat each day", why:"That is part of food security."},
+     {t:"Food aid from donors", why:"Food sovereignty is wary of dependence on food aid and imports."},
+     {t:"Only international trade", why:"It challenges trade liberalization but is about control more broadly."}]},
+   {id:"e4u18-q33", lesson:"e4u18-l4", level:2, q:"Which is a critique typically made of the Green Revolution?", options:[
+     {t:"It depleted groundwater and favored larger farmers", ok:true, why:"Right: it also reduced crop diversity, and larger farmers gained first. These are environmental and distributional critiques, for example by Shiva (1991)."},
+     {t:"It lowered crop yields across Asia", why:"Yields rose sharply; critics focus on costs."},
+     {t:"It started in sub-Saharan Africa and stayed there", why:"It spread mainly in Asia and Latin America."},
+     {t:"It used no chemical fertilizer or irrigation, only seeds", why:"The package depended on fertilizer and irrigation."}]},
+   {id:"e4u18-q34", lesson:"e4u18-l4", level:1, q:"When did the UN General Assembly recognize the human right to water and sanitation?", options:[
+     {t:"July 28, 2010 (resolution 64/292)", ok:true, why:"Right, by vote."},
+     {t:"1948, in the Universal Declaration", why:"The UDHR does not name water explicitly."},
+     {t:"1992, in the Dublin Statement", why:"The Dublin Statement called water an economic good."},
+     {t:"2015, in the SDGs", why:"Goal 6 came later; the right was recognized in 2010."}]},
+   {id:"e4u18-q35", lesson:"e4u18-l4", level:3, q:"An agency proposes to run its health and food programs in a war zone jointly with the government’s development ministry, under the nexus. A humanitarian NGO objects. What is its most likely concern?", options:[
+     {t:"Working with one party could compromise its neutrality and access", ok:true, why:"Right: working closely with one party to the conflict could compromise its neutrality and independence, and so its access to people on all sides. This is the main principled worry about the nexus."},
+     {t:"Development programs are always illegal in war under humanitarian law", why:"They are not; the concern is principles and access."},
+     {t:"The nexus bans cooperation with governments", why:"It encourages coordination."},
+     {t:"Humanitarians never think beyond the short term", why:"Many support longer-term planning; the issue is how."}]},
+   {id:"e4u18-q36", lesson:"e4u18-l4", level:2, q:"What did the UN’s 2026 report find about universal health coverage?", options:[
+     {t:"Coverage rose only slightly, and billions lacked essential services", ok:true, why:"Right: the service coverage index rose only from 68 to 71 between 2015 and 2023, and 4.6 billion people lacked essential services."},
+     {t:"Universal health coverage was achieved worldwide in 2025, ahead of schedule", why:"Far from it."},
+     {t:"Coverage fell by half since 2015", why:"It rose slightly."},
+     {t:"UHC is not an SDG target", why:"It is target 3.8."}]},
    /* ---- Lesson 5 ---- */
-   {id:"e4u18-q37", lesson:"e4u18-l5", level:1, q:"By 2025 preliminary OECD data, where did Japan rank among DAC donors by ODA volume?", options:[
-     {t:"Fourth", ok:true, why:"Right: fourth, after Germany, the United States and the United Kingdom, with about 16.2 billion US dollars."},
-     {t:"First", why:"Japan was first by volume in 1989, not in 2025."},
-     {t:"Tenth", why:"It was thirteenth by ODA/GNI ratio, but fourth by volume."},
-     {t:"Japan is not a DAC member", why:"Japan has been a DAC member since the 1960s."}]},
-   {id:"e4u18-q38", lesson:"e4u18-l5", level:2, q:"What is “offer-type cooperation” in the 2023 Charter?", options:[
-     {t:"Japan proposes packages built on its own strengths", ok:true, why:"Right: Japan proactively proposes cooperation packages, not only responding to requests. It complements the request-based principle."},
-     {t:"Japan offers weapons through ODA", why:"ODA stays non-military."},
-     {t:"Partners make offers to Japan, which then chooses what to fund", why:"It is Japan that proposes."},
-     {t:"Japan ends all loans", why:"Yen loans continue."}]},
-   {id:"e4u18-q39", lesson:"e4u18-l5", level:2, q:"How many times has Japan been elected a non-permanent member of the UN Security Council (as of 2026)?", options:[
-     {t:"12, more than any other member", ok:true, why:"Right; the latest term was 2023–24."},
-     {t:"Never", why:"It has served often."},
-     {t:"3", why:"Far too few: it has served 12 elected terms."},
-     {t:"It is a permanent member", why:"It seeks a permanent seat but does not have one."}]},
-   {id:"e4u18-q40", lesson:"e4u18-l5", level:1, q:"What are the UN Charter’s “enemy state” clauses?", options:[
-     {t:"References to the Allies’ wartime enemies, still in the text", ok:true, why:"Right: Articles 53, 77 and 107 refer to the Allies’ Second World War enemies. The 2005 World Summit resolved to delete them, but the Charter has not been amended."},
-     {t:"Rules allowing the Security Council to sanction any state at all", why:"Sanctions come under Chapter VII."},
-     {t:"A list of states banned from joining the UN after the Second World War", why:"No such list exists."},
-     {t:"Clauses added in 1990", why:"They date from 1945."}]},
-   {id:"e4u18-q41", lesson:"e4u18-l5", level:2, q:"After the US left the TPP in 2017, what did Japan do?", options:[
-     {t:"Led the other ten to sign the CPTPP in 2018", ok:true, why:"Right; the UK joined in 2024."},
-     {t:"Left the negotiations too", why:"It led the rescue."},
-     {t:"Joined NAFTA", why:"Not relevant."},
-     {t:"Signed a free trade agreement only with China", why:"Not what happened."}]},
-   {id:"e4u18-q42", lesson:"e4u18-l5", level:1, q:"Japan’s NDC (February 2025) targets cuts from fiscal 2013 levels of…", options:[
-     {t:"60% by fiscal 2035", ok:true, why:"Right, and 73% by fiscal 2040, on a path to net zero by 2050."},
-     {t:"20% by 2035", why:"Too low: the 2035 target is 60%."},
-     {t:"100% by 2030", why:"Net zero is set for 2050."},
-     {t:"No numerical target", why:"The NDC gives numbers."}]},
-   {id:"e4u18-q43", lesson:"e4u18-l5", level:2, q:"How does the Joint Crediting Mechanism work?", options:[
-     {t:"Japan backs green projects abroad and counts some cuts as its own", ok:true, why:"Right: Japan supports low-carbon projects abroad and counts part of the reductions toward its own target, under Article 6 of the Paris Agreement. The goal is about 100 million tonnes of CO₂ by fiscal 2030 under the NDC."},
-     {t:"Japan buys oil at a discount", why:"Not related."},
-     {t:"It taxes imports by carbon content", why:"That is a border carbon adjustment."},
-     {t:"It is a UN fund that pays poorer countries for loss and damage", why:"That is a different mechanism."}]},
-   {id:"e4u18-q44", lesson:"e4u18-l5", level:3, q:"Which research design is strongest for a paper on why Japan created OSA in 2023?", options:[
-     {t:"Test rival explanations against documents and Diet debates", ok:true, why:"Right: compare realist, institutional and domestic-politics explanations. Trace documents and Diet debates from 2022–23. Check partners’ statements."},
-     {t:"Quote the Foreign Ministry’s press release as proof of motive", why:"Official texts are claims, not proof."},
-     {t:"Explain it by Japanese culture", why:"A national-character explanation."},
-     {t:"Use only one newspaper", why:"Too narrow and possibly slanted."}]},
-   {id:"e4u18-q45", lesson:"e4u18-l5", level:3, q:"Which sentence about the Fukushima treated-water release is neutral and accurate?", options:[
-     {t:"After an IAEA review, Japan began releases in 2023; China’s government objected", ok:true, why:"Right: dated and attributed. Japan began releases in August 2023 after an IAEA review found the plan consistent with international safety standards; China’s government objected and banned Japanese seafood."},
-     {t:"Japan is poisoning the ocean", why:"Adopts one side’s framing."},
-     {t:"All objections are unscientific politics, since the IAEA review settled every question", why:"Dismisses critics instead of attributing."},
-     {t:"No country objected", why:"China objected strongly."}]}
+   {id:"e4u18-q37", lesson:"e4u18-l5", level:1, q:"Which criterion did the OECD’s Development Assistance Committee add in 2019?", options:[
+     {t:"Coherence", ok:true, why:"Right: how well an intervention fits with other interventions and policies."},
+     {t:"Effectiveness", why:"One of the original five."},
+     {t:"Sustainability", why:"One of the original five."},
+     {t:"Relevance", why:"One of the original five."}]},
+   {id:"e4u18-q38", lesson:"e4u18-l5", level:2, q:"In a logframe, which column do critics say is most important and most neglected?", options:[
+     {t:"Assumptions", ok:true, why:"Right: projects often fail because conditions outside their control do not hold."},
+     {t:"Narrative summary", why:"Usually filled in carefully."},
+     {t:"Indicators", why:"Important, but rarely ignored."},
+     {t:"Activities", why:"A row, and usually the most detailed part."}]},
+   {id:"e4u18-q39", lesson:"e4u18-l5", level:3, q:"An evaluation asks whether a school-meals project raised test scores. Which design gives the strongest answer?", options:[
+     {t:"Comparing similar schools with and without the project, ideally assigned at random, before and after", ok:true, why:"Right: an impact question needs a counterfactual."},
+     {t:"Interviewing the project manager", why:"Useful for process, but not for attributing impact."},
+     {t:"Counting meals served", why:"That measures outputs, not impact."},
+     {t:"Checking whether the budget was spent on time", why:"That is efficiency or process, not impact."}]},
+   {id:"e4u18-q40", lesson:"e4u18-l5", level:1, q:"Who wrote *Rural Development: Putting the Last First* (1983)?", options:[
+     {t:"Robert Chambers", ok:true, why:"Right: a founding text for participatory development."},
+     {t:"Mary B. Anderson", why:"She wrote *Do No Harm* (1999)."},
+     {t:"Bill Cooke and Uma Kothari", why:"They edited *Participation: The New Tyranny?* (2001)."},
+     {t:"Des Gasper", why:"He wrote on logframes."}]},
+   {id:"e4u18-q41", lesson:"e4u18-l5", level:2, q:"What was the main argument of *Participation: The New Tyranny?* (2001)?", options:[
+     {t:"Participation can legitimize decisions already made and empower elites", ok:true, why:"Right: it can legitimize decisions already taken, empower local elites and hide power behind talk of consensus. A critique of how participation is practiced."},
+     {t:"Participation should be made compulsory by law", why:"Not their argument."},
+     {t:"Participation is unnecessary because outside experts already know best", why:"They criticized misuse of participation, not the idea of listening."},
+     {t:"Only governments should participate", why:"Not their argument; they wrote about community participation."}]},
+   {id:"e4u18-q42", lesson:"e4u18-l5", level:1, q:"What localization target did the Grand Bargain (2016) set?", options:[
+     {t:"At least 25% to local and national responders by 2020", ok:true, why:"Right: commitment 2.4, at least 25% of humanitarian funding to local and national responders as directly as possible."},
+     {t:"100% of humanitarian funding to local responders by 2016", why:"Far above the actual target."},
+     {t:"0.7% of national income as aid", why:"That is the UN aid target from 1970."},
+     {t:"25% of development aid to international NGOs by 2020", why:"The target was for local and national responders."}]},
+   {id:"e4u18-q43", lesson:"e4u18-l5", level:3, q:"In a divided district, an agency hires guards and drivers only from the majority community and channels food through its leaders. Which framework best diagnoses the risk?", options:[
+     {t:"Anderson’s “do no harm”", ok:true, why:"Right: aid may act as a divider that deepens the conflict. Map dividers and connectors and redesign distribution and hiring."},
+     {t:"The DAC efficiency criterion", why:"Efficiency does not capture conflict effects."},
+     {t:"Goodhart’s law", why:"That concerns measures becoming targets."},
+     {t:"The logframe’s activities row", why:"A design tool, not a conflict diagnosis."}]},
+   {id:"e4u18-q44", lesson:"e4u18-l5", level:2, q:"Which addition most improves a development policy brief that recommends a program based on one trial in another country?", options:[
+     {t:"A discussion of whether the conditions that made it work there also hold here (external validity)", ok:true, why:"Right: evidence from one context may not transfer."},
+     {t:"More adjectives describing the program’s success", why:"Style does not strengthen evidence."},
+     {t:"Removing the costs to keep it short", why:"Costs are essential for decision-makers."},
+     {t:"Stating that the trial proves it works everywhere", why:"That overclaims."}]},
+   {id:"e4u18-q45", lesson:"e4u18-l5", level:3, q:"Oluwaseun wants a seminar argument that links the four units of the sustainable development cluster. Which plan is strongest?", options:[
+     {t:"One cross-cutting debate, evidence from two units, and honest limits", ok:true, why:"Right: choose one cross-cutting debate (for example, who decides and who pays), use evidence from at least two units, and state what the evidence cannot show."},
+     {t:"Summarize each unit in turn", why:"A summary is not an argument."},
+     {t:"Argue that the SDGs solve every problem raised in the other three units", why:"An overclaim with no evidence."},
+     {t:"Avoid counter-arguments to keep it clear", why:"Seminar arguments are judged partly on how they handle counter-arguments."}]}
   ]
 });

@@ -1,6 +1,6 @@
-/* Social Science Primers · Political Science Unit 3 (e2u19, display Unit 15) · Elections, parties and public opinion (written Dec 2026: 12 lessons, one idea each) */
+/* Social Science Primers · Political Science Unit 3 (e2u19, display Unit 19) · Elections, parties and public opinion (written Dec 2026: 12 lessons, one idea each) */
 ICA.addUnit({
-  id:"e2u19", track:"e2", n:15, title:"Elections, parties and public opinion", icon:"🗳️",
+  id:"e2u19", track:"e2", n:19, title:"Elections, parties and public opinion", icon:"🗳️",
   blurb:"Twelve lessons on how people take part in politics. Start with what makes an election free and fair and how the right to vote spread around the world. Then see how electoral systems turn votes into seats, with step-by-step seat counts, and how boundary drawing changes results. Look at why people vote or stay home, how parties and party systems work, and how interest groups, lobbyists and social movements try to shape decisions. Finish with polls, media framing and political polarization: how each is measured, and what researchers still debate.",
   goals:[
     "Explain what makes an election free and fair, and describe how the right to vote spread in several regions, with dates",
@@ -28,7 +28,7 @@ ICA.addUnit({
     {h:"What an election is for", body:[
       {lead:"Imagine a club of 200 people that must choose a leader for next year."},
       "They could let the oldest member decide. They could draw a name from a hat. Or they could ask every member to choose, count the choices, and give the job to the winner. The third way is an **[[election]]**. In an election, people choose someone for a public position, or decide a question. They cast votes, and the votes are counted under agreed rules.",
-      "This unit is about how people take part in politics: elections, parties, interest groups, movements, polls and the media. It follows Unit 13 (what politics is) and Unit 14 (states, constitutions and systems of government) of the Social Science Primers. Elections come first, because in most countries they are the main link between ordinary people and the people who govern.",
+      "This unit is about how people take part in politics: elections, parties, interest groups, movements, polls and the media. It follows Unit 17 (what politics is) and Unit 18 (states, constitutions and systems of government) of the Social Science Primers. Elections come first, because in most countries they are the main link between ordinary people and the people who govern.",
       "Political scientists say elections do at least four jobs:",
       {list:[
         "**Choosing representatives.** Voters pick the people who will make laws or lead the government.",
@@ -43,7 +43,7 @@ ICA.addUnit({
     {h:"Elections are not the same as democracy", body:[
       "**Answer to Your turn 1.** Many answers are possible. Choosing representatives fails if popular candidates are banned. Accountability fails if leaders can’t be voted out. Legitimacy fails if people believe the count was false. A peaceful change of power fails if the losers refuse to leave. Each job depends on how the election is run.",
       "Almost every country in the world now holds elections of some kind. But elections happen in very different systems. Some political scientists use a narrow (**minimalist**) definition. Joseph Schumpeter wrote in 1942 that in a [[democracy]], leaders win power by competing for people’s votes. Adam Przeworski, writing in 1991, put it even more simply: democracy is a system in which parties lose elections.",
-      "Other scholars want a wider definition. For them, a democracy also needs free speech, a free press, the rule of law and protection for minorities between elections. Unit 14 explains these debates and how indices try to measure democracy.",
+      "Other scholars want a wider definition. For them, a democracy also needs free speech, a free press, the rule of law and protection for minorities between elections. Unit 18 explains these debates and how indices try to measure democracy.",
       "Both groups agree on one thing: an election only counts as democratic if the people in power can really lose it. Many governments hold elections that they can’t lose. Political scientists call such systems [[electoral-autocracy|electoral autocracies]] or [[competitive-authoritarianism|competitive authoritarian]] regimes. In them, opposition parties exist and voting happens, but the playing field is tilted. Opponents may be jailed, media may be controlled, or the count may be changed.",
       {tip:"When you read “the country held elections”, ask a second question: could the government have lost?"}
     ]},
@@ -499,7 +499,7 @@ ICA.addUnit({
       "A second problem is **[[malapportionment|malapportionment]]**: districts with very different numbers of voters. If each district elects one member, a voter in a small district has more influence than a voter in a large one.",
       {ex:"District P has 150,000 voters. District Q has 50,000. Each elects one member.\n\nStep 1: Voters per member in P = 150,000; in Q = 50,000.\nStep 2: Compare: 150,000 ÷ 50,000 = **3**.\n\nSo a vote in Q carries about 3 times the weight of a vote in P. A common mistake is to divide the other way (50,000 ÷ 150,000 = 0.33). That number is the weight of a P vote compared with a Q vote.", label:"Example: how unequal are two districts?"},
       "Malapportionment often favors rural areas, because their populations shrink while city populations grow, and lines are not redrawn quickly. Courts in several countries have acted on this. In the United States, the Supreme Court’s ruling in *Reynolds v. Sims* (1964) set the principle of “one person, one vote” for state legislatures. In Japan, the Supreme Court has several times ruled that large gaps in the weight of votes between districts did not meet the constitution’s promise of equality. In 1976, for example, it ruled that the way seats were shared in the 1972 election was unconstitutional. The gap between districts was almost 5 to 1. The election itself still stood.",
-      "Some unequal representation is built in on purpose. Many federal countries give each state the same number of seats in an upper chamber, whatever its population (Unit 14 explains why). That is a deliberate choice about representing places as well as people, not an accident of old boundaries.",
+      "Some unequal representation is built in on purpose. Many federal countries give each state the same number of seats in an upper chamber, whatever its population (Unit 18 explains why). That is a deliberate choice about representing places as well as people, not an accident of old boundaries.",
       {h:"Your turn 2"},
       "District R has 80,000 voters and district S has 20,000. Each elects one member. In your notes, work out how many times more weight a vote in S has than a vote in R. Then write one reason the two districts might have become so unequal. The answer is at the start of the next part."
     ]},
@@ -739,7 +739,7 @@ ICA.addUnit({
     ]},
     {h:"The limits of parties", body:[
       "Parties face criticism and change. In many older democracies, fewer people have joined parties since the 1980s. Ingrid van Biezen, Peter Mair and Thomas Poguntke studied 27 European democracies in 2012. Membership had fallen in most of them. Trust in parties is low in many surveys.",
-      "Critics say parties can become closed groups that care more about winning than about citizens. They also say rich donors gain too much influence through party money. [[populism|Populist]] movements often say they speak for “the people” against established parties. International Studies, Unit 23 discusses populism. Supporters of parties reply that democracy can’t work at a large scale without them: something must turn millions of opinions into a few clear choices.",
+      "Critics say parties can become closed groups that care more about winning than about citizens. They also say rich donors gain too much influence through party money. [[populism|Populist]] movements often say they speak for “the people” against established parties. International Studies, Unit 27 discusses populism. Supporters of parties reply that democracy can’t work at a large scale without them: something must turn millions of opinions into a few clear choices.",
       {h:"Your turn 3"},
       "A parliament has seat shares of 50%, 45% and 5%. In your notes, calculate the effective number of parties, and say which kind of party system it looks like. Then write one reason why the small party might still matter."
     ]},
@@ -815,7 +815,7 @@ ICA.addUnit({
     ]},
     {h:"Why some groups organize and others don’t", body:[
       "**Answer to Your turn 1.** Answers will vary. For example, a national nurses’ association is professional and sectional; an environmental group campaigning for a national park is a cause group. Some groups mix both.",
-      "In *The Logic of Collective Action* (1965), the economist Mancur Olson asked why some interests are well organized and others are not. His answer uses two ideas from the International Relations primer: the [[collective-action-problem|collective action problem]] and the [[free-rider|free rider]].",
+      "In *The Logic of Collective Action* (1965), the economist Mancur Olson asked why some interests are well organized and others are not. His answer uses two ideas that the International Relations primer also uses: the [[collective-action-problem|collective action problem]] and the [[free-rider|free rider]].",
       "If a group wins a change in the law, everyone who shares the interest benefits, whether or not they helped. So each person is tempted to let others do the work. The bigger the group, and the smaller each person’s stake, the stronger this temptation.",
       {ex:"A trade rule raises the price of sugar by 0.10 (in any currency) per kilogram. 50,000,000 shoppers each buy 20 kilograms a year. 500 producers share the gain.\n\nStep 1: Cost to each shopper = 0.10 × 20 = **2 a year**.\nStep 2: Total cost to all shoppers = 2 × 50,000,000 = 100,000,000.\nStep 3: If producers receive that amount, the gain for each = 100,000,000 ÷ 500 = **200,000 a year**.\n\nA shopper won’t spend an evening fighting a cost of 2 a year. A producer gaining 200,000 will pay lobbyists. So the small, concentrated group is better organized than the large, scattered one. A common mistake is to think the bigger group must be stronger.", label:"Example: concentrated gains, scattered costs (invented numbers)"},
       "Olson’s solution: groups offer **selective incentives**, benefits that only members receive. A union may offer legal advice; a professional association may offer training, insurance or a journal. People join for these, and the political work is paid for along the way.",
@@ -1256,7 +1256,7 @@ ICA.addUnit({
       {lead:"People often say a country is “more divided than ever”. Political scientists ask: divided in what way?"},
       "**[[political-polarization|Political polarization]]** means that views or loyalties move apart, toward two opposite ends, with fewer people in the middle. Researchers name several kinds:",
       {list:[
-        "**Ideological polarization:** people’s **opinions** on issues move apart. More people hold strong views at both ends of the [[left-right-scale|left–right scale]] (Unit 13 explains its limits), and fewer hold middle positions.",
+        "**Ideological polarization:** people’s **opinions** on issues move apart. More people hold strong views at both ends of the [[left-right-scale|left–right scale]] (Unit 17 explains its limits), and fewer hold middle positions.",
         "**[[affective-polarization|Affective polarization]]:** people’s **feelings** toward parties move apart. They like their own party more and dislike, distrust or fear the other side, even when their opinions are not very different.",
         "**Partisan sorting:** each party’s supporters become more alike, in opinions and in social groups such as religion, region and education. So the parties look more different, even if the whole population has not moved."
       ]},
@@ -1304,8 +1304,8 @@ ICA.addUnit({
         "Polls measure public opinion, with known strengths and limits (Lesson 10). Media shape it through agenda-setting and framing (Lesson 11).",
         "Polarization ties together election rules, parties, the media and identity (Lesson 12)."
       ]},
-      "The ideas connect. Duverger’s law links electoral systems to party systems. Party systems affect whether governments are coalitions (Unit 14). And media framing affects public opinion and how movements find members.",
-      "Unit 16, the last unit of the Political Science primer, turns to the rules that protect all of this: rights, courts and the rule of law. Free elections, free media and the right to organize all depend on them.",
+      "The ideas connect. Duverger’s law links electoral systems to party systems. Party systems affect whether governments are coalitions (Unit 18). And media framing affects public opinion and how movements find members.",
+      "Unit 20, the last unit of the Political Science primer, turns to the rules that protect all of this: rights, courts and the rule of law. Free elections, free media and the right to organize all depend on them.",
       {h:"Your turn 3"},
       "Choose one idea from this unit that surprised you. In 3 sentences, write (1) the idea, (2) one real or invented example of it, and (3) how it connects to an idea from another lesson. Keep this private."
     ]},

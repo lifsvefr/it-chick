@@ -1,6 +1,6 @@
-/* Social Science Primers · Unit 11 (e2u15) · The whole economy: GDP, inflation and jobs (Economics primer, Dec 2026: 12 lessons, one idea each) */
+/* Social Science Primers · Unit 15 (e2u15) · The whole economy: GDP, inflation and jobs (Economics primer, Dec 2026: 12 lessons, one idea each) */
 ICA.addUnit({
-  id:"e2u15", track:"e2", n:11, title:"The whole economy: GDP, inflation and jobs", icon:"📈",
+  id:"e2u15", track:"e2", n:15, title:"The whole economy: GDP, inflation and jobs", icon:"📈",
   blurb:"Twelve lessons on macroeconomics, the study of the whole economy. Start with the circular flow of spending and income. Then measure output with GDP in three ways, take out price changes and ask what GDP misses. See where long-run growth and productivity come from, and why economies go through booms and recessions. Learn who counts as unemployed, the kinds of unemployment, and what causes inflation. Put it together with aggregate demand and supply and the Phillips curve debate, and finish by reading economic news and data releases with care.",
   goals:[
     "Explain the circular flow. Explain why total spending, total income and total output are equal for a whole economy",
@@ -28,7 +28,7 @@ ICA.addUnit({
    learn:[
     {h:"From one shop to the whole economy", body:[
       {lead:"So far in this primer you have looked at choices and markets one at a time. Now step back and look at a whole country."},
-      "In Units 9 and 10 you studied [[microeconomics]]: how one person, one firm or one market makes choices. A bakery sets the price of bread. A student decides whether to take a part-time job. [[macroeconomics|Macroeconomics]] asks questions about the economy as a whole. How much does the whole country produce? Are prices in general rising? Can people who want a job find one?",
+      "In Units 13 and 14 you studied [[microeconomics]]: how one person, one firm or one market makes choices. A bakery sets the price of bread. A student decides whether to take a part-time job. [[macroeconomics|Macroeconomics]] asks questions about the economy as a whole. How much does the whole country produce? Are prices in general rising? Can people who want a job find one?",
       "Think of a forest. Microeconomics studies single trees. Macroeconomics studies the forest: how big it is, whether it is growing, and what happens in a storm. Both views are useful, and they explain each other. A forest is made of trees. But some things, like a forest fire, only make sense when you look at the whole forest.",
       "Macroeconomics follows three big measures. This unit takes them one by one:",
       {table:[["Big question","Main measure","Lessons"],["How much does the economy produce?","Gross domestic product (GDP)","2–7"],["Are prices in general rising?","The inflation rate","10–11"],["Can people find work?","The unemployment rate","8–9"]]},
@@ -69,7 +69,7 @@ ICA.addUnit({
         "**Exports.** Buyers in other countries spend money on goods and services made here."
       ]},
       {table:[["Leakage (leaves the circle)","Matching injection (enters the circle)"],["Saving by households","Investment by firms"],["Taxes paid to the government","Government spending"],["Imports from abroad","Exports to buyers abroad"]]},
-      "If injections are larger than leakages, total spending grows. If leakages are larger, total spending shrinks. Banks, which turn savings into loans, are a big topic of their own, so Unit 12 explains them. The government’s budget is also in Unit 12. Trade with other countries comes back in Lesson 11."
+      "If injections are larger than leakages, total spending grows. If leakages are larger, total spending shrinks. Banks, which turn savings into loans, are a big topic of their own, so Unit 16 explains them. The government’s budget is also in Unit 16. Trade with other countries comes back in Lesson 11."
     ]},
     {h:"When spending falls: a chain reaction", body:[
       "Because spending is income, a fall in spending in one place can spread. Here is a simple chain:",
@@ -446,7 +446,7 @@ ICA.addUnit({
     {h:"So is GDP still useful?", body:[
       "Yes, for what it was built to do. GDP is measured in a similar way in almost every country, and it is available quickly, often every three months. Higher GDP per person usually goes with better health, schooling and public services, because it provides the income that pays for them. And when GDP falls sharply, jobs are usually lost. So governments and central banks watch it closely.",
       "But many economists argue that GDP should not be the only goal. The United Nations’ [[human-development-index|Human Development Index]] (HDI) combines income with health and education. In 2009 the [[stiglitz-sen-fitoussi-commission|Stiglitz–Sen–Fitoussi Commission]], set up by the French government, recommended measuring well-being and sustainability alongside GDP. Some countries now publish well-being reports next to their GDP figures.",
-      "Others reply that GDP’s narrow focus is a strength: it measures one thing clearly, and well-being measures need choices about what matters most. International Studies, Unit 15 looks at this debate in depth ({{beyond-gdp}})."
+      "Others reply that GDP’s narrow focus is a strength: it measures one thing clearly, and well-being measures need choices about what matters most. International Studies, Unit 16 looks at this debate in depth ({{beyond-gdp}})."
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["A country with a large GDP must be rich.","Divide by population: a large GDP may be shared among very many people."],["GDP per person tells you what a typical person earns.","It is a mean. The median shows the middle person, and it can be much lower."],["GDP counts all work.","Most unpaid work at home is left out, and informal work is only roughly estimated."],["Higher GDP always means people are better off.","Rebuilding after a disaster raises GDP. So does cleaning up pollution. Neither makes people better off than before."],["Because GDP has limits, it is useless.","It measures production well and is linked to income, jobs and public services. It is one tool among several."]]}
@@ -572,7 +572,7 @@ ICA.addUnit({
         "**Policy and the state**: some argue that East Asian governments guided investment with [[industrial-policy|industrial policy]]. Others give the credit to open trade, high saving and education.",
         "**History**: in many countries, colonial rule, the slave trade and borders drawn by outsiders shaped the rules."
       ]},
-      "International Studies, Unit 15 looks at these debates in depth. No single cause explains every country’s path.",
+      "International Studies, Unit 16 looks at these debates in depth. No single cause explains every country’s path.",
       {warn:"Growth has costs as well as benefits. Faster growth has often meant more use of fossil fuels and more pollution. Some economists argue for “green growth”, others for slower growth or “degrowth” in rich countries. International Studies, Unit 17 covers this debate ([[green-growth]], [[degrowth]])."}
     ]},
     {h:"Common misconceptions", body:[
@@ -801,14 +801,14 @@ ICA.addUnit({
       {list:[
         "**A fall in spending (demand).** Households or firms become worried and cut spending. As Lesson 1 showed, lower spending means lower income for others, and the fall can spread.",
         "**A rise in costs (supply).** A sharp rise in the price of oil or another key input raises firms’ costs, so they produce less. In the 1970s, oil price rises came before deep recessions in many countries.",
-        "**Financial crises.** When banks lose money and stop lending, firms and households cannot borrow, and spending falls. Unit 12 explains banks.",
+        "**Financial crises.** When banks lose money and stop lending, firms and households cannot borrow, and spending falls. Unit 16 explains banks.",
         "**Other events**: pandemics, wars and large natural disasters. In 2020, lockdowns to slow COVID-19 stopped much activity at once."
       ]},
       "Economists still debate which causes matter most. Followers of Keynes stress falls in demand and argue that governments and central banks can soften recessions. Others, in the **real business cycle** tradition, stress changes in technology and productivity, and are more doubtful about policy. Many economists today combine parts of both views. Lesson 11 shows a simple model that includes both demand and supply shocks."
     ]},
     {h:"Who pays the cost?", body:[
       "In a recession, the economy produces less than it could. But the cost is not shared equally. Most people keep their jobs. Those who lose them carry a large share of the cost. Young people looking for their first job, workers on short contracts, and workers in industries such as building and travel are often hit first.",
-      "Research in several countries finds that people who enter the job market during a recession can earn less for many years afterwards. Long periods without work can also harm health and skills. That is why governments often try to support jobs and incomes during recessions. Unit 12 explains the tools they use.",
+      "Research in several countries finds that people who enter the job market during a recession can earn less for many years afterwards. Long periods without work can also harm health and skills. That is why governments often try to support jobs and incomes during recessions. Unit 16 explains the tools they use.",
       {key:"A recession is a broad, lasting fall in economic activity. Rules of thumb and official dating bodies measure it differently, and its costs fall unevenly."}
     ]},
     {h:"Common misconceptions", body:[
@@ -1038,7 +1038,7 @@ ICA.addUnit({
     ]},
     {h:"Cyclical unemployment: not enough demand", body:[
       "[[cyclical-unemployment|Cyclical unemployment]] is caused by a fall in total spending during a recession (Lesson 7). Firms sell less, so they need fewer workers. It rises in contractions and falls in expansions. Lucía is cyclically unemployed.",
-      "Cyclical unemployment is the kind that governments and central banks try hardest to reduce in the short run. They do this by supporting spending during a recession, for example with lower interest rates or more government spending. Unit 12 explains these tools and the debates about them.",
+      "Cyclical unemployment is the kind that governments and central banks try hardest to reduce in the short run. They do this by supporting spending during a recession, for example with lower interest rates or more government spending. Unit 16 explains these tools and the debates about them.",
       "A fourth, smaller kind is **seasonal unemployment**. Some work exists only at certain times of year: harvests, the tourist season, or building work in places with hard winters. Workers in these jobs may be unemployed in the off-season every year. Because the pattern repeats, statistics offices usually remove it with seasonal adjustment (Lesson 12).",
       "Whatever the kind, unemployment has costs beyond lost income. Research links long periods without work to poorer health and lost skills. Society loses the goods and services those workers could have produced. That is why economists care about how long people stay unemployed, as well as how many are unemployed.",
       {h:"Your turn 1"},
@@ -1054,7 +1054,7 @@ ICA.addUnit({
     ]},
     {h:"Matching responses to causes", body:[
       "Because the causes differ, so do the responses that governments consider:",
-      {table:[["Kind","Main cause","Responses often discussed"],["Frictional","Time to find a match","Job websites, employment services, better information"],["Structural","Skills or place do not match jobs","Training, help with moving, education"],["Cyclical","Too little total spending","Supporting spending in recessions (Unit 12)"]]},
+      {table:[["Kind","Main cause","Responses often discussed"],["Frictional","Time to find a match","Job websites, employment services, better information"],["Structural","Skills or place do not match jobs","Training, help with moving, education"],["Cyclical","Too little total spending","Supporting spending in recessions (Unit 16)"]]},
       "Many of these responses are debated. **Unemployment benefits** are one example. They support people’s income and give them time to find a job that fits their skills. Some studies find that more generous or longer benefits make people search less, so unemployment lasts a little longer. Other studies find this effect is smaller in recessions, when few jobs exist, and that benefits help keep spending up. Different countries make different choices.",
       "**Training programs** for structural unemployment have a mixed record too. Some programs help people find new jobs; others have little effect. A review of more than 200 studies by David Card, Jochen Kluve and Andrea Weber (2018) found average effects close to zero in the first year, but larger effects two to three years later, especially for programs that build skills.",
       {key:"Frictional unemployment is about time to match, structural about a lasting mismatch, and cyclical about a lack of demand. The right response depends on the cause."}
@@ -1152,7 +1152,7 @@ ICA.addUnit({
     ]},
     {h:"Cause 1: too much spending (demand-pull)", body:[
       "[[demand-pull-inflation|Demand-pull inflation]] happens when total spending in the economy grows faster than firms can raise production. Think of an auction: when more buyers bid for the same items, prices rise.",
-      "This often happens late in a strong expansion. Jobs are plentiful, people spend more, and firms are already producing close to their limit. Firms cannot quickly hire more workers or build more factories, so many raise prices instead. Very fast growth in the amount of money and credit can feed this kind of inflation, because it lets people spend more. Unit 12 explains money, banks and how central banks try to control this."
+      "This often happens late in a strong expansion. Jobs are plentiful, people spend more, and firms are already producing close to their limit. Firms cannot quickly hire more workers or build more factories, so many raise prices instead. Very fast growth in the amount of money and credit can feed this kind of inflation, because it lets people spend more. Unit 16 explains money, banks and how central banks try to control this."
     ]},
     {h:"Cause 2: rising costs (cost-push)", body:[
       "[[cost-push-inflation|Cost-push inflation]] happens when firms’ costs rise and they pass the higher costs on to customers. Common sources are energy, food, imported materials and, sometimes, wages that rise faster than productivity.",
@@ -1161,7 +1161,7 @@ ICA.addUnit({
     ]},
     {h:"Cause 3: expectations", body:[
       "[[inflation-expectations|Inflation expectations]] are what people and firms believe inflation will be in the future. They matter because they change behavior today. If workers expect prices to rise 8% next year, they ask for pay rises of 8%. If firms expect their costs to rise, they raise prices early. Expected inflation can then become real inflation.",
-      "This can lead to a [[wage-price-spiral|wage-price spiral]]: prices rise, so workers ask for higher wages, so firms raise prices again to cover the wages, and so on. For this reason, central banks pay close attention to expectations and try to convince people that inflation will stay low (Unit 12).",
+      "This can lead to a [[wage-price-spiral|wage-price spiral]]: prices rise, so workers ask for higher wages, so firms raise prices again to cover the wages, and so on. For this reason, central banks pay close attention to expectations and try to convince people that inflation will stay low (Unit 16).",
       {key:"Inflation can start from too much spending, from rising costs, or from expectations, and often from a mix of all three."}
     ]},
     {h:"Who wins and who loses", body:[
@@ -1169,7 +1169,7 @@ ICA.addUnit({
       {table:[["Tends to lose","Can gain"],["Savers with cash or fixed-interest savings","Borrowers with fixed-interest loans: they repay money that buys less"],["People on fixed incomes, such as some pensions that are not adjusted","Firms and workers whose prices or pay rise faster than average"],["Workers whose pay rises more slowly than prices","Governments with large debts in their own currency"]]},
       "Inflation also has costs for everyone. Firms spend time and money changing prices. People find it harder to compare prices and to plan. High and changing inflation makes long-term contracts and saving risky.",
       "Deflation has dangers too. If people expect prices to fall, they may delay buying, which lowers spending (Lesson 1). Debts become heavier, because the money owed is worth more. At the other extreme is [[hyperinflation|hyperinflation]], when prices rise extremely fast, often defined as more than 50% a month. Germany in 1923 and Zimbabwe in 2008 are well-known cases. Money then stops doing its job, and people switch to other currencies or to barter.",
-      {warn:"Most central banks aim for low and stable inflation, not zero. Many aim for about 2% a year; some, often in middle-income countries, aim a little higher. Unit 12 explains why."}
+      {warn:"Most central banks aim for low and stable inflation, not zero. Many aim for about 2% a year; some, often in middle-income countries, aim a little higher. Unit 16 explains why."}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Inflation means one product got more expensive.","It is a general rise across many prices, measured with a basket."],["Falling inflation means prices are falling.","Falling inflation (disinflation) means prices rise more slowly. Falling prices is deflation."],["The CPI shows the inflation every household faces.","It is an average; households that spend more on food or energy can face higher rates."],["Inflation hurts everyone equally.","When inflation is a surprise, savers and people on fixed incomes lose. Borrowers with fixed-rate loans can gain."]]}
@@ -1254,7 +1254,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Demand and supply for a whole economy", body:[
-      {lead:"In Unit 10 you used demand and supply for one market. Now use the same idea for everything an economy produces."},
+      {lead:"In Unit 14 you used demand and supply for one market. Now use the same idea for everything an economy produces."},
       "[[aggregate-demand|Aggregate demand]] (AD) is the total spending on a country’s goods and services at each overall price level. It is the expenditure approach from Lesson 2: consumption + investment + government purchases + net exports.",
       "[[aggregate-supply|Aggregate supply]] (AS) is the total amount of goods and services that firms are willing to produce at each overall price level. In the short run, when prices rise faster than firms’ costs, firms produce more. In the long run, how much an economy can produce depends on its workers, capital, skills and technology (Lessons 5 and 6).",
       "Where the two meet, the model gives the economy’s real GDP and its price level. When output is at the level that keeps unemployment at its natural rate (Lesson 9), economists call it [[potential-output|potential output]].",
@@ -1271,7 +1271,7 @@ ICA.addUnit({
       "A **supply shock** shifts aggregate supply: firms can produce less (or more) at every price level.",
       {table:[["Shock","Output and jobs","Prices"],["Costs jump (oil, a drought, a pandemic)","Output falls; unemployment rises","Inflation rises (cost-push)"],["Costs fall or productivity rises (cheaper energy, new technology)","Output rises","Inflation falls"]]},
       "With supply shocks, output and prices move in **opposite directions**. A bad supply shock gives the worst of both: falling output and rising prices. This is [[stagflation]], the pattern of the 1970s oil shocks.",
-      "Stagflation creates a hard choice. Raising spending would help jobs but push prices up further. Cutting spending would slow inflation but cost more jobs. Unit 12 shows how central banks and governments make this choice.",
+      "Stagflation creates a hard choice. Raising spending would help jobs but push prices up further. Cutting spending would slow inflation but cost more jobs. Unit 16 shows how central banks and governments make this choice.",
       {key:"Demand shocks move output and prices in the same direction. Supply shocks move them in opposite directions."},
       {h:"Your turn 1"},
       "For each event, write in your notes whether it is a demand shock or a supply shock, and what happens to output and to prices. (1) A big trading partner falls into recession and buys fewer of the country’s exports. (2) A new technology lets factories produce much more with the same workers. (3) A war cuts gas supplies, and energy prices double. The answers are at the start of the next part."
@@ -1422,7 +1422,7 @@ ICA.addUnit({
     ]},
     {h:"Looking back, and ahead", body:[
       "This unit followed the whole economy. It began with the circular flow of spending and income, and GDP and its limits. Then came growth and productivity, recessions, jobs and prices. Last came a simple model that ties them together. You can now read a GDP, jobs or inflation release and ask the right questions.",
-      "Several lessons pointed to Unit 12. Money, banks, central banks and government budgets are the main tools that countries use to respond to recessions and inflation. Unit 12 explains how they work and the debates about using them."
+      "Several lessons pointed to Unit 16. Money, banks, central banks and government budgets are the main tools that countries use to respond to recessions and inflation. Unit 16 explains how they work and the debates about using them."
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["A revised figure means the first one was a mistake.","Revisions are normal: later figures use more complete data."],["A big jump in December sales means the economy is booming.","It may be the usual holiday pattern. Look at seasonally adjusted or year-on-year figures."],["2% growth in one country and 0.5% in another mean very different speeds.","One may be annualized and the other quarter-on-quarter: the same pace."],["A rise from 4% to 5% is a 1% increase.","It is 1 percentage point, or a 25% increase in the rate."]]}
@@ -1575,7 +1575,7 @@ ICA.addUnit({
      builder:[
       "A fuller circular flow adds three **leakages**, which take money out of the domestic spending circle, and three matching **injections**, which put money in:",
       {table:[["Leakage","Injection"],["Saving","Investment"],["Taxes","Government spending"],["Imports","Exports"]]},
-      "When injections are larger than leakages, total spending grows; when leakages are larger, it shrinks. Banks and financial markets link saving and investment: they take in savings and lend them to firms and households (Unit 12).",
+      "When injections are larger than leakages, total spending grows; when leakages are larger, it shrinks. Banks and financial markets link saving and investment: they take in savings and lend them to firms and households (Unit 16).",
       "The circle explains why a fall in spending can spread. If households cut spending, firms earn less and cut hours or jobs. Those workers then spend less, and so on. John Maynard Keynes made this kind of chain central to his *General Theory* (1936). His **paradox of thrift** says that if everyone tries to save more at once, total spending and income may fall, so total saving may not rise.",
       "The same logic is the basis of national accounting: the production, expenditure and income approaches to GDP measure one total from three sides ({{gdp-three-approaches}})."
      ],
@@ -1709,7 +1709,7 @@ ICA.addUnit({
      ],
      builder:[
       {ex:"Natural rate estimate 5%; actual rate in a recession 8%.\nCyclical unemployment ≈ 8% − 5% = 3 percentage points.", label:"Example", mono:true},
-      "**Responses that are often discussed**: better job matching (job websites, employment services) for frictional unemployment; training, education and help with moving for structural unemployment; support for total spending in recessions for cyclical unemployment (Unit 12).",
+      "**Responses that are often discussed**: better job matching (job websites, employment services) for frictional unemployment; training, education and help with moving for structural unemployment; support for total spending in recessions for cyclical unemployment (Unit 16).",
       "A simple test: if the economy grew strongly next year, would the old job come back? If yes, it is probably cyclical; if no, probably structural.",
       "Seasonal unemployment, from harvests, tourism or the end of the school year, repeats each year; statistics offices remove it with seasonal adjustment ({{reading-economic-data}})."
      ],
@@ -1736,7 +1736,7 @@ ICA.addUnit({
       "Each CPI item has a **weight**, its share of household spending. Overall inflation is a weighted average of price changes, so households with different spending, such as poorer households spending more on food and energy, can face different inflation rates. **Core inflation** leaves out food and energy to show the underlying trend.",
       {ex:"Inflation = (index now − index a year ago) ÷ index a year ago × 100.\nCPI 118.0 → 124.5: 6.5 ÷ 118 × 100 ≈ 5.5%.", label:"Example", mono:true},
       "**Cost-push in practice.** In October 2022, euro area inflation was 10.6% (Eurostat); energy added about 4.4 percentage points and food, alcohol and tobacco about 2.7. In the 1970s oil shocks, according to OpenStax, Japan had inflation of 23% in 1974 and the United Kingdom nearly 25% in 1975.",
-      "**Expectations** can create a **wage-price spiral**, which is why central banks try to keep expected inflation low and stable (Unit 12)."
+      "**Expectations** can create a **wage-price spiral**, which is why central banks try to keep expected inflation low and stable (Unit 16)."
      ],
      pro:[
       "Measurement issues: CPIs can overstate the cost of living when people switch to cheaper substitutes, when quality improves, or when new products appear; offices update baskets and adjust for quality to reduce this bias. Housing costs are treated differently in different countries, which affects comparisons.",
@@ -2152,7 +2152,7 @@ ICA.addUnit({
      {t:"All three lose equally", why:"Surprise inflation moves buying power between people. Borrowers with fixed rates can gain."}]},
    /* ---- Lesson 11 (e2u15-l11) ---- */
    {id:"e2u15-q61", lesson:"e2u15-l11", level:1, q:"What is **aggregate demand**?", options:[
-     {t:"The demand for one product in one market", why:"That is demand in a single market (Unit 10). Aggregate demand covers the whole economy."},
+     {t:"The demand for one product in one market", why:"That is demand in a single market (Unit 14). Aggregate demand covers the whole economy."},
      {t:"Total spending on a country’s goods and services at each overall price level", ok:true, why:"Correct. It is consumption + investment + government purchases + net exports."},
      {t:"The total amount of goods and services that firms are willing to produce at each price level", why:"That is aggregate supply."},
      {t:"The amount of money in the economy", why:"Money matters for spending, but aggregate demand is total spending on output."}]},

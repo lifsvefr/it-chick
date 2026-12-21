@@ -24,8 +24,8 @@
 <link rel="stylesheet" href="../shared/fonts.css?v=1">
 <link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&family=Zen+Kurenaido&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../shared/style.css?v=v254">
-<script src="../shared/catalog.js?v=v269"></script>
-<script src="../shared/engine.js?v=v269"></script>
+<script src="../shared/catalog.js?v=v270"></script>
+<script src="../shared/engine.js?v=v270"></script>
 <script src="../shared/theme.js?v=2"></script>
 <script src="../shared/prizes.js?v=7"></script>
 <script src="props.js?v=145"></script>
@@ -161,7 +161,8 @@ function track(id){
   if (id === "t2") h += '<a class="tile" href="../labs/chick.html"><span class="ic" aria-hidden="true">🐥</span><span class="tx"><span class="tt">Chick Code</span><span class="st">New to code? Watch each idea run, one line at a time, then try it yourself by guiding the IT Chick. From arrow buttons to typed Python. In the Labs.</span></span></a>';
   if (units.length && ICA.checkpointQs(units[0].id).length) h += placeTile(id);
   var pl = placed(id), outN = pl && pl.tested ? pl.n : 0;
-  if (units.length) h += '<div class="stack">'+units.map(function(u){ var p = ICA.unitProgress(u.id), pct = p.total ? Math.round(p.done/p.total*100) : 0; return '<a class="tile" href="#'+u.id+'"><span class="ic" aria-hidden="true">'+u.icon+'</span><span class="tx"><span class="tt">Unit '+u.n+' · '+esc(u.title)+'</span><span class="st">'+esc(u.blurb)+'</span><span class="st">'+p.done+' of '+p.total+' lessons done'+(u.n < outN ? ' · <b>tested out</b>' : pl && u.n === pl.n ? ' · <b>your starting point</b>' : '')+'</span></span><span class="ring" style="--p:'+pct+'"><span>'+pct+'%</span></span></a>'; }).join("")+'</div>';
+  var G = t.groups || [], gi = function(u){ for (var i = 0; i < G.length; i++) if (u.n >= G[i].from && u.n <= G[i].to) return i; return -1; }, lastG = -2;
+  if (units.length) h += '<div class="stack">'+units.map(function(u){ var g = gi(u), head = ''; if (G.length && g !== lastG) { lastG = g; if (g >= 0) head = '<h2 class="ugrp">'+esc(G[g].name)+' <span class="small muted">· Units '+G[g].from+'–'+G[g].to+'</span></h2>'; } var p = ICA.unitProgress(u.id), pct = p.total ? Math.round(p.done/p.total*100) : 0; return head+'<a class="tile" href="#'+u.id+'"><span class="ic" aria-hidden="true">'+u.icon+'</span><span class="tx"><span class="tt">Unit '+u.n+' · '+esc(u.title)+'</span><span class="st">'+esc(u.blurb)+'</span><span class="st">'+p.done+' of '+p.total+' lessons done'+(u.n < outN ? ' · <b>tested out</b>' : pl && u.n === pl.n ? ' · <b>your starting point</b>' : '')+'</span></span><span class="ring" style="--p:'+pct+'"><span>'+pct+'%</span></span></a>'; }).join("")+'</div>';
   var cap = ICA.capstones[id];
   if (cap){ var cs = ICA.load().lessons[cap.id] || {}, cdone = Object.keys(cs.apply || {}).filter(function(k){ return cs.apply[k]; }).length;
     h += '<h2>Capstone project</h2><a class="tile" href="#'+cap.id+'"><span class="ic" aria-hidden="true">'+(cs.done ? "🏆" : cap.icon || "🎓")+'</span><span class="tx"><span class="tt">'+esc(cap.title)+'</span><span class="st">'+esc(cap.blurb)+'</span><span class="st">'+(cs.done ? "finished" : cdone ? cdone+" of "+cap.stages.length+" stages done" : "best after "+capAfter(cap))+'</span></span>'+(cs.done ? '<span class="chip done">✓ Done</span>' : '')+'</a>'; }

@@ -1,6 +1,6 @@
-/* Social Science Primers · Political Science Unit 2 (display Unit 14) · States, constitutions and systems of government (written Dec 2026: 12 lessons, one idea each) */
+/* Social Science Primers · Political Science Unit 2 (display Unit 18) · States, constitutions and systems of government (written Dec 2026: 12 lessons, one idea each) */
 ICA.addUnit({
-  id:"e2u18", track:"e2", n:14, title:"States, constitutions and systems of government", icon:"📜",
+  id:"e2u18", track:"e2", n:18, title:"States, constitutions and systems of government", icon:"📜",
   blurb:"Twelve lessons on how states share out power. Learn what constitutions do and how they change. Compare unitary and federal states. See how the branches of government check each other. Then compare three ways to run a government, with examples from every region. Learn how coalitions form and how governments fall. See what lawmakers, ministers, officials and local councils do. Sort regimes from democracy to autocracy, and learn how three indices measure them. Last, compare two invented countries.",
   goals:[
     "Explain what constitutions do. Tell codified from uncodified ones. Describe how they are changed and protected",
@@ -19,7 +19,7 @@ ICA.addUnit({
   {id:"e2u18-l1", title:"What constitutions do: the rules about the rules", minutes:75,
    hook:{q:"One of these countries has no single document called “the constitution”. Which one?", options:["India","The United Kingdom","Japan","South Africa"], answer:1, reveal:"**The United Kingdom.** Its constitution is spread across ordinary laws, court decisions and long-standing habits called conventions. New Zealand and Israel are similar. India, Japan and South Africa each have one main written document. Both kinds do the same basic jobs, and this lesson explains what those jobs are."},
    goals:[
-     "Say what Units 13–16 of the Social Science Primers cover, and where this unit fits",
+     "Say what Units 17–20 of the Social Science Primers cover, and where this unit fits",
      "Name five jobs that constitutions do, with an example of each",
      "Tell a codified constitution from an uncodified one. Explain what a constitutional convention is",
      "Explain why a constitution on paper can differ from how power is used in practice"
@@ -29,11 +29,11 @@ ICA.addUnit({
       {lead:"Every group that decides things together needs rules about how it decides."},
       "Picture a football club run by its members. It has rules for the game itself. It also has rules about the club: who can join, how the committee is chosen, who spends the money, and how members can change the rules. The second kind of rule is different. It is a rule **about** the rules.",
       "A [[constitution]] is this second kind of rule for a whole country. It sets up the main parts of government. It says who may make laws, who carries them out and who settles disputes about them. It says how those people are chosen and how they can be removed. Most constitutions also list rights that the government must respect.",
-      "In Unit 13 you met [[power]], [[authority]] and [[legitimacy]], and the idea of {{the-state|the state}}. A constitution is one of the main ways a state turns raw power into authority. It says, in effect: these people may make decisions for everyone, but only in these ways and only within these limits.",
+      "In Unit 17 you met [[power]], [[authority]] and [[legitimacy]], and the idea of {{the-state|the state}}. A constitution is one of the main ways a state turns raw power into authority. It says, in effect: these people may make decisions for everyone, but only in these ways and only within these limits.",
       {key:"A constitution is the set of basic rules that creates a government, gives it powers, limits those powers and says how the rules themselves can change."}
     ]},
     {h:"Where this unit fits", body:[
-      "This is Unit 14 of the Social Science Primers, the second of four Political Science units. Unit 13 asked what politics is. This unit looks at the **structures** that states build: constitutions, layers of government, branches of government and types of regime. Unit 15 looks at elections, parties and public opinion. Unit 16 looks at rights, courts and the rule of law.",
+      "This is Unit 18 of the Social Science Primers, the second of four Political Science units. Unit 17 asked what politics is. This unit looks at the **structures** that states build: constitutions, layers of government, branches of government and types of regime. Unit 19 looks at elections, parties and public opinion. Unit 20 looks at rights, courts and the rule of law.",
       "Political scientists who compare these structures across countries work in a subfield called [[comparative-politics|comparative politics]]. They ask questions such as: why do some countries have a president and others a prime minister? Does it matter whether a country is federal? Why do some democracies become less democratic? You will meet all three questions in this unit.",
       {table:[["Lessons","Big question"],["1–2","What do constitutions do, and how do they change?"],["3–4","How is power divided between places and between branches?"],["5–7","How do governments form, survive and fall?"],["8–9","What do legislatures, executives, civil servants and local councils do?"],["10–11","What kinds of regime exist, and how do we measure democracy?"],["12","How can you compare two countries’ institutions?"]]}
     ]},
@@ -43,7 +43,7 @@ ICA.addUnit({
         "**Create institutions.** It sets up a legislature, an executive and courts, and says how their members are chosen.",
         "**Divide power.** It shares power between branches of government and often between national and regional governments.",
         "**Limit power.** It says what the government may not do, and how leaders can be removed.",
-        "**State rights.** Most constitutions include a list of rights, often called a bill of rights (Unit 16 looks at these).",
+        "**State rights.** Most constitutions include a list of rights, often called a bill of rights (Unit 20 looks at these).",
         "**Express identity and aims.** Many begin with a preamble, a short opening statement of who “the people” are and what the state is for."
       ]},
       {table:[["Job","An example (check the text on constituteproject.org)"],["Create institutions","Japan’s 1947 constitution creates the Diet, with two houses, as “the highest organ of state power”."],["Divide power","Kenya’s 2010 constitution creates 47 counties. Each one has its own elected government."],["Limit power","Germany’s Basic Law of 1949 says some of its principles can never be removed, even by amendment."],["State rights","South Africa’s 1996 Bill of Rights includes rights of access to housing and health care, and a right to basic education."],["Express identity","India’s preamble calls the country a “sovereign socialist secular democratic republic”."]]},
@@ -388,7 +388,7 @@ ICA.addUnit({
     ]},
     {h:"Checks and balances", body:[
       "Complete separation would not work. If the branches had nothing to do with each other, each could act without limit inside its own area. So constitutions add [[checks-and-balances|checks and balances]]: ways for each branch to limit the others.",
-      {table:[["Check","Who checks whom","Example"],["Veto","Executive checks legislature","A president refuses to sign a bill. In many systems the legislature can override the veto with a supermajority."],["Budget","Legislature checks executive","The government cannot spend money unless the legislature approves the budget."],["Approval of appointments","Legislature checks executive","Some senates must approve top judges or ministers."],["Removal from office","Legislature checks executive","Through [[impeachment]], a legislature can charge and remove a president for serious wrongdoing."],["Judicial review","Courts check both","Courts can declare laws or government actions unconstitutional (Unit 16)."],["Appointing judges","Executive and legislature check courts","The government often picks judges. Sometimes the legislature must agree. Sometimes a separate body picks them."]]},
+      {table:[["Check","Who checks whom","Example"],["Veto","Executive checks legislature","A president refuses to sign a bill. In many systems the legislature can override the veto with a supermajority."],["Budget","Legislature checks executive","The government cannot spend money unless the legislature approves the budget."],["Approval of appointments","Legislature checks executive","Some senates must approve top judges or ministers."],["Removal from office","Legislature checks executive","Through [[impeachment]], a legislature can charge and remove a president for serious wrongdoing."],["Judicial review","Courts check both","Courts can declare laws or government actions unconstitutional (Unit 20)."],["Appointing judges","Executive and legislature check courts","The government often picks judges. Sometimes the legislature must agree. Sometimes a separate body picks them."]]},
       {fig:'<svg viewBox="0 0 340 300"><defs><marker id="e2u18-l4-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><rect class="d-sage" x="100" y="8" width="140" height="50" rx="10" stroke-width="2"/><text x="170" y="30" text-anchor="middle">Legislature</text><text class="s" x="170" y="48" text-anchor="middle">makes laws</text><rect class="d-gold" x="8" y="220" width="140" height="50" rx="10" stroke-width="2"/><text x="78" y="242" text-anchor="middle">Executive</text><text class="s" x="78" y="260" text-anchor="middle">carries out laws</text><rect class="d-lup" x="192" y="220" width="140" height="50" rx="10" stroke-width="2"/><text x="262" y="242" text-anchor="middle">Courts</text><text class="s" x="262" y="260" text-anchor="middle">judge disputes</text><path class="d-ink" d="M118 60 L70 214" stroke-width="2" marker-end="url(#e2u18-l4-ar)"/><path class="d-ink" d="M96 214 L140 64" stroke-width="2" marker-end="url(#e2u18-l4-ar)"/><path class="d-ink" d="M222 60 L262 214" stroke-width="2" marker-end="url(#e2u18-l4-ar)"/><path class="d-ink" d="M240 214 L200 64" stroke-width="2" marker-end="url(#e2u18-l4-ar)"/><path class="d-ink" d="M150 245 L186 245" stroke-width="2" marker-end="url(#e2u18-l4-ar)"/><path class="d-ink" d="M190 233 L154 233" stroke-width="2" marker-end="url(#e2u18-l4-ar)"/><text class="s" x="36" y="120">budget,</text><text class="s" x="36" y="136">removal</text><text class="s" x="122" y="150">veto</text><text class="s" x="246" y="120">judicial</text><text class="s" x="246" y="136">review</text><text class="s" x="168" y="164">approve</text><text class="s" x="168" y="180">judges</text><text class="s" x="170" y="212" text-anchor="middle">appoints / reviews</text></svg>', alt:"A triangle of three boxes. The legislature at the top makes laws. The executive at bottom left carries out laws. The courts at bottom right judge disputes. Arrows run both ways between each pair. The legislature checks the executive through the budget and removal. The executive checks the legislature by veto. The courts check laws by judicial review. The legislature can approve judges. The executive appoints judges, and the courts review its actions.", cap:"Each branch has ways to limit the others. Which checks exist differs from country to country."}
     ]},
     {h:"Separation is a matter of degree", body:[
@@ -471,7 +471,7 @@ ICA.addUnit({
    },
    read:[
     {book:"ospol", where:"Chapter 13, section 13.2 “Categorizing Contemporary Regimes” (the part “Democratic Representative Systems with a Congress, President, and Independent Judiciary, and Blended Systems”)", note:"Read it after this lesson: it uses Mexico as an example of separated powers."},
-    {book:"ospol", where:"Chapter 11, section 11.6 “Judicial Review versus Executive Sovereignty”", note:"Background reading for the courts’ check, which Unit 16 covers in depth."}
+    {book:"ospol", where:"Chapter 11, section 11.6 “Judicial Review versus Executive Sovereignty”", note:"Background reading for the courts’ check, which Unit 20 covers in depth."}
    ]
   },
   /* ===================== LESSON 5 · Parliamentary systems ===================== */
@@ -717,7 +717,7 @@ ICA.addUnit({
    learn:[
     {h:"When nobody has a majority", body:[
       {lead:"In many democracies, no single party wins more than half the seats."},
-      "This happens most often where seats are given out in proportion to votes, a system called [[proportional-representation|proportional representation]] (Unit 15 explains electoral systems). If votes are spread across five or six parties, seats will be spread too. It can also happen under other systems, when voters divide among many parties.",
+      "This happens most often where seats are given out in proportion to votes, a system called [[proportional-representation|proportional representation]] (Unit 19 explains electoral systems). If votes are spread across five or six parties, seats will be spread too. It can also happen under other systems, when voters divide among many parties.",
       "A parliament with no majority party is sometimes called a **hung parliament**. In a parliamentary system, a government still needs the confidence of the parliament. So the parties have three main options:",
       {ol:[
         "Several parties join to form a [[coalition-government|coalition government]] with a majority.",
@@ -731,7 +731,7 @@ ICA.addUnit({
       "Which parties end up together? Political scientists have offered several ideas.",
       {list:[
         "**Minimal winning coalitions.** William Riker (1962) argued that parties want as many ministries as possible. So they prefer a coalition with just enough seats to win, without extra partners who would also want ministries.",
-        "**Connected coalitions.** Robert Axelrod (1970) argued that parties prefer partners that are close to them on the left–right scale (Unit 13), because agreeing on policy is easier.",
+        "**Connected coalitions.** Robert Axelrod (1970) argued that parties prefer partners that are close to them on the left–right scale (Unit 17), because agreeing on policy is easier.",
         "**Policy and history.** In practice, parties also weigh promises they made to voters, trust between leaders and past experience of working together."
       ]},
       "A coalition is **minimal winning** if every party in it is needed. Remove any one party and the coalition falls below a majority.",
@@ -966,7 +966,7 @@ ICA.addUnit({
     ]},
     {h:"Who answers for the civil service?", body:[
       "Civil servants are not elected. So who is responsible when something goes wrong? In parliamentary systems, the main answer is **ministerial responsibility**: the minister answers to parliament for what their ministry does. Civil servants advise in private and stay politically neutral in public.",
-      "Other tools help too. Audit offices check spending. Ombudsmen handle complaints. Courts review decisions. Freedom of information laws open records (Unit 16). And legislative committees ask questions (Lesson 8).",
+      "Other tools help too. Audit offices check spending. Ombudsmen handle complaints. Courts review decisions. Freedom of information laws open records (Unit 20). And legislative committees ask questions (Lesson 8).",
       "In the 1980s and 1990s, several countries, including New Zealand and the United Kingdom, reformed their civil services in a movement called **New Public Management**. It split ministries into agencies with targets and used ideas from business, such as contracts and performance measures. Supporters said it made services more efficient. Critics said it blurred who was responsible and focused on what is easy to measure."
     ]},
     {h:"Local government", body:[
@@ -1071,7 +1071,7 @@ ICA.addUnit({
         "access to other sources of information besides the government;",
         "freedom to form independent groups and parties."
       ]},
-      "Many scholars separate two levels. An [[electoral-democracy|electoral democracy]] holds free and fair multiparty elections with the basic freedoms that make them meaningful. A [[liberal-democracy|liberal democracy]] adds strong protection of individual and minority rights, equality before the law, and limits on the executive from courts and the legislature. Unit 16 looks at rights and courts in detail."
+      "Many scholars separate two levels. An [[electoral-democracy|electoral democracy]] holds free and fair multiparty elections with the basic freedoms that make them meaningful. A [[liberal-democracy|liberal democracy]] adds strong protection of individual and minority rights, equality before the law, and limits on the executive from courts and the legislature. Unit 20 looks at rights and courts in detail."
     ]},
     {h:"Autocracy", body:[
       "In an [[autocracy]], one person or a small group holds power. Citizens cannot remove them in free and fair elections. Sociology Units 1–4 described [[authoritarianism]] and [[totalitarian]] rule. Political scientists use “autocracy” as the wider word for all regimes that are not democratic.",
@@ -1278,7 +1278,7 @@ ICA.addUnit({
      "Use a checklist of questions from this unit to describe any country’s institutions",
      "Compare two countries and predict how each would handle a political conflict",
      "Explain why the same rules on paper can work differently in practice",
-     "Describe what Units 15 and 16 of the Social Science Primers cover next"
+     "Describe what Units 19 and 20 of the Social Science Primers cover next"
    ],
    learn:[
     {h:"A toolkit of questions", body:[
@@ -1316,8 +1316,8 @@ ICA.addUnit({
     ]},
     {h:"Looking back and looking ahead", body:[
       "In this unit you learned how states organize power. Constitutions set the rules and protect them from easy change. Power is divided between places: unitary, devolved or federal. It is also divided between branches, with checks and balances. The three main systems answer one question in different ways: how do governments form and fall? Coalitions and minority governments show how parties share power. Legislatures, civil services and local governments do the daily work. Regimes range from closed autocracy to liberal democracy. Three main indices try to measure where each country stands.",
-      "Two things were left for the next units. **Unit 15**, “Elections, parties and public opinion”, looks at how votes become seats. It asks why some countries have two parties and others ten. It also shows how public opinion is measured. You will see why Aldoria has a coalition and Benvara a large majority. **Unit 16**, “Rights, courts and the rule of law”, looks at the rights in constitutions. It also looks at the courts that protect them. In Benvara, the courts were the main check left.",
-      {tip:"Keep your notes from this unit. In Units 15 and 16 you can add the electoral system and the courts to each country you studied."}
+      "Two things were left for the next units. **Unit 19**, “Elections, parties and public opinion”, looks at how votes become seats. It asks why some countries have two parties and others ten. It also shows how public opinion is measured. You will see why Aldoria has a coalition and Benvara a large majority. **Unit 20**, “Rights, courts and the rule of law”, looks at the rights in constitutions. It also looks at the courts that protect them. In Benvara, the courts were the main check left.",
+      {tip:"Keep your notes from this unit. In Units 19 and 20 you can add the electoral system and the courts to each country you studied."}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["One institution explains everything.","Constitutions, territory, branches, parties and practice work together."],["Spreading power is always better.","It makes abuse harder but decisions slower. Each design has trade-offs."],["Concentrated power always means autocracy.","It can exist in democracies too; what matters is whether other checks and free elections remain."],["Comparing countries means ranking them.","Comparison explains how systems work. It does not crown a winner."],["Rules on paper predict exactly what will happen.","Practice depends on leaders, courts, parties and citizens."]]}
@@ -1889,7 +1889,7 @@ ICA.addUnit({
    {id:"e2u18-q43", lesson:"e2u18-l8", level:1, q:"What does “bicameral” mean?", options:[
      {t:"A legislature with two chambers", ok:true, why:"Correct. In December 2026, the IPU listed 82 bicameral national parliaments."},
      {t:"A legislature elected every two years", why:"The term is about the number of chambers, not the length of terms."},
-     {t:"A system with two main parties", why:"That is a two-party system (Unit 15)."},
+     {t:"A system with two main parties", why:"That is a two-party system (Unit 19)."},
      {t:"A government formed by two parties", why:"That is a two-party coalition."}]},
    {id:"e2u18-q44", lesson:"e2u18-l8", level:1, q:"What is legislative oversight?", options:[
      {t:"The legislature writing the constitution", why:"Oversight is about watching the executive, not writing constitutions."},
@@ -2016,10 +2016,10 @@ ICA.addUnit({
      {t:"Devolution", why:"Devolution is the transfer of powers to regions."},
      {t:"Entrenchment", why:"Entrenchment protects a constitution from easy change."}]},
    {id:"e2u18-q68", lesson:"e2u18-l12", level:1, q:"Which unit of the Social Science Primers looks next at how votes become seats and why party systems differ?", options:[
-     {t:"Unit 13, “What politics is”", why:"Unit 13 came before this unit and covered power, authority and ideas."},
-     {t:"Unit 15, “Elections, parties and public opinion”", ok:true, why:"Right. It explains electoral systems, parties and public opinion."},
-     {t:"Unit 16, “Rights, courts and the rule of law”", why:"Unit 16 covers rights and courts, not elections."},
-     {t:"Unit 5, on International Relations", why:"Units 5–8 cover International Relations, not elections."}]},
+     {t:"Unit 17, “What politics is”", why:"Unit 17 came before this unit and covered power, authority and ideas."},
+     {t:"Unit 19, “Elections, parties and public opinion”", ok:true, why:"Right. It explains electoral systems, parties and public opinion."},
+     {t:"Unit 20, “Rights, courts and the rule of law”", why:"Unit 20 covers rights and courts, not elections."},
+     {t:"Unit 21, on International Relations", why:"Units 21–24 cover International Relations, not elections."}]},
    {id:"e2u18-q69", lesson:"e2u18-l12", level:2, q:"Country O is parliamentary, unitary and has one chamber, and one party holds 65% of the seats. Amendment needs three-fifths of the chamber. What follows?", options:[
      {t:"The governing party cannot pass ordinary laws without first finding coalition partners", why:"With 65% of seats it has a clear majority for ordinary laws."},
      {t:"The governing party could amend the constitution without other parties’ votes", ok:true, why:"Correct. 65% is more than three-fifths (60%), so it meets the threshold alone."},

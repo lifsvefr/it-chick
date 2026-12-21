@@ -450,7 +450,7 @@ ICA.addCapstone({
 });
 /* Social Science Primers (e2) · capstone */
 ICA.addCapstone({
-  id:"e2-capstone", track:"e2", title:"A small study of your own community", icon:"🏘️", hours:"15–25",
+  id:"e2-capstone", track:"e2", title:"A small study of your own community", icon:"🏡", hours:"15–25",
   blurb:"Pick one everyday thing where you live, study it ethically, and explain it through two lenses in a 2,000-word report.",
   after:["e2u1", "e2u2", "e2u3", "e2u4"],
   brief:[
@@ -631,7 +631,7 @@ ICA.addCapstone({
 ICA.addCapstone({
   id:"e4-capstone", track:"e4", title:"A policy brief for a decision-maker", icon:"📑", hours:"15–22",
   blurb:"Advise a real office on one international decision: official evidence, fairly attributed positions, options with trade-offs, a recommendation and a one-page summary.",
-  after:["e4u3", "e4u8", "e4u11", "e4u13", "e4u17", "e4u23"],
+  after:["e4u3", "e4u8", "e4u11", "e4u13", "e4u18", "e4u14"],
   brief:[
     "You will write a [[policy-brief|policy brief]] of **1,500–2,000 words** for one named, realistic decision-maker facing one international decision. You will also write a **one-page summary** that the reader could act on in two minutes. The brief sets out the problem and why it matters now. It presents evidence from official data and primary documents, gives each main actor’s position fairly and with attribution, compares at least three options with their trade-offs, and ends with one specific recommendation.",
     "Your reader is an **office, not a person**: for example a foreign ministry’s regional department, a ministry of finance, a labour ministry’s overseas-workers office, a city’s international affairs office, a parliamentary foreign affairs committee, a regional organisation’s secretariat, a UN agency country office or an NGO board. Address the role (“To: the Director, Pacific Division”), because people change. You write as an **independent analyst**, so never present the brief as coming from that office, and never use its logo or letterhead.",
@@ -650,7 +650,7 @@ ICA.addCapstone({
         "Write one sentence on why this is a real puzzle with a real trade-off and not an obvious choice, using the puzzle-versus-topic test from Unit 3."
       ],
       write:"Issue… The office, and how I know it decides this (checked on …)… The decision question… The moment and its date… Reader profile… Why it’s a real trade-off…" },
-    { t:"Gather official evidence and primary documents", units:["e4u3", "e4u23"],
+    { t:"Gather official evidence and primary documents", units:["e4u3", "e4u14"],
       how:[
         "Build a source log in a free spreadsheet (Google Sheets or LibreOffice Calc), aiming for 8–15 sources. For each, record the title, publisher, year, link, the date you accessed it and what it shows.",
         "Include at least **three official data series**, from bodies such as World Bank DataBank (World Development Indicators), the IMF World Economic Outlook database, UN DESA, UNHCR’s refugee statistics database, SIPRI, UCDP, the OECD, the WHO, or a national statistics office. Read each series’ definition or codebook before you use the numbers.",
@@ -669,7 +669,7 @@ ICA.addCapstone({
         "Note where the actors **agree**. Shared ground often makes the most feasible option."
       ],
       write:"Actor | position in its own words | source and date | reason it gives… Interests and lens behind each… Where they agree… Sentences I rewrote after the fairness test…" },
-    { t:"Build options and weigh the trade-offs", units:["e4u8", "e4u17"],
+    { t:"Build options and weigh the trade-offs", units:["e4u8", "e4u18"],
       how:[
         "Write at least **three options**, one of which is the status quo (keep doing what the office does now). Each must be something the reader can actually do.",
         "For each option, note what it involves, a rough cost (sourced where possible), its benefits, its risks, **who gains and who loses** (by place, income, gender or group), and its feasibility: who must carry it out, who could block it, and any legal limits.",
@@ -678,7 +678,7 @@ ICA.addCapstone({
         "Add a short [[theory-of-change|theory of change]] for the recommendation: two or three indicators that would show it is working, and a review date."
       ],
       write:"Option 1 (status quo)… Option 2… Option 3… Costs, benefits, risks, who gains and loses, feasibility for each… My criteria and why… Recommendation… Strongest objection and my reply… Indicators and review date…" },
-    { t:"Draft the brief and the one-page summary", units:["e4u8", "e4u17"],
+    { t:"Draft the brief and the one-page summary", units:["e4u8", "e4u18"],
       how:[
         "Draft the brief in this order: a **title** that states your main message, then three to five **key messages**. Then come **the problem and why now** (about 300 words), the **evidence** (about 500), the **positions** (about 300), the **options and trade-offs** (about 450, with a small table if it helps), the **recommendation** with its indicators (about 250) and the **sources**.",
         "Keep the total at 1,500–2,000 words, not counting sources and appendix. Real briefs are often shorter: the advice cited in Unit 8 is about two pages or 1,500 words. Yours is a little longer to show your evidence, and the summary page does the short version’s job.",

@@ -1,2241 +1,2449 @@
-/* Social Science Primers · Geography Unit 2 (display Unit 18) · Climate, landforms and natural hazards (written Dec 2026: 12 lessons, one idea each) */
+/* Social Science Primers · International Relations Unit 22 · Theories as lenses (redone Dec 2026: 11 lessons, one idea each) */
 ICA.addUnit({
-  id:"e2u22", track:"e2", n:18, title:"Climate, landforms and natural hazards", icon:"🌋",
-  blurb:"Twelve lessons on the physical Earth and the hazards it brings. Tell weather from climate, see why climates differ, and read a climate graph. Learn how moving plates build mountains and cause earthquakes, volcanoes and tsunamis. See how water, ice and wind shape the land. Then study storms, floods, droughts and heat waves. Find out why the same hazard harms one place far more than another, and how warnings save lives. End with what the IPCC says about climate change.",
+  id:"e2u22", track:"e2", n:22, title:"Theories as lenses", icon:"🔍",
+  blurb:"Eleven lessons on the main theories of International Relations (IR) and how to use them. Start with what a theory is and two test cases: the 1962 missile crisis and the treaty that protects the ozone layer. Then meet realism, liberalism, constructivism, the English School, Marxist, feminist, postcolonial and poststructural lenses, and Global IR. Each lens is tried on both cases, with its strongest critiques. You sort examples, read small tables, work out shares and write short answers along the way.",
   goals:[
-    "Tell weather from climate, and explain why climates differ from place to place, including a rain shadow worked step by step",
-    "Name the main Köppen climate groups and biomes, and read a climate graph",
-    "Explain plate tectonics, the three kinds of plate boundary, and what each one makes",
-    "Explain what causes earthquakes, volcanoes and tsunamis, and how they are measured",
-    "Describe how weathering and erosion by rivers, coasts, glaciers and wind shape landforms",
-    "Explain disaster risk as hazard, exposure and vulnerability. Describe the Sendai Framework and early warning systems. Name who was responsible where the record shows it",
-    "Describe what the IPCC says about climate change and hazards, using its own confidence language"
+    "Explain what an IR theory is, its working parts, and the difference between explaining, understanding and judging",
+    "Use realist ideas (self-help, the security dilemma, the balance of power) and say where realism struggles",
+    "Use liberal ideas such as trade ties, institutions and the democratic peace, and weigh the evidence for them",
+    "Explain how constructivists and the English School put ideas, identities, norms and shared rules at the center",
+    "Describe the critical lenses (Marxist, feminist, postcolonial, poststructural), race in world politics and Global IR, with care",
+    "Read one event through several lenses without declaring a single winner"
   ],
   read:[
-    {book:"pgeol", where:"Chapter 4 “Volcanism”, Chapter 5 “Weathering and Soil”, Chapter 9 “Earth’s Interior”, Chapter 10 “Plate Tectonics”, Chapter 11 “Earthquakes”, Chapter 13 “Streams and Floods”, Chapter 16 “Glaciation”, Chapter 17 “Shorelines” and Chapter 19 “Climate Change”", note:"The free textbook that goes with this unit. Read each section after the matching lesson. Many of its local examples are from Canada; the ideas apply everywhere."},
-    {book:"ipccsyr", where:"Summary for Policymakers, section A “Current Status and Trends”", note:"For Lesson 12. The governments-approved summary of what the IPCC found in its Sixth Assessment."}
+    {book:"eirt", where:"Introduction “Getting Started with International Relations Theory” and Part One, Chapters 1–10 (Realism to “Towards a Global IR?”)", note:"Companion reading for going further. Each chapter is short, and most include a real-world case study; read each one after the matching lesson."},
+    {book:"eir", where:"Chapter 4 “International Relations Theory” (Dana Gold and Stephen McGlinchey)", note:"A brisk one-chapter tour of the same ground: good as a review at the end of the unit."},
+    {book:"ospol", where:"Chapter 14 “International Relations”, sections 14.5 “The Realist Worldview”, 14.6 “The Liberal and Social Worldview” and 14.7 “Critical Worldviews”", note:"The gentlest of the three books. It is written for US students and uses US examples; the lessons add cases from other regions."}
   ],
   lessons:[
-  /* ===================== LESSON 1 · Weather and climate ===================== */
-  {id:"e2u22-l1", title:"Weather and climate: what this unit covers", minutes:70,
-   hook:{q:"A city has its coldest week in twenty years. In the same year, the world has one of its warmest years on record. What does the cold week tell you about the climate?", options:["The local climate is getting colder, year by year","Very little on its own: one week is weather","The global records must be wrong, or badly measured","The city has moved into a new climate zone now"], answer:1, reveal:"**Very little on its own.** One cold week is weather: the state of the air over a few days. Climate is the pattern over about 30 years. A single week, hot or cold, can’t show a change in that pattern. This lesson explains the difference, and why scientists use 30-year averages."},
+  /* ===================== LESSON 1 · Why theory? ===================== */
+  {id:"e2u22-l1", title:"Why theory? Lenses and maps", minutes:85,
+   hook:{q:"In October 1962 the world came close to nuclear war over Soviet missiles in Cuba. In the United States this is called the Cuban Missile Crisis. What was it usually called in the Soviet Union?", options:["The Missile Gap","The October Crisis","The Caribbean Crisis","The Thirteen Days"], answer:2, reveal:"**The Caribbean Crisis.** In Cuba it is usually called the **October Crisis**. Each name puts a different thing at the center: the missiles, the region, or the month a small country lived through. Theories do the same with every event. This lesson shows what a theory is, and the next one sets up this crisis as a test case for every lens."},
    goals:[
-     "Define weather and climate, and tell them apart in real sentences",
-     "Explain what a climate normal is and why the WMO uses 30 years",
-     "Work out an anomaly: how far one month was from the normal",
-     "Explain why the Sun heats places near the equator more than places near the poles"
+     "Explain what an IR theory is, and why leaving things out can be a strength",
+     "Name the three working parts of a theory: assumptions, a mechanism and expectations",
+     "Tell explaining, understanding and judging (normative) claims apart",
+     "Name the main families of IR theory and the question each one asks first"
    ],
    learn:[
-    {h:"A storm, a ship and the first forecast", body:[
-      {lead:"On the night of October 25, 1859, a violent storm struck the coasts of Britain."},
-      "Off the island of Anglesey, in Wales, it wrecked the *Royal Charter*, a ship carrying passengers home from Australia. More than 450 people died.",
-      "Robert FitzRoy, a retired navy officer and the former captain of HMS *Beagle*, ran a small government office that collected weather reports. He believed that a storm like this could be seen coming. Using reports sent by telegraph from stations around the coast, he began giving storm warnings at ports in 1860.",
-      "In 1861, *The Times* newspaper in London began printing his daily weather forecasts. FitzRoy invented the term “weather forecast”.",
-      "His office had been set up in 1854 for a slower job: collecting measurements from ships’ logs to work out the usual winds and weather at sea. So from the start, the office that became the UK’s Met Office did two different things. It forecast the weather, and it described the climate. This lesson explains the difference."
-    ]},
-    {h:"Welcome to the physical Earth", body:[
-      {lead:"Unit 17 showed how geographers describe where things are. This unit looks at the ground and the air themselves."},
-      "Geography has two halves. **Human geography** studies people: where they live, how they move and how they use land. **Physical geography** studies the natural Earth: the air, the water, the rocks and the living things on them. The two halves meet all the time. A river is physical, but a city built on its banks is human. When that river floods the city, the two meet in a hard way.",
-      "This unit is the physical half of the Geography primer, which is Units 17 to 20 of the Social Science Primers. It asks three big questions. Why is one place hot and dry, and another cold and wet? How do the forces inside the Earth and on its surface shape the land? And why do natural events like earthquakes and storms harm some places much more than others?",
-      "The last question is where physical and human geography meet most clearly. A storm is a natural event. Whether it becomes a disaster depends on where people live, how they build, and whether they get a warning in time. Lessons 10 and 11 return to this."
-    ]},
-    {h:"Weather: what the air is doing now", body:[
-      "[[weather|Weather]] is the state of the air at one place and one time. It is what you see when you look out of the window. Is it hot or cold? Is it raining? Is the wind strong? Are there clouds?",
-      "Weather scientists, called meteorologists, describe weather with a few measurements:",
-      {list:[
-        "**Temperature**: how hot or cold the air is, in degrees Celsius (°C) in most countries, or Fahrenheit (°F) in a few.",
-        "**Precipitation**: water falling from clouds, as rain, snow, sleet or hail, measured in millimeters (mm).",
-        "**Wind**: its speed and the direction it comes from. A “west wind” blows from the west.",
-        "**Humidity**: how much water vapor is in the air.",
-        "**Air pressure** and **cloud cover**, which help forecasters predict what comes next."
-      ]},
-      "Weather changes quickly. A sunny morning can turn into a stormy afternoon. A weather forecast tells you what the next hours or days will probably be like. National weather services collect these measurements every day at thousands of stations. Kenya, Brazil and India, for example, each have one."
-    ]},
-    {h:"Climate: the pattern over many years", body:[
-      "[[climate|Climate]] is the usual pattern of weather in a place over a long time. It includes the averages, such as the usual temperature in July. It also includes the range and the extremes: how wet the wettest months are, and how often very hot days come.",
-      "A common saying puts it simply: “Climate is what you expect. Weather is what you get.” You choose your clothes for the day from the weather forecast. You choose what to pack for a year abroad from the climate.",
-      "FitzRoy’s office did both jobs. Its forecasts in *The Times* were about weather: the next day or two. Its tables of the usual winds at sea, built from many years of ships’ logs, were about climate.",
-      {h:"FitzRoy’s forecasts, step by step"},
-      {table:[["Year", "What happened"], ["1854", "FitzRoy’s office is set up to collect weather data from ships"], ["1859", "The *Royal Charter* storm: more than 450 people die off the coast of Wales"], ["1860", "Storm warnings at ports begin"], ["1861", "The first daily forecasts appear in *The Times*"], ["1865", "FitzRoy dies. Ship owners had opposed his gale warnings, and they were stopped for a short time after his death. They came back in a simpler form in 1874."]]},
-      "How long is “a long time”? The World Meteorological Organization (WMO), the UN agency for weather and climate, uses **30 years**. A 30-year average is called a [[climate-normal|climate normal]]. Thirty years is long enough to smooth out one unusual year, but short enough to be useful today.",
-      "The WMO updates the standard period every ten years. The current standard is **1991–2020**, adopted in 2021. For tracking long-term climate change, the WMO still recommends comparing with **1961–1990**, so that results stay comparable over many decades.",
-      {fig:'<svg viewBox="0 0 340 300"><defs><marker id="e2u22-l1-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><text x="170" y="22" text-anchor="middle">One month of daily temperatures</text><path class="d-ink" d="M40 230L40 40" fill="none" stroke-width="2" marker-end="url(#e2u22-l1-a)"/><path class="d-ink" d="M40 230L326 230" fill="none" stroke-width="2" marker-end="url(#e2u22-l1-a)"/><text class="s" x="34" y="56" text-anchor="end">hot</text><text class="s" x="34" y="222" text-anchor="end">cool</text><text class="s" x="270" y="252">days</text><path class="d-gold" d="M40 140L320 140" fill="none" stroke-width="3" stroke-dasharray="8 6"/><circle class="d-inkf" cx="55" cy="120" r="4"/><circle class="d-inkf" cx="73" cy="100" r="4"/><circle class="d-inkf" cx="91" cy="160" r="4"/><circle class="d-inkf" cx="109" cy="175" r="4"/><circle class="d-inkf" cx="127" cy="130" r="4"/><circle class="d-inkf" cx="145" cy="90" r="4"/><circle class="d-inkf" cx="163" cy="70" r="4"/><circle class="d-inkf" cx="181" cy="110" r="4"/><circle class="d-inkf" cx="199" cy="150" r="4"/><circle class="d-inkf" cx="217" cy="190" r="4"/><circle class="d-inkf" cx="235" cy="165" r="4"/><circle class="d-inkf" cx="253" cy="125" r="4"/><circle class="d-inkf" cx="271" cy="105" r="4"/><circle class="d-inkf" cx="289" cy="145" r="4"/><circle class="d-inkf" cx="307" cy="120" r="4"/><text class="s" x="40" y="270">dots: weather (each day)</text><path class="d-gold" d="M40 286L70 286" fill="none" stroke-width="3" stroke-dasharray="8 6"/><text class="s" x="78" y="290">dashed line: 30-year normal</text></svg>', alt:"A chart of one month of daily temperatures. Each day is a dot, and the dots jump up and down above and below a dashed horizontal line labeled 30-year normal. The dots are the weather of each day. The line is the climate: the long-term average for that time of year.", cap:"Weather is each day’s dot. Climate is the long-term pattern, shown here by the 30-year normal."},
-      {ex:"Tomás checks his city’s weather records for March. The climate normal for March (1991–2020) is an average daily high of **29.0 °C**. This March, the average daily high was **31.5 °C**.\n\n**Step 1.** Subtract the normal from this year’s value: 31.5 − 29.0 = **2.5**.\n**Step 2.** Add the sign and unit: this March was **+2.5 °C** compared with the normal.\n\nThis difference is called an [[climate-anomaly|anomaly]]. A positive anomaly means warmer than normal. A negative one means cooler. One warm month is weather. Many warm years in a row, compared with the normal, show a change in climate.", label:"Example: an anomaly"}
-    ]},
-    {h:"Why the Sun heats the Earth unevenly", body:[
-      "All weather and climate start with energy from the Sun. But the Sun does not heat every place equally. The main reason is the shape of the Earth.",
-      "Imagine shining a flashlight straight down at a table. You see a small, bright circle. Now tilt the flashlight. The same light spreads over a longer oval, and each part of the oval is dimmer. Sunlight does the same thing on a round Earth.",
-      "Near the equator, the Sun is high in the sky for most of the year. Its rays hit the ground almost straight on, so the energy is packed into a small area. Near the poles, the rays arrive at a low angle. The same energy spreads over a much larger area, and it also passes through more air on the way. So places at high **[[latitude|latitude]]** (far from the equator) receive less energy per square meter and are colder. Unit 17 explains latitude in detail.",
-      "On a world map of average temperature, lines called **isotherms** join places with the same average temperature. (Unit 17 explained these [[isoline-map|isoline maps]].) In general, isotherms run roughly east to west, like lines of latitude. Where they bend, something else is at work, such as a mountain range, an ocean current or a large area of land. Lesson 2 explains these other controls.",
-      {fig:'<svg viewBox="0 0 340 250"><defs><marker id="e2u22-l1-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><text x="170" y="22" text-anchor="middle">Same sunlight, different area</text><path class="d-sage" d="M20 200L150 200L150 214L20 214Z" stroke-width="2"/><path class="d-gold" d="M60 50L60 196" fill="none" stroke-width="3" marker-end="url(#e2u22-l1-b)"/><path class="d-gold" d="M110 50L110 196" fill="none" stroke-width="3" marker-end="url(#e2u22-l1-b)"/><path class="d-rose" d="M60 200L110 200" fill="none" stroke-width="6"/><text x="85" y="236" text-anchor="middle">Near the equator</text><text class="s" x="85" y="44" text-anchor="middle">rays straight on</text><path class="d-sage" d="M190 200L330 200L330 214L190 214Z" stroke-width="2"/><path class="d-gold" d="M200 70L250 196" fill="none" stroke-width="3" marker-end="url(#e2u22-l1-b)"/><path class="d-gold" d="M240 70L320 196" fill="none" stroke-width="3" marker-end="url(#e2u22-l1-b)"/><path class="d-rose" d="M252 200L322 200" fill="none" stroke-width="6"/><text x="260" y="236" text-anchor="middle">Near a pole</text><text class="s" x="250" y="60" text-anchor="middle">rays at a low angle</text></svg>', alt:"Two pieces of ground side by side. On the left, near the equator, two parallel sunbeams come straight down and heat a short strip of ground. On the right, near a pole, two sunbeams of the same width arrive at a low angle and spread over a much longer strip of ground.", cap:"The same beam of sunlight heats a small area near the equator and a larger area near the poles. So each square meter near the poles gets less energy."},
-      "The Earth’s axis is also tilted, by about 23.4 degrees. As the Earth goes around the Sun each year, first one half and then the other leans toward the Sun. This tilt makes the **seasons**. When it is summer in Argentina, it is winter in Canada, and the other way around. Near the equator, temperatures change little through the year. There, seasons are often wet and dry rather than hot and cold.",
-      {key:"Weather is the state of the air now. Climate is the 30-year pattern. Uneven heating by the Sun, caused mainly by latitude, is where differences in climate begin."}
-    ]},
-    {h:"A map of this unit", body:[
-      "The unit has twelve lessons in four parts.",
-      {table:[["Lessons","Part","Main question"],["1–3","Climate","Why do climates differ, and how are they grouped?"],["4–8","The solid Earth","How do moving plates, water, ice and wind shape the land?"],["9–11","Hazards and disasters","Why do natural events harm some places more, and how can harm be reduced?"],["12","Climate change","What does the evidence say, and what does it mean for hazards?"]]},
-      "Many examples in this unit are disasters in which people died. They are real events in real communities. The unit describes them with respect, gives figures from official sources with their dates, and says plainly who was responsible where the record shows it. Death tolls are often uncertain, and the unit says so when sources differ."
-    ]},
-    {h:"Where you’ll see this", body:[
-      "You meet weather and climate every day, often on the same screen.",
-      {table:[["Where", "What it shows", "Weather or climate?"], ["A weather app on your phone", "The forecast for the next hours and days, often with a chance of rain as a percentage", "Weather"], ["The climate pages of a national weather service", "Monthly normals, often for 1991–2020", "Climate"], ["Climate reports from the EU’s Copernicus Climate Change Service", "How warm recent months were around the world, compared with a long-term average: an anomaly", "Climate"], ["A news headline about “the hottest day ever” in one city", "One day at one place", "Weather (but many such days, over many years, are climate data)"]]},
-      "A forecast today uses computer models and millions of measurements from satellites, ships, planes and weather stations. But the idea is the one FitzRoy started with: measure widely, share fast, and say what is likely."
-    ]},
-    {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["A cold winter proves the climate is not warming.","One season is weather. Climate is judged over about 30 years and over the whole world, not one city."],["Weather and climate are the same thing on different days.","Weather is the state of the air at one time. Climate is the long-term pattern, including averages and extremes."],["The poles are cold because they are farther from the Sun.","The distance difference is tiny. The poles are cold because sunlight arrives at a low angle and spreads over a large area."],["Seasons happen because the Earth moves closer to the Sun in summer.","Seasons come from the tilt of the Earth’s axis. The two hemispheres have opposite seasons at the same time."],["A climate normal is the “correct” weather for a place.","A normal is a 30-year average. Real years always vary around it."]]}
-    ]},
-    {h:"Key terms", body:[
-      {terms:["weather","climate","climate-normal","climate-anomaly"]}
-    ]}
-   ],
-   try:[
-    {id:"e2u22-l1-x1", after:3, type:"sort", q:"Is each sentence about **weather** or **climate**?", buckets:["Weather","Climate"], items:[
-      {t:"It is raining hard in Manila this afternoon.", b:0, why:"One place, one afternoon: this is weather."},
-      {t:"Cairo gets very little rain in most years.", b:1, why:"“In most years” describes a long-term pattern, which is climate."},
-      {t:"A strong wind is expected in Wellington tomorrow.", b:0, why:"A forecast for one day is about weather."},
-      {t:"Summers in Madrid are usually hot and dry.", b:1, why:"“Usually” points to the long-term pattern: climate."},
-      {t:"Last night was the coldest night of the winter in Ulaanbaatar.", b:0, why:"One night is weather, even if it set a record."},
-      {t:"Mumbai’s heaviest rains normally come between June and September.", b:1, why:"A normal seasonal pattern over many years is part of a place’s climate."}
-    ]},
-    {id:"e2u22-l1-x2", after:4, type:"mcq", q:"Why does the WMO use a **30-year** period to describe a place’s climate?", options:[
-      {t:"It smooths out unusual years but stays recent", ok:true, why:"Right. One very wet or very dry year would distort a short average. Thirty years balances that against staying current."},
-      {t:"Because weather instruments were invented about 30 years ago in most countries", why:"Many stations have records going back more than a century. The period is chosen to smooth out variation, not because of the age of instruments."},
-      {t:"Because the climate repeats itself exactly every 30 years", why:"There is no exact 30-year cycle. The period is a convention for averaging, not a natural cycle."},
-      {t:"Because that is how long a weather forecast stays accurate", why:"Forecasts are useful for days, not years. Climate normals are averages of past observations, not forecasts."}
-    ]},
-    {id:"e2u22-l1-x3", after:4, type:"number", q:"In one town the July normal (1991–2020) for the average daily high is **33.0 °C**. This July the average daily high was **31.8 °C**. What was the anomaly, in °C? (Use a minus sign if it was cooler than normal.)", answer:-1.2, tol:0.05, unit:"°C", why:"Anomaly = this year’s value − the normal = 31.8 − 33.0 = **−1.2 °C**. The minus sign shows the month was cooler than normal.", wrongs:[{v:1.2, tol:0.05, why:"The size is right, but the sign is wrong. 31.8 is less than 33.0, so the month was cooler than normal and the anomaly is negative."},{v:64.8, tol:0.1, why:"You added the two values. An anomaly is a difference: subtract the normal from this year’s value."}]},
-    {id:"e2u22-l1-x4", after:5, type:"mcq", q:"Why do places near the poles receive less energy from the Sun per square meter than places near the equator?", options:[
-      {t:"The poles are much farther from the Sun than the equator is", why:"The difference in distance is tiny compared with the distance to the Sun. Distance is not the reason."},
-      {t:"Low-angle sunlight spreads over a larger area", ok:true, why:"Right. Like a tilted flashlight, low-angle sunlight covers a bigger area, so each square meter gets less. It also passes through more air."},
-      {t:"Ice at the poles makes the Sun shine less brightly there", why:"Ice reflects some sunlight back to space, which adds to the cold, but it does not change how bright the Sun is. The main cause is the angle."},
-      {t:"The Earth’s tilt keeps the poles in darkness all year", why:"Each pole has months of daylight in its summer. The tilt makes seasons; it does not keep the poles dark all year."}
-    ]},
-    {id:"e2u22-l1-x5", after:7, type:"match", q:"Match each question to the part of this unit that answers it.", pairs:[
-      ["Why is one city wetter than another city nearby?","Lessons 1–3: Climate","Differences in rain and temperature between places are the subject of the climate lessons."],
-      ["Why are there high mountains along the west coast of South America?","Lessons 4–8: The solid Earth","Mountains are built by moving plates, which the solid Earth lessons explain."],
-      ["Why did the same size of earthquake kill many more people in one country than another?","Lessons 9–11: Hazards and disasters","Why a hazard harms some places more is the main question of the hazards lessons."],
-      ["How are heat waves changing as the world warms?","Lesson 12: Climate change","Changes in hazards with global warming are covered in the climate change lesson."]
-    ]},
-    {id:"e2u22-l1-x6", after:7, type:"explain", q:"A friend says: “It snowed in my city in April, so global warming can’t be real.” Explain to your friend why one snowy day doesn’t answer the question.", size:"3–4 sentences", prompt:"One snowy day is…", model:"One snowy day is weather, not climate. Climate is the pattern over about 30 years, so you need many years of data to see whether it is changing. Also, one city is a small part of the world: global warming is measured as an average over the whole planet. A cold day can still happen in a warming world, because weather always varies around the long-term average.", points:["Says that one day is weather, not climate", "Mentions the long period (about 30 years) used for climate", "Says warming is measured over the whole world", "Says cold days still happen because weather varies around the average"]}
-   ],
-   apply:{
-    intro:"These tasks use free public data from weather services. You can choose any city in the world; you don’t need to use, or share, the place where you live.",
-    tasks:[
-     {t:"Read a climate normal", how:[
-       "Choose any city. Search for its national weather service and the words “climate normals” or “climate averages”. Many services publish the 1991–2020 normals.",
-       "Find the average high and the average rain for the warmest and the coldest month.",
-       "Write which months are wettest, and whether the year has hot and cold seasons or wet and dry ones."
-     ], write:"City and source… warmest month… coldest month… wettest months… Seasons are mainly…"},
-     {t:"Compare one week with the normal", how:[
-       "For the same city, look up the daily high temperatures of the past seven days, from the same weather service.",
-       "Work out the average of the seven days.",
-       "Subtract the normal for this month. Write the anomaly with its sign, and one sentence on why one week can’t show a change in climate."
-     ], write:"Seven daily highs… average… normal… anomaly… One week can’t show a climate change because…"},
-     {t:"Weather or climate in the news", how:[
-       "Find two news stories about heat, rain or cold, in any language.",
-       "For each, decide whether it reports weather (one event) or climate (a long-term pattern), or both.",
-       "Write one sentence explaining each decision."
-     ], write:"Story 1… weather, climate or both… because…"}
-    ],
-    proof:"Your notes show one city’s climate normals and their source. They work out an anomaly from a week of real data. They sort two news stories into weather or climate."
-   },
-   read:[
-    {book:"pgeol", where:"Chapter 19 “Climate Change”, section 19.1 “What Makes the Climate Change?”", note:"Background reading: it explains the Sun’s energy, the tilt of the Earth’s axis and other controls on climate. Read it after Lessons 1 and 2."}
-   ]
-  },
-  /* ===================== LESSON 2 · Why climates differ ===================== */
-  {id:"e2u22-l2", title:"Why climates differ: height, sea, wind and mountains", minutes:75,
-   hook:{q:"Two towns are at the same latitude and the same height. One is on the coast, and one is 1,500 km inland. Which one probably has hotter summers and colder winters?", options:["The coastal town","The inland town","They have the same climate, because latitude decides everything","It depends only on which one gets more rain"], answer:1, reveal:"**The inland town.** The sea heats up and cools down slowly, so it keeps coastal places milder all year. Far from the sea, land heats fast in summer and loses heat fast in winter. Latitude is the starting point for climate, but this lesson shows five other things that change it."},
-   goals:[
-     "Name six controls on climate and give an example of each",
-     "Use the average fall of temperature with height to estimate the temperature of a mountain town",
-     "Explain how ocean currents and the global pattern of winds create wet and dry places",
-     "Work through a rain shadow step by step, and explain why one side of a mountain range is wet and the other dry"
-   ],
-   learn:[
-    {h:"Climbing through the climates", body:[
-      {lead:"In June 1802, the German scientist Alexander von Humboldt climbed high on Chimborazo, a volcano in what is now Ecuador."},
-      "With him were the French botanist Aimé Bonpland and the young Ecuadorian Carlos Montúfar. They did not reach the summit. But according to Humboldt’s own account, they climbed higher than any European climber was known to have gone before.",
-      "On the way up, Humboldt noticed that the plants changed with height. Near the bottom grew palms and other tropical plants. Higher up came forests, then grassland, then bare rock, ice and snow. Climbing a few kilometers up the mountain was like traveling thousands of kilometers from the equator toward a pole.",
-      "Back in Europe, he drew the mountain in cross-section, with the names of plants written at the heights where they grew.",
-      "Humboldt had seen one control on climate with his own eyes: altitude. This lesson explains it and the other controls."
-    ]},
-    {h:"Six controls on climate", body:[
-      {lead:"Latitude sets the basic pattern. Five other controls change it."},
-      "Lesson 1 showed that sunlight heats the equator more than the poles. If latitude were the only control, every place at the same latitude would have the same climate. They don’t. Quito, in Ecuador, is almost on the equator, but it is mild all year. The Sahara and the wet forests of southern China are at similar latitudes, but one is a desert and one is green. Geographers explain these differences with a short list of controls.",
-      {table:[["Control","What it changes","Example"],["Latitude","How much solar energy arrives","Warm tropics, cold poles"],["Altitude","Temperature falls with height","Mild Quito on the equator"],["Distance from the sea","How big the gap between summer and winter is","Mild coasts, extreme continental interiors"],["Ocean currents","Warm or cool air along coasts","Mild northwest Europe; dry coast of Peru"],["Winds and pressure belts","Where air rises (rain) or sinks (dry)","Wet equator; deserts near 30° north and south"],["Mountains","Which side gets rain","Wet western Patagonia, dry eastern side"]]},
-      "Each control works on its own, but real places feel several at once. Geographers ask: which controls matter most here?"
-    ]},
-    {h:"Altitude: higher means cooler", body:[
-      "Climbers know that mountain tops are cold, even in the tropics. Kilimanjaro in Tanzania is close to the equator, but its top has ice all year, although its glaciers are shrinking. Why?",
-      "The air is heated mainly from below, by the warm ground. As you go up, you move away from that heat. The air also gets thinner, and thin air holds less heat. On average, air temperature falls by about **6.5 °C for every 1,000 meters** of height in the lower atmosphere. Scientists call this rate the [[lapse-rate|lapse rate]]. The real rate varies with the weather and the time of day, so 6.5 °C is an average, not an exact rule.",
-      {ex:"A coastal city has an average temperature of **28 °C**. A town in the hills nearby is at **2,400 m**. Estimate the town’s average temperature.\n\n**Step 1. Change meters to thousands of meters.** 2,400 m = 2.4 thousand meters.\n**Step 2. Work out the fall.** 2.4 × 6.5 = **15.6 °C** cooler.\n**Step 3. Subtract.** 28 − 15.6 = **12.4 °C**.\n\nSo the town is probably about 12 °C on average, even though it is close to a hot coast. This is why many cities in the tropics were built in the highlands: for example, Addis Ababa in Ethiopia and Bogotá in Colombia.", label:"Example: temperature and height"},
-      "Height also changes plants and farming. On a high mountain in the tropics, you can pass through warm forest, cool forest, grassland and bare rock in one day’s climb. Farmers in the Andes have grown different crops at different heights for centuries.",
-      "Humboldt’s drawing of Chimborazo showed exactly this."
-    ]},
-    {h:"The sea keeps coasts mild", body:[
-      "Water heats up and cools down much more slowly than land. A sunny day warms a beach’s sand fast, but the sea beside it stays cool. At night, the sand cools quickly, while the sea stays almost the same.",
-      "Over a whole year, this matters a lot. Places on coasts have a **maritime** climate: mild summers, mild winters and a small difference between them. Places deep inside a large continent have a **continental** climate: hot summers, very cold winters and a large difference between them. Geographers call this effect [[continentality]].",
-      "Northeast Siberia, in Russia, is a famous case. It is far from any open sea, and its winters are among the coldest of any inhabited place, while its summers can be warm. Coastal places at similar latitudes, such as parts of Norway, have much milder winters.",
-      {tip:"To see continentality, compare the warmest and the coldest month for two places at the same latitude. The difference between them is called the annual temperature range. Lesson 3 shows how to read it from a climate graph."}
-    ]},
-    {h:"Ocean currents: rivers in the sea", body:[
-      "The oceans have huge, steady currents. Some carry warm water away from the tropics. Others carry cold water toward them. The air above a current takes on its temperature.",
-      {list:[
-        "**Warm currents.** The Gulf Stream and the North Atlantic Current carry warm water from the Caribbean toward northwest Europe. This is one reason why ports in northern Norway stay free of ice in winter, at latitudes where seas elsewhere freeze.",
-        "**Cold currents.** The Humboldt Current (also called the Peru Current) flows north along the coasts of Chile and Peru. The Benguela Current flows north along Namibia, in southwest Africa. They cool the air above them."
-      ]},
-      "Cool air near the sea surface is heavy and stable. It does not rise easily to form rain clouds. So coasts beside cold currents are often deserts, with fog but little rain. The Atacama Desert in Chile and the Namib Desert in Namibia are both on such coasts. The Atacama is also in the rain shadow of the Andes, which you will meet at the end of this lesson.",
-      "The Humboldt Current is named after Alexander von Humboldt."
-    ]},
-    {h:"Winds and pressure belts: where air rises and sinks", body:[
-      "Air moves in giant loops between the equator and the poles. Two parts of this pattern explain many of the world’s wettest and driest places.",
-      "Near the equator, strong sunshine heats the ground. Warm, moist air rises. As it rises, it cools, and its water vapor turns into clouds and heavy rain. This is why the Amazon, the Congo Basin and Indonesia have rain in most months.",
-      "That air flows away from the equator high up. At about 30° north and south, much of it sinks back down. Sinking air warms and dries, so clouds rarely form. Many of the world’s great hot deserts are near these latitudes: the Sahara, the Arabian Desert, the Kalahari and the deserts of central Australia.",
-      "The winds that blow most often in a place are called its prevailing winds. Between about 30° and 60°, they usually blow from the west. So the western coasts of continents there get a lot of rain from the ocean, as in southern Chile or western Canada.",
-      "In some regions the winds change direction with the seasons. This is a **monsoon**. In South Asia, winds blow from the ocean in summer and bring most of the year’s rain. In winter they blow from the land and are dry. West Africa and northern Australia also have monsoon seasons."
-    ]},
-    {h:"Mountains and rain shadows", body:[
-      "When wind meets a mountain range, the air is forced to rise. Rising air cools. When it cools enough, its water vapor forms clouds, and rain or snow falls on the side facing the wind. This is the **windward** side. On the far side, the **leeward** side, the air sinks again. Sinking air warms and dries. The dry area behind the mountains is called a [[rain-shadow|rain shadow]].",
-      {fig:'<svg viewBox="0 0 340 300"><defs><marker id="e2u22-l2-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><text x="170" y="20" text-anchor="middle">A rain shadow</text><path class="d-sage" d="M6 250L120 250L170 90L220 250L334 250L334 266L6 266Z" stroke-width="2"/><ellipse class="d-soft" cx="118" cy="96" rx="44" ry="20" stroke-width="2"/><text class="s" x="118" y="100" text-anchor="middle">clouds</text><path class="d-ink" d="M100 124L96 140M112 124L108 140M124 124L120 140M136 124L132 140" fill="none" stroke-width="2"/><path class="d-ink" d="M14 230L80 230L150 70L190 70L262 222L326 222" fill="none" stroke-width="2.5" marker-end="url(#e2u22-l2-a)"/><text class="s" x="14" y="204">wind from</text><text class="s" x="14" y="218">the ocean</text><text class="s" x="230" y="104">air sinks,</text><text class="s" x="230" y="120">warms, dries</text><text x="60" y="288" text-anchor="middle">Windward: wet</text><text x="276" y="288" text-anchor="middle">Leeward: dry</text><text class="s" x="170" y="58" text-anchor="middle">air rises and cools</text></svg>', alt:"A mountain range seen from the side. Wind from the ocean comes in from the left, rises up the left slope and forms clouds with rain falling on that slope. The air goes over the top, then sinks down the right slope, warming and drying. The left side is labeled windward: wet. The right side is labeled leeward: dry.", cap:"Air rises, cools and drops its rain on the windward side. It sinks, warms and dries on the leeward side, which is in the rain shadow."},
-      {ex:"Moist air at sea level is **20 °C**. Wind pushes it up a range **3,000 m** high. Clouds start to form at **1,000 m**.\n\nTwo simple classroom rates are used here. Clear air cools by about **10 °C per 1,000 m** as it rises and warms by the same rate as it sinks. Cloudy air cools more slowly, by about **6 °C per 1,000 m**, because forming clouds releases some heat. (Real rates vary; these are round averages.)\n\n**Step 1. Sea level to cloud base (clear air).** 1,000 m at 10 °C per 1,000 m: 20 − 10 = **10 °C**.\n**Step 2. Cloud base to the top (cloudy air).** 2,000 m at 6 °C per 1,000 m: 10 − 12 = **−2 °C**. Rain and snow fall on this side.\n**Step 3. Down the far side (clear, dry air).** 3,000 m at 10 °C per 1,000 m: −2 + 30 = **28 °C**.\n\nThe air ends **8 °C warmer** and much drier than when it started. That warm, dry wind is called a **foehn** in the Alps and a **chinook** in North America.", label:"Example: a rain shadow, step by step"},
-      "Real rain shadows are found on every inhabited continent. In southern South America, winds from the Pacific drop heavy rain on the Chilean side of the Andes, while Argentine Patagonia to the east is dry steppe. North of the Himalaya, the Tibetan Plateau is much drier than the rain-soaked slopes of northeast India to the south. In Australia, the Great Dividing Range takes rain from Pacific winds, and the land west of it is drier.",
-      {h:"The windward side: a world record"},
-      "Sohra, also called Cherrapunji, is a town in the Khasi Hills of Meghalaya, in northeast India. In summer, monsoon winds from the Bay of Bengal cross the low, flat plains of Bangladesh and then meet these hills. The air is forced up, it cools, and it drops enormous amounts of rain.",
-      {table:[["", "Sohra (Cherrapunji)"], ["Where", "Khasi Hills, Meghalaya, northeast India"], ["Wind", "The summer monsoon from the Bay of Bengal"], ["Record", "About 26,500 mm of rain in 12 months, from August 1860 to July 1861: a world record"], ["Compare", "About 20 times the yearly total of the example climate graph in Lesson 3 (1,300 mm)"]]},
-      {key:"Altitude, the sea, ocean currents, winds and mountains change the basic pattern set by latitude. A rain shadow forms when air drops its rain rising over mountains and then sinks, warm and dry, on the far side."}
-    ]},
-    {h:"Where you’ll see this", body:[
-      "You can see these controls at work with tools you may already use.",
-      {table:[["Where", "What you can notice", "Control"], ["A weather app", "Compare a coastal city with an inland city at a similar latitude. The inland city usually has hotter summers and colder winters.", "Distance from the sea"], ["The screen on a long-distance flight", "The outside air temperature at cruising height, about 10–12 km up, is far below freezing. A standard model of the atmosphere gives about −50 °C to −57 °C there", "Altitude"], ["Free satellite images, such as those in the EU’s Copernicus Browser", "Clouds piled up on the windward side of mountain ranges, and fog along coasts beside cold currents", "Mountains and ocean currents"]]}
-    ]},
-    {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["All places at the same latitude have the same climate.","Altitude, distance from the sea, currents, winds and mountains make big differences at the same latitude."],["Mountain tops are cold because they are closer to space, which is cold.","They are cold because air is heated mainly from the ground, and thinner air higher up holds less heat."],["Deserts are always hot and far from the sea.","Some deserts are on coasts beside cold currents, like the Atacama and the Namib. Some deserts, like the Gobi, have very cold winters."],["The lapse rate is exactly 6.5 °C per 1,000 m everywhere.","6.5 °C is an average. Real rates change with humidity, weather and time of day."],["The leeward side of a mountain is dry because the mountain blocks all wind.","The wind still blows over. It is dry because it lost its water on the windward side and warms as it sinks."]]}
-    ]},
-    {h:"Key terms", body:[
-      {terms:["lapse-rate","continentality","rain-shadow"]}
-    ]}
-   ],
-   try:[
-    {id:"e2u22-l2-x1", after:2, type:"match", q:"Match each place to the climate control that best explains the fact about it.", pairs:[
-      ["The top of Kilimanjaro, near the equator, has ice all year.","Altitude","Temperature falls with height, so a high peak is cold even in the tropics."],
-      ["Ports in northern Norway stay ice-free in winter.","A warm ocean current","The North Atlantic Current brings warm water and milder air to the coast."],
-      ["Northeast Siberia has very cold winters and warm summers.","Distance from the sea","Far from the sea, land heats and cools fast, so the annual range is large."],
-      ["The Sahara is very dry.","Sinking air near 30° north","Air that rose at the equator sinks near 30°, warming and drying, so clouds rarely form."]
-    ]},
-    {id:"e2u22-l2-x2", after:3, type:"number", q:"A city on the coast has an average temperature of **30 °C**. A village in the mountains nearby is at **3,000 m**. Using the average lapse rate of **6.5 °C per 1,000 m**, estimate the village’s average temperature.", answer:10.5, tol:0.15, unit:"°C", why:"3,000 m = 3 thousand meters. Fall = 3 × 6.5 = 19.5 °C. Village = 30 − 19.5 = **10.5 °C**.", wrongs:[{v:49.5, tol:0.2, why:"You added the fall. Temperature goes down as you go up, so subtract it."},{v:19.5, tol:0.2, why:"19.5 °C is how much cooler the village is, not its temperature. Subtract it from 30 °C."},{v:-19470, tol:5, why:"You multiplied 3,000 by 6.5. The rate is per 1,000 m, so first change 3,000 m into 3 thousand meters."}]},
-    {id:"e2u22-l2-x3", after:5, type:"mcq", q:"Why is the coast of northern Chile one of the driest places on Earth, even though it is next to the ocean?", options:[
-      {t:"The cold Humboldt Current cools the air, so rain clouds rarely form", ok:true, why:"Right. Cool air near the surface is stable, so clouds and rain rarely form. The Andes also block moist air from the east, adding a rain shadow."},
-      {t:"The ocean there is too salty to evaporate", why:"Salt water evaporates too. The issue is that cool, stable air doesn’t rise to make rain clouds."},
-      {t:"It is on the equator, where the hot sun dries everything out and no clouds can ever form", why:"Northern Chile is not on the equator, and many equatorial places are very wet. Rising air at the equator brings rain."},
-      {t:"Warm ocean currents there push the clouds out to sea", why:"The current there is cold, not warm, and it is the stable cool air, not pushed clouds, that keeps it dry."}
-    ]},
-    {id:"e2u22-l2-x4", after:8, type:"order", q:"Put the steps of a rain shadow in order, starting with wind blowing from the ocean.", items:[
-      {t:"Moist air blows in from the ocean toward a mountain range.", why:"The process starts with moist air moving toward the mountains."},
-      {t:"The air is forced to rise up the windward slope and cools.", why:"Mountains push the air up, and rising air cools."},
-      {t:"Water vapor forms clouds, and rain or snow falls on the windward side.", why:"Cooling turns vapor into cloud drops, and the air loses much of its water."},
-      {t:"The air crosses the top and sinks down the leeward side.", why:"After the peak, the air goes down the other side."},
-      {t:"Sinking air warms and dries, so the leeward side gets little rain.", why:"Warming air can hold its remaining vapor, so clouds rarely form: the rain shadow."}
-    ]},
-    {id:"e2u22-l2-x5", after:8, type:"spot", q:"Kenji wrote this about the Andes in Patagonia. Tap each claim that is **inaccurate**.", ask:"inaccurate", parts:[
-      {t:"Winds from the Pacific reach the Chilean side first.", flag:false, why:"Accurate. Westerly winds blow from the Pacific onto the Chilean side."},
-      " ",
-      {t:"The air rises and cools, so the Chilean side is wet.", flag:false, why:"Accurate. This is the windward side, where rain falls."},
-      " ",
-      {t:"The air sinks on the Argentine side and cools down even more.", flag:true, why:"Inaccurate. Sinking air warms, it does not cool. That is why the leeward side is warm and dry."},
-      " ",
-      {t:"So the Argentine side is drier.", flag:false, why:"Accurate. Argentine Patagonia is in the rain shadow."},
-      " ",
-      {t:"This happens only in South America.", flag:true, why:"Inaccurate. Rain shadows form beside mountain ranges on every inhabited continent, such as north of the Himalaya and west of Australia’s Great Dividing Range."}
-    ]},
-    {id:"e2u22-l2-x6", after:8, type:"explain", q:"Amara reads that two cities at the same latitude have very different climates. Explain, using two controls from this lesson, how that can happen.", size:"3–4 sentences", prompt:"Latitude is only the starting point…", model:"Latitude sets how much sunlight arrives, but other controls change the result. If one city is high in the mountains, it will be cooler, because temperature falls by about 6.5 °C per 1,000 meters. If one city is on a coast and the other far inland, the coastal city will have milder summers and winters, because the sea heats and cools slowly. Ocean currents, winds and rain shadows can also make one city wetter or drier than the other.", points:["Says latitude is only one control", "Explains one control correctly, such as altitude", "Explains a second control correctly, such as distance from the sea", "Links each control to a clear difference in temperature or rain"]}
-   ],
-   apply:{
-    intro:"These tasks use free online maps and weather data. Choose any places you like.",
-    tasks:[
-     {t:"Find a rain shadow on a map", how:[
-       "Open a free online map with a terrain or relief view.",
-       "Choose a mountain range near a coast. Examples are the Andes, the Western Ghats in India, the Southern Alps of New Zealand and the Atlas Mountains.",
-       "Look at the colors on both sides. Green usually means forest or farmland; brown or tan often means dry land.",
-       "Write which side faces the prevailing wind, and which side looks drier."
-     ], write:"Mountain range… windward side… leeward side… what I saw on the map…"},
-     {t:"Compare a coastal and an inland city", how:[
-       "Choose two cities at about the same latitude: one on a coast and one far inland.",
-       "From their national weather services, write the average temperature of the warmest month and the coldest month for each.",
-       "Work out each annual range (warmest minus coldest), and write which city shows continentality."
-     ], write:"Coastal city… range… Inland city… range… Continentality shows in…"},
-     {t:"Estimate a mountain temperature", how:[
-       "Find a city or village that is high in the mountains, and a city near sea level close to it. An online map or encyclopedia gives heights.",
-       "Use 6.5 °C per 1,000 m to estimate the difference in average temperature.",
-       "Check your estimate against the real normals from a weather service, and write why they might differ."
-     ], write:"Places and heights… my estimate… real values… why they differ…"}
-    ],
-    proof:"Your notes show one rain shadow on a map. They compare two cities’ annual ranges. They also check a temperature estimate for a high place against real data."
-   },
-   read:[
-    {book:"pgeol", where:"Chapter 19 “Climate Change”, section 19.1 “What Makes the Climate Change?”", note:"Background reading on the Sun, the atmosphere and the oceans as controls on climate. The book has no section on rain shadows; this lesson covers them."}
-   ]
-  },
-  /* ===================== LESSON 3 · Climate zones, climate graphs and biomes ===================== */
-  {id:"e2u22-l3", title:"Climate zones, climate graphs and biomes", minutes:75,
-   hook:{q:"In the most widely used climate system, one main group is defined by a rule about the **warmest** month: even the warmest month stays below 10 °C. Which group is it?", options:["Tropical","Dry","Temperate","Polar"], answer:3, reveal:"**Polar.** In the Köppen system, a polar climate has no month warmer than 10 °C, which is too cold for trees to grow. The other groups have their own rules, based on temperature and rain. This lesson teaches the five main groups and how to read the graph that shows them."},
-   goals:[
-     "Name the five main groups of the Köppen climate system and the rule behind each one",
-     "Read a climate graph: find the warmest and coldest months, the annual range, the wettest season and the total rain",
-     "Tell a Northern Hemisphere climate graph from a Southern Hemisphere one",
-     "Describe the main biomes and link each one to its climate"
-   ],
-   learn:[
-    {h:"Cattle in the Sahara", body:[
-      {lead:"In the middle of the Sahara, on the sandstone plateau of Tassili n’Ajjer in southeastern Algeria, the rock walls are covered with paintings and engravings."},
-      "They show giraffes and elephants. They show herds of cattle with people looking after them. Giraffes, elephants and cattle all need grass and water. Today the plateau is desert.",
-      "In 1956 and 1957, a team led by the French explorer Henri Lhote copied hundreds of the paintings. Exhibitions of the copies in Paris made the site famous in Europe.",
-      "UNESCO lists Tassili n’Ajjer as a World Heritage site. About 15,000 engravings have been found there, besides the paintings. The oldest may be about 12,000 years old.",
-      "The Sahara has not always been a desert. Its plants and animals changed because its climate changed. This lesson shows how geographers group climates, and why plants are one of the clearest signs of them."
-    ]},
-    {h:"Sorting the world’s climates", body:[
-      {lead:"There are thousands of weather stations, but only a few kinds of climate."},
-      "Lesson 2 showed why climates differ. Geographers also need a way to group similar climates, so they can compare places far apart. The most widely used system was made by the German-Russian scientist **Wladimir Köppen**. He published the first version in the 1880s and revised it several times; the climate scientist Rudolf Geiger later updated it. It is called the [[koppen-climate-classification|Köppen classification]], or Köppen–Geiger.",
-      "Köppen’s idea was practical. Plants respond to temperature and rain, so the pattern of plants shows the climate. He drew his lines where the natural vegetation changes, and he wrote each line as a simple rule about monthly temperature and rain.",
-      "Each climate gets a code of two or three letters. The first letter is the main group. The second and third letters add detail, such as when the dry season comes, or how hot the summer is. This lesson uses only the first letter."
-    ]},
-    {h:"The five main groups", body:[
-      {table:[["Group","The rule (simplified)","Examples"],["A · Tropical","Every month is 18 °C or warmer","Singapore, Kinshasa, Manaus"],["B · Dry","More water could evaporate than falls as rain","Riyadh, Alice Springs, Lima"],["C · Temperate","Coldest month between about 0 °C and 18 °C","Buenos Aires, Rome, Shanghai"],["D · Continental","Coldest month below about 0 °C; warmest above 10 °C","Moscow, Harbin, Winnipeg"],["E · Polar","Warmest month below 10 °C","Antarctica, much of Greenland"]]},
-      {ex:"A made-up city, **City Z**, has these normals. Every month is between 4 °C and 25 °C. The coldest month is January, at 4 °C. Rain falls in all seasons, about 900 mm a year, which is more than can evaporate there.\n\n**Step 1. Is it dry (B)?** No. It gets more rain than can evaporate.\n**Step 2. Is every month 18 °C or warmer (A)?** No. January is 4 °C.\n**Step 3. Is the warmest month below 10 °C (E)?** No. It reaches 25 °C.\n**Step 4. Where is the coldest month?** At 4 °C, it is between 0 °C and 18 °C, so the city is **C, temperate**.\n\nCheck B first, then work through the temperature rules. That order avoids most mistakes.", label:"Example: placing a city in a group"},
-      "Group B is the odd one out. It depends on rain compared with evaporation, not on temperature. A hot desert and a cold desert are both group B.",
-      "Two notes help. First, some versions draw the C and D line at 0 °C, and others at −3 °C. Both are in use, so a map may put a city in a different group depending on the version. Second, high mountains often get their own label, **H** (highland), because height changes the climate over short distances. Köppen himself did not use H, but many school maps do.",
-      "In 2018, a team of scientists published a detailed new Köppen–Geiger world map based on recent climate data. Maps like this show that the groups form rough bands by latitude, broken up by mountains, coasts and ocean currents. Lesson 2 explained why."
-    ]},
-    {h:"Reading a climate graph", body:[
-      "A [[climate-graph|climate graph]] shows a place’s climate normals for each month on one chart. It has two parts. **Bars** show the average precipitation in each month, read on one axis in millimeters. A **line** shows the average temperature of each month, read on the other axis in degrees Celsius. Because it has two different scales, it is a [[dual-axis|dual-axis chart]].",
-      {fig:'<svg viewBox="0 0 340 300"><text x="170" y="20" text-anchor="middle">A climate graph</text><path class="d-soft" d="M40 240L308 240" fill="none" stroke-width="1"/><text class="s" x="34" y="244" text-anchor="end">0</text><text class="s" x="338" y="244" text-anchor="end">0</text><path class="d-soft" d="M40 180L308 180" fill="none" stroke-width="1"/><text class="s" x="34" y="184" text-anchor="end">10</text><text class="s" x="338" y="184" text-anchor="end">100</text><path class="d-soft" d="M40 120L308 120" fill="none" stroke-width="1"/><text class="s" x="34" y="124" text-anchor="end">20</text><text class="s" x="338" y="124" text-anchor="end">200</text><path class="d-soft" d="M40 60L308 60" fill="none" stroke-width="1"/><text class="s" x="34" y="64" text-anchor="end">30</text><text class="s" x="338" y="64" text-anchor="end">300</text><rect class="d-lup" x="44" y="234" width="17" height="6" stroke-width="1"/><rect class="d-lup" x="67" y="231" width="17" height="9" stroke-width="1"/><rect class="d-lup" x="90" y="216" width="17" height="24" stroke-width="1"/><rect class="d-lup" x="113" y="186" width="17" height="54" stroke-width="1"/><rect class="d-lup" x="136" y="144" width="17" height="96" stroke-width="1"/><rect class="d-lup" x="159" y="108" width="17" height="132" stroke-width="1"/><rect class="d-lup" x="182" y="90" width="17" height="150" stroke-width="1"/><rect class="d-lup" x="205" y="102" width="17" height="138" stroke-width="1"/><rect class="d-lup" x="228" y="138" width="17" height="102" stroke-width="1"/><rect class="d-lup" x="251" y="192" width="17" height="48" stroke-width="1"/><rect class="d-lup" x="274" y="225" width="17" height="15" stroke-width="1"/><rect class="d-lup" x="297" y="234" width="17" height="6" stroke-width="1"/><path class="d-ink" d="M52.5 222L75.5 210L98.5 180L121.5 150L144.5 120L167.5 96L190.5 78L213.5 84L236.5 108L259.5 144L282.5 186L305.5 216" fill="none" stroke-width="3"/><text class="s" x="52.5" y="258" text-anchor="middle">J</text><text class="s" x="75.5" y="258" text-anchor="middle">F</text><text class="s" x="98.5" y="258" text-anchor="middle">M</text><text class="s" x="121.5" y="258" text-anchor="middle">A</text><text class="s" x="144.5" y="258" text-anchor="middle">M</text><text class="s" x="167.5" y="258" text-anchor="middle">J</text><text class="s" x="190.5" y="258" text-anchor="middle">J</text><text class="s" x="213.5" y="258" text-anchor="middle">A</text><text class="s" x="236.5" y="258" text-anchor="middle">S</text><text class="s" x="259.5" y="258" text-anchor="middle">O</text><text class="s" x="282.5" y="258" text-anchor="middle">N</text><text class="s" x="305.5" y="258" text-anchor="middle">D</text><text class="s" x="6" y="44">°C</text><text class="s" x="338" y="44" text-anchor="end">mm</text><rect class="d-lup" x="40" y="272" width="14" height="12" stroke-width="1"/><text class="s" x="60" y="283">rain (bars, right)</text><path class="d-ink" d="M186 278L206 278" fill="none" stroke-width="3"/><text class="s" x="212" y="283">temperature</text></svg>', alt:"A climate graph with months January to December along the bottom. Blue-gray bars show rain: very little in winter, about 10 to 25 millimeters, rising to a peak of 250 millimeters in July. A line shows temperature: about 3 °C in January, rising smoothly to 27 °C in July and falling back to 4 °C in December. The left axis is temperature from 0 to 30 °C; the right axis is rain from 0 to 300 millimeters.", cap:"A climate graph for a temperate place with a wet summer and a dry winter, like parts of eastern Asia. Temperature is the line; rain is the bars."},
-      "Read it in five steps.",
+    {h:"Glasses for looking at the world", body:[
+      {lead:"Everyone who talks about world politics is already using a theory, even if they never use the word."},
+      "Imagine three friends watching the same news story: two countries have signed a trade deal. One says, “They only signed because it makes them stronger.” Another says, “Trade ties make war less likely.” The third asks, “Who gets the factory jobs, and who loses them?” They saw the same facts. They noticed different things because they were looking through different **lenses**.",
+      "An [[ir-theory|IR theory]] is a lens like that, made careful and open. IR is short for International Relations, the study of world politics. A theory says which actors matter most, what drives them, and how the pieces fit. Then you can explain patterns and check the explanation against evidence. The word builds on the general idea of a [[theory]] from Unit 1.",
+      "The political scientist Stephen Walt wrote a well-known article in 1998, “International Relations: One World, Many Theories”. The world is one; the ways of making sense of it are many. Learning them does not mean choosing a team. It means owning several pairs of glasses and knowing what each pair shows well and what it blurs.",
+      {key:"A theory is a deliberate way of looking. It tells you where to point your attention, and it can be checked against what happens."},
+      {h:"Your turn 1"},
+      "Two neighboring countries agree to build a shared port. Read the three comments below. In your notes app, write what each one notices first: **power and threats**, **rules and cooperation**, or **who wins and loses money**. The answers are at the start of the next part.",
       {ol:[
-        "**Check both axes.** Temperature is on the left, rain on the right. Each axis has its own scale.",
-        "**Warmest and coldest months.** Find the highest and lowest points of the line. Here July is warmest, at 27 °C, and January is coldest, at 3 °C.",
-        "**Annual range.** Subtract: 27 − 3 = **24 °C**. A large range suggests a continental place; a small one suggests a coast or the tropics.",
-        "**Wet and dry seasons.** Find the tallest and shortest bars. Here the rain falls mostly from May to September.",
-        "**Total rain.** Add the twelve monthly values."
+        "“The port lets both navies use the harbor. Watch which one gets more ships there.”",
+        "“A joint port authority will meet every month. Disputes now have a place to be settled.”",
+        "“The building contracts went to two large foreign firms. Local dock workers lost their jobs.”"
+      ]}
+     ]},
+    {h:"A theory is a map, not the territory", body:[
+      "**Answer to Your turn 1.** (1) Power and threats: it asks who gains military strength. (2) Rules and cooperation: it notices a shared body that settles disputes. (3) Who wins and loses money: it follows the contracts and the jobs. Later lessons give these lenses their names.",
+      "Think of a city’s metro map. It leaves out almost everything: streets, parks, real distances, the shape of the river. That is exactly why it is useful. If it showed every lamp post, you could never find your train. A street map of the same city is useful for a different job.",
+      "IR theories simplify in the same way. Realism, for example, leaves out most of what happens inside countries and looks at power between them. Critics say this leaves out too much. Realists reply that a map with everything on it is no map at all. Both sides agree on the real question: **is this map good for the journey you are making?**",
+      "Every theory has three working parts:",
+      {list:[
+        "**Assumptions**: starting points it takes as given (for example, “states want to survive”).",
+        "**A mechanism**: the chain of cause and effect it proposes (fear leads to arming, and arming leads to more fear).",
+        "**Expectations**: what we should see in the world if the theory is right. They let evidence count for or against it."
       ]},
-      {ex:"The monthly rain values for the graph above are: 10, 15, 40, 90, 160, 220, 250, 230, 170, 80, 25 and 10 mm.\n\n**Add them in groups.** January to April: 10 + 15 + 40 + 90 = 155. May to August: 160 + 220 + 250 + 230 = 860. September to December: 170 + 80 + 25 + 10 = 285.\n**Total:** 155 + 860 + 285 = **1,300 mm** a year.\n\n**Which group?** The coldest month is 3 °C, which is between 0 and 18 °C, so it is **C, temperate**. The wet summer and dry winter show a monsoon influence, as in parts of eastern China.", label:"Example: the total and the group"},
-      {tip:"Check the hemisphere. In the Southern Hemisphere, the line is high at both ends (December to February) and low in the middle (June to August). The year runs the same way, but summer comes in January."}
-    ]},
-    {h:"Biomes: climate you can see", body:[
-      "A [[biome]] is a large area with similar plants and animals, shaped mainly by climate. You can think of biomes as Köppen’s idea from the other side. The climate decides which plants can grow. The plants decide which animals can live there.",
-      {table:[["Biome","Climate","Examples"],["Tropical rainforest","Hot and wet all year (group A)","Amazon, Congo Basin, Borneo"],["Tropical savanna","Hot, with a long dry season (A)","East African plains, northern Australia"],["Hot desert","Very little rain (B)","Sahara, Arabian Desert, Atacama"],["Temperate grassland","Fairly dry, often with cold winters (B, C or D)","Pampas, Eurasian steppe, North American prairie"],["Mediterranean scrub","Hot dry summers, mild wet winters (C)","Coasts of the Mediterranean, central Chile, Cape Town"],["Temperate forest","Rain all year, mild (C or D)","Western Europe, eastern China, New Zealand"],["Boreal forest (taiga)","Long cold winters, short summers (D)","Siberia, northern Canada, Scandinavia"],["Tundra","Too cold for trees (E)","Northern Alaska, northern Russia"]]},
-      {fig:'<svg viewBox="0 0 340 290"><defs><marker id="e2u22-l3-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><text x="170" y="20" text-anchor="middle">Biomes by temperature and rain</text><path class="d-ink" d="M40 250L40 34" fill="none" stroke-width="2" marker-end="url(#e2u22-l3-a)"/><path class="d-ink" d="M40 250L330 250" fill="none" stroke-width="2" marker-end="url(#e2u22-l3-a)"/><text class="s" x="8" y="30">hot</text><text class="s" x="8" y="248">cold</text><text class="s" x="230" y="274">more rain</text><rect class="d-gold" x="46" y="44" width="84" height="56" rx="6" stroke-width="1.5"/><text class="s" x="88" y="76" text-anchor="middle">hot desert</text><rect class="d-gold" x="136" y="44" width="84" height="56" rx="6" stroke-width="1.5"/><text class="s" x="178" y="76" text-anchor="middle">savanna</text><rect class="d-sage" x="226" y="44" width="98" height="56" rx="6" stroke-width="1.5"/><text class="s" x="275" y="68" text-anchor="middle">tropical</text><text class="s" x="275" y="84" text-anchor="middle">rainforest</text><rect class="d-gold" x="46" y="108" width="84" height="56" rx="6" stroke-width="1.5"/><text class="s" x="88" y="132" text-anchor="middle">grassland</text><text class="s" x="88" y="148" text-anchor="middle">or cold desert</text><rect class="d-sage" x="136" y="108" width="188" height="56" rx="6" stroke-width="1.5"/><text class="s" x="230" y="140" text-anchor="middle">temperate forest</text><rect class="d-lup" x="46" y="172" width="278" height="34" rx="6" stroke-width="1.5"/><text class="s" x="185" y="194" text-anchor="middle">boreal forest (taiga)</text><rect class="d-soft" x="46" y="212" width="278" height="32" rx="6" stroke-width="1.5"/><text class="s" x="185" y="233" text-anchor="middle">tundra</text></svg>', alt:"A chart with temperature on the vertical axis, from cold at the bottom to hot at the top, and rain on the horizontal axis, increasing to the right. In the hot row, from dry to wet: hot desert, savanna, tropical rainforest. In the middle row: grassland or cold desert on the dry side, temperate forest on the wetter side. Below: boreal forest, and at the bottom, the coldest, tundra.", cap:"A simplified view: temperature and rain together decide which biome grows. Real borders are gradual."},
-      "Biome maps show what would grow without people. In reality, much of the world’s grassland and temperate forest is now farmland, and many forests have been cut. Unit 20 looks at land use, forests and the people and companies who make those decisions.",
-      {h:"When the Sahara was green"},
-      "Scientists call the wet period shown in the Tassili paintings the **African Humid Period**. Many studies date it to roughly 14,500 to 5,000 years ago. Small, regular changes in the Earth’s orbit made the summer sunshine stronger in the Northern Hemisphere. This strengthened the West African monsoon and carried rain far to the north.",
-      {table:[["", "Then (African Humid Period)", "Now"], ["Climate", "Wetter, with a rainy season; much of it more like today’s savanna", "Group B: dry"], ["Biome", "Grassland, open woodland, lakes and wetlands", "Hot desert"], ["Evidence", "Rock art of cattle, giraffes and elephants; old lake beds; pollen of grasses and trees buried in the sand", "Measured by today’s weather stations"]]},
-      "It is Köppen’s idea from the other side: when the climate changed, the plants and the animals changed with it.",
-      {key:"Köppen groups climates into five main types, A to E, using rules about monthly temperature and rain. A climate graph shows those monthly values. Biomes are the plant and animal communities that each climate supports."}
-    ]},
-    {h:"Where you’ll see this", body:[
-      "Climate groups and climate graphs show up in many everyday places.",
-      {table:[["Where", "What you see"], ["Online encyclopedias", "Many articles about cities include a climate table of monthly normals, and often the city’s Köppen code"], ["National weather services", "Climate graphs or tables of monthly averages for many stations"], ["Seed packets and garden websites in the United States", "A “hardiness zone”, from the US Department of Agriculture’s Plant Hardiness Zone Map. It is based on the average coldest winter night, and was last updated in 2023"], ["The satellite view of a map app", "Biomes from space: green rainforest, brown and yellow deserts, dark boreal forest"]]}
-    ]},
-    {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["A desert must be hot.","Group B is about dryness. The Gobi and parts of Antarctica are deserts with very cold winters."],["On a climate graph, the bars and the line use the same scale.","They use two different axes: millimeters for rain and degrees for temperature. Check both."],["The highest bar is always in July.","In the Southern Hemisphere and in many tropical places, the wettest months can be any time of year."],["Köppen borders are exact lines on the ground.","They are drawn from averages, change between versions, and are gradual in reality."],["Biome maps show where forests and grasslands are today.","They show what the climate would support. Farming, cities and logging have changed much of it."]]}
-    ]},
+      {fig:'<svg viewBox="0 0 340 300"><defs><marker id="e2u22-l1-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="30" y="10" width="280" height="54" rx="8" stroke-width="2"/><text x="170" y="33" text-anchor="middle">Assumptions</text><text class="s" x="170" y="52" text-anchor="middle">“States want to survive”</text><path class="d-ink" d="M170 66 L170 88" stroke-width="2" marker-end="url(#e2u22-l1-a)"/><rect class="d-gold" x="30" y="90" width="280" height="54" rx="8" stroke-width="2"/><text x="170" y="113" text-anchor="middle">Mechanism</text><text class="s" x="170" y="132" text-anchor="middle">fear → arming → more fear</text><path class="d-ink" d="M170 146 L170 168" stroke-width="2" marker-end="url(#e2u22-l1-a)"/><rect class="d-sage" x="30" y="170" width="280" height="54" rx="8" stroke-width="2"/><text x="170" y="193" text-anchor="middle">Expectations</text><text class="s" x="170" y="212" text-anchor="middle">what we should see if it is right</text><path class="d-ink" d="M170 226 L170 248" stroke-width="2" marker-end="url(#e2u22-l1-a)"/><rect class="d-rose" x="30" y="250" width="280" height="40" rx="8" stroke-width="2"/><text x="170" y="275" text-anchor="middle">Check against evidence</text><path class="d-ink" d="M312 270 L330 270 L330 37 L313 37" fill="none" stroke-width="2" marker-end="url(#e2u22-l1-a)"/></svg>', alt:"Four boxes stacked top to bottom: assumptions, mechanism, expectations, check against evidence. An arrow loops from the evidence box back up to the assumptions box.", cap:"The working parts of a theory. When evidence does not fit, scholars revise the theory, limit what it claims, or look for a better one."},
+      "A good theory explains a lot with a little. It fits the evidence across many cases, and it tells you what would prove it wrong. Kenneth Waltz, whom you will meet in Lesson 3, stressed one more limit. A theory of the whole system explains broad, repeated patterns, such as why powerful states keep balancing one another. It does not try to predict what one government will do next Tuesday.",
+      {h:"Your turn 2"},
+      "Here is a small invented theory, in mixed-up order. In your notes, label each sentence **assumption**, **mechanism** or **expectation**. The answer is at the start of the next part.",
+      {ol:[
+        "So we should see fewer wars between countries that trade a lot with each other.",
+        "Governments want to stay in power.",
+        "A war with a big trading partner hurts the economy, and voters punish governments for a bad economy."
+      ]}
+     ]},
+    {h:"Explaining, understanding and judging", body:[
+      "**Answer to Your turn 2.** (1) Expectation: it says what we should see, so data on trade and wars can test it. (2) Assumption: a starting point taken as given. (3) Mechanism: the chain from war to a weak economy to angry voters.",
+      "IR theories do different jobs, and mixing them up causes many arguments. Three jobs matter most:",
+      {table:[
+        ["Job","The question","Example"],
+        ["Explaining","What caused this?","Why did the crisis end without war?"],
+        ["Understanding","What did it mean to the people involved?","How did Cuban leaders see the missiles?"],
+        ["Judging (normative)","What should happen?","Was it right to risk nuclear war?"]
+      ]},
+      "**Explaining** looks for causes and patterns, much like the natural sciences. Theories that do this are sometimes called [[empirical-theory|empirical theories]], and the approach is often called positivist (see [[positivism]]). **Understanding** tries to rebuild meanings from the inside: what leaders believed, feared and took for granted.",
+      "**Judging** is [[normative-theory|normative theory]]: arguments about what is just or right. Examples are when war can be justified, or what rich countries owe poor ones. Normative claims are not “unscientific opinions”. People can argue them carefully, with reasons and consistency. But evidence alone cannot settle them.",
+      {tip:"A quick test for any sentence about world politics: does it say what **is** (explaining), what something **means** (understanding) or what **ought** to be (judging)? Many news articles mix all three in one paragraph."},
+      {h:"Your turn 3"},
+      "These sentences come from one invented news article about a border dispute. In your notes, write **is**, **means** or **ought** for each. The answers are at the start of the next part.",
+      {ol:[
+        "“Both armies moved troops closer to the border after the election.”",
+        "“For villagers on both sides, the old bridge is a symbol of shared history.”",
+        "“The two governments should hand the dispute to an international court.”",
+        "“Border clashes usually rise when food prices rise.”"
+      ]}
+     ]},
+    {h:"The families of IR theory", body:[
+      "**Answer to Your turn 3.** (1) Is: it reports what happened. (2) Means: it describes what the bridge means to people. (3) Ought: “should” marks a judgment. (4) Is: it claims a pattern that data could check.",
+      "IR theories come in families, sometimes called [[paradigm|paradigms]] or “isms”. Each family asks one question before any other. Here is the whole map of this unit, in two parts. First, the families in Lessons 3–8:",
+      {table:[
+        ["Family","First question","Lesson"],
+        ["Realism","Who has power, and who fears whom?","3–4"],
+        ["Liberalism","How can trade, rules and institutions reduce conflict?","5–6"],
+        ["Constructivism","What do ideas, identities and norms make possible?","7"],
+        ["English School","What shared rules make states a society?","8"]
+      ]},
+      "Then the critical lenses and Global IR, in Lessons 9–11:",
+      {table:[
+        ["Family","First question","Lesson"],
+        ["Marxist","Who gains from the world economy?","9"],
+        ["Feminist","Where are the women, and how does gender shape power?","9"],
+        ["Postcolonial","What did empire leave behind, and whose voice is missing?","10"],
+        ["Poststructural","How do words and stories make some actions seem normal?","10"],
+        ["Global IR","How do ideas from every region change the field?","11"]
+      ]}
+     ]},
+    {h:"Two cautions about the families", body:[
+      {warn:"Words differ between textbooks. “Liberalism” in IR is a theory of world politics. It is not the same thing as a party called “liberal” in any one country. And “neoliberal” in IR means something different from “neoliberal” economic policy. The lessons point out these traps when they come up."},
+      "The families also disagree about **what kind of knowledge** IR can have. Realism and liberalism mostly aim to explain. Constructivism is in the middle. Many critical approaches doubt that a neutral, outside view of politics is possible at all. In their view, the observer is always standing somewhere."
+     ]},
+    {h:"Theories are not ideologies", body:[
+      "One more confusion is common. A theory is not the same as a political ideology. An ideology is a program for action, such as a party’s plan for the country. A theory tries to explain or understand.",
+      "So being a realist scholar does not mean you favor war. Many realists have argued **against** wars they thought were reckless. And being a liberal theorist says nothing about how you vote. People of any political view can find a theory useful.",
+      "A useful habit for any lens is to ask three questions: **What does it explain well? What does it leave out? Whose point of view does it start from?** You will use them in every lesson of this unit.",
+      {key:"Theories are tools for seeing. Using one well means knowing what it shows and what it hides."}
+     ]},
     {h:"Key terms", body:[
-      {terms:["koppen-climate-classification","climate-graph","biome","dual-axis"]}
-    ]}
+      {terms:["ir-theory","theory","empirical-theory","normative-theory","positivism","paradigm"]}
+     ]}
    ],
    try:[
-    {id:"e2u22-l3-x1", after:3, type:"sort", q:"Sort each climate description into its Köppen main group.", buckets:["A · Tropical","B · Dry","D · Continental","E · Polar"], items:[
-      {t:"Every month averages 26–28 °C, with rain all year.", b:0, why:"Every month is above 18 °C: tropical."},
-      {t:"Hot summers, 50 mm of rain a year, high evaporation.", b:1, why:"Far more water could evaporate than falls: dry."},
-      {t:"January −15 °C, July 21 °C, rain in summer.", b:2, why:"Coldest month well below 0 °C and warmest above 10 °C: continental."},
-      {t:"Warmest month 4 °C, no trees.", b:3, why:"Warmest month below 10 °C: polar."},
-      {t:"Every month above 20 °C, with a long dry season.", b:0, why:"All months above 18 °C, so it is tropical, even with a dry season (a savanna climate)."},
-      {t:"Cold winters, very dry all year, far inland in Asia.", b:1, why:"Dryness decides group B, even when winters are cold: a cold desert."}
+    {id:"e2u22-l1-x1", after:1, type:"mcq", q:"Ana says: “Realism is useless, because it ignores elections, religion, culture and the economy inside countries.” Which reply best fits how theories work?", options:[
+      {t:"Leaving things out is what makes a theory useful, like a metro map.", ok:true, why:"Right. The real test is whether realism explains the patterns it claims to explain. Every theory simplifies. The fair question is whether the simplification works for its purpose, which is also how realism’s critics argue against it."},
+      {t:"Realism doesn’t ignore anything; it includes every factor in world politics.", why:"It deliberately focuses on power and security between states. That is a choice, and its critics are right that it leaves things out."},
+      {t:"Ana is right: a good theory must include every factor that could possibly matter.", why:"A theory that included everything would be as complicated as the world itself and would explain nothing. Good theories explain a lot with a little."},
+      {t:"Theories can’t be judged at all, so it makes no difference what realism leaves out.", why:"Theories can be judged: by how well their expectations fit the evidence, how much they explain and what they miss."}
     ]},
-    {id:"e2u22-l3-x2", after:4, type:"number", q:"A place has these monthly rain values (mm), January to December: **5, 10, 30, 80, 150, 180, 200, 210, 160, 60, 15, 5**. What is its total rain for the year?", answer:1105, tol:1, unit:"mm", why:"Add in groups. Jan–Apr: 5 + 10 + 30 + 80 = 125. May–Aug: 150 + 180 + 200 + 210 = 740. Sep–Dec: 160 + 60 + 15 + 5 = 240. Total: 125 + 740 + 240 = **1,105 mm**.", wrongs:[{v:92.08, tol:0.5, why:"You worked out the monthly average (1,105 ÷ 12). The question asks for the total for the year."},{v:205, tol:1, why:"That is the gap between the wettest month (210) and the driest (5). For the total, add all twelve months."}]},
-    {id:"e2u22-l3-x3", after:4, type:"mcq", q:"On a climate graph, the temperature line is **highest in January** and **lowest in July**. What does this tell you?", options:[
-      {t:"The place is in the Southern Hemisphere", ok:true, why:"Right. Summer in the Southern Hemisphere comes from December to February, so January is warm and July is cool."},
-      {t:"The graph has been drawn backwards by mistake", why:"Nothing is wrong. In the Southern Hemisphere, summer falls in January."},
-      {t:"The place is on the equator, where seasons are reversed", why:"Near the equator, temperatures change little all year. Reversed seasons point to the Southern Hemisphere."},
-      {t:"The place has a polar climate", why:"A polar place can be in either hemisphere. The timing of the warm months shows the hemisphere, not the group."}
+    {id:"e2u22-l1-x7", after:1, type:"explain", q:"A classmate says, ‘Realism ignores most of what happens inside countries, so it’s a bad theory.’ Use the map analogy to explain why simplifying can be a strength. Then explain what makes a theory good, apart from being simple.", size:"4–5 sentences", model:"A theory is like a metro map. It leaves out almost everything, such as streets and real distances. That is exactly why it helps you find your route. Realism deliberately sets aside what happens inside countries. It focuses on power and security between them. That isn’t a flaw in itself. A theory states its assumptions, a mechanism and expectations, so it can be tested against what happens. A good theory explains a lot with a little. It fits the evidence across many cases and says what would prove it wrong. The fair question is whether its simplification hides something that matters for the question asked.", points:["Uses the map analogy: leaving things out makes a map useful", "Explains that simplifying focuses attention", "Mentions that a theory can be tested through its expectations", "Gives a test of a good theory, such as fitting many cases or saying what would prove it wrong"]},
+    {id:"e2u22-l1-x8", after:1, type:"mcq", q:"Invented theory: “Leaders fear looking weak at home. So after an attack, they hit back hard. So we should see stronger responses in the months before an election.” Which sentence could evidence check most directly?", options:[
+      {t:"“We should see stronger responses in the months before an election.”", ok:true, why:"Right. This is the expectation. You could collect cases and compare responses before and after elections. If there is no difference, the theory is in trouble."},
+      {t:"“Leaders fear looking weak at home.”", why:"This is the assumption, the starting point. It is hard to observe fear directly, which is why theories state expectations that can be seen."},
+      {t:"“So after an attack, they hit back hard.”", why:"This is part of the mechanism, the chain of cause and effect. The expectation turns it into something you can count and compare."},
+      {t:"None of them: theories can’t be checked against evidence.", why:"Theories state expectations exactly so that evidence can count for or against them."}
     ]},
-    {id:"e2u22-l3-x4", after:4, type:"number", q:"A city’s warmest month averages **19 °C** and its coldest averages **−8 °C**. What is its annual temperature range?", answer:27, tol:0.1, unit:"°C", why:"Range = warmest − coldest = 19 − (−8) = 19 + 8 = **27 °C**. Subtracting a negative number is the same as adding it.", wrongs:[{v:11, tol:0.1, why:"You did 19 − 8. The coldest month is −8, and 19 − (−8) = 27."},{v:5.5, tol:0.1, why:"That is the average of the two months. The range is the difference between them."}]},
-    {id:"e2u22-l3-x5", after:6, type:"match", q:"Match each biome to the climate that supports it.", pairs:[
-      ["Tropical rainforest","Hot and wet in every month","Constant heat and rain let dense forest grow all year."],
-      ["Mediterranean scrub","Hot dry summers and mild wet winters","Plants there survive long summer droughts, like in central Chile or around the Mediterranean."],
-      ["Boreal forest","Long cold winters and short summers","Cone-bearing trees cope with the cold of Siberia and northern Canada."],
-      ["Tundra","Warmest month below 10 °C","Summers are too cold and short for trees; low plants grow instead."]
+    {id:"e2u22-l1-x2", after:2, type:"sort", q:"Is each sentence mainly explaining (what caused something), understanding (what it meant to those involved) or judging (what ought to be)?", buckets:["Explaining","Understanding","Judging"], items:[
+      {t:"Rising fear of a neighbor’s army makes states more likely to form alliances.", b:0, why:"It proposes a cause (fear) and an effect (alliances) that could be checked across many cases."},
+      {t:"Rich countries have a duty to help poor countries cope with climate change.", b:2, why:"“Have a duty” is an ought-claim. Reasons can support it, but evidence alone cannot settle it."},
+      {t:"For many Cubans, the 1962 crisis meant living under the threat of invasion.", b:1, why:"It rebuilds how the event looked and felt from the inside, to the people who lived it."},
+      {t:"Leaders should never threaten to use nuclear weapons.", b:2, why:"“Should never” is a normative judgment about right conduct."},
+      {t:"Heavy trade between two states makes war between them less likely.", b:0, why:"It is a claim about a cause (trade) and an effect (less war), which researchers can test with data."},
+      {t:"To officials in 1962, backing down *meant* weakness, and they believed it would damage their country’s standing.", b:1, why:"It describes the meanings and beliefs that shaped choices, the core of understanding."}
     ]},
-    {id:"e2u22-l3-x6", after:6, type:"explain", q:"Sione is looking at a climate graph. The line stays between 26 °C and 28 °C all year, and the bars show rain every month. Explain which Köppen group this is, and which biome you would expect to find there.", size:"2–3 sentences", prompt:"Every month is…", model:"Every month is warmer than 18 °C, so it is group A, tropical. Because rain falls in every month and it is hot all year, the place can support tropical rainforest. A place with the same heat but a long dry season would more likely be savanna.", points:["Uses the 18 °C rule to choose group A", "Names tropical rainforest as the biome", "Links the year-round rain to the forest"]}
+    {id:"e2u22-l1-x3", after:3, type:"match", q:"Match each family of IR theory to the question it asks first.", pairs:[
+      ["Realism","Who has power, and who fears whom?","Realists start from power and survival in a world without a government above states."],
+      ["Liberalism","How can trade, rules and institutions make cooperation easier?","Liberals start from the possibility of cooperation and progress."],
+      ["Constructivism","What do shared ideas and identities make possible?","Constructivists start from meanings: friend or enemy, normal or unthinkable."],
+      ["Feminist IR","Where are the women, and how does gender shape power?","Feminist scholars start by asking whose lives and work the usual story leaves out."],
+      ["Postcolonialism","What did empire leave behind, and whose voice is missing?","Postcolonial scholars start from the legacies of colonial rule."]
+    ]}
    ],
-   apply:{
-    intro:"These tasks use free public climate data. Choose any places you like.",
-    tasks:[
-     {t:"Draw a climate graph", how:[
-       "Choose any city. From its national weather service, copy the average temperature and rain for each month. Use the 1991–2020 normals if you can.",
-       "On paper or in a spreadsheet, draw bars for rain and a line for temperature, with two axes.",
-       "Write the warmest month, the coldest month, the annual range and the total rain."
-     ], write:"City… warmest… coldest… range… total rain…"},
-     {t:"Give it a Köppen group", how:[
-       "Use the five rules in this lesson to choose a main group for your city.",
-       "Search for a published Köppen map and check your answer.",
-       "If the two differ, write a possible reason (for example the 0 °C or −3 °C line, or height)."
-     ], write:"My group… published group… reason for any difference…"},
-     {t:"Compare two biomes", how:[
-       "Choose two biomes from the table in this lesson, on different continents.",
-       "For each, find one plant and one animal that live there, using a museum, park service or encyclopedia website.",
-       "Write how each one copes with the climate."
-     ], write:"Biome 1… plant… animal… how they cope… Biome 2…"}
-    ],
-    proof:"Your notes show a climate graph you drew from real data, a Köppen group checked against a published map, and two biomes compared."
-   },
+   apply:{intro:"Practice noticing lenses in the world around you. You need only a news source you already use and your notes.", tasks:[
+     {t:"Find the lens in a news story", how:["Pick one news article or broadcast about relations between two or more countries.","Copy one or two sentences that explain why something happened.","Ask: does it stress power and threats, cooperation and rules, ideas and identity, money and inequality, or someone’s missing voice?","Mark each sentence **is**, **means** or **ought**."], write:"The story… The key sentences… The lens it seems to use… Is / means / ought…"},
+     {t:"Draw your own map", how:["Think of a place you know well: your street, workplace or school.","Imagine two maps of it for two different jobs (for example, a fire-safety map and a map for a new visitor).","List what each map would leave out, and why that is fine for its job.","Write one sentence on what this suggests about IR theories."], write:"Map 1 is for… it leaves out… Map 2 is for… it leaves out… What this says about theories…"}
+   ], proof:"Notes naming the lens used in one real news story, with each key sentence marked is, means or ought, and two imagined maps with what each leaves out."},
    read:[
-    {book:"pgeol", where:"Chapter 19 “Climate Change”, section 19.1 “What Makes the Climate Change?”", note:"Background reading. The book has no section on Köppen; this lesson covers it."}
+    {book:"eirt", where:"Introduction “Getting Started with International Relations Theory” (Stephen McGlinchey, Rosie Walters and Dana Gold)", note:"Read it after this lesson: it explains why theory matters and how the rest of the book is organized."},
+    {book:"ospol", where:"Chapter 14, section 14.5 “The Realist Worldview”, opening paragraphs", note:"Its first paragraphs explain how theories and “worldviews” help us understand state decisions."}
    ]
   },
-  /* ===================== LESSON 4 · Earth's structure and plate tectonics ===================== */
-  {id:"e2u22-l4", title:"Inside the Earth: plates and their boundaries", minutes:75,
-   hook:{q:"Rocks near the top of Mount Everest contain fossils of small sea animals. How did they get there?", options:["A great flood once covered the whole mountain and left the shells on top","Seabirds carried the animals inland and dropped them on the high peaks","The rocks formed on an old sea floor and were pushed up when two plates collided","Early climbers carried them up from the coast and left them near the top"], answer:2, reveal:"**The rocks formed on a sea floor and were pushed up.** Millions of years ago, there was an ocean between India and Asia. As the plate carrying India moved north, the sea floor between them was squeezed and lifted. Its rocks, with their fossils, are now part of the Himalaya. This lesson explains how plates move and what happens where they meet."},
+  /* ===================== LESSON 2 · Two test cases ===================== */
+  {id:"e2u22-l6", title:"Two test cases, and using lenses well", minutes:85,
+   hook:{q:"In 1985 British scientists reported a deep hole that opened each spring in the ozone layer over Antarctica. How long did governments take to agree on a treaty to cut the chemicals that caused it?", options:["About two years","About ten years","About twenty-five years","They never agreed one"], answer:0, reveal:"**About two years.** The Montreal Protocol was agreed in September 1987. Today every country in the world is a party to it. In this unit it is the second test case, next to the 1962 missile crisis. One case is about war and fear; the other is about cooperation on a slow, invisible danger. A good lens should have something to say about both."},
    goals:[
-     "Describe the Earth’s layers, and tell the lithosphere from the asthenosphere",
-     "Explain what tectonic plates are, how fast they move and what evidence supports the theory",
-     "Name the three kinds of plate boundary and the landforms each one makes",
-     "Use a plate speed to work out how far a plate moves over a long time"
+     "Outline the 1962 missile crisis and the ozone treaty, the two cases this unit uses",
+     "Read a timeline and work out the years between events",
+     "Describe the “great debates” story of the field and why historians question it",
+     "Avoid four common mistakes when using theories"
    ],
    learn:[
-    {h:"A notch in the ocean floor", body:[
-      {lead:"In 1952, in a lab at Columbia University in New York, a young geologist named Marie Tharp was drawing the floor of the Atlantic Ocean."},
-      "Women were not allowed to work on the research ships at the time, so she worked with data that others collected. These were thousands of depth readings, made by sending pulses of sound from ships down to the sea floor.",
-      "As she plotted the readings, she noticed a deep notch running down the middle of the underwater mountain range called the Mid-Atlantic Ridge. She thought it was a rift valley, where the sea floor was pulling apart.",
-      "Her colleague Bruce Heezen at first dismissed the idea as “girl talk”, according to Tharp’s own later account. But when the locations of earthquakes were plotted on the same map, they lined up along her rift.",
-      "Her maps helped turn continental drift into plate tectonics. This lesson tells that story, and explains what the plates are."
-    ]},
-    {h:"Layers like a peach", body:[
-      {lead:"No one has drilled deeper than about 12 km into the Earth. Yet scientists know its structure down to the center, 6,371 km below."},
-      "How? Earthquake waves travel through the whole planet. They change speed and direction when they pass from one kind of material to another, and some kinds of wave cannot pass through liquid at all. By recording these waves at stations around the world, seismologists have mapped the inside of the Earth.",
-      "Think of a peach. It has a thin skin, a thick, soft flesh, and a hard stone in the middle. The Earth has three main layers in a similar pattern.",
-      {table:[["Layer","What it is like","Thickness or depth"],["Crust","Thin, solid rock: the “skin”","About 5–10 km under oceans; about 35 km under continents on average, more under mountains"],["Mantle","Hot rock that is solid but can flow very slowly over long periods","Down to about 2,900 km"],["Outer core","Liquid iron and nickel","About 2,900–5,150 km"],["Inner core","Solid iron and nickel, very hot but under great pressure","From about 5,150 km to the center"]]},
-      {fig:'<svg viewBox="0 0 340 280"><text x="170" y="20" text-anchor="middle">The Earth’s layers (not to scale)</text><circle class="d-ink" cx="112" cy="150" r="104" stroke-width="3" fill="none"/><circle class="d-gold" cx="112" cy="150" r="100" stroke-width="1"/><circle class="d-rose" cx="112" cy="150" r="54" stroke-width="1.5"/><circle class="d-lup" cx="112" cy="150" r="24" stroke-width="1.5"/><path class="d-ink" d="M192 88L234 66" fill="none" stroke-width="1.5"/><text x="238" y="64">Crust</text><text class="s" x="238" y="80">thin, solid</text><path class="d-ink" d="M190 130L234 120" fill="none" stroke-width="1.5"/><text x="238" y="118">Mantle</text><text class="s" x="238" y="134">flows slowly</text><path class="d-ink" d="M156 176L234 180" fill="none" stroke-width="1.5"/><text x="238" y="178">Outer core</text><text class="s" x="238" y="194">liquid metal</text><path class="d-ink" d="M126 160L234 236" fill="none" stroke-width="1.5"/><text x="238" y="234">Inner core</text><text class="s" x="238" y="250">solid metal</text></svg>', alt:"A circle cut open to show four layers. A thin outer line is the crust, which is thin and solid. Most of the circle is the mantle, hot rock that flows slowly. Inside is the outer core, liquid metal, and at the center the inner core, solid metal.", cap:"The Earth’s main layers. The crust is drawn thicker than it really is: compared with the whole Earth, it is thinner than the skin of a peach."}
-    ]},
-    {h:"Plates: the broken shell", body:[
-      "For geography, the most important division is not crust and mantle, but how the rock behaves. The top layer, about 100 km thick on average, is cold and rigid. It is called the [[lithosphere]]. It includes the crust and the very top of the mantle. Below it is the [[asthenosphere]], where the rock is hot and weak enough to flow very slowly, like very thick toffee.",
-      "The lithosphere is broken into large pieces called [[tectonic-plate|tectonic plates]]. There are about a dozen large plates, such as the Pacific, African, Eurasian and Indo-Australian plates, and many smaller ones. They move slowly over the asthenosphere, carrying continents and oceans with them.",
-      "How fast? Most plates move a few centimeters a year. That is about as fast as your fingernails grow. It is too slow to feel, but satellites with GPS receivers can measure it today.",
-      {ex:"A plate moves **5 cm a year**. How far does it move in **1 million years**?\n\n**Step 1. Multiply.** 5 cm × 1,000,000 = 5,000,000 cm.\n**Step 2. Change to meters.** There are 100 cm in a meter: 5,000,000 ÷ 100 = 50,000 m.\n**Step 3. Change to kilometers.** There are 1,000 m in a kilometer: 50,000 ÷ 1,000 = **50 km**.\n\nOver 100 million years, the same plate would move about 5,000 km. That is how oceans open and close over geological time.", label:"Example: slow, but far"}
-    ]},
-    {h:"From a bold idea to a theory", body:[
-      "In 1912 the German scientist **Alfred Wegener** proposed that the continents had once been joined and had drifted apart. He pointed to the way South America and Africa fit together like puzzle pieces. He also showed that the same fossils and the same kinds of rock appear on continents now separated by oceans. He called the idea continental drift and set it out in his book *The Origin of Continents and Oceans* (1915).",
-      "Many geologists rejected the idea. Wegener could not explain what force moved the continents. The answer came only after his death. In the 1950s and 1960s, maps of the sea floor showed long underwater mountain ranges, where new ocean floor forms and spreads outward. Magnetic patterns in the rocks on both sides matched like mirror images. By the late 1960s, these findings were joined into the theory of [[plate-tectonics|plate tectonics]].",
-      {h:"Mapping the ridge"},
-      "Marie Tharp’s maps were part of that new data. Her rift valley showed where the sea floor was splitting apart, at what is now called a divergent boundary.",
-      {table:[["Year", "What happened"], ["1952", "Tharp notices the rift valley in the Mid-Atlantic Ridge"], ["1957", "Tharp and Heezen publish a map of the floor of the North Atlantic"], ["1977", "Their map of the whole ocean floor is published, made with the Austrian painter Heinrich Berann"], ["1997", "The US Library of Congress names Tharp one of the greatest mapmakers of the 20th century"]]},
-      "The story is a good example of how science works. A strong idea with good evidence was still not accepted until scientists could explain how it worked. New data, collected with new tools, changed the field."
-    ]},
-    {h:"Three kinds of boundary", body:[
-      "Most earthquakes, volcanoes and young mountains are found along plate boundaries. There are three kinds, named by how the plates move.",
-      {fig:'<svg viewBox="0 0 340 420"><defs><marker id="e2u22-l4-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><text x="10" y="22">1 · Divergent: plates move apart</text><rect class="d-sage" x="10" y="44" width="140" height="40" stroke-width="1.5"/><rect class="d-sage" x="190" y="44" width="140" height="40" stroke-width="1.5"/><path class="d-rose" d="M150 84L170 54L190 84Z" stroke-width="1.5"/><path class="d-ink" d="M120 104L40 104" fill="none" stroke-width="2" marker-end="url(#e2u22-l4-a)"/><path class="d-ink" d="M220 104L300 104" fill="none" stroke-width="2" marker-end="url(#e2u22-l4-a)"/><text class="s" x="170" y="124" text-anchor="middle">new crust forms: ridge or rift valley</text><text x="10" y="160">2 · Convergent: plates move together</text><rect class="d-lup" x="10" y="182" width="150" height="30" stroke-width="1.5"/><path class="d-gold" d="M160 176L330 176L330 216L180 216Z" stroke-width="1.5"/><path class="d-lup" d="M160 182L160 212L230 262L240 246Z" stroke-width="1.5"/><path class="d-rose" d="M230 176L250 150L270 176Z" stroke-width="1.5"/><path class="d-ink" d="M60 236L130 236" fill="none" stroke-width="2" marker-end="url(#e2u22-l4-a)"/><path class="d-ink" d="M310 236L270 236" fill="none" stroke-width="2" marker-end="url(#e2u22-l4-a)"/><text class="s" x="10" y="282">ocean plate sinks (subduction):</text><text class="s" x="10" y="298">trench, volcanoes, mountains</text><text x="10" y="318">3 · Transform: plates slide past</text><rect class="d-sage" x="10" y="346" width="155" height="30" stroke-width="1.5"/><rect class="d-gold" x="175" y="346" width="155" height="30" stroke-width="1.5"/><path class="d-ink" d="M140 340L40 340" fill="none" stroke-width="2" marker-end="url(#e2u22-l4-a)"/><path class="d-ink" d="M200 384L300 384" fill="none" stroke-width="2" marker-end="url(#e2u22-l4-a)"/><text class="s" x="170" y="410" text-anchor="middle">earthquakes, few volcanoes</text></svg>', alt:"Three panels from top to bottom. Divergent: two blocks move apart, with arrows pointing outward. New crust rises in the gap to form a ridge or rift valley. Convergent: a thin ocean plate from the left moves toward a thicker continental plate on the right. It bends down beneath it, and there is a volcano on the continent above. The caption says the ocean plate sinks, called subduction, making a trench, volcanoes and mountains. Transform: two blocks side by side with arrows pointing in opposite directions along the line between them, labeled earthquakes, few volcanoes.", cap:"The three kinds of plate boundary, seen from the side (divergent and convergent) and from above (transform)."},
-      {list:[
-        "**[[divergent-boundary|Divergent boundaries]]**: plates move apart. Hot rock rises from below and forms new crust. Under the oceans this makes long **mid-ocean ridges**, like the Mid-Atlantic Ridge, which rises above the sea in Iceland. On land, the crust stretches and sinks to form a **rift valley**, like the East African Rift. The Red Sea is a young ocean opening between Africa and Arabia.",
-        "**[[convergent-boundary|Convergent boundaries]]**: plates move toward each other. If one plate carries ocean floor, that heavier plate bends down and sinks into the mantle. This sinking is called [[subduction]]. It makes a deep **trench** in the sea floor. It also makes a chain of volcanoes on the other plate. The Andes rise above the plate sinking under South America. Where two ocean plates meet, the volcanoes form an arc of islands. The Mariana Islands and Tonga in the Pacific, and the Lesser Antilles in the Caribbean, are examples. Where two continents meet, neither sinks easily. The crust crumples into high **fold mountains**, such as the Himalaya (India meeting Asia) and the Zagros Mountains of Iran (Arabia meeting Eurasia).",
-        "**[[transform-boundary|Transform boundaries]]**: plates slide past each other sideways. Crust is neither made nor destroyed, so there are few volcanoes, but the plates stick and then slip, causing earthquakes. Examples are the San Andreas Fault in California, the Alpine Fault in New Zealand and the North Anatolian Fault in Türkiye."
+    {h:"Case 1: thirteen days in October 1962", body:[
+      {lead:"To compare lenses fairly, you need cases that every lens has to face. This unit uses two."},
+      "The first is the crisis of October 1962. It is a well-documented event of the {{cold-war|Cold War}}, the long rivalry between the United States and the Soviet Union after 1945.",
+      "The background: Cuba’s 1959 revolution brought Fidel Castro to power, and relations with the United States broke down. In April 1961, Cuban exiles trained and backed by the CIA landed at the Bay of Pigs and were defeated. In 1962 the Soviet Union, led by Nikita Khrushchev, secretly began to put nuclear-armed missiles in Cuba. Cuba is about 150 km from Florida. The United States already had nuclear missiles in Turkey, on the Soviet Union’s southern border.",
+      {fig:'<svg viewBox="0 0 340 392"><path class="d-soft" d="M30 26 L30 316" stroke-width="3"/><circle class="d-lup" cx="30" cy="30" r="8" stroke-width="2"/><text x="50" y="35">Oct 14</text><text class="s" x="50" y="52">A US spy plane photographs</text><text class="s" x="50" y="67">missile sites in Cuba</text><circle class="d-lup" cx="30" cy="86" r="8" stroke-width="2"/><text x="50" y="91">Oct 16</text><text class="s" x="50" y="108">Kennedy is told; his advisers</text><text class="s" x="50" y="123">(the “ExComm”) start meeting</text><circle class="d-gold" cx="30" cy="142" r="8" stroke-width="2"/><text x="50" y="147">Oct 22</text><text class="s" x="50" y="164">Kennedy announces a naval</text><text class="s" x="50" y="179">“quarantine” of Cuba</text><circle class="d-gold" cx="30" cy="198" r="8" stroke-width="2"/><text x="50" y="203">Oct 24</text><text class="s" x="50" y="220">Quarantine begins; UN leader</text><text class="s" x="50" y="235">U Thant appeals to both sides</text><circle class="d-rose" cx="30" cy="254" r="8" stroke-width="2"/><text x="50" y="259">Oct 27</text><text class="s" x="50" y="276">A US spy plane is shot down</text><text class="s" x="50" y="291">over Cuba; secret talks</text><circle class="d-sage" cx="30" cy="310" r="8" stroke-width="2"/><text x="50" y="315">Oct 28</text><text class="s" x="50" y="332">Khrushchev says the missiles</text><text class="s" x="50" y="347">will be removed</text><text class="s" x="170" y="372" text-anchor="middle">Secretly, the US also agreed to remove</text><text class="s" x="170" y="387" text-anchor="middle">its missiles from Turkey (done in 1963).</text></svg>', alt:"A vertical timeline of October 1962. On October 14, a US spy plane photographs missile sites in Cuba. On October 16, Kennedy is told and his advisers start meeting. On October 22, Kennedy announces a naval quarantine. On October 24, the quarantine begins and UN leader U Thant appeals to both sides. On October 27, a US spy plane is shot down over Cuba and secret talks continue. On October 28, Khrushchev says the missiles will be removed. A note says the US secretly agreed to remove its missiles from Turkey. That was done in 1963.", cap:"The crisis in six dates. Historians still debate why Soviet leaders sent the missiles: to protect Cuba from invasion, to make up for the US lead in long-range missiles, to answer the missiles in Turkey, or all three."},
+      "The crisis ended when Khrushchev announced on October 28 that the missiles would be removed. In return, the US publicly promised not to invade Cuba. It also promised in private to withdraw its missiles from Turkey. Afterwards the two sides set up a direct communication link (the “hotline”, 1963) and signed the Partial Test Ban Treaty (1963).",
+      {h:"Your turn 1"},
+      "Read the timeline and the paragraph above again. In your notes, make two short lists: **what the Soviet Union gave** and **what the United States gave** in the deal. Mark which promise was secret. The answer is at the start of the next part."
+     ]},
+    {h:"Case 2: a hole in the sky", body:[
+      "**Answer to Your turn 1.** The Soviet Union gave: it removed its missiles from Cuba. The United States gave: a public promise not to invade Cuba, and a **secret** promise to remove its missiles from Turkey (done in 1963).",
+      "The second case is slower and quieter. High above the Earth, about 15 to 35 km up, is the **ozone layer**: a thin layer of a gas called ozone. It blocks most of the sun’s harmful ultraviolet light, which can cause skin cancer and damage crops.",
+      "In 1974 two chemists, Mario Molina and F. Sherwood Rowland, warned of a danger. Chemicals called **CFCs** (chlorofluorocarbons) could destroy ozone. CFCs were used in fridges, air conditioners, spray cans and foam. They were cheap and safe to handle, so industry made them in huge amounts.",
+      "In 1985 scientists of the British Antarctic Survey reported a deep fall in ozone over Antarctica each spring: the “ozone hole”. Governments had already signed a general agreement in Vienna that year. In September 1987 they agreed on the [[montreal-protocol|Montreal Protocol]], which set dates to cut CFCs and later to end them.",
+      {fig:'<svg viewBox="0 0 340 384"><path class="d-soft" d="M30 26 L30 352" stroke-width="3"/><circle class="d-lup" cx="30" cy="30" r="8" stroke-width="2"/><text x="50" y="35">1974</text><text class="s" x="50" y="52">Molina and Rowland warn that</text><text class="s" x="50" y="67">CFCs can destroy ozone</text><circle class="d-rose" cx="30" cy="86" r="8" stroke-width="2"/><text x="50" y="91">1985</text><text class="s" x="50" y="108">The “ozone hole” over Antarctica</text><text class="s" x="50" y="123">is reported; Vienna Convention</text><circle class="d-gold" cx="30" cy="142" r="8" stroke-width="2"/><text x="50" y="147">1987</text><text class="s" x="50" y="164">Montreal Protocol agreed:</text><text class="s" x="50" y="179">dates to cut CFCs</text><circle class="d-gold" cx="30" cy="198" r="8" stroke-width="2"/><text x="50" y="203">1990</text><text class="s" x="50" y="220">A fund to help developing</text><text class="s" x="50" y="235">countries pay to switch</text><circle class="d-sage" cx="30" cy="254" r="8" stroke-width="2"/><text x="50" y="259">2009</text><text class="s" x="50" y="276">Every country in the world</text><text class="s" x="50" y="291">is now a party</text><circle class="d-sage" cx="30" cy="310" r="8" stroke-width="2"/><text x="50" y="315">2016</text><text class="s" x="50" y="332">Kigali Amendment adds gases</text><text class="s" x="50" y="347">that warm the climate</text><text class="s" x="170" y="376" text-anchor="middle">Expected recovery over Antarctica: about 2066</text></svg>', alt:"A vertical timeline. In 1974, Molina and Rowland warn that CFCs can destroy ozone. In 1985, the ozone hole over Antarctica is reported, and the Vienna Convention is signed. In 1987, the Montreal Protocol is agreed, with dates to cut CFCs. In 1990, a fund is agreed to help developing countries pay to switch. By 2009, every country in the world is a party. In 2016, the Kigali Amendment adds gases that warm the climate. A note says the expected recovery over Antarctica is about 2066.", cap:"The ozone treaty in six dates. Molina, Rowland and Paul Crutzen shared the 1995 Nobel Prize in Chemistry for this research."},
+      "Two features made the deal work for poorer countries. Developing countries got **ten extra years** to meet each deadline. And in 1990 the parties agreed to create a fund that pays for factories in those countries to switch to safer chemicals. In 2009 the Protocol and the Vienna agreement behind it became the first treaties in UN history that every country had joined.",
+      "Has it worked? A UN-backed scientific assessment published in January 2023 found that nearly 99% of the banned chemicals had been phased out. It expected the ozone layer to return to its 1980 state by about 2040 over most of the world, about 2045 over the Arctic and about 2066 over Antarctica. The next big assessment is due at the end of 2026.",
+      {h:"Your turn 2"},
+      "Use the timeline. In your notes, work out two numbers: (a) the years from the first warning to the treaty; (b) the years from the treaty to the expected recovery over Antarctica. Then write one sentence on what the second number tells you about this kind of problem. The answer is at the start of the next part."
+     ]},
+    {h:"Why these two cases?", body:[
+      "**Answer to Your turn 2.** (a) 1987 − 1974 = **13 years**. (b) 2066 − 1987 = **79 years**. The harm lasts far longer than the decision. CFCs stay in the air for decades, so a problem like this needs cooperation that lasts across many governments and generations.",
+      "The two cases are very different, and that is the point. A lens that works well for one may struggle with the other.",
+      {table:[
+        ["","October 1962","The ozone treaty"],
+        ["The danger","Nuclear war, within days","Slow harm to health and crops, over decades"],
+        ["Main actors","Two superpowers and their leaders","Governments, scientists, firms and UN bodies"],
+        ["How it ended","A bargain made under threat","A treaty that grew stronger over time"],
+        ["Who else was involved","Cuba, Turkey, the UN","Almost every country, rich and poor"]
       ]},
-      {ex:"**Place:** the west coast of South America.\n**Step 1. Which plates?** The Nazca Plate (ocean floor) and the South American Plate (a continent).\n**Step 2. How do they move?** Toward each other.\n**Step 3. Which boundary?** Convergent, with the heavier ocean plate sinking: subduction.\n**Step 4. What does it make?** A deep trench offshore, the Andes, a chain of volcanoes, and large earthquakes. Chile has had several of the world’s largest recorded earthquakes, as Lesson 5 shows.", label:"Example: reading a boundary"}
-    ]},
-    {h:"The Ring of Fire and hotspots", body:[
-      "Around the edges of the Pacific Ocean, plates sink under their neighbors almost all the way round. This chain of trenches, volcanoes and earthquake zones is called the [[ring-of-fire|Ring of Fire]]. It is about 40,000 km long. According to National Geographic Education, about 75% of the Earth’s volcanoes are along it, and about 90% of its earthquakes happen along its path.",
-      "Not every volcano is on a boundary. A few are above **hotspots**: places where unusually hot rock rises from deep in the mantle. As a plate moves over a hotspot, it builds a line of volcanoes, oldest at one end. The islands of Hawaiʻi formed this way, in the middle of the Pacific Plate. Lesson 6 returns to volcanoes.",
-      {key:"The Earth’s rigid outer shell is broken into plates that move a few centimeters a year. Where they move apart, together or past each other, they make ridges and rifts, trenches and mountains, and most of the world’s earthquakes and volcanoes."}
-    ]},
-    {h:"Where you’ll see this", body:[
-      "Moving plates affect some digital tools you use every day.",
-      {table:[["Where", "What it shows"], ["Your phone’s GPS and maps", "Plates move a few centimeters a year, so the official coordinates of places slowly drift away from GPS positions. Some countries update their official coordinates from time to time, so that maps match GPS."], ["Free 3D globe apps, such as Google Earth", "The shape of the ocean floor, including the Mid-Atlantic Ridge that Tharp mapped"], ["Online earthquake maps from geological surveys", "Recent earthquakes around the world. Most of them line up along plate boundaries."]]}
-    ]},
-    {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["The mantle is a sea of liquid lava.","The mantle is almost entirely solid rock. It flows very slowly over millions of years. Only small parts melt."],["The plates are the continents.","Plates carry both continents and ocean floor. The Pacific Plate is almost all ocean."],["Plates move too slowly to measure.","GPS stations measure their movement of a few centimeters a year directly."],["Wegener’s idea was accepted as soon as he published it.","Most geologists rejected it for decades, until sea-floor evidence in the 1950s and 1960s explained how plates move."],["All volcanoes are on plate boundaries.","Most are, but hotspot volcanoes like those of Hawaiʻi are in the middle of a plate."]]}
-    ]},
+      "Each theory lesson ends by asking what its lens sees in both cases, and what it misses. Keep your notes from this lesson: you will come back to them."
+     ]},
+    {h:"How the field tells its own story", body:[
+      "IR textbooks often tell the history of the field as a series of **great debates**. The usual version goes like this:",
+      {ol:[
+        "**First debate (1930s–1940s): “idealists” against realists.** After 1919, many scholars hoped the League of Nations and international law could end war. (The field’s founding is covered in Unit 21.) The Second World War seemed to prove them wrong. Realists such as E. H. Carr (*The Twenty Years’ Crisis*, 1939) and Hans Morgenthau took over.",
+        "**Second debate (1950s–1960s):** “traditional” scholars used history, law and philosophy. They argued against “behavioralists”, who wanted measurement and statistics.",
+        "**Inter-paradigm debate (1970s–1980s):** realists, liberals and Marxists argued about which picture of the world was best.",
+        "**A later debate (from the late 1980s):** positivists aim to explain from the outside. Post-positivists question whether that is possible."
+      ]},
+      "It is a handy outline, but historians of the field warn against taking it literally. In a 1998 article, “The Myth of the ‘First Great Debate’”, Peter Wilson argued that the 1930s scholars later called “idealists” never formed a single school. He also argued that their critics mostly gave them that label. Others note that the story starts in Britain and the United States and leaves out thinkers elsewhere. Lesson 11 comes back to this point.",
+      {key:"Treat the great debates as a rough sketch drawn by the winners of each round, not as a full history of ideas about world politics."}
+     ]},
+    {h:"Using lenses well", body:[
+      "Four misunderstandings trip up most beginners:",
+      {list:[
+        "**“Theories are just opinions.”** No. A theory states its assumptions and its expectations so that others can test it. An opinion does not have to.",
+        "**“One case that doesn’t fit proves a theory wrong.”** Theories in IR describe tendencies, not iron laws. One odd case is a puzzle; many odd cases are a problem.",
+        "**“There must be one right theory.”** Most scholars use more than one. Rudra Sil and Peter Katzenstein (2010) called combining ideas from several theories [[analytic-eclecticism|analytic eclecticism]].",
+        "**“Every lens fits every case equally.”** Some lenses are strongest on war, others on cooperation or inequality. Part of the skill is matching the lens to the question."
+      ]},
+      {h:"Your turn 3"},
+      "Write 3–5 sentences in your notes comparing the two cases. Use this checklist: (1) name the main danger in each case; (2) say who the main actors were in each; (3) say how fast each one unfolded; (4) say which case you expect to be harder for a theory that looks only at military power, and why. A model answer is at the start of the next part."
+     ]},
+    {h:"What each lesson will ask", body:[
+      "**Answer to Your turn 3 (a model).** In 1962 the danger was nuclear war within days, while the ozone case was about slow damage over decades. The 1962 crisis was decided mostly by two superpowers and their leaders. The ozone treaty involved almost every government, plus scientists, firms and UN bodies. One case unfolded in thirteen days; the other has lasted more than fifty years. A theory that looks only at military power should find the ozone case harder, because no army or missile decided it.",
+      "From here on, each lesson asks the same questions of both cases:",
+      {table:[
+        ["Lesson","Lens","A question for both cases"],
+        ["3–4","Realism","Who gained or lost power?"],
+        ["5–6","Liberalism","Which channels and rules helped?"],
+        ["7","Constructivism","What did the weapons or chemicals mean?"],
+        ["8","English School","Which shared rules held?"],
+        ["9","Marxist and feminist","Who gained, who decided, who paid?"],
+        ["10","Postcolonial and poststructural","Whose voice was missing, and which words did the work?"],
+        ["11","Global IR","Who else shaped the outcome?"]
+      ]}
+     ]},
     {h:"Key terms", body:[
-      {terms:["lithosphere","asthenosphere","tectonic-plate","plate-tectonics","divergent-boundary","convergent-boundary","transform-boundary","subduction","ring-of-fire"]}
-    ]}
+      {key:"Two very different cases test every lens. A strong lens explains a lot in both, and is honest about what it misses."},
+      {terms:["analytic-eclecticism","montreal-protocol"]}
+     ]}
    ],
    try:[
-    {id:"e2u22-l4-x1", after:2, type:"order", q:"Put the Earth’s layers in order, from the **surface** to the **center**.", items:[
-      {t:"Crust", why:"The thin, solid outer skin, 5–70 km thick."},
-      {t:"Mantle", why:"The thickest layer, solid but slowly flowing rock, down to about 2,900 km."},
-      {t:"Outer core", why:"Liquid iron and nickel, from about 2,900 to 5,150 km."},
-      {t:"Inner core", why:"Solid iron and nickel at the center, kept solid by great pressure."}
+    {id:"e2u22-l1-x5", after:0, type:"order", q:"Put these events of the 1962 crisis in the order they happened.", items:[
+      {t:"A US spy plane photographs missile sites in Cuba.", why:"October 14: the photographs started the crisis for the US government."},
+      {t:"President Kennedy announces a naval “quarantine” of Cuba.", why:"October 22, after almost a week of secret meetings with his advisers."},
+      {t:"The quarantine begins, and the UN’s acting Secretary-General, U Thant, appeals to both sides.", why:"October 24, as Soviet ships approached the quarantine line."},
+      {t:"A US spy plane is shot down over Cuba.", why:"October 27, often seen as the most dangerous day of the crisis."},
+      {t:"Khrushchev announces that the missiles will be removed.", why:"October 28: the public end of the crisis."},
+      {t:"The two governments set up a direct “hotline” link.", why:"This came in 1963, as a lesson from the crisis. During the crisis, messages had taken hours to arrive."}
     ]},
-    {id:"e2u22-l4-x2", after:3, type:"number", q:"A plate moves **3 cm a year**. How far, in kilometers, does it move in **2 million years**?", answer:60, tol:0.5, unit:"km", why:"3 cm × 2,000,000 = 6,000,000 cm. ÷ 100 = 60,000 m. ÷ 1,000 = **60 km**.", wrongs:[{v:6000, tol:1, why:"You divided by 1,000 only. Centimeters to kilometers needs two steps: ÷ 100 to get meters (60,000 m), then ÷ 1,000 to get kilometers (60 km)."},{v:600, tol:1, why:"Check the conversions: 100 cm in a meter and 1,000 m in a kilometer. The answer is 60 km."},{v:6000000, tol:1, why:"That is the distance in centimeters. Change it to kilometers by dividing by 100,000."}]},
-    {id:"e2u22-l4-x3", after:4, type:"mcq", q:"Why did many geologists reject Wegener’s continental drift for decades?", options:[
-      {t:"He had no fossil or rock evidence at all", why:"He did have evidence: matching coastlines, fossils and rocks on separate continents."},
-      {t:"He could not explain what force moved the continents", ok:true, why:"Right. Without a mechanism, many scientists doubted the idea. Sea-floor spreading, found in the 1950s and 1960s, supplied it."},
-      {t:"Satellites showed that the continents were not moving", why:"There were no satellites in Wegener’s time. Today GPS shows the plates do move."},
-      {t:"He said the continents moved several meters each day", why:"Wegener did not claim this. The problem was the missing mechanism, not the speed."}
+    {id:"e2u22-l6-x1", after:1, type:"order", q:"Put these steps of the ozone story in the order they happened.", items:[
+      {t:"Two chemists warn that CFCs can destroy ozone.", why:"1974: Molina and Rowland’s warning came more than ten years before the treaty."},
+      {t:"Scientists report a deep “ozone hole” over Antarctica each spring.", why:"1985: the British Antarctic Survey’s report made the danger visible."},
+      {t:"Governments agree on the Montreal Protocol, with dates to cut CFCs.", why:"September 1987, about two years after the hole was reported."},
+      {t:"The parties agree to create a fund that helps developing countries switch.", why:"1990: the fund helped bring poorer countries into the treaty."},
+      {t:"The Protocol becomes one of the first UN treaties that every country has joined.", why:"2009: universal membership came more than twenty years after the treaty."}
     ]},
-    {id:"e2u22-l4-x4", after:5, type:"sort", q:"Which kind of plate boundary made each feature?", buckets:["Divergent","Convergent","Transform"], items:[
-      {t:"The Mid-Atlantic Ridge", b:0, why:"New ocean floor forms where plates move apart."},
-      {t:"The Himalaya", b:1, why:"India and Asia are moving together; the crust crumples into fold mountains."},
-      {t:"The San Andreas Fault", b:2, why:"Two plates slide past each other sideways."},
-      {t:"The East African Rift", b:0, why:"The crust is stretching and pulling apart, forming a rift valley."},
-      {t:"The Andes and the trench beside them", b:1, why:"An ocean plate sinks under South America: subduction."},
-      {t:"The Alpine Fault in New Zealand", b:2, why:"Two plates slide past each other, causing earthquakes."}
+    {id:"e2u22-l6-x2", after:2, type:"mcq", q:"Why is the ozone treaty a useful second case next to the 1962 crisis?", options:[
+      {t:"It is about lasting cooperation on a slow danger, so it tests lenses built mainly for war.", ok:true, why:"Right. The 1962 crisis is about fear and threats over days. The ozone case is about cooperation over decades. A lens that explains only one of them has a clear limit."},
+      {t:"It was another crisis between the same two superpowers.", why:"It wasn’t a superpower crisis. Almost every country took part, along with scientists and firms."},
+      {t:"It shows that environmental problems are always solved quickly.", why:"Thirteen years passed between the first warning and the treaty, and recovery will take decades. Many other environmental problems have been much harder."},
+      {t:"It has no political side, so no theory applies to it.", why:"Governments, firms and poorer countries bargained hard over it. Every lens in this unit has something to say about it."}
     ]},
-    {id:"e2u22-l4-x5", after:7, type:"mcq", q:"The islands of Hawaiʻi are in the middle of the Pacific Plate, far from any boundary. Why do they have volcanoes?", options:[
-      {t:"The Pacific Plate is splitting apart under the islands", why:"There is no divergent boundary at Hawaiʻi. The islands are far from the plate’s edges."},
-      {t:"They are above a hotspot of rising hot rock", ok:true, why:"Right. As the plate moves over the hotspot, a line of volcanoes forms, oldest at one end."},
-      {t:"Another plate is sinking under them in a trench", why:"There is no trench beside Hawaiʻi. Subduction volcanoes are found at plate edges."},
-      {t:"Ocean water heats up enough to melt the rock", why:"Sea water does not melt rock. The heat comes from inside the Earth."}
+    {id:"e2u22-l1-x4", after:3, type:"spot", q:"A student wrote this summary of the great debates. Tap the claims that are wrong or overstated.", ask:"wrong or overstated", parts:[
+      "The field’s history is often told as a series of debates. ",
+      {t:"In the first, realists such as E. H. Carr criticized hopes that law and the League could end war.", flag:false, why:"Fine. Carr’s *The Twenty Years’ Crisis* (1939) is the classic realist attack on those hopes."},
+      " ",
+      {t:"The “idealists” were a tightly organized school who all called themselves idealists.", flag:true, why:"Historians such as Peter Wilson (1998) argue the opposite: they were a varied group, and their critics mostly gave them the label."},
+      " ",
+      {t:"A second debate set history and philosophy against measurement and statistics.", flag:false, why:"Fine. That is the usual description of the traditionalist–behavioralist debate."},
+      " ",
+      {t:"These debates are a complete history of all thinking about world politics.", flag:true, why:"The story starts in Britain and the United States and leaves out much older and non-Western thought. It is a sketch, not a full history."},
+      " ",
+      {t:"Realism won the last debate, so the other theories have been disproved.", flag:true, why:"No theory has been disproved in that way. All the families are still used and argued over today."}
     ]},
-    {id:"e2u22-l4-x6", after:7, type:"explain", q:"Explain to a friend why there are many volcanoes and deep trenches along the west coast of South America but not along its east coast.", size:"3–4 sentences", prompt:"The west coast is a plate boundary…", model:"The west coast is a convergent plate boundary. The ocean plate there, the Nazca Plate, is moving toward South America and sinking under it, which is called subduction. The sinking plate makes a deep trench offshore, and rock melts above it to feed a chain of volcanoes in the Andes. The east coast is in the middle of the South American Plate, far from any boundary, so it has no subduction.", points:["Names the west coast as a convergent boundary", "Explains subduction of an ocean plate", "Links subduction to the trench and the volcanoes", "Says the east coast is not on a plate boundary"]}
+    {id:"e2u22-l1-x6", after:4, type:"mcq", q:"Kenji reads that one democracy once went to war with another and says: “So the theory that democracies don’t fight each other is dead.” What is the best response?", options:[
+      {t:"One case is a puzzle; the test is the pattern across many cases.", ok:true, why:"Right. IR theories describe strong tendencies, so one unusual case is worth studying but doesn’t settle things. Scholars examine the case (was it really a war? were both really democracies?) and weigh it against the whole record. Lesson 6 does exactly this."},
+      {t:"He is right: any single exception proves a theory wrong completely and forever.", why:"That standard would sink almost every theory in the social sciences, which describe tendencies rather than iron laws."},
+      {t:"Exceptions don’t matter at all; a theory can never be wrong.", why:"A theory that no evidence could ever count against would not be a theory. Many exceptions would be a serious problem."},
+      {t:"He should pick another theory he likes better instead.", why:"Liking a theory isn’t a test. The question is what the evidence shows."}
+    ]}
    ],
-   apply:{
-    intro:"These tasks use free maps from official science agencies. Choose any region you like.",
-    tasks:[
-     {t:"Find plate boundaries on a map", how:[
-       "Search for a map of plate boundaries from the USGS or another national geological survey.",
-       "Choose one boundary on a continent other than your own.",
-       "Write which plates meet there, how they move, and which kind of boundary it is."
-     ], write:"Boundary… plates… movement… kind of boundary…"},
-     {t:"Match landforms to boundaries", how:[
-       "On a free online map with a relief view, find one mid-ocean ridge or rift, one chain of fold mountains and one deep trench.",
-       "For each, write its name and the kind of plate boundary that made it."
-     ], write:"Ridge or rift… Fold mountains… Trench… boundaries…"},
-     {t:"Measure a moving plate", how:[
-       "Search for a map of plate speeds measured by GPS. Geological surveys and universities publish them.",
-       "Find one station and note its speed in millimeters or centimeters a year.",
-       "Work out how far it would move in 1 million years, step by step."
-     ], write:"Station and speed… my working… distance in km…"}
-    ],
-    proof:"Your notes name one plate boundary and its type, three landforms linked to boundaries, and a distance worked out from a real GPS speed."
-   },
+   apply:{intro:"Get to know the two cases a little better, using free public sources.", tasks:[
+     {t:"One event, several names", how:["Choose a well-known historical event that has different names in different countries or languages. The 1962 crisis is one. An encyclopedia will give you others.","Write down each name and what it puts at the center.","Note what each name might lead a reader to notice or overlook."], write:"The event… Name 1 and what it stresses… Name 2… What I noticed…"},
+     {t:"Find the ozone treaty’s own story", how:["Open the official site of the ozone treaty’s office at the UN (ozone.unep.org), or another official page about the Montreal Protocol.","Find one fact that is not in this lesson, such as which chemicals it covers or when the last big assessment came out.","Write it down with the page name and the date you read it."], write:"The fact… The page… The date I read it…"}
+   ], proof:"Notes on one event with several names, and one dated fact about the ozone treaty from an official page."},
    read:[
-    {book:"pgeol", where:"Chapter 9 “Earth’s Interior”, section 9.1 “Understanding Earth Through Seismology”, and Chapter 10 “Plate Tectonics”, sections 10.1 “Alfred Wegener: The Father of Plate Tectonics” and 10.4 “Plate, Plate Motions, and Plate Boundary Processes”", note:"Read them after this lesson. Section 10.3 adds the sea-floor evidence of the 1950s and 1960s."}
+    {book:"eir", where:"Chapter 4 “International Relations Theory” (Dana Gold and Stephen McGlinchey)", note:"A quick tour of all the main theories; useful now for the big picture and again at the end of the unit."}
    ]
   },
-  /* ===================== LESSON 5 · Earthquakes ===================== */
-  {id:"e2u22-l5", title:"Earthquakes: magnitude, intensity and shaking", minutes:75,
-   hook:{q:"A magnitude 7 earthquake and a magnitude 5 earthquake: about how much more energy does the magnitude 7 release?", options:["About 2 times","About 20 times","About 100 times","About 1,000 times"], answer:3, reveal:"**About 1,000 times.** Each whole step on the magnitude scale means about 32 times more energy. Two steps is 32 × 32, which is about 1,000. That is why a magnitude 7 can destroy a city while a magnitude 5 usually breaks windows. This lesson explains how earthquakes happen and how they are measured."},
+  /* ===================== LESSON 3 · Realism ===================== */
+  {id:"e2u22-l2", title:"Realism: power, fear and survival", minutes:85,
+   hook:{q:"Thucydides, an Athenian historian, wrote nearly 2,500 years ago about the long war between Athens and Sparta. He named what he saw as its truest cause. What was it?", options:["A quarrel over a stolen temple treasure","The growth of Athens’ power and the fear it caused in Sparta","A trade ban that ruined Sparta’s farmers","A dispute between the two cities’ priests"], answer:1, reveal:"**The growth of Athens’ power and the fear it caused in Sparta.** Thucydides separated the immediate quarrels from that deeper cause. Realists have claimed him as an ancestor ever since, because power and fear are where their lens begins. This lesson shows the realist starting points and its two main schools."},
    goals:[
-     "Explain how an earthquake happens on a fault, and name the focus, the epicenter and the main kinds of seismic wave",
-     "Explain moment magnitude, and work out energy ratios using “about 32 times per step”",
-     "Tell magnitude from intensity, and explain why one earthquake shakes some places more than others",
-     "Describe what can and cannot be forecast about earthquakes"
+     "Explain anarchy and self-help, and the four realist starting points",
+     "Describe classical realism (Morgenthau): human nature, the national interest and prudence",
+     "Describe neorealism (Waltz): the structure of the system and polarity",
+     "Tell the two schools apart in a short argument"
    ],
    learn:[
-    {h:"Two alarms in Mexico City", body:[
-      {lead:"On the morning of September 19, 2017, millions of people in Mexico City left their offices and schools for a national earthquake drill."},
-      "The date was not chosen by chance. On September 19, 1985, a great earthquake had destroyed hundreds of buildings in the city. The drill was a way to remember it and to practice.",
-      "About two hours after the drill, the ground began to shake for real. The new earthquake, of magnitude 7.1, started about 120 km away, under the neighboring state of Puebla. The city’s earthquake alarm went off. But according to news reports, many people felt the shaking first, or had only a few seconds of warning.",
-      "Twelve days earlier, the same alarm had done much better. On September 7, a larger earthquake had struck under the Pacific Ocean, off the coast of Chiapas, hundreds of kilometers to the southeast. According to scientists who studied the alarm system, the warning reached Mexico City more than a minute before the shaking did.",
-      "So the bigger, farther earthquake gave more warning, and the smaller, closer one did far more damage in the city. This lesson explains both."
-    ]},
-    {h:"Stick, bend, slip", body:[
-      {lead:"An earthquake is the sudden release of energy stored in bent rock."},
-      "Lesson 4 showed that plates move a few centimeters a year. But along most boundaries, the edges don’t slide smoothly. They are rough, and friction holds them together. The plates keep moving, so the rocks near the boundary slowly bend, like a stick you bend in your hands.",
-      "A break in the rock where the two sides can move is called a **fault**. When the stress becomes greater than the friction, the fault suddenly slips. The bent rock springs back, and the stored energy goes out as waves that shake the ground. This is an [[earthquake]]. It can take hundreds of years to build up the stress, and seconds to release it.",
-      "The point underground where the slip starts is the **focus** (or hypocenter). The point on the surface directly above it is the [[epicenter]]. News reports usually give the epicenter and the depth of the focus. Shallow earthquakes, less than about 70 km deep, usually cause stronger shaking at the surface than deep ones of the same size.",
-      "Most large earthquakes are followed by **aftershocks**: smaller earthquakes nearby, as the rocks adjust. They can continue for months or years. Some are strong enough to damage buildings already weakened by the main shock."
-    ]},
-    {h:"Three kinds of wave", body:[
-      "The energy travels as seismic waves. Scientists record them with instruments called seismometers.",
-      {table:[["Wave","How it moves","What it does"],["P wave (primary)","Push and pull, like a spring","Fastest; arrives first; often felt as a sharp jolt"],["S wave (secondary)","Side to side or up and down","Slower; stronger shaking; cannot pass through liquid"],["Surface waves","Roll along the surface","Slowest; often do the most damage to buildings"]]},
-      "P waves arrive before the stronger S waves and surface waves. So a network of sensors can detect an earthquake and send an alert. The alert can reach places farther away a few seconds before the strong shaking. Lesson 11 looks at these earthquake early warning systems.",
-      {h:"Why an alarm can beat the shaking"},
-      "Mexico’s alarm system uses this race. Sensors near the Pacific coast, where many large earthquakes start, notice an earthquake within seconds. A computer then sends a warning by radio. Radio signals travel at almost the speed of light, but seismic waves travel only a few kilometers per second. So the farther a city is from where the earthquake starts, the longer its warning.",
-      {table:[["","Chiapas: September 7, 2017","Puebla: September 19, 2017"],["Where it started","Under the Pacific, off the coast of Chiapas","Under Puebla, the neighboring state"],["Distance from Mexico City","Hundreds of kilometers","About 120 km"],["Magnitude (USGS)","8.2","7.1"],["Warning in Mexico City","More than a minute, according to scientists who studied the system","A few seconds or none, according to news reports"],["Damage in Mexico City","Much less","Many buildings collapsed"]]},
-      "The Chiapas earthquake started far away, so the warning had a long head start. The Puebla earthquake started much closer, so the strong shaking arrived almost as soon as the alarm. Very close to an epicenter, there may be no warning at all."
-    ]},
-    {h:"Magnitude: the size of the earthquake", body:[
-      "[[earthquake-magnitude|Magnitude]] measures the size of the earthquake itself: how much energy was released at the source. Each earthquake has one magnitude, wherever you are.",
-      "In 1935 the US seismologist Charles Richter made the first widely used magnitude scale. It worked well for small, nearby earthquakes in California, but it gave values that were too low for very large ones. Today seismologists use the [[moment-magnitude|moment magnitude scale]] (written **Mw**). It is based on the physical size of the slip: the area of the fault that moved, how far it moved, and how stiff the rock is. News reports often still say “the Richter scale”, but the number given is usually a moment magnitude.",
-      "Magnitude is a [[log-scale|logarithmic scale]]. Each whole number is not one step bigger, but many times bigger. According to the US Geological Survey (USGS), each whole number up the scale means **10 times** more ground movement on a seismometer and about **32 times more energy**.",
-      {fig:'<svg viewBox="0 0 340 290"><text x="170" y="20" text-anchor="middle">Energy released, shown as area</text><rect class="d-rose" x="148" y="48" width="180" height="180" stroke-width="2"/><text x="238" y="146" text-anchor="middle">M7</text><text class="s" x="238" y="166" text-anchor="middle">about 1,000 units</text><rect class="d-gold" x="70" y="196" width="32" height="32" stroke-width="2"/><text x="86" y="252" text-anchor="middle">M6</text><text class="s" x="86" y="270" text-anchor="middle">32 units</text><rect class="d-inkf" x="20" y="222" width="6" height="6"/><text x="23" y="252" text-anchor="middle">M5</text><text class="s" x="23" y="270" text-anchor="middle">1 unit</text></svg>', alt:"Three squares whose areas show energy. A tiny dot-sized square for magnitude 5 is 1 unit. A small square for magnitude 6 is 32 units. A large square for magnitude 7 is about 1,000 units.", cap:"Each step up the magnitude scale means about 32 times more energy. Two steps means about 1,000 times."},
-      {ex:"How much more energy does a magnitude **8** earthquake release than a magnitude **6**?\n\n**Step 1. Count the steps.** 8 − 6 = 2 whole steps.\n**Step 2. Multiply by 32 for each step.** 32 × 32 = 1,024.\n**Step 3. Round sensibly.** “About 32” is itself rounded (the exact factor is about 31.6), so the answer is **about 1,000 times** more energy.\n\nThree steps would be 32 × 32 × 32, about 32,000 times. This is why the difference between a magnitude 6 and a magnitude 9 is enormous.", label:"Example: counting the steps"},
-      {ex:"The USGS gives the two September 2017 earthquakes these magnitudes: **Chiapas 8.2** and **Puebla 7.1**.\n\n**Step 1. Count the steps.** 8.2 − 7.1 = 1.1 steps.\n**Step 2. Estimate.** A little more than one step means a little more than 32 times. With a calculator, 32 to the power 1.1 is **about 45**.\n\nSo the Chiapas earthquake released about 45 times more energy. Yet it did far less damage in Mexico City. Magnitude alone cannot explain that. The next section can.", label:"Example: the two Mexican earthquakes"},
-      "The largest earthquake recorded with instruments was the **magnitude 9.5** earthquake in southern Chile on May 22, 1960, often called the Valdivia earthquake. The USGS list of the largest earthquakes also includes Alaska (9.2, 1964), Sumatra in Indonesia (9.1, 2004) and northeast Japan (9.1, 2011). All four were at subduction zones."
-    ]},
-    {h:"Intensity: what people feel", body:[
-      "[[seismic-intensity|Intensity]] is different. It measures the strength of shaking and its effects at **one place**. One earthquake has one magnitude, but many intensities: strong near the epicenter, weaker far away.",
-      "Countries use different intensity scales. The **Modified Mercalli Intensity** scale is used in the United States and many other countries. It runs from I (not felt) to XII (total destruction), written in Roman numerals. Europe often uses the European Macroseismic Scale (EMS-98), which also has 12 levels. Japan’s Meteorological Agency uses its own seismic intensity scale with 10 levels, from 0 to 7, where 5 and 6 each have a lower and an upper level.",
-      "Intensity depends on more than distance:",
+    {h:"A neighborhood with no police", body:[
+      {lead:"Picture a neighborhood with no police, no courts and no one to call if a neighbor breaks into your house."},
+      "Most neighbors may be decent. But you can never be sure, and if you guess wrong, the cost could be terrible. So you put stronger locks on your doors and perhaps team up with the family next door. You keep an eye on the person who has just bought a large dog. You are not evil. You are being careful in a place where no one else will protect you.",
+      "That is the realist picture of world politics. Unit 21 introduced [[anarchy]]: the lack of any government above states (see {{anarchy-ir}}). Anarchy does not mean chaos. It means each state must rely on itself in the end. Realists call this [[self-help]]. They draw four conclusions from it:",
       {list:[
-        "**Depth.** A shallow focus shakes the surface harder.",
-        "**Ground.** Soft soil, sand and old lake beds can make shaking much stronger than on solid rock. Wet, sandy ground can even behave like a liquid for a short time, which is called liquefaction.",
-        "**Buildings.** The same shaking that a well-built frame survives can bring down a heavy building of unreinforced brick or poor concrete."
+        "**States are the main actors**, because they hold most of the organized force.",
+        "**Survival comes first.** A state that is conquered cannot pursue any other goal.",
+        "**[[power|Power]] is the currency**, above all military power and the wealth that pays for it.",
+        "**Trust is scarce.** You cannot know for certain what another government intends, today or in ten years."
       ]},
-      {h:"Mexico City: a city on an old lake"},
-      "Mexico City shows the **ground** effect clearly. Much of the city is built on the bed of Lake Texcoco, an old lake that was drained over the centuries. The soft, wet clay under the city can make shaking much stronger than on solid rock, and it can keep the ground shaking for longer. In 1985, and again in 2017, most of the buildings that collapsed were on the old lake bed or near its edge. Neighborhoods on firmer ground were damaged much less.",
-      {ex:"One earthquake of **magnitude 6.5** strikes. Three towns report:\n\n**Town A**, 10 km away, on soft river sand: intensity **VIII**. Many weak buildings badly damaged.\n**Town B**, 10 km away, on solid rock: intensity **VI**. Some cracked walls.\n**Town C**, 120 km away: intensity **III**. Felt indoors, like a passing truck.\n\nThe magnitude is the same for all three: **6.5**. The intensity changes with distance and ground. Towns A and B are the same distance away, so the difference between them comes from the ground.", label:"Example: one magnitude, many intensities"}
-    ]},
-    {h:"Can earthquakes be predicted?", body:[
-      "No one can predict the exact time, place and size of a future earthquake. The USGS states that neither it nor any other scientist has ever predicted a major earthquake in this way. Claims that animals, weather or the Moon can tell when an earthquake will strike have not held up in testing.",
-      "Notice that Mexico’s alarm is not a prediction. It sounds after an earthquake has already started, and it uses the time the waves need to travel.",
-      "Scientists can **forecast** in a different sense. By studying faults and past earthquakes, they work out the probability of strong shaking in an area over many years. For example, a hazard map may show a high chance of strong shaking somewhere in a region within the next 50 years. These maps guide building codes and insurance.",
-      "Many seismologists put it this way: earthquakes don’t kill people; collapsing buildings do. Where governments write strong building codes and enforce them, the same shaking causes far fewer deaths. Lesson 10 compares real cases and asks who was responsible.",
-      {key:"Magnitude is the size of the earthquake at its source, on a scale where each step is about 32 times more energy. Intensity is the shaking at one place, which depends on distance, depth, ground and buildings."}
-    ]},
-    {h:"Where you’ll see this", body:[
-      "Earthquake science now reaches people through their phones in three main ways.",
-      {table:[["Tool","Who runs it","What it does"],["**Early warnings**","In Japan, the Japan Meteorological Agency (since 2007). On the US West Coast, ShakeAlert, run by the USGS with universities and state agencies","Sends alerts through TV, radio and other media in Japan, and to phones in California, Oregon and Washington. One way to receive ShakeAlert is **MyShake**, a free app from the University of California, Berkeley. It can also use the phone’s own motion sensor to record shaking for scientists."],["**“Did You Feel It?”**","USGS","After an earthquake, asks anyone, anywhere in the world, to describe what they felt, and turns thousands of answers into an intensity map. Your own report can become part of the map."],["**ShakeMap**","USGS","Uses instrument readings to show how strong the shaking was in each area: intensity, on a map. Emergency teams use it to decide where to send help first."]]},
-      "Where these warnings exist, they usually give seconds, not minutes. That is why safety agencies in many countries teach one short action to do right away: **drop, cover and hold on**."
-    ]},
-    {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["A magnitude 8 is twice as strong as a magnitude 4.","The scale is logarithmic. Four steps means about 32 × 32 × 32 × 32, roughly a million times more energy."],["Magnitude and intensity are the same thing.","Magnitude is one number for the whole earthquake. Intensity varies from place to place."],["The Richter scale is still the standard for big earthquakes.","Moment magnitude replaced it for large earthquakes. Reporters often still say “Richter”."],["Scientists can predict earthquakes if they look hard enough.","No one can predict the time, place and size. Scientists forecast probabilities over years. Alarms only warn after an earthquake starts."],["The ground can open up and swallow towns.","Cracks can form, but the ground does not open and close like a mouth. Most deaths come from falling buildings."]]}
-    ]},
+      "[[realism|Realism]] is a family of theories that share these starting points. Its members disagree about **why** states seek power: because of human nature, or because of the anarchic system itself.",
+      {h:"Your turn 1"},
+      "An invented defense minister says three things. In your notes, write which of the four realist starting points each one shows best. The answers are at the start of the next part.",
+      {ol:[
+        "“Our neighbor is friendly today. Who knows who will rule there in ten years?”",
+        "“If we lose our independence, nothing else we want will matter.”",
+        "“Our economy pays for our navy. A strong economy is part of our defense.”"
+      ]}
+     ]},
+    {h:"Ancestors that realists claim", body:[
+      "**Answer to Your turn 1.** (1) Trust is scarce: you can’t know future intentions. (2) Survival comes first. (3) Power is the currency, including the wealth that pays for military power.",
+      "Realists like to trace their lens back a long way. These thinkers did not call themselves realists. Later scholars **claimed them as ancestors**, and each claim is debated:",
+      {list:[
+        "**Thucydides** (5th century BCE), *History of the Peloponnesian War*. He named the war’s truest cause: the growth of Athens’ power and the fear it caused in Sparta. In the Melian Dialogue, Athenian envoys tell the small island of Melos that “the strong do what they can and the weak suffer what they must” (in a well-known translation). But Thucydides also shows Athens’ pride leading to disaster, so many classicists think he may be warning against this attitude.",
+        "**The Arthashastra** is a book on statecraft (how to run a state). Tradition credits it to Kautilya, an adviser at India’s Maurya court in the 4th century BCE. Many scholars think the text was put together over later centuries. Its “circle of states” advises a ruler that a neighboring kingdom is a likely enemy and the kingdom beyond it a likely friend.",
+        "**Niccolò Machiavelli**, *The Prince* (written 1513). He wrote about rulers who must sometimes act against ordinary morality to keep the state safe.",
+        "**Thomas Hobbes**, *Leviathan* (1651). He described life without a government as a war of all against all, “solitary, poor, nasty, brutish, and short”."
+      ]}
+     ]},
+    {h:"Classical realism: human nature and prudence", body:[
+      "**[[classical-realism|Classical realism]]** took shape in the 20th century. Its central figure was {{hans-morgenthau|Hans Morgenthau}}, a German-born Jewish legal scholar. He left Europe as the Nazis rose and settled in the United States. His *Politics Among Nations* (1948) became the field’s best-known textbook.",
+      "From its second edition (1954), the book opens with six “principles of political realism”. One is that politics, like society in general, follows laws rooted in human nature. Another is that leaders think and act in terms of “interest defined as power”.",
+      "Morgenthau used the [[national-interest|national interest]] as a guide. Leaders should pursue their country’s real interests with care. They should not go on crusades to remake the world in their own image. He wrote that **prudence**, weighing the results of actions, is the highest virtue in politics.",
+      "This was not a call for ruthless policy. Morgenthau was an early and outspoken critic of the US war in Vietnam. In his view, it served no vital US interest. E. H. Carr, a British historian and diplomat, made a similar case in *The Twenty Years’ Crisis* (1939). Hopes for peace through law alone, he wrote, had ignored the realities of power.",
+      {h:"Your turn 2"},
+      "An invented president wants to invade a distant country to spread her country’s political system there. Write 3–4 sentences in your notes giving Morgenthau’s likely advice. Checklist: (1) use the words “national interest”; (2) mention prudence; (3) say why he would be wary of a crusade. A model answer is at the start of the next part."
+     ]},
+    {h:"Neorealism: it’s the structure", body:[
+      "**Answer to Your turn 2 (a model).** Morgenthau would ask first whether the invasion serves the national interest, such as the country’s security. Prudence means weighing the likely costs, risks and results before acting. A crusade to spread a political system mixes ideals with interests. In his view, that leads to wars without limits and to failure, as he argued about Vietnam.",
+      "In 1979 the American scholar {{kenneth-waltz|Kenneth Waltz}} published *Theory of International Politics* and changed the conversation. Twenty years earlier, in *Man, the State, and War* (1959), he had sorted explanations of war into three “images”. They are human nature, the type of state, and the international system (Unit 21’s [[levels-of-analysis|levels of analysis]]). His new theory, called **[[neorealism]]** or **structural realism**, looks at the third.",
+      "Waltz argued that you don’t need to assume people are hungry for power. The **structure** of the system pushes states into similar behavior, whatever their leaders are like. He defined that structure by three things:",
+      {ol:[
+        "**The ordering principle**: anarchy (no one is in charge).",
+        "**The character of the units**: in anarchy, every state must handle its own security. So states end up doing broadly similar jobs.",
+        "**The distribution of capabilities**: how power is spread across the [[great-power|great powers]]."
+      ]},
+      "That third element is **[[polarity]]**. A world with two dominant powers is [[bipolarity|bipolar]], as in the Cold War. With several, it is [[multipolarity|multipolar]]. Waltz argued that bipolarity was more stable. Two superpowers watching each other leave less room for mistakes. Critics noted that his theory had not foreseen the peaceful end of that bipolar world.",
+      {fig:'<svg viewBox="0 0 340 260"><text x="170" y="20" text-anchor="middle">Bipolar</text><circle class="d-rose" cx="100" cy="72" r="36" stroke-width="2"/><circle class="d-lup" cx="240" cy="72" r="36" stroke-width="2"/><text x="100" y="77" text-anchor="middle">A</text><text x="240" y="77" text-anchor="middle">B</text><text class="s" x="170" y="128" text-anchor="middle">two powers far ahead of the rest</text><text x="170" y="160" text-anchor="middle">Multipolar</text><circle class="d-rose" cx="55" cy="200" r="22" stroke-width="2"/><circle class="d-lup" cx="135" cy="200" r="22" stroke-width="2"/><circle class="d-gold" cx="205" cy="200" r="22" stroke-width="2"/><circle class="d-sage" cx="280" cy="200" r="22" stroke-width="2"/><text x="55" y="205" text-anchor="middle">A</text><text x="135" y="205" text-anchor="middle">B</text><text x="205" y="205" text-anchor="middle">C</text><text x="280" y="205" text-anchor="middle">D</text><text class="s" x="170" y="246" text-anchor="middle">several great powers of similar size</text></svg>', alt:"Two pictures. Bipolar: two large circles, A and B, far ahead of the rest. Multipolar: four smaller circles of similar size, A to D.", cap:"Polarity: how power is spread among the great powers. Waltz argued that the bipolar picture was the more stable one."}
+     ]},
+    {h:"Polarity in numbers", body:[
+      {h:"Your turn 3"},
+      "Here are invented shares of military spending among the great powers in three systems:",
+      {table:[
+        ["System","Shares of great-power military spending"],
+        ["System 1","45%, 40%, 8%, 7%"],
+        ["System 2","27%, 25%, 24%, 24%"],
+        ["System 3","Power X spends 300; the other three spend 120, 100 and 80"]
+      ]},
+      "In your notes, decide which system is **bipolar** and which is **multipolar**. Then work out Power X’s share in System 3: it spends 300 out of a total of 600. The answers are at the start of the next part.",
+      {lab:"practice", t:"Your turn 3: one share (practice sheet)"},
+      "Tap **Clear the sheet** (tap it again if it asks). Then tap A1, type `=300/600` in the bar and tap **Enter**. Expected: **0.5**. To show it as a percentage, tap A1 and set **Show as** to **Percent** (if you can’t see **Show as**, scroll down). Use your browser’s Back button to return."
+     ]},
+    {h:"Classical or structural? Telling them apart", body:[
+      "**Answer to Your turn 3.** System 1 is **bipolar**: two powers (45% and 40%) are far ahead of the rest. System 2 is **multipolar**: four powers of similar size. In System 3, Power X’s share is 300 ÷ 600 = **0.5, or 50%**. One power with half of all great-power spending, and no near rival, is close to what scholars call a unipolar system.",
+      "The two schools of realism agree on anarchy and power. They disagree about where the pressure comes from:",
+      {table:[
+        ["","Classical realism","Neorealism"],
+        ["Key figure","Morgenthau (1948)","Waltz (1979)"],
+        ["Root cause","Human nature","The anarchic structure"],
+        ["Main level","Individual and state","System"],
+        ["Focus","Statecraft, prudence, the national interest","Patterns across the whole system"]
+      ]}
+     ]},
+    {h:"A quick test, and two common mistakes", body:[
+      "A quick test: if an argument talks about leaders’ wisdom, character or the drive for power, it sounds classical. If it says “whoever is in charge, states in this position will act the same way”, it sounds structural.",
+      "Two common mistakes are worth avoiding. Realism does **not** say states are always at war. It says war is always possible, so states prepare for it. And realists do not praise war. Morgenthau and Waltz both argued against wars they saw as reckless.",
+      {key:"Realism starts from anarchy: no one is in charge, so states must look after their own survival. Classical realists find the cause in human nature; neorealists find it in the structure of the system."}
+     ]},
     {h:"Key terms", body:[
-      {terms:["earthquake","epicenter","earthquake-magnitude","moment-magnitude","seismic-intensity","log-scale"]}
-    ]}
+      {terms:["realism","self-help","classical-realism","national-interest","neorealism","polarity"]}
+     ]}
    ],
    try:[
-    {id:"e2u22-l5-x1", after:2, type:"mcq", q:"A news report says: “The quake’s epicenter was 40 km south of the city, at a depth of 15 km.” What is the epicenter?", options:[
-      {t:"The point underground, 15 km deep, where the fault first slipped", why:"That is the focus, or hypocenter. The epicenter is on the surface."},
-      {t:"The surface point directly above where the slip began", ok:true, why:"Right. The depth tells you how far below the epicenter the focus was."},
-      {t:"The place where the shaking was strongest", why:"Shaking is often strongest near the epicenter, but soft ground elsewhere can shake harder. The epicenter is defined by position, not by shaking."},
-      {t:"The nearest city to the earthquake", why:"The epicenter is a point above the focus. It may be far from any city, even out at sea."}
+    {id:"e2u22-l2-x1", after:0, type:"mcq", q:"Two neighboring countries have been at peace for decades. Each still keeps an army and watches the other’s military spending closely. What would a realist say this shows?", options:[
+      {t:"Under anarchy, even peaceful states must prepare for the worst.", ok:true, why:"Right. No one guarantees a state’s survival: that is self-help. Realists say watchfulness follows from the structure of the system, not from hostility. Peace and preparation can go together."},
+      {t:"The two countries must secretly be planning to attack each other.", why:"Realism doesn’t claim that. Preparing for the worst is prudent even when no attack is planned."},
+      {t:"There must be a world government that requires them to keep armies.", why:"There is no world government; that absence (anarchy) is the realist starting point."},
+      {t:"Armies are kept only for national pride and play no role in security.", why:"Pride can matter, but realists explain armies mainly by security under anarchy."}
     ]},
-    {id:"e2u22-l5-x2", after:4, type:"number", q:"Using **about 32 times more energy per whole step**, about how many times more energy does a magnitude **7.0** earthquake release than a magnitude **5.0**? (Give a whole number.)", answer:1000, tol:30, unit:"times", why:"Two steps: 32 × 32 = 1,024, which is **about 1,000** times. (With the exact factor, 31.6 × 31.6 = 1,000.)", wrongs:[{v:64, tol:1, why:"You added 32 + 32. Each step multiplies: 32 × 32."},{v:2, tol:0.1, why:"The scale is logarithmic, not ordinary. Two steps is not twice; it is 32 × 32."},{v:100, tol:1, why:"100 is the change in ground movement on a seismometer (10 × 10). Energy grows faster: about 32 × 32."}]},
-    {id:"e2u22-l5-x3", after:5, type:"sort", q:"Is each statement about **magnitude** or **intensity**?", buckets:["Magnitude","Intensity"], items:[
-      {t:"It was a 7.8.", b:0, why:"A single number for the size of the earthquake is its magnitude."},
-      {t:"In the capital, plates fell off shelves and walls cracked.", b:1, why:"Effects at one place describe intensity."},
-      {t:"Shaking reached level VIII in towns built on old lake beds.", b:1, why:"A Roman numeral at a place is a Modified Mercalli intensity."},
-      {t:"It released about 32 times more energy than last year’s quake.", b:0, why:"Energy at the source is about magnitude."},
-      {t:"People 300 km away felt it only weakly.", b:1, why:"What people felt at a distant place is intensity."},
-      {t:"It was based on the area of the fault and how far it slipped.", b:0, why:"That describes moment magnitude, which comes from the size of the slip."}
+    {id:"e2u22-l2-x9", after:1, type:"match", q:"Match each thinker or text that realists claim as an ancestor to the idea linked with it.", pairs:[
+      ["Thucydides","The strong do what they can and the weak suffer what they must","The Melian Dialogue, in his history of the war between Athens and Sparta."],
+      ["The Arthashastra","A neighboring kingdom is a likely enemy; the one beyond it a likely friend","Its “circle of states” advice on statecraft."],
+      ["Machiavelli","A ruler may have to act against ordinary morality to keep the state safe","*The Prince* (written 1513)."],
+      ["Hobbes","Life without a government is a war of all against all","*Leviathan* (1651)."]
     ]},
-    {id:"e2u22-l5-x4", after:5, type:"mcq", q:"Two neighborhoods are the same distance from an earthquake. One is on solid rock, and one is on soft, wet sand. Which is more likely to have higher intensity?", options:[
-      {t:"The one on solid rock, because rock carries the waves better", why:"Soft sediments usually make shaking stronger, not weaker. Rock tends to shake less."},
-      {t:"Both the same, because intensity depends only on distance", why:"Intensity also depends on ground, depth and buildings."},
-      {t:"The one on soft sand, because soft ground can make shaking stronger", ok:true, why:"Right. Soft, wet ground can make shaking stronger, and it can even liquefy."},
-      {t:"Neither, because intensity is the same everywhere for one earthquake", why:"That is true of magnitude, not intensity. Intensity changes from place to place."}
+    {id:"e2u22-l2-x10", after:2, type:"mcq", q:"A leader wants to send troops abroad to topple a government whose ideas she dislikes, though it threatens no vital interest. What would Morgenthau most likely say?", options:[
+      {t:"Don’t: prudence means pursuing real interests, not crusades.", ok:true, why:"Right. Morgenthau warned against foreign policy as an ideological crusade. He used this kind of argument against the US war in Vietnam."},
+      {t:"Go ahead: realists believe force is always the best tool.", why:"Realists see force as sometimes necessary, but Morgenthau valued prudence and opposed wars that served no vital interest."},
+      {t:"It doesn’t matter, because the structure of the system decides everything.", why:"That sounds more like a crude reading of neorealism. Morgenthau, a classical realist, put great weight on leaders’ choices and prudence."},
+      {t:"She should first ask the United Nations to become a world government.", why:"Morgenthau did not expect a world government. His advice was about prudence within anarchy."}
     ]},
-    {id:"e2u22-l5-x5", after:7, type:"spot", q:"A social media post says this after an earthquake. Tap each claim that is **inaccurate**.", ask:"inaccurate", parts:[
-      {t:"Last night’s earthquake was a magnitude 6.1.", flag:false, why:"A plausible, normal way to report magnitude."},
-      " ",
-      {t:"A 6.1 is only a little bigger than the 5.1 we had last year.", flag:true, why:"Inaccurate. One whole step means about 32 times more energy."},
-      " ",
-      {t:"Shaking was stronger in the old harbor district, which is built on filled land.", flag:false, why:"Accurate. Filled and soft ground often shakes more."},
-      " ",
-      {t:"Scientists say another big one will hit next Tuesday.", flag:true, why:"Inaccurate. No one can predict the date of an earthquake. Scientists give probabilities over years."},
-      " ",
-      {t:"Aftershocks may continue for weeks.", flag:false, why:"Accurate. Aftershocks often go on for weeks or longer."}
+    {id:"e2u22-l2-x11", after:3, type:"sort", q:"Invented systems. Is each one closer to bipolar or multipolar?", buckets:["Bipolar","Multipolar"], items:[
+      {t:"Two great powers each spend about 40% of the great-power total; three smaller ones share the rest.", b:0, why:"Two powers far ahead of the others make a bipolar system."},
+      {t:"Five great powers each spend between 17% and 23% of the total.", b:1, why:"Several great powers of similar size make a multipolar system."},
+      {t:"Europe before 1914, with Britain, France, Germany, Russia and Austria-Hungary as great powers.", b:1, why:"Several great powers of broadly similar weight: the classic multipolar example."},
+      {t:"The Cold War world, with the United States and the Soviet Union far ahead of all others.", b:0, why:"Waltz’s main example of a bipolar system."}
     ]},
-    {id:"e2u22-l5-x6", after:7, type:"explain", q:"A friend asks: “If two earthquakes are both magnitude 7, why did one destroy a town and the other cause little damage?” Explain, using the difference between magnitude and intensity.", size:"3–4 sentences", prompt:"Magnitude is the size at the source, but…", model:"Magnitude is the size of the earthquake at its source, so both released about the same energy. Damage depends on intensity, the shaking at each place. Intensity is higher when the focus is shallow, when the town is close to the epicenter, and when the ground is soft. It also depends on buildings: well-built, earthquake-resistant buildings survive shaking that brings down weak ones.", points:["Says both had the same magnitude, or size at the source", "Defines intensity as shaking at a place", "Names at least two factors, such as distance, depth or ground", "Mentions the quality of buildings"]}
+    {id:"e2u22-l2-x2", after:6, type:"sort", q:"Does each claim sound more like classical realism or neorealism?", buckets:["Classical realism","Neorealism"], items:[
+      {t:"States seek power because human beings have a drive for power.", b:0, why:"Rooting power politics in human nature is the classical realist move, as in Morgenthau."},
+      {t:"Whatever their leaders are like, states in anarchy behave in similar ways.", b:1, why:"This is Waltz’s structural argument. The system, not personality, pushes states into similar behavior."},
+      {t:"Wise leaders guide policy by the national interest and by prudence.", b:0, why:"Statecraft, prudence and the national interest are Morgenthau’s themes."},
+      {t:"A world with two superpowers is more stable than one with several great powers.", b:1, why:"Waltz’s argument about polarity is a claim about how capabilities (power resources) are spread in the system."},
+      {t:"To explain world politics, look at how power is distributed across the system.", b:1, why:"The distribution of capabilities is one of Waltz’s three elements of structure."},
+      {t:"Leaders should not crusade to remake the world in their own image.", b:0, why:"Morgenthau warned against ideological crusades. He argued for a modest foreign policy based on interests."}
+    ]}
    ],
-   apply:{
-    intro:"These tasks use free official earthquake data. You don’t need to share any location.",
-    tasks:[
-     {t:"Read a live earthquake map", how:[
-       "Open the USGS “Latest Earthquakes” map, or a similar page from another country.",
-       "Choose three earthquakes from the past week in three different regions.",
-       "For each, write the magnitude, depth and location, and which plate boundary it is near (use Lesson 4)."
-     ], write:"Earthquake 1… magnitude… depth… boundary… Earthquake 2…"},
-     {t:"Compare magnitude and intensity", how:[
-       "On the USGS site, open one recent earthquake page that has a “Did You Feel It?” or ShakeMap section.",
-       "Write the magnitude, and the range of intensities reported in different places.",
-       "Write one reason why the intensity differed."
-     ], write:"Magnitude… highest intensity… lowest… one reason…"},
-     {t:"Check an earthquake story", how:[
-       "Find a news story about a recent earthquake.",
-       "Check whether it gives magnitude, intensity or both, and whether it says “Richter scale”.",
-       "Rewrite one sentence so it uses the terms correctly."
-     ], write:"Story… terms used… my corrected sentence…"}
-    ],
-    proof:"Your notes describe three real earthquakes and their plate settings. They give one earthquake’s range of intensities. They correct one news sentence."
-   },
+   apply:{intro:"Try the realist starting points on the world around you. There are no right or wrong conclusions here, only clear reasoning.", tasks:[
+     {t:"Realism in everyday life", how:["Think of a situation with no referee: a group of neighbors sharing a parking area, or stores competing on one street.","Describe how a realist would predict people behave there.","Note one way the prediction might be wrong, and why."], write:"The situation… What a realist would expect… Where that might be wrong…"},
+     {t:"Classical or structural in the news", how:["Find a news analysis that explains why a country chose a foreign policy.","Copy the sentence that gives the main reason.","Decide whether it sounds more classical (leaders, character, prudence) or structural (the country’s position in the system), and say why."], write:"The article… The key sentence… Classical or structural, because…"}
+   ], proof:"Notes with an everyday realist prediction and its limits. One news explanation marked classical or structural, with a reason."},
    read:[
-    {book:"pgeol", where:"Chapter 11 “Earthquakes”, sections 11.1 “What is an Earthquake?”, 11.2 “Earthquakes and Plate Tectonics” and 11.3 “Measuring Earthquakes”", note:"Read them after this lesson. Section 11.3 explains moment magnitude and the 32-times rule."}
+    {book:"eirt", where:"Chapter 1 “Realism” (Sandrina Antunes and Isabel Camisão)", note:"Read it after Lessons 3 and 4: it adds the debate between realism’s branches and applies realism to the Islamic State group."},
+    {book:"ospol", where:"Chapter 14, section 14.5 “The Realist Worldview”", note:"A gentle introduction to realism, game theory and polarity, with US examples."}
    ]
   },
-  /* ===================== LESSON 6 · Volcanoes ===================== */
-  {id:"e2u22-l6", title:"Volcanoes: eruptions, hazards and warnings", minutes:75,
-   hook:{q:"In 1985, a volcano in Colombia had a fairly small eruption. Yet a town 45 km away was destroyed and about 23,000 people there died. What killed them?", options:["Lava flowing fast down the valleys from the crater","A mudflow of melted ice, water and volcanic debris","A huge earthquake caused by the eruption","Poisonous gas that spread 45 km along the valleys"], answer:1, reveal:"**A mudflow.** The eruption of Nevado del Ruiz melted part of the ice on its summit. The water mixed with ash and rock and raced down river valleys as a fast mudflow, called a lahar. It reached the town of Armero about two hours after the eruption began. This lesson explains volcanic hazards, and why warnings that existed did not save the town."},
+  /* ===================== LESSON 4 · Security dilemma and balance of power ===================== */
+  {id:"e2u22-l7", title:"The security dilemma and the balance of power", minutes:85,
+   hook:{q:"In 1906 Britain launched HMS *Dreadnought*, a battleship far stronger than any before it. What happened to Britain’s lead over Germany’s navy?", options:["It grew so large that Germany gave up","It shrank, because older ships now counted for less and Germany built the new type too","Nothing changed, because Germany had no navy","Britain sold the design to Germany"], answer:1, reveal:"**It shrank.** Many historians argue that the new design made older battleships, where Britain had a big lead, count for much less. Germany began building the same type, and a costly race followed. Each side saw its own ships as defense and the other’s as a threat. This lesson is about that trap, the security dilemma, and about how states respond to a rising power."},
    goals:[
-     "Explain what a volcano is and where volcanoes form",
-     "Link runny or sticky magma to gentle or explosive eruptions, and name three types of volcano",
-     "Describe the main volcanic hazards: lava flows, pyroclastic flows, ash, lahars and gases",
-     "Explain how scientists watch volcanoes, and what Pinatubo and Armero show about warnings"
+     "Trace the security dilemma step by step and recognize it in a case",
+     "Say what can make the dilemma milder",
+     "Tell balancing from bandwagoning, and defensive from offensive realism",
+     "State realism’s main critiques, and use the realist lens on both test cases"
    ],
    learn:[
-    {h:"The film that went to Pinatubo", body:[
-      {lead:"On June 3, 1991, the French volcanologists Katia and Maurice Krafft were filming Mount Unzen, a volcano in southern Japan."},
-      "For about twenty years, the couple had traveled to eruptions around the world to film and photograph them.",
-      "That afternoon, a pyroclastic flow rushed down the mountain, faster than anyone could run. The Kraffts were among 43 people killed, with the American volcanologist Harry Glicken.",
-      "Their work went on saving lives after their deaths. The Kraffts had filmed a deadly mudflow, a lahar, at Nevado del Ruiz in Colombia in 1985. In 1991, Mount Pinatubo in the Philippines was growing restless. Their film was shown to many people there, including the country’s president, Corazon Aquino. It helped convince doubters that an evacuation was needed.",
-      "This lesson explains volcanic hazards, and why warnings save lives only when people act on them."
-    ]},
-    {h:"What a volcano is", body:[
-      {lead:"A volcano is an opening in the Earth’s crust where melted rock, gas and broken rock come out."},
-      "Melted rock underground is called **magma**. When it reaches the surface, it is called **lava**. A [[volcano]] is both the opening and the hill or mountain that builds up around it from layers of lava and ash.",
-      "Lesson 4 showed where volcanoes form. Most are at plate boundaries. At **subduction zones**, the sinking plate carries water down. The water lowers the melting point of the hot rock above it, and magma rises. This makes the volcanoes of the Ring of Fire, such as those in the Andes, Indonesia and Japan. At **divergent boundaries**, rock rises and melts as the plates pull apart, as in Iceland and the East African Rift. **Hotspots** feed volcanoes in the middle of plates, as in Hawaiʻi.",
-      "Volcanoes are described as active if they have erupted in recent history or show signs of unrest. The Smithsonian Institution’s Global Volcanism Program keeps a list of the world’s volcanoes and their eruptions."
-    ]},
-    {h:"Runny or sticky magma", body:[
-      "Why do some volcanoes ooze gently while others explode? The answer is mostly in the magma.",
-      "Magma contains dissolved gas, like the gas in a bottle of soda. As magma rises, the pressure drops and the gas forms bubbles. What happens next depends on how runny the magma is.",
-      {list:[
-        "**Runny magma** (low in silica, such as basalt) lets the bubbles escape easily. Lava pours out in rivers and fountains. Eruptions are usually **effusive**, or gentle. Hawaiʻi and Iceland are examples.",
-        "**Sticky magma** (high in silica) traps the bubbles. Pressure builds until the magma shatters into ash and rock fragments. Eruptions are **explosive**. Many subduction-zone volcanoes are like this."
+    {h:"The security dilemma", body:[
+      {lead:"Go back to the neighborhood with no police. You buy a large dog for protection."},
+      "Your neighbor sees a large dog and wonders whether you are planning something. So they buy two. Now you feel less safe than before. Neither of you wanted trouble.",
+      "The [[security-dilemma|security dilemma]] (a term from John Herz in 1950) is this trap. Steps one state takes to make itself safer can make others feel less safe, so they respond. In the end **everyone is less secure**, even though no one wanted conflict.",
+      {fig:'<svg viewBox="0 0 340 300"><defs><marker id="e2u22-l2-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="8" y="20" width="148" height="60" rx="8" stroke-width="2"/><text x="82" y="45" text-anchor="middle">A arms for safety</text><text class="s" x="82" y="64" text-anchor="middle">ships, missiles, allies</text><rect class="d-gold" x="184" y="20" width="148" height="60" rx="8" stroke-width="2"/><text x="258" y="45" text-anchor="middle">B can’t read A</text><text class="s" x="258" y="64" text-anchor="middle">defense or attack?</text><rect class="d-rose" x="184" y="190" width="148" height="60" rx="8" stroke-width="2"/><text x="258" y="215" text-anchor="middle">B arms too</text><text class="s" x="258" y="234" text-anchor="middle">“just in case”</text><rect class="d-lup" x="8" y="190" width="148" height="60" rx="8" stroke-width="2"/><text x="82" y="215" text-anchor="middle">A feels less safe</text><text class="s" x="82" y="234" text-anchor="middle">and arms more</text><path class="d-ink" d="M158 50 L182 50" stroke-width="2" marker-end="url(#e2u22-l2-a)"/><path class="d-ink" d="M258 82 L258 188" stroke-width="2" marker-end="url(#e2u22-l2-a)"/><path class="d-ink" d="M182 220 L158 220" stroke-width="2" marker-end="url(#e2u22-l2-a)"/><path class="d-ink" d="M82 188 L82 82" stroke-width="2" marker-end="url(#e2u22-l2-a)"/><text x="170" y="130" text-anchor="middle">Both end up</text><text x="170" y="148" text-anchor="middle">less secure</text><text class="s" x="170" y="280" text-anchor="middle">No one has to want war for the spiral to turn.</text></svg>', alt:"Four boxes in a loop. A arms for safety. B cannot tell whether this is defense or attack. B arms too, just in case. A feels less safe and arms more, which leads back to the start. In the middle: both end up less secure.", cap:"The security dilemma spiral. The trap is uncertainty: weapons that defend can usually also attack."},
+      {ex:"Before 1914, Britain’s security depended on its navy controlling the seas around it. Germany began building a large modern fleet in the 1890s and 1900s, partly for prestige and to strengthen its hand in diplomacy. British leaders read the fleet as a direct threat. After Britain launched HMS *Dreadnought* in 1906, both countries raced to build similar ships. Each step seemed defensive to the side taking it and dangerous to the other. Historians still debate how much the race added to the causes of the war of 1914. But it is the textbook example of the spiral.", label:"Example: the naval race"},
+      {h:"Your turn 1"},
+      "Invented case: Island State buys four fast patrol boats “to stop smugglers”. Its neighbor, Coast State, notices that the boats can also carry missiles. In your notes, write the next three steps of a possible spiral, one line each. The answer is at the start of the next part."
+     ]},
+    {h:"Making the dilemma milder", body:[
+      "**Answer to Your turn 1 (a model).** (1) Coast State can’t tell whether the boats are for smugglers or for attack, so it buys patrol boats and coastal missiles “just in case”. (2) Island State sees those missiles as a new threat and buys more boats. (3) Both spend more and feel less safe than before, though neither planned an attack.",
+      "Robert Jervis (1978) showed when the dilemma is milder. It eases when **defensive weapons can be told apart from offensive ones**, or when defense has the advantage. A wall along your own border is hard to use for an invasion. A fleet of long-range bombers is not.",
+      "This is one reason arms-control talks often focus on which kinds of weapons are allowed. Openness helps too. Inspections, shared data and advance notice of military exercises make it easier to read the other side’s intentions. Unit 24 covers this topic under [[deterrence]] and [[arms-race|arms races]].",
+      {h:"Your turn 2"},
+      "In your notes, sort these invented purchases into **easier to read as defensive** and **harder to read**, with a reason for each. The answers are at the start of the next part.",
+      {ol:[
+        "Anti-aircraft guns fixed around the capital city",
+        "Long-range missiles that can reach the neighbor’s cities",
+        "Mines laid in a country’s own harbor entrance",
+        "Landing ships that can carry tanks across the sea"
+      ]}
+     ]},
+    {h:"Balancing and bandwagoning", body:[
+      "**Answer to Your turn 2.** Easier to read as defensive: (1) the fixed guns and (3) the harbor mines, because they can’t easily move or reach another country. Harder to read: (2) the long-range missiles and (4) the landing ships, because they could be used to attack.",
+      "If no one is in charge, what stops the strongest state from swallowing the rest? Realists answer: the [[balance-of-power|balance of power]]. When one state grows threatening, others **balance** against it. They build up their own strength (internal balancing) or form alliances (external balancing).",
+      "The other choice is **[[bandwagoning]]**: joining the rising power instead, hoping to share in its success or avoid its anger. Stephen Walt studied alliances in *The Origins of Alliances* (1987). He found that states balance more often than they bandwagon.",
+      "Walt also found that states balance against **threats**, not only against raw power. In his view, a threat has four parts: how much power a state has, how near it is, how much offensive capability it has, and how hostile its intentions seem.",
+      {h:"Your turn 3"},
+      "Invented case: Norland and Southland are equally strong. Norland is far away and friendly. Southland is next door, has just bought landing ships and calls its neighbor’s land “ours by history”. In your notes, write which one Walt expects the neighbor to balance against. Name the parts of threat that decide it. The answer is at the start of the next part."
+     ]},
+    {h:"How much power is enough?", body:[
+      "**Answer to Your turn 3.** The neighbor should balance against **Southland**. Their power is equal, so power alone can’t decide. But Southland is near, has offensive capability (the landing ships) and shows hostile intentions (the claim to the neighbor’s land).",
+      "Realists split over how much power states want:",
+      {table:[
+        ["","Defensive realism","Offensive realism"],
+        ["Leading voice","Kenneth Waltz","John Mearsheimer"],
+        ["States want","Enough power to be secure","As much power as they can get"],
+        ["Expansion","Usually backfires: others balance","Sensible when it can succeed"],
+        ["Key text","*Theory of International Politics* (1979)","*The Tragedy of Great Power Politics* (2001)"]
       ]},
-      "The USGS and other agencies describe the size of explosive eruptions with the **Volcanic Explosivity Index** (VEI), from 0 to 8. Like earthquake magnitude, each step is much bigger than the last: roughly ten times more material thrown out."
-    ]},
-    {h:"Three types of volcano", body:[
-      {fig:'<svg viewBox="0 0 340 330"><text x="10" y="22">Shield volcano</text><path class="d-gold" d="M10 110Q170 40 330 110Z" stroke-width="2"/><text class="s" x="170" y="132" text-anchor="middle">wide, gentle slopes; runny lava</text><text x="10" y="164">Stratovolcano (composite)</text><path class="d-rose" d="M60 260L156 172L184 172L280 260Z" stroke-width="2"/><path class="d-ink" d="M100 224L240 224M124 202L216 202" fill="none" stroke-width="1" stroke-dasharray="4 3"/><text class="s" x="170" y="282" text-anchor="middle">steep cone; layers of lava and ash; often explosive</text><text x="10" y="306">Cinder cone</text><path class="d-sage" d="M150 324L178 296L194 296L222 324Z" stroke-width="2"/><text class="s" x="232" y="320">small, steep</text></svg>', alt:"Three volcano shapes from the side. A shield volcano is very wide with gentle slopes, made by runny lava. A stratovolcano is a tall, steep cone with layers of lava and ash, often explosive. A cinder cone is small and steep.", cap:"The three main types. Shapes are simplified and not to the same scale: a large shield volcano is far wider than a stratovolcano."},
-      {table:[["Type","Shape and eruptions","Examples"],["Shield volcano","Very wide, gentle slopes built by many flows of runny lava","Mauna Loa (Hawaiʻi); Erta Ale (Ethiopia)"],["Stratovolcano","Tall, steep cone of lava and ash layers; often explosive","Mount Fuji (Japan); Mayon (Philippines); Popocatépetl (Mexico); Kilimanjaro (Tanzania)"],["Cinder cone","Small, steep hill of loose fragments, often from one eruption","Parícutin (Mexico), which grew in a farmer’s field from 1943 to 1952"]]},
-      "After a very large eruption, the ground above the emptied magma chamber can collapse into a wide bowl called a **caldera**. Some calderas are kilometers across and hold lakes, like Lake Toba in Sumatra, Indonesia."
-    ]},
-    {h:"Volcanic hazards", body:[
-      "A volcano produces several different hazards. Each one travels differently and needs a different response.",
-      {table:[["Hazard","What it is","Main danger"],["Lava flow","Melted rock flowing downhill","Usually slow enough to walk away from; destroys buildings and roads"],["Pyroclastic flow","A fast avalanche of hot gas, ash and rock down the slopes","Often faster than a car and hundreds of degrees hot; almost no one in its path survives"],["Ash fall","Fine rock powder carried by wind","Roofs collapse under its weight; harms lungs, crops and aircraft engines"],["Lahar","A mudflow of water and volcanic debris along valleys","Can travel tens of kilometers, far beyond the volcano"],["Gases","Carbon dioxide, sulfur dioxide and others","Can poison people and animals in low places"]]},
-      "In 79 CE, [[pyroclastic-flow|pyroclastic flows]] from Vesuvius killed people in the Roman towns of Pompeii and Herculaneum, which were buried under ash and rock. A [[lahar]] destroyed Armero, in Colombia, in 1985. Ash from Eyjafjallajökull in Iceland closed much of the airspace over Europe for several days in April 2010, because ash can stop jet engines.",
-      "Large eruptions can also affect climate. The 1991 eruption of Mount Pinatubo, in the Philippines, sent sulfur gas high into the atmosphere. There it formed tiny droplets that reflected sunlight. According to the USGS, global temperatures fell by about 0.5 °C during 1991 to 1993."
-    ]},
-    {h:"Watching volcanoes, and two very different outcomes", body:[
-      "Earthquakes can’t be predicted, but volcanoes often give signs before they erupt. Scientists at volcano observatories watch for:",
+      "Waltz argued that a state’s first concern is to keep its position in the system, not to gain as much power as possible. Grabbing too much makes others unite against it. Mearsheimer replied that you can never be sure of others’ intentions. So the safest position is to be the strongest power in your own region.",
+      "Both care about [[relative-gains|relative gains]]: not only “do we gain?” but “do we gain **more than them**?” Lesson 6 shows why this makes cooperation harder.",
+      {tip:"A third branch is **[[neoclassical-realism|neoclassical realism]]** (named by Gideon Rose in 1998). It keeps the system as the main driver but adds what happens inside states. Examples are leaders’ perceptions and how much money a government can raise from its society."}
+     ]},
+    {h:"Where realism struggles", body:[
+      "Realism is powerful and still widely used, but its critics raise serious points:",
       {list:[
-        "**Small earthquakes** as magma breaks rock on its way up;",
-        "**Swelling of the ground**, measured by GPS and by satellite radar;",
-        "**Changes in gas**, such as more sulfur dioxide coming out."
+        "**It missed big changes.** The historian John Lewis Gaddis (1992) noted that none of the major theories, realism included, foresaw that the Cold War would end peacefully. A superpower let its alliance dissolve.",
+        "**It underplays lasting cooperation.** Former enemies such as France and Germany built the European Union. Southeast Asian states with long-standing disputes built ASEAN. Liberals and constructivists argue that realism cannot fully explain such communities.",
+        "**It leaves out what happens inside states**: elections, ideology, economic interests and government offices. Neoclassical realists answer by adding some of these back in.",
+        "**It can be self-fulfilling.** If leaders assume everyone is a threat, they may act in ways that create the threats they feared.",
+        "**Whose “realism”?** Feminist scholars such as J. Ann Tickner argue that its picture of independent, power-seeking actors reflects one masculine ideal. Postcolonial scholars note that it has little to say about empire, though empire shaped much of the world (Lessons 9 and 10)."
       ]},
-      {ex:"**Mount Pinatubo, Philippines, 1991.** The volcano had not erupted for about 500 years. In April 1991 it began to show unrest. Scientists from the Philippine Institute of Volcanology and Seismology (PHIVOLCS) and the USGS set up instruments, made hazard maps and issued a system of alert levels. Tens of thousands of people were evacuated before the largest eruption, on June 15, 1991. The USGS estimates that the forecasts saved at least 5,000 lives. Hundreds of people still died, many when wet ash made roofs collapse during a typhoon that struck at the same time.\n\n**Nevado del Ruiz, Colombia, 1985.** The volcano showed unrest for about a year. A United Nations volcanologist advised monitoring and evacuation plans, and scientists warned that lahars could reach Armero, a town built on old lahar deposits about 45 km away. On November 13, 1985, a moderate eruption melted summit ice. The lahars reached Armero about two hours after the eruption began. According to the USGS, about 23,000 people in the town died. The USGS account says the town had no working evacuation plan, and that warnings were not passed on to residents in time. Officials responsible for ordering an evacuation did not do so before the lahars arrived.\n\n**Lesson:** the science was similar. The difference was whether warnings became action in time.", label:"Example: Pinatubo and Armero"},
-      {h:"Two volcanoes, June 1991"},
-      "At Pinatubo, the Kraffts’ film was one of the tools that turned warnings into action. Seeing a real lahar helped officials and families understand what a hazard map was telling them.",
-      {table:[["", "Unzen, Japan", "Pinatubo, Philippines"], ["Date", "June 3, 1991", "June 15, 1991 (the largest eruption)"], ["What happened", "A pyroclastic flow", "One of the largest eruptions of the 20th century"], ["People killed", "43", "Hundreds, many under roofs that collapsed under wet ash"], ["What it teaches", "Stay out of the mapped danger zone, even to watch, film or report", "Warnings that people understand and trust can move tens of thousands in time"]]},
-      {ex:"A hazard map of a stratovolcano shows three zones. **Zone 1**, up to about 10 km from the crater, is at risk from pyroclastic flows and heavy ash. **Zone 2** follows two river valleys for 50 km, and it is at risk from lahars. **Zone 3**, downwind to the east, may get ash fall.\n\n**Question:** a school is 35 km from the crater, in one of the river valleys. Is it safe because it is far away?\n\n**Step 1. Find the school on the map.** It is in Zone 2.\n**Step 2. Name the hazard.** Lahars, which follow valleys.\n**Step 3. Decide.** It is not safe just because of distance. The school needs an evacuation route to higher ground, out of the valley.\n\nThis is the lesson of Armero: distance alone does not protect a town in a valley.", label:"Example: reading a volcano hazard map"},
-      "Volcanoes also bring benefits, so many people live near them. Their soils are often very rich, as on the slopes of Mount Merapi in Java and around Vesuvius in Italy. Heat from volcanic areas makes **geothermal** power in Iceland, Kenya, Indonesia, New Zealand and other places.",
-      {key:"Runny magma gives gentle eruptions; sticky magma gives explosive ones. Pyroclastic flows and lahars are the deadliest hazards. Monitoring can give warnings, but warnings save lives only when people in charge act on them."}
-    ]},
-    {h:"Where you’ll see this", body:[
-      "Volcano monitoring reaches people far from any volcano.",
-      {table:[["Where", "What it does"], ["Flight delays and cancellations", "Special centers around the world watch volcanic ash clouds and warn airlines"], ["Volcano observatory websites", "Many observatories post alert levels online. At Pinatubo in 1991, for example, scientists used five levels, from 1 to 5"], ["The Weekly Volcanic Activity Report", "Published online by the Smithsonian’s Global Volcanism Program with the USGS. It gives notices of volcanic activity each week."]]}
-    ]},
-    {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["Lava is the main killer at volcanoes.","Lava is usually slow. Pyroclastic flows, lahars and collapsing roofs under ash have killed far more people."],["A volcano that hasn’t erupted for centuries is extinct.","Pinatubo had been quiet for about 500 years before 1991. Long quiet periods are common."],["Volcanoes are only dangerous close to the crater.","Lahars travel tens of kilometers along valleys, and ash can fall hundreds of kilometers away."],["Every volcano is a tall cone.","Shield volcanoes are wide and gentle, and some volcanoes are fissures or calderas."],["People who live near volcanoes are unwise.","Many live there for fertile soil, jobs and family land, often with no safe alternative. Risk depends on planning and warnings too."]]}
-    ]},
+      "Realists reply that they describe the world as it is, not as they would like it. Wars, arms races and great-power rivalry keep returning. On Western Europe, many realists point to the conditions under which its peace grew. A shared Soviet threat and a US-led alliance gave old rivals strong reasons to stick together."
+     ]},
+    {h:"Both cases through a realist lens", body:[
+      "**October 1962.** A realist sees a struggle over the **balance of power**. In 1962 the United States had far more long-range nuclear missiles than the Soviet Union, and it had missiles in Turkey. Missiles in Cuba were a quick, cheap way for the Soviets to narrow that gap and protect an ally. For the United States, nuclear missiles about 150 km from its coast changed the balance in its own region. No great power accepts that lightly.",
+      "The ending also looks realist. Two great powers, each able to destroy the other, made a bargain. The Soviet missiles left Cuba. The US promised not to invade and, in secret, agreed to remove its missiles from Turkey. Deterrence and hard interests, not trust, produced the deal.",
+      "**The ozone treaty.** This is a harder case for realism, but realists still have something to say. The most powerful state, the United States, pushed hard for the treaty. Some scholars point out that the leading US maker of CFCs said in 1988 that it would stop making them. US firms were also developing replacement chemicals. So the deal cost the strongest players relatively little. And no country gained a military edge from it, so relative gains hardly mattered.",
+      "**What the lens misses.** In 1962 it misses the mistakes and near-accidents. The spy plane shot down on October 27 was downed by Soviet forces in Cuba without a direct order from Moscow. It also misses Cuba’s own fears and goals. In the ozone case it struggles to explain why almost every government, weak and strong, kept to a treaty for decades with no threat of force behind it.",
+      {key:"Realism’s strength is explaining recurring competition and danger. Its blind spots are change, lasting cooperation, ideas and the view from below."}
+     ]},
     {h:"Key terms", body:[
-      {terms:["volcano","pyroclastic-flow","lahar"]}
-    ]}
+      {terms:["security-dilemma","balance-of-power","bandwagoning","defensive-realism","offensive-realism","neoclassical-realism"]}
+     ]}
    ],
    try:[
-    {id:"e2u22-l6-x1", after:3, type:"mcq", q:"A volcano’s magma is very sticky and high in silica. What kind of eruption is most likely?", options:[
-      {t:"Gentle rivers of lava, because sticky magma flows smoothly", why:"Sticky magma flows poorly. Runny, low-silica magma makes gentle lava rivers."},
-      {t:"An explosive eruption, as trapped gas shatters the magma", ok:true, why:"Right. Trapped gas builds pressure, and the magma breaks into ash and fragments."},
-      {t:"No eruption, because sticky magma never reaches the surface", why:"Sticky magma does reach the surface, often with violent results."},
-      {t:"An eruption of water and steam only", why:"Steam blasts do happen. But sticky magma full of gas usually explodes into ash and rock."}
+    {id:"e2u22-l2-x3", after:0, type:"order", q:"Put the steps of a security dilemma spiral in order.", items:[
+      {t:"State A feels uncertain about its neighbors and builds up its forces for defense.", why:"The spiral starts with a step meant to increase safety."},
+      {t:"State B sees the build-up but can’t tell whether it is for defense or attack.", why:"Uncertainty about intentions is the heart of the dilemma."},
+      {t:"State B builds up its own forces, just in case.", why:"B’s response is also meant defensively."},
+      {t:"State A sees B’s build-up as a new threat and arms further.", why:"The spiral turns again: each side reads the other’s defense as danger."},
+      {t:"Both states spend more and feel less secure than when they started.", why:"The tragic outcome: no one wanted conflict, yet everyone is worse off."}
     ]},
-    {id:"e2u22-l6-x2", after:4, type:"match", q:"Match each volcano type to its description.", pairs:[
-      ["Shield volcano","Wide, gentle slopes built from many runny lava flows","Like Mauna Loa: runny basalt spreads far."],
-      ["Stratovolcano","Steep cone of alternating lava and ash layers","Like Mount Fuji or Mayon: built by mixed, often explosive eruptions."],
-      ["Cinder cone","Small, steep hill of loose fragments","Like Parícutin, which grew in a field in Mexico."],
-      ["Caldera","Wide bowl formed when the ground collapses after a huge eruption","Like Lake Toba, a lake in a collapsed caldera."]
+    {id:"e2u22-l2-x8", after:1, type:"explain", q:"Two neighboring states, A and B, have no quarrel. State A buys new missiles purely for defense. Explain how the security dilemma could still leave both less safe, and one condition that makes the dilemma milder.", size:"3–5 sentences", model:"The security dilemma, John Herz’s term, is that steps one state takes to make itself safer can make others feel less safe. In an anarchy, B can’t be sure what A intends, today or in ten years, so the new missiles look like a possible threat. B arms in response; A then sees B arming and buys more. Neither wanted conflict, but both end up less secure and spending more. Robert Jervis showed the dilemma is milder when defensive weapons can be told apart from offensive ones, or when defense has the advantage.", points:["Defines the security dilemma", "Explains that B can’t be sure of A’s intentions", "Describes the spiral that leaves both less secure", "Gives a condition that makes it milder, such as telling defensive from offensive weapons"]},
+    {id:"e2u22-l2-x5", after:2, type:"sort", q:"Invented example: a large state, Norland, is growing fast and stationing troops near its borders. Is each neighbor balancing or bandwagoning?", buckets:["Balancing","Bandwagoning"], items:[
+      {t:"Eastmark doubles its defense budget and buys air-defense systems.", b:0, why:"Building up your own strength against a rising threat is internal balancing."},
+      {t:"Southvale signs a military alliance with two other worried neighbors.", b:0, why:"Teaming up against the rising power is external balancing."},
+      {t:"Westria joins Norland’s new alliance, hoping to share in its success.", b:1, why:"Siding with the rising power is bandwagoning."},
+      {t:"Lakeland gives Norland military bases in return for a promise not to be attacked.", b:1, why:"Giving way to the threat to avoid its anger is a form of bandwagoning."},
+      {t:"Rivermouth invites a distant great power to station forces on its soil to offset Norland.", b:0, why:"Bringing in an outside power to counter the threat is balancing."}
     ]},
-    {id:"e2u22-l6-x3", after:5, type:"sort", q:"Sort each volcanic hazard: does it usually **stay close to the volcano**, or can it **travel far**, tens of kilometers or more?", buckets:["Usually close to the volcano","Can travel far"], items:[
-      {t:"A slow lava flow", b:0, why:"Most lava flows move slowly and stop near the volcano. They rarely surprise people far away."},
-      {t:"Ash carried by wind", b:1, why:"Ash can fall hundreds of kilometers away and can close airspace."},
-      {t:"A lahar along a river valley", b:1, why:"Lahars follow valleys for tens of kilometers, as at Armero, 45 km away."},
-      {t:"A pyroclastic flow down the slopes", b:0, why:"Pyroclastic flows are very fast and deadly, but mostly stay on and near the volcano’s slopes, usually within about 10–20 km."},
-      {t:"Sulfur gas high in the atmosphere after a huge eruption", b:1, why:"High gas spreads around the world; after Pinatubo it cooled global temperatures."}
+    {id:"e2u22-l2-x4", after:3, type:"match", q:"Match each thinker to the idea most associated with them.", pairs:[
+      ["Thucydides","A war caused by one power’s growth and the fear it created","His history of the Peloponnesian War is realism’s favorite ancient source."],
+      ["Hans Morgenthau","Interest defined as power, pursued with prudence","*Politics Among Nations* (1948) is the classic of classical realism."],
+      ["Kenneth Waltz","The structure of the system shapes how states behave","*Theory of International Politics* (1979) founded neorealism."],
+      ["John Mearsheimer","Great powers seek as much power as they can get","*The Tragedy of Great Power Politics* (2001) set out offensive realism."],
+      ["John Herz","Seeking security can make others, and yourself, less secure","Herz named the security dilemma in 1950."]
     ]},
-    {id:"e2u22-l6-x4", after:7, type:"order", q:"Put these signs and actions in the order they happened at Pinatubo in 1991.", items:[
-      {t:"The volcano, quiet for about 500 years, starts to show unrest.", why:"Unrest began in spring 1991."},
-      {t:"Scientists set up instruments and watch earthquakes, ground and gas.", why:"Monitoring came next, to understand what the volcano was doing."},
-      {t:"Hazard maps and alert levels are issued.", why:"Scientists turned their data into warnings people could use."},
-      {t:"Tens of thousands of people are evacuated.", why:"Authorities acted on the warnings before the big eruption."},
-      {t:"The largest eruption happens on June 15.", why:"By then, many people had already left the danger zones."}
+    {id:"e2u22-l2-x6", after:4, type:"mcq", q:"Which of these is a critique of realism raised by its opponents, rather than a claim realists make?", options:[
+      {t:"It did not foresee that the Cold War would end peacefully.", ok:true, why:"Right. One superpower let its alliance dissolve. Gaddis (1992) made this point about all the major theories, and it is often aimed at realism in particular."},
+      {t:"Under anarchy, states must in the end rely on themselves for security.", why:"That is self-help, a core realist claim, not a critique of realism."},
+      {t:"States balance against threatening powers.", why:"That is the realist balance-of-power idea."},
+      {t:"Uncertainty about intentions makes cooperation hard.", why:"That is a realist argument, central to the security dilemma."}
     ]},
-    {id:"e2u22-l6-x5", after:7, type:"spot", q:"Priya wrote this summary of the Armero disaster. Tap each claim that is **inaccurate**.", ask:"inaccurate", parts:[
-      {t:"Nevado del Ruiz erupted on November 13, 1985.", flag:false, why:"Accurate."},
+    {id:"e2u22-l2-x7", after:4, type:"spot", q:"Read this opinion piece about realism. Tap the claims that misrepresent realism or go beyond the evidence.", ask:"misleading or unsupported", parts:[
+      "Realism has a long history. ",
+      {t:"Its followers see anarchy, the lack of a world government, as the starting point of world politics.", flag:false, why:"Fine. That is an accurate summary of realism’s starting point."},
       " ",
-      {t:"Lava flows covered the town.", flag:true, why:"Inaccurate. Lahars, mudflows of water and debris, destroyed Armero."},
+      {t:"Realists believe war is good and should be encouraged.", flag:true, why:"Realists describe why wars happen; they don’t praise war. Morgenthau and Waltz both argued against wars they saw as reckless."},
       " ",
-      {t:"The town was about 45 km from the volcano.", flag:false, why:"Accurate: about 45 km in a straight line, and farther along the winding river valleys."},
+      {t:"Waltz argued that the structure of the system shapes how states behave.", flag:false, why:"Fine. That is neorealism’s central claim."},
       " ",
-      {t:"Nobody had warned that lahars could reach the town.", flag:true, why:"Inaccurate. Scientists had warned of the danger; the warnings were not turned into an evacuation in time."},
+      {t:"Thucydides proudly called himself the first realist.", flag:true, why:"Thucydides never used the word. Later scholars claimed him as an ancestor, and some classicists dispute that reading."},
       " ",
-      {t:"About 23,000 people in Armero died.", flag:false, why:"Accurate, according to the USGS."}
+      {t:"Because realism explains the naval race before 1914, it explains every event in world politics.", flag:true, why:"Explaining one case well doesn’t mean a theory explains everything. Realism has well-known blind spots, such as lasting cooperation and peaceful change."}
     ]},
-    {id:"e2u22-l6-x6", after:7, type:"explain", q:"Pinatubo (1991) was a much larger eruption than Nevado del Ruiz (1985), but far fewer people died. Explain why, and say who was responsible for the difference.", size:"3–4 sentences", prompt:"At Pinatubo, warnings…", model:"At Pinatubo, scientists watched the volcano and issued hazard maps and alert levels. Officials then moved tens of thousands of people out before the largest eruption. At Nevado del Ruiz, scientists had also warned of lahars, but there was no working evacuation plan and warnings did not reach Armero in time. So the difference was not the size of the eruption but whether the people in charge acted on the warnings. Responsibility lay with the officials who did or did not order evacuations.", points:["Says Pinatubo had monitoring, warnings and evacuation", "Says warnings existed for Armero but were not acted on in time", "Concludes that action on warnings, not eruption size, made the difference", "Names officials or authorities as responsible for acting"]}
+    {id:"e2u22-l7-x1", after:5, type:"mcq", q:"Which realist reading of the ozone treaty is closest to the lesson?", options:[
+      {t:"The strongest state backed it, its firms had substitutes, and no one gained militarily.", ok:true, why:"Right. A realist looks at the interests of the most powerful players. The deal cost them relatively little, and relative gains hardly mattered because the treaty gave no one military power."},
+      {t:"Countries joined because they wanted to balance against the growing hole in the ozone layer.", why:"Balancing is a response to a threatening state, not to a natural danger."},
+      {t:"The treaty proves that realism is wrong about everything.", why:"One hard case is a puzzle for a theory, not proof that it is wrong everywhere. Realists still offer a reading of it."},
+      {t:"The Soviet Union forced the United States to sign it.", why:"Nothing in the case suggests this. The United States pushed for the treaty."}
+    ]}
    ],
-   apply:{
-    intro:"These tasks use free information from volcano observatories and science agencies.",
-    tasks:[
-     {t:"Follow an active volcano", how:[
-       "Open the website of the Smithsonian Global Volcanism Program. Find its weekly report on volcano activity.",
-       "Choose one volcano that is active this week, on any continent.",
-       "Write its type, its plate setting (subduction, divergent or hotspot) and what activity is reported."
-     ], write:"Volcano… country… type… setting… activity this week…"},
-     {t:"Read a volcano hazard map", how:[
-       "Search for an official hazard map of one volcano. Volcano agencies in the Philippines, Indonesia, Colombia and the United States publish them.",
-       "Find which zones are at risk from lava, pyroclastic flows, lahars and ash.",
-       "Write which hazard reaches farthest, and why."
-     ], write:"Volcano and agency… zones… farthest-reaching hazard… why…"},
-     {t:"Weigh benefits and risks", how:[
-       "Choose a region where many people live near a volcano.",
-       "List two benefits of living there and two hazards.",
-       "Write one thing the authorities could do to reduce the risk without making people leave."
-     ], write:"Region… benefits… hazards… one action by authorities…"}
-    ],
-    proof:"Your notes describe one active volcano and one official hazard map. They list the good and bad sides of living near a volcano."
-   },
+   apply:{intro:"Use the realist lens on real news and history. Keep your notes private; the aim is clear reasoning.", tasks:[
+     {t:"Spot a security dilemma in the news", how:["Find a news report about a country increasing its military spending, buying new weapons or joining an alliance.","Write down how the country itself describes the step (usually “defensive”).","Find how a neighboring government or commentator describes the same step.","Explain in two or three sentences how this could become a spiral, and one thing that might stop it."], write:"The step… How the country describes it… How others see it… How a spiral could start… What might stop it…"},
+     {t:"Balancing or bandwagoning in history", how:["Choose a historical alliance from any region. An encyclopedia or a library website is enough.","Note who joined it and what threat, if any, they were responding to.","Decide whether members were mainly balancing against a threat or bandwagoning with a strong power, and give your reason."], write:"The alliance… Members… The threat… Balancing or bandwagoning, and why…"}
+   ], proof:"Notes on one real security dilemma: how each side describes the step, and how a spiral could start. One historical alliance marked as balancing or bandwagoning, with a reason."},
    read:[
-    {book:"pgeol", where:"Chapter 4 “Volcanism”, sections 4.2 “Magma Composition and Eruption Style”, 4.3 “Types of Volcanoes”, 4.4 “Volcanic Hazards” and 4.5 “Monitoring Volcanoes and Predicting Eruptions”", note:"Read them after this lesson. Section 4.1 links volcanoes to plate tectonics."}
+    {book:"eirt", where:"Chapter 19 “A Contemporary Perspective on Realism” (Felix Rösch and Richard Ned Lebow)", note:"For going further: a newer reading of classical realism. It presents thinkers such as Morgenthau as more concerned with ethics than the label “power politics” suggests."}
    ]
   },
-  /* ===================== LESSON 7 · Tsunamis ===================== */
-  {id:"e2u22-l7", title:"Tsunamis: waves that cross oceans", minutes:70,
-   hook:{q:"A ship is far out in the deep ocean when a big tsunami passes under it. What do the people on board most likely notice?", options:["A wall of water many meters high, rising over the ship","Almost nothing: the wave is low and very long out there","A huge whirlpool that spins the ship around","The sea boiling and steaming around the ship"], answer:1, reveal:"**Almost nothing.** In deep water, a tsunami is often less than a meter high. But its wave can be hundreds of kilometers long, and it moves as fast as a jet plane. It becomes dangerous only near the coast, where it slows down and grows tall. This lesson explains how that happens and what saves lives."},
+  /* ===================== LESSON 5 · Liberalism: interdependence and institutions ===================== */
+  {id:"e2u22-l3", title:"Liberalism: interdependence and institutions", minutes:85,
+   hook:{q:"In 1910 a British writer, Norman Angell, published a best-selling book about war between Europe’s rich industrial powers. What did it argue?", options:["War between them had become impossible","Conquest would no longer pay, even for the winner","Any war would be over within weeks","Only a world government could prevent war"], answer:1, reveal:"**That conquest would no longer pay, even for the winner.** *The Great Illusion* argued that trade and finance had tied economies together very tightly. So war would ruin victors as well as losers. Angell is often misremembered as saying war was impossible, which he denied. When war came in 1914, its enormous costs to winners and losers alike seemed to support his warning. This lesson follows the liberal idea that ties between societies change how states behave."},
    goals:[
-     "Explain what causes tsunamis and why most come from subduction-zone earthquakes",
-     "Explain why a tsunami is fast and low in deep water but slow and tall near the coast, and work out a travel time",
-     "Name the natural warning signs of a tsunami and the right response",
-     "Compare the 2004 Indian Ocean and 2011 Japan tsunamis, including what warnings and planning did and did not do"
+     "Explain liberalism’s starting points and how they differ from realism’s",
+     "Describe complex interdependence, and tell sensitivity from vulnerability",
+     "Use the prisoner’s dilemma to explain why cooperation is hard",
+     "Explain three ways institutions help states keep promises, using the ozone treaty"
    ],
    learn:[
-    {h:"A lesson on the beach", body:[
-      {lead:"On the morning of December 26, 2004, ten-year-old Tilly Smith was on Maikhao Beach in Phuket, Thailand, on vacation with her family from Britain."},
-      "She saw the water start to froth and bubble, and the sea keep coming in. About two weeks earlier, her geography teacher had taught her class about tsunamis.",
-      "Tilly told her parents that a tsunami was coming. They warned other people, and the beach was cleared before the waves arrived. About 100 people on that beach were saved.",
-      "Across the Indian Ocean that day, about 228,000 people were killed or went missing. Tilly’s story shows the point of this lesson. Knowing the natural warning signs can save lives, even when no official warning comes."
-    ]},
-    {h:"What a tsunami is", body:[
-      {lead:"A tsunami is a series of waves caused when a large volume of water is suddenly pushed up or down."},
-      "Ordinary waves are made by wind. They move only the top layer of the sea. A [[tsunami]] is different. It moves the whole depth of the water, from the sea floor to the surface. That is why it carries so much energy.",
-      "The word comes from Japanese and means “harbor wave”. People sometimes call tsunamis “tidal waves”, but they have nothing to do with tides.",
-      "What can push so much water at once?",
+    {h:"Neighbors who share a well", body:[
+      {lead:"Go back to the neighborhood with no police, but add one detail: everyone draws water from the same well."},
+      "Now the neighbors have a reason to talk. They agree on a schedule, fix the pump together and keep a notebook of who has paid for repairs. Nobody forces them. The well, the notebook and the habit of meeting change what is sensible. Cheating on the schedule would cost you your neighbors’ help next week.",
+      "That is the heart of **[[liberalism-ir|liberalism]]** in IR. Liberals accept that there is no world government. But they argue that cooperation is possible and common, and that it can grow. Three things make the difference:",
       {list:[
-        "**Undersea earthquakes.** Most large tsunamis start at subduction zones (Lesson 4). When a fault slips, a long strip of sea floor can jump up or drop down by several meters, lifting or dropping all the water above it.",
-        "**Landslides**, under the sea or falling into it from a coast or mountain.",
-        "**Volcanic eruptions.** Krakatau in Indonesia caused a tsunami in 1883. In January 2022, an eruption in Tonga sent tsunami waves across the Pacific.",
-        "Very rarely, a large meteorite falling into the sea."
+        "**Interdependence**: trade, investment, travel and communication tie societies together. They raise the cost of conflict.",
+        "**Institutions**: rules and organizations make promises easier to keep.",
+        "**What happens inside states**: governments answer to their own societies. Democracies may behave differently toward each other (Lesson 6)."
       ]},
-      "Not every undersea earthquake makes a tsunami. The earthquake must be large, shallow and move the sea floor up or down. A sideways slip, as at a transform fault, moves much less water."
-    ]},
-    {h:"Fast and low, then slow and tall", body:[
-      "The speed of a tsunami depends on the depth of the water. The deeper the ocean, the faster the wave. In the deep ocean, about 4,000 m deep, a tsunami travels at about **700 to 800 km/h**, as fast as a passenger jet. Its height there may be less than a meter, and the distance from one wave crest to the next can be hundreds of kilometers. Ships barely notice it.",
-      "As the wave reaches shallow water near the coast, it slows down sharply. The back of the wave is still in deeper water and moving faster, so it catches up with the front. The water piles up, and the wave grows much taller. The height the water reaches on land above normal sea level is called the **runup**.",
-      {fig:'<svg viewBox="0 0 340 250"><defs><marker id="e2u22-l7-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><text x="170" y="20" text-anchor="middle">A tsunami approaching the coast</text><path class="d-lup" d="M6 90Q40 84 80 90T150 90T220 84Q250 60 268 90L315 90L268 140L230 160L160 200L6 210Z" stroke-width="1.5"/><path class="d-sage" d="M6 212L160 202L268 140L334 70L334 236L6 236Z" stroke-width="2"/><text class="s" x="60" y="128">deep ocean:</text><text class="s" x="60" y="144">fast, low, long</text><text class="s" x="214" y="44" text-anchor="middle">near the coast:</text><text class="s" x="214" y="60" text-anchor="middle">slows, grows tall</text><path class="d-ink" d="M120 70L200 70" fill="none" stroke-width="2" marker-end="url(#e2u22-l7-a)"/><text class="s" x="290" y="190" text-anchor="middle">land</text><text class="s" x="80" y="228" text-anchor="middle">sea floor</text></svg>', alt:"A side view of the sea. On the left, over deep water, the wave is a low, long bump, labeled deep ocean: fast, low, long. Toward the right, the sea floor rises toward the land and the wave becomes a tall crest, labeled near the coast: slows, grows tall. An arrow shows the wave moving toward the land.", cap:"In deep water a tsunami is fast and low. As the sea floor rises near the coast, it slows down and the water piles up."},
-      {ex:"An earthquake under the sea makes a tsunami. A coast is **2,400 km** away across deep ocean. The wave travels at about **750 km/h**. How long until it arrives?\n\n**Step 1. Use time = distance ÷ speed.** 2,400 ÷ 750 = **3.2 hours**.\n**Step 2. Change the decimal to minutes.** 0.2 hours × 60 = 12 minutes.\n**Answer:** about **3 hours and 12 minutes**.\n\nThis is the time warning centers use to alert distant coasts. For a coast near the earthquake, the waves can arrive in **minutes**, which is too fast for any official warning to reach everyone. There, people must act on natural signs.", label:"Example: tsunami travel time"},
-      "A tsunami is a **series** of waves, often arriving 10 minutes to an hour apart. The first wave is often not the largest. Water can keep rising and falling for many hours."
-    ]},
-    {h:"Natural warning signs", body:[
-      "UNESCO’s Intergovernmental Oceanographic Commission (IOC) and national agencies teach the same natural warning signs. If you are near the coast and notice any of them, move to high ground or far inland at once. Don’t wait for an official warning.",
-      "Frothing water and a rising sea were the signs that Tilly Smith recognized in Phuket in 2004.",
+      "Liberals also see other actors besides states. Unit 21 introduced them: [[intergovernmental-organization|intergovernmental organizations]] such as the UN, [[ngo|NGOs]] such as aid charities, and [[multinational-corporation|multinational corporations]], firms that work in many countries.",
+      {warn:"“Liberal” here names a theory of world politics. It is not the same as a party called liberal in any country. Also, “neoliberal institutionalism” in IR (below) is a different idea from “neoliberal” free-market economic policy. The words are easy to confuse."}
+     ]},
+    {h:"Roots: Kant, Angell and Wilson", body:[
+      "Like realists, liberals claim ancestors:",
       {list:[
-        "**Strong shaking**, or shaking that lasts a long time, near the coast.",
-        "**The sea suddenly drawing back** far from the shore, showing the sea floor. This happens when the trough of the wave arrives first.",
-        "**A loud roar** from the ocean, like a train or a jet."
+        "**Immanuel Kant**, the German philosopher, wrote *Perpetual Peace* (1795). He proposed three conditions for lasting peace. The first is states with representative (“republican”) constitutions. The second is a federation of free states. The third is a right of visitors to be treated without hostility (“universal hospitality”).",
+        "**Norman Angell**, *The Great Illusion* (1910): economic interdependence makes conquest unprofitable.",
+        "**Woodrow Wilson**, US president, gave the “Fourteen Points” speech (January 1918). It called for open diplomacy, freer trade, fewer weapons and a general association of nations, which became the League of Nations."
       ]},
-      {warn:"Don’t go to the shore to look at a tsunami, and don’t return until officials say it is safe. Later waves can be bigger than the first."},
-      "Where there is no high ground, some coastal cities now have **vertical evacuation** buildings. These are strong, tall buildings. Signs show that people can climb to the upper floors or the roof."
-    ]},
-    {h:"Two great tsunamis: 2004 and 2011", body:[
-      {ex:"**Indian Ocean, December 26, 2004.** A magnitude 9.1 earthquake struck off Sumatra, Indonesia. The tsunami hit coasts across the Indian Ocean, from Indonesia, Thailand, Sri Lanka and India to Somalia in East Africa. According to the USGS, **227,898 people** were killed or missing and presumed dead in **14 countries**, and about 1.7 million were displaced. It was the deadliest tsunami in recorded history.\n\n**What went wrong?** The Pacific had a warning system, but the Indian Ocean did not. Some coasts had two hours or more before the waves arrived, but there was no system to detect the tsunami and warn them. After the disaster, governments in the region, working with UNESCO’s IOC, built the Indian Ocean Tsunami Warning and Mitigation System.", label:"Case 1: no warning system"},
-      {h:"An island that remembered"},
-      "Simeulue is an Indonesian island off the west coast of Sumatra, close to where the 2004 earthquake began. In 1907 a tsunami killed many people there. Islanders kept the memory alive in stories and songs, using their own word for tsunami, **smong**. The message was simple: when the ground shakes hard and the sea draws back, run to the hills. In 2004, they ran.",
-      {table:[["", "Simeulue, 2004"], ["Distance from the earthquake", "Very close: about 60 km"], ["What people did", "Moved to high ground as soon as they felt the shaking and saw the sea draw back"], ["Deaths", "7. About 70,000 people on the island survived."]]},
-      {ex:"**Northeast Japan, March 11, 2011.** A magnitude 9.1 earthquake struck off the coast of Tōhoku. This is the USGS figure. Japan’s Meteorological Agency gives 9.0. Japan had one of the world’s best warning systems. It had seawalls along much of the coast and regular evacuation drills. The tsunami still ran up to nearly 40 m above sea level in some places. Japan’s National Police Agency counted **15,901 dead** and **2,519 still missing** fifteen years later, in March 2026.\n\n**Why so many deaths, despite the preparation?** The tsunami was much larger than many seawalls and hazard maps had planned for, so some people felt safe when they were not. The first official estimate of the wave height was also lower than the waves that came. Many people did evacuate, and studies found that this saved many lives.\n\nThe tsunami also flooded the Fukushima Daiichi nuclear power plant, run by the Tokyo Electric Power Company (TEPCO). In 2012, an independent commission set up by Japan’s parliament called the nuclear accident “manmade”. It found that TEPCO and the government regulators had failed to prepare for a tsunami of this size. The risk had been raised before.", label:"Case 2: warnings and planning, with limits"},
-      "Together, the two cases show two different lessons. Without warning systems, even a few hours of travel time is wasted. With them, plans must be built for the largest likely event, not a smaller one. The people and organizations in charge of planning must be held to that standard."
-    ]},
-    {h:"How tsunami warnings work today", body:[
-      "Warning centers use three kinds of information. Seismometers detect a large undersea earthquake within minutes. **Deep-ocean pressure sensors** on the sea floor, such as the DART buoy network run by the US National Oceanic and Atmospheric Administration (NOAA), detect the passing wave. **Tide gauges** at coasts confirm its height.",
-      "Regional centers then send warnings to national agencies. These pass them on by sirens, radio, television, phone alerts and loudspeakers. The Pacific Tsunami Warning Center, in Hawaiʻi, was set up in 1949. Today the IOC coordinates systems for the Pacific, the Indian Ocean, the Caribbean, and the northeast Atlantic and Mediterranean.",
-      {key:"Tsunamis are caused mainly by subduction earthquakes that lift or drop the sea floor. They cross oceans at jet speed and grow tall at the coast. Natural signs, warning systems and evacuation plans built for the largest likely wave save lives."}
-    ]},
-    {h:"Where you’ll see this", body:[
-      "Tsunami science reaches people in several ways.",
-      {table:[["Where", "What it does"], ["Signs on the coast", "Many coastal places post tsunami evacuation route signs, often with a picture of a wave and an arrow to high ground"], ["Emergency alerts on phones", "National alert systems can send tsunami warnings to every phone in an area"], ["Official tsunami warning websites", "Show current tsunami messages for the oceans they watch"]]},
-      "But as Tilly Smith and the people of Simeulue showed, the most important tool can be what you already know."
-    ]},
-    {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["A tsunami is one giant wave.","It is a series of waves, and later ones can be larger than the first."],["Tsunamis are caused by tides.","Tides have nothing to do with them. Most come from undersea earthquakes."],["When the sea draws back, it is safe to explore the exposed sea floor.","That is a natural warning sign. The wave is coming: move to high ground at once."],["You can outrun a tsunami if you wait to see it.","Near the coast the water moves faster than people can run. Leave as soon as you notice a warning sign."],["Seawalls make a coast safe from tsunamis.","Seawalls help, but a larger wave than planned can pass over them, as in 2011."]]}
-    ]},
+      "This tradition is sometimes called **liberal internationalism**. After the League failed to stop the aggression of the 1930s, critics called its supporters “idealists” (Lesson 2). Liberal theory came back in a more careful, evidence-based form from the 1970s. That is what most IR courses mean by liberalism today.",
+      {h:"Your turn 1"},
+      "Invented case: Arland and Belmar trade heavily. A joint river commission sets fishing quotas every year. Both have elected parliaments, and voters in both oppose war. In your notes, write which of liberalism’s three things each detail shows: **interdependence**, **institutions** or **what happens inside states**. The answer is at the start of the next part."
+     ]},
+    {h:"Complex interdependence", body:[
+      "**Answer to Your turn 1.** Heavy trade: **interdependence**. The river commission that sets quotas: an **institution**. Elected parliaments and voters who oppose war: **what happens inside states**.",
+      "The American scholars Robert Keohane and Joseph Nye wrote *Power and Interdependence* (1977). In it they described an **ideal type**, a simplified model that real cases can be compared with. They called it [[complex-interdependence|complex interdependence]]. It has three features:",
+      {ol:[
+        "**Many channels** connect societies. These include governments, but also firms, banks, scientists, activists and officials who talk directly to their counterparts.",
+        "**No fixed ranking of issues**: military security does not always come first. Trade, money, energy and the environment can matter as much.",
+        "**Military force plays little role** among the countries and on the issues where complex interdependence holds."
+      ]},
+      "They did not claim the whole world worked this way. Relations between some countries came close to it, such as long-standing allies with dense trade. Others stayed closer to the realist picture.",
+      "Keohane and Nye also made a point realists liked: interdependence is often **unequal**, and unequal dependence is a source of power. They separated **sensitivity** from **vulnerability**. Sensitivity is how quickly and how much a change abroad hurts you. Vulnerability is how costly it is to adjust, if you can adjust at all.",
+      {ex:"In October 1973, Arab oil-exporting states cut production and placed an embargo on the United States and some other countries that had supported Israel in that month’s war. Oil prices roughly quadrupled within months. Importing countries were highly **sensitive**. Their **vulnerability** depended on what they could do about it. Countries with other energy sources or stored reserves adjusted more easily than those without. Interdependence did not end conflict; it changed which tools of pressure mattered.", label:"Example: the 1973 oil crisis"},
+      {h:"Your turn 2"},
+      "Invented figures. A gas supplier stops deliveries for a month. Read the table and, in your notes, rank the three countries from **most** to **least vulnerable**, with one reason each. The answer is at the start of the next part.",
+      {table:[
+        ["Country","Gas from this supplier","Days of stored gas","Other suppliers?"],
+        ["P","90% of its gas","10 days","None nearby"],
+        ["Q","90% of its gas","120 days","Yes, by ship"],
+        ["R","20% of its gas","30 days","Yes, by pipeline"]
+      ]}
+     ]},
+    {h:"The prisoner’s dilemma", body:[
+      "**Answer to Your turn 2.** Most vulnerable: **P**. It is very sensitive (90%) and has almost no way to adjust (10 days, no other supplier). Next: **Q**. It is just as sensitive, but its stores and ships give it time to adjust. Least vulnerable: **R**. Only 20% of its gas is affected, and it can switch suppliers.",
+      "Why cooperate at all, if no one can enforce a deal? Liberal scholars borrowed a puzzle from **game theory**, the study of choices where each side’s best move depends on what the other does. The puzzle is the [[prisoners-dilemma|prisoner’s dilemma]]. Here is an arms-control version with made-up points (higher is better):",
+      {fig:'<svg viewBox="0 0 340 290"><rect class="d-panel" x="90" y="10" width="120" height="40" stroke-width="1.5"/><text x="150" y="35" text-anchor="middle">B limits</text><rect class="d-panel" x="210" y="10" width="120" height="40" stroke-width="1.5"/><text x="270" y="35" text-anchor="middle">B builds</text><rect class="d-panel" x="10" y="50" width="80" height="80" stroke-width="1.5"/><text x="50" y="95" text-anchor="middle">A limits</text><rect class="d-panel" x="10" y="130" width="80" height="80" stroke-width="1.5"/><text x="50" y="175" text-anchor="middle">A builds</text><rect class="d-sage" x="90" y="50" width="120" height="80" stroke-width="1.5"/><text x="150" y="85" text-anchor="middle">A 3 · B 3</text><text class="s" x="150" y="105" text-anchor="middle">both save money</text><rect class="d-gold" x="210" y="50" width="120" height="80" stroke-width="1.5"/><text x="270" y="85" text-anchor="middle">A 0 · B 5</text><text class="s" x="270" y="105" text-anchor="middle">A exposed</text><rect class="d-gold" x="90" y="130" width="120" height="80" stroke-width="1.5"/><text x="150" y="165" text-anchor="middle">A 5 · B 0</text><text class="s" x="150" y="185" text-anchor="middle">B exposed</text><rect class="d-rose" x="210" y="130" width="120" height="80" stroke-width="1.5"/><text x="270" y="165" text-anchor="middle">A 1 · B 1</text><text class="s" x="270" y="185" text-anchor="middle">costly arms race</text><text class="s" x="170" y="238" text-anchor="middle">Whatever B does, A scores more by building</text><text class="s" x="170" y="256" text-anchor="middle">(5 beats 3, and 1 beats 0). The same is true</text><text class="s" x="170" y="274" text-anchor="middle">for B. So both build and get 1, not 3.</text></svg>', alt:"A two-by-two grid. Rows: A limits, A builds. Columns: B limits, B builds. Both limit: A 3, B 3, both save money. A limits, B builds: A 0, B 5. A builds, B limits: A 5, B 0. Both build: A 1, B 1, a costly arms race. A note explains that whatever B does, A scores more by building, and the same for B, so both build and get 1 instead of 3.", cap:"The prisoner’s dilemma. Each side’s best move on its own leads to an outcome that is worse for both."},
+      "Read the grid one row at a time. If B limits, A gets 3 by limiting or 5 by building. If B builds, A gets 0 by limiting or 1 by building. Either way, building scores more for A. B reasons the same way. So both build and end up with 1 each, though both limiting would give them 3.",
+      "Played once, the dilemma looks hopeless. But states meet again and again. The political scientist Robert Axelrod (*The Evolution of Cooperation*, 1984) showed something important. When players expect to meet many times, cooperating and punishing cheating can win. He called the expectation of future meetings **the shadow of the future**."
+     ]},
+    {h:"Institutions: making promises easier to keep", body:[
+      "**[[neoliberal-institutionalism|Neoliberal institutionalism]]**, set out by Robert Keohane in *After Hegemony* (1984), argues that **institutions** lengthen that shadow. They don’t need to be a world government. They work in three ways:",
+      {list:[
+        "**Providing information**: reports, inspections and monitoring show who is keeping the rules.",
+        "**Lowering the costs of making deals**: a standing forum means you don’t negotiate from scratch each time.",
+        "**Linking issues and building reputations**: a state that cheats in one area may lose trust in others. Rules can also be tied to other areas, such as trade, so that cheating costs a state something it values elsewhere."
+      ]},
+      "Some international institutions are older than most of today’s states. The International Telegraph Union (1865, now the International Telecommunication Union) and the Universal Postal Union (1874) exist because messages and letters cross borders. They are why an international letter or phone call usually just works.",
+      {tip:"Scholars often use the word **regime** for the principles, norms, rules and decision-making procedures in one issue area (Stephen Krasner’s 1982 definition). See [[international-regime|international regime]]. The rules on international aviation and on the ozone layer are examples."},
+      {h:"Your turn 3"},
+      "Here are three real features of the ozone treaty. In your notes, write which of the three things institutions do each one shows best. The answer is at the start of the next part.",
+      {ol:[
+        "Every party must report each year how much of the controlled chemicals it produces and uses.",
+        "The parties meet every year and can tighten the rules without writing a new treaty.",
+        "Parties may not trade the controlled chemicals with countries that stay outside the treaty."
+      ]}
+     ]},
+    {h:"Both cases through a liberal lens", body:[
+      "**Answer to Your turn 3.** (1) **Providing information**: yearly reports show who is keeping the rules. (2) **Lowering the costs of making deals**: a standing meeting avoids starting from scratch. (3) **Linking issues**: staying outside the treaty costs a country trade, so cheating on ozone hurts it in another area.",
+      "**The ozone treaty** is one of liberalism’s favorite cases. Scientists, firms, governments and UN bodies were all connected (many channels). An environmental problem rose to the top of the agenda next to security (no fixed ranking of issues). And the institution did what Keohane describes: it gathered information, met regularly and linked ozone to trade. Later lessons add more: a fund and extra time brought poorer countries in.",
+      "**October 1962.** At first sight it is a hard case for liberalism. Here were two rivals with almost no trade between them, at the edge of nuclear war. But a liberal sees important things. Communication mattered. Back-channel contacts and public letters let each leader understand what the other could accept. The [[united-nations|United Nations]] gave a stage for the US and Soviet ambassadors’ public debate in the [[security-council|Security Council]]. It also gave a go-between in the acting Secretary-General, U Thant.",
+      "Most of all, a liberal points to what came **after**: the hotline (1963), the Partial Test Ban Treaty (1963) and later the [[non-proliferation-treaty|Nuclear Non-Proliferation Treaty]] (opened for signature in 1968). Rivals who had nearly destroyed each other began building **institutions** to make the next crisis less dangerous.",
+      "**What the lens misses.** The 1962 crisis was settled largely by threats and a secret bargain between two leaders, which looks more realist. In the ozone case, the liberal story says less about why the rich and the poor bargained so hard over who would pay (Lesson 9).",
+      {key:"Liberals see cooperation under anarchy as possible and common. Interdependence raises the cost of conflict, and institutions make promises easier to keep."}
+     ]},
     {h:"Key terms", body:[
-      {terms:["tsunami","earthquake","subduction"]}
-    ]}
+      {terms:["liberalism-ir","complex-interdependence","prisoners-dilemma","neoliberal-institutionalism","international-regime"]}
+     ]}
    ],
    try:[
-    {id:"e2u22-l7-x1", after:2, type:"mcq", q:"Which earthquake is **most** likely to cause a large tsunami?", options:[
-      {t:"A magnitude 5 earthquake deep under a desert", why:"It is on land and small. Tsunamis need a large movement of the sea floor."},
-      {t:"A magnitude 8.5 shallow earthquake at a subduction zone under the sea", ok:true, why:"Right. A large, shallow subduction earthquake can lift or drop a long strip of sea floor, moving all the water above it."},
-      {t:"A magnitude 7 earthquake where two plates slide sideways past each other on land", why:"A sideways slip on land moves almost no water. Tsunamis need vertical movement under the sea."},
-      {t:"A magnitude 6 earthquake 600 km deep under the ocean", why:"Very deep earthquakes rarely move the sea floor much. Tsunamis come mostly from large, shallow ones."}
+    {id:"e2u22-l3-x1", after:2, type:"mcq", q:"Two long-standing allies trade heavily. Their ministries, firms, universities and city governments all work directly with each other, and neither would consider using force in a dispute over fishing rights. Which idea fits best?", options:[
+      {t:"Complex interdependence: many channels, no fixed order of issues, little role for force.", ok:true, why:"Right. These are Keohane and Nye’s three features, and relations like this are the cases they said come closest to the ideal type."},
+      {t:"The security dilemma: each is arming against the other.", why:"Nothing in the description suggests arming or fear. The security dilemma is a realist idea about uncertainty and arms build-ups."},
+      {t:"Bandwagoning: one is joining the other out of fear.", why:"Bandwagoning means siding with a threatening power. Here the relationship is cooperative and dense, not fearful."},
+      {t:"Anarchy has ended between them, because a shared world government now makes all their decisions.", why:"There is no world government. They are still sovereign states. Complex interdependence describes cooperation within anarchy."}
     ]},
-    {id:"e2u22-l7-x2", after:3, type:"number", q:"A tsunami travels **1,800 km** across deep ocean at **720 km/h**. How many **hours** does it take to reach the coast?", answer:2.5, tol:0.02, unit:"hours", why:"Time = distance ÷ speed = 1,800 ÷ 720 = **2.5 hours** (2 hours and 30 minutes).", wrongs:[{v:0.4, tol:0.01, why:"You divided speed by distance. Time = distance ÷ speed: 1,800 ÷ 720."},{v:2.3, tol:0.02, why:"2.5 hours is 2 hours and 30 minutes, not 2 hours and 3 minutes. Enter the answer in hours: 2.5."}]},
-    {id:"e2u22-l7-x3", after:4, type:"sort", q:"You are on a beach. Which of these is a **natural tsunami warning sign**, and which is **not a warning sign**?", buckets:["Natural warning sign","Not a warning sign"], items:[
-      {t:"Strong shaking that lasts for a long time", b:0, why:"Long, strong shaking near the coast can mean a large undersea earthquake."},
-      {t:"The sea suddenly pulls back far from the shore", b:0, why:"The trough of a tsunami can arrive first, drawing the water back."},
-      {t:"A loud roar from the ocean", b:0, why:"People have reported a roar like a train or jet before tsunamis arrived."},
-      {t:"High tide coming in slowly over an hour", b:1, why:"Normal tides rise slowly every day. Tsunamis are not tides."},
-      {t:"Strong wind making big waves", b:1, why:"Wind waves move only the surface. They are not a sign of a tsunami."}
+    {id:"e2u22-l3-x2", after:3, type:"mcq", q:"In the prisoner’s dilemma diagram, why do both states end up building arms even though both would prefer the 3·3 outcome?", options:[
+      {t:"Whatever the other does, each side scores more by building.", ok:true, why:"Right. So building is each one’s best move on its own. Building gives 5 instead of 3 if the other limits, and 1 instead of 0 if the other builds. Without trust or enforcement, both build and get only 1."},
+      {t:"Because building arms always gives the highest score of all.", why:"Not always: if both build, each gets 1, which is less than the 3 they would get by both limiting."},
+      {t:"Because one side is irrational and wants an arms race.", why:"The point of the dilemma is that both sides are acting rationally. The bad outcome comes from the situation, not from irrationality."},
+      {t:"Because limiting arms is against international law.", why:"Nothing in the game involves law. The problem is the lack of a way to make promises to limit arms believable."}
     ]},
-    {id:"e2u22-l7-x4", after:5, type:"mcq", q:"In 2004, many coasts around the Indian Ocean were hit more than an hour after the earthquake. Why were so many people still caught by surprise?", options:[
-      {t:"The waves were invisible until they arrived", why:"Instruments can detect tsunamis at sea. The problem was that no system was in place to do so and warn people."},
-      {t:"The Indian Ocean had no warning system then", ok:true, why:"Right. Unlike the Pacific, the Indian Ocean had no system to detect the tsunami and send warnings, so the travel time was not used."},
-      {t:"People ignored clear warnings from their governments", why:"Most coasts received no official warning at all, because there was no system."},
-      {t:"Tsunamis can’t be detected until they reach land", why:"Seismometers and sea-level sensors can detect them at sea."}
+    {id:"e2u22-l3-x6", after:4, type:"mcq", q:"An environmental agreement sets up a secretariat. It collects each country’s emissions reports, publishes them and reviews them every year. According to neoliberal institutionalism, why does this help cooperation?", options:[
+      {t:"It shows who is keeping the rules, so cheating is easier to spot.", ok:true, why:"Right. Information about who keeps the rules makes cheating easier to detect and promises more believable. Monitoring and openness are among the main ways institutions help states cooperate without a world government."},
+      {t:"It gives the secretariat an army to punish countries that break the rules.", why:"Secretariats like this have no armies. Institutions work mainly through information, reputation and repeated dealings."},
+      {t:"It removes anarchy, because the secretariat is now a world government.", why:"A secretariat is not a government above states. Neoliberal institutionalists accept anarchy. They explain cooperation within it."},
+      {t:"It guarantees that every country gains equally from the agreement.", why:"Institutions don’t guarantee equal gains. Disputes about who gains more are exactly what realists highlight."}
     ]},
-    {id:"e2u22-l7-x5", after:5, type:"spot", q:"Mei wrote this about the 2011 tsunami in Japan. Tap each claim that is **inaccurate**.", ask:"inaccurate", parts:[
-      {t:"Japan had warning systems, seawalls and evacuation drills before 2011.", flag:false, why:"Accurate."},
-      " ",
-      {t:"The tsunami was smaller than the seawalls were built for.", flag:true, why:"Inaccurate. The tsunami was much larger than many seawalls and hazard maps had planned for."},
-      " ",
-      {t:"Many people evacuated, and this saved many lives.", flag:false, why:"Accurate. Studies found that evacuation saved many lives."},
-      " ",
-      {t:"A commission of Japan’s parliament said no one could have prepared for the nuclear accident.", flag:true, why:"Inaccurate. The commission called it “manmade” and said TEPCO and regulators had failed to prepare."}
+    {id:"e2u22-l3-x9", after:4, type:"sort", q:"Which job does each feature of an invented fisheries agreement mainly do?", buckets:["Provides information","Lowers the cost of deals","Links issues and reputations"], items:[
+      {t:"Inspectors count the catch on every boat in the shared sea.", b:0, why:"Counting the catch shows who keeps the quotas: information."},
+      {t:"A standing commission meets each spring to set the year’s quotas.", b:1, why:"A regular forum means no one has to build a new negotiation each year."},
+      {t:"A country caught cheating loses its vote on next year’s trade talks.", b:2, why:"Cheating in one area now costs something in another: issue linkage."},
+      {t:"Each country publishes its landings online every month.", b:0, why:"Published data make it easier to check promises: information."},
+      {t:"A model contract for joint research boats is ready for anyone to use.", b:1, why:"A ready-made contract saves time and money for every new deal."}
     ]},
-    {id:"e2u22-l7-x6", after:7, type:"explain", q:"A friend lives near a coast. Explain why they should move to high ground if they feel strong shaking, instead of waiting for an official warning.", size:"3–4 sentences", prompt:"If the earthquake is close…", model:"If the earthquake is close to the coast, the tsunami can arrive within minutes, which may be faster than any official warning can reach you. Strong or long shaking near the coast is itself a natural warning sign. Moving to high ground or far inland at once gives you the most time. Then stay away for hours, because a tsunami is a series of waves and later ones can be bigger.", points:["Says a nearby tsunami can arrive within minutes", "Says shaking is a natural warning sign", "Says to go to high ground or inland at once", "Mentions that there are several waves, so stay away"]}
+    {id:"e2u22-l3-x8", after:5, type:"explain", q:"Two states would both gain from cutting fishing in a shared sea, but each fears the other will keep fishing in secret. Using the prisoner’s dilemma and neoliberal institutionalism, explain how an institution could help them cooperate.", size:"4–5 sentences", model:"This is a prisoner’s dilemma. Both are better off if both cut back. But each is tempted to cheat and fears being cheated. So in a single round both may keep fishing, and both lose. But states meet again and again. Axelrod showed that cooperation can pay when players expect to meet repeatedly. Keohane’s neoliberal institutionalism argues that institutions lengthen that ‘shadow of the future’. A fisheries body could provide information through monitoring. It could lower the cost of making deals by offering a standing forum. It could also link issues, so a cheater loses trust elsewhere. No world government is needed.", points:["Explains why each side is tempted to cheat (the dilemma)", "Says repeated meetings make cooperation more likely", "Names at least two things an institution does, such as information, lower costs or linking issues", "Notes that no world government is needed"]}
    ],
-   apply:{
-    intro:"These tasks use free information from official agencies. You don’t need to share where you live.",
-    tasks:[
-     {t:"Find a tsunami evacuation map", how:[
-       "Choose any city on a coast where tsunamis can happen. Examples are cities in Chile, Indonesia, New Zealand, Japan or around the Mediterranean.",
-       "Search for its official tsunami map from a national or local agency.",
-       "Write where the safe zones are, and how the map shows routes to them."
-     ], write:"City and agency… hazard zone… safe zones… routes…"},
-     {t:"Work out warning times", how:[
-       "Choose a subduction zone and two coasts: one near it and one across an ocean.",
-       "Measure the distances on an online map. Use 750 km/h to estimate each travel time.",
-       "Write which coast can rely on an official warning, and which must rely on natural signs."
-     ], write:"Subduction zone… coast 1 distance and time… coast 2… which needs natural signs…"},
-     {t:"Learn the signs in another language", how:[
-       "Find a tsunami safety leaflet from an official agency. Read it in two languages if you can.",
-       "List the natural warning signs it gives and what it tells people to do."
-     ], write:"Agency… signs listed… actions…"}
-    ],
-    proof:"Your notes show one official tsunami evacuation map. They work out two warning times. They list the natural warning signs from an official leaflet."
-   },
+   apply:{intro:"Look for liberal ideas at work in everyday life and in the news. Nothing here needs an account or a purchase.", tasks:[
+     {t:"Find an institution that just works", how:["Think of something cross-border you used recently. Examples: an international letter or parcel, a phone call abroad, a flight, or a payment in another currency.","Look up which international organization or agreement sets the rules for it. For example, the Universal Postal Union sets rules for mail.","Write what would be harder if that institution did not exist."], write:"What I used… The institution behind it… What would be harder without it…"},
+     {t:"Sensitive or vulnerable?", how:["Find a news story about a shortage or a sudden price rise caused by events in another country: energy, food, medicine or computer chips.","Note who was hit quickly (sensitivity).","Note who could adjust, and how, and who could not (vulnerability)."], write:"The shortage… Who was sensitive… Who could adjust, and how… Who was vulnerable…"}
+   ], proof:"Notes on one cross-border institution and what it does for you. Notes on one real shortage: who was hit fast, and who could adjust."},
    read:[
-    {book:"pgeol", where:"Chapter 11 “Earthquakes”, section 11.4 “The Impacts of Earthquakes”", note:"Read it after this lesson. It includes a section on tsunamis and the 2004 and 2011 events."}
+    {book:"eirt", where:"Chapter 2 “Liberalism” (Jeffrey W. Meizer)", note:"Read it after Lessons 5 and 6: it adds more on liberalism’s core ideas and applies the theory to US–Mexico relations in the early 20th century."},
+    {book:"ospol", where:"Chapter 14, section 14.6 “The Liberal and Social Worldview”", note:"A gentle overview of liberalism, collective security and complex interdependence. It calls NATO an example of collective security. NATO itself calls its mutual-defense pledge (Article 5) “collective defense”. Many scholars keep “collective security” for systems that include every state, possible aggressors too, as the League and the UN aimed to."}
    ]
   },
-  /* ===================== LESSON 8 · Weathering, erosion and landforms ===================== */
-  {id:"e2u22-l8", title:"Weathering, erosion and landforms", minutes:75,
-   hook:{q:"There are many caves in limestone, for example around Guilin in China and in Mexico’s Yucatán. What made most of them?", options:["Earthquakes cracking the rock open","Rainwater slowly dissolving the rock","Lava tunnels from old volcanoes","Wind blowing sand into the rock"], answer:1, reveal:"**Rainwater dissolving the rock.** Rain picks up a little carbon dioxide and becomes a very weak acid. Over thousands of years, it dissolves limestone along cracks and makes caves, sinkholes and tall rock towers. This is one kind of weathering. This lesson shows how weathering and erosion shape the land."},
+  /* ===================== LESSON 6 · Gains and the democratic peace ===================== */
+  {id:"e2u22-l8", title:"Gains, the democratic peace and liberalism’s critics", minutes:85,
+   hook:{q:"Researchers have searched two centuries of records for wars between established democracies. What have they found?", options:["None, or almost none, and the few possible cases are disputed","About twenty clear wars","About a hundred wars","More wars than between other kinds of state"], answer:0, reveal:"**None, or almost none.** The few possible cases depend on how you define “democracy” and “war”. This pattern, the democratic peace, is liberalism’s most famous claim about evidence. This lesson tests it, along with a realist objection to cooperation: what if a deal helps a rival more than it helps you?"},
    goals:[
-     "Tell weathering, erosion and deposition apart, and give examples of the two kinds of weathering",
-     "Describe how rivers change from source to sea, and name the landforms of each part",
-     "Explain how waves, glaciers and wind make landforms on coasts, in mountains and in deserts",
-     "Work out how long a retreating coastline takes to reach a given point"
+     "Calculate and compare absolute and relative gains",
+     "Say when relative gains matter most and least",
+     "Explain the democratic peace, its two main explanations and five critiques",
+     "Tell a claim from its evidence, and state liberalism’s main critiques"
    ],
    learn:[
-    {h:"The day London Bridge fell", body:[
-      {lead:"On January 15, 1990, two tourists were walking on a famous rock formation on the coast of Victoria, in southeastern Australia."},
-      "It was called London Bridge: a long finger of rock joined to the cliffs by two arches, like a bridge over the sea. Waves had carved it over thousands of years.",
-      "While the two were on the far end, the arch nearest the shore suddenly fell into the sea. No one was hurt, but they were left on a new island and had to be rescued by helicopter.",
-      "The rock is now called London Arch. Waves made this landform, and waves are still changing it. This lesson explains how weathering and erosion shape the land, sometimes over millions of years and sometimes in a single afternoon."
-    ]},
-    {h:"Building up and wearing down", body:[
-      {lead:"Plates build the land up. Water, ice, wind and gravity wear it down."},
-      "Lessons 4 to 6 showed the forces inside the Earth that raise mountains and build volcanoes. At the same time, forces at the surface are always wearing the land away. The shape of the land we see is the result of this long contest. A **landform** is any natural shape of the land surface: a valley, a cliff, a dune, a delta.",
-      "Three processes work together.",
-      {table:[["Process","What happens","Everyday picture"],["Weathering","Rock breaks down where it is, into smaller pieces or dissolved minerals","A stone wall slowly crumbling"],["Erosion","Water, ice, wind or gravity carries the broken material away","Rain washing soil off a path"],["Deposition","The material is dropped somewhere else","Mud left behind after a flood"]]},
-      "Remember the order: [[weathering]] breaks, [[erosion]] moves, and deposition drops. Geographers often use “erosion” for the whole process. But the difference matters when you explain a landform."
-    ]},
-    {h:"Weathering: breaking rock", body:[
-      "**Mechanical weathering** breaks rock into pieces without changing what it is made of.",
+    {h:"Absolute versus relative gains", body:[
+      {lead:"A deal can make you richer and still leave you worried."},
+      "Realists answered the liberal case for cooperation with a sharp objection. In 1988 Joseph Grieco argued that states worry about more than **[[absolute-gains|absolute gains]]**: am I better off than before? They also worry about **[[relative-gains|relative gains]]**: am I better off **compared with them**? A deal that helps both sides but helps a rival more may still be rejected. Today’s economic gain could become tomorrow’s military edge.",
+      {ex:"Invented figures. Before a trade deal, countries A and B each have an income of 100. After it, A has 110 and B has 130.\n\nAbsolute gains: A +10, B +30. Both gained, so a liberal expects both to welcome the deal.\n\nRelative gains: A’s share of their combined income.\nBefore: 100 ÷ 200 = 0.50, or 50%.\nAfter: 110 ÷ 240 ≈ 0.46, or about 46%.\nIf A sees B as a rival, a realist expects A to hesitate.", label:"Example: the same deal, two ways to score it", mono:true},
+      {fig:'<svg viewBox="0 0 340 170"><text x="10" y="22">Before the deal</text><rect class="d-lup" x="30" y="32" width="140" height="34" stroke-width="1.5"/><rect class="d-gold" x="170" y="32" width="140" height="34" stroke-width="1.5"/><text x="100" y="54" text-anchor="middle">A 50%</text><text x="240" y="54" text-anchor="middle">B 50%</text><text x="10" y="100">After the deal</text><rect class="d-lup" x="30" y="110" width="129" height="34" stroke-width="1.5"/><rect class="d-gold" x="159" y="110" width="151" height="34" stroke-width="1.5"/><text x="94" y="132" text-anchor="middle">A 46%</text><text x="234" y="132" text-anchor="middle">B 54%</text><text class="s" x="170" y="164" text-anchor="middle">Both grew, but A’s share of the total shrank</text></svg>', alt:"Two bars showing shares of combined income. Before the deal: A 50 percent, B 50 percent. After the deal: A 46 percent, B 54 percent. A note says both grew, but A’s share of the total shrank.", cap:"Absolute gains ask “did I grow?” Relative gains ask “did my share grow?”"},
+      {h:"Your turn 1"},
+      "Invented figures. Countries E and F each have an income of 50. After a deal, E has 60 and F has 90. In your notes, work out (a) each country’s absolute gain and (b) E’s share of the combined income after the deal, as a percentage. The answer is at the start of the next part.",
+      {lab:"practice", t:"Your turn 1: absolute and relative gains (practice sheet)"},
+      "Tap **Clear the sheet** (tap it again if it asks). Then tap A1, type `=60-50` in the bar and tap **Enter**. Tap A2, type `=90-50` and tap **Enter**. Tap A3, type `=60/(60+90)` and tap **Enter**. Finally, tap A3 and set **Show as** to **Percent** (if you can’t see **Show as**, scroll down). Use your browser’s Back button to return."
+     ]},
+    {h:"When do relative gains matter?", body:[
+      "**Answer to Your turn 1.** (a) Absolute gains: E **+10** (60 − 50), F **+40** (90 − 50). (b) E’s share after the deal: 60 ÷ 150 = 0.4, or **40%**. Before the deal it was 50%. So E is richer but has a smaller share, which is exactly the case where a realist expects E to hesitate.",
+      "The debate led to a useful middle ground. Relative gains matter most **between rivals and on security issues**. They matter less between close allies. Duncan Snidal (1991) added that they also matter less when many countries take part, because no single rival gains much.",
+      "The ozone treaty fits this middle ground. It had almost every country as a member, and it gave no one a military advantage. So it was hard for any government to argue that a rival was gaining too much from it.",
+      {h:"Your turn 2"},
+      "In your notes, mark each invented deal **relative gains matter a lot** or **relative gains matter little**, with a reason. The answers are at the start of the next part.",
+      {ol:[
+        "Two rival states agree to share jet-engine technology.",
+        "Forty countries agree on common rules for sending parcels.",
+        "Two close allies cut taxes on each other’s cheese.",
+        "Two rivals agree to build a rocket that could launch satellites or missiles."
+      ]}
+     ]},
+    {h:"The democratic peace", body:[
+      "**Answer to Your turn 2.** (1) A lot: rivals, and jet engines have military uses. (2) Little: many countries take part and there is no security edge. (3) Little: close allies, and cheese gives no military power. (4) A lot: rivals, and the technology can be used for weapons.",
+      "Liberalism’s most famous claim about evidence is the [[democratic-peace-theory|democratic peace]]. It says that **established democracies have very rarely, if ever, fought wars against each other**. In 1988 Jack Levy wrote that this “comes as close as anything we have to an empirical law in international relations”. Michael Doyle (1983) linked it to Kant’s ideas.",
+      "Note what the claim says and what it does not say. It is about **pairs** of democracies. Democracies have fought many wars against non-democracies. The evidence that democracies are more peaceful **in general** is much weaker and disputed.",
+      "Researchers offer two main explanations:",
       {list:[
-        "**Freeze-thaw.** Water seeps into cracks, freezes and expands by about 9%. The ice pushes the crack wider. When it melts, water goes deeper, and it happens again. This is common in mountains and cold places where temperatures go above and below 0 °C often.",
-        "**Heating and cooling.** In hot deserts, rock surfaces heat up by day and cool at night. Over many years, this can help outer layers crack and peel off.",
-        "**Plants and animals.** Roots grow into cracks and push them open. Burrowing animals break up soil and rock."
+        "**Norms**: democracies settle disputes at home by compromise and voting. They use that habit with other democracies they trust.",
+        "**Institutions**: elected leaders must win public and parliamentary support. This slows decisions and makes costly wars risky for them."
+      ]}
+     ]},
+    {h:"Testing the democratic peace", body:[
+      "Critics raise five serious points:",
+      {ol:[
+        "**Definitions.** Results depend on what counts as a “democracy” and a “war”. Finland, a democracy, fought alongside Germany against the Soviet Union from 1941. Britain declared war on Finland in December 1941, though there was almost no fighting between them. Scholars argue over whether such cases count.",
+        "**Small numbers.** Before the 20th century there were few democracies, so peace between them may be partly chance.",
+        "**Other causes.** Henry Farber and Joanne Gowa (1995) argued that during the Cold War, democracies shared a common enemy, which could explain their peace. Alliances, wealth and trade may matter too: correlation is not causation (see [[correlation]] and [[causation]]).",
+        "**Secret operations.** Democracies have used covert action against elected governments. Examples are the US-backed overthrow of Mohammad Mosaddegh in Iran (1953) and of Jacobo Árbenz in Guatemala (1954). Critics say this shows the peace is narrower than it looks.",
+        "**Democratizing states.** Edward Mansfield and Jack Snyder (1995) found that countries in the middle of an unstable change to democracy can be especially likely to go to war."
       ]},
-      "**Chemical weathering** changes the minerals in the rock. Rainwater is a very weak acid, because it takes in carbon dioxide from the air. It slowly dissolves limestone. Over long periods, this creates **karst**: land with caves, sinkholes, underground rivers and steep rock towers. Famous karst areas include Guilin in China, Ha Long Bay in Vietnam, the cenotes (water-filled sinkholes) of Mexico’s Yucatán Peninsula, and the Dinaric Alps of the Balkans.",
-      "Climate controls which kind is strongest. Chemical weathering is fastest where it is hot and wet, as in the tropics, where rock can be rotted tens of meters deep. Freeze-thaw needs frequent freezing and melting. Very dry deserts weather slowly. This link between Lessons 1 to 3 and this lesson is why geographers study climate and landforms together.",
-      "On steep slopes, gravity can move weathered material suddenly. Landslides, rockfalls and mudflows are called **mass wasting**. Heavy rain, earthquakes, and the cutting of slopes for roads or the clearing of forests can all trigger them."
-    ]},
-    {h:"Rivers: from source to sea", body:[
-      "Rivers are the main shapers of land in most of the world. A river changes as it flows from its **source** in the hills to its **mouth** at the sea or a lake.",
-      {fig:'<svg viewBox="0 0 340 300"><text x="170" y="20" text-anchor="middle">A river from source to sea</text><path class="d-sage" d="M10 60L110 150L230 205L330 220L330 240L10 240Z" stroke-width="2"/><path class="d-ink" d="M10 60L110 150L230 205L330 220" fill="none" stroke-width="4"/><text x="40" y="44">Upper</text><text class="s" x="22" y="262">steep, narrow</text><text class="s" x="22" y="278">V-shaped valleys,</text><text class="s" x="22" y="294">waterfalls</text><text x="150" y="136">Middle</text><text class="s" x="128" y="262">meanders,</text><text class="s" x="128" y="278">floodplain</text><text x="264" y="196">Lower</text><text class="s" x="234" y="262">wide, flat;</text><text class="s" x="234" y="278">oxbow lakes,</text><text class="s" x="234" y="294">delta</text></svg>', alt:"A side view of a river’s path from upper left to lower right. The upper course is steep, with narrow V-shaped valleys and waterfalls. The middle course is gentler, with meanders and a floodplain. The lower course is wide and flat, with oxbow lakes and a delta at the sea.", cap:"A river’s long profile: steep near the source, almost flat near the sea. Each part makes different landforms."},
+      {key:"The democratic peace is one of the strongest patterns in IR research. But why it holds, and how far, is still argued over."},
+      {h:"Your turn 3"},
+      "Read this invented blog paragraph. In your notes, copy (a) the main claim, (b) the evidence offered for it, and (c) one critique from this lesson that shows the claim goes too far. The answer is at the start of the next part.",
+      {ex:"“Democracy guarantees peace. A study of wars since 1816 found almost no wars between established democracies. So if every country became a democracy tomorrow, war would end for good.”", label:"Your turn 3: the paragraph"}
+     ]},
+    {h:"Liberalism’s critics, and its reply", body:[
+      "**Answer to Your turn 3.** (a) Claim: “Democracy guarantees peace”, and the last sentence, that war would end if every country became a democracy. (b) Evidence: the study finding almost no wars **between** established democracies. (c) Several critiques fit. The evidence is about pairs of democracies, not peace in general. Correlation is not causation: a shared enemy or alliances may explain part of it. And countries in the middle of a change to democracy can be more war-prone, so “tomorrow” is risky.",
+      "Beyond the democratic peace debate, liberalism faces three broad critiques:",
       {list:[
-        "**Upper course.** The river is small but steep. It cuts down into its bed and makes narrow, **V-shaped valleys**. Where it crosses a band of harder rock or a sudden step in the land, it can form **waterfalls**. Waterfalls are common in upper courses. But some of the largest are farther down big rivers. Examples are Victoria Falls, between Zambia and Zimbabwe, and Iguazú Falls, between Argentina and Brazil.",
-        "**Middle course.** The land is gentler. The river swings from side to side in loops called **meanders**. It erodes the outside of each bend, where the water is fastest, and deposits sand on the inside, where it is slow. When it floods, it spreads mud over a flat **floodplain**.",
-        "**Lower course.** The river is wide and slow. A meander can be cut off to leave a curved **oxbow lake**. At the mouth, the river drops its load and may build a **delta**, a fan of new land. The Nile, the Mekong and the Ganges–Brahmaputra deltas are home to many millions of people and some of the world’s richest farmland."
+        "**Realists** such as Mearsheimer argue that institutions mostly reflect the interests of powerful states and have little effect of their own.",
+        "**Marxist and postcolonial critics** argue that the “liberal international order” has worked best for rich countries. They add that it was built while much of the world was still colonized.",
+        "**Interdependence can be turned into a weapon.** Supply chains, energy pipelines and payment systems can be used to put pressure on others, as the 1973 oil embargo showed."
       ]},
-      "The whole area of land that drains into one river is its **drainage basin**. Lesson 9 shows why what happens upstream, such as heavy rain or cleared forests, matters for floods downstream."
-    ]},
-    {h:"Coasts: waves at work", body:[
-      "Waves erode coasts by throwing water, sand and stones against the rock, and by squeezing air into cracks. Where the rock is hard, they make **cliffs**. Waves attack weak points in a cliff to make a **cave**. If waves cut through a headland from both sides, they make an **arch**. When the top of the arch falls, a pillar of rock called a **stack** is left. The Twelve Apostles in Victoria, Australia, are stacks.",
-      "London Bridge, on the same coast, showed the arch stage. When its inner arch fell in 1990, the outer part was left standing alone in the sea, on its way to becoming a stack.",
-      "Where waves drop sand and pebbles, they build **beaches**. Currents along the shore can carry sand and build a long, narrow **spit** out across a bay.",
-      {ex:"A soft clay cliff is retreating by **1.5 m a year** on average. A road is **45 m** from the cliff edge. If the rate stays the same, how long until the edge reaches the road?\n\n**Step 1. Time = distance ÷ rate.** 45 ÷ 1.5 = **30 years**.\n**Step 2. Check the meaning.** Erosion is uneven: a storm can remove several meters at once, and a quiet year may remove nothing. So 30 years is an average estimate, not a date.\n\nPlanners use estimates like this to decide where new building should not be allowed.", label:"Example: a retreating cliff"},
-      "Human choices change coasts too. A seawall can protect one town but send wave energy to the next beach. Dams on rivers trap sand that would have fed beaches and deltas. Removing sand for construction can make beaches shrink. The textbook for this unit, *Physical Geology*, gives more examples in Chapter 17, “Shorelines”.",
-      {h:"A dam and a delta"},
-      "The Nile delta in Egypt shows how a dam far upstream can change a coast. For thousands of years, the Nile’s summer flood carried sand and mud to the Mediterranean and built the delta. The Aswan High Dam, completed in 1970, gave Egypt flood control, water for farming all year and electricity. But its reservoir, Lake Nasser, also traps the river’s sediment.",
-      "With little new sand arriving, waves began to wear away parts of the delta coast.",
-      {table:[["", "Before the High Dam", "After the High Dam"], ["Floods downstream", "Every summer", "Controlled by the dam"], ["Sediment reaching the sea", "Large amounts every year", "Very little: it settles in Lake Nasser"], ["The delta coast", "Built outward over long periods", "Parts worn back by waves"]]}
-    ]},
-    {h:"Ice and wind", body:[
-      "**Glaciers** are rivers of ice that move slowly downhill. They pick up rocks and scrape the valley floor and sides like sandpaper. A river valley is V-shaped, but a valley carved by a glacier is wide and deep, with steep sides: a **U-shaped valley**. When the sea floods a U-shaped valley on a coast, it becomes a **fjord**, as in Norway, southern Chile and Milford Sound in New Zealand. Glaciers also leave ridges of rock and soil called **moraines** where they melt.",
-      "During the last ice age, which ended about 11,700 years ago, ice sheets covered much of North America and northern Europe. Many lakes and hills there are glacial landforms.",
-      "In deserts, **wind** carries sand and dust. It builds **dunes** in sand seas such as the Namib in southwest Africa and the Rub’ al Khali in Arabia. Sand blown along the ground can wear rocks into strange shapes. Yet water is also very important in deserts. Rare but heavy rains cause flash floods that cut steep dry valleys, called **wadis** in North Africa and the Middle East, and **arroyos** in the Americas.",
-      {key:"Weathering breaks rock, erosion carries it away, and deposition drops it. Rivers, waves, ice and wind each make their own landforms, and climate decides which processes are strongest."}
-    ]},
-    {h:"Where you’ll see this", body:[
-      "You can watch landforms change with free tools.",
-      {table:[["Where", "What you can see"], ["The time-lapse feature of Google Earth (free)", "Satellite images going back several decades. Rivers change course, coasts retreat and deltas grow or shrink."], ["The terrain or satellite view of a map app", "V-shaped river valleys, U-shaped glacial valleys, meanders, oxbow lakes and deltas"], ["News about coasts", "Stories about homes near eroding cliffs, or sand brought in to rebuild beaches"]]}
-    ]},
-    {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["Weathering and erosion are the same thing.","Weathering breaks rock where it is. Erosion moves the pieces somewhere else."],["Deserts are shaped only by wind.","Rare flash floods do much of the work, cutting wadis and moving sand and stones."],["A river erodes evenly across its bed.","In a bend, it erodes the outside, where water is fast, and deposits on the inside, where it is slow."],["Landforms are fixed and unchanging.","They change all the time; some, like cliffs and sand spits, change within a lifetime."],["Seawalls stop coastal erosion.","They can protect one place but often move the problem along the coast."]]}
-    ]},
+      "Liberals reply that states keep creating, joining and using institutions even when they could walk away. That would make little sense if institutions had no effect. They also point to cases like the ozone treaty, where an institution helped almost every country change its behavior.",
+      {key:"Liberals expect cooperation to grow through trade, institutions and democracy. Their critics ask who gains more, whom the rules serve, and whether ties can become weapons."}
+     ]},
     {h:"Key terms", body:[
-      {terms:["weathering","erosion"]}
-    ]}
+      {terms:["absolute-gains","relative-gains","democratic-peace-theory","correlation","causation"]}
+     ]}
    ],
    try:[
-    {id:"e2u22-l8-x1", after:3, type:"sort", q:"Is each one an example of **weathering**, **erosion** or **deposition**?", buckets:["Weathering","Erosion","Deposition"], items:[
-      {t:"Ice in a crack pushes a rock apart.", b:0, why:"The rock breaks where it is: mechanical weathering."},
-      {t:"Rainwater dissolves limestone and opens a cave.", b:0, why:"The rock’s minerals are dissolved where they are: chemical weathering."},
-      {t:"A river carries sand down a valley.", b:1, why:"Material is being moved: erosion."},
-      {t:"Wind blows dust across a desert.", b:1, why:"The wind is carrying material away: erosion."},
-      {t:"A river drops mud to build a delta.", b:2, why:"Material is dropped in a new place: deposition."},
-      {t:"Waves leave pebbles on a beach.", b:2, why:"Material is dropped: deposition."}
+    {id:"e2u22-l3-x3", after:1, type:"number", q:"Invented figures. Countries C and D each start with an income of 200. A deal raises C to 230 and D to 270. What share of the two countries’ combined income does C have after the deal? Give a percentage to the nearest whole number.", answer:46, tol:0.6, unit:"%", why:"Combined income after the deal: 230 + 270 = 500. C’s share: 230 ÷ 500 = 0.46 = 46%. Before the deal it was 200 ÷ 400 = 50%. So C gained in absolute terms (+30) but lost relative position, which is exactly the situation where a realist expects hesitation.", wrongs:[
+      {v:50, tol:0.6, why:"50% was C’s share before the deal (200 ÷ 400). The question asks about after the deal."},
+      {v:54, tol:0.6, why:"54% is D’s share (270 ÷ 500). C’s share is 230 ÷ 500."},
+      {v:15, tol:0.6, why:"15% is C’s growth (30 ÷ 200), an absolute gain. The question asks for C’s share of the combined total."},
+      {v:30, tol:0.6, why:"30 is C’s gain in income units, not its share of the combined income."}
+    ], hint2:"Add the two incomes after the deal, then divide C’s income by that total."},
+    {id:"e2u22-l3-x4", after:1, type:"sort", q:"Is each official reasoning mainly about absolute gains or relative gains?", buckets:["Absolute gains","Relative gains"], items:[
+      {t:"“The deal adds jobs and income here. That’s what matters.”", b:0, why:"The official asks only whether their own country gains."},
+      {t:"“They will gain three times as much as we do, and that money could fund their army.”", b:1, why:"Comparing gains with a rival and worrying about future power is relative-gains thinking."},
+      {t:"“Every member of the agreement is better off than without it.”", b:0, why:"This looks at whether each party gains compared with no deal."},
+      {t:"“We can’t accept anything that narrows our technological lead over them.”", b:1, why:"The concern is position compared with a rival, not the size of one’s own gain."},
+      {t:"“Our exports will grow, even if theirs grow faster.”", b:0, why:"Accepting that the other grows faster shows the official cares about absolute gains."}
     ]},
-    {id:"e2u22-l8-x2", after:3, type:"mcq", q:"Where is chemical weathering of rock usually fastest?", options:[
-      {t:"In cold, dry polar regions near the ice", why:"Cold, dry conditions slow chemical reactions. There, mechanical processes are more important."},
-      {t:"In hot, wet places", ok:true, why:"Right. Heat speeds up chemical reactions, and water is needed for them, so rock can rot tens of meters deep in the wet tropics."},
-      {t:"In very dry hot deserts", why:"Deserts lack water, which chemical weathering needs. Weathering there is slow."},
-      {t:"It is the same everywhere", why:"Climate controls weathering. Heat and water make chemical weathering much faster."}
+    {id:"e2u22-l3-x7", after:2, type:"match", q:"Match each thinker or text to its liberal idea.", pairs:[
+      ["Kant, *Perpetual Peace* (1795)","Representative government, a federation of free states and hospitality to visitors","Kant’s three conditions for lasting peace."],
+      ["Angell, *The Great Illusion* (1910)","Conquest no longer pays in an interdependent economy","Angell’s argument about the economic costs of war."],
+      ["Keohane and Nye (1977)","Many channels between societies and a small role for force","Their ideal type of complex interdependence."],
+      ["Keohane, *After Hegemony* (1984)","Institutions help states cooperate by providing information","The core of neoliberal institutionalism."],
+      ["Doyle (1983)","Liberal states keep a separate peace with each other","Doyle linked the democratic peace to Kant."]
     ]},
-    {id:"e2u22-l8-x3", after:4, type:"match", q:"Match each river landform to the part of the river where it usually forms.", pairs:[
-      ["V-shaped valley and waterfalls","Upper course","The steep young river cuts down into its bed."],
-      ["Meanders and a wide floodplain","Middle course","On gentler land, the river swings from side to side and floods its plain."],
-      ["Oxbow lakes and a delta","Lower course","Near the sea, the slow river cuts off loops and drops its load."]
+    {id:"e2u22-l3-x5", after:3, type:"spot", q:"A blog post on the democratic peace. Tap the claims that overstate or misstate the research.", ask:"overstated or wrong", parts:[
+      "The democratic peace is a major finding in IR. ",
+      {t:"It holds that established democracies have very rarely, if ever, fought wars against each other.", flag:false, why:"Fine. That is the standard statement of the claim about pairs."},
+      " ",
+      {t:"This proves that democracies never fight any wars at all.", flag:true, why:"Wrong. The claim concerns pairs of democracies. Democracies have fought many wars against non-democracies."},
+      " ",
+      {t:"Some scholars explain it through shared norms of compromise, others through elected leaders’ need for public support.", flag:false, why:"Fine. Those are the two main explanations."},
+      " ",
+      {t:"Because democracies are peaceful with each other, spreading democracy by force is sure to bring peace.", flag:true, why:"The research does not show this. Mansfield and Snyder found that unstable changes to democracy can raise the risk of war, and the theory says nothing about imposing democracy by force."},
+      " ",
+      {t:"Critics question how “democracy” and “war” are defined.", flag:false, why:"Fine. Definitions are one of the main debates."},
+      " ",
+      {t:"Since democracies and peace go together, democracy must be the only cause.", flag:true, why:"Correlation isn’t causation. Critics point to alliances, a shared enemy during the Cold War, wealth and trade as other possible causes."}
     ]},
-    {id:"e2u22-l8-x4", after:5, type:"number", q:"A cliff is retreating by **0.8 m a year** on average. A building is **20 m** from the edge. If the rate stays the same, in about how many years will the edge reach the building?", answer:25, tol:0.1, unit:"years", why:"Time = distance ÷ rate = 20 ÷ 0.8 = **25 years**. In reality erosion is uneven, so this is an average estimate.", wrongs:[{v:16, tol:0.1, why:"You multiplied 20 × 0.8. To find the time, divide the distance by the yearly rate."},{v:0.04, tol:0.01, why:"You divided the rate by the distance. Time = distance ÷ rate: 20 ÷ 0.8."}]},
-    {id:"e2u22-l8-x5", after:5, type:"order", q:"Put the stages of coastal erosion of a headland in order.", items:[
-      {t:"Waves attack a crack at the foot of a cliff.", why:"Erosion begins at weak points such as cracks."},
-      {t:"The crack is widened into a cave.", why:"Continued wave attack hollows out a cave."},
-      {t:"Caves on both sides of the headland meet to form an arch.", why:"When the caves break through, an arch is left."},
-      {t:"The top of the arch collapses, leaving a stack.", why:"Weathering and waves weaken the arch until its roof falls."}
-    ]},
-    {id:"e2u22-l8-x6", after:7, type:"explain", q:"Hana sees a wide valley with steep sides and a flat floor in a mountain area, with no glacier in it today. Explain how it probably formed, and how it differs from a river valley.", size:"3–4 sentences", prompt:"The valley’s shape suggests…", model:"The U-shape suggests a glacier carved it during an ice age. A glacier fills the whole valley and scrapes both its floor and its sides, so it makes a wide, deep valley with steep sides. A river cuts mainly down into its bed, so it makes a narrow, V-shaped valley. The glacier has since melted, leaving the U-shaped valley behind.", points:["Says a glacier probably carved the valley", "Explains that ice scrapes the sides as well as the floor", "Contrasts this with the V-shape cut by a river", "Notes that the glacier has since melted"]}
+    {id:"e2u22-l8-x1", after:3, type:"mcq", q:"Britain declared war on Finland in December 1941, but there was almost no fighting between them. Why do critics of the democratic peace raise this case?", options:[
+      {t:"It shows that results depend on how “war” and “democracy” are defined.", ok:true, why:"Right. Both were democracies, and there was a declaration of war but almost no fighting. Whether it counts as a war between democracies depends on the definitions used."},
+      {t:"It proves that democracies fight each other as often as other states do.", why:"One disputed case can’t show that. The point is about definitions, not frequency."},
+      {t:"It shows that Finland was not a democracy.", why:"Finland was a democracy at the time. That is exactly why the case is awkward for the theory."},
+      {t:"It shows that trade between them caused the war.", why:"The case is raised to question definitions, not to show a trade cause."}
+    ]}
    ],
-   apply:{
-    intro:"These tasks use free online maps and photos. Choose any places you like.",
-    tasks:[
-     {t:"Trace a river from source to sea", how:[
-       "Choose one large river on any continent, for example the Mekong, the Niger, the Danube, the Murray or the Amazon.",
-       "On a free online map, follow it from its source to its mouth, using the satellite or relief view.",
-       "Find one landform in each course: upper, middle and lower. Write its name and where it is."
-     ], write:"River… upper course landform… middle… lower… what I noticed…"},
-     {t:"Spot weathering near you, or in photos", how:[
-       "Look at old stone buildings, gravestones, walls or rocks, or search for photos if you can’t go outside.",
-       "Find one example of mechanical weathering and one of chemical weathering.",
-       "Write what you saw and which process you think caused it."
-     ], write:"Example 1… process… Example 2… process…"},
-     {t:"Compare a glacial and a river valley", how:[
-       "Find a photo of a fjord or U-shaped valley, for example in Norway, Chile or New Zealand. Find one of a V-shaped river valley too.",
-       "Write three differences you can see between them."
-     ], write:"Glacial valley… river valley… three differences…"}
-    ],
-    proof:"Your notes trace one river from source to sea, with a landform in each part. They give one example of each kind of weathering. They compare a glacial valley with a river valley."
-   },
+   apply:{intro:"Test liberal claims against real cases.", tasks:[
+     {t:"Score a deal two ways", how:["Find a news story about a trade, investment or technology agreement between two countries.","Write down what each side says it gains.","Explain how a liberal (absolute gains) and a realist (relative gains) might judge the deal differently, and whether the two countries are rivals or allies."], write:"The deal… What each side gains… Rivals or allies?… The liberal view… The realist view…"},
+     {t:"Claim and evidence", how:["Find an opinion piece or speech that says democracy, trade or an international organization keeps the peace.","Copy the main claim and the evidence it gives.","Write one critique from this lesson that applies to it."], write:"The source… The claim… The evidence… One critique…"}
+   ], proof:"Notes on one real agreement judged from both absolute- and relative-gains viewpoints, and one real claim about peace with its evidence and a critique."},
    read:[
-    {book:"pgeol", where:"Chapter 5 “Weathering and Soil”, sections 5.1 “Mechanical Weathering” and 5.2 “Chemical Weathering”; Chapter 13 “Streams and Floods”, section 13.3 “Stream Erosion and Deposition”; Chapter 16 “Glaciation”, section 16.3 “Glacial Erosion”; and Chapter 17 “Shorelines”, section 17.2 “Landforms and Coastal Erosion”", note:"Read the sections that interest you most after this lesson. Chapter 15 “Mass Wasting” covers landslides."}
+    {book:"eirt", where:"Chapter 2 “Liberalism” (Jeffrey W. Meizer)", note:"If you haven’t yet, read its sections on the democratic peace and liberalism’s critics."}
    ]
   },
-  /* ===================== LESSON 9 · Storms, floods, droughts and heat ===================== */
-  {id:"e2u22-l9", title:"Storms, floods, droughts and heat waves", minutes:75,
-   hook:{q:"A hurricane, a typhoon and a tropical cyclone: what is the difference between them?", options:["They are three different kinds of storm, each forming in its own way","Only their strength: a hurricane is the weakest and a typhoon the strongest","Only where they happen: it is the same kind of storm with regional names","Only the season: hurricanes come in summer and cyclones in winter"], answer:2, reveal:"**Only where they happen.** It is the same kind of storm, says the US National Oceanic and Atmospheric Administration (NOAA). It is called a hurricane in the North Atlantic and northeast Pacific, and a typhoon in the northwest Pacific. In the South Pacific and Indian Ocean, it is a tropical cyclone. This lesson explains how these storms work, and also floods, droughts and heat waves."},
+  /* ===================== LESSON 7 · Constructivism ===================== */
+  {id:"e2u22-l4", title:"Constructivism: ideas, identities and norms", minutes:85,
+   hook:{q:"The United Kingdom has more nuclear weapons than North Korea. Yet US governments have long worried far more about North Korea’s. Which explanation would a constructivist give first?", options:["North Korea’s weapons are technically more advanced","The two countries are seen as a friend and an enemy","British missiles cannot reach the United States","Weapons only count if they are tested often"], answer:1, reveal:"**Friend and enemy.** Alexander Wendt made this point in 1995. British weapons worry the United States far less than a handful of North Korean ones, because the British are friends and North Korea is not. And friendship or hostility rests on shared understandings. The weapons are physical facts; what they **mean** depends on the relationship. This lesson is about that idea."},
    goals:[
-     "Explain how tropical cyclones form, why they have different names, and which of their hazards kills most people",
-     "Name the main kinds of flood and explain how human choices can make floods worse",
-     "Tell the kinds of drought apart, and explain why a drought does not have to become a famine",
-     "Explain why heat waves are dangerous, and who is most at risk"
+     "Explain constructivism’s core claim that ideas, identities and norms shape interests",
+     "Use Wendt’s “anarchy is what states make of it” and his three cultures of anarchy",
+     "Trace a norm through emergence, cascade and internalization",
+     "Say who spreads norms, and use the constructivist lens on both test cases"
    ],
    learn:[
-    {h:"The night the dams broke", body:[
-      {lead:"On the night of September 10–11, 2023, Storm Daniel brought extreme rain to eastern Libya."},
-      "In the hills above the coastal city of Derna, the water filled a valley. Two old dams in the valley broke, one after the other. A wall of water rushed through the middle of the city to the sea, carrying away buildings and the families inside them.",
-      "Thousands of people died, and thousands more were missing. Counts from different authorities and UN agencies differed.",
-      "The dams had been built in the 1970s. Engineers had warned for years that they needed repair. In 2022, a Libyan researcher published a study warning that a large flood could bring catastrophe to the city. In July 2024, a Libyan court sentenced 12 officials to prison over the management of the dams, according to news agencies.",
-      "The storm was the hazard. The disaster also had people responsible for it. This lesson looks at storms, floods, droughts and heat waves, and at the decisions that make them worse or less severe."
-    ]},
-    {h:"Hazards from the air and water", body:[
-      {lead:"Lessons 4 to 8 looked at the solid Earth. This lesson looks at hazards made by weather and water."},
-      "Scientists call storms, floods, droughts and heat waves **hydrometeorological** hazards: hazards of water (*hydro*) and weather (*meteorological*). Over recent decades, they have affected many more people each year than earthquakes and volcanoes. Some, like storms and flash floods, strike within hours. Others, like droughts, build up over months or years. They are called **slow-onset** hazards."
-    ]},
-    {h:"Tropical cyclones: one storm, three names", body:[
-      "A [[tropical-cyclone|tropical cyclone]] is a large, spinning storm that forms over warm tropical seas. NOAA uses these names:",
-      {table:[["Name","Where it is used"],["Hurricane","North Atlantic, central North Pacific and eastern North Pacific"],["Typhoon","Northwest Pacific"],["Tropical cyclone (or “cyclone”)","South Pacific and Indian Ocean"]]},
-      "A storm gets one of these names when its sustained winds reach about **119 km/h** (74 miles per hour). Weaker storms are called tropical depressions or tropical storms.",
-      "Tropical cyclones need **warm sea water**, usually at least about 26 °C near the surface. The warm water evaporates, and the moist air rises. As the vapor turns into cloud, it releases heat, which makes the air rise faster and draws in more air at the surface. The Earth’s rotation makes the incoming air spin: counterclockwise in the Northern Hemisphere and clockwise in the Southern Hemisphere. That is also why these storms almost never form right on the equator, where the spinning effect is close to zero.",
-      {fig:'<svg viewBox="0 0 340 290"><defs><marker id="e2u22-l9-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><text x="170" y="20" text-anchor="middle">Inside a tropical cyclone (side view)</text><path class="d-soft" d="M10 120Q40 60 120 70L140 200L10 200Z" stroke-width="1.5"/><path class="d-soft" d="M330 120Q300 60 220 70L200 200L330 200Z" stroke-width="1.5"/><path class="d-ink" d="M150 70L156 200M190 70L184 200" fill="none" stroke-width="1" stroke-dasharray="4 3"/><text x="170" y="120" text-anchor="middle">eye</text><text class="s" x="170" y="138" text-anchor="middle">calm</text><text class="s" x="70" y="100" text-anchor="middle">eyewall:</text><text class="s" x="70" y="116" text-anchor="middle">strongest wind</text><text class="s" x="270" y="100" text-anchor="middle">rainbands</text><path class="d-lup" d="M10 214L300 214L300 240L10 240Z" stroke-width="1.5"/><path class="d-sage" d="M300 240L300 204L334 188L334 240Z" stroke-width="1.5"/><path class="d-lup" d="M196 214Q256 184 300 198L300 214Z" stroke-width="1.5"/><text class="s" x="155" y="232" text-anchor="middle">warm sea, at least about 26 °C</text><text class="s" x="318" y="232" text-anchor="middle">land</text><path class="d-ink" d="M262 178L292 190" fill="none" stroke-width="2" marker-end="url(#e2u22-l9-a)"/><text class="s" x="176" y="268">storm surge: sea pushed</text><text class="s" x="176" y="284">onto the coast</text></svg>', alt:"A side view of a tropical cyclone. In the center is the eye, which is calm. On each side, tall walls of cloud form the eyewall, where the wind is strongest, with rainbands farther out. Below is the warm sea, at least about 26 °C. On the right, the sea surface is pushed up into a mound against the land, labeled storm surge: sea pushed onto the coast.", cap:"A tropical cyclone has a calm eye, a ring of violent wind around it, and spiral bands of rain. Its winds push sea water onto the coast as a storm surge."},
-      "A tropical cyclone brings three main hazards: **wind**, **heavy rain** that causes floods and landslides, and [[storm-surge|storm surge]]. A storm surge is a rise in sea level as the wind pushes water toward the coast. Over low, flat coasts it can flood land several kilometers inland. Historically, storm surge has caused most deaths in many of the worst tropical cyclones.",
-      {ex:"A tropical cyclone’s center is **180 km** from a coast. It is moving toward the coast at **15 km/h**. About how long until the center reaches the coast?\n\n**Time = distance ÷ speed** = 180 ÷ 15 = **12 hours**.\n\nBut the strong winds and rain extend far beyond the center, so dangerous conditions start earlier. Forecasters give warnings days ahead, and they show a “cone” of the possible track, because the path can change.", label:"Example: time to landfall"}
-    ]},
-    {h:"Storms that showed the stakes", body:[
-      "Two storms show how deadly tropical cyclones can be in different regions.",
+    {h:"Same object, different meaning", body:[
+      {lead:"A raised hand means “I have a question” in a classroom, “I bid” at an auction and “stop” to traffic. The hand is the same; the meaning comes from shared rules."},
+      "Much of social life works like this. A piece of paper becomes money because people treat it as money. A line on a map becomes a border because governments and neighbors treat it as one. The sociology units called this [[social-construction|social construction]]: things that are real and powerful because people share an understanding of them.",
+      "[[constructivism|Constructivism]] brings that idea to world politics. The American scholar Nicholas Onuf introduced the term to IR in *World of Our Making* (1989). Alexander Wendt’s work made it famous. Its core claims:",
       {list:[
-        "**Typhoon Haiyan** (called Yolanda in the Philippines), November 2013, was one of the strongest storms ever to reach land. Its storm surge flooded the city of Tacloban. The Philippine disaster agency counted about 6,300 dead and more than 1,000 missing.",
-        "**Cyclone Idai**, March 2019, hit Mozambique and then brought floods to Zimbabwe and Malawi. More than 1,000 people died across the three countries, according to official counts at the time, and very large areas were flooded."
+        "**Ideas matter as much as material things.** Weapons, wealth and borders matter, but what they mean depends on shared understandings.",
+        "**Identities shape interests.** What a state wants depends on who it thinks it is: a great power, a neutral country, a member of a region or a former colony. This is [[identity-ir|identity]] in IR.",
+        "**[[norm|Norms]] shape behavior.** Shared expectations of proper conduct make some actions normal and others unthinkable.",
+        "**Actors and rules make each other.** States act within shared rules, and by acting they keep or change those rules."
       ]},
-      {ex:"**New Orleans, United States, August 2005.** Hurricane Katrina’s storm surge pushed water against the levees (flood walls and banks) that protected the city. Many failed, and about 80% of the city flooded. About 1,800 people died across the region, according to US government reports.\n\nThe official investigation found that several flood walls failed because of design and construction faults, before the water reached their tops. In June 2006, the US Army Corps of Engineers, the federal agency that designed and built the system, publicly accepted responsibility for the failures.\n\n**What this shows:** the hurricane was the hazard. Faulty flood defenses, built and approved by a named agency, turned it into a far worse disaster.", label:"Example: who was responsible in New Orleans"}
-    ]},
-    {h:"Floods", body:[
-      "Floods are the most common natural hazard in many countries. There are four main kinds:",
+      "Constructivism is often called an **approach** rather than one theory. It tells you where to look (ideas, identities, norms). It doesn’t predict which ideas will win.",
+      {h:"Your turn 1"},
+      "In your notes, write two things for each object: the **physical fact** and the **shared meaning** that makes it matter. The answers are at the start of the next part.",
+      {ol:[
+        "A line drawn on a map between two countries",
+        "A banknote",
+        "A missile owned by a close ally"
+      ]}
+     ]},
+    {h:"Anarchy is what states make of it", body:[
+      "**Answer to Your turn 1 (a model).** (1) Ink on paper, or a fence; it matters because governments and people treat it as a border. (2) Printed paper; it matters because everyone accepts it as money. (3) Metal, fuel and explosives; it feels like protection, not a threat, because the owner is seen as a friend.",
+      "In 1992 Wendt published an article in the journal *International Organization*. Its title became a slogan: “Anarchy is What States Make of It”. Realists and liberals both treated [[anarchy]] as a fixed fact with fixed effects. Wendt replied that anarchy alone tells you very little. In his view, self-help is not built into anarchy. It develops when states treat each other as threats.",
+      "In a 1999 book, *Social Theory of International Politics*, he described three “cultures” of anarchy. Each is named after a philosopher:",
+      {fig:'<svg viewBox="0 0 340 296"><rect class="d-rose" x="20" y="10" width="300" height="72" rx="8" stroke-width="2"/><text x="170" y="34" text-anchor="middle">Hobbesian culture</text><text x="170" y="54" text-anchor="middle">Others are enemies</text><text class="s" x="170" y="72" text-anchor="middle">survival by force; no limits on violence</text><rect class="d-gold" x="20" y="102" width="300" height="72" rx="8" stroke-width="2"/><text x="170" y="126" text-anchor="middle">Lockean culture</text><text x="170" y="146" text-anchor="middle">Others are rivals</text><text class="s" x="170" y="164" text-anchor="middle">compete, but accept each other’s right to exist</text><rect class="d-sage" x="20" y="194" width="300" height="72" rx="8" stroke-width="2"/><text x="170" y="218" text-anchor="middle">Kantian culture</text><text x="170" y="238" text-anchor="middle">Others are friends</text><text class="s" x="170" y="256" text-anchor="middle">disputes settled without war; mutual help</text><text class="s" x="170" y="288" text-anchor="middle">All three are anarchy: no world government.</text></svg>', alt:"Three stacked boxes. Hobbesian culture: others are enemies, survival by force, no limits on violence. Lockean culture: others are rivals who compete but accept each other’s right to exist. Kantian culture: others are friends who settle disputes without war and help each other. A note says all three are anarchy, with no world government.", cap:"Wendt’s three cultures of anarchy. The structure is the same; the shared understanding is different, so behavior is different."},
+      "Wendt argued that the modern states system has been mostly **Lockean**: states are rarely wiped off the map. He also argued that some regions have moved toward a **Kantian** culture. That is how constructivists explain the change between France and Germany. The two were enemies in three wars between 1870 and 1945. Now both are still armed, yet war between them is unthinkable.",
+      {key:"For constructivists, the same material facts can lead to very different behavior, depending on shared identities and understandings."},
+      {h:"Your turn 2"},
+      "Three invented pairs of neighbors. In your notes, name the culture of anarchy for each (Hobbesian, Lockean or Kantian), with a reason. The answers are at the start of the next part.",
+      {ol:[
+        "Their citizens cross the border freely, and disputes go to a joint court.",
+        "Each government’s official maps show the other country as part of its own land, and both plan for conquest.",
+        "They compete for trade and argue over a river, but each accepts the other as a permanent neighbor."
+      ]}
+     ]},
+    {h:"Norms: how the unthinkable changes", body:[
+      "**Answer to Your turn 2.** (1) **Kantian**: friends who settle disputes without war. (2) **Hobbesian**: each treats the other as an enemy to be destroyed. (3) **Lockean**: rivals who compete but accept each other’s right to exist.",
+      "Constructivists study how norms are born and spread. Martha Finnemore and Kathryn Sikkink (1998) described a **[[norm-life-cycle|norm life cycle]]**:",
+      {fig:'<svg viewBox="0 0 340 290"><defs><marker id="e2u22-l4-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="20" y="10" width="300" height="62" rx="8" stroke-width="2"/><text x="170" y="34" text-anchor="middle">1 · Emergence</text><text class="s" x="170" y="54" text-anchor="middle">“norm entrepreneurs” argue for a new rule</text><path class="d-ink" d="M170 74 L170 96" stroke-width="2" marker-end="url(#e2u22-l4-a)"/><text class="s" x="182" y="90">tipping point</text><rect class="d-gold" x="20" y="98" width="300" height="62" rx="8" stroke-width="2"/><text x="170" y="122" text-anchor="middle">2 · Cascade</text><text class="s" x="170" y="142" text-anchor="middle">many states adopt it, partly to fit in</text><path class="d-ink" d="M170 162 L170 184" stroke-width="2" marker-end="url(#e2u22-l4-a)"/><rect class="d-sage" x="20" y="186" width="300" height="62" rx="8" stroke-width="2"/><text x="170" y="210" text-anchor="middle">3 · Internalization</text><text class="s" x="170" y="230" text-anchor="middle">taken for granted; breaking it is shocking</text><text class="s" x="170" y="278" text-anchor="middle">Norms can also weaken or be challenged.</text></svg>', alt:"Three stages stacked with arrows. Emergence: norm entrepreneurs argue for a new rule. After a tipping point, cascade: many states adopt it, partly to fit in. Internalization: the norm is taken for granted and breaking it is shocking. A note says norms can also weaken or be challenged.", cap:"The norm life cycle (Finnemore and Sikkink, 1998). “Norm entrepreneurs” are the people and groups who first push for a new rule."}
+     ]},
+    {h:"Two norms that changed", body:[
+      {ex:"In 1900 most of Africa and much of Asia, the Pacific and the Caribbean were ruled as colonies. European governments presented empire as normal, even as a duty.\n\nEmergence: anti-colonial movements and leaders across those regions argued for [[self-determination]].\n\nCascade: after 1945, many colonies won independence. The new states joined the UN and used its [[general-assembly|General Assembly]]. In December 1960 the Assembly adopted Resolution 1514, the Declaration on the Granting of Independence to Colonial Countries and Peoples. No votes were cast against it.\n\nInternalization: today very few governments would openly defend ruling another people as a colony.\n\nMaterial changes mattered too, such as colonial powers weakened by war. But constructivists stress that the **legitimacy** of empire collapsed.", label:"Example: the end of empire’s legitimacy"},
+      "Another example is what Nina Tannenwald called the **nuclear taboo**: a widely shared sense, growing since 1945, that using nuclear weapons is unacceptable. She argued that it helps explain why they have not been used in war since then.",
+      {h:"Your turn 3"},
+      "Think of a norm from the ozone case: “governments should stop the making of chemicals that destroy the ozone layer”. In your notes, label each event with its stage: **emergence**, **cascade** or **internalization**. The answers are at the start of the next part.",
+      {ol:[
+        "1974 onward: scientists warn about CFCs, and some campaign to ban CFCs in spray cans.",
+        "In 2018 scientists found that emissions of one banned chemical had risen. It caused international alarm, and the country where the illegal production was traced tightened its enforcement.",
+        "From 1987: country after country joins the Montreal Protocol and agrees to tighter deadlines."
+      ]}
+     ]},
+    {h:"Who spreads norms?", body:[
+      "**Answer to Your turn 3.** (1) **Emergence**: experts and campaigners argue for a new rule. (2) **Internalization**: breaking the rule caused shock, and the government responded. That shows the norm is taken for granted. (3) **Cascade**: many states adopt the norm after a tipping point.",
+      "Norms don’t spread by themselves. Constructivists look at the people who carry them:",
       {list:[
-        "**River floods**, when long or heavy rain, or melting snow, fills a river above its banks.",
-        "**Flash floods**, when very heavy rain falls in a short time, often in hilly or dry areas. Water rises within minutes or hours.",
-        "**Coastal floods**, from storm surge or very high tides.",
-        "**Urban floods**, when rain falls faster than roads, roofs and drains can carry it away."
+        "**Experts.** Peter Haas used the term [[epistemic-community|epistemic community]] for a network of experts who share knowledge and push governments to act on it. Atmospheric scientists who studied ozone are a classic example.",
+        "**Movements and organizations.** Anti-colonial movements, human rights groups and UN bodies argued for new norms in public.",
+        "**Regions that adapt.** Norms don’t simply travel from powerful countries to others. Amitav Acharya (2004) showed how Southeast Asian states adapted outside ideas to fit local beliefs. He called this **norm localization**."
       ]},
-      "Human choices often make floods worse. Concrete, asphalt and roofs stop rain from soaking into the ground, so water runs off faster. Clearing forests upstream does the same. Building homes on floodplains puts more people and property in the water’s path. On the other hand, wetlands, forests and floodplains left open can store water and slow it down.",
-      "Derna is a clear case. The rain was extreme, but the deaths were made far worse by dams that had not been repaired, despite years of warnings.",
-      {table:[["", "Derna, Libya, September 2023"], ["Hazard", "Extreme rain from Storm Daniel"], ["What failed", "Two dams above the city, built in the 1970s"], ["Warnings", "Engineers, and a study published in 2022, had warned that the dams needed repair"], ["Accountability", "In July 2024, a Libyan court sentenced 12 officials to prison"]]},
-      "In 2022, record monsoon rains and melting glaciers caused floods in **Pakistan**. According to the United Nations, they covered about a third of the country, affected more than 33 million people, and killed about 1,700."
-    ]},
-    {h:"Droughts and heat waves", body:[
-      "A [[drought]] is a long period with much less water than normal. Scientists describe three kinds, which often follow each other:",
-      {table:[["Kind","What is short"],["Meteorological drought","Rain is well below normal"],["Agricultural drought","Soil is too dry for crops and pasture"],["Hydrological drought","Rivers, lakes, reservoirs and groundwater are low"]]},
-      "In the Horn of Africa, the rains failed five seasons in a row from late 2020 to early 2023, according to the WMO. Ethiopia, Kenya and Somalia were among the countries most affected, and millions of people faced hunger.",
-      "A drought is a hazard; a famine is a human disaster. The economist {{amartya-sen|Amartya Sen}} showed in *Poverty and Famines* (1981) that many famines happened even when there was enough food in the country. People starved because they lost the means to get food: their jobs, their animals or the money to pay higher prices. Conflict, high prices and slow or blocked aid often decide whether a drought becomes a famine.",
-      "A [[heat-wave|heat wave]] is a period of unusually hot weather, often with hot nights, lasting several days. Heat waves are among the deadliest hazards, but the deaths are often not seen at the time. People die at home from heat stress, heart and lung problems. In the summer of 2003, a heat wave in Europe was linked to more than 70,000 extra deaths, according to a study by Jean-Marie Robine and colleagues (2008).",
-      "Those most at risk include older people, babies, people with some illnesses, people who live alone, outdoor workers and people without cooling. Cities are often several degrees hotter than the countryside around them, because concrete and asphalt store heat and there are fewer trees. This is called the **urban heat island**.",
-      {key:"Tropical cyclones bring wind, rain and storm surge. Floods, droughts and heat waves are made worse or better by human choices, such as paving land, building flood defenses, or how food and aid reach people."}
-    ]},
-    {h:"Where you’ll see this", body:[
-      "Weather and water hazards appear in tools many people use.",
-      {table:[["Where", "What it shows"], ["Hurricane forecasts from national weather services", "A map of a storm’s possible track, which many weather apps and news programs show"], ["Heat warnings", "Many weather services now issue heat warnings, often with color-coded levels. Some cities open cooling centers."], ["Flood maps", "Official flood maps, made by government agencies in many countries, show which areas are at risk"], ["Drought maps", "The US Drought Monitor publishes a new map of drought across the United States every week"]]}
-    ]},
-    {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["Typhoons are stronger than hurricanes.","They are the same kind of storm, with different names in different oceans."],["Wind is the main killer in a tropical cyclone.","Storm surge and flooding have often caused most deaths."],["Drought causes famine.","Drought is a hazard. Whether people starve depends on incomes, prices, conflict and aid, as Amartya Sen showed."],["Heat waves are uncomfortable but not deadly.","Heat waves can kill thousands, mostly older and isolated people, often unseen at home."],["Floods are purely natural events.","Building on floodplains, paving land and failing flood defenses can make floods much worse."]]}
-    ]},
+      "A clear example of local norms is the **ASEAN Way**. Five Southeast Asian states (Indonesia, Malaysia, the Philippines, Singapore and Thailand) founded the Association of Southeast Asian Nations in August 1967. Several had recent disputes with each other. Instead of rivalry, the group built habits: non-interference in each other’s internal affairs, decisions by consensus, quiet diplomacy, and no use of force against each other.",
+      "Acharya (*Constructing a Security Community in Southeast Asia*, 2001) and others argue that these shared norms helped create a regional identity. In their view, the norms made war between members far less likely. Critics, including some constructivists, see a cost. The same norm of non-interference has made it hard for [[asean|ASEAN]] to respond firmly to crises inside member states. Unit 23 looks at ASEAN as an organization."
+     ]},
+    {h:"Both cases, and what critics say", body:[
+      "**October 1962.** Why were Soviet missiles in Cuba treated as intolerable? US missiles in Turkey were also close to the other side’s border, yet US leaders treated them as normal. Jutta Weldes (*Constructing National Interests*, 1999) argued that the answer lies in how US officials understood their country’s identity and role. It also lies in how they saw Cuba’s place in “their” hemisphere. The material facts were similar; the **meanings** were different.",
+      "**The ozone treaty.** For decades CFCs were seen as “wonder chemicals”: safe, cheap and useful. Scientists’ work changed what they meant. They became pollutants that harm everyone. A constructivist points to that change in meaning, carried by an epistemic community, as a main reason governments acted.",
+      "**What the lens misses.** It explains why the missiles seemed intolerable better than why the crisis ended as it did; the final bargain looks more realist. In the ozone case, it can underplay money: substitutes and a fund also made the change affordable.",
+      {table:[
+        ["Critics say","Constructivists reply"],
+        ["Ideas are hard to measure","Documents, speeches and interviews can show them"],
+        ["Explanations come after the fact","Careful case studies can test them"],
+        ["It doesn’t say which ideas will win","It explains change that material theories miss"]
+      ]},
+      {key:"Constructivism asks what shared ideas make possible. The same weapons, chemicals or borders can mean very different things, and meanings can change."}
+     ]},
     {h:"Key terms", body:[
-      {terms:["tropical-cyclone","storm-surge","drought","heat-wave"]}
-    ]}
+      {terms:["constructivism","identity-ir","norm","norm-life-cycle","social-construction","epistemic-community"]}
+     ]}
    ],
    try:[
-    {id:"e2u22-l9-x1", after:3, type:"match", q:"Match each storm to the name NOAA’s system would give it.", pairs:[
-      ["A storm with 150 km/h winds east of the Philippines","Typhoon","The northwest Pacific uses “typhoon”."],
-      ["A storm with 150 km/h winds in the Caribbean","Hurricane","The North Atlantic, including the Caribbean, uses “hurricane”."],
-      ["A storm with 150 km/h winds in the Bay of Bengal","Tropical cyclone","The Indian Ocean uses “tropical cyclone” or “cyclone”."],
-      ["A storm with 150 km/h winds near Fiji","Tropical cyclone (South Pacific)","The South Pacific also uses “tropical cyclone”."]
+    {id:"e2u22-l4-x1", after:1, type:"mcq", q:"What did Wendt mean by “anarchy is what states make of it”?", options:[
+      {t:"Anarchy’s effects depend on ideas that states share and can change.", ok:true, why:"Right. The lack of a world government has no fixed effect. Whether states treat each other as enemies, rivals or friends depends on shared understandings they create. Wendt argued that self-help is not built into anarchy; it grows from how states interact and see each other."},
+      {t:"States can simply vote to create a world government whenever they like.", why:"Wendt wasn’t talking about a world government. His three cultures are all forms of anarchy."},
+      {t:"Anarchy means chaos, and states make it worse by fighting.", why:"In IR, anarchy means no government above states, not chaos. Wendt’s point was that anarchy can be friendly or hostile."},
+      {t:"Power and weapons don’t exist; only ideas are real.", why:"Constructivists accept that weapons and wealth are real. They argue that what they mean depends on shared ideas."}
     ]},
-    {id:"e2u22-l9-x2", after:3, type:"mcq", q:"Why do tropical cyclones almost never form right on the equator?", options:[
-      {t:"The sea there is too cold", why:"Equatorial seas are warm enough. The missing ingredient is spin."},
-      {t:"The spin from the Earth’s rotation is close to zero there", ok:true, why:"Right. Without that spinning effect, the inflowing air doesn’t organize into a rotating storm."},
-      {t:"There is not enough water vapor in the air", why:"The air near the equator is very moist. Spin, not moisture, is what is missing."},
-      {t:"Mountains on the equator break them up", why:"Most of the equator is ocean. The reason is the very weak spinning effect there."}
+    {id:"e2u22-l4-x2", after:1, type:"sort", q:"Is each explanation more typical of realism or constructivism?", buckets:["Realism","Constructivism"], items:[
+      {t:"The two countries don’t fear each other’s armies because they see each other as part of the same community.", b:1, why:"Explaining the absence of fear through shared identity is constructivist."},
+      {t:"The country armed because its neighbor’s military power was growing.", b:0, why:"Responding to the distribution of power is the realist explanation."},
+      {t:"Colonial rule ended partly because it came to be seen as illegitimate.", b:1, why:"A change in shared beliefs about legitimacy is a constructivist explanation."},
+      {t:"Small states sided with the strongest power to stay safe.", b:0, why:"Alliance choices driven by power and safety are realist explanations."},
+      {t:"A government refused an option because it was “not the kind of country that does that”.", b:1, why:"Ruling out options because of identity and norms is constructivist."},
+      {t:"Leaders backed down because the other side could do more damage.", b:0, why:"Explaining outcomes through relative capabilities is realist."}
     ]},
-    {id:"e2u22-l9-x3", after:3, type:"number", q:"A storm’s center is **300 km** from a coast and moving toward it at **20 km/h**. How many hours until the center reaches the coast?", answer:15, tol:0.1, unit:"hours", why:"Time = distance ÷ speed = 300 ÷ 20 = **15 hours**. Dangerous winds and rain arrive earlier, because they extend far from the center.", wrongs:[{v:6000, tol:1, why:"You multiplied. To find the time, divide the distance by the speed."},{v:0.067, tol:0.005, why:"You divided speed by distance. Time = distance ÷ speed."}]},
-    {id:"e2u22-l9-x4", after:5, type:"sort", q:"Does each choice usually make floods **worse** or **less severe**?", buckets:["Worse","Less severe"], items:[
-      {t:"Paving large areas with concrete and asphalt", b:0, why:"Rain can’t soak in, so it runs off faster into rivers and drains."},
-      {t:"Keeping wetlands along a river", b:1, why:"Wetlands store water and slow it down."},
-      {t:"Building new homes on a floodplain", b:0, why:"More people and property are put in the water’s path."},
-      {t:"Planting forests on hills upstream", b:1, why:"Trees and soil hold water and slow runoff."},
-      {t:"Flood walls built with design faults", b:0, why:"Faulty defenses can fail, as in New Orleans in 2005."}
+    {id:"e2u22-l4-x8", after:1, type:"explain", q:"Two pairs of neighboring states have similar armies. One pair leaves its border almost unguarded; the other pair is arming fast. Use Wendt’s idea that ‘anarchy is what states make of it’ to explain the difference.", size:"4–5 sentences", model:"Realists and liberals treat anarchy as a fixed fact that pushes all states in similar ways. Wendt argued that what anarchy means depends on the shared ideas and identities that states create through interaction. The same material facts can lead to very different behavior. Neighbors with similar armies may see each other as friends and leave their border open. Or they may see each other as enemies and arm. Wendt described three cultures of anarchy: Hobbesian (enemies), Lockean (rivals) and Kantian (friends). These understandings are made by people, so they can also change. Some regions have moved toward the Kantian culture.", points:["Contrasts Wendt with the view that anarchy has fixed effects", "Explains that shared ideas and identities shape how states see each other", "Applies this to the two pairs of states", "Mentions the three cultures or that these understandings can change"]},
+    {id:"e2u22-l4-x3", after:3, type:"order", q:"Put the stages of the norm life cycle in order, using the end of empire as the example.", items:[
+      {t:"Anti-colonial leaders and movements say that peoples have a right to self-determination.", why:"Emergence: norm entrepreneurs make the case for a new standard."},
+      {t:"After 1945, many colonies win independence and join the UN.", why:"Cascade: after the tipping point, more and more states hold the new view."},
+      {t:"In 1960 the UN General Assembly adopts Resolution 1514 with no votes against.", why:"Still the cascade: the norm has spread so far that no state votes against it."},
+      {t:"Almost no government openly defends colonial rule.", why:"Internalization: the norm is taken for granted."}
     ]},
-    {id:"e2u22-l9-x5", after:7, type:"mcq", q:"Two neighboring regions have the same drought. In one, many people go hungry; in the other, almost no one does. Which explanation fits Amartya Sen’s work best?", options:[
-      {t:"The hungry region simply grew less food", why:"Sen showed that famines often happen even when enough food exists. The question is who can get it."},
-      {t:"People there lost incomes or couldn’t pay higher prices, and aid didn’t reach them", ok:true, why:"Right. Sen’s point is that famine depends on people’s means of getting food: jobs, animals, prices and aid."},
-      {t:"Droughts always cause famine, so the second region must really have had more rain than reported", why:"The question says both had the same drought. Drought does not always lead to famine."},
-      {t:"The second region had better weather forecasts", why:"Forecasts help, but Sen’s focus was on incomes, prices and access to food."}
+    {id:"e2u22-l4-x7", after:4, type:"spot", q:"A student’s paragraph on constructivism. Tap the claims that are wrong.", ask:"wrong", parts:[
+      "Constructivism became prominent in IR from around 1990. ",
+      {t:"Constructivists argue that identities shape what states want.", flag:false, why:"Fine. Identity shaping interests is a core constructivist claim."},
+      " ",
+      {t:"Constructivists deny that weapons and money are real.", flag:true, why:"They accept material facts. They argue that what those facts mean depends on shared understandings."},
+      " ",
+      {t:"Wendt argued that self-help is not built into anarchy.", flag:false, why:"Fine. That is the point of “anarchy is what states make of it”."},
+      " ",
+      {t:"Because norms are ideas, they can never change state behavior.", flag:true, why:"Constructivists argue the opposite. Norms such as the rejection of colonial rule have changed behavior deeply."},
+      " ",
+      {t:"Norms only ever spread from powerful Western states to everyone else.", flag:true, why:"Acharya’s work on norm localization and the role of anti-colonial movements show that norms can come from many places and be reshaped by them."}
     ]},
-    {id:"e2u22-l9-x6", after:7, type:"explain", q:"Explain to a friend why a heat wave can be more dangerous than it looks, and who is most at risk.", size:"3–4 sentences", prompt:"Heat waves often kill…", model:"Heat waves often kill people at home, through heat stress and heart and lung problems, so the deaths are not always noticed at the time. In Europe in 2003, a heat wave was linked to more than 70,000 extra deaths. Older people, babies, people who are ill or live alone, outdoor workers and people without cooling are most at risk. Cities can be hotter than the countryside because concrete stores heat.", points:["Says heat deaths often happen unseen, at home", "Gives a real example or a sense of scale", "Names at least two at-risk groups", "Mentions the urban heat island or hot nights"]}
+    {id:"e2u22-l4-x9", after:4, type:"mcq", q:"Which criticism of the ASEAN Way does the lesson report, even from some constructivists?", options:[
+      {t:"Non-interference makes it hard to respond firmly to crises inside members.", ok:true, why:"Right. The same norm that helped keep peace between members can stop the group from acting on problems inside a member state."},
+      {t:"It has led members into frequent wars with each other.", why:"Supporters argue the opposite: its norms made war between members far less likely."},
+      {t:"It was imposed on Southeast Asia by a distant great power.", why:"The ASEAN Way grew from the members’ own habits. Acharya studied it as an example of local norms."},
+      {t:"It requires members to vote by simple majority on every issue.", why:"The ASEAN Way stresses consensus, not majority voting."}
+    ]}
    ],
-   apply:{
-    intro:"These tasks use official forecasts and hazard information. Choose any region; you don’t need to share where you live.",
-    tasks:[
-     {t:"Follow a tropical cyclone forecast", how:[
-       "Open the website of a regional storm center. There are centers in the United States, India and Fiji, for example.",
-       "If there is an active storm, find its name, wind speed and forecast track. If not, read the center’s guide to its warning levels.",
-       "Write how the forecast shows uncertainty about the track."
-     ], write:"Center… storm or guide… what the cone or warnings show… how uncertainty is shown…"},
-     {t:"Read a flood map", how:[
-       "Search for an official flood hazard map for any city you choose, from a national or local agency.",
-       "Find areas at high risk, and write what kinds of land use are in them (homes, farms, roads).",
-       "Write one change that could reduce the risk."
-     ], write:"City and agency… high-risk areas… land use… one change…"},
-     {t:"Check a heat action plan", how:[
-       "Search for a city’s or country’s heat action plan or heat-health warning system, for example in India, France or Australia.",
-       "Write who it says is most at risk and what it asks people and officials to do."
-     ], write:"Plan… groups at risk… actions for people… actions for officials…"}
-    ],
-    proof:"Your notes show a storm forecast or warning guide that you read. They name the high-risk areas on an official flood map. They list the main points of one heat action plan."
-   },
+   apply:{intro:"Notice ideas, identities and norms in action. Use public sources only.", tasks:[
+     {t:"Find an identity at work", how:["Find a speech or statement by a government leader on foreign policy. Official government websites often publish them.","Copy one phrase where the leader describes what kind of country theirs is (“a peaceful nation”, “a bridge between regions”, “a defender of…”).","Write how that identity might make some policies seem natural and others unthinkable."], write:"The speech… The identity phrase… Policies it makes natural… Policies it rules out…"},
+     {t:"Trace a norm", how:["Choose a norm in world politics. For example, against using child soldiers, for protecting refugees, or against colonial rule.","Look up when it began to be argued for, and by whom.","Note one sign of a cascade (a treaty, resolution or wave of adoptions) and one sign that it is or isn’t internalized today."], write:"The norm… Who argued for it first… Sign of a cascade… Internalized? Evidence…"}
+   ], proof:"Notes on one leader’s identity language and its effects, and one norm traced through its life cycle."},
    read:[
-    {book:"pgeol", where:"Chapter 13 “Streams and Floods”, sections 13.2 “Drainage Basins” and 13.5 “Flooding”", note:"Read them after this lesson. The book does not cover tropical cyclones, droughts or heat waves; this lesson does."}
+    {book:"eirt", where:"Chapter 4 “Constructivism” (Sarina Theys)", note:"Read it after this lesson: it adds the different branches of constructivism and an example."},
+    {book:"ospol", where:"Chapter 14, section 14.6 “The Liberal and Social Worldview”, part on constructivism", note:"A short, gentle introduction to constructivism and norms."}
    ]
   },
-  /* ===================== LESSON 10 · Hazard, risk and disaster ===================== */
-  {id:"e2u22-l10", title:"Hazard, risk and disaster: why the same event harms some places more", minutes:80,
-   hook:{q:"In 2010, Haiti had a magnitude 7.0 earthquake and Chile had a magnitude 8.8, which released about 500 times more energy. Where did more people die?", options:["Chile, because its earthquake was far larger","Haiti, by a very large margin","About the same number in each","Neither: both countries had very few deaths"], answer:1, reveal:"**Haiti, by a very large margin.** In Haiti, official estimates put the deaths at more than 200,000, although estimates differ widely. In Chile, at least 521 people were killed, according to the USGS. The hazard was bigger in Chile, but the disaster was far worse in Haiti. This lesson explains why, using the ideas of exposure and vulnerability, and asks who is responsible."},
+  /* ===================== LESSON 8 · The English School ===================== */
+  {id:"e2u22-l9", title:"The English School: a society of states", minutes:85,
+   hook:{q:"During the Cold War, did the United States and the Soviet Union keep embassies in each other’s capitals?", options:["Yes, for the whole Cold War","No, not between 1947 and 1991","Only after the 1962 crisis","Only at the United Nations in New York"], answer:0, reveal:"**Yes.** The two governments had exchanged ambassadors in 1933, and they kept their embassies open through the whole Cold War, even at its worst moments. Bitter rivals still followed shared rules about diplomats. For one group of scholars, the English School, rules like these show that states form a kind of society, even without a government above them."},
    goals:[
-     "Tell a hazard from a disaster, using the UN’s definitions",
-     "Explain disaster risk with three ideas: hazard, exposure and vulnerability. Use them to compare places",
-     "Explain why the same kind of event harms some places far more, naming responsibility where the record shows it",
-     "Describe the Sendai Framework for Disaster Risk Reduction 2015–2030: its goal, targets and priorities"
+     "Tell an international system from an international society, in Hedley Bull’s sense",
+     "Name the institutions of international society and spot them in the news",
+     "Place the English School between realism and liberalism using Martin Wight’s three traditions",
+     "Explain the pluralist–solidarist debate and the critique of the “expansion” story"
    ],
    learn:[
-    {h:"Rousseau’s question", body:[
-      {lead:"On the morning of November 1, 1755, a great earthquake struck Lisbon, the capital of Portugal."},
-      "It was a church holiday, and many people were at Mass. The shaking brought down churches and houses. A tsunami then swept in from the sea, and fires burned for hours. Tens of thousands of people died, although estimates differ widely.",
-      "Across Europe, writers asked why. The French writer Voltaire wrote a poem asking how a good God could allow such suffering.",
-      "In 1756, the Geneva-born writer Jean-Jacques Rousseau answered him in a letter. The harm, Rousseau argued, was much worse because so many people lived crowded together in the city. If people had lived more spread out, far fewer would have been hurt.",
-      "Rousseau’s main idea is the main idea of this lesson: the harm a hazard does depends on people’s decisions."
-    ]},
-    {h:"A hazard is not a disaster", body:[
-      {lead:"An earthquake in an empty desert harms no one. The same earthquake under a crowded city can kill thousands."},
-      "The UN Office for Disaster Risk Reduction (UNDRR) gives the standard definitions. A [[natural-hazard|hazard]] is an event or process that **may** cause harm. The harm can be deaths, injuries, damage to property, or harm to society or nature. A **disaster** is a serious disruption of a community or society. It happens when a hazard meets people and places that are exposed and vulnerable, and it causes losses.",
-      "So an earthquake, a storm or a drought is a hazard. It becomes a disaster only when it meets people who are in its way and can’t cope with it. For this reason, many disaster researchers and UNDRR itself avoid the phrase “natural disaster”. The hazard may be natural, they argue, but the disaster is shaped by human decisions: where people live, how they build, and who is prepared.",
-      "Rousseau made this point about Lisbon in 1756. In 1945, the US geographer Gilbert F. White put it another way: floods are “an act of God”, but flood losses are largely “an act of man”.",
-      {tip:"When you read “natural disaster” in the news, try saying “a disaster caused by a natural hazard” instead. It reminds you to ask what people did, or failed to do."}
-    ]},
-    {h:"Disaster risk: three ingredients", body:[
-      "UNDRR describes [[disaster-risk|disaster risk]] as the possible losses of life, health and property in a given period. It is estimated from four things: hazard, exposure, vulnerability and capacity. A short way to show the idea is:",
-      {key:"Disaster risk = hazard × exposure × vulnerability (reduced by capacity)"},
-      {list:[
-        "**Hazard**: how likely and how strong the event is. Is this a place of big earthquakes, frequent cyclones or regular droughts?",
-        "[[hazard-exposure|Exposure]]: the people, homes, roads, farms and other things in harm’s way. A cyclone over an empty sea has no exposure.",
-        "[[disaster-vulnerability|Vulnerability]]: how easily those people and things are harmed. UNDRR says it comes from physical, social, economic and environmental conditions. Weak buildings, poverty, poor health, no insurance, conflict and missing information all raise it.",
-        "**Capacity**: the strengths that reduce harm, such as warning systems, trained responders, strong buildings and savings."
+    {h:"Order without a government", body:[
+      {lead:"Why is there so much order in a world with no government?"},
+      "The **[[english-school|English School]]** is a group of scholars, many of them based in Britain from the late 1950s. Their question falls between realism and liberalism. Realists stress conflict; liberals stress cooperation. The English School asks how states keep a working order even when they compete.",
+      "Its classic text is Hedley Bull’s *The Anarchical Society* (1977). Bull, an Australian who taught in Britain, separated two things:",
+      {table:[
+        ["","International system","International society"],
+        ["What it is","States interact enough to affect each other’s plans","States see themselves as bound by common rules and share common institutions"],
+        ["Everyday picture","Strangers on a crowded road","Neighbors who follow and defend shared rules"],
+        ["Example","Rival empires that trade and fight but recognize no common rules","States that exchange ambassadors, sign treaties and accept each other’s sovereignty"]
       ]},
-      {fig:'<svg viewBox="0 0 340 320"><text x="170" y="20" text-anchor="middle">The disaster risk triangle</text><path class="d-panel" d="M170 50L320 260L20 260Z" stroke-width="2"/><path class="d-ink" d="M170 50L320 260L20 260Z" fill="none" stroke-width="2.5"/><circle class="d-rose" cx="170" cy="50" r="26" stroke-width="2"/><text x="170" y="55" text-anchor="middle">Hazard</text><circle class="d-gold" cx="50" cy="256" r="42" stroke-width="2"/><text class="s" x="50" y="260" text-anchor="middle">Exposure</text><circle class="d-lup" cx="290" cy="256" r="46" stroke-width="2"/><text class="s" x="290" y="260" text-anchor="middle">Vulnerability</text><text x="170" y="190" text-anchor="middle">RISK</text><text class="s" x="170" y="212" text-anchor="middle">shrinks if any corner shrinks</text><text class="s" x="170" y="314" text-anchor="middle">Capacity (warnings, strong buildings) reduces risk</text></svg>', alt:"A triangle with Hazard at the top corner, Exposure at the bottom left and Vulnerability at the bottom right. Inside is the word RISK, with the note: shrinks if any corner shrinks. Below, a line says capacity, such as warnings and strong buildings, reduces risk.", cap:"Risk needs all three ingredients. Reduce any one of them, and the risk falls."},
-      "The multiplication sign is a way of thinking, not an exact formula. It shows one important point: if any ingredient is close to zero, the risk is close to zero. You usually cannot change the hazard. You can often change exposure and vulnerability.",
-      {ex:"A teacher gives each ingredient a score from 1 (low) to 5 (high) to compare two towns. These are made-up classroom scores, not a real index.\n\n**Town A:** hazard 4, exposure 5, vulnerability 2. Risk score = 4 × 5 × 2 = **40**.\n**Town B:** hazard 4, exposure 5, vulnerability 4. Risk score = 4 × 5 × 4 = **80**.\n\nThe towns face the same hazard and have the same number of people exposed. Town B’s risk is twice Town A’s only because its people and buildings are more vulnerable. Halving Town B’s vulnerability, for example by enforcing building codes, would halve its risk score.", label:"Example: comparing risk"}
-    ]},
-    {h:"Haiti and Chile, 2010", body:[
-      {ex:"**Haiti, January 12, 2010.** A magnitude 7.0 earthquake struck about 25 km from the capital, Port-au-Prince, at a shallow depth. Estimates of the deaths differ widely, which is common after very large disasters. The Haitian government’s official figure was first about **222,000** and was later raised to about **316,000**. Some independent studies estimated far fewer. Either way, it was one of the deadliest earthquakes of modern times, and more than a million people lost their homes.\n\n**Chile, February 27, 2010.** A magnitude 8.8 earthquake, with about 500 times more energy, struck offshore. It shook a long stretch of the country and caused a tsunami. According to the USGS, **at least 521 people were killed** and 56 were missing.", label:"Case: two earthquakes in 2010"},
-      "Why such a difference? The hazard was larger in Chile. The difference was in exposure and, above all, vulnerability.",
+      "So an [[international-society|international society]] is more than contact. Its members accept that rules bind them, even when they break some of them.",
+      {h:"Your turn 1"},
+      "Go back to the 1962 crisis (Lesson 2). In your notes, list **two** things that show an international society at work, and **one** thing that looks more like a bare system. The answer is at the start of the next part."
+     ]},
+    {h:"The institutions of international society", body:[
+      "**Answer to Your turn 1 (a model).** Society: the two governments kept talking through ambassadors and letters; they debated in the UN Security Council; U Thant acted as a go-between. System: the arming and threats, such as the missiles and the naval quarantine.",
+      "Bull argued that international society rests on **institutions** in a broad sense. He did not mean only organizations. He meant deep, shared practices. He named five:",
       {list:[
-        "**Building codes.** Chile has had strict seismic building codes for decades, updated after its many large earthquakes, and it enforced them for most large buildings. In Haiti, there was no national building code in force before 2010, and many concrete buildings were designed only to carry their own weight, not to resist earthquake shaking.",
-        "**Exposure.** Haiti’s earthquake struck close to a crowded capital, where many people lived in densely packed, self-built homes.",
-        "**Poverty and governance.** Haiti was the poorest country in the Americas. Its government had limited capacity to inspect buildings or respond. Historians and economists link this poverty to a long history. From 1825, France forced Haiti to make large payments in return for recognizing its independence. There were also foreign interventions and decades of political instability. How much weight each cause deserves is debated."
+        "**Diplomacy**: sending envoys, talking and negotiating, under agreed rules. See [[diplomacy]].",
+        "**International law**: treaties and customs that states accept as binding. See [[international-law|international law]].",
+        "**The balance of power**: a shared interest in stopping any one state from dominating.",
+        "**Great powers’ special responsibilities**: the strongest states are expected to help manage order.",
+        "**War**, fought within agreed limits: even war has rules, such as how prisoners must be treated."
       ]},
-      "Chile’s outcome was not perfect. Its tsunami warning was confused on the night of the earthquake, and officials were later investigated over warnings that were withdrawn. But its buildings mostly stood."
-    ]},
-    {h:"Türkiye and Syria, 2023: the cost of unenforced rules", body:[
-      "On February 6, 2023, two large earthquakes, of magnitude 7.8 and 7.5 according to the USGS, struck southern Türkiye and northern Syria within hours of each other. More than 50,000 people died in Türkiye and thousands more in Syria, according to the two countries’ authorities. In Syria, years of war had already damaged buildings, hospitals and services, and aid had trouble reaching people.",
-      "Türkiye had modern earthquake building codes on paper. Engineers who studied the damage found that many collapsed buildings did not follow them. For years, governments had also passed **construction amnesties**: laws that let owners register buildings that broke the rules by paying a fee, without making them safer. Engineers had warned that such buildings would fail. After the earthquakes, Turkish prosecutors opened cases against hundreds of builders and others linked to collapsed buildings.",
-      "The World Bank estimated the direct physical damage in Türkiye at more than **34 billion US dollars**.",
-      {warn:"Holding people accountable means naming decisions and who made them, with evidence. Examples are governments that did not enforce codes, companies that cut corners, and agencies whose defenses failed. It never means blaming the victims, or a whole people, for a disaster."}
-    ]},
-    {h:"The Sendai Framework", body:[
-      "Governments have agreed on a shared plan to reduce disaster risk. It is called the [[sendai-framework|Sendai Framework for Disaster Risk Reduction 2015–2030]]. Governments adopted it on **March 18, 2015**, at a UN world conference in Sendai, Japan. The UN General Assembly then endorsed it. It replaced the earlier Hyogo Framework for Action (2005–2015).",
-      "Its goal is to **prevent new disaster risk and reduce existing risk**. It has **seven global targets**, checked with 38 indicators. Four targets aim to reduce harm. They cover deaths, people affected, money lost, and damage to schools, hospitals and other key services. Three targets aim to increase action. They ask for more national and local plans, more help for developing countries, and more early warnings and risk information.",
-      {table:[["Priority for action","In plain words"],["1. Understanding disaster risk","Know your hazards, who is exposed and who is vulnerable"],["2. Strengthening disaster risk governance","Clear laws, plans and responsibilities"],["3. Investing in disaster risk reduction for resilience","Spend on safer buildings, land planning and protection"],["4. Enhancing disaster preparedness","Be ready to respond, and “build back better” afterwards"]]},
-      "The framework is voluntary: it is not a binding treaty. Supporters say it changed the focus from responding to disasters to preventing them. Critics, including some researchers and citizens’ groups, say progress on cutting economic losses has been slow. They also say money for prevention is still small next to spending on response. Both points appear in UN reviews of its progress.",
-      {h:"Building back better in 1755"},
-      "Lisbon also gives an early example of “build back better”. The king’s chief minister, later known as the Marquis of Pombal, led the rebuilding of the city center, the Baixa. The new buildings were designed to stand up to shaking. The builders even tested small wooden models by marching soldiers around them.",
-      {table:[["", "Lisbon’s rebuilding after 1755"], ["Who led it", "The king’s chief minister, later the Marquis of Pombal"], ["Streets", "Wide, straight streets in a grid, in place of narrow lanes"], ["Buildings", "Designed to resist shaking, and tested with small wooden models"], ["Today", "The rebuilt Baixa is still the center of Lisbon"]]},
-      {key:"A hazard becomes a disaster when it meets exposed and vulnerable people. Risk can be reduced by reducing exposure and vulnerability, and decisions that raise them, such as unenforced building codes, have people responsible for them."}
-    ]},
-    {h:"Where you’ll see this", body:[
-      "Disaster risk is measured and mapped, and much of that information is free.",
-      {table:[["Tool", "Who runs it", "What it shows"], ["**Country risk indexes**", "International organizations and research centers", "A risk score for each country, built from hazard, exposure and vulnerability: the ideas of this lesson"], ["**Hazard maps**", "Government agencies and development banks", "The level of hazards such as floods and earthquakes in different areas"], ["**Sendai progress reports**", "Governments, through the UN", "How countries report progress on the seven Sendai targets"]]},
-      "When you read about a disaster in the news, try asking Rousseau’s question: what did people build, where, and who decided?"
-    ]},
-    {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["The biggest hazards always cause the biggest disasters.","Haiti’s smaller earthquake killed far more people than Chile’s larger one. Vulnerability and exposure made the difference."],["Disasters are purely natural and nobody’s fault.","The hazard may be natural, but the harm depends on human decisions. Some failures have named people responsible."],["Poor countries suffer more because of their people.","Vulnerability comes from conditions such as poverty, weak rules and conflict. It never comes from the character of a people."],["Risk can be reduced only by stopping the hazard.","Most hazards can’t be stopped. Reducing exposure and vulnerability lowers risk."],["The Sendai Framework is a binding treaty with penalties.","It is a voluntary agreement with targets that countries report on."]]}
-    ]},
+      {ex:"Under the 1961 Vienna Convention on Diplomatic Relations, the host country’s police cannot enter an embassy without the ambassador’s consent. Diplomats cannot be tried in the host country’s courts unless their own government gives up that protection. Governments keep these rules even with countries they dislike, because they want their own diplomats protected. For the English School, everyday rules like these show a society of states at work.", label:"Example: why embassies are protected"},
+      {h:"Your turn 2"},
+      "Invented news items. In your notes, name which of Bull’s five institutions each one shows. The answers are at the start of the next part.",
+      {ol:[
+        "Two governments that are not on speaking terms still let their ambassadors meet in secret.",
+        "A court ruling settles where the sea border between two countries lies, and both accept it.",
+        "Several states form an alliance so that a rising power cannot dominate their region.",
+        "The five permanent members of the UN Security Council hold extra talks on a crisis.",
+        "An army releases prisoners of war at the end of a conflict, as the rules of war require."
+      ]}
+     ]},
+    {h:"Three traditions", body:[
+      "**Answer to Your turn 2.** (1) Diplomacy. (2) International law. (3) The balance of power. (4) Great powers’ special responsibilities. (5) War fought within agreed limits.",
+      "Martin Wight, another founder, described three traditions of thought about world politics. He named each one after thinkers. The middle one is named after **Grotius**, a Dutch lawyer of the 1600s who wrote about the laws of war and peace. The English School places itself in this middle tradition:",
+      {table:[
+        ["Tradition","Picture of world politics","Close to"],
+        ["Realist (Hobbes, Machiavelli)","A state of war","Realism"],
+        ["Rationalist (Grotius)","A society of states with shared rules","The English School"],
+        ["Revolutionist (Kant)","A community of humankind","Liberal cosmopolitanism (one human community)"]
+      ]},
+      {fig:'<svg viewBox="0 0 340 150"><defs><marker id="e2u22-l9-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><path class="d-ink" d="M20 40 L320 40" stroke-width="2" marker-start="url(#e2u22-l9-a)" marker-end="url(#e2u22-l9-a)"/><circle class="d-rose" cx="40" cy="40" r="10" stroke-width="2"/><circle class="d-gold" cx="170" cy="40" r="10" stroke-width="2"/><circle class="d-sage" cx="300" cy="40" r="10" stroke-width="2"/><text x="40" y="76" text-anchor="middle">Realist</text><text class="s" x="40" y="94" text-anchor="middle">a state</text><text class="s" x="40" y="110" text-anchor="middle">of war</text><text x="170" y="76" text-anchor="middle">Rationalist</text><text class="s" x="170" y="94" text-anchor="middle">a society of states</text><text class="s" x="170" y="110" text-anchor="middle">(English School)</text><text x="300" y="76" text-anchor="middle">Revolutionist</text><text class="s" x="300" y="94" text-anchor="middle">one human</text><text class="s" x="300" y="110" text-anchor="middle">community</text><text class="s" x="170" y="142" text-anchor="middle">Martin Wight’s three traditions</text></svg>', alt:"A line with three points. On the left, Realist: a state of war. In the middle, Rationalist: a society of states, the English School. On the right, Revolutionist: one human community.", cap:"The English School sees itself in the middle: more order than realists expect, less unity than revolutionists hope for."},
+      "The English School takes from Grotius the idea that states are bound by law even without a world government."
+     ]},
+    {h:"Pluralists and solidarists", body:[
+      "English School scholars divide on how much states should share:",
+      {list:[
+        "**Pluralists** (Bull in much of his work, Robert Jackson) say international society should rest on a few basic rules. Above all, these are sovereignty and non-intervention. Their reason is that states disagree about values.",
+        "**Solidarists** (for example Nicholas Wheeler, *Saving Strangers*, 2000) say states can and should agree on more. This includes protecting people from mass atrocities. The debate feeds into the [[responsibility-to-protect|Responsibility to Protect]], which Unit 23 covers."
+      ]},
+      "Both sides want order. They disagree about whether outside states may act inside another state’s borders, and when. Each position has a real risk. Pluralists worry that a right to intervene will be abused by strong states. Solidarists worry that strict non-intervention leaves people unprotected.",
+      {h:"Your turn 3"},
+      "Invented case: a government is attacking its own people in one region, and thousands are fleeing. Write 3–5 sentences in your notes comparing how a pluralist and a solidarist would see it. Checklist: (1) state each view fairly; (2) give each side’s main worry; (3) don’t decide who is right, but say what evidence or conditions might matter. A model answer is at the start of the next part."
+     ]},
+    {h:"The expansion story and its critics", body:[
+      "**Answer to Your turn 3 (a model).** A pluralist would stress sovereignty and non-intervention. Outside states should push through diplomacy and aid, not force, because a right to intervene can be abused by the strong. A solidarist would argue that international society should protect people from mass atrocities, even inside a state’s borders. Their worry is that doing nothing leaves people to die. What might matter: how large the killing is, whether the UN Security Council agrees, and whether action would make things better or worse.",
+      "In *The Expansion of International Society* (1984), Bull and Adam Watson told how a European society of states spread to cover the world. Critics point out that this story mostly looks out from Europe. Societies in Asia, Africa and the Americas had their own long-standing rules for relations between states. And the “expansion” happened largely through conquest and colonial rule.",
+      "Gerrit Gong (1984) showed how European powers used a **[[standard-of-civilization|“standard of civilization”]]** to decide who counted as a full member. States such as China, Siam (now Thailand) and the Ottoman Empire were treated as unequal until they passed European tests. This was done through unequal treaties and special legal privileges for Europeans. Postcolonial scholars build on this point (Lesson 10)."
+     ]},
+    {h:"Both cases through the English School", body:[
+      "**October 1962.** Even at the brink, the two superpowers kept talking through ambassadors, letters and the UN. Both treated the crisis as something great powers had a special responsibility to manage. Afterwards they built new shared practices of crisis management. **What the lens misses:** order nearly failed through near-accidents that no shared rule prevented. And Cuba had little say in this society of great powers.",
+      "**The ozone treaty.** Here the English School sees international law working well. A treaty, joined by every state, set binding rules that governments kept and tightened. **What the lens misses:** it says less about the scientists, firms and money that made the rules possible.",
+      {key:"The English School asks what shared rules hold states together. Order among rivals rests on institutions such as diplomacy and international law."}
+     ]},
     {h:"Key terms", body:[
-      {terms:["natural-hazard","disaster-risk","hazard-exposure","disaster-vulnerability","disaster-risk-reduction","sendai-framework"]}
-    ]}
+      {terms:["english-school","international-society","diplomacy","international-law","standard-of-civilization"]}
+     ]}
    ],
    try:[
-    {id:"e2u22-l10-x1", after:2, type:"sort", q:"Is each one a **hazard only**, or a **disaster**?", buckets:["Hazard only","Disaster"], items:[
-      {t:"A magnitude 6 earthquake far under an empty ocean, with no tsunami", b:0, why:"No one was exposed or harmed: a hazard, not a disaster."},
-      {t:"A cyclone that destroys thousands of homes and cuts power for weeks", b:1, why:"A serious disruption of a society with losses: a disaster."},
-      {t:"A lava flow on an uninhabited volcanic island", b:0, why:"Nothing exposed, so no disaster."},
-      {t:"A drought that leaves a region’s people without food and water for months", b:1, why:"It disrupts society and causes human losses: a disaster."},
-      {t:"A storm that passes over the open sea and fades away", b:0, why:"It never met exposed people or property."}
+    {id:"e2u22-l4-x4", after:0, type:"sort", q:"In Hedley Bull’s terms, is each case closer to an international system or an international society?", buckets:["International system","International society"], items:[
+      {t:"Two rival empires trade and fight but recognize no common rules or each other’s legitimacy.", b:0, why:"They affect each other’s plans but share no rules: a system, not a society."},
+      {t:"States exchange ambassadors and protect each other’s embassies, even during disputes.", b:1, why:"Shared rules and institutions such as diplomacy are the marks of a society."},
+      {t:"Governments sign treaties and generally expect each other to keep them.", b:1, why:"States expect treaties to bind them. For Bull, that shared law is a core institution of a society of states."},
+      {t:"Armies on a frontier watch each other, with no agreements or contact between their rulers.", b:0, why:"Interaction without shared rules or common institutions is a system."},
+      {t:"States accept each other’s sovereignty and agree on rules for when war may be fought.", b:1, why:"Accepting each other and agreeing on limits to war are shared rules: the marks of a society of states."}
     ]},
-    {id:"e2u22-l10-x2", after:3, type:"match", q:"Match each fact about a town to the risk ingredient it describes.", pairs:[
-      ["The town is on a fault that has had large earthquakes","Hazard","How likely and how strong the event is."],
-      ["40,000 people live in the zone that would shake hardest","Exposure","The people and things in harm’s way."],
-      ["Most homes are unreinforced brick and few families have insurance","Vulnerability","How easily those people and things are harmed."],
-      ["The town has trained rescue teams and an earthquake alert app","Capacity","Strengths that reduce harm."]
+    {id:"e2u22-l9-x1", after:1, type:"mcq", q:"For the English School, why do governments keep the rules protecting diplomats even with countries they dislike?", options:[
+      {t:"Each wants its own diplomats protected, so all share an interest in the rules.", ok:true, why:"Right. Shared rules serve everyone, so even rivals keep them. That shared practice is what makes a society of states."},
+      {t:"A world government punishes any state that breaks the rules.", why:"There is no world government. The English School explains order within anarchy."},
+      {t:"Diplomats are protected only between allies.", why:"The rules apply between rivals too, which is why they are such a good example."},
+      {t:"Because diplomacy has no real effect, nobody bothers to break the rules.", why:"Diplomacy matters a great deal. States keep the rules because they value them."}
     ]},
-    {id:"e2u22-l10-x3", after:3, type:"number", q:"A classroom model gives scores from 1 to 5. Village X has hazard 3, exposure 4 and vulnerability 5. Strict building rules lower its vulnerability to **2**. What is its new risk score? (Multiply hazard × exposure × vulnerability.)", answer:24, tol:0.1, unit:"", why:"New score = 3 × 4 × 2 = **24**. Before, it was 3 × 4 × 5 = 60. The hazard did not change; lower vulnerability cut the risk score by 60%.", wrongs:[{v:60, tol:0.1, why:"That is the score before the change (3 × 4 × 5). Use the new vulnerability of 2."},{v:9, tol:0.1, why:"You added 3 + 4 + 2. The model multiplies the three ingredients."}]},
-    {id:"e2u22-l10-x4", after:4, type:"mcq", q:"Which reason best explains why far fewer people died in Chile’s 2010 earthquake than in Haiti’s, even though Chile’s was much larger?", options:[
-      {t:"Chile’s earthquake happened far out at sea, so no one felt it", why:"It shook a long stretch of Chile strongly and caused a tsunami. People felt it widely."},
-      {t:"Chile enforced strict building codes, so most buildings stood", ok:true, why:"Right. Lower vulnerability, from enforced codes, was the main difference."},
-      {t:"Chileans were less careless than Haitians", why:"This blames a people. The difference came from conditions and decisions: codes, enforcement, poverty and exposure."},
-      {t:"Haiti’s earthquake was larger than reported", why:"Haiti’s was magnitude 7.0, about 500 times less energy than Chile’s 8.8."}
+    {id:"e2u22-l4-x5", after:2, type:"match", q:"Match each of Martin Wight’s three traditions to its picture of world politics.", pairs:[
+      ["Realist (Hobbes, Machiavelli)","A state of war in which each looks after itself","The realist tradition stresses conflict and self-help."],
+      ["Rationalist (Grotius)","A society of states bound by shared rules","This middle way is where the English School places itself."],
+      ["Revolutionist (Kant)","A community of all humankind","The revolutionist tradition looks beyond states to humanity as a whole."]
     ]},
-    {id:"e2u22-l10-x5", after:7, type:"spot", q:"Fatima wrote a summary of the Sendai Framework. Tap each claim that is **inaccurate**.", ask:"inaccurate", parts:[
-      {t:"It was adopted in Sendai, Japan, in March 2015.", flag:false, why:"Accurate: March 18, 2015."},
-      " ",
-      {t:"It covers the years 2015 to 2030.", flag:false, why:"Accurate."},
-      " ",
-      {t:"It is a binding treaty that fines countries that miss its targets.", flag:true, why:"Inaccurate. It is voluntary, with targets that countries report on."},
-      " ",
-      {t:"It has seven global targets and four priorities for action.", flag:false, why:"Accurate."},
-      " ",
-      {t:"Its main focus is on sending aid after disasters, rather than preventing them.", flag:true, why:"Inaccurate. Its goal is to prevent new risk and reduce existing risk."}
+    {id:"e2u22-l4-x6", after:3, type:"mcq", q:"Fatima argues that international society should rest only on sovereignty and non-intervention. She says states disagree too much about values to agree on more. Which English School position is this?", options:[
+      {t:"Pluralism", ok:true, why:"Right. Pluralists want a thin set of rules that states with different values can all live with."},
+      {t:"Solidarism", why:"Solidarists argue the opposite: that states can agree on more, such as protecting people from mass atrocities."},
+      {t:"Offensive realism", why:"Offensive realism is a realist theory about seeking as much power as possible. It is not a position within the English School."},
+      {t:"Complex interdependence", why:"That is Keohane and Nye’s liberal ideal type, not an English School position."}
     ]},
-    {id:"e2u22-l10-x6", after:7, type:"explain", q:"A headline says: “Nature’s fury: earthquake kills thousands.” Use hazard, exposure and vulnerability to explain what it leaves out. Then say what a reader should ask about responsibility.", size:"3–5 sentences", prompt:"The earthquake was the hazard, but…", model:"The earthquake was the hazard, but deaths also depend on exposure and vulnerability. Many people were in the shaking zone, and the death toll depends on how well their buildings were built. A reader should ask whether building codes existed and were enforced, who approved unsafe buildings, and whether warnings and rescue plans were ready. The headline makes the disaster sound purely natural, when human decisions shaped the harm.", points:["Calls the earthquake the hazard", "Explains exposure and vulnerability with an example", "Asks who made or enforced decisions, such as building codes", "Says the disaster was not purely natural"]}
+    {id:"e2u22-l9-x2", after:4, type:"mcq", q:"What was the “standard of civilization”, as Gerrit Gong described it?", options:[
+      {t:"A European test for who counted as a full, equal member of international society.", ok:true, why:"Right. States that failed it, such as China, Siam and the Ottoman Empire, were treated as unequal, through unequal treaties and special privileges for Europeans."},
+      {t:"A UN list of the world’s most developed countries.", why:"The standard came long before the UN. It was used by European powers in the 1800s."},
+      {t:"A rule that all states must be treated as equals.", why:"It did the opposite: it was used to treat some states as unequal."},
+      {t:"A measure of military power used by realists.", why:"It was a legal and cultural test, not a measure of military power."}
+    ]}
    ],
-   apply:{
-    intro:"These tasks use official reports and data. They ask you to look at decisions and evidence, not to blame any group of people.",
-    tasks:[
-     {t:"Break down one disaster", how:[
-       "Choose one disaster caused by a natural hazard, from any region and any year.",
-       "Use reliable sources, such as UN agencies, national agencies, the USGS or ReliefWeb. Find the hazard, the number of people exposed, and three signs of vulnerability.",
-       "Write who was responsible for any failure on the record, such as codes not enforced or warnings ignored. Give your source."
-     ], write:"Disaster… hazard… exposure… vulnerability… documented failures and who was responsible… source…"},
-     {t:"Look at your country’s Sendai report", how:[
-       "Search for the Sendai Framework Monitor and choose any country.",
-       "Find whether it has a national plan to reduce disaster risk (target E). Find what it reports for disaster deaths (target A).",
-       "Write one thing that surprised you."
-     ], write:"Country… national strategy… deaths reported… what surprised me…"},
-     {t:"Rewrite a headline", how:[
-       "Find a news headline that uses “natural disaster”.",
-       "Rewrite it so that it names the hazard and at least one human factor, if the article gives one."
-     ], write:"Original headline… my version… the human factor…"}
-    ],
-    proof:"Your notes split one disaster into hazard, exposure and vulnerability. They name any documented responsibility, with a source. They also include one country’s Sendai data and one rewritten headline."
-   },
+   apply:{intro:"Look for the rules of international society around you. Use public sources only.", tasks:[
+     {t:"Spot international society in the news", how:["Over a few days, watch for news stories about ambassadors, embassies, treaties or summits.","Pick one and name which of Bull’s five institutions it shows.","Write one sentence on what would happen if states stopped following that rule."], write:"The story… The institution it shows… What would happen without it…"}
+   ], proof:"Notes on one news story that shows an institution of international society, and what would happen without it."},
    read:[
-    {book:"pgeol", where:"Chapter 11 “Earthquakes”, sections 11.4 “The Impacts of Earthquakes” and 11.5 “Forecasting Earthquakes and Minimizing Damage and Casualties”", note:"Read them after this lesson. Section 11.5 discusses building design and planning."}
+    {book:"eirt", where:"Chapter 3 “The English School” (Yannis A. Stivachtis)", note:"Read it for the full picture of international society and the pluralist–solidarist debate."}
    ]
   },
-  /* ===================== LESSON 11 · Warnings and preparedness ===================== */
-  {id:"e2u22-l11", title:"Early warnings and preparedness", minutes:75,
-   hook:{q:"In 1970, a cyclone in what is now Bangladesh killed hundreds of thousands of people. In 2007, Cyclone Sidr, a very strong storm, hit the same coast. About how many people died in 2007?", options:["About 500,000, the same as in 1970","About 140,000","About 4,000","None"], answer:2, reveal:"**About 4,000.** According to a 2012 study in the *Bulletin of the World Health Organization*, deaths fell from about 500,000 in 1970 to 4,234 in 2007. Every death is a loss, but the fall is enormous. The storms did not get weaker. Bangladesh built warnings, shelters and a large network of volunteers. This lesson explains how warning systems work and why they sometimes fail."},
+  /* ===================== LESSON 9 · Who is theory for? Marxist and feminist lenses ===================== */
+  {id:"e2u22-l5", title:"Who is theory for? Marxist and feminist lenses", minutes:90,
+   hook:{q:"In 1981 the Canadian scholar Robert Cox wrote a sentence that many IR students learn by heart: “Theory is always for ___ and for some purpose.” Which word completes it?", options:["someone","everyone","no one","the state"], answer:0, reveal:"**Someone.** “Theory is always for someone and for some purpose.” Cox meant that every theory starts from somewhere and serves some interests, even when it claims to be neutral. This lesson starts from his idea, then looks at two lenses that ask who gains and who is left out: Marxist lenses and feminist lenses."},
    goals:[
-     "Describe the four parts of an early warning system and who leads each one in the UN’s Early Warnings for All initiative",
-     "Use evidence from Bangladesh and from WMO reports to explain what warnings achieve",
-     "Explain how earthquake early warning works, and work out how many seconds of warning a place can get",
-     "Explain why warnings sometimes fail, and who is responsible for each link"
+     "Tell problem-solving theory from critical theory, using Cox’s idea",
+     "Use Marxist and world-systems ideas, including core, periphery and hegemony, and state their critiques",
+     "Explain what feminist IR adds, using Enloe’s and Tickner’s work",
+     "Use both lenses on the two test cases"
    ],
    learn:[
-    {h:"A million people on the move", body:[
-      {lead:"In October 1999, a super cyclone struck the coast of Odisha, in eastern India. About 10,000 people died."},
-      "Fourteen years later, on October 12, 2013, the very strong Cyclone Phailin struck the same coast.",
-      "This time, India’s weather service tracked the storm days ahead. The state government and its disaster agency moved close to a million people to cyclone shelters before it arrived. The death toll was in the dozens, not the thousands.",
-      "What had changed? By 2013, Odisha had a state disaster management authority and many cyclone shelters. When Phailin came, the warning chain held. This lesson explains that chain."
-    ]},
-    {h:"A chain with four links", body:[
-      {lead:"A warning is only useful if it reaches people in time and they know what to do."},
-      "An [[early-warning-system|early warning system]] is the whole chain that turns a measurement into people acting safely. It includes watching the hazard, forecasting it, knowing the risk, sending warnings and being prepared. The UN usually describes it as four pillars, or links.",
-      {fig:'<svg viewBox="0 0 340 340"><defs><marker id="e2u22-l11-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><text x="170" y="20" text-anchor="middle">The early warning chain</text><rect class="d-sage" x="30" y="36" width="280" height="54" rx="10" stroke-width="2"/><text x="170" y="60" text-anchor="middle">1 · Risk knowledge</text><text class="s" x="170" y="78" text-anchor="middle">which hazards, who is exposed (UNDRR)</text><path class="d-ink" d="M170 90L170 106" fill="none" stroke-width="2" marker-end="url(#e2u22-l11-a)"/><rect class="d-lup" x="30" y="110" width="280" height="54" rx="10" stroke-width="2"/><text x="170" y="134" text-anchor="middle">2 · Detection and forecasting</text><text class="s" x="170" y="152" text-anchor="middle">measure and predict the hazard (WMO)</text><path class="d-ink" d="M170 164L170 180" fill="none" stroke-width="2" marker-end="url(#e2u22-l11-a)"/><rect class="d-gold" x="30" y="184" width="280" height="54" rx="10" stroke-width="2"/><text x="170" y="208" text-anchor="middle">3 · Warning communication</text><text class="s" x="170" y="226" text-anchor="middle">reach everyone in time (ITU)</text><path class="d-ink" d="M170 238L170 254" fill="none" stroke-width="2" marker-end="url(#e2u22-l11-a)"/><rect class="d-rose" x="30" y="258" width="280" height="54" rx="10" stroke-width="2"/><text x="170" y="282" text-anchor="middle">4 · Preparedness to respond</text><text class="s" x="170" y="300" text-anchor="middle">plans, shelters, drills (IFRC)</text><text class="s" x="170" y="332" text-anchor="middle">If one link breaks, the warning fails.</text></svg>', alt:"Four boxes in a column, joined by arrows. Box 1 is risk knowledge, led by UNDRR. Box 2 is detection and forecasting, led by the WMO. Box 3 is warning communication, led by the ITU. Box 4 is preparedness to respond, led by the IFRC. A note says that if one link breaks, the warning fails.", cap:"The four pillars of an early warning system, with the UN body or partner that leads each one in the Early Warnings for All initiative."},
-      "In March 2022, the UN Secretary-General launched **Early Warnings for All**. Its goal is that everyone on Earth is protected by an early warning system by the end of 2027. UNDRR leads pillar 1 and the WMO leads pillar 2. The International Telecommunication Union (ITU) leads pillar 3. The Red Cross and Red Crescent federation (IFRC) leads pillar 4.",
-      "The chain is only as strong as its weakest link. A perfect forecast is useless if the message never reaches a fishing village, or if the village has no safe place to go.",
-      "Odisha in 2013 is an example of the links holding together. The risk was known from 1999, the storm was tracked, the warnings reached villages, and there were shelters and plans."
-    ]},
-    {h:"What the evidence shows", body:[
-      "Each year, the WMO and UNDRR report on **multi-hazard** early warning systems around the world. These are systems that cover several hazards at once. According to the WMO’s November 2025 release, countries with more complete early warning systems have disaster death rates **nearly six times lower** than countries with limited systems.",
-      "Coverage is growing. In November 2026, the WMO reported that **136 countries**, about 70% of all countries, had multi-hazard early warning systems, up from 119 a year earlier. But the gaps are largest where risk is high. Small island developing states had the lowest reported coverage, and the least developed countries had the least complete systems.",
-      {ex:"**1970.** The Bhola cyclone struck the coast of what was then East Pakistan, now Bangladesh. Estimates of the deaths range from about 300,000 to 500,000. There was little warning and almost nowhere to shelter.\n\n**After 1970.** The Bangladesh Red Crescent Society and the government built the **Cyclone Preparedness Programme**. Tens of thousands of trained volunteers spread warnings door to door, by megaphone and with signal flags. The government and partners built concrete cyclone shelters on raised ground, many also used as schools.\n\n**Results.** According to Haque and colleagues (2012), deaths fell to almost 140,000 in the 1991 cyclone and to **4,234** in Cyclone Sidr in 2007.\n\n**What still needed work.** The same study found gaps: not enough shelters for everyone, and barriers that kept some women, children and older people from reaching them. A warning system has to work for everyone, including the people who are hardest to reach.", label:"Example: Bangladesh’s cyclone warnings"},
-      {h:"Odisha: two cyclones"},
-      {table:[["", "1999 super cyclone", "Cyclone Phailin, 2013"], ["Deaths in Odisha", "About 10,000", "A few dozen"], ["Preparation", "23 permanent cyclone shelters in six districts", "A state disaster agency, which moved close to a million people to cyclone shelters"]]}
-    ]},
-    {h:"Seconds of warning: earthquake early warning", body:[
-      "Earthquakes can’t be predicted. But once one starts, it can be detected. Lesson 5 explained that fast **P waves** arrive before slower **S waves** and surface waves, which do most of the shaking damage. Sensors near the epicenter detect the P waves. A computer estimates the size and place. Then an alert goes out by phone, radio and television, faster than the shaking travels.",
-      {ex:"In the crust, P waves travel at about **6 km per second** and S waves at about **3.5 km per second**. A city is **100 km** from the epicenter.\n\n**P waves arrive after:** 100 ÷ 6 ≈ **16.7 seconds**.\n**S waves arrive after:** 100 ÷ 3.5 ≈ **28.6 seconds**.\n**Gap:** 28.6 − 16.7 ≈ **12 seconds**.\n\nThe system also needs a few seconds to detect and process the earthquake, so the real warning is a little shorter. Places very close to the epicenter may get no warning at all, because the shaking arrives before the alert.", label:"Example: how many seconds?"},
-      "A few seconds is enough to act. People can drop to the ground, take cover under a strong table and hold on. Trains can slow down, surgeons can stop an operation, and factory machines and elevators can stop safely. Japan’s Meteorological Agency has sent public earthquake early warnings since 2007. Mexico’s seismic alert system has warned Mexico City since the early 1990s. The ShakeAlert system has sent public alerts on the US West Coast since 2019. Several other countries have systems or are testing them."
-    ]},
-    {h:"Why warnings fail, and who is responsible", body:[
-      "Warnings fail for reasons that can be found and fixed. Each link in the chain has someone responsible for it.",
-      {table:[["Failure","Example of the problem","Usually responsible"],["No detection","No sensors or sea-level gauges in an ocean","Governments and regional bodies"],["Message doesn’t arrive","Only in one language, only by phone, or not accessible to people with disabilities","Warning agencies and phone or radio networks"],["Message not trusted","Many past false alarms, or mixed messages from officials","Warning agencies and officials"],["No action ordered","Officials delay evacuation, as at Armero in 1985","Local and national authorities"],["No safe place to go","Too few shelters, or shelters that some people can’t reach","Governments and planners"],["People can’t afford to leave","Fear of losing animals, crops or jobs","Governments, insurers and aid agencies that can plan support in advance"]]},
-      "A newer approach, called **anticipatory action**, links forecasts to money that is agreed in advance. When a forecast passes a set level, funds are released before the hazard arrives, so families can move animals, buy food or reach shelter. The IFRC, UN agencies and several governments use this approach.",
-      "Warnings can also be slow and long-term. A hazard map or a flood zone map is a warning that lasts for years. It tells planners where not to build schools and hospitals, and tells families what risks a home faces. When governments approve building in mapped danger zones, they are ignoring a warning, even if no siren sounds.",
-      "In an emergency, false messages often spread online, such as fake warnings or rumors about the next earthquake. Agencies advise checking any warning with an official source: the national weather service, the disaster agency, or official alerts on phones, radio and TV. It helps to know these sources before an emergency.",
-      "Preparedness also happens at home and in communities. Official agencies in many countries advise knowing the local hazards and evacuation routes, having an emergency kit and a family plan, and signing up for official alerts. Schools and workplaces run drills so that people act quickly without having to think.",
-      {key:"An early warning system is a chain: risk knowledge, detection, communication and preparedness. Warnings save many lives where every link works, and each link has a responsible institution."}
-    ]},
-    {h:"Where you’ll see this", body:[
-      "Warnings now reach most people through their phones.",
-      {table:[["Where", "What it does"], ["Emergency alerts on phones", "Many countries can send a warning to every phone in an area at once. In the European Union, the European Electronic Communications Code required member states to have public warning systems that reach mobile phones by June 2022. In the United States, the system is called Wireless Emergency Alerts."], ["Your phone’s settings", "Most phones have a setting for emergency alerts. It is worth checking that it is switched on."], ["Official sources", "National weather services and disaster agencies post warnings on their websites and official social media accounts. It helps to know them before an emergency."]]}
-    ]},
-    {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["A good forecast is enough.","The warning must also reach everyone in time, and people need a safe place to go and a plan."],["Earthquake early warning predicts earthquakes.","It detects an earthquake that has already started and warns places before the shaking arrives."],["If people don’t evacuate, it is their own fault.","Often they can’t: no shelter nearby, no transport, fear of losing their living, or a message they didn’t receive or understand."],["Warning systems are only for rich countries.","Bangladesh cut cyclone deaths sharply with volunteers and shelters. The global goal is to cover everyone by 2027."],["False alarms are harmless.","Too many can reduce trust, so agencies work to make warnings accurate and clear."]]}
-    ]},
+    {h:"Who is the theory for?", body:[
+      {lead:"Imagine a factory’s efficiency report. It asks how to make the production line run faster. A different report might ask who works the line, how much they are paid and who owns the profits. Both are useful; they serve different people."},
+      "Robert Cox made this into a distinction between two kinds of theory:",
+      {list:[
+        "**Problem-solving theory** takes the world as it is and asks how to make it run smoothly.",
+        "**[[critical-theory-ir|Critical theory]]** asks how the current order came about, whose interests it serves and how it could change."
+      ]},
+      "Cox did not say problem-solving theory is useless. It is often exactly what a manager or a minister needs. His point was that it hides its own starting point: it treats the present order as natural.",
+      "The lenses in this lesson and the next share Cox’s starting point but look at different things. Marxist lenses look at **class and the world economy**. Feminist lenses look at **gender**. Postcolonial lenses (Lesson 10) look at **empire and its legacies**.",
+      {h:"Your turn 1"},
+      "Two invented report titles. In your notes, write whether each is **problem-solving** or **critical**. Then write one critical question you could ask about the first one. The answer is at the start of the next part.",
+      {ol:[
+        "“How to speed up customs checks at our container ports”",
+        "“Who profits from the global shipping system, and how did it come to work this way?”"
+      ]}
+     ]},
+    {h:"Marxist lenses: class and the world economy", body:[
+      "**Answer to Your turn 1.** (1) Problem-solving: it takes the port system as given and asks how to make it run faster. (2) Critical: it asks who benefits and how the order came about. A critical question about the first: “Who gains from faster checks, and who bears the costs, such as dock workers or small exporters?”",
+      "Marxist lenses start from {{karl-marx|Karl Marx}}’s argument that the way a society produces wealth shapes its politics. Capitalism, he argued, divides those who own the means of production ([[bourgeoisie]]) from those who sell their labor ([[proletariat]]). In IR, the key move is to look at the **world** economy.",
+      "Unit 3 introduced [[dependency-theory|dependency theory]] and [[world-systems-theory|world-systems theory]]. Here is a short reminder, and what they add to IR:",
+      {list:[
+        "**Lenin** wrote *Imperialism, the Highest Stage of Capitalism* (written 1916, published 1917). He argued that rivalry among capitalist powers for markets and colonies drove imperial expansion and the First World War.",
+        "**Dependency theory** was built largely by Latin American economists and sociologists in the 1950s and 1960s. It argued that poorer countries stayed poor partly because of how they were tied into the world economy.",
+        "**World-systems theory** comes from Immanuel Wallerstein (*The Modern World-System*, first volume 1974). It divides the world economy into a **core**, a **semi-periphery** and a **periphery**."
+      ]},
+      {fig:'<svg viewBox="0 0 340 372"><defs><marker id="e2u22-l5-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><circle class="d-gold" cx="170" cy="150" r="140" stroke-width="2"/><circle class="d-lup" cx="170" cy="150" r="92" stroke-width="2"/><circle class="d-rose" cx="170" cy="150" r="44" stroke-width="2"/><text x="170" y="36" text-anchor="middle">Periphery</text><text x="170" y="84" text-anchor="middle">Semi-periphery</text><text x="170" y="155" text-anchor="middle">Core</text><path class="d-ink" d="M300 132 L218 132" stroke-width="2" marker-end="url(#e2u22-l5-a)"/><path class="d-ink" d="M218 170 L300 170" stroke-width="2" marker-end="url(#e2u22-l5-a)"/><path class="d-ink" d="M20 316 L58 316" stroke-width="2" marker-end="url(#e2u22-l5-a)"/><text class="s" x="66" y="320">inward: raw materials, low-wage</text><text class="s" x="66" y="335">work and profits flow to the core</text><path class="d-ink" d="M58 352 L20 352" stroke-width="2" marker-end="url(#e2u22-l5-a)"/><text class="s" x="66" y="356">outward: high-value goods, loans, tech</text></svg>', alt:"Three nested circles: the core in the center, the semi-periphery around it and the periphery on the outside. One arrow points inward toward the core, another points outward. A legend explains that raw materials, low-wage work and profits flow inward to the core, while high-value goods, loans and technology flow outward.", cap:"Core and periphery in world-systems theory. Countries can move between zones over time; the semi-periphery has features of both."},
+      "The [[core-periphery|core–periphery]] picture explains a pattern that realism ignores: why the gap between rich and poor regions can last even when no army is involved. Cox, drawing on the Italian Marxist Antonio Gramsci, added the idea of **[[hegemony]]**. Hegemony here means leadership that rests on force, and also on making one group’s interests look like common sense to everyone.",
+      {h:"Your turn 2"},
+      "Invented figures for one country’s exports last year, in millions of dollars:",
+      {table:[
+        ["Export","Value (million $)"],
+        ["Cocoa beans","560"],
+        ["Unprocessed gold","160"],
+        ["Processed goods","80"],
+        ["Total","800"]
+      ]},
+      "In your notes, work out the share of its exports that are raw materials (cocoa beans and unprocessed gold). Then say which zone of the world economy this pattern looks like. The answer is at the start of the next part.",
+      {lab:"practice", t:"Your turn 2: a share of exports (practice sheet)"},
+      "Tap **Clear the sheet** (tap it again if it asks). Then tap A1, type `=(560+160)/800` in the bar and tap **Enter**. Tap A1 again and set **Show as** to **Percent** (if you can’t see **Show as**, scroll down). Use your browser’s Back button to return."
+     ]},
+    {h:"Critiques, and both cases through a Marxist lens", body:[
+      "**Answer to Your turn 2.** Raw materials: 560 + 160 = 720. Share: 720 ÷ 800 = 0.9, or **90%**. Selling mostly raw materials and buying finished goods is the **periphery** pattern in world-systems theory. (Real countries can move between zones over time.)",
+      "**Critiques.** Critics say Marxist lenses reduce politics to economics. In 1914, most workers backed their nations, not their class. They add that fast growth in some closely linked economies, such as South Korea’s, challenges strong dependency claims. Defenders reply that inequality between and within countries remains central and neglected.",
+      "**October 1962.** A Marxist sees a clash between two economic systems. Cuba’s revolutionary government had taken over US-owned businesses in 1960. The United States had responded with a trade embargo. This lens ties the superpower showdown to that conflict over property and development.",
+      "**The ozone treaty.** A Marxist asks who made the chemicals and who would pay to replace them. Rich countries had made and used most CFCs. Developing countries argued that they should not pay for a problem they had not caused. China and India joined the treaty only after the 1990 decision to create a fund that pays for their switch. The bargain was about money as much as science.",
+      "**What the lens misses.** In 1962 the decisive moves were about missiles and threats, not property. In the ozone case, the lens says less about how scientists changed what governments believed."
+     ]},
+    {h:"Feminist IR: where are the women?", body:[
+      "In *Bananas, Beaches and Bases* (1989), the American scholar Cynthia Enloe asked a simple question of world politics: **where are the women?** She found them everywhere the usual story ignored. They worked on banana plantations and cleaned hotels for international tourists. They were married to diplomats, doing unpaid work that kept diplomacy running. They worked around military bases, and moved abroad as domestic workers. Her conclusion: “the personal is international”, and the international is personal.",
+      "**[[feminist-ir|Feminist IR]]** builds on the wider [[feminist-theory|feminist theory]] from the sociology units. It does more than “add women”. It uses a **[[gendered-lens|gendered lens]]**: looking at how ideas about masculinity and femininity shape what counts as strength, security and serious politics.",
+      {list:[
+        "**J. Ann Tickner**, in *Gender in International Relations* (1992), argued that core ideas such as security, power and the rational state had been defined around one masculine ideal. She proposed a broader idea of security that includes freedom from poverty and from violence at home.",
+        "**Carol Cohn** (1987) studied the language of US nuclear strategists. She found that cold, technical terms such as “collateral damage” made it hard to speak about human costs. Anyone who did speak about them risked being seen as soft.",
+        "In October 2000 the UN Security Council adopted **Resolution 1325** on Women, Peace and Security. It recognized women’s roles in preventing and settling conflict. Feminist researchers and activists had pushed for this step."
+      ]},
+      {h:"Your turn 3"},
+      "Read this invented case. Then write 3–4 sentences in your notes using a gendered lens. Checklist: (1) ask Enloe’s question; (2) name one kind of work or experience the official talks leave out; (3) say how ideas of “toughness” might shape the talks. A model answer is at the start of the next part.",
+      {ex:"After a civil war, twelve negotiators meet to agree on a ceasefire. All twelve are army officers. During the war, local women’s groups arranged food deliveries and short local truces between villages. The talks focus on dividing territory and on which side looks stronger.", label:"Your turn 3: the case"}
+     ]},
+    {h:"Gender as a structure, and debates", body:[
+      "**Answer to Your turn 3 (a model).** Where are the women? They are not at the table, although women’s groups kept people fed and arranged local truces during the war. That work, and knowledge of what villages need, is left out of the talks. If the negotiators fear looking weak, they may focus on territory and toughness. Then they may miss food, safety and return home, which matter most to ordinary people.",
+      "Feminist scholars treat gender as a **structure**, as well as a fact about individuals. Shared expectations about men and women shape who becomes a soldier or a diplomat, whose work is paid, and which concerns count as “serious”. These expectations shape the choices of men too.",
+      "**Critiques and debates.** Some critics argue that gender matters less than power or class in explaining war. Within feminism, most scholars reject the stereotype that women are “naturally peaceful”. Chandra Talpade Mohanty (1984) warned Western feminists against speaking for women in the [[global-south|Global South]] as one victimized group. Feminists reply that leaving gender out is itself a choice that hides evidence. Many study everyday lives through interviews rather than statistics."
+     ]},
+    {h:"Both cases through a gendered lens", body:[
+      "**October 1962.** The ExComm advisers who debated nuclear war were all men. Accounts of the crisis are full of talk of toughness, nerve and not appearing weak. A gendered lens asks how those ideas narrowed the options that felt acceptable. It also asks who would have paid the costs: millions of civilians who were never asked.",
+      "**The ozone treaty.** A gendered lens asks who was in the room and whose knowledge counted. It also looks at how the harm falls: on outdoor workers, on farmers and on people with little access to health care. **What the lens misses:** gender alone doesn’t explain why the crisis ended without war, or why the treaty worked.",
+      {key:"Critical lenses ask who a theory serves. Marxist lenses follow money and class across the world economy; feminist lenses ask where the women are and how gender shapes power."}
+     ]},
     {h:"Key terms", body:[
-      {terms:["early-warning-system","disaster-risk-reduction"]}
-    ]}
+      {terms:["critical-theory-ir","core-periphery","semi-periphery","hegemony","feminist-ir","gendered-lens"]}
+     ]}
    ],
    try:[
-    {id:"e2u22-l11-x1", after:2, type:"order", q:"Put the four pillars of an early warning system in order, from first to last.", items:[
-      {t:"Risk knowledge: know the hazards and who is exposed", why:"You first need to know what to watch for and who is at risk."},
-      {t:"Detection and forecasting: measure and predict the hazard", why:"Next, scientists monitor and forecast the hazard."},
-      {t:"Warning communication: send clear messages to everyone in time", why:"The forecast is turned into warnings that reach people."},
-      {t:"Preparedness: people and authorities act on the warning", why:"Finally, plans, shelters and drills turn warnings into safe action."}
+    {id:"e2u22-l5-x8", after:0, type:"explain", q:"A government report asks how to make a country’s garment factories more efficient. Using Robert Cox’s distinction, explain how a critical theorist would read the same situation differently.", size:"3–5 sentences", model:"Cox argued that ‘theory is always for someone and for some purpose’. The report is problem-solving theory. It takes the world as given, with its factories, wages and trade rules, and asks how to make it run more smoothly. A critical theorist asks how that order came about, whose interests it serves and how it could change. They might ask who works the lines, how much they are paid and who owns the profits. They might also ask why the country is placed where it is in the world economy. A world-systems lens might call that place the periphery. Both are useful, but they serve different people.", points:["Explains the meaning of ‘theory is always for someone and for some purpose’", "Describes problem-solving theory as taking the world as given", "Describes critical theory as asking how the order arose, whose interests it serves and how it could change", "Applies the critical questions to the garment factories"]},
+    {id:"e2u22-l5-x3", after:1, type:"mcq", q:"Oluwaseun reads that a country exports mostly unprocessed cocoa and imports most of its chocolate and machinery. Which lens explains this pattern most directly?", options:[
+      {t:"World-systems theory: the periphery sells raw materials and buys high-value goods.", ok:true, why:"Right. This is the core–periphery pattern of trade that Wallerstein and dependency theorists described."},
+      {t:"The security dilemma: the country is arming against its neighbors.", why:"Nothing here concerns weapons or fear. The security dilemma is a realist idea about arms build-ups."},
+      {t:"Wendt’s Kantian culture: the country sees its trading partners as friends, so it trusts them.", why:"Friendship might affect trade, but it doesn’t explain why the country sells raw materials and buys finished goods."},
+      {t:"Pluralism in the English School: states agree only on sovereignty.", why:"Pluralism concerns how many rules international society shares, not trade patterns."}
     ]},
-    {id:"e2u22-l11-x2", after:3, type:"mcq", q:"The WMO’s 2025 report compared countries with good early warning systems and countries with weak ones. What did it find about disaster death rates?", options:[
-      {t:"About the same", why:"The WMO found a large difference, not the same rates."},
-      {t:"Nearly six times lower where systems are more complete", ok:true, why:"Right. The WMO reported death rates nearly six times lower in countries with more comprehensive systems."},
-      {t:"Higher where systems are more complete, because people trust them too much", why:"The evidence points the other way: complete systems are linked to far lower death rates."},
-      {t:"Exactly zero deaths where systems are complete", why:"No system prevents every death. The WMO reported much lower rates, not zero."}
+    {id:"e2u22-l5-x9", after:2, type:"mcq", q:"Why did China and India join the ozone treaty only after 1990, according to a Marxist reading?", options:[
+      {t:"A fund was created to pay for their switch to safer chemicals.", ok:true, why:"Right. They had argued that rich countries caused most of the problem. The bargain was about who pays. Rich countries had made and used most CFCs, so poorer countries asked for help before taking on the costs."},
+      {t:"They were not allowed to join the treaty before 1990, because of a rule on membership.", why:"The treaty was open to every state. The question was whether joining was affordable and fair."},
+      {t:"They had never used any CFCs.", why:"Both used CFCs, and use was growing. That is why the cost of switching mattered."},
+      {t:"A great power threatened them with war.", why:"No threat of force was involved. The issue was money and fairness."}
     ]},
-    {id:"e2u22-l11-x3", after:4, type:"number", q:"P waves travel at about **6 km/s** and S waves at about **3.5 km/s**. A town is **150 km** from the epicenter. Ignoring processing time, about how many **seconds** after the P waves do the S waves arrive? (Round to the nearest whole second.)", answer:18, tol:0.6, unit:"seconds", why:"P waves: 150 ÷ 6 = 25 s. S waves: 150 ÷ 3.5 ≈ 42.9 s. Gap: 42.9 − 25 ≈ **18 seconds**.", wrongs:[{v:25, tol:0.6, why:"25 s is when the P waves arrive. Subtract that from the S-wave arrival time (about 42.9 s)."},{v:43, tol:0.6, why:"About 43 s is when the S waves arrive. The warning time is the gap: 42.9 − 25."},{v:2.5, tol:0.1, why:"You subtracted the speeds (6 − 3.5). Work out each arrival time first: distance ÷ speed."}]},
-    {id:"e2u22-l11-x4", after:6, type:"match", q:"Match each warning failure to the link of the chain where it happens.", pairs:[
-      ["There are no tide gauges or ocean sensors in a sea with a subduction zone","Detection and forecasting","Without sensors, the hazard can’t be detected."],
-      ["The warning goes out only by text message, in one language","Warning communication","The message doesn’t reach everyone in a form they understand."],
-      ["Officials receive the warning but don’t order an evacuation","Preparedness to respond","No action was taken, although the warning arrived."],
-      ["No one has mapped which neighborhoods flood","Risk knowledge","Without knowing who is exposed, warnings can’t target them."]
+    {id:"e2u22-l5-x4", after:3, type:"mcq", q:"Which statement best describes what a gendered lens does in IR?", options:[
+      {t:"It asks how ideas about gender shape power and security.", ok:true, why:"Right. It looks at how ideas about masculinity and femininity shape power, security and what counts as serious politics, as well as where women are. Feminist IR goes beyond counting women: it examines how gender shapes the concepts and choices of world politics."},
+      {t:"It argues that women are naturally more peaceful than men.", why:"Most feminist IR scholars reject that stereotype. Their focus is on how gender roles are built and used, not on fixed natures."},
+      {t:"It studies only women’s organizations and ignores war and security.", why:"Feminist IR studies war and security directly, as Tickner and Cohn did."},
+      {t:"It counts how many women are heads of government, and nothing else.", why:"Counting is one starting point. A gendered lens also looks at ideas, language and unpaid work."}
     ]},
-    {id:"e2u22-l11-x5", after:6, type:"sort", q:"Bangladesh’s cyclone deaths fell sharply after 1970. Which of these were **part of the reason**, and which were **not**?", buckets:["Part of the reason","Not part of the reason"], items:[
-      {t:"Trained volunteers spreading warnings door to door", b:0, why:"The Cyclone Preparedness Programme relies on large numbers of volunteers."},
-      {t:"Concrete cyclone shelters on raised ground", b:0, why:"Shelters gave people a safe place to go."},
-      {t:"Cyclones in the Bay of Bengal stopped being strong", b:1, why:"Strong cyclones still hit, such as Sidr in 2007. The storms didn’t change; preparation did."},
-      {t:"Better forecasts and warnings sent earlier", b:0, why:"Forecasts and earlier warnings gave people time to move."},
-      {t:"Everyone moved away from the coast", b:1, why:"Millions of people still live on the coast. They stayed, but became better protected."}
-    ]},
-    {id:"e2u22-l11-x6", after:6, type:"explain", q:"A city has an excellent weather forecast service, but many people still died in a recent flood. Using the idea of a warning chain, explain what might have gone wrong and who might be responsible.", size:"3–5 sentences", prompt:"A forecast is only one link…", model:"A forecast is only one link in the chain. The warning may not have reached everyone, for example if it went out only by phone or in one language, which is the job of the warning agency. People may not have known where to go, or there may have been too few safe shelters, which is the responsibility of local authorities and planners. Officials may also have delayed ordering an evacuation. To find out, you would check each link and who was in charge of it.", points:["Says the forecast is only one link", "Gives a communication failure", "Gives a preparedness or shelter failure", "Names an institution responsible for a link"]}
+    {id:"e2u22-l5-x10", after:4, type:"sort", q:"Is each claim mainly from a Marxist lens or a feminist lens?", buckets:["Marxist","Feminist"], items:[
+      {t:"Profits from mining in one region mostly flow to firms and investors in another.", b:0, why:"Following profits from periphery to core is the world-systems picture."},
+      {t:"Diplomacy depended on the unpaid work of diplomats’ spouses, who were mostly women.", b:1, why:"Making women’s hidden work visible is Enloe’s feminist move."},
+      {t:"Leaders feared looking “soft”, and that narrowed the options they would consider.", b:1, why:"Asking how ideas of masculinity shape policy is a gendered lens."},
+      {t:"Capitalist rivalry for markets and colonies drove imperial expansion.", b:0, why:"That is Lenin’s Marxist argument about imperialism."},
+      {t:"A ceasefire was negotiated without the women’s groups that had arranged local truces.", b:1, why:"Asking whose experience is left out of peace talks is a feminist question, as in Resolution 1325."},
+      {t:"A leading power’s economic ideas came to look like common sense everywhere.", b:0, why:"That is hegemony in Cox’s and Gramsci’s sense."}
+    ]}
    ],
-   apply:{
-    intro:"These tasks use official alert and preparedness information. Choose any place; you don’t need to share where you live.",
-    tasks:[
-     {t:"Find an official alert service", how:[
-       "Choose a country. Search for its national weather service or its disaster agency.",
-       "Find how it sends warnings (phone alerts, an app, radio, sirens) and what its warning levels or colors mean.",
-       "Write one way the system tries to reach people who might be missed, such as people who speak other languages or have disabilities."
-     ], write:"Country and agency… ways it warns… levels… how it reaches people who might be missed…"},
-     {t:"Check the warning chain for one hazard", how:[
-       "Choose one hazard and one place, using official sources.",
-       "For each of the four pillars, write one thing that exists and one possible weak point.",
-       "Name the institution responsible for each pillar there."
-     ], write:"Hazard and place… pillar 1… pillar 2… pillar 3… pillar 4… institutions…"},
-     {t:"Make a simple preparedness checklist", how:[
-       "Read the preparedness advice of one official agency for one hazard.",
-       "Write a short checklist in your own words: what to prepare, where to go and how to get alerts.",
-       "Keep it private; you don’t need to share it."
-     ], write:"Agency… hazard… my checklist…"}
-    ],
-    proof:"Your notes describe one official alert service. They check one warning chain, pillar by pillar, with the institution in charge of each. They end with a short checklist based on official advice."
-   },
+   apply:{intro:"Use the critical lenses on the world around you. All tasks use free public sources; keep your notes private unless you choose to share them.", tasks:[
+     {t:"Ask Enloe’s question", how:["Pick one international activity you see in daily life. Examples: a tourist resort, a port, a garment label, a care worker who has moved from another country, or an airport.","Ask “where are the women?” and “whose work makes this possible?”","List three kinds of work, paid or unpaid, that the usual story would leave out."], write:"The activity… Where are the women?… Three kinds of hidden work…"},
+     {t:"Follow one export", how:["Choose one country you are interested in. Look up its main exports on an official or international statistics site (for example, the World Bank or the country’s own statistics office).","Note whether its top exports are mostly raw materials or mostly processed goods.","Write one sentence on what a world-systems lens would say, and one reason that picture might be too simple."], write:"The country… Top exports… Raw or processed?… The world-systems view… Why it might be too simple…"}
+   ], proof:"Notes listing three kinds of hidden work found by asking Enloe’s question, and one country’s exports read through a world-systems lens."},
    read:[
-    {book:"pgeol", where:"Chapter 11 “Earthquakes”, section 11.5 “Forecasting Earthquakes and Minimizing Damage and Casualties”", note:"Read it after this lesson. It covers earthquake early warning and preparedness."}
+    {book:"eirt", where:"Chapters 5 “Marxism” (Maïa Pal), 6 “Critical Theory” (Marcos Farias Ferreira) and 8 “Feminism” (Sarah Smith)", note:"Read them after this lesson: each adds the theory’s history and applies it to a recent case."},
+    {book:"ospol", where:"Chapter 14, section 14.7 “Critical Worldviews”", note:"A gentle introduction to Marxist and feminist lenses."}
    ]
   },
-  /* ===================== LESSON 12 · Climate change as a geographer sees it ===================== */
-  {id:"e2u22-l12", title:"Climate change as a geographer sees it", minutes:80,
-   hook:{q:"In its 2023 Synthesis Report, how did the IPCC describe the role of human activities in global warming?", options:["“Possibly” the cause","“About as likely as not” the cause","“Likely” the cause","“Unequivocally” the cause"], answer:3, reveal:"**Unequivocally.** The IPCC wrote that human activities, mainly through greenhouse gas emissions, “have unequivocally caused global warming”. That means there is no reasonable doubt. The IPCC uses careful, defined words for certainty, and this lesson teaches you to read them. It then looks at what warming means for the hazards in this unit, and who is responsible."},
+  /* ===================== LESSON 10 · Empire, race and language ===================== */
+  {id:"e2u22-l10", title:"Empire, race and language: postcolonial and poststructural lenses", minutes:90,
+   hook:{q:"At the 1919 Paris Peace Conference, Japan asked to add a statement on racial equality to the founding rules of the League of Nations. Its final, softer version asked for “the equality of nations and just treatment of their nationals”. What happened?", options:["It was adopted with no objections","Most members of the drafting committee voted for it, but it was not adopted","No one voted for it","Japan withdrew it before any vote"], answer:1, reveal:"**Most of the committee voted for it, but it was not adopted.** Eleven of the 17 members present voted yes, and no one voted no. But the chair, US President Woodrow Wilson, ruled that such a clause needed everyone’s agreement, and the British and US delegations had not voted for it. The episode shows that race was part of world politics when the modern field of IR began. This lesson looks at three lenses that ask about empire, race and the power of words."},
    goals:[
-     "Explain the greenhouse effect and how human activities have strengthened it",
-     "Describe the main observed changes, with their sources and dates, and read the IPCC’s confidence and likelihood language",
-     "Explain how climate change is changing the hazards studied in this unit, using IPCC findings",
-     "Use measured data to describe who has emitted most, and explain the debate about sharing the duty to act",
-     "Tell adaptation from mitigation, and say what Units 19 and 20 cover next"
+     "Explain postcolonial critiques of IR, including Said’s idea of Orientalism",
+     "Describe how race shaped world politics and the early field of IR",
+     "Explain the poststructural idea that language and stories shape what seems normal",
+     "Use these lenses on both test cases, and state their critiques"
    ],
    learn:[
-    {h:"A speech in the sea", body:[
-      {lead:"In November 2021, world leaders met in Glasgow, Scotland, for the UN climate conference COP26."},
-      "One of the speeches they watched was filmed far away, in Tuvalu, a Pacific country of small, low-lying islands.",
-      "Tuvalu’s foreign minister, Simon Kofe, stood at a lectern with the sea up to his knees and gave his speech.",
-      "A year later, in November 2022, he announced that Tuvalu planned to build a digital copy of itself. Its islands, history and culture could then be kept even if the land were lost.",
-      "This lesson asks what the evidence says about climate change, what it means for hazards like the ones in this unit, and who is responsible."
-    ]},
-    {h:"The greenhouse effect", body:[
-      {lead:"Lessons 1 to 3 explained climate. This lesson asks how and why it is changing."},
-      "Sunlight passes through the atmosphere and warms the Earth’s surface. The warm surface gives off heat as infrared radiation. Some gases in the air, such as water vapor, carbon dioxide (CO2) and methane, absorb part of that heat and send some of it back down. This keeps the lower atmosphere warmer than it would otherwise be. It is called the [[greenhouse-effect|greenhouse effect]].",
-      "The natural greenhouse effect is good for life. Without it, the Earth’s average surface temperature would be well below freezing, around −18 °C, instead of about 15 °C.",
-      {fig:'<svg viewBox="0 0 340 300"><defs><marker id="e2u22-l12-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><text x="170" y="20" text-anchor="middle">The greenhouse effect</text><circle class="d-gold" cx="40" cy="58" r="22" stroke-width="2"/><text class="s" x="40" y="62" text-anchor="middle">Sun</text><rect class="d-soft" x="6" y="110" width="328" height="70" rx="8" stroke-width="1.5"/><text class="s" x="250" y="128" text-anchor="middle">greenhouse gases</text><text class="s" x="250" y="144" text-anchor="middle">CO2, methane, water vapor</text><path class="d-sage" d="M6 240L334 240L334 270L6 270Z" stroke-width="2"/><text class="s" x="170" y="290" text-anchor="middle">Earth’s surface</text><path class="d-gold" d="M58 76L110 236" fill="none" stroke-width="3" marker-end="url(#e2u22-l12-a)"/><text class="s" x="90" y="196" text-anchor="end">sunlight in</text><path class="d-rose" d="M150 238L180 92" fill="none" stroke-width="2.5" marker-end="url(#e2u22-l12-a)"/><text class="s" x="186" y="84">some heat escapes</text><path class="d-rose" d="M250 238L280 186" fill="none" stroke-width="2.5" marker-end="url(#e2u22-l12-a)"/><path class="d-rose" d="M292 186L316 234" fill="none" stroke-width="2.5" marker-end="url(#e2u22-l12-a)"/><text class="s" x="284" y="172" text-anchor="middle">sent back down</text></svg>', alt:"Sunlight from the Sun passes through a layer of greenhouse gases (carbon dioxide, methane and water vapor) and warms the Earth’s surface. The surface sends heat upward. Some escapes to space, but some is absorbed by the gas layer and sent back down to the surface.", cap:"Greenhouse gases absorb some of the heat the Earth gives off and send part of it back down. More of these gases means more heat kept near the surface."},
-      "Since about 1850, people have added large amounts of greenhouse gases, mainly by burning coal, oil and gas, by clearing forests, and through farming and waste, which release methane. The IPCC reports that the CO2 concentration in 2019 was higher than at any time in at least 2 million years. A stronger greenhouse effect keeps more heat near the surface. This human-caused change is called [[climate-change|climate change]], or global warming when the focus is on temperature.",
-      {h:"A measurement that never stopped"},
-      "In 1958, the US scientist Charles David Keeling began measuring CO2 in the air at an observatory high on Mauna Loa, a volcano in Hawaiʻi. The air there is far from cities and forests, and well mixed. Measurements have continued ever since, by Scripps Institution of Oceanography and by NOAA. The graph of the results is called the **Keeling Curve**.",
-      {table:[["Month", "CO2 at Mauna Loa (parts per million)"], ["March 1958 (the first measurements)", "About 313"], ["November 2018", "About 406"]]},
-      "That is a rise of about 30 percent in 60 years, and the level is still rising by about 2.5 ppm a year. The curve also has a small wave each year, of about 6 ppm: plants in the Northern Hemisphere take in CO2 as they grow in summer, and release it in winter."
-    ]},
-    {h:"What has changed, with sources", body:[
-      "The [[ipcc]] (Intergovernmental Panel on Climate Change) does not do its own experiments. It assesses thousands of published studies, and governments approve its summaries line by line. Its Sixth Assessment Synthesis Report (2023) found:",
+    {h:"The view from the former colonies", body:[
+      {lead:"For centuries much of the world was ruled by European empires. Classic IR theories often treat that as background. Postcolonial scholars put it in front."},
+      "**[[postcolonialism|Postcolonialism]]** studies the lasting effects of colonial rule. Unit 21 covered [[colonialism]] and [[decolonization]]. When the UN was founded in 1945, most of Africa and much of Asia was still under colonial rule.",
+      "Three thinkers from outside IR shaped the lens:",
       {list:[
-        "The world was **1.09 °C** warmer in 2011–2020 than in 1850–1900. The IPCC uses 1850–1900 as the starting point, before large-scale industry.",
-        "Global average sea level rose by about **0.20 m** between 1901 and 2018.",
-        "Climate change caused by people is already affecting many weather and climate extremes **in every region** of the world."
+        "**Edward Said**, a Palestinian-American literary scholar, wrote *Orientalism* (1978). He argued that Western writing, art and scholarship had built an image of “the Orient” as exotic, backward and unchanging. This **[[orientalism|Orientalism]]** was tied to imperial power: knowledge about a people helped justify ruling them.",
+        "**Frantz Fanon** was a psychiatrist from Martinique who worked in Algeria during its war of independence. He wrote *The Wretched of the Earth* (1961) about the violence of colonialism and the struggle to free minds as well as land.",
+        "**Gayatri Chakravorty Spivak** wrote “Can the Subaltern Speak?” (1988). The [[subaltern]] are the most marginalized people in a colonial society. She asked whether they can be heard when others always speak for them."
       ]},
-      "The WMO reports each year’s figures. It found that **2024** was the warmest year on record, at about **1.55 °C** above the 1850–1900 average, and that **2025** was the second or third warmest, at about 1.44 °C (± 0.13 °C). The eleven years from 2015 to 2025 were the eleven warmest on record. In November 2026, the WMO said 2026 would be one of the four warmest years.",
-      {tip:"The Paris Agreement’s 1.5 °C limit is about long-term warming, averaged over about 20 years. One year above 1.5 °C does not by itself mean the limit has been passed, but each such year shows how close the long-term average is getting."},
-      {ex:"The IPCC gives a sea level rise of **0.20 m** from 1901 to 2018. What is the average rise per year, in millimeters?\n\n**Step 1. Change meters to millimeters.** 0.20 m = 200 mm.\n**Step 2. Count the years.** 2018 − 1901 = 117 years.\n**Step 3. Divide.** 200 ÷ 117 ≈ **1.7 mm a year**.\n\nThis is a long-term average. The IPCC also reports that the rate has increased over time, so recent rates are higher than this average.", label:"Example: an average rate"}
-    ]},
-    {h:"Reading the IPCC’s careful words", body:[
-      "The IPCC uses two sets of defined terms. Learning them helps you read its reports, and news about them, accurately.",
-      {table:[["Likelihood term","Probability"],["Virtually certain","99–100%"],["Very likely","90–100%"],["Likely","66–100%"],["About as likely as not","33–66%"],["Unlikely","0–33%"],["Very unlikely","0–10%"]]},
-      "**Confidence** is a separate scale: very low, low, medium, high and very high. It describes how strong the evidence is and how much experts agree. A finding can be “likely, with medium confidence”, or simply stated “with high confidence”.",
-      {ex:"**IPCC finding (2023 Synthesis Report):** tropical cyclones and/or other storms are projected to intensify in some regions, with **medium confidence**.\n\n**Step 1. What is claimed?** That in some regions, future tropical cyclones or other storms will tend to be more intense.\n**Step 2. How sure?** Medium confidence: there is evidence and some agreement, but less than for many other findings.\n**Step 3. How to report it fairly:** “The IPCC expects tropical cyclones or other storms to become more intense in some regions, with medium confidence.”\n\n**Common mistakes:** “Climate change will make every cyclone worse” (too strong), or “Scientists don’t know anything about cyclones” (too weak). Report the finding with its own level of certainty: no doom and no denial.", label:"Example: reporting a finding fairly"}
-    ]},
-    {h:"What warming means for this unit’s hazards", body:[
-      "Climate change does not create new kinds of hazard. It changes how often and how strongly some of the familiar ones happen, and where. The IPCC’s 2023 Synthesis Report found, among other things:",
-      {table:[["Hazard","IPCC finding (2023 Synthesis Report)"],["Heat waves","Increases in extreme heat have caused deaths and illness in all regions (very high confidence)"],["Heavy rain and floods","Further warming is projected to make very wet (and very dry) events more intense (high confidence)"],["Droughts with heat","Heat waves and droughts at the same time are projected to become more frequent (high confidence)"],["Tropical cyclones and other storms","Projected to intensify in some regions (medium confidence)"],["Coastal floods","By 2100, sea levels now reached once in 100 years are projected to happen at least once a year at more than half of tide gauges (high confidence)"]]},
-      "Earthquakes, volcanoes and tsunamis are driven by the Earth’s interior, so climate change is not a main cause of them. A warmer climate can still raise the risk of some landslides and glacier lake floods in mountains, as ice melts.",
-      "Climate change also affects **vulnerability and exposure**. The IPCC estimates that about **3.3 to 3.6 billion people** live in places that are very open to harm from climate change. Lesson 10’s idea applies here too: harm depends on hazard, exposure and vulnerability together. Some people move because of these changes. International Studies, Unit 25 (Why people move) discusses this as {{climate-and-mobility|climate mobility}}."
-    ]},
-    {h:"Who is responsible?", body:[
-      "Responsibility for emissions can be measured, and the record is clear about some things.",
+      {h:"Your turn 1"},
+      "Read this invented travel article. In your notes, copy the phrases that picture the place as **exotic, backward or unchanging**, as Said described. Leave out the plain facts. The answer is at the start of the next part.",
+      {ex:"“The market opens at seven every morning. Step inside and you enter a mysterious world where nothing has changed for a thousand years. The simple villagers seem to live outside history. Buses from the capital take about two hours.”", label:"Your turn 1: the article"}
+     ]},
+    {h:"Postcolonial critiques of IR", body:[
+      "**Answer to Your turn 1.** Orientalist phrases: “a mysterious world” (exotic), “nothing has changed for a thousand years” (unchanging) and “simple villagers… outside history” (backward and unchanging). The opening times and bus times are plain facts.",
+      "Postcolonial IR scholars apply these ideas to the field itself. [[sovereignty|Sovereignty]] was presented as a universal principle. Yet for a long time it was denied to colonized peoples. Recall the “standard of civilization” from Lesson 8.",
+      "They argue that theories built mostly from European history show **[[eurocentrism]]**: treating Europe’s experience as the normal pattern for everyone. For example, a theory of “how states are born” based only on European wars may not fit states that were born from independence struggles.",
+      "**Critiques.** Critics say postcolonialism is better at criticizing than at offering explanations that can be tested. They also say it can treat “the West” as a single bloc, and may underplay the power and choices of leaders after independence. Defenders reply that seeing whose experience a theory rests on is the first step to better theory. Lesson 11 takes up that step."
+     ]},
+    {h:"Race in world politics", body:[
+      "In 1903 the African American scholar W. E. B. Du Bois wrote: “The problem of the twentieth century is the problem of the color-line.” He meant that racial hierarchy shaped empires, labor and law around the world, and in the United States too.",
+      "Scholars who study [[race]] in IR make two points. First, racial ideas helped justify empire and decide who counted as a full member of international society. The rejected 1919 equality clause is one example. Second, these ideas shaped the early field itself.",
+      "The political scientist Robert Vitalis (*White World Order, Black Power Politics*, 2015) showed how much early US IR scholarship was about race. One of the first US journals in the field was called the *Journal of Race Development* (1910). It was renamed the *Journal of International Relations* in 1919 and later became part of *Foreign Affairs* (1922). Vitalis argues that the field later forgot this history.",
+      {fig:'<svg viewBox="0 0 340 238"><defs><marker id="e2u22-l10-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-rose" x="30" y="8" width="280" height="50" rx="8" stroke-width="2"/><text x="170" y="30" text-anchor="middle">1910</text><text class="s" x="170" y="48" text-anchor="middle">Journal of Race Development</text><path class="d-ink" d="M170 60 L170 84" stroke-width="2" marker-end="url(#e2u22-l10-a)"/><rect class="d-gold" x="30" y="86" width="280" height="50" rx="8" stroke-width="2"/><text x="170" y="108" text-anchor="middle">1919</text><text class="s" x="170" y="126" text-anchor="middle">Journal of International Relations</text><path class="d-ink" d="M170 138 L170 162" stroke-width="2" marker-end="url(#e2u22-l10-a)"/><rect class="d-sage" x="30" y="164" width="280" height="50" rx="8" stroke-width="2"/><text x="170" y="186" text-anchor="middle">1922</text><text class="s" x="170" y="204" text-anchor="middle">becomes part of Foreign Affairs</text><text class="s" x="170" y="232" text-anchor="middle">One early journal, three names</text></svg>', alt:"Three boxes with arrows. In 1910 the journal is called the Journal of Race Development. In 1919 it is renamed the Journal of International Relations. In 1922 it becomes part of Foreign Affairs.", cap:"One early US journal of the field, as traced by Robert Vitalis. The word “race” dropped out of its name as the field grew."},
+      "**Debates.** Some scholars reply that race is one factor among many, and that class, power or nationalism often matter more. Others answer that leaving race out of the story hides real evidence about how the world order was built. Both sides agree that the history should be known.",
+      {h:"Your turn 2"},
+      "Use the diagram. In your notes, work out how many years passed between the journal’s founding and its becoming part of *Foreign Affairs*. Then write one sentence on what the name changes might suggest, using Vitalis’s argument. The answer is at the start of the next part."
+     ]},
+    {h:"Poststructuralism: how words make worlds", body:[
+      "**Answer to Your turn 2.** 1922 − 1910 = **12 years**. The name changed from race to international relations. Vitalis argues that early IR openly studied race, and that later the field forgot this, so its own history looked more neutral than it was.",
+      "[[poststructuralism|Poststructuralism]] looks at **language and knowledge**. It draws on the French philosopher Michel Foucault, who argued that power and knowledge are bound together. Whoever decides what counts as true knowledge also shapes what seems normal and what can be done.",
+      "Poststructural scholars study [[discourse]]: the ways of talking and writing about a subject that make some actions seem natural and others unthinkable. Words are never neutral labels. Calling fighters “terrorists” or “freedom fighters” changes what seems a reasonable response.",
       {list:[
-        "**By country, over time.** Our World in Data publishes data from the Global Carbon Project. They show that the United States has emitted more CO2 from fossil fuels and industry since 1750 than any other country. China is second. Today China is the largest annual emitter. Many rich countries emitted for longer, so their share of the total since 1850 is high.",
-        "**By person.** The IPCC reports that in 2019 the world averaged **6.9 tonnes** of greenhouse gases (CO2-equivalent) per person. The least developed countries averaged **1.7 tonnes**, and small island developing states 4.6 tonnes. About 35% of the world’s people lived in countries emitting more than 9 tonnes per person.",
-        "**By household.** The 10% of households with the highest emissions per person produced **34–45%** of household emissions; the poorest 50% produced 13–15% (IPCC, high confidence).",
-        "**By company.** A 2014 study by Richard Heede looked at industrial CO2 and methane emitted from 1751 to 2010. It traced about two-thirds of it to 90 producers of oil, gas, coal and cement. Many were private or state-owned fossil fuel companies."
+        "**Self and other.** Stories about “us” need a “them”. David Campbell (*Writing Security*, 1992) argued that US foreign policy helped build US identity by describing dangers outside it.",
+        "**Pairs of opposites.** Words often come in pairs where one side is valued: civilized and barbaric, modern and backward, order and chaos. Poststructural scholars look at how such pairs work.",
+        "**Questioning the field.** Richard Ashley and R. B. J. Walker asked how IR’s own words, such as “inside” the state and “outside” it, shape what scholars can see."
       ]},
-      "How to **share** the duty to act is debated. One view stresses [[historical-responsibility|historical responsibility]]. Countries and companies that emitted most, and gained most, should cut fastest and pay most. Another view points out that more and more of today’s emissions come from fast-growing economies, so they must cut too. Others argue that the people who buy the products share the blame with the producers. The UN climate treaties try to balance these views with the principle of [[cbdr-rc|common but differentiated responsibilities and respective capabilities]]. International Studies, Unit 17 (Environment and climate governance) explores the negotiations.",
-      {warn:"These measures are about decisions and activities: energy systems, companies, policies and what people buy. They are not judgments about any people’s character. They don’t make the people of a country responsible for every choice of their government or industry."}
-    ]},
-    {h:"Adapting and cutting emissions", body:[
-      "Responses come in two kinds. [[climate-mitigation|Mitigation]] means reducing the cause. Examples are cutting emissions by changing energy sources, and protecting forests that store carbon. [[climate-adaptation|Adaptation]] means reducing the harm. Examples are heat action plans, flood defenses, crops that survive drought, early warnings, and moving buildings back from eroding coasts.",
-      "Both are geography. Adaptation needs to know local hazards, exposure and vulnerability. Mitigation depends on where energy comes from and how land is used, which Unit 20 explores. The IPCC also finds that adaptation has **limits**: some places, such as low coral islands facing rising seas, may lose land and homes whatever they do. The UN talks call these harms [[loss-and-damage|loss and damage]].",
-      "Tuvalu is one of the places this describes. Its plan for a digital copy of the nation, announced in 2022, is a response to the limits of adaptation.",
-      "The IPCC is clear that the size of future change depends on choices made now. Every extra tenth of a degree of warming increases the risks. That is a reason for action, not for despair, and it is also a reason not to ignore the evidence."
-    ]},
-    {h:"Looking back, and looking ahead", body:[
-      "This unit has followed the physical Earth from the air to the rocks and back. You learned why climates differ and how to read a climate graph. You saw how moving plates build mountains and cause earthquakes, volcanoes and tsunamis. You saw how water, ice and wind carve the land. You studied storms, floods, droughts and heat. Then you learned the most important idea for people. A hazard becomes a disaster only when it meets exposed and vulnerable people. And decisions about building codes, warnings and emissions have people responsible for them.",
-      {table:[["Next","Title","How it connects"],["Unit 19","People: population, cities and movement","Where people live and how cities grow decide who is exposed to hazards."],["Unit 20","Resources, land use and the environment","Water, farming, forests and energy shape vulnerability and emissions."],["International Studies, Unit 17","Environment and climate governance","How countries negotiate climate action and disaster finance."]]},
-      {key:"Human activities have unequivocally warmed the climate. Warming is changing heat waves, heavy rain, droughts and coastal floods. Responsibility for emissions can be measured by country, person and company, and how to share the duty to act is debated. Choices made now decide how large future changes will be."}
-    ]},
-    {h:"Where you’ll see this", body:[
-      "Climate data is published openly, and you can follow it yourself.",
-      {table:[["Tool", "Who runs it", "What it shows"], ["**The Keeling Curve** website", "Scripps Institution of Oceanography", "The latest CO2 reading from Mauna Loa, and the whole record since 1958"], ["**Climate reports**", "The EU’s Copernicus Climate Change Service", "How warm recent months were around the world, compared with earlier periods"], ["**World Weather Attribution**", "An international group of climate scientists", "Quick studies, after some extreme events, of how much climate change made them more likely or more intense. News reports often cite them."]]}
-    ]},
-    {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["The greenhouse effect is bad.","The natural effect keeps the Earth livable. The problem is the extra warming from human emissions."],["Scientists are unsure whether humans are causing warming.","The IPCC says human activities have “unequivocally” caused it."],["Climate change causes earthquakes and tsunamis.","Those come from the Earth’s interior. Climate change mainly affects heat, rain, drought, storms and sea level."],["Every extreme event is caused by climate change.","Climate change makes some events more likely or more intense. Attribution studies measure this case by case."],["It is too late, so nothing matters.","Each tenth of a degree matters, and the IPCC finds that choices now decide future risks."],["Every country has emitted about the same.","Contributions differ greatly by country, by person and by company, as measured data show."]]}
-    ]},
+      "**Critiques.** Critics say poststructuralism can slide into a view where every account is as good as any other, and that its claims are hard to test. Defenders reply that they don’t deny facts. They show how facts are selected and framed, which affects which policies feel possible.",
+      {h:"Your turn 3"},
+      "Read this invented speech. In your notes, list the pairs of opposite words it uses for “us” and “them”. Then write one sentence on what action the pairs make seem natural. The answer is at the start of the next part.",
+      {ex:"“We are a peaceful, modern nation. They are a violent, backward regime. Our soldiers defend; their fighters terrorize. The choice is between order and chaos.”", label:"Your turn 3: the speech"}
+     ]},
+    {h:"Both cases through these lenses", body:[
+      "**Answer to Your turn 3.** The pairs are peaceful and violent, modern and backward, soldiers who defend and fighters who terrorize, and order and chaos. They make strong action against “them” seem natural and even necessary, before any evidence about the dispute is given.",
+      "**October 1962, postcolonial.** In Cuba the event is the October Crisis, yet the island appears in most accounts mainly as a launch site. Cuba had lived under a US right to intervene (the Platt Amendment, 1901–1934), and the US base at Guantánamo remains. Fidel Castro publicly set out conditions of his own, including the return of Guantánamo. But the final deal was made between Washington and Moscow without Cuba.",
+      "**October 1962, poststructural.** Words did work. Kennedy’s team called its naval action a “quarantine”, not a “blockade”, partly because a blockade is an act of war under international law. One word changed how the act could be read.",
+      "**The ozone treaty.** A postcolonial reader notes that the rich countries that had made most CFCs set the first rules. Poorer countries won extra time and money only by pressing for them. A poststructural reader notes how the image of an “ozone hole” made an invisible thinning of gas easy to picture and urgent to fix.",
+      "**What these lenses miss.** They push the nuclear balance and the superpowers’ bargaining into the background. That is where realists say the crisis was decided. And none of them alone explains why the ozone treaty worked so well.",
+      {key:"Postcolonial lenses ask what empire left behind and whose voice is missing. Race scholars show how racial hierarchy shaped the world order and the field. Poststructural lenses show how words make some actions seem normal."}
+     ]},
     {h:"Key terms", body:[
-      {terms:["greenhouse-effect","climate-change","climate-mitigation","climate-adaptation","ipcc","historical-responsibility","cbdr-rc","loss-and-damage"]}
-    ]}
+      {terms:["postcolonialism","orientalism","eurocentrism","subaltern","race","poststructuralism","discourse"]}
+     ]}
    ],
    try:[
-    {id:"e2u22-l12-x1", after:2, type:"mcq", q:"Which statement about the greenhouse effect is accurate?", options:[
-      {t:"It is entirely caused by humans and did not exist before industry", why:"The natural greenhouse effect has always existed and keeps the Earth livable."},
-      {t:"It keeps the Earth warmer; human emissions have strengthened it", ok:true, why:"Right. Without it the Earth would be around −18 °C. Extra CO2 and methane strengthen it."},
-      {t:"It works by letting more sunlight in through a hole in the atmosphere", why:"That confuses it with the ozone hole. The greenhouse effect is about gases absorbing outgoing heat."},
-      {t:"It only affects the poles", why:"It affects the whole planet, although the Arctic is warming faster than the global average."}
+    {id:"e2u22-l10-x1", after:0, type:"mcq", q:"A museum label calls a region’s people “unchanged since ancient times, living in harmony with nature, far from the modern world”. What would Edward Said say about it?", options:[
+      {t:"It pictures a people as timeless and outside history, a pattern he called Orientalism.", ok:true, why:"Right. Said argued that such images, even friendly ones, treat a people as unchanging and less modern. That picture was once used to justify ruling them."},
+      {t:"It is fine, because the words are positive.", why:"Said’s point was about the pattern, and insults are only part of it. A kind-sounding picture can still deny a people their history and change."},
+      {t:"It is an example of the security dilemma.", why:"The security dilemma is about arms spirals. This is about how a people is pictured."},
+      {t:"It shows complex interdependence.", why:"Complex interdependence is about many channels between societies. This label is about images and power."}
     ]},
-    {id:"e2u22-l12-x2", after:3, type:"number", q:"Suppose a coastal tide gauge recorded a rise of **0.09 m** over **30 years**. What is the average rise per year, in **millimeters**?", answer:3, tol:0.05, unit:"mm per year", why:"0.09 m = 90 mm. 90 ÷ 30 = **3 mm a year**.", wrongs:[{v:0.003, tol:0.0005, why:"That is the answer in meters per year. Change 0.09 m to 90 mm first."},{v:2700, tol:1, why:"You multiplied 90 × 30. To get a yearly rate, divide by the number of years."},{v:0.3, tol:0.01, why:"Check the conversion: 0.09 m is 90 mm, not 9 mm. 90 ÷ 30 = 3."}]},
-    {id:"e2u22-l12-x3", after:4, type:"match", q:"Match each IPCC term to what it means.", pairs:[
-      ["Virtually certain","99–100% probability","The highest likelihood term."],
-      ["Very likely","90–100% probability","Very high, but less than virtually certain."],
-      ["Likely","66–100% probability","More likely than not, by a clear margin."],
-      ["Medium confidence","The evidence and agreement are moderate","Confidence describes the strength of evidence, not a probability."]
+    {id:"e2u22-l5-x1", after:1, type:"sort", q:"Which critical lens does each claim come from?", buckets:["Marxist or world-systems","Feminist","Postcolonial"], items:[
+      {t:"Poorer countries sell raw materials cheaply and buy finished goods from richer countries at high prices.", b:0, why:"Unequal trade between periphery and core is the dependency and world-systems picture."},
+      {t:"Women cleaned the tourist hotels and worked around the military bases, yet histories of foreign policy leave them out.", b:1, why:"Asking where the women are, and making their work visible, is Enloe’s feminist move."},
+      {t:"Western scholarship long portrayed “the East” as exotic and backward, which helped justify ruling it.", b:2, why:"That is Said’s argument about Orientalism, the founding text of postcolonial studies."},
+      {t:"Strategists who spoke about the human costs of nuclear war risked being seen as soft.", b:1, why:"Carol Cohn showed how ideas of masculinity limit what can be said. That is a gendered lens."},
+      {t:"Sovereignty was called universal, but it was denied to colonized peoples for generations.", b:2, why:"Exposing the double standard of the colonial era is a postcolonial critique."},
+      {t:"To understand the ozone treaty, ask which firms made the chemicals and who paid to replace them.", b:0, why:"Following money and ownership is the Marxist starting point. It is the question a Marxist asks of the ozone treaty."}
     ]},
-    {id:"e2u22-l12-x4", after:5, type:"sort", q:"According to this lesson, is climate change a **main driver of changes** in each hazard, or **not a main cause**?", buckets:["Main driver of changes","Not a main cause"], items:[
-      {t:"Heat waves", b:0, why:"The IPCC finds extreme heat has increased in all regions."},
-      {t:"Heavy rain", b:0, why:"The IPCC projects very wet events to become more intense as warming continues."},
-      {t:"Earthquakes", b:1, why:"Earthquakes come from plate movement inside the Earth."},
-      {t:"Coastal flooding from storm surge", b:0, why:"Rising sea level lets surges reach farther inland."},
-      {t:"Volcanic eruptions", b:1, why:"Volcanoes are driven by magma from the Earth’s interior."}
+    {id:"e2u22-l10-x2", after:2, type:"spot", q:"A student’s summary of race in IR. Tap the claims that are wrong or go beyond the lesson’s evidence.", ask:"wrong or overstated", parts:[
+      {t:"Du Bois wrote in 1903 that the problem of the twentieth century was the problem of the color-line.", flag:false, why:"Fine. That is his well-known sentence from *The Souls of Black Folk*."},
+      " ",
+      {t:"At the 1919 Paris conference, the racial equality clause was adopted unanimously.", flag:true, why:"Wrong. Most of the committee voted for it, but it was not adopted, because the chair ruled it needed everyone’s agreement."},
+      " ",
+      {t:"One early US journal of the field was called the *Journal of Race Development*.", flag:false, why:"Fine. It began in 1910 and was later renamed."},
+      " ",
+      {t:"All scholars agree that race explains every war.", flag:true, why:"No. Scholars debate how much race matters next to class, power and nationalism. No lens explains every war."}
     ]},
-    {id:"e2u22-l12-x5", after:6, type:"spot", q:"Tomás wrote this paragraph about responsibility for emissions. Tap each claim that is **inaccurate or unfair**.", ask:"inaccurate or unfair", parts:[
-      {t:"The United States has emitted more CO2 since 1750 than any other country.", flag:false, why:"Accurate, according to Global Carbon Project data published by Our World in Data."},
-      " ",
-      {t:"Today, China is the largest annual emitter.", flag:false, why:"Accurate."},
-      " ",
-      {t:"Per person, the least developed countries emit far more than the world average.", flag:true, why:"Inaccurate. The IPCC reports 1.7 tonnes per person for them in 2019, against a world average of 6.9."},
-      " ",
-      {t:"The richest 10% of households produce 34–45% of household emissions.", flag:false, why:"Accurate, according to the IPCC."},
-      " ",
-      {t:"So the people of high-emitting countries are selfish by nature.", flag:true, why:"Unfair. Responsibility is about the decisions of governments, companies and buyers. It is never about a people’s character."}
+    {id:"e2u22-l10-x3", after:3, type:"match", q:"Match each thinker to the idea.", pairs:[
+      ["Edward Said","Western images of “the Orient” helped justify empire","*Orientalism* (1978)."],
+      ["Frantz Fanon","Decolonizing minds as well as land","*The Wretched of the Earth* (1961)."],
+      ["Gayatri Chakravorty Spivak","Can the most marginalized be heard when others speak for them?","“Can the Subaltern Speak?” (1988)."],
+      ["W. E. B. Du Bois","The problem of the twentieth century is the color-line","*The Souls of Black Folk* (1903)."],
+      ["David Campbell","Foreign policy builds national identity by describing outside dangers","*Writing Security* (1992), a poststructural study."]
     ]},
-    {id:"e2u22-l12-x6", after:7, type:"explain", q:"Explain the difference between climate adaptation and mitigation, with one example of each. Then say why both matter for the hazards in this unit.", size:"3–5 sentences", prompt:"Mitigation means…", model:"Mitigation means reducing the cause of climate change, for example cutting emissions by using cleaner energy or protecting forests. Adaptation means reducing the harm, for example a city heat action plan or stronger flood defenses. Both matter because warming is already making heat waves, heavy rain and coastal floods worse, so places must adapt now. But adaptation has limits, so cutting emissions decides how large the future hazards will be.", points:["Defines mitigation with an example", "Defines adaptation with an example", "Links climate change to at least one hazard from the unit", "Mentions the limits of adaptation or why both are needed"]}
+    {id:"e2u22-l10-x4", after:4, type:"mcq", q:"In 1962 Kennedy’s team chose to call its naval action a “quarantine”, not a “blockade”. Why does a poststructural scholar find this interesting?", options:[
+      {t:"The word changed how the act could be read, since a blockade counts as an act of war.", ok:true, why:"Right. Poststructural scholars study how words frame actions. Choosing “quarantine” made the same ships and orders sound less like war."},
+      {t:"It proves the ships were not really there.", why:"Poststructural scholars don’t deny facts. They study how facts are framed."},
+      {t:"It shows that words never matter in world politics.", why:"The example shows the opposite: one word changed how an act could be read."},
+      {t:"It shows the balance of power between the two navies.", why:"That would be a realist reading. This question is about language."}
+    ]}
    ],
-   apply:{
-    intro:"These tasks use official reports and public data. Choose any country or region.",
-    tasks:[
-     {t:"Read one IPCC headline statement", how:[
-       "Open the IPCC’s Synthesis Report Summary for Policymakers (2023), section A.",
-       "Choose one statement. Copy its confidence or likelihood words exactly.",
-       "Rewrite it in plain English, keeping the same level of certainty."
-     ], write:"Statement… its confidence words… my plain version…"},
-     {t:"Compare emissions in three ways", how:[
-       "On Our World in Data’s CO2 pages, choose three countries from different regions.",
-       "For each, note annual emissions, emissions per person and cumulative emissions, with the year of the data.",
-       "Write how the order of the three countries changes depending on the measure."
-     ], write:"Country 1… annual… per person… cumulative… year… Country 2… How the order changes…"},
-     {t:"Find an adaptation plan", how:[
-       "Search for a national or city climate adaptation plan from any region.",
-       "Write which hazards it covers and two actions it proposes.",
-       "Write one group of people it says are most vulnerable."
-     ], write:"Plan… hazards… two actions… vulnerable group…"}
-    ],
-    proof:"Your notes show one IPCC statement in plain words, with its certainty kept. They compare three countries in three ways. They list the main points of one adaptation plan."
-   },
+   apply:{intro:"Look for empire, race and framing in real sources. Use public sources only.", tasks:[
+     {t:"Compare two outlets", how:["Choose one international event in the news this week.","Find reports on it from two outlets based in different countries or regions. Many outlets publish free English-language editions. You can use any language you read.","For each, note who is quoted, whose experience is described, and one word choice that frames the event.","Write one sentence about a voice or angle that one report includes and the other leaves out."], write:"The event… Outlet 1: who is quoted, one framing word… Outlet 2… What one includes that the other leaves out…"},
+     {t:"Two words for one thing", how:["Find a news topic where two sides use different words for the same thing (for example, a wall or a fence, a protest or a riot).","Write both words and who uses each.","Write what each word makes seem natural."], write:"The topic… Word 1 and who uses it… Word 2… What each makes seem natural…"}
+   ], proof:"Notes comparing how two outlets from different places reported one event, and one pair of competing words with what each makes seem natural."},
    read:[
-    {book:"ipccsyr", where:"Summary for Policymakers, section A “Current Status and Trends”", note:"Read it after this lesson. Look for the confidence and likelihood words in each statement."},
-    {book:"pgeol", where:"Chapter 19 “Climate Change”, sections 19.2 “Anthropogenic Climate Change” and 19.3 “Implications of Climate Change”", note:"A geologist’s view of the evidence and its effects."}
+    {book:"eirt", where:"Chapters 7 “Poststructuralism” (Aishling Mc Morrow) and 9 “Postcolonialism” (Sheila Nair)", note:"Read them after this lesson: each adds the theory’s history and applies it to a recent case."}
+   ]
+  },
+  /* ===================== LESSON 11 · Global IR and every lens ===================== */
+  {id:"e2u22-l11", title:"Global IR, and every lens on two cases", minutes:90,
+   hook:{q:"The International Studies Association, founded in 1959, is one of the largest professional bodies for IR scholars. Before Amitav Acharya was elected for 2014–15, how many non-Western scholars had been elected its president?", options:["None","About a quarter","About half","Most of them"], answer:0, reveal:"**None.** Acharya, born in India, is described by the universities he works with as the first non-Western scholar elected president of the association. He used his presidential address to call for a “Global IR” that draws on ideas and histories from every region. This lesson covers Global IR, then puts all the lenses side by side on both test cases."},
+   goals:[
+     "Describe the Global IR agenda and ideas from several regional traditions, with care",
+     "Compare all the unit’s lenses on the 1962 crisis and the ozone treaty",
+     "Choose a lens to fit a question, and combine lenses without declaring a single winner"
+   ],
+   learn:[
+    {h:"Why is there no non-Western IR theory?", body:[
+      {lead:"In 2007 two scholars, Amitav Acharya and Barry Buzan, wrote a journal article. Its title asked: “Why is there no non-Western international relations theory?”"},
+      "Their answer was not that other regions lacked ideas. They pointed to the dominance of Western scholarship, and to ideas elsewhere that the field had overlooked. They also pointed to the lack of money and recognition for scholars in many countries.",
+      "In his 2014 presidential address, “Global International Relations (IR) and Regional Worlds”, Acharya set out an agenda for **[[global-ir|Global IR]]**. A Global IR should:",
+      {ol:[
+        "Be universal in a **plural** way: one field that welcomes many perspectives, not one standard that everyone must copy.",
+        "Be grounded in **world history**, not only European history.",
+        "Add to existing theories rather than throw them away.",
+        "Treat **regions** and regionalism as central.",
+        "Reject **exceptionalism**: no culture or country should be treated as uniquely special or as the model for all.",
+        "Recognize many forms of **agency** (the power to act and shape events). These include resistance, norm-making and local visions of order."
+      ]},
+      {h:"Your turn 1"},
+      "Three invented statements. In your notes, write which of the six points each one **follows** or **breaks**, with a reason. The answers are at the start of the next part.",
+      {ol:[
+        "“Our nation’s culture is uniquely harmonious, so the whole world should copy our model.”",
+        "“To understand order in Southeast Asia, start with ASEAN’s own habits as well as European history.”",
+        "“Realism still helps explain arms races, but we should test it on cases from Africa and Latin America too.”"
+      ]}
+     ]},
+    {h:"Ideas from many traditions", body:[
+      "**Answer to Your turn 1.** (1) **Breaks** point 5: it treats one culture as uniquely special and as the model for all. (2) **Follows** points 2 and 4: it starts from a region’s own history. (3) **Follows** points 3 and 2: it keeps an existing theory but tests it on world history.",
+      "Global IR draws on many traditions of thought. Each one below is diverse and argued over by its own scholars. These are examples, not summaries of whole civilizations:",
+      {table:[
+        ["Region or tradition","Examples of ideas"],
+        ["South Asia","The Arthashastra’s circle of states. Gandhi’s non-violent resistance. Nehru’s non-alignment. The Five Principles of Peaceful Coexistence agreed by India and China in 1954"],
+        ["China","Recent theories by Chinese scholars who draw on older ideas: Zhao Tingyang’s tianxia (“all under heaven”), Qin Yaqing’s relational theory, and Yan Xuetong’s moral realism"],
+        ["Africa","Pan-Africanism (Kwame Nkrumah and others). Ubuntu, the idea that a person is a person through other people, which some scholars apply to world politics"],
+        ["Latin America","Dependency theory. The Calvo and Drago doctrines on limits to foreign intervention (1868, 1902). Ideas of national autonomy"],
+        ["Islamic thought","Ibn Khaldun’s *Muqaddimah* (1377) on group solidarity (asabiyya) and the rise and fall of dynasties. Siyar, the law of war, treaties and envoys, developed by jurists such as al-Shaybani (8th century)"],
+        ["The Pacific","Pacific Islands leaders’ idea of the “Blue Pacific Continent”, adopted in their 2050 Strategy (2022)"]
+      ]}
+     ]},
+    {h:"Careful with labels, and the critiques", body:[
+      {warn:"Be careful with “civilizational” labels. Critics such as William Callahan argue that some new “national schools” can serve a government’s foreign-policy aims. One example is readings of tianxia that make a ranked order sound harmonious. Global IR itself warns against exceptionalism of any kind."},
+      "**Critiques.** Some mainstream scholars say good theory is already universal. Some critical scholars say Global IR is too cautious about who holds power in the field. Acharya replies that it is an agenda for widening the conversation, not a single new theory."
+     ]},
+    {h:"One crisis, every lens", body:[
+      "Now put all the lenses side by side on October 1962. Each one asks its own first question:",
+      {fig:'<svg viewBox="0 0 340 432"><rect class="d-panel" x="90" y="6" width="160" height="30" rx="8" stroke-width="2"/><text x="170" y="26" text-anchor="middle">October 1962</text><rect class="d-rose" x="8" y="46" width="112" height="32" rx="6" stroke-width="1.5"/><text x="64" y="67" text-anchor="middle">Realism</text><text class="s" x="128" y="67">Who gained or lost power?</text><rect class="d-lup" x="8" y="84" width="112" height="32" rx="6" stroke-width="1.5"/><text x="64" y="105" text-anchor="middle">Liberalism</text><text class="s" x="128" y="105">Which channels and rules helped?</text><rect class="d-gold" x="8" y="122" width="112" height="32" rx="6" stroke-width="1.5"/><text x="64" y="143" text-anchor="middle">Constructivism</text><text class="s" x="128" y="143">What did the missiles mean?</text><rect class="d-sage" x="8" y="160" width="112" height="32" rx="6" stroke-width="1.5"/><text x="64" y="181" text-anchor="middle">English School</text><text class="s" x="128" y="181">Which shared rules held?</text><rect class="d-rose" x="8" y="198" width="112" height="32" rx="6" stroke-width="1.5"/><text x="64" y="219" text-anchor="middle">Marxist</text><text class="s" x="128" y="219">Which economic systems clashed?</text><rect class="d-lup" x="8" y="236" width="112" height="32" rx="6" stroke-width="1.5"/><text x="64" y="257" text-anchor="middle">Feminist</text><text class="s" x="128" y="257">Who decided, and who would pay?</text><rect class="d-gold" x="8" y="274" width="112" height="32" rx="6" stroke-width="1.5"/><text x="64" y="295" text-anchor="middle">Postcolonial</text><text class="s" x="128" y="295">Where was Cuba’s own voice?</text><rect class="d-sage" x="8" y="312" width="112" height="32" rx="6" stroke-width="1.5"/><text x="64" y="333" text-anchor="middle">Poststructural</text><text class="s" x="128" y="333">Which words framed the acts?</text><rect class="d-rose" x="8" y="350" width="112" height="32" rx="6" stroke-width="1.5"/><text x="64" y="371" text-anchor="middle">Global IR</text><text class="s" x="128" y="371">Who else shaped the outcome?</text><text class="s" x="170" y="414" text-anchor="middle">Each question brings different evidence into view.</text></svg>', alt:"One event, October 1962, at the top, with nine lenses listed below, each with its first question. Realism: who gained or lost power? Liberalism: which channels and rules helped? Constructivism: what did the missiles mean? English School: which shared rules held? Marxist: which economic systems clashed? Feminist: who decided, and who would pay? Postcolonial: where was Cuba’s own voice? Poststructural: which words framed the acts? Global IR: who else shaped the outcome?", cap:"Nine lenses, one event. Lessons 3 to 10 gave each reading in full."},
+      "**Global IR adds one more person.** U Thant of Burma (now Myanmar) was the UN’s acting Secretary-General. He sent appeals to both leaders on October 24 and helped open space for a pause. At the end of the month he flew to Havana to discuss UN checks on the missiles’ removal, which Castro refused. A field that looked only at the superpowers would miss him.",
+      "**Global IR on the ozone treaty.** The head of the UN Environment Programme during the talks was Mostafa Tolba, an Egyptian scientist. Many accounts credit him with pushing governments toward agreement. Developing countries also shaped the rules: their demands produced the extra ten years and the fund.",
+      {h:"Your turn 2"},
+      "Now do the same for the second case. In your notes, write **one sentence each** on what these four lenses see in the ozone treaty: realism, liberalism, constructivism, and a Marxist lens. Use your notes from earlier lessons. Model answers are at the start of the next part."
+     ]},
+    {h:"Choosing and combining lenses", body:[
+      "**Answers to Your turn 2 (models).** **Realism:** the most powerful state backed the treaty, its firms had substitutes, and no one gained a military edge. **Liberalism:** an institution with yearly reports, regular meetings and trade rules made promises easy to check and keep. **Constructivism:** scientists changed what CFCs meant, from wonder chemicals to pollutants. **Marxist:** rich countries had caused most of the damage, and poorer countries joined only when a fund paid for their switch.",
+      "So which theory is right? There is no agreed winner. Each lens is strongest on some questions:",
+      {table:[
+        ["If you want to understand…","Start with"],
+        ["Arms races, alliances and great-power rivalry","Realism"],
+        ["Trade, institutions and long-run cooperation","Liberalism"],
+        ["Changing identities, norms and legitimacy","Constructivism, English School"],
+        ["Inequality and the world economy","Marxist and world-systems lenses"],
+        ["Who is left out, and how gender, race and empire shape power","Feminist and postcolonial lenses"],
+        ["How words frame what seems possible","Poststructuralism"],
+        ["Ideas and agency from every region","Global IR"]
+      ]},
+      "Good analysts move between lenses, test each against the evidence, and notice when two lenses together explain more than either alone. In 1962, realism explains the bargain, but constructivism explains why the missiles felt intolerable. In the ozone case, liberalism explains the institution, and a Marxist lens explains the fight over who paid.",
+      "When you read about any event, try three questions: **Which lens is this writer using? What would a different lens notice? Whose voice is missing?** Unit 24 comes back to these questions for reading world news.",
+      {h:"Your turn 3"},
+      "Invented event: three countries share a river, and the upstream country starts building a large dam. Write 4–5 sentences in your notes comparing **two** lenses of your choice. Checklist: (1) name both lenses; (2) give each lens’s first question; (3) say what evidence each would look for; (4) say what each might miss; (5) don’t declare one the winner. A model answer is at the start of the next part."
+     ]},
+    {h:"What to take away", body:[
+      "**Answer to Your turn 3 (a model, using realism and liberalism).** A realist asks who gains power: the upstream country can now control water that its neighbors need. The realist would look at the three countries’ armies, alliances and threats. A liberal asks which rules and channels could help: a river commission, shared data on water flow, or a treaty. The liberal would look for existing agreements and trade ties. The realist might miss chances for a deal that helps all three; the liberal might miss how unequal the countries’ positions are.",
+      "This unit gave you a set of lenses. None is the whole truth, and each is a tool for a job:",
+      {list:[
+        "**Realism** and **liberalism** explain much of war and cooperation between states.",
+        "**Constructivism** and the **English School** show how ideas and shared rules shape what states do.",
+        "**Marxist**, **feminist**, **postcolonial** and **poststructural** lenses ask who gains, who is left out and how words frame choices.",
+        "**Global IR** widens whose ideas and history count."
+      ]},
+      "Units 23 and 24 use these lenses on international organizations, law, war and security. The International Studies track goes further into each theory.",
+      {key:"Theories are tools, not teams. The skill is choosing the right lens for the question, combining lenses where they help, and knowing what each one leaves out."}
+     ]},
+    {h:"Key terms", body:[
+      {terms:["global-ir","analytic-eclecticism"]}
+     ]}
+   ],
+   try:[
+    {id:"e2u22-l11-x1", after:0, type:"mcq", q:"Which statement fits Acharya’s Global IR agenda?", options:[
+      {t:"Test existing theories on world history and add ideas from every region.", ok:true, why:"Right. Global IR adds to existing theories, grounds them in world history and welcomes ideas from many regions."},
+      {t:"Replace realism and liberalism with one new non-Western theory.", why:"Acharya says Global IR should add to existing theories, not throw them away. It is an agenda, not one new theory."},
+      {t:"Pick one civilization’s ideas as the model for all.", why:"That is exceptionalism, which Global IR rejects."},
+      {t:"Study only European history, because the modern state began there.", why:"Global IR asks for grounding in world history, not only Europe’s."}
+    ]},
+    {id:"e2u22-l5-x5", after:2, type:"spot", q:"A magazine column about Global IR. Tap the claims that are wrong or that stereotype whole regions.", ask:"wrong or stereotyping", parts:[
+      "Global IR is a growing movement. ",
+      {t:"It asks the field to draw on histories and ideas from every region, not only Europe’s.", flag:false, why:"Fine. That is the heart of Acharya’s agenda."},
+      " ",
+      {t:"Its aim is to throw out realism and liberalism completely.", flag:true, why:"Acharya’s agenda says Global IR should add to and widen existing theories, not discard them."},
+      " ",
+      {t:"Ibn Khaldun wrote about group solidarity and the rise and fall of dynasties.", flag:false, why:"Fine. That is the central theme of his *Muqaddimah* (1377)."},
+      " ",
+      {t:"All Asian thinkers share a single view of world order.", flag:true, why:"Each tradition is diverse and argued over by its own scholars. Treating a whole region as one view is exactly what Global IR warns against."},
+      " ",
+      {t:"It rejects the idea that any one country’s experience is the model for all.", flag:false, why:"Fine. Rejecting exceptionalism is one of the agenda’s six points."},
+      " ",
+      {t:"Ideas from the Global South are valuable only when Western scholars approve them.", flag:true, why:"Global IR argues the opposite: agency and ideas from every region count on their own terms."}
+    ]},
+    {id:"e2u22-l5-x2", after:2, type:"match", q:"Match each scholar to the work or idea.", pairs:[
+      ["Robert Cox","“Theory is always for someone and for some purpose”","Cox (1981) distinguished problem-solving from critical theory."],
+      ["Immanuel Wallerstein","Core, semi-periphery and periphery","His world-systems theory began with *The Modern World-System* (1974)."],
+      ["Cynthia Enloe","*Bananas, Beaches and Bases* and “where are the women?”","Her 1989 book founded much of feminist IR."],
+      ["Edward Said","*Orientalism* (1978)","Said showed how knowledge about “the Orient” was tied to imperial power."],
+      ["Amitav Acharya","Global IR and norm localization","His 2014 address set out the Global IR agenda."],
+      ["J. Ann Tickner","*Gender in International Relations* (1992)","Tickner argued that core IR concepts were built around a masculine ideal."]
+    ]},
+    {id:"e2u22-l5-x6", after:3, type:"sort", q:"Each sentence comes from an analysis of the 1962 crisis. Which lens is it using?", buckets:["Realism","Liberalism","Constructivism","Postcolonial"], items:[
+      {t:"The Soviet missiles were a cheap way to narrow a gap in long-range nuclear forces.", b:0, why:"Explaining the move by the balance of power is realist."},
+      {t:"After the crisis, the hotline and the test ban treaty made communication and limits more reliable.", b:1, why:"Building institutions to make cooperation easier is the liberal reading."},
+      {t:"US leaders saw missiles in Cuba as intolerable, but their own in Turkey as normal. This was because of how they understood their country’s role in the hemisphere.", b:2, why:"Explaining the reaction through identity and meaning is constructivist (Weldes’s argument)."},
+      {t:"The deal was struck between two great powers without the government of the island where the missiles were.", b:3, why:"Pointing out that Cuba’s voice was left out is the postcolonial reading."},
+      {t:"Each superpower bargained from strength. Each accepted a deal because the alternative was mutual destruction.", b:0, why:"Bargaining backed by deterrence is the realist reading."},
+      {t:"Cuba had lived for decades under a US right to intervene, which shaped how its leaders saw the crisis.", b:3, why:"Placing the crisis in a longer history of domination is postcolonial."}
+    ]},
+    {id:"e2u22-l5-x7", after:4, type:"mcq", q:"Priya asks: “After all these lessons, which IR theory is the correct one?” What is the most accurate answer?", options:[
+      {t:"None has won: each explains some questions and misses others.", ok:true, why:"Right. Analysts test several lenses against the evidence and often combine them. There is no agreed winner. The skill is choosing and combining lenses and knowing their blind spots."},
+      {t:"Realism, because it is the oldest.", why:"Age doesn’t make a theory right; realism’s claimed ancestors are old, but so are many other traditions of thought."},
+      {t:"Global IR, because it replaces all the others.", why:"Global IR aims to widen the field and add to existing theories, not replace them."},
+      {t:"It doesn’t matter, because theories can’t be checked against evidence.", why:"Theories can be checked: by how well their expectations fit what happens, across many cases."}
+    ]},
+    {id:"e2u22-l11-x2", after:4, type:"explain", q:"Choose the 1962 crisis or the ozone treaty. Explain how two different lenses together explain more than either one alone.", size:"4–5 sentences", model:"In 1962, realism explains the ending well. Two nuclear powers bargained under the threat of mutual destruction, trading the missiles in Cuba for a promise not to invade and the missiles in Turkey. But realism struggles to say why US leaders treated missiles in Cuba as intolerable while their own missiles in Turkey seemed normal. Constructivism fills that gap: Weldes argued that US officials’ sense of their country’s role in the hemisphere gave the Cuban missiles their meaning. Together, the two lenses explain both why the crisis started and how it ended.", points:["Names two lenses and the case", "Says what the first lens explains well", "Says what the first lens misses", "Shows how the second lens fills that gap"]}
+   ],
+   apply:{intro:"Use several lenses on one real event. Use free public sources.", tasks:[
+     {t:"Three lenses on this week’s news", how:["Choose one international event in the news this week.","Write one sentence each on what three different lenses from this unit would notice first.","Write one sentence on whose voice is missing from the reports you read."], write:"The event… Lens 1 notices… Lens 2 notices… Lens 3 notices… Whose voice is missing…"},
+     {t:"Find an idea from another tradition", how:["Choose one idea from the Global IR table that is new to you.","Read a short, reliable introduction to it. Use an encyclopedia, a university page or the E-IR chapters on Asian and Global South perspectives.","Write what it adds to the theories in this unit, and one debate about it."], write:"The idea… Where it comes from… What it adds… One debate about it…"}
+   ], proof:"Notes reading one real event through three lenses, with a missing voice, and a short summary of one idea from a non-Western tradition with a debate about it."},
+   read:[
+    {book:"eirt", where:"Chapter 10 “Towards a Global IR?” (Amitav Acharya)", note:"Acharya’s own short introduction to the Global IR agenda."},
+    {book:"eirt", where:"Chapters 16 “Asian Perspectives” (Pichamon Yeophantong) and 17 “Global South Perspectives” (Lina Benabdallah, Victor Adetula and Carlos Murillo-Zamora)", note:"For going further into ideas from Asia, Africa and Latin America."},
+    {book:"eir", where:"Chapter 4 “International Relations Theory” (Dana Gold and Stephen McGlinchey)", note:"A short review of the whole unit."}
    ]
   }
   ],
-  checkpoint:["e2u22-q02","e2u22-q08","e2u22-q14","e2u22-q20","e2u22-q26","e2u22-q32","e2u22-q38","e2u22-q44","e2u22-q50","e2u22-q56","e2u22-q62","e2u22-q68"],
+  checkpoint:["e2u22-q02","e2u22-q47","e2u22-q13","e2u22-q11","e2u22-q24","e2u22-q21","e2u22-q31","e2u22-q33","e2u22-q37","e2u22-q62","e2u22-q44","e2u22-q17"],
   cpBank:[
-   {id:"e2u22-cp01", lesson:"e2u22-l1", level:1, q:"A travel website says: “In Hanoi, February is cool and misty, and summer is hot and very wet.” Is this about weather or climate?", options:[
-     {t:"Weather, because it names months", why:"Naming months doesn’t make it weather. It describes what usually happens each year."},
-     {t:"Climate: it describes the usual pattern", ok:true, why:"Right. Usual seasonal conditions are climate."},
-     {t:"Neither, because it doesn’t give numbers", why:"Climate can be described in words as well as numbers."},
-     {t:"Weather, because mist is a weather event that happens on particular mornings", why:"Mist on one day is weather, but “February is cool and misty” describes the usual pattern."}]},
-   {id:"e2u22-cp02", lesson:"e2u22-l2", level:2, q:"Two cities are at the same latitude and on the same coast. City P is at sea level and averages 24 °C. City Q is at 1,600 m. Using 6.5 °C per 1,000 m, about what is Q’s average?", options:[
-     {t:"About 34.4 °C", why:"That adds the change. Temperature falls with height."},
-     {t:"About 17.5 °C", why:"That subtracts only 6.5 °C, the fall for 1,000 m. Q is 1,600 m high."},
-     {t:"About 22.4 °C", why:"That subtracts 1.6 °C. Multiply 1.6 by 6.5 first."},
-     {t:"About 13.6 °C", ok:true, why:"Right. 1.6 × 6.5 = 10.4; 24 − 10.4 = 13.6 °C."}]},
-   {id:"e2u22-cp03", lesson:"e2u22-l3", level:2, q:"A climate graph shows: coldest month −12 °C, warmest month 18 °C, rain mostly in summer, Northern Hemisphere. Which Köppen group and biome fit best?", options:[
-     {t:"D, continental, with boreal forest", ok:true, why:"Right. A coldest month far below 0 °C and a warmest above 10 °C is group D."},
-     {t:"E, polar, with tundra", why:"Polar needs the warmest month below 10 °C. Here it reaches 18 °C."},
-     {t:"A, tropical, with savanna", why:"Tropical needs every month above 18 °C."},
-     {t:"C, temperate, with Mediterranean scrub and dry summers", why:"The coldest month is too cold for C, and Mediterranean climates have dry summers."}]},
-   {id:"e2u22-cp04", lesson:"e2u22-l4", level:1, q:"A geologist finds a long valley in East Africa where the land is splitting and sinking, with volcanoes nearby. What kind of plate boundary is this?", options:[
-     {t:"Transform", why:"Transform boundaries slide sideways, with few volcanoes."},
-     {t:"Convergent, between two continents", why:"Continental collision builds high fold mountains, not a sinking valley."},
-     {t:"Divergent", ok:true, why:"Right. Plates pulling apart form a rift valley, as in the East African Rift."},
-     {t:"Not a boundary; this is a hotspot only", why:"A long splitting valley shows plates pulling apart."}]},
-   {id:"e2u22-cp05", lesson:"e2u22-l5", level:2, q:"Earthquake R was magnitude 6.0 and earthquake S was magnitude 8.0. A reporter writes that S was “about a third stronger.” What is the problem?", options:[
-     {t:"Nothing: 8 is about a third more than 6", why:"Magnitude is logarithmic. Two steps means about 1,000 times more energy."},
-     {t:"The reporter should have used intensity instead of magnitude", why:"Using magnitude is fine; the mistake is treating it as an ordinary scale."},
-     {t:"Two steps means about 1,000 times more energy", ok:true, why:"Right. Each step is about 32 times more energy: 32 × 32 ≈ 1,000."},
-     {t:"S released less energy, because larger earthquakes are deeper", why:"Higher magnitude means more energy, whatever the depth."}]},
-   {id:"e2u22-cp06", lesson:"e2u22-l6", level:2, q:"Hana is planning a school field trip near a snow-capped stratovolcano that is showing unrest. Which hazard should worry the planners most for a riverside campsite 30 km downstream?", options:[
-     {t:"Lahars along river valleys", ok:true, why:"Right. Melted snow and ice can create lahars that follow valleys far from the volcano."},
-     {t:"Lava flows, because they travel fast and reach far along every valley", why:"Lava is usually slow and rarely reaches 30 km."},
-     {t:"Nothing: hazards stop within 10 km", why:"Lahars and ash can travel much farther."},
-     {t:"A tsunami from the volcano", why:"An inland volcano does not cause a tsunami on a river campsite."}]},
-   {id:"e2u22-cp07", lesson:"e2u22-l7", level:3, q:"An earthquake of magnitude 8.6 strikes under the sea 1,500 km from Coast X and 60 km from Coast Y. Waves travel at about 750 km/h. Which plan is best?", options:[
-     {t:"Both coasts wait for official warnings, since there is plenty of time", why:"Coast Y has only a few minutes. Waiting is dangerous there."},
-     {t:"Coast Y has more time, because it is closer", why:"Closer coasts get the waves sooner, not later."},
-     {t:"Neither needs to act, because a magnitude 8.6 can’t cause a tsunami", why:"Large, shallow undersea earthquakes can cause major tsunamis."},
-     {t:"X: official warnings (about 2 h); Y: act at once on the shaking", ok:true, why:"Right. 1,500 ÷ 750 = 2 hours for X; for Y, 60 km means minutes, so shaking is the warning."}]},
-   {id:"e2u22-cp08", lesson:"e2u22-l8", level:1, q:"Kofi sees a photo of a curved lake next to a wide, slow river on a flat plain. What is it most likely to be?", options:[
-     {t:"A crater lake in an old volcano that has filled with rain over many years", why:"A crater lake is inside a volcano, not beside a slow river on a plain."},
-     {t:"An oxbow lake from a cut-off meander", ok:true, why:"Right. Oxbow lakes form in the middle and lower courses of rivers."},
-     {t:"A fjord", why:"Fjords are flooded glacial valleys on coasts."},
-     {t:"A sinkhole in limestone", why:"Sinkholes are round holes in karst, not curved lakes beside rivers."}]},
-   {id:"e2u22-cp09", lesson:"e2u22-l9", level:3, q:"A coastal city faces a forecast cyclone. Officials can do one more thing in the next day. Which choice best uses what this unit teaches about cyclone hazards?", options:[
-     {t:"Close the beaches only, since wind is the main danger", why:"Wind is dangerous, but storm surge and flooding have often killed more people."},
-     {t:"Move people out of low areas a surge could flood", ok:true, why:"Right. Storm surge has often caused most deaths in strong tropical cyclones."},
-     {t:"Wait to see whether the storm becomes a typhoon or a hurricane", why:"The name depends on the ocean, not the danger. Act on the forecast."},
-     {t:"Cut down trees in the city to stop them from causing floods", why:"Trees don’t cause floods. Surge and heavy rain do."}]},
-   {id:"e2u22-cp10", lesson:"e2u22-l10", level:3, q:"Towns M and N face the same earthquake hazard and have the same population. Town M has strictly enforced building codes; Town N had repeated construction amnesties. A strong earthquake hits both. What does the unit lead you to expect, and why?", options:[
-     {t:"Similar losses, because the hazard and exposure are the same", why:"Risk also depends on vulnerability, which differs greatly here."},
-     {t:"Higher losses in Town M, because strict codes make people less careful and less ready to leave", why:"There is no evidence for this. Enforced codes reduce losses."},
-     {t:"No losses in either, because magnitude decides everything", why:"The same magnitude can cause very different losses, depending on buildings."},
-     {t:"More losses in Town N: amnesties left unsafe buildings", ok:true, why:"Right. This combines the risk idea (Lesson 10) with how buildings shape intensity effects (Lesson 5)."}]},
-   {id:"e2u22-cp11", lesson:"e2u22-l11", level:2, q:"A volcano observatory issues a correct warning, but the regional government doesn’t order an evacuation, and a lahar reaches a town. Which link failed, and who was responsible?", options:[
-     {t:"Preparedness: the officials who had to order evacuation", ok:true, why:"Right. This links the warning chain (Lesson 11) to the Armero case (Lesson 6)."},
-     {t:"Detection, so the scientists were responsible", why:"Detection worked: the observatory issued a correct warning."},
-     {t:"No link failed, because lahars can’t be warned about", why:"Lahars can be anticipated with monitoring and hazard maps."},
-     {t:"Risk knowledge, so the town’s residents were responsible", why:"Residents are not responsible for decisions that officials must take."}]},
-   {id:"e2u22-cp12", lesson:"e2u22-l12", level:3, q:"A city has had more deadly heat waves over 30 years. Which explanation best combines climate change with the risk idea?", options:[
-     {t:"Only the hazard changed, so nothing else needs checking", why:"Exposure and vulnerability also matter for deaths."},
-     {t:"The rise must be random weather, since 30 years is too short to tell", why:"Thirty years is the standard length for describing climate."},
-     {t:"More frequent extreme heat, plus exposure and vulnerability", ok:true, why:"Right. The IPCC finds more extreme heat, and Lesson 10 shows harm depends on all three ingredients."},
-     {t:"Heat waves aren’t deadly, so the deaths had other causes", why:"Heat waves kill, often unseen at home."}]}
+   {id:"e2u22-cp01", lesson:"e2u22-l1", level:1, q:"A theory says: “States want to survive. So fear of a stronger neighbor leads them to arm. So we should see arms spending rise when a neighbor grows stronger.” What is the last sentence?", options:[
+     {t:"An assumption", why:"An assumption is a starting point taken as given, like “states want to survive”. The last sentence is what we should observe."},
+     {t:"The mechanism", why:"The mechanism is the chain of cause and effect: fear leads to arming. The last sentence states what evidence should show."},
+     {t:"An expectation", ok:true, why:"Right. Expectations say what we should see in the world if the theory is right, so evidence can count for or against it."},
+     {t:"A normative claim", why:"A normative claim says what ought to happen. The last sentence predicts what will be observed; it doesn’t judge."}]},
+   {id:"e2u22-cp02", lesson:"e2u22-l7", level:1, q:"An analyst says: “Country K is wise to keep building its navy until no state in its region can challenge it. It can never be sure what others intend.” Which branch of realism is this?", options:[
+     {t:"Defensive realism", why:"Defensive realists, like Waltz, say states want enough power to be secure, and that grabbing too much makes others unite against them."},
+     {t:"Offensive realism", ok:true, why:"Yes. Mearsheimer argues that, since intentions are uncertain, the safest position is to be the strongest power in your region."},
+     {t:"Neoliberal institutionalism", why:"This is a liberal theory about how institutions help states cooperate. It doesn’t advise seeking regional dominance."},
+     {t:"English School pluralism", why:"Pluralists argue about how many shared rules international society needs. They don’t advise maximizing power."}]},
+   {id:"e2u22-cp03", lesson:"e2u22-l5", level:1, q:"A leading power’s ideas about how the world economy should work come to be seen everywhere as simple common sense, so few governments question them. Which idea from Cox and Gramsci describes this?", options:[
+     {t:"Bandwagoning", why:"Bandwagoning is joining a rising power instead of balancing against it. It is about alliances, not ideas that seem like common sense."},
+     {t:"The security dilemma", why:"The security dilemma is about defense steps that make others feel less safe. It has nothing to do with economic ideas."},
+     {t:"Complex interdependence", why:"Complex interdependence describes many channels linking societies. It doesn’t explain why one group’s ideas seem natural to all."},
+     {t:"Hegemony", ok:true, why:"Correct. In Cox’s use of Gramsci, hegemony is leadership resting on force and also on making one group’s interests look like common sense."}]},
+   {id:"e2u22-cp04", lesson:"e2u22-l3", level:2, q:"Country M broke a fishing agreement last year. Now, when it proposes a trade deal, several partners are reluctant to sign. Which liberal idea about institutions does this show?", options:[
+     {t:"Linked issues and reputations: cheating in one area costs trust in others", ok:true, why:"Right. Institutions link issues and build reputations, which makes promises easier to keep without a world government. Cheating on one deal makes partners wary of the next."},
+     {t:"Relative gains: states care only about who gains more from each deal", why:"Relative gains are a realist objection to cooperation. The partners here are reacting to M’s broken promise, not comparing gains."},
+     {t:"Complex interdependence: military force plays little role between these states", why:"That is one feature of complex interdependence, but it doesn’t explain why breaking one deal hurts M’s chances on another."},
+     {t:"Balancing: the partners are uniting against the power of Country M", why:"Balancing means building strength or alliances against a threat. The partners are simply wary of M’s record."}]},
+   {id:"e2u22-cp05", lesson:"e2u22-l4", level:2, q:"For centuries two kingdoms each tried to conquer the other outright. Today they compete hard and sometimes clash at the border, but neither tries to wipe the other off the map. In Wendt’s terms, the culture between them has moved…", options:[
+     {t:"from Lockean to Kantian", why:"In a Kantian culture states are friends who settle disputes without war. These two still clash at the border, and their old aim was conquest, which is not Lockean rivalry."},
+     {t:"from Hobbesian to Kantian", why:"They have dropped the aim of conquest, but border clashes show they are not friends who settle disputes without force. Rivals who accept each other’s survival are Lockean."},
+     {t:"from Kantian to Hobbesian", why:"This reverses the story. Trying to destroy the other was the old pattern; the new one is rivalry with limits."},
+     {t:"from Hobbesian to Lockean", ok:true, why:"Yes. Trying to conquer the other treats it as an enemy (Hobbesian). Competing while accepting its right to exist makes them rivals (Lockean). The anarchy is the same; the shared understanding changed."}]},
+   {id:"e2u22-cp06", lesson:"e2u22-l4", level:2, q:"Southeast Asian governments take up a global idea about security cooperation, but reshape it to fit their own habits of consensus and non-interference. What did Acharya call this?", options:[
+     {t:"A regional norm cascade", why:"A cascade is the stage when a norm spreads rapidly among many states. This case is about reshaping a norm to fit local beliefs."},
+     {t:"Orientalism", why:"Orientalism, Said’s idea, is Western writing that pictured “the Orient” as backward. It isn’t about states adapting outside norms."},
+     {t:"Bandwagoning", why:"Bandwagoning is joining a rising power. Here governments are adapting an idea, not joining a power."},
+     {t:"Norm localization", ok:true, why:"Correct. Acharya showed that norms don’t simply flow from powerful countries; local actors adapt outside ideas to fit their own beliefs."}]},
+   {id:"e2u22-cp07", lesson:"e2u22-l5", level:2, q:"Report A asks how to make the global supply chain for phones run more efficiently. Report B asks who profits along that chain, how it came about and how it could change. In Cox’s terms…", options:[
+     {t:"both are critical theory, because both study the world economy", why:"The topic doesn’t decide the type. Report A takes the order as given and asks how to improve it, which is problem-solving."},
+     {t:"A is problem-solving theory and B is critical theory", ok:true, why:"Right. Problem-solving theory takes the world as given and helps it run smoothly. Critical theory asks how the order arose, whom it serves and how it might change."},
+     {t:"A is critical theory and B is problem-solving theory", why:"This is the wrong way round. Asking who benefits and how the order could change is what makes a theory critical."},
+     {t:"both are normative theory, so evidence can’t help", why:"Neither report mainly argues what ought to be, and both can use evidence. Cox’s distinction is about whether a theory accepts or questions the existing order."}]},
+   {id:"e2u22-cp08", lesson:"e2u22-l5", level:2, q:"A researcher finds that in a parliament’s security debates, members who stress refugees’ suffering are mocked as “emotional”, while those who count missiles are called “serious”. Which lens is she using?", options:[
+     {t:"Feminist IR", ok:true, why:"Yes. Asking how ideas of toughness and emotion decide what counts as serious security talk is a gendered lens, like Carol Cohn’s study of nuclear strategists’ language."},
+     {t:"World-systems theory", why:"World-systems theory looks at core, semi-periphery and periphery in the global economy. It does not look at whose voices count in security debates."},
+     {t:"The English School", why:"The English School studies the shared rules of a society of states. It doesn’t focus on gendered ideas of strength and emotion."},
+     {t:"Neorealism", why:"Neorealism explains state behavior by the structure of the system. It sets language and gender aside."}]},
+   {id:"e2u22-cp09", lesson:"e2u22-l8", level:3, q:"Invented case. Country A is offered the same trade deal with its close ally B and with its rival C. Both partners would gain more than A. A signs with B but hesitates with C. Which explanation fits the “middle ground” the unit describes?", options:[
+     {t:"A cares only about absolute gains", why:"If A cared only about absolute gains, it would sign both deals, since it gains from each. Its hesitation with C shows it compares gains."},
+     {t:"Relative gains matter most between rivals and on security issues, and much less between close allies", ok:true, why:"Right. Grieco’s relative-gains concern is strongest with a rival, whose extra gain could become a military edge. Between allies it matters less."},
+     {t:"The democratic peace requires A to sign only with democracies", why:"The democratic peace is about wars between democracies, not which trade deals to sign. Nothing says B is a democracy and C is not."},
+     {t:"Under complex interdependence, military force matters most", why:"Complex interdependence says the opposite: force plays little role among closely linked states. It doesn’t explain the difference between B and C."}]},
+   {id:"e2u22-cp10", lesson:"e2u22-l8", level:3, q:"A study finds that pairs of democracies in its data never fought each other. But most of those pairs were also allies facing a shared enemy. What is the most careful conclusion?", options:[
+     {t:"This proves democracies are more peaceful in general", why:"The democratic peace is about pairs of democracies. Evidence that democracies are more peaceful in general is much weaker and disputed."},
+     {t:"The shared enemy disproves the democratic peace completely", why:"An alternative explanation is a reason for caution, not a disproof. The pattern is strong; the question is why it holds."},
+     {t:"The pattern holds, but a shared enemy may explain part of it, so correlation alone can’t show democracy causes the peace", ok:true, why:"Correct. This is Farber and Gowa’s point: another cause may be at work. Correlation is not causation, and IR theories describe tendencies that need careful testing."},
+     {t:"Because the democracies were allies, institutions and norms play no role", why:"An alliance doesn’t rule out norms or institutions. Several causes may work together."}]},
+   {id:"e2u22-cp11", lesson:"e2u22-l9", level:3, q:"Two rival states arm against each other. Yet they keep exchanging ambassadors, follow the rules of war in their border clashes and accept each other’s sovereignty. Which combination of lenses explains both halves best?", options:[
+     {t:"Realism alone: shared rules mean nothing in an anarchy", why:"Realism explains the arming well, but it can’t easily explain why rivals keep following shared rules. The rules here are clearly shaping behavior."},
+     {t:"Liberalism alone: complex interdependence means states don’t arm", why:"These states are arming, and nothing describes dense trade or many channels. Liberalism alone doesn’t fit."},
+     {t:"Postcolonialism: the shared rules show Orientalism at work", why:"Orientalism is about Western images of “the Orient” that served empire. It doesn’t explain rivals following diplomatic rules."},
+     {t:"Realism for the arming, and the English School for the shared rules of a society of states", ok:true, why:"Yes. Realism explains rivalry and arming under anarchy. The English School explains why rivals still act as members of an international society with shared rules and institutions."}]},
+   {id:"e2u22-cp12", lesson:"e2u22-l10", level:3, q:"A scholar argues that sovereignty was presented as a universal principle. Yet in the 19th century European powers forced unequal treaties on states that, they said, did not meet their tests. Which lens is she using, and what evidence from Lesson 8 supports her?", options:[
+     {t:"Neorealism; Waltz’s idea of polarity", why:"Polarity describes how power is spread among great powers. It doesn’t show how sovereignty was denied to some states."},
+     {t:"Postcolonialism; Gong’s “standard of civilization”", ok:true, why:"Right. Gong showed how European powers used a “standard of civilization” to treat states such as China, Siam and the Ottoman Empire as unequal. Postcolonial scholars build on this."},
+     {t:"Liberalism; Kant’s “universal hospitality”", why:"Kant’s hospitality is a condition for peace in liberal thought. It doesn’t explain unequal treaties imposed by empires."},
+     {t:"Feminist IR; Enloe’s question “where are the women?”", why:"Enloe’s question is central to feminist IR. But this argument is about empire and unequal sovereignty, which the postcolonial lens examines."}]}
   ],
   codex:[
-   {id:"climate-and-climate-zones", title:"Weather, climate and climate zones", aka:["weather","climate","climate normal","lapse rate","rain shadow","Köppen","climate graph","biome","continentality"], tags:["geography","climate"],
-    summary:"How weather differs from climate, why climates differ from place to place, and how geographers group and graph them.",
+   {id:"ir-theory", title:"IR theory", aka:["International Relations theory","theories of world politics"], tags:["international relations","theory"],
+    summary:"A deliberate, testable way of explaining or understanding world politics: a simplified map that tells you which actors and causes to look at.",
     levels:{
      starter:[
-      "**Weather** is the state of the air now: temperature, rain, wind and cloud. **Climate** is the usual pattern over a long time. The World Meteorological Organization (WMO) uses 30-year averages, called **climate normals**. The current standard period is 1991–2020.",
-      "Climates differ mainly because the Sun heats the Earth unevenly. Near the equator, sunlight arrives almost straight down. Near the poles, it arrives at a low angle and spreads over a larger area, so it heats each square meter less.",
-      "Other controls change the pattern: height (higher is cooler), distance from the sea (coasts are milder), ocean currents, the global pattern of winds, and mountains, which can leave a dry **rain shadow** behind them.",
-      {key:"Weather is what you get; climate is what you expect over about 30 years."}
+      "An IR theory is like a pair of glasses for looking at world politics. Different glasses bring different things into focus: power and threats, trade and rules, ideas and identities, money and inequality, or the people usually left out.",
+      "Theories also work like maps. A metro map leaves out streets and parks, and that is why it is useful for finding your train. An IR theory leaves out most details so that it can show the few things it thinks matter most.",
+      "Everyone who explains the news already uses some theory, often without noticing. Learning the main IR theories means you can choose your glasses on purpose, see what each pair shows well, and notice what it blurs.",
+      {key:"A theory is a deliberate way of looking that can be checked against what actually happens."}
      ],
      builder:[
-      "**Six controls.** Latitude sets the energy supply. Altitude lowers temperature by about 6.5 °C per 1,000 m on average (the lapse rate). Distance from the sea controls the annual range (continentality). Warm currents such as the North Atlantic Current warm coasts; cold currents such as the Humboldt and Benguela cool them and help make coastal deserts. Rising air near the equator brings rain; sinking air near 30° north and south makes desert belts. Mountains force air to rise and drop its rain on the windward side.",
-      "**Rain shadow, worked.** Air at 20 °C rises: clear air cools about 10 °C per 1,000 m to the cloud base at 1,000 m (10 °C), then cloudy air cools about 6 °C per 1,000 m to a 3,000 m summit (−2 °C). It sinks 3,000 m on the far side, warming 10 °C per 1,000 m, and arrives at 28 °C and dry. These are round classroom rates.",
-      "**Köppen groups.** A tropical (every month 18 °C or more); B dry (more possible evaporation than rain); C temperate (coldest month between about 0 or −3 °C and 18 °C); D continental (coldest month below that line, warmest above 10 °C); E polar (warmest month below 10 °C).",
-      "**Reading a climate graph.** Check both axes; find the warmest and coldest months; subtract for the annual range; find the wet season; add the twelve rain values for the total. A January peak in temperature means the Southern Hemisphere."
+      "Most theories have three working parts: **assumptions** (starting points, such as “states want to survive”), a **mechanism** (a chain of cause and effect) and **expectations** (what we should see if the theory is right). Expectations are what let evidence count for or against a theory.",
+      "Theories do different jobs:",
+      {table:[
+        ["Job","Question"],
+        ["Explaining","What caused this pattern?"],
+        ["Understanding","What did it mean to those involved?"],
+        ["Judging (normative theory)","What ought to happen?"]
+      ]},
+      "The main families are realism, liberalism, constructivism, the English School, critical lenses (Marxist, feminist, postcolonial) and the Global IR agenda. Each asks a different first question, from “who has power?” to “whose voice is missing?”.",
+      "Robert Cox (1981) warned that “theory is always for someone and for some purpose”, and contrasted **problem-solving theory**, which helps the current order run smoothly, with **critical theory**, which asks how that order arose and whom it serves.",
+      "Use any theory with three questions: what does it explain well, what does it leave out, and whose point of view does it start from?",
+      "Theories are often grouped by what they treat as the main **level of analysis** (the individual, the state or the international system, introduced in Unit 21). Realists such as Waltz work mainly at the system level; theories of foreign policy work at the state and individual levels. Asking which level an argument uses is a quick way to see what kind of explanation it offers."
      ],
      pro:[
-      "Wladimir Köppen published his first scheme in the 1880s and revised it into the 1930s; Rudolf Geiger continued the work. Its boundaries were drawn to match vegetation, which is why it is still useful for biomes and farming. In 2018, Beck and colleagues published high-resolution Köppen–Geiger maps for 1980–2016 and projections for 2071–2100, showing zones shifting as the climate warms.",
-      "Two practical cautions. First, versions differ: the C/D boundary is drawn at 0 °C or −3 °C, and some maps add an H (highland) group that Köppen did not use. Second, normals are moving targets. The WMO now updates the standard period every decade, so a “normal” year in the 1991–2020 series is warmer than one in 1961–1990, which is why the WMO keeps 1961–1990 for long-term climate change monitoring.",
-      "Lapse rates vary. The 6.5 °C per 1,000 m figure comes from the standard atmosphere. Dry air rising cools at about 9.8 °C per 1,000 m; saturated air cools more slowly, often 4–7 °C, depending on temperature. Foehn and chinook winds show the result of the difference.",
-      "Biome maps show potential vegetation. Land use has changed most temperate grasslands and many forests, so actual land cover differs widely; Unit 20 covers this."
+      "IR’s history is often told as a sequence of “great debates”: idealism against realism (1930s–40s), traditionalism against behavioralism (1950s–60s), the inter-paradigm debate (1970s–80s) and positivism against post-positivism (from the late 1980s). Historians of the discipline treat this as a teaching device, not a literal record: Peter Wilson’s 1998 article “The Myth of the ‘First Great Debate’” argued that the interwar “idealists” never formed a coherent school and that the label was largely applied by their critics. Others note that the narrative is centered on Britain and the United States.",
+      "There are deep disagreements about what kind of knowledge IR can produce. Martin Hollis and Steve Smith (*Explaining and Understanding International Relations*, 1990) contrasted explanation from the outside, modeled on natural science, with understanding from the inside, reconstructing actors’ meanings. Positivist approaches stress testable hypotheses and general patterns; post-positivist approaches stress that observers are part of the world they study.",
+      "Kenneth Waltz distinguished a theory of **international politics**, which explains recurrent outcomes of the system, from a theory of **foreign policy**, which explains particular states’ decisions. Confusing the two is a common source of unfair criticism.",
+      "Many scholars now practice what Rudra Sil and Peter Katzenstein (2010) called **analytic eclecticism**: combining mechanisms from several theories to explain a specific problem, rather than defending one paradigm against all others.",
+      "A further divide is between **rationalist** theories (neorealism and neoliberal institutionalism), which treat states’ interests as given and ask how they pursue them, and **reflectivist** or constructivist approaches, which ask where interests and identities come from. Robert Keohane drew this distinction in his 1988 presidential address to the International Studies Association. Recognizing it helps explain why scholars sometimes talk past each other: they are answering different questions."
      ]
     },
-    related:["climate-change-geography","weather-hazards"],
-    read:[{book:"pgeol", where:"Chapter 19 “Climate Change”, section 19.1 “What Makes the Climate Change?”"}],
-    sources:[{t:"WMO: Updated 30-year reference period reflects changing climate", url:"https://wmo.int/media/news/updated-30-year-reference-period-reflects-changing-climate"},{t:"NOAA JetStream: Climate zones", url:"https://www.noaa.gov/jetstream/global/climate-zones"}],
-    checked:"2026-12"},
-   {id:"plate-tectonics-explained", title:"Plate tectonics and plate boundaries", aka:["plates","lithosphere","asthenosphere","subduction","divergent","convergent","transform","Ring of Fire","Wegener"], tags:["geography","geology"],
-    summary:"How the Earth’s rigid outer shell is broken into moving plates, and what happens where they meet.",
+    related:["realism","liberalism-ir","constructivism","english-school","marxism-ir","feminism-ir","postcolonialism-ir","global-ir","levels-of-analysis"],
+    read:[{book:"eirt", where:"Introduction “Getting Started with International Relations Theory”"},{book:"eir", where:"Chapter 4 “International Relations Theory”"}],
+    sources:[{t:"E-International Relations: International Relations Theory (open textbook)", url:"https://www.e-ir.org/p/international-relations-theory"},{t:"OpenStax Introduction to Political Science, 14.5 The Realist Worldview", url:"https://openstax.org/books/introduction-political-science/pages/14-5-the-realist-worldview"}], checked:"2026-11"},
+
+   {id:"realism", title:"Realism", aka:["political realism","power politics"], tags:["international relations","theory","realism"],
+    summary:"The family of theories that sees world politics as a competition for power and security among states in a system with no government above them.",
     levels:{
      starter:[
-      "The Earth has a thin rocky **crust**, a thick **mantle** of hot rock that flows very slowly, and a metal **core**, liquid outside and solid inside. The cold, rigid top layer, the **lithosphere**, is broken into about a dozen large **plates** and many smaller ones.",
-      "Plates move a few centimeters a year, about as fast as fingernails grow. Where they meet, they build mountains and cause most earthquakes and volcanoes.",
-      "There are three kinds of boundary. At **divergent** boundaries plates move apart (the Mid-Atlantic Ridge, the East African Rift). At **convergent** boundaries they move together (the Andes, Japan, the Himalaya). At **transform** boundaries they slide past each other (the San Andreas, Alpine and North Anatolian faults).",
-      {key:"Moving plates explain where mountains, trenches, earthquakes and volcanoes are."}
+      "Picture a neighborhood with no police. Even decent neighbors put stronger locks on their doors and watch each other, because no one else will protect them. Realism sees world politics this way: there is no world government, so each state must look after itself.",
+      "Realists say states care first about **survival**, rely on their own **power** (especially military power and the wealth behind it) and can never be fully sure what others intend. That makes trust scarce and competition common, even between countries that do not want war.",
+      "Realism is not a single theory but a family. Its members agree on these starting points and disagree about why states seek power.",
+      {key:"Realism: in a world without a referee, power and security come first."},
+      "Realists also point out that states often keep their real plans secret, because revealing them could be used against them, which deepens mistrust."
      ],
      builder:[
-      "**Convergent boundaries come in three kinds.** Ocean under continent: the ocean plate sinks (subduction), making a trench and a volcanic mountain chain, as along western South America. Ocean under ocean: a trench and an arc of volcanic islands, as in the Mariana Islands, Tonga or the Lesser Antilles. Continent against continent: neither sinks easily, so the crust crumples into fold mountains, as in the Himalaya and the Zagros.",
-      "**Divergent boundaries** make new crust. Under oceans they form ridges; on land the crust stretches into rift valleys. The Red Sea is a young ocean opening between Africa and Arabia.",
-      "**Transform boundaries** neither make nor destroy crust. Friction locks the plates, so stress builds and is released in earthquakes.",
-      "**The Ring of Fire.** About 40,000 km of subduction zones around the Pacific hold about 75% of the world’s volcanoes and see about 90% of its earthquakes, according to National Geographic Education.",
-      "**Hotspots** such as Hawaiʻi make volcanoes away from boundaries, in a line that ages as the plate moves over the hotspot.",
-      "**Worked distance:** 5 cm a year for 1 million years is 5,000,000 cm = 50 km."
+      "Realism’s main branches:",
+      {table:[
+        ["Branch","Why states seek power","Key figure"],
+        ["Classical realism","Human nature and the drive for power","Hans Morgenthau (1948)"],
+        ["Neorealism (structural)","The anarchic structure of the system","Kenneth Waltz (1979)"],
+        ["Offensive realism","Maximum power is the safest position","John Mearsheimer (2001)"],
+        ["Neoclassical realism","System pressures filtered through domestic politics","Named by Gideon Rose (1998)"]
+      ]},
+      "Key concepts include **self-help** (each state relies on itself), the **national interest**, the **balance of power** (states balance against rising threats, by arming or allying) and the **security dilemma** (one state’s defensive steps make others feel less safe, starting a spiral).",
+      "Realists claim ancestors in Thucydides’ history of the Peloponnesian War, the Arthashastra attributed to Kautilya, Machiavelli and Hobbes, though none of them used the word and each reading is debated.",
+      "A realist explains the 1962 Cuban crisis as a struggle over the nuclear balance, ended by bargaining between two powers that could destroy each other.",
+      "Realism does not say states are always at war or that leaders are wicked. It says that in a world without a referee, even cautious, well-meaning governments face pressures to compete, and that ignoring power is dangerous. Many realists therefore recommend restraint, diplomacy and a careful reading of others’ interests, rather than crusades. The naval race between Britain and Germany before 1914 is the textbook illustration of the security dilemma that realists describe."
      ],
      pro:[
-      "Alfred Wegener proposed continental drift in 1912 and in *The Origin of Continents and Oceans* (1915), using matching coastlines, fossils and rock types. Most geologists rejected it because he had no convincing mechanism. Mid-century sea-floor mapping, paleomagnetic stripes symmetric about ridges, and the global pattern of earthquakes led to plate tectonics in the late 1960s. The story is often used in teaching to show how evidence and mechanism together win acceptance.",
-      "The drivers of plate motion are still studied. Most geologists now think the pull of cold, dense slabs sinking at subduction zones (slab pull) is the largest force, with ridge push and mantle convection also playing roles.",
-      "Knowledge of the interior comes from seismology: S waves do not pass through the liquid outer core, which creates a “shadow zone”. Crust thickness varies from about 5–10 km under oceans to 70 km or more under high mountains.",
-      "Plate maps differ in how many small plates and microplates they show, and some boundaries are wide zones rather than single lines. GPS networks now measure plate motion directly, in millimeters per year."
+      "Defensive realists (Waltz, Robert Jervis, Stephen Van Evera) argue that states seek security rather than maximum power, because expansion provokes balancing; Jervis (1978) showed that the security dilemma eases when defensive and offensive weapons can be distinguished or defense has the advantage. Offensive realists (Mearsheimer) argue that uncertainty about intentions makes regional hegemony the safest goal. Stephen Walt’s balance-of-threat theory (1987) adds geography, offensive capability and perceived intentions to raw power.",
+      "Main critiques:",
+      {list:[
+        "It did not foresee the peaceful end of the Cold War (Gaddis, 1992).",
+        "It struggles to explain lasting security communities such as the European Union or ASEAN’s record among its members.",
+        "It brackets domestic politics, ideas and identity (neoclassical realism partly answers this).",
+        "Feminist critics (Tickner) see a masculine model of the actor; postcolonial critics note its silence on empire.",
+        "Assuming threat can be self-fulfilling."
+      ]},
+      "Realists reply that great-power rivalry, arms races and war keep returning, and that the theory often counsels restraint: Morgenthau opposed the Vietnam War and many realists opposed later wars they judged reckless.",
+      "Realism also shapes policy debates directly. Arguments for balancing a rising power, for spheres of influence, or for avoiding wars of choice are often made in realist terms, and realist scholars are frequent public critics of foreign policies they see as overextended. This practical side helps explain why realism remains the lens many students meet first, and the one other theories most often define themselves against."
      ]
     },
-    related:["earthquakes-and-tsunamis","volcanic-hazards"],
-    read:[{book:"pgeol", where:"Chapter 10 “Plate Tectonics”, sections 10.1–10.5"}],
-    sources:[{t:"Physical Geology (2nd ed.), Chapter 10: Plate Tectonics", url:"https://opentextbc.ca/physicalgeology2ed/"},{t:"National Geographic Education: Ring of Fire", url:"https://education.nationalgeographic.org/resource/ring-fire/"}],
-    checked:"2026-12"},
-   {id:"earthquakes-and-tsunamis", title:"Earthquakes and tsunamis", aka:["earthquake","magnitude","moment magnitude","intensity","Mercalli","epicenter","tsunami","seismic waves"], tags:["geography","hazards"],
-    summary:"How earthquakes happen and are measured, why magnitude and intensity differ, and how undersea earthquakes cause tsunamis.",
+    related:["neorealism","hans-morgenthau","kenneth-waltz","anarchy-ir","liberalism-ir","ir-theory"],
+    read:[{book:"eirt", where:"Chapter 1 “Realism”"},{book:"ospol", where:"Chapter 14, section 14.5 “The Realist Worldview”"}],
+    sources:[{t:"Stanford Encyclopedia of Philosophy: Political Realism in International Relations", url:"https://plato.stanford.edu/entries/realism-intl-relations/"},{t:"OpenStax Introduction to Political Science, 14.5 The Realist Worldview", url:"https://openstax.org/books/introduction-political-science/pages/14-5-the-realist-worldview"}], checked:"2026-11"},
+
+   {id:"neorealism", title:"Neorealism", aka:["structural realism"], tags:["international relations","theory","realism"],
+    summary:"Kenneth Waltz’s theory that the anarchic structure of the international system, not human nature, pushes states into similar competitive behavior.",
     levels:{
      starter:[
-      "An **earthquake** happens when rocks along a fault, stuck by friction, suddenly slip. The stored energy goes out as seismic waves. The start point underground is the focus; the point on the surface above it is the **epicenter**.",
-      "**Magnitude** is the size of the earthquake at its source: one number for each earthquake. Each whole step means about 32 times more energy, so a magnitude 7 releases about 1,000 times more than a 5. **Intensity** is how strongly the ground shakes at one place, which changes with distance, depth, soil and buildings.",
-      "A **tsunami** is a series of waves caused when an undersea earthquake suddenly lifts or drops the sea floor. In deep water it is fast and low; near the coast it slows and grows tall.",
-      {key:"Magnitude is the size of the earthquake; intensity is the shaking where you are."}
+      "Imagine a game of musical chairs. Kind people and selfish people alike end up rushing for a seat when the music stops, because the rules of the game reward it. Neorealism says world politics is like that: the **structure** of the system shapes behavior more than the personalities of leaders.",
+      "The structure Waltz had in mind is simple. There is no government above states (anarchy), every state must look after its own security, and states differ mainly in how much power they have.",
+      "So neorealists look less at who is in charge of a country and more at how power is spread across the whole system: one dominant power, two, or several.",
+      {key:"Neorealism: the shape of the system pushes states to act alike."},
+      "That is why neorealists pay close attention to big shifts, such as the end of the Cold War, when the number of major powers changes."
      ],
      builder:[
-      "**Waves.** P waves arrive first; S waves follow with stronger shaking; surface waves usually do the most damage. The gap between P and S waves is what earthquake early warning systems use.",
-      "**Moment magnitude (Mw)** has replaced Richter’s 1935 scale for large earthquakes. It is based on the fault area, the amount of slip and the rock’s stiffness. According to the USGS, each whole step means 10 times more ground motion on a seismometer and about 32 times more energy.",
-      "**Intensity scales** differ: Modified Mercalli (I–XII), EMS-98 in Europe (12 levels), and the Japan Meteorological Agency scale (10 levels, 0–7). Soft ground and liquefaction can raise intensity far from the epicenter.",
-      "**Largest recorded** (USGS): Chile 1960 (9.5), Alaska 1964 (9.2), Sumatra 2004 (9.1), Japan 2011 (9.1), all at subduction zones.",
-      "**Tsunami travel:** time = distance ÷ speed. At about 750 km/h, 2,400 km takes 3.2 hours. Close to the source, waves can arrive in minutes, so people must act on natural signs: strong or long shaking, the sea drawing back, or a roar."
+      "Kenneth Waltz set out neorealism in *Theory of International Politics* (1979). He defined a political structure by three elements:",
+      {ol:[
+        "**Ordering principle**: anarchy, not hierarchy.",
+        "**Character of the units**: under anarchy, states must all provide their own security, so they become functionally similar (“like units”).",
+        "**Distribution of capabilities**: how power is spread among the great powers, which defines polarity."
+      ]},
+      "Because only the third element changes, neorealism explains big shifts mainly through changes in polarity. Waltz argued that a **bipolar** system, like the Cold War, is more stable than a **multipolar** one, because two superpowers watch each other closely and miscalculation is less likely.",
+      "Neorealists expect states to **balance** against concentrations of power and to worry about **relative gains**, which makes cooperation fragile. Waltz was a defensive realist: he thought states seek enough power to be secure, since grabbing too much provokes others to unite.",
+      "A helpful way to remember Waltz’s argument is the phrase “like units”. Because no one else will provide their security, states end up doing broadly the same jobs: raising armies, collecting taxes, running diplomacy. What differs is how capable they are. That is why, for neorealists, the number of great powers (polarity) is the most important fact about any international system, and why shifts in polarity are treated as the big turning points of world politics."
      ],
      pro:[
-      "Earthquake prediction (time, place and size) has not been achieved. The USGS says no scientist has ever predicted a major earthquake. What exists is probabilistic forecasting, used in seismic hazard maps and building codes, and operational aftershock forecasts.",
-      "The 2004 Indian Ocean tsunami killed or left missing 227,898 people in 14 countries, according to the USGS, partly because the region had no warning system; the UNESCO IOC-coordinated Indian Ocean system was built afterwards. The 2011 Tōhoku tsunami overtopped many seawalls designed for smaller events; Japan’s National Police Agency counted 15,901 dead and 2,519 missing as of March 2026. Japan’s parliamentary investigation commission (2012) called the Fukushima Daiichi accident “manmade”, citing failures by TEPCO and regulators to prepare for a tsunami of that size.",
-      "Lessons for planners: design for the largest credible event, not the most recent one; make sure warning messages and evacuation routes work for everyone; and treat estimated wave heights with caution in the first minutes, when data are limited."
+      "Waltz insisted that his was a theory of international politics, explaining recurrent patterns such as balancing and the rarity of lasting hegemony, not a theory of foreign policy that predicts individual decisions. Critics who test it against single decisions are, in his view, testing the wrong thing.",
+      "Neorealism drew wide criticism. Richard Ashley (“The Poverty of Neorealism”, 1984) attacked its narrow view of structure. John Ruggie argued that it could not explain the shift from medieval to modern systems because it ignored changes in the character of units. Constructivists, notably Wendt (1992), argued that self-help and power politics are not logically implied by anarchy. After 1989, critics noted the theory had not foreseen a peaceful end of bipolarity.",
+      "Within realism, Mearsheimer’s offensive realism (2001) kept the structural starting point but argued that states maximize relative power. Neoclassical realists added domestic factors to explain specific foreign policies.",
+      "Waltz also argued, controversially, that the gradual spread of nuclear weapons could strengthen deterrence; Scott Sagan argued the opposite, and their exchange was published as *The Spread of Nuclear Weapons: A Debate* (1995; later editions).",
+      "Neorealism’s legacy includes the habit of explaining outcomes through polarity, the concept of balancing as a recurrent system-level pattern, and the relative-gains argument against easy cooperation, developed by Joseph Grieco (1988). Its insistence on parsimony set the standard that later theories had to meet or reject, which is why even its critics usually begin by engaging with Waltz’s structure."
      ]
     },
-    related:["plate-tectonics-explained","disaster-risk-and-warnings"],
-    read:[{book:"pgeol", where:"Chapter 11 “Earthquakes”, sections 11.1–11.5"}],
-    sources:[{t:"USGS: Earthquake magnitude, energy release, and shaking intensity", url:"https://www.usgs.gov/programs/earthquake-hazards/earthquake-magnitude-energy-release-and-shaking-intensity"},{t:"USGS: 10 largest earthquakes ever recorded", url:"https://www.usgs.gov/media/images/10-largest-earthquakes-ever-recorded"},{t:"USGS: Today in earthquake history, December 26 (2004 Sumatra)", url:"https://earthquake.usgs.gov/learn/today/index.php?day=26&month=12"},{t:"Nippon.com (Jiji Press): 2,519 still unaccounted for 15 years after huge quake, tsunami (March 2026)", url:"https://www.nippon.com/en/news/yjj2026030900724"}],
-    checked:"2026-12"},
-   {id:"volcanic-hazards", title:"Volcanoes and volcanic hazards", aka:["volcano","lahar","pyroclastic flow","stratovolcano","shield volcano","Pinatubo","Armero"], tags:["geography","hazards"],
-    summary:"Why volcanoes erupt gently or explosively, the hazards they produce, and what monitoring and warnings can and can’t do.",
+    related:["realism","kenneth-waltz","levels-of-analysis","anarchy-ir"],
+    read:[{book:"eirt", where:"Chapter 1 “Realism”"}],
+    sources:[{t:"Stanford Encyclopedia of Philosophy: Political Realism in International Relations", url:"https://plato.stanford.edu/entries/realism-intl-relations/"}], checked:"2026-11"},
+
+   {id:"liberalism-ir", title:"Liberalism (IR theory)", aka:["liberal internationalism","liberal institutionalism"], tags:["international relations","theory","liberalism"],
+    summary:"The family of theories holding that interdependence, institutions and domestic politics can make cooperation common and conflict less likely, even without a world government.",
     levels:{
      starter:[
-      "A **volcano** is an opening where magma, gas and rock come out, and the mountain built around it. Most volcanoes are at plate boundaries; some, like Hawaiʻi’s, are above hotspots.",
-      "Runny magma lets gas escape, so lava flows out gently. Sticky magma traps gas until it explodes into ash. **Shield volcanoes** are wide and gentle; **stratovolcanoes** are steep cones that often erupt explosively; **cinder cones** are small and steep.",
-      "The deadliest hazards are usually **pyroclastic flows** (fast avalanches of hot gas and rock) and **lahars** (mudflows along valleys), not lava.",
-      {key:"Volcanoes often give warning signs. Lives are saved when warnings lead to action."}
+      "Picture neighbors with no police who all draw water from one well. They agree on a schedule, share repairs and keep a notebook of who has paid. No one forces them; the shared well and the habit of meeting make cooperation sensible.",
+      "Liberalism in IR says world politics can work like that. There is no world government, but trade, travel and communication tie countries together, international organizations and rules make promises easier to keep, and what happens inside countries, such as elections, shapes how they behave abroad.",
+      {warn:"“Liberal” here is a theory of world politics, not a political party or a view on domestic issues."},
+      {key:"Liberalism: cooperation is possible, and ties and rules make it easier."},
+      "Liberals do not say conflict disappears. They say it can be managed, and that the habits of cooperation can spread over time."
      ],
      builder:[
-      "**Hazards and reach.** Lava flows are usually slow. Pyroclastic flows are very fast and hot. Ash falls far away, collapses roofs and can stop jet engines (Eyjafjallajökull, 2010). Lahars follow valleys for tens of kilometers. Gases can poison low places. Huge eruptions can cool the climate: after Pinatubo (1991), global temperature fell about 0.5 °C during 1991–1993, according to the USGS.",
-      "**Monitoring.** Observatories watch small earthquakes, ground swelling (by GPS and satellite radar) and gas output. They issue alert levels and hazard maps.",
-      "**Two cases.** At Pinatubo, PHIVOLCS and the USGS forecast the eruption and tens of thousands were evacuated; the USGS estimates at least 5,000 lives were saved. At Nevado del Ruiz (1985), scientists had warned of lahars, but there was no working evacuation plan and warnings did not reach Armero in time; about 23,000 people there died (USGS).",
-      "**Benefits.** Fertile soils and geothermal energy are reasons many people live near volcanoes."
+      "Liberalism has several strands:",
+      {table:[
+        ["Strand","Main idea","Key work"],
+        ["Liberal internationalism","Law, open diplomacy and a league of nations can keep peace","Wilson’s Fourteen Points (1918)"],
+        ["Interdependence","Ties between societies raise the costs of conflict","Keohane and Nye (1977)"],
+        ["Neoliberal institutionalism","Institutions help self-interested states cooperate","Keohane, *After Hegemony* (1984)"],
+        ["Democratic peace","Democracies rarely if ever fight each other","Doyle (1983)"]
+      ]},
+      "Its roots include Kant’s *Perpetual Peace* (1795) and Norman Angell’s *The Great Illusion* (1910), which argued that conquest no longer paid.",
+      "Liberals stress **absolute gains** (is everyone better off?) where realists stress relative gains. They see many actors, including international organizations, NGOs and companies, and they argue that institutions provide information, lower the costs of making deals and build reputations, which lengthens “the shadow of the future”.",
+      {warn:"“Neoliberal institutionalism” in IR is a theory of cooperation; it is not the same as “neoliberal” free-market economic policy."},
+      "Liberals do not claim that cooperation is easy or automatic. They argue it is possible and often rational, and they study the conditions that make it more likely: repeated dealings, transparent information, institutions that monitor commitments, and domestic politics that reward peace and trade. The long history of bodies such as the Universal Postal Union (1874) shows how ordinary cross-border cooperation can become."
      ],
      pro:[
-      "Eruption forecasting is probabilistic. Unrest does not always end in eruption, and false alarms carry costs: lost income, damaged trust and reluctance to evacuate next time. Observatories therefore use staged alert levels and work closely with civil authorities, who hold legal responsibility for evacuation orders.",
-      "The Armero case is studied worldwide as a failure of communication and decision-making rather than of science. Investigations pointed to delays and confusion among officials and the lack of an evacuation plan. It helped lead to the USGS–USAID Volcano Disaster Assistance Program, which has supported observatories in many countries.",
-      "The Volcanic Explosivity Index (VEI, 0–8) measures eruption size mainly by the volume of material thrown out; each step is roughly ten times larger. It does not measure deaths or damage, which depend on exposure and vulnerability."
+      "Keohane and Nye’s complex interdependence has three features: multiple channels connecting societies, no fixed hierarchy of issues, and a minor role for military force among the states concerned. They distinguished **sensitivity** from **vulnerability** interdependence, and noted that asymmetric interdependence is a source of power, a point that bridges liberal and realist thinking.",
+      "The neoliberal–neorealist debate of the 1980s–90s narrowed the gap: both accepted anarchy and rational states, and argued over whether relative-gains concerns (Grieco, 1988) prevent cooperation. Snidal (1991) showed relative gains matter less with many players. Andrew Moravcsik (1997) set out a “liberal” theory centered on state preferences formed by domestic society.",
+      "Critiques: realists (Mearsheimer, “The False Promise of International Institutions”, 1994–95) argue institutions mostly reflect great-power interests; Marxist and postcolonial critics argue that the liberal international order has served rich states and was built while much of the world was colonized; and interdependence can be used as a weapon (sanctions, supply chains) rather than a brake on conflict.",
+      "In the 1962 crisis a liberal emphasizes communication channels, the UN’s role and the institutions built afterwards: the hotline and the Partial Test Ban Treaty (1963), and later the Non-Proliferation Treaty (opened for signature 1968).",
+      "Liberal ideas strongly shaped the institutions built after 1945, from the United Nations to the Bretton Woods institutions covered in Unit 23. Supporters credit this “liberal international order” with expanding trade and reducing great-power war; critics stress its unequal benefits and the gap between its universal language and its practice. The debate about whether that order is weakening is one of the liveliest in IR today, and different liberal scholars answer it differently."
      ]
     },
-    related:["plate-tectonics-explained","disaster-risk-and-warnings"],
-    read:[{book:"pgeol", where:"Chapter 4 “Volcanism”, sections 4.2–4.5"}],
-    sources:[{t:"USGS: Volcano Watch: Lessons learned from the Armero, Colombia tragedy", url:"https://www.usgs.gov/center-news/volcano-watch-lessons-learned-armero-colombia-tragedy"},{t:"USGS Fact Sheet 113-97: The cataclysmic 1991 eruption of Mount Pinatubo, Philippines", url:"https://pubs.usgs.gov/fs/1997/fs113-97/"},{t:"Newhall, Hendley and Stauffer, The cataclysmic 1991 eruption of Mount Pinatubo (USGS Fact Sheet 113-97, ReliefWeb copy)", url:"https://reliefweb.int/report/philippines/cataclysmic-1991-eruption-mount-pinatubo-philippines"}],
-    checked:"2026-12"},
-   {id:"landforms-and-erosion", title:"Weathering, erosion and landforms", aka:["weathering","erosion","deposition","karst","meander","delta","fjord","dunes"], tags:["geography","landforms"],
-    summary:"How weathering breaks rock, how rivers, waves, ice and wind move it, and the landforms they leave.",
+    related:["democratic-peace","realism","constructivism","ir-theory","united-nations"],
+    read:[{book:"eirt", where:"Chapter 2 “Liberalism”"},{book:"ospol", where:"Chapter 14, section 14.6 “The Liberal and Social Worldview”"}],
+    sources:[{t:"OpenStax Introduction to Political Science, 14.6 The Liberal and Social Worldview", url:"https://openstax.org/books/introduction-political-science/pages/14-6-the-liberal-and-social-worldview"},{t:"E-International Relations: International Relations Theory (open textbook)", url:"https://www.e-ir.org/p/international-relations-theory"}], checked:"2026-11"},
+
+   {id:"democratic-peace", title:"The democratic peace", aka:["democratic peace theory","liberal peace"], tags:["international relations","theory","liberalism","evidence"],
+    summary:"The finding that established democracies have very rarely, if ever, fought wars against each other, and the debate about why.",
     levels:{
      starter:[
-      "**Weathering** breaks rock where it is. **Erosion** carries the pieces away. **Deposition** drops them somewhere else. Together they shape every landform, while plate movements build the land up.",
-      "Mechanical weathering breaks rock into pieces, for example when water freezes in cracks. Chemical weathering changes or dissolves it, for example when slightly acidic rain dissolves limestone into caves and towers (karst).",
-      "Rivers cut V-shaped valleys near their source, swing in meanders across floodplains in the middle, and build deltas at the sea. Waves make cliffs, arches and stacks. Glaciers carve U-shaped valleys and fjords. Wind builds dunes, and rare flash floods cut desert valleys.",
-      {key:"Weathering breaks, erosion moves, deposition drops."}
+      "The democratic peace is one of the best-known patterns in IR research: **established democracies have very rarely, if ever, gone to war with each other.**",
+      "It is a claim about **pairs** of democracies. It does not say democracies are peaceful in general. Democracies have fought many wars against non-democracies.",
+      "Researchers offer two main reasons. Democracies may extend their habits of compromise to other democracies they trust. And elected leaders need public support, which makes risky wars harder to start.",
+      "Like any pattern, it is argued over: about definitions, about other possible causes, and about how far it really reaches.",
+      {key:"Democracies rarely fight each other; why, and how far that holds, is still debated."},
+      "It matters because it is one of the few patterns in IR that many scholars, from several theories, accept as real, even while they argue about its causes."
      ],
      builder:[
-      "**Climate decides the process.** Chemical weathering is fastest where it is hot and wet; freeze-thaw needs frequent freezing and thawing; very dry places weather slowly.",
-      "**River courses.** Upper: steep, downcutting, often with waterfalls (though some great falls, such as Victoria Falls and Iguazú, are farther downstream). Middle: meanders erode the outer bank and deposit on the inner bank; floods spread mud on floodplains. Lower: oxbow lakes and deltas (Nile, Mekong, Ganges–Brahmaputra).",
-      "**Coasts.** Crack, cave, arch, stack (the Twelve Apostles in Australia). Beaches and spits are depositional. Seawalls and dams change where sand goes.",
-      "**Ice and wind.** Glaciers scrape floors and sides into U-shapes and leave moraines. In deserts, dunes form in sand seas such as the Namib and Rub’ al Khali, while wadis and arroyos are cut by flash floods.",
-      "**Worked rate:** a cliff retreating 1.5 m a year reaches a road 45 m away in about 30 years, as an average."
+      "The idea is often traced to Kant’s *Perpetual Peace* (1795). Michael Doyle (1983) linked Kant to modern evidence, and Bruce Russett and others tested it with large data sets. Jack Levy (1988) wrote that the absence of war between democracies “comes as close as anything we have to an empirical law in international relations”.",
+      {table:[
+        ["Explanation","Mechanism"],
+        ["Normative (cultural)","Democracies settle disputes by compromise and extend that norm to other democracies"],
+        ["Institutional (structural)","Elections, parliaments and a free press slow decisions and make costly wars politically risky"]
+      ]},
+      "Distinguish the **dyadic** claim (pairs of democracies rarely fight), which is strongly supported, from the **monadic** claim (democracies are more peaceful in general), which is much weaker and disputed.",
+      "Correlation is not causation: alliances, wealth, trade and a shared enemy may also explain peace among democracies.",
+      "Researchers test the claim with large data sets that code every pair of countries in each year as democratic or not and record any wars between them. Results depend on how “democracy” and “war” are defined, which is why the definitions are debated so closely. Even skeptics generally accept that wars between stable, well-established democracies have been extremely rare; the argument is mostly about why.",
+      "The pattern is about war, usually defined in research as large-scale organized fighting between states; lesser disputes and threats between democracies do occur and are studied separately."
      ],
      pro:[
-      "Mass wasting (landslides, rockfalls, debris flows) links weathering to hazards. Slope stability depends on rock type, water content, slope angle and vegetation; triggers include heavy rain, earthquakes and road cutting. Physical Geology Chapter 15 covers classification and mitigation.",
-      "Human activity now moves more sediment than many natural processes in some regions. Dams trap sand that would have fed deltas and beaches; deltas such as the Mekong and the Nile are losing land partly for this reason, and partly because groundwater pumping makes the land sink. Who decides on dams and sand mining, and who bears the coastal losses, is a geographic and political question explored in Unit 20.",
-      "Retreat rates are averages of very uneven events. Coastal planners use probability-based setback lines rather than single dates."
+      "Main critiques:",
+      {list:[
+        "**Definitions and borderline cases:** the War of 1812, the 1898 Spanish–American War and Finland’s position in the Second World War (Britain declared war on Finland in December 1941) are debated, depending on how “democracy” and “war” are coded.",
+        "**Small numbers before the 20th century**, when few democracies existed.",
+        "**Common interests:** Farber and Gowa (1995) argued that Cold War alignment explains much of the post-1945 pattern; Christopher Layne (1994) examined near-wars between democracies and argued that power, not shared democracy, kept the peace.",
+        "**Covert action:** democracies have secretly helped overthrow elected or parliamentary governments (Iran 1953, Guatemala 1954), which Sebastian Rosato (2003) and others cite against the normative explanation.",
+        "**Democratization:** Mansfield and Snyder (1995) found that unstable transitions to democracy can raise the risk of war."
+      ]},
+      "Related work proposes a **capitalist peace** (economic development and open markets as the deeper cause), a debate that remains open.",
+      "The theory has been used in policy arguments, including arguments for promoting democracy abroad. Scholars caution that the research does not show that imposing democracy by force produces peace.",
+      "Methodologically, the democratic peace is a good example of how IR research works: a striking pattern is found, competing explanations are proposed, critics test alternative causes, and the original claim is narrowed and refined rather than simply accepted or rejected. It is also a reminder that a statistical regularity does not by itself tell policymakers what to do."
      ]
     },
-    related:["climate-and-climate-zones","weather-hazards"],
-    read:[{book:"pgeol", where:"Chapter 5 “Weathering and Soil”; Chapter 13 “Streams and Floods”; Chapter 16 “Glaciation”; Chapter 17 “Shorelines”"}],
-    sources:[{t:"Physical Geology (2nd ed.), BCcampus", url:"https://opentextbc.ca/physicalgeology2ed/"}],
-    checked:"2026-12"},
-   {id:"weather-hazards", title:"Tropical cyclones, floods, droughts and heat waves", aka:["hurricane","typhoon","cyclone","storm surge","flood","drought","heat wave","urban heat island"], tags:["geography","hazards"],
-    summary:"How weather and water hazards work, and how human choices make them worse or less severe.",
+    related:["liberalism-ir","ir-theory"],
+    read:[{book:"eirt", where:"Chapter 2 “Liberalism”"}],
+    sources:[{t:"OpenStax Introduction to Political Science, 14.6 The Liberal and Social Worldview", url:"https://openstax.org/books/introduction-political-science/pages/14-6-the-liberal-and-social-worldview"}], checked:"2026-11"},
+
+   {id:"constructivism", title:"Constructivism", aka:["social constructivism (IR)"], tags:["international relations","theory","constructivism"],
+    summary:"The approach that sees world politics as shaped by shared ideas, identities and norms, which make interests and power mean what they do.",
     levels:{
      starter:[
-      "A **tropical cyclone** is a large spinning storm over warm seas. According to NOAA, it is called a hurricane in the North Atlantic and northeast Pacific, a typhoon in the northwest Pacific, and a tropical cyclone in the South Pacific and Indian Ocean. Its main hazards are wind, heavy rain and **storm surge**, the sea pushed onto the coast.",
-      "**Floods** come from rivers, flash rain, the sea and overloaded city drains. **Droughts** are long periods with too little water. **Heat waves** are days of unusual heat, often with hot nights.",
-      "Human choices matter: paving land speeds runoff, building on floodplains puts people in the way, and incomes, prices and aid decide whether a drought becomes a famine.",
-      {key:"The storm or drought is the hazard; human choices shape the harm."}
+      "A raised hand means “a question” in a classroom, “I bid” at an auction and “stop” to traffic. The hand is the same; the shared rules give it meaning.",
+      "Constructivism says world politics works like this too. Weapons, money and borders are real, but what they mean depends on shared understandings. A neighbor’s army looks different if you see that neighbor as a friend or as an enemy.",
+      "Constructivists study **identities** (who a state thinks it is), **norms** (shared expectations of proper behavior) and how these change over time. Because they are made by people, they can be remade.",
+      {key:"Constructivism: shared ideas shape what states want and what they think they can do."},
+      "For example, the end of colonial rule was about armies and money, but it also depended on a change in what most people around the world thought was legitimate."
      ],
      builder:[
-      "**Cyclones** need warm water (usually at least about 26 °C) and the spin from the Earth’s rotation, so they rarely form on the equator. They spin counterclockwise in the Northern Hemisphere and clockwise in the Southern. Storm surge has often caused most deaths.",
-      "**Cases.** Typhoon Haiyan (2013, Philippines): about 6,300 dead, many from storm surge. Cyclone Idai (2019): more than 1,000 dead in Mozambique, Zimbabwe and Malawi. Hurricane Katrina (2005): flood walls in New Orleans failed because of design and construction faults, and the US Army Corps of Engineers accepted responsibility in 2006.",
-      "**Floods.** Pakistan 2022: about a third of the country flooded, more than 33 million people affected and about 1,700 killed (UN).",
-      "**Droughts.** Meteorological, agricultural and hydrological. The Horn of Africa had five failed rainy seasons in a row from late 2020 (WMO).",
-      "**Heat.** Europe 2003: more than 70,000 extra deaths (Robine and colleagues, 2008). Older, isolated and outdoor workers are most at risk; cities are hotter (urban heat island)."
+      "Nicholas Onuf introduced the term to IR in *World of Our Making* (1989). Alexander Wendt’s 1992 article “Anarchy is What States Make of It” argued that self-help is not built into anarchy but grows from how states interact. His *Social Theory of International Politics* (1999) described three cultures of anarchy:",
+      {table:[
+        ["Culture","Others are…"],
+        ["Hobbesian","Enemies"],
+        ["Lockean","Rivals who accept each other’s survival"],
+        ["Kantian","Friends who settle disputes without war"]
+      ]},
+      "Martha Finnemore and Kathryn Sikkink (1998) described a **norm life cycle**: emergence (norm entrepreneurs), a tipping point and cascade, then internalization. The end of colonial rule’s legitimacy, marked by UN General Assembly Resolution 1514 (1960), is a classic example.",
+      "Constructivists explain regional communities, such as the ASEAN Way of non-interference and consensus (Acharya, 2001), and how states’ interests change when their identities change. Jutta Weldes (1999) applied the lens to the 1962 Cuban crisis.",
+      "Constructivism also helps explain change. If interests were fixed by material facts, big shifts in behavior would be hard to account for. Constructivists point to changes in identity and norms, such as former enemies coming to see each other as partners, or colonial rule losing its legitimacy, as causes of lasting change in how states act. That is why many textbooks present it as the lens of change and possibility."
      ],
      pro:[
-      "Amartya Sen’s entitlement approach (*Poverty and Famines*, 1981) showed that famines can occur without a fall in total food supply, when groups lose the means to obtain food. Modern famine analysis also stresses conflict, market disruption and blocked humanitarian access.",
-      "Accountability in weather disasters often concerns infrastructure and planning: the design and maintenance of levees and drains, land-use permits on floodplains, and heat-health warning systems. Post-event investigations, such as the US Interagency Performance Evaluation Task Force after Katrina, can assign technical responsibility.",
-      "Different basins use different intensity scales (Saffir–Simpson in the Atlantic and eastern Pacific; other scales elsewhere), so category numbers are not always comparable across regions. Lesson 12 covers how warming is changing these hazards."
+      "Constructivism is better described as a social ontology or approach than a substantive theory: it says ideas and practices constitute actors and interests, but it does not predict which ideas will prevail. Within it, **conventional** constructivists (Wendt, Katzenstein, Finnemore) accept many mainstream methods and often keep states at the center; **critical** constructivists draw closer to post-structuralism and focus on language and power.",
+      "Important contributions include Peter Katzenstein’s edited *The Culture of National Security* (1996), Nina Tannenwald’s work on the nuclear taboo, and Acharya’s “norm localization” (2004), which shows how local actors reshape outside norms instead of simply adopting them.",
+      "Critiques: ideas are hard to measure independently of the behavior they are said to cause; explanations can be offered after the fact; mainstream versions underplay material power and coercion; and Wendt’s state-centered version is criticized by critical scholars as too close to the mainstream. Constructivists reply with process tracing, discourse analysis and comparative case studies, and argue that only an ideas-based lens can explain why the same material facts (British versus North Korean nuclear weapons, in Wendt’s 1995 example) produce different reactions.",
+      "In the 1962 crisis, a constructivist reading also notes that the event itself changed shared understandings: leaders on both sides spoke afterwards of the need to avoid such confrontations, and the hotline and the Partial Test Ban Treaty (both 1963) can be read as early steps in building new norms of crisis management and restraint. Constructivists therefore see the crisis as both shaped by meanings and productive of new ones."
      ]
     },
-    related:["disaster-risk-and-warnings","climate-change-geography"],
-    read:[{book:"pgeol", where:"Chapter 13 “Streams and Floods”, section 13.5 “Flooding”"}],
-    sources:[{t:"NOAA Ocean Service: What is the difference between a hurricane and a typhoon?", url:"https://oceanservice.noaa.gov/facts/cyclone.html"},{t:"UN News: UN continues to support Pakistan flood response (March 2023)", url:"https://news.un.org/en/story/2023/03/1134302"},{t:"WMO: Catastrophic consequences of Horn of Africa drought will continue in 2023", url:"https://wmo.int/node/20883"},{t:"NWS Mobile/Pensacola: Hurricane Katrina, August 2005", url:"https://weather.gov/mob/katrina"},{t:"Robine et al. (2008), Death toll exceeded 70,000 in Europe during the summer of 2003, Comptes Rendus Biologies 331", url:"https://www.sciencedirect.com/science/article/pii/S1631069107003770"}],
-    checked:"2026-12"},
-   {id:"disaster-risk-and-warnings", title:"Disaster risk, the Sendai Framework and early warnings", aka:["hazard","exposure","vulnerability","disaster risk","Sendai Framework","early warning","Early Warnings for All"], tags:["geography","hazards","policy"],
-    summary:"Why the same hazard harms some places far more, how governments agreed to reduce risk, and how warning systems save lives.",
+    related:["english-school","realism","liberalism-ir","global-ir","ir-theory"],
+    read:[{book:"eirt", where:"Chapter 4 “Constructivism”"},{book:"ospol", where:"Chapter 14, section 14.6 “The Liberal and Social Worldview”"}],
+    sources:[{t:"OpenStax Introduction to Political Science, 14.6 The Liberal and Social Worldview", url:"https://openstax.org/books/introduction-political-science/pages/14-6-the-liberal-and-social-worldview"},{t:"E-International Relations: International Relations Theory (open textbook)", url:"https://www.e-ir.org/p/international-relations-theory"}], checked:"2026-11"},
+
+   {id:"english-school", title:"The English School", aka:["international society approach"], tags:["international relations","theory","English School"],
+    summary:"The approach that explains order among states through an international society: states that see themselves as bound by common rules and share common institutions.",
     levels:{
      starter:[
-      "A **hazard** is an event that may cause harm. A **disaster** happens when a hazard meets people who are **exposed** (in its path) and **vulnerable** (easily harmed). A simple way to remember it: risk = hazard × exposure × vulnerability, reduced by capacity.",
-      "That is why Haiti’s magnitude 7.0 earthquake in 2010 killed far more people than Chile’s much larger 8.8 the same year. Chile had long enforced strict building codes; Haiti had no national code in force and much poverty.",
-      "Governments agreed the **Sendai Framework for Disaster Risk Reduction 2015–2030** on March 18, 2015. **Early warning systems** link risk knowledge, forecasting, communication and preparedness.",
-      {key:"You can rarely stop a hazard, but you can reduce exposure and vulnerability."}
+      "Strangers on a crowded road affect each other: they swerve, brake and honk. Neighbors on a quiet street do more: they follow shared rules, expect others to follow them, and defend them together.",
+      "The English School says states can be like either group. When states merely affect each other, they form an **international system**. When they also accept common rules and practices, such as exchanging ambassadors and keeping treaties, they form an **international society**.",
+      "This helps explain a puzzle: there is no world government, yet there is a lot of order in world politics.",
+      {key:"The English School: anarchy, but a society of states with shared rules."},
+      "English School scholars use history, law and philosophy to show how these shared rules grew up and how they are kept, bent or broken."
      ],
      builder:[
-      "**UNDRR definitions.** Disaster risk is estimated from hazard, exposure, vulnerability and capacity. Vulnerability comes from physical, social, economic and environmental conditions.",
-      "**Responsibility, with evidence.** Türkiye 2023 (magnitudes 7.8 and 7.5): many collapsed buildings did not follow codes, and construction amnesties had let rule-breaking buildings be registered; prosecutors opened cases against builders. The World Bank estimated direct damage in Türkiye at more than US$34 billion.",
-      "**Sendai.** Goal: prevent new and reduce existing risk. Seven targets (deaths, people affected, economic loss, damage to services; national and local strategies; international cooperation; early warning and risk information), 38 indicators, four priorities. Voluntary, not a treaty. It replaced the Hyogo Framework (2005–2015).",
-      "**Warnings.** Early Warnings for All (launched March 2022) aims to cover everyone by the end of 2027. Pillar leads: UNDRR, WMO, ITU, IFRC. The WMO reported in November 2025 that disaster death rates are nearly six times lower where systems are comprehensive, and in November 2026 that 136 countries (70%) had multi-hazard systems.",
-      "**Bangladesh:** cyclone deaths fell from about 500,000 (1970) to 4,234 (2007) with volunteers, shelters and warnings (Haque and colleagues, 2012)."
+      "The approach grew from the British Committee on the Theory of International Politics, founded in 1959; the label “English School” was attached later by a critic, Roy Jones (1981). Its classic text is Hedley Bull’s *The Anarchical Society* (1977).",
+      "Bull argued that an international society rests on **institutions** in a broad sense: diplomacy, international law, the balance of power, the special responsibilities of great powers, and even war fought by agreed rules. The 1961 Vienna Convention on Diplomatic Relations, which protects embassies and diplomats, is an everyday example.",
+      "Martin Wight described three traditions of thought:",
+      {table:[
+        ["Tradition","Picture"],
+        ["Realist (Hobbes, Machiavelli)","A state of war"],
+        ["Rationalist (Grotius)","A society of states"],
+        ["Revolutionist (Kant)","A community of humankind"]
+      ]},
+      "The English School is in the rationalist middle, between realism and cosmopolitan liberalism.",
+      "English School writers also distinguish **international society** from **world society**, the wider web of individuals, groups and non-state actors across borders. They tend to use history, law and philosophy rather than statistics, and they study how rules such as sovereignty, non-intervention and the laws of war have developed over centuries. In the 1962 crisis, they would point to the diplomacy and crisis management that kept even bitter rivals inside a shared set of practices.",
+      "Its scholars include Martin Wight, Hedley Bull, Adam Watson, R. J. Vincent and, more recently, Barry Buzan, Andrew Hurrell and Tim Dunne."
      ],
      pro:[
-      "Many researchers argue there are “no natural disasters”: hazards are natural, but disasters result from social, economic and political conditions. Critics of this framing say it can understate the sheer force of extreme hazards. UNDRR avoids the phrase “natural disaster”.",
-      "Vulnerability has deep causes. In Haiti’s case, scholars point to poverty, weak institutions and history, including the indemnity France imposed from 1825; how much each factor explains is debated. Analysts should separate documented, specific failures (an unenforced code, an ignored warning) from broad structural causes, and never attribute vulnerability to the character of a people.",
-      "Sendai’s midterm review (2023) found progress on national strategies and early warning but slower progress on economic losses, and funding for prevention still small next to response. Early warning gaps remain largest in small island developing states and least developed countries."
+      "English School scholars divide into **pluralists**, who want international society to rest on minimal shared rules such as sovereignty and non-intervention (Bull in much of his work, Robert Jackson), and **solidarists**, who argue states can agree on more, including protecting people from mass atrocities (Nicholas Wheeler, *Saving Strangers*, 2000). This debate informs discussion of the Responsibility to Protect.",
+      "Bull and Adam Watson’s *The Expansion of International Society* (1984) told how a European society spread worldwide. Critics argue that this narrative looks outward from Europe, treats expansion largely as diffusion rather than conquest, and overlooks long-established non-European orders. Gerrit Gong (1984) documented the “standard of civilization” used to deny equal status to states such as China, Siam and the Ottoman Empire.",
+      "Barry Buzan (*From International to World Society?*, 2004) refined the distinction between international society (states) and world society (individuals and non-state actors) and called for more attention to regional international societies.",
+      "Other critiques: loose, historical methods; an emphasis on order that can mask inequality; and a state-centered view. Defenders value its historical depth and its middle way between realism and liberalism.",
+      "The approach has enjoyed a revival since the 1990s, with new work on regional international societies (for example in East Asia or the Middle East), on the role of great-power management and on how international society responds to new challenges such as climate change. Its emphasis on history makes it a natural partner for Global IR’s call to ground the field in world history rather than in European history alone."
      ]
     },
-    related:["earthquakes-and-tsunamis","weather-hazards","climate-change-geography"],
-    read:[{book:"pgeol", where:"Chapter 11 “Earthquakes”, section 11.5 “Forecasting Earthquakes and Minimizing Damage and Casualties”"}],
-    sources:[{t:"UNDRR: What is the Sendai Framework for Disaster Risk Reduction?", url:"https://www.undrr.org/implementing-sendai-framework/what-sendai-framework"},{t:"UNDRR terminology: Disaster risk", url:"https://www.undrr.org/terminology/disaster-risk"},{t:"WMO: Early warning protection expands worldwide (November 2026)", url:"https://wmo.int/media/press-release/early-warning-protection-expands-worldwide"},{t:"WMO: Early warning systems reach new heights, but critical gaps jeopardize global progress (November 2025)", url:"https://wmo.int/media/press-release/early-warning-systems-reach-new-heights-critical-gaps-jeopardize-global-progress"},{t:"Haque et al. (2012), Reduced death rates from cyclones in Bangladesh, Bulletin of the WHO 90(2)", url:"https://pmc.ncbi.nlm.nih.gov/articles/PMC3302549"},{t:"USGS Today in Earthquake History: January 12 (Haiti 2010) and February 27 (Chile 2010)", url:"https://earthquake.usgs.gov/learn/today/index.php?month=1&day=12"},{t:"Paultre et al. (2013), Damage to engineered structures during the January 12, 2010 Haiti earthquake, Canadian Journal of Civil Engineering 40", url:"https://www.geologie.ens.fr/~ecalais/publications/can-j-civ-eng-2013-paultre.pdf"},{t:"World Bank: Earthquake damage in Türkiye estimated to exceed $34 billion (February 2023)", url:"https://www.worldbank.org/en/news/press-release/2023/02/27/earthquake-damage-in-turkiye-estimated-to-exceed-34-billion-world-bank-disaster-assessment-report"},{t:"Human Rights Watch: Türkiye stonewalling charges for officials over earthquake deaths (March 2024)", url:"https://hrw.org/news/2024/03/27/turkiye-stonewalling-charges-officials-earthquake-deaths"}],
-    checked:"2026-12"},
-   {id:"climate-change-geography", title:"Climate change as a geographer sees it", aka:["global warming","greenhouse effect","IPCC confidence language","adaptation","mitigation","cumulative emissions"], tags:["geography","climate"],
-    summary:"What the evidence shows about warming, how the IPCC expresses certainty, how hazards are changing, and how responsibility is measured.",
+    related:["constructivism","realism","liberalism-ir","responsibility-to-protect","ir-theory"],
+    read:[{book:"eirt", where:"Chapter 3 “The English School”"}],
+    sources:[{t:"E-International Relations: International Relations Theory (open textbook)", url:"https://www.e-ir.org/p/international-relations-theory"}], checked:"2026-11"},
+
+   {id:"marxism-ir", title:"Marxist lenses in IR", aka:["Marxism (IR)","historical materialism","world-systems analysis"], tags:["international relations","theory","critical","economy"],
+    summary:"Lenses that explain world politics through capitalism, class and the global economy, including theories of imperialism, dependency and world-systems.",
     levels:{
      starter:[
-      "Greenhouse gases such as carbon dioxide and methane keep the Earth warm enough for life. Since about 1850, burning coal, oil and gas, clearing forests and some farming have added more, strengthening the **greenhouse effect**.",
-      "The IPCC’s 2023 Synthesis Report says human activities have “unequivocally” caused global warming: 1.09 °C warmer in 2011–2020 than in 1850–1900. The WMO found 2024 the warmest year on record, at about 1.55 °C.",
-      "Warming is making heat extremes more common and heavy rain more intense, and rising seas let storm surges reach farther. It does not cause earthquakes or volcanoes.",
-      {key:"Report each finding with its own level of certainty: no doom and no denial."}
+      "Think about the chocolate in a store. The cocoa may be grown in one region, processed and branded in another, and most of the profit may end up far from the farms. Marxist lenses ask why the world economy works like this, and who gains.",
+      "They build on Karl Marx’s idea that the way a society produces wealth shapes its politics, and that capitalism divides owners from workers. In IR, that division is traced across the whole globe: between rich **core** regions and poorer **periphery** regions, and between classes within every country.",
+      {key:"Marxist lenses: follow the money, and ask who gains from the global economy."},
+      "These lenses are critical: they ask how the world economy works, and also whom it works for, and how it could be organized differently."
      ],
      builder:[
-      "**IPCC words.** Likelihood: virtually certain (99–100%), very likely (90–100%), likely (66–100%), about as likely as not (33–66%), unlikely (0–33%), very unlikely (0–10%). Confidence: very low to very high, based on evidence and agreement.",
-      "**Selected findings (SYR 2023).** Sea level rose about 0.20 m from 1901 to 2018. Extreme heat has caused deaths and illness in all regions (very high confidence). Very wet and very dry events are projected to intensify (high confidence). Tropical cyclones and/or other storms are projected to intensify in some regions (medium confidence). About 3.3–3.6 billion people live in highly vulnerable contexts.",
-      "**Measured contributions.** In 2019 the world averaged 6.9 tonnes CO2-equivalent per person; least developed countries 1.7. The top 10% of households emitted 34–45% of household emissions; the bottom 50% emitted 13–15%. Global Carbon Project data show the United States has the largest cumulative CO2 emissions since 1750, and China the largest annual emissions today.",
-      "**Responses.** Mitigation cuts the cause; adaptation reduces harm. Adaptation has limits, which the UN talks address as loss and damage."
+      "Main strands:",
+      {table:[
+        ["Strand","Main idea"],
+        ["Theories of imperialism","Lenin (1917): capitalist rivalry for markets and colonies drove empire and war"],
+        ["Dependency theory","Peripheral economies are kept dependent by how they are tied to the core (Latin American scholars in the 1950s and 1960s)"],
+        ["World-systems theory","Wallerstein (1974): a world economy with core, semi-periphery and periphery"],
+        ["Gramscian and critical theory","Cox (1981): hegemony rests on consent and ideas as well as force"]
+      ]},
+      "These lenses explain lasting inequality between regions, the role of companies and finance in world politics, and why some states push for a different economic order. Unit 3 covers dependency and world-systems theory as sociology; IR adds questions about states, war and international institutions.",
+      "Robert Cox’s line “theory is always for someone and for some purpose” comes from this tradition and underlies much critical IR.",
+      "Marxist lenses also ask who benefits from international institutions and rules. For example, they examine how trade and investment rules, debt arrangements or intellectual property protections may favor countries and companies at the core. In the 1962 crisis, a Marxist reading stresses the conflict between Cuba’s revolutionary government, which nationalized US-owned businesses in 1960, and the United States, which responded with an embargo.",
+      "The core–periphery picture shows why inequality between regions can last even without any army being involved, a pattern that realists rarely discuss."
      ],
      pro:[
-      "Sharing responsibility is debated. Arguments from historical responsibility point to cumulative emissions, which build up in the atmosphere. Arguments from current and future emissions point to fast-growing economies. Arguments about consumption assign emissions to the countries and people that buy goods, as well as those that produce them. Producer-based studies, such as Heede (2014), traced about two-thirds of industrial CO2 and methane from 1751 to 2010 to 90 fossil fuel and cement producers. The UNFCCC principle of common but differentiated responsibilities and respective capabilities is the treaty compromise.",
-      "Attribution science estimates how much warming changed the likelihood or intensity of specific events. Results vary by event and region; heat extremes show the clearest signals.",
-      "A single year above 1.5 °C is not the same as passing the Paris Agreement’s long-term limit, which refers to warming averaged over about two decades. International Studies, Unit 17 covers the negotiations."
+      "In Cox’s Gramscian framework, world orders combine material capabilities, ideas and institutions; a hegemonic order is one where the dominant state’s interests are widely accepted as universal. Others in this tradition include Stephen Gill and Mark Rupert, and theorists of uneven and combined development such as Justin Rosenberg.",
+      "World-systems analysis treats the capitalist world-economy, not the state, as the unit of analysis, and expects states to rise and fall within it. The semi-periphery helps explain how some economies move up or down over time.",
+      "Critiques: economic reductionism (politics, nationalism and security have their own logic: workers in 1914 largely supported their nations’ war efforts); difficulty explaining rapid growth in some closely integrated economies, which challenges strong dependency claims; and the collapse of most state-socialist systems by the early 1990s. Defenders reply that inequality between and within countries, and the power of capital, remain central and are neglected by mainstream theories.",
+      "Marxist and critical ideas have influenced several other approaches discussed in this unit: postcolonial scholars draw on their analysis of empire and exploitation, feminist political economists study women’s paid and unpaid work in global production, and critical theorists in the Frankfurt School tradition, such as Andrew Linklater, ask how political communities could become more inclusive. Their shared question remains Cox’s: whom does a given order serve?"
      ]
     },
-    related:["climate-and-climate-zones","weather-hazards","disaster-risk-and-warnings"],
-    read:[{book:"ipccsyr", where:"Summary for Policymakers, section A “Current Status and Trends”"},{book:"pgeol", where:"Chapter 19 “Climate Change”"}],
-    sources:[{t:"IPCC AR6 Synthesis Report: Summary for Policymakers", url:"https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/"},{t:"WMO: WMO confirms 2025 was one of warmest years on record", url:"https://wmo.int/media/press-release/wmo-confirms-2025-was-one-of-warmest-years-record"},{t:"Our World in Data: Who has contributed most to global CO2 emissions?", url:"https://ourworldindata.org/contributed-most-global-co2"}],
-    checked:"2026-12"}
+    related:["karl-marx","feminism-ir","postcolonialism-ir","theories-global-inequality","ir-theory"],
+    read:[{book:"eirt", where:"Chapter 5 “Marxism” and Chapter 6 “Critical Theory”"},{book:"ospol", where:"Chapter 14, section 14.7 “Critical Worldviews”"}],
+    sources:[{t:"OpenStax Introduction to Political Science, 14.7 Critical Worldviews", url:"https://openstax.org/books/introduction-political-science/pages/14-7-critical-worldviews"}], checked:"2026-11"},
+
+   {id:"feminism-ir", title:"Feminist IR", aka:["feminist international relations","gender and IR"], tags:["international relations","theory","critical","gender"],
+    summary:"Lenses that ask where women are in world politics and how ideas about gender shape power, security and what counts as serious politics.",
+    levels:{
+     starter:[
+      "Feminist IR begins with a question the political scientist Cynthia Enloe made famous: **where are the women?**",
+      "Look at a tourist resort, a banana plantation, an embassy or a military base, and women are there: working, caring, migrating, organizing. The usual story of world politics, told through presidents and generals, leaves most of them out.",
+      "Feminist scholars also look at **gender**: how ideas about being “manly” or “womanly” shape what counts as strong or weak, serious or soft. These ideas affect which policies feel acceptable to leaders.",
+      {key:"Feminist IR: find the people the usual story leaves out, and see how gender shapes power."},
+      "Feminist IR is not one theory. It includes many approaches that share these questions but answer them in different ways."
+     ],
+     builder:[
+      "Key works:",
+      {list:[
+        "**Cynthia Enloe**, *Bananas, Beaches and Bases* (1989): women’s labor and lives in plantations, tourism, diplomacy, military bases and domestic work; “the personal is international”.",
+        "**J. Ann Tickner**, *Gender in International Relations* (1992): security, power and the rational state defined around a masculine ideal; a broader idea of security including freedom from poverty and violence.",
+        "**Carol Cohn** (1987): the abstract, sanitized language of nuclear strategists."
+      ]},
+      "A **gendered lens** is not the same as “adding women”. It asks how masculinity and femininity are used, for example when leaders fear looking “soft”.",
+      "Feminist research and activism helped bring about UN Security Council Resolution 1325 on Women, Peace and Security, adopted unanimously on October 31, 2000.",
+      "It builds on feminist theory from sociology, including intersectionality: gender combines with class, race and nationality.",
+      "Feminist scholars also study how war and conflict affect people differently by gender: who is recruited to fight, who is displaced, who cares for the wounded, who rebuilds afterwards. They ask how peace agreements are negotiated and who is in the room. These questions link feminist IR to research on human security and peacebuilding covered in Unit 24.",
+      "Feminist scholars point out that much world politics depends on work that is rarely counted, such as care, cleaning and the support provided by the families of diplomats and soldiers."
+     ],
+     pro:[
+      "Feminist IR includes liberal feminists (equal representation and rights), critical and standpoint feminists (knowledge from women’s experience), post-structural feminists (gender as discourse) and postcolonial feminists. Chandra Talpade Mohanty’s “Under Western Eyes” (1984) criticized Western feminist writing that portrayed women in the Global South as a single victimized group.",
+      "A notable exchange followed Robert Keohane’s invitation for feminists to offer testable hypotheses; Tickner’s “You Just Don’t Understand” (1997) argued that the disagreement was about epistemology, not just method. Feminist IR often relies on interviews, ethnography and discourse analysis.",
+      "Critiques: some argue gender explains less than power or class; others warn against essentialism, the idea that women are naturally peaceful, which most feminist IR scholars reject; others question whether Resolution 1325’s implementation has matched its promise, a debate within feminism itself.",
+      "Applied to the 1962 crisis, a gendered lens notes that the US advisers debating nuclear war were all men, that the language of toughness and resolve shaped acceptable options, and that the civilians who would have borne the cost were not consulted.",
+      "Feminist IR has expanded to study masculinities (how ideas of manhood shape militaries and leadership), the global political economy of care work and migration, and the representation of women and gender in foreign policy, including governments that describe their foreign policy as “feminist”. Each of these areas has its own debates about evidence and about how far change in language or representation leads to change in practice."
+     ]
+    },
+    related:["feminist-theory","marxism-ir","postcolonialism-ir","ir-theory"],
+    read:[{book:"eirt", where:"Chapter 8 “Feminism”"},{book:"ospol", where:"Chapter 14, section 14.7 “Critical Worldviews”"}],
+    sources:[{t:"UN press release SC/6942: Security Council adopts resolution 1325 (31 October 2000)", url:"https://press.un.org/en/2000/20001031.sc6942.doc.html"},{t:"OpenStax Introduction to Political Science, 14.7 Critical Worldviews", url:"https://openstax.org/books/introduction-political-science/pages/14-7-critical-worldviews"}], checked:"2026-11"},
+
+   {id:"postcolonialism-ir", title:"Postcolonialism in IR", aka:["postcolonial theory","decolonial approaches"], tags:["international relations","theory","critical","empire"],
+    summary:"Lenses that study the lasting effects of colonial rule on world politics and on how the field of IR itself thinks.",
+    levels:{
+     starter:[
+      "For centuries much of the world was ruled by European empires. Postcolonialism asks what that history left behind: in borders, economies, languages and ideas, and in how people in former colonies are seen and heard.",
+      "It also turns the question on IR itself. Many of the field’s favorite concepts, such as sovereignty and the “Westphalian” system, were described as universal while colonized peoples were denied them.",
+      "A simple test it offers: when you read about an event, ask whose experience is at the center, and whose voice is missing.",
+      {key:"Postcolonialism: empire’s legacy still shapes world politics and the ways we study it."},
+      "Postcolonial scholars come from many places and disciplines, including literature, history and philosophy, and they often disagree with each other."
+     ],
+     builder:[
+      "Key thinkers, mostly from outside IR:",
+      {list:[
+        "**Edward Said**, *Orientalism* (1978): Western knowledge built an image of “the Orient” as exotic, backward and unchanging, bound up with imperial power.",
+        "**Frantz Fanon**, *The Wretched of the Earth* (1961): the violence of colonialism and decolonizing minds as well as territories.",
+        "**Gayatri Chakravorty Spivak**, “Can the Subaltern Speak?” (1988): whether the most marginalized can be heard when others speak for them.",
+        "**Dipesh Chakrabarty**, *Provincializing Europe* (2000): treating Europe as one region among many, not the measure of all."
+      ]},
+      "In IR, postcolonial scholars criticize **Eurocentrism**, highlight the “standard of civilization” used to exclude non-European states, and study the agency of anti-colonial movements, including the 1955 Bandung Conference of Asian and African states.",
+      "Applied to the 1962 crisis, the lens notes that in Cuba it is the October Crisis, that Cuba had lived under a US right to intervene (the Platt Amendment, 1901–1934), and that the deal was made without Cuba.",
+      "Postcolonial scholars also look at how the past continues to shape the present: in borders drawn by colonial powers, in economic ties between former colonies and former colonizers, in languages of government and education, and in the ways news and scholarship describe different parts of the world. They ask who is presented as an actor and who as a problem to be managed, which links their work to feminist and Global IR concerns about voice and agency."
+     ],
+     pro:[
+      "Postcolonial IR (associated with scholars such as Sankaran Krishna, Siba Grovogui, Robbie Shilliam and Sheila Nair) argues that race and empire are constitutive of modern international order rather than background. Decolonial approaches, rooted especially in Latin American scholarship (for example Aníbal Quijano and Walter Mignolo), speak of a “coloniality” of power and knowledge that outlasted formal empire.",
+      "These scholars also examine the discipline’s own history, including how early 20th-century Western IR writing treated colonial administration and race as central topics.",
+      "Critiques: postcolonialism is said to be stronger in critique than in testable explanation; to treat “the West” as monolithic; and to underplay the power and choices of post-independence elites. Some critics also argue it can romanticize pre-colonial orders. Defenders answer that exposing the standpoint of theories is a precondition for better ones, which links postcolonialism to the Global IR agenda.",
+      "Postcolonial IR has been influential in debates about humanitarian intervention, development and the “war on terror”, where critics ask whether familiar justifications repeat older imperial patterns of speaking for others. It has also encouraged the discipline to rethink its teaching: reading thinkers from former colonies, studying anti-colonial diplomacy and treating decolonization as one of the central events of the 20th century."
+     ]
+    },
+    related:["global-ir","marxism-ir","feminism-ir","decolonization","ir-theory"],
+    read:[{book:"eirt", where:"Chapter 9 “Postcolonialism”"}],
+    sources:[{t:"E-International Relations: International Relations Theory (open textbook)", url:"https://www.e-ir.org/p/international-relations-theory"}], checked:"2026-11"},
+
+   {id:"global-ir", title:"Global IR", aka:["Global International Relations","non-Western IR theory"], tags:["international relations","theory","Global IR"],
+    summary:"An agenda, set out by Amitav Acharya in 2014, for an IR that draws on the histories, ideas and agency of every region, not only the West.",
+    levels:{
+     starter:[
+      "Imagine a cookbook called “World Cooking” in which nearly every recipe comes from one region. It might be a good book, but the title would promise more than it delivers.",
+      "Global IR says the study of International Relations has been like that. Most of its famous theories were built from European and North American history. Global IR asks the field to listen to ideas and experiences from Asia, Africa, Latin America, the Middle East, the Pacific and everywhere else, and to treat people there as shapers of world order, not only as places where things happen.",
+      "It does not throw away existing theories. It aims to widen them.",
+      {key:"Global IR: one field, many voices, grounded in world history."},
+      "Its best-known advocate is the scholar Amitav Acharya, who set out its agenda in 2014."
+     ],
+     builder:[
+      "In 2007 Amitav Acharya and Barry Buzan asked “Why is there no non-Western international relations theory?”. In 2014, as the first non-Western scholar elected president of the International Studies Association, Acharya set out a Global IR agenda in his presidential address, published in *International Studies Quarterly*. Its six dimensions:",
+      {ol:[
+        "Pluralistic universalism.",
+        "Grounding in world history.",
+        "Adding to, not replacing, existing theories.",
+        "Regions and regionalism as central.",
+        "Rejecting exceptionalism.",
+        "Recognizing many forms of agency."
+      ]},
+      "Examples of ideas it draws on include South Asian thought (the Arthashastra, Gandhi’s non-violence, non-alignment), recent Chinese theories (tianxia, relational theory, moral realism), Pan-Africanism and ubuntu-inspired thinking, Latin American dependency theory and legal doctrines on intervention, Islamic thought from Ibn Khaldun to siyar, and Pacific ideas such as the “Blue Pacific Continent”. Each tradition is internally diverse.",
+      "Global IR also asks practical questions about the field: who writes the textbooks, which languages research is published in, where conferences are held and whose universities can afford to take part. Many of its supporters argue that widening the field depends on these practical changes as much as on new theories. The E-IR theory book itself includes chapters on Asian, Global South and Indigenous perspectives for this reason.",
+      "Global IR does not claim that any one region’s ideas are better; it asks that all regions’ histories and thinkers be taken seriously as sources of general theory."
+     ],
+     pro:[
+      "Acharya and Buzan’s *The Making of Global International Relations* (2019) retells the discipline’s history from its origins to its centenary with a global cast. Global IR overlaps with postcolonial critique but is more reformist: it seeks to broaden the mainstream rather than reject it.",
+      "Debates:",
+      {list:[
+        "**National schools:** critics such as William Callahan warn that some theories presented as national or civilizational (for instance readings of tianxia) can serve state agendas and present hierarchy as harmony.",
+        "**Essentialism:** labeling ideas “Asian” or “African” risks treating diverse traditions as single blocs.",
+        "**Too little or too much:** mainstream skeptics say good theory is universal already; critical scholars say Global IR is too cautious about the power structures of the discipline (publishing, funding, language)."
+      ]},
+      "Acharya’s earlier work on **norm localization** (2004) is an example of the approach: it shows how Southeast Asian actors adapted outside norms to local beliefs, giving them agency in norm diffusion.",
+      "Global IR connects to other parts of this unit in several ways. It shares constructivism’s interest in norms and their localization, the English School’s attention to history and regional international societies, and postcolonialism’s critique of Eurocentrism. Its distinctive contribution is to frame these as a positive program for the whole discipline, inviting scholars everywhere to treat their own region’s history as a source of general theory rather than only as a case to which Western theories are applied."
+     ]
+    },
+    related:["amitav-acharya","postcolonialism-ir","constructivism","ir-theory"],
+    read:[{book:"eirt", where:"Chapter 10 “Towards a Global IR?”, Chapter 16 “Asian Perspectives” and Chapter 17 “Global South Perspectives”"}],
+    sources:[{t:"E-International Relations: International Relations Theory (open textbook)", url:"https://www.e-ir.org/p/international-relations-theory"},{t:"Acharya, “Global International Relations (IR) and Regional Worlds”, International Studies Quarterly (2014)", url:"https://academic.oup.com/isq/article/58/4/647/1801873"}], checked:"2026-11"},
+
+   {id:"hans-morgenthau", title:"Hans Morgenthau", aka:["Hans J. Morgenthau"], tags:["international relations","thinker","realism"],
+    summary:"German-born American scholar (1904–1980) whose *Politics Among Nations* (1948) made classical realism the leading approach in post-war IR.",
+    levels:{
+     starter:[
+      "Hans Morgenthau was born in Coburg, Germany, in 1904. A Jewish legal scholar, he left Germany as the Nazis rose to power and, after years in Switzerland and Spain, settled in the United States in 1937. He taught at the University of Chicago from 1943 to 1971.",
+      "His big idea: politics among nations is a struggle for power, rooted in human nature, and wise leaders should pursue their country’s real interests with **prudence**, rather than chasing ideological crusades.",
+      "His textbook *Politics Among Nations* (1948) shaped how generations of students learned IR.",
+      {key:"Morgenthau: interest defined as power, pursued with prudence."},
+      "He is often called a founder of modern realism, but he also wrote at length about ethics, democracy and the dangers of nuclear weapons, and he warned leaders against arrogance and crusades."
+     ],
+     builder:[
+      "Key works: *Scientific Man vs. Power Politics* (1946), *Politics Among Nations: The Struggle for Power and Peace* (1948) and *In Defense of the National Interest* (1951).",
+      "From the second edition (1954), *Politics Among Nations* opens with six principles of political realism, including that politics is governed by objective laws rooted in human nature, that leaders think and act in terms of **interest defined as power**, and that the moral aspirations of one nation should not be confused with universal moral law.",
+      "Concepts associated with him: the **national interest**, the **balance of power** as a source of stability, and diplomacy as the best means of keeping peace.",
+      "He was not an advocate of ruthlessness. He was an early, prominent critic of the US war in Vietnam, arguing that it served no vital national interest. IR students today read him for the classical realist tradition and for his warnings against moralistic crusades.",
+      "Morgenthau combined realism with a strong sense of moral responsibility. He argued that leaders face tragic choices in which every option has costs, and that pretending otherwise leads to disaster. He also hoped that skillful diplomacy and a stable balance of power could preserve peace, and late in life he worried deeply about nuclear weapons, which he believed made traditional power politics far more dangerous."
+     ],
+     pro:[
+      "Morgenthau’s realism grew from European legal and political thought (including debates with Carl Schmitt) and from his experience of the collapse of the Weimar Republic. *Scientific Man vs. Power Politics* attacked the belief that social science or reason alone could solve political conflict.",
+      "Later scholars have challenged the image of Morgenthau as a simple power theorist. Writers such as Richard Ned Lebow and Michael C. Williams present him as a thinker deeply concerned with ethics, the limits of power and the dangers of nuclear weapons.",
+      "Critiques: his reliance on “human nature” is hard to test, which motivated Waltz’s structural turn; feminist scholar J. Ann Tickner (1988) reformulated his six principles to show their gendered assumptions; and critics argue that the “national interest” is too vague to guide policy, since leaders define it differently.",
+      "He died in New York in 1980. His influence persists in classical and neoclassical realism and in debates about restraint in foreign policy.",
+      "His work remains on reading lists worldwide, and it is read in different ways: as a scientific theory of power politics, as a warning against moralism in foreign policy, or as a reflective, almost philosophical account of the limits of politics. Students who read him directly are often surprised by how much he wrote about ethics, democracy and the dangers of unchecked power."
+     ]
+    },
+    related:["realism","kenneth-waltz","ir-theory"],
+    read:[{book:"eirt", where:"Chapter 1 “Realism” and Chapter 19 “A Contemporary Perspective on Realism”"}],
+    sources:[{t:"Britannica: Hans Morgenthau", url:"https://www.britannica.com/biography/Hans-Morgenthau"},{t:"Stanford Encyclopedia of Philosophy: Political Realism in International Relations", url:"https://plato.stanford.edu/entries/realism-intl-relations/"}], checked:"2026-11"},
+
+   {id:"kenneth-waltz", title:"Kenneth Waltz", aka:["Kenneth N. Waltz"], tags:["international relations","thinker","realism"],
+    summary:"American scholar (1924–2013) who sorted the causes of war into three images and founded neorealism with *Theory of International Politics* (1979).",
+    levels:{
+     starter:[
+      "Kenneth Waltz was born in Ann Arbor, Michigan, in 1924 and died in New York in 2013. He served in the US Army, taught at several universities and spent much of his career at the University of California, Berkeley.",
+      "His big idea: to understand world politics, look at the **structure** of the international system. Because there is no government above states, all states must look after their own security, and that pushes them into similar behavior whoever leads them.",
+      "Students also know him for sorting the causes of war into three “images”: human nature, the type of state and the international system.",
+      {key:"Waltz: the system’s structure shapes how states behave."},
+      "His approach became known as neorealism or structural realism, and it dominated debates in IR for decades."
+     ],
+     builder:[
+      "Key works:",
+      {table:[
+        ["Work","Main idea"],
+        ["*Man, the State, and War* (1959)","Three images of the causes of war: individual, state, international system"],
+        ["*Theory of International Politics* (1979)","Neorealism: structure defined by anarchy, like units and the distribution of capabilities"],
+        ["*The Spread of Nuclear Weapons* (with Scott Sagan, 1995)","A debate on whether nuclear spread stabilizes or endangers"]
+      ]},
+      "Waltz argued that bipolar systems are more stable than multipolar ones, that states balance against concentrations of power, and that states seek security more than maximum power (defensive realism). He served as president of the American Political Science Association in 1987–88.",
+      "The three images became the basis of the “levels of analysis” used throughout IR.",
+      "Waltz’s three images are still a basic tool for students. Asked why a war happened, you can look at the first image (leaders’ personalities and human nature), the second (the kind of state and its internal politics) and the third (the anarchic international system). Waltz argued that the first two explain particular wars, but the third explains why war remains possible at all: in anarchy, nothing prevents it.",
+      "He also argued that theories must simplify: a theory is a picture of a part of the world, mentally formed, that leaves most things out in order to explain the patterns that matter."
+     ],
+     pro:[
+      "Waltz modeled his theory partly on microeconomics: as market structure constrains firms, the international structure constrains states. He insisted it was a theory of international politics, not of foreign policy, and that its explanatory power came from deliberate simplification.",
+      "His work prompted the neorealist–neoliberal debate and sharp critiques: Ashley’s “The Poverty of Neorealism” (1984), Ruggie’s argument about change in the character of units, Wendt’s constructivist reply (1992), and the charge that the theory could not anticipate the peaceful end of the Cold War. Waltz later defended his approach in “Structural Realism after the Cold War” (2000).",
+      "His argument that the gradual spread of nuclear weapons may strengthen deterrence remains controversial; Sagan’s organizational critique (accidents, military biases) is the classic counterpoint.",
+      "Few IR scholars have been as widely cited, criticized and taught.",
+      "Waltz’s style of theory building has been as influential as its content. He argued that a theory should be judged by how much it explains with how little, and that theories are inventions, not discoveries, that must be tested against the patterns they claim to explain. Even scholars who reject neorealism often adopt his distinction between theories of the system and theories of foreign policy.",
+      "For students, the practical lesson of Waltz’s work is to ask, of any explanation of world politics, which image or level it relies on, and whether a system-level pattern is being mistaken for a single government’s choice."
+     ]
+    },
+    related:["neorealism","realism","levels-of-analysis","hans-morgenthau"],
+    read:[{book:"eirt", where:"Chapter 1 “Realism”"}],
+    sources:[{t:"Stanford Encyclopedia of Philosophy: Political Realism in International Relations", url:"https://plato.stanford.edu/entries/realism-intl-relations/"},{t:"Britannica: Kenneth N. Waltz", url:"https://www.britannica.com/biography/Kenneth-N-Waltz"}], checked:"2026-11"},
+
+   {id:"amitav-acharya", title:"Amitav Acharya", tags:["international relations","thinker","Global IR","constructivism"],
+    summary:"Indian-born scholar of Southeast Asian regionalism and norms, and the leading voice of the Global IR agenda.",
+    levels:{
+     starter:[
+      "Amitav Acharya was born in India. He is a professor of International Relations at American University in Washington, D.C., and has taught and researched in Asia, North America and elsewhere.",
+      "His big idea: IR should become a **global** field, drawing on the history, ideas and agency of every region, not only the West. In 2014–15 he served as the first non-Western scholar elected president of the International Studies Association, one of the largest professional bodies for IR scholars, and used the role to launch the Global IR agenda.",
+      "He is also known for studying how Southeast Asian states built shared norms through ASEAN.",
+      {key:"Acharya: one field, many voices; ideas and agency come from everywhere."},
+      "His work links constructivism, regional studies and the history of ideas."
+     ],
+     builder:[
+      "Key works:",
+      {table:[
+        ["Work","Main idea"],
+        ["*Constructing a Security Community in Southeast Asia* (2001)","ASEAN’s norms helped make war among members unlikely"],
+        ["“How Ideas Spread: Whose Norms Matter?” (2004)","Norm localization: local actors adapt outside norms"],
+        ["“Why is there no non-Western IR theory?” (with Buzan, 2007)","The field had not looked for non-Western ideas"],
+        ["“Global International Relations (IR) and Regional Worlds” (2014)","The six-point Global IR agenda"],
+        ["*The Making of Global International Relations* (with Buzan, 2019)","A global history of the discipline"]
+      ]},
+      "His work bridges constructivism (norms, identity), regionalism and the critique of Eurocentrism. Students meet him in debates about ASEAN, norm diffusion and the future of world order.",
+      "Acharya’s work on ASEAN shows how a group of states with recent conflicts and very different political systems built shared expectations of non-interference and consensus. He argued that these norms, rather than a balance of power or a strong regional organization, explain much of the region’s peace among members, while acknowledging the limits critics point to.",
+      "He has taught at universities in Asia, North America and Europe, and his work on ASEAN norms is widely cited in studies of Southeast Asia.",
+      "Students often meet his ideas first through the debate on ASEAN, then through the Global IR agenda that grew out of his work on how ideas spread between regions."
+     ],
+     pro:[
+      "Acharya’s norm localization argument challenged the view that norms diffuse from a Western core to a passive periphery: local actors select, reframe and adapt norms to fit existing beliefs, and sometimes generate norms that spread outward (“norm subsidiarity”).",
+      "His Global IR agenda is reformist rather than revolutionary: it aims to broaden existing theories and include regional worlds, while rejecting exceptionalism of every kind, including national schools that claim a country’s tradition is uniquely virtuous.",
+      "Critics from the mainstream question whether regional origins matter for theory; critics from postcolonial and decolonial perspectives argue the agenda leaves the discipline’s power structures largely intact. Others debate his security-community reading of ASEAN, pointing to the limits of non-interference.",
+      "He has also written on the changing world order, for example in *The End of American World Order*, arguing that a “multiplex” world with many centers of power and ideas is emerging.",
+      "Acharya has also argued for recognizing the agency of the Global South in building the post-1945 order, for example the contributions of Asian, African and Latin American states and thinkers to norms of sovereignty, non-intervention, human rights and development. This historical claim, developed in his later work, is central to his case that Global IR is a moral demand and also a more accurate history of world politics."
+     ]
+    },
+    related:["global-ir","constructivism","postcolonialism-ir"],
+    read:[{book:"eirt", where:"Chapter 10 “Towards a Global IR?”"}],
+    sources:[{t:"SOAS University of London: Professor Amitav Acharya", url:"https://soas.ac.uk/about/amitav-acharya"},{t:"E-International Relations: International Relations Theory (open textbook)", url:"https://www.e-ir.org/p/international-relations-theory"}], checked:"2026-11"}
   ],
   terms:[
-   {id:"weather", term:"Weather", def:"The state of the air at one place and time: temperature, rain, wind, humidity and cloud.", codex:"climate-and-climate-zones"},
-   {id:"climate", term:"Climate", def:"The usual pattern of weather in a place over a long time, usually 30 years, including averages and extremes.", codex:"climate-and-climate-zones"},
-   {id:"climate-normal", term:"Climate normal", def:"A 30-year average of a weather measurement, such as the average July temperature. The WMO’s current standard period is 1991–2020.", codex:"climate-and-climate-zones"},
-   {id:"climate-anomaly", term:"Anomaly (climate)", def:"How far a measurement is from the normal. A positive anomaly means warmer or wetter than normal; a negative one means cooler or drier.", codex:"climate-and-climate-zones"},
-   {id:"lapse-rate", term:"Lapse rate", def:"How fast air temperature falls with height. In the lower atmosphere it averages about 6.5 °C per 1,000 m.", codex:"climate-and-climate-zones"},
-   {id:"continentality", term:"Continentality", def:"The effect of distance from the sea: places far inland have hotter summers, colder winters and a larger annual temperature range.", codex:"climate-and-climate-zones"},
-   {id:"rain-shadow", term:"Rain shadow", def:"A dry area on the leeward side of mountains, where air that lost its rain rising over them sinks, warms and dries.", codex:"climate-and-climate-zones"},
-   {id:"koppen-climate-classification", term:"Köppen climate classification", def:"The most widely used system for grouping climates, with five main groups: A tropical, B dry, C temperate, D continental and E polar.", codex:"climate-and-climate-zones"},
-   {id:"climate-graph", term:"Climate graph", def:"A chart of a place’s monthly climate normals, usually with bars for rain and a line for temperature on two axes.", codex:"climate-and-climate-zones"},
-   {id:"biome", term:"Biome", def:"A large area with similar plants and animals, shaped mainly by climate, such as tropical rainforest, desert or tundra.", codex:"climate-and-climate-zones"},
-   {id:"lithosphere", term:"Lithosphere", def:"The cold, rigid outer layer of the Earth, made of the crust and the top of the mantle. It is broken into tectonic plates.", codex:"plate-tectonics-explained"},
-   {id:"asthenosphere", term:"Asthenosphere", def:"The hot, weak layer of the upper mantle below the lithosphere, which flows very slowly and lets the plates move.", codex:"plate-tectonics-explained"},
-   {id:"tectonic-plate", term:"Tectonic plate", def:"One of the large, rigid pieces of the lithosphere that move slowly over the asthenosphere, carrying continents and ocean floor.", codex:"plate-tectonics-explained"},
-   {id:"plate-tectonics", term:"Plate tectonics", def:"The theory that the Earth’s outer shell is made of moving plates, whose interactions build mountains and cause most earthquakes and volcanoes.", codex:"plate-tectonics-explained"},
-   {id:"divergent-boundary", term:"Divergent boundary", def:"A plate boundary where plates move apart and new crust forms, making mid-ocean ridges and rift valleys.", codex:"plate-tectonics-explained"},
-   {id:"convergent-boundary", term:"Convergent boundary", def:"A plate boundary where plates move toward each other, making trenches, volcanic chains or fold mountains.", codex:"plate-tectonics-explained"},
-   {id:"transform-boundary", term:"Transform boundary", def:"A plate boundary where plates slide past each other sideways, causing earthquakes but few volcanoes.", codex:"plate-tectonics-explained"},
-   {id:"subduction", term:"Subduction", def:"The sinking of one plate, usually carrying ocean floor, beneath another into the mantle at a convergent boundary.", codex:"plate-tectonics-explained"},
-   {id:"ring-of-fire", term:"Ring of Fire", def:"The chain of trenches, volcanoes and earthquake zones around the edges of the Pacific Ocean, mostly at subduction zones.", codex:"plate-tectonics-explained"},
-   {id:"earthquake", term:"Earthquake", def:"Shaking of the ground caused by the sudden slip of rock along a fault, which releases stored energy as seismic waves.", codex:"earthquakes-and-tsunamis"},
-   {id:"epicenter", term:"Epicenter", def:"The point on the Earth’s surface directly above the place underground where an earthquake starts (the focus).", codex:"earthquakes-and-tsunamis"},
-   {id:"earthquake-magnitude", term:"Magnitude (earthquake)", def:"A single number for the size of an earthquake at its source. Each whole step means about 32 times more energy.", codex:"earthquakes-and-tsunamis"},
-   {id:"moment-magnitude", term:"Moment magnitude (Mw)", def:"The magnitude scale seismologists use today, based on the area of the fault that slipped, how far it slipped and the stiffness of the rock.", codex:"earthquakes-and-tsunamis"},
-   {id:"seismic-intensity", term:"Intensity (earthquake)", def:"The strength of shaking and its effects at one place, given on scales such as the Modified Mercalli scale (I–XII). It varies from place to place.", codex:"earthquakes-and-tsunamis"},
-   {id:"tsunami", term:"Tsunami", def:"A series of ocean waves caused by a sudden movement of a large volume of water, usually by an undersea earthquake.", codex:"earthquakes-and-tsunamis"},
-   {id:"volcano", term:"Volcano", def:"An opening in the Earth’s crust where magma, gas and rock fragments erupt, and the hill or mountain built around it.", codex:"volcanic-hazards"},
-   {id:"pyroclastic-flow", term:"Pyroclastic flow", def:"A fast-moving avalanche of hot gas, ash and rock that flows down a volcano’s slopes. It is one of the deadliest volcanic hazards.", codex:"volcanic-hazards"},
-   {id:"lahar", term:"Lahar", def:"A volcanic mudflow of water, ash and rock that rushes along river valleys and can travel tens of kilometers.", codex:"volcanic-hazards"},
-   {id:"weathering", term:"Weathering", def:"The breaking down of rock where it is, by mechanical processes such as freeze-thaw or chemical processes such as dissolving.", codex:"landforms-and-erosion"},
-   {id:"erosion", term:"Erosion", def:"The carrying away of weathered material by water, ice, wind or gravity.", codex:"landforms-and-erosion"},
-   {id:"tropical-cyclone", term:"Tropical cyclone", def:"A large, spinning storm that forms over warm tropical seas. It is called a hurricane, a typhoon or a cyclone depending on the ocean.", codex:"weather-hazards"},
-   {id:"storm-surge", term:"Storm surge", def:"A rise in sea level when a storm’s winds push water onto the coast. It often causes most deaths in strong tropical cyclones.", codex:"weather-hazards"},
-   {id:"drought", term:"Drought", def:"A long period with much less water than normal: low rain (meteorological), dry soil (agricultural) or low rivers and reservoirs (hydrological).", codex:"weather-hazards"},
-   {id:"heat-wave", term:"Heat wave", def:"A period of several days of unusually hot weather, often with hot nights. It can cause many deaths, especially among older and isolated people.", codex:"weather-hazards"},
-   {id:"natural-hazard", term:"Hazard (natural)", def:"A natural process or event that may cause loss of life, injury, damage or disruption. It becomes a disaster only when it meets exposed and vulnerable people.", codex:"disaster-risk-and-warnings"},
-   {id:"disaster-risk", term:"Disaster risk", def:"The possible losses of life, health and property in a given period, estimated from hazard, exposure, vulnerability and capacity.", codex:"disaster-risk-and-warnings"},
-   {id:"hazard-exposure", term:"Exposure (to hazards)", def:"The people, homes, infrastructure and other assets located where a hazard can reach them.", codex:"disaster-risk-and-warnings"},
-   {id:"disaster-vulnerability", term:"Vulnerability (to hazards)", def:"The physical, social, economic and environmental conditions that make people and assets more easily harmed by hazards.", codex:"disaster-risk-and-warnings"},
-   {id:"disaster-risk-reduction", term:"Disaster risk reduction", def:"Work to prevent new disaster risk and reduce existing risk, by lowering exposure and vulnerability and building capacity.", codex:"disaster-risk-and-warnings"},
-   {id:"sendai-framework", term:"Sendai Framework", def:"The Sendai Framework for Disaster Risk Reduction 2015–2030, adopted by governments on March 18, 2015, with seven global targets and four priorities for action.", codex:"disaster-risk-and-warnings"},
-   {id:"early-warning-system", term:"Early warning system", def:"The whole chain that turns hazard monitoring into timely action: risk knowledge, detection and forecasting, communication, and preparedness.", codex:"disaster-risk-and-warnings"},
-   {id:"greenhouse-effect", term:"Greenhouse effect", def:"The warming of the lower atmosphere because gases such as water vapor, carbon dioxide and methane absorb heat given off by the Earth.", codex:"climate-change-geography"},
-   {id:"climate-change", term:"Climate change", def:"A long-term change in climate. Today it usually means the warming caused mainly by human greenhouse gas emissions since about 1850.", codex:"climate-change-geography"},
-   {id:"climate-mitigation", term:"Climate mitigation", def:"Action to reduce the cause of climate change, mainly by cutting greenhouse gas emissions or increasing carbon storage.", codex:"climate-change-geography"},
-   {id:"climate-adaptation", term:"Climate adaptation", def:"Action to reduce harm from climate change that is happening or expected, such as heat action plans or flood defenses.", codex:"climate-change-geography"}
+   {id:"ir-theory", term:"IR theory", def:"A deliberate, testable way of explaining or understanding world politics that says which actors and causes matter most.", codex:"ir-theory"},
+   {id:"normative-theory", term:"Normative theory", def:"Theory about what ought to be, such as when war is justified or what states owe each other. It is argued with reasons rather than settled by evidence alone.", codex:"ir-theory"},
+   {id:"empirical-theory", term:"Empirical theory", def:"Theory about what is: it explains causes and patterns and can be checked against evidence.", codex:"ir-theory"},
+   {id:"analytic-eclecticism", term:"Analytic eclecticism", def:"Combining ideas from several theories to explain a specific problem, instead of defending one theory against all others (Sil and Katzenstein, 2010).", codex:"ir-theory"},
+   {id:"realism", term:"Realism", def:"A family of IR theories that sees world politics as a competition for power and security among states, with no government above them.", codex:"realism"},
+   {id:"classical-realism", term:"Classical realism", def:"Realism that roots power politics in human nature and stresses statecraft and prudence; its central figure is Hans Morgenthau.", codex:"realism"},
+   {id:"neorealism", term:"Neorealism", def:"Kenneth Waltz’s structural realism: the anarchic structure of the system, not human nature, pushes states into similar behavior.", codex:"neorealism"},
+   {id:"neoclassical-realism", term:"Neoclassical realism", def:"Realism that keeps the international system as the main driver but adds domestic factors, such as leaders’ perceptions, to explain particular foreign policies.", codex:"realism"},
+   {id:"defensive-realism", term:"Defensive realism", def:"The realist view that states seek enough power to be secure, because grabbing too much provokes others to balance against them.", codex:"realism"},
+   {id:"offensive-realism", term:"Offensive realism", def:"John Mearsheimer’s realist view that states seek as much power as they can get, ideally becoming the strongest power in their region.", codex:"realism"},
+   {id:"self-help", term:"Self-help", def:"In realist thought, the situation under anarchy in which each state must ultimately rely on itself for its security.", codex:"realism"},
+   {id:"national-interest", term:"National interest", def:"What a state’s leaders see as the country’s basic goals, such as survival, security and prosperity. Realists use it as a guide to foreign policy; critics say it is often vague.", codex:"realism"},
+   {id:"balance-of-power", term:"Balance of power", def:"The idea that states counter a rising or threatening power by building up their own strength or forming alliances, so that no one state dominates.", codex:"realism"},
+   {id:"bandwagoning", term:"Bandwagoning", def:"Siding with a rising or threatening power instead of balancing against it, to share in its success or avoid its anger.", codex:"realism"},
+   {id:"security-dilemma", term:"Security dilemma", def:"The trap in which steps one state takes to feel safer make others feel less safe, so they respond, leaving everyone less secure.", codex:"realism"},
+   {id:"relative-gains", term:"Relative gains", def:"How much one side gains compared with another. Realists argue states care about this, which makes cooperation harder.", codex:"liberalism-ir"},
+   {id:"absolute-gains", term:"Absolute gains", def:"Whether a side is better off than before, regardless of how much others gain. Liberals argue states often focus on this.", codex:"liberalism-ir"},
+   {id:"liberalism-ir", term:"Liberalism (IR)", def:"A family of IR theories holding that interdependence, institutions and domestic politics can make cooperation common and conflict less likely, even without a world government.", codex:"liberalism-ir"},
+   {id:"complex-interdependence", term:"Complex interdependence", def:"Keohane and Nye’s ideal type of relations with many channels between societies, no fixed ranking of issues and little role for military force.", codex:"liberalism-ir"},
+   {id:"neoliberal-institutionalism", term:"Neoliberal institutionalism", def:"The liberal theory (Keohane, 1984) that international institutions help self-interested states cooperate by providing information and lowering the costs of deals. Not the same as neoliberal economic policy.", codex:"liberalism-ir"},
+   {id:"prisoners-dilemma", term:"Prisoner’s dilemma", def:"A game in which each side’s best move on its own leads to an outcome worse for both than if they had cooperated.", codex:"liberalism-ir"},
+   {id:"democratic-peace-theory", term:"Democratic peace theory", def:"The finding that established democracies have very rarely, if ever, fought wars against each other, and the explanations offered for it.", codex:"democratic-peace"},
+   {id:"constructivism", term:"Constructivism", def:"An approach to IR that sees shared ideas, identities and norms as shaping what states want and how they act.", codex:"constructivism"},
+   {id:"identity-ir", term:"Identity (IR)", def:"A state’s or group’s sense of who it is (for example, a neutral country or a regional leader), which constructivists say shapes its interests.", codex:"constructivism"},
+   {id:"norm-life-cycle", term:"Norm life cycle", def:"Finnemore and Sikkink’s three stages of a norm: emergence, cascade after a tipping point, and internalization.", codex:"constructivism"},
+   {id:"english-school", term:"English School", def:"An approach to IR that explains order among states through an international society of shared rules and institutions.", codex:"english-school"},
+   {id:"international-society", term:"International society", def:"In Hedley Bull’s terms, states that see themselves as bound by common rules and share common institutions such as diplomacy and international law.", codex:"english-school"},
+   {id:"critical-theory-ir", term:"Critical theory (IR)", def:"Theory that asks how the current world order came about, whose interests it serves and how it could change, as opposed to problem-solving theory.", codex:"marxism-ir"},
+   {id:"core-periphery", term:"Core–periphery", def:"The world-systems picture of a rich core that sells high-value goods and a poorer periphery that supplies raw materials and low-wage work. Profits flow to the core.", codex:"marxism-ir"},
+   {id:"semi-periphery", term:"Semi-periphery", def:"In world-systems theory, the middle zone of countries with features of both core and periphery.", codex:"marxism-ir"},
+   {id:"hegemony", term:"Hegemony", def:"Leadership or dominance that rests on consent and accepted ideas as well as force. In realist use, it often just means one dominant power.", codex:"marxism-ir"},
+   {id:"feminist-ir", term:"Feminist IR", def:"Approaches that ask where women are in world politics and how ideas about gender shape power and security.", codex:"feminism-ir"},
+   {id:"gendered-lens", term:"Gendered lens", def:"Looking at how ideas about masculinity and femininity shape what counts as strength, security and serious politics, not only where women are.", codex:"feminism-ir"},
+   {id:"postcolonialism", term:"Postcolonialism", def:"Approaches that study the lasting effects of colonial rule on world politics and on how IR itself thinks.", codex:"postcolonialism-ir"},
+   {id:"orientalism", term:"Orientalism", def:"Edward Said’s term (1978) for a Western style of thought that portrayed “the Orient” as exotic, backward and unchanging, bound up with imperial power.", codex:"postcolonialism-ir"},
+   {id:"eurocentrism", term:"Eurocentrism", def:"Treating Europe’s history and experience as the normal or universal pattern for everyone.", codex:"postcolonialism-ir"},
+   {id:"global-ir", term:"Global IR", def:"Amitav Acharya’s agenda for an IR that draws on the histories, ideas and agency of every region, not only the West.", codex:"global-ir"},
+   {id:"standard-of-civilization", term:"Standard of civilization", def:"A test that European powers used in the 1800s to decide which states counted as full, equal members of international society. States that failed it were given unequal treaties (Gerrit Gong, 1984).", codex:"english-school"}
   ],
   bank:[
-   /* ---- Lesson 1 (e2u22-l1) ---- */
-   {id:"e2u22-q01", lesson:"e2u22-l1", level:1, q:"Which sentence describes **climate** rather than weather?", options:[
-     {t:"It is foggy in Lima this morning and should clear by lunchtime", why:"One morning in one place is weather."},
-     {t:"Lagos usually has a rainy season from about April to October", ok:true, why:"Right. “Usually” and a season describe the long-term pattern."},
-     {t:"A thunderstorm hit Nairobi last night", why:"A single storm is a weather event."},
-     {t:"Tomorrow will be windy in Reykjavík", why:"A forecast for one day is about weather."}]},
-   {id:"e2u22-q02", lesson:"e2u22-l1", level:1, q:"What is the current standard 30-year period the WMO uses for climate normals?", options:[
-     {t:"1961–1990", why:"The WMO keeps 1961–1990 for long-term climate change monitoring, but it is not the current standard normal period."},
-     {t:"1981–2010", why:"This was the standard until the end of 2020. It has been replaced."},
-     {t:"2000–2029", why:"Normals are averages of past observations, so they can’t include future years."},
-     {t:"1991–2020", ok:true, why:"Right. The WMO adopted 1991–2020 as the standard period and updates it every ten years."}]},
-   {id:"e2u22-q03", lesson:"e2u22-l1", level:2, q:"A city’s normal for October is an average high of 24.0 °C. This October it was 22.5 °C. What was the anomaly?", options:[
-     {t:"−1.5 °C", ok:true, why:"Right. 22.5 − 24.0 = −1.5 °C: cooler than normal."},
-     {t:"+1.5 °C", why:"The sign is wrong. The month was cooler than normal, so the anomaly is negative."},
-     {t:"46.5 °C", why:"That adds the two values. An anomaly is a difference."},
-     {t:"−22.5 °C", why:"That is this year’s value with a minus sign. Subtract the normal from this year’s value."}]},
-   {id:"e2u22-q04", lesson:"e2u22-l1", level:2, q:"Why is it usually summer in South Africa when it is winter in Mongolia?", options:[
-     {t:"South Africa is closer to the Sun all year", why:"The distance difference is tiny. The tilt of the axis decides the seasons."},
-     {t:"Ocean currents carry warm summer water from one hemisphere to the other every six months, so the seasons swap places", why:"Currents change local temperatures, but they don’t create the seasons."},
-     {t:"The Earth’s tilted axis makes each hemisphere lean toward the Sun at opposite times of year", ok:true, why:"Right. When the Southern Hemisphere leans toward the Sun, the Northern Hemisphere leans away."},
-     {t:"Mongolia is in a desert", why:"Being dry doesn’t explain opposite seasons. The axis tilt does."}]},
-   {id:"e2u22-q05", lesson:"e2u22-l1", level:3, q:"Ana reads: “Our country had its hottest summer on record, so its climate has definitely changed.” What is the best response, based on this lesson?", options:[
-     {t:"She is right: one record summer is enough to prove a change in climate", why:"One summer is weather. Climate change is judged from long-term data."},
-     {t:"Record summers have nothing to do with climate, so the data should be ignored", why:"Records are useful evidence, but they need to be seen as part of a long-term pattern."},
-     {t:"One summer is not enough; she should compare many years with the long-term normal", ok:true, why:"Right. A change in climate shows up as a pattern over decades, compared with a baseline."},
-     {t:"She should only trust data from the hottest region of the country, where the change is clearest", why:"Picking one region would bias the result. Use long-term data from the whole area."}]},
-   {id:"e2u22-q06", lesson:"e2u22-l1", level:3, q:"Two places get the same total sunlight in a year, but one is near the equator and one is near the Arctic Circle. Which statement is accurate?", options:[
-     {t:"They can’t: low-angle light spreads over more area, so the Arctic gets less per square meter", ok:true, why:"Right. Places at high latitude get less energy per square meter, because the light arrives at a low angle."},
-     {t:"The Arctic place receives more energy per square meter because its summer days are very long", why:"Long summer days help, but low-angle light and long winter nights give less energy per square meter over the whole year."},
-     {t:"Latitude makes no difference to how much energy a place receives", why:"Latitude is the main control on how much solar energy arrives."},
-     {t:"Both are equally warm, because the Sun heats the whole Earth evenly", why:"The Sun heats the Earth unevenly, mainly because of the Earth’s round shape."}]},
-   /* ---- Lesson 2 (e2u22-l2) ---- */
-   {id:"e2u22-q07", lesson:"e2u22-l2", level:1, q:"What does a **rain shadow** describe?", options:[
-     {t:"The shadow a rain cloud casts on the ground", why:"That is an ordinary shadow. A rain shadow is a dry area behind mountains."},
-     {t:"A wet area at the foot of the mountains facing the ocean", why:"That is the windward side, which is wet. The rain shadow is on the other side."},
-     {t:"A period of the year with no rain anywhere", why:"That is a dry season. A rain shadow is a place, not a time."},
-     {t:"The dry side of a mountain range, away from the wind", ok:true, why:"Right. Air drops its rain rising on the windward side and sinks, warm and dry, on the leeward side."}]},
-   {id:"e2u22-q08", lesson:"e2u22-l2", level:1, q:"About how much does air temperature fall, on average, for every 1,000 m of height in the lower atmosphere?", options:[
-     {t:"About 1 °C", why:"Far too small. The average lapse rate is about 6.5 °C per 1,000 m."},
-     {t:"About 6.5 °C", ok:true, why:"Right. This average is called the lapse rate. Real values vary."},
-     {t:"About 20 °C", why:"Far too large. That would make most high cities frozen."},
-     {t:"It rises, because higher places are closer to the Sun", why:"Temperature usually falls with height. The air is heated mainly from the ground."}]},
-   {id:"e2u22-q09", lesson:"e2u22-l2", level:2, q:"A city at sea level averages 26 °C. A mountain town nearby is at 2,000 m. Using 6.5 °C per 1,000 m, what is the town’s likely average?", options:[
-     {t:"About 39 °C", why:"That adds the fall. Temperature goes down with height."},
-     {t:"About 13 °C", ok:true, why:"Right. 2 × 6.5 = 13 °C cooler; 26 − 13 = 13 °C."},
-     {t:"About 19.5 °C", why:"That uses only 1,000 m. The town is 2,000 m high: 2 × 6.5 = 13."},
-     {t:"About 24 °C", why:"That subtracts only 2 °C. Use 6.5 °C for each 1,000 m."}]},
-   {id:"e2u22-q10", lesson:"e2u22-l2", level:2, q:"Why are many of the world’s great hot deserts found near 30° north and south?", options:[
-     {t:"These latitudes are the closest to the Sun all year round", why:"The Sun is highest near the equator, not at 30°. The reason is sinking air."},
-     {t:"Cold ocean currents flow past every desert at these latitudes and stop all the clouds from forming over the land", why:"Cold currents help some coastal deserts, but not inland ones like the Sahara."},
-     {t:"Mountains block rain from reaching the land at these latitudes", why:"Rain shadows explain some deserts, but the main belt comes from sinking air."},
-     {t:"Air that rose at the equator sinks there, warming and drying, so clouds rarely form", ok:true, why:"Right. Sinking air is the main reason for the desert belts."}]},
-   {id:"e2u22-q11", lesson:"e2u22-l2", level:3, q:"A mountain range runs north to south, and winds usually blow from the west. Mei notices that a town on its eastern side is much drier than a town on its western side. What is the best explanation?", options:[
-     {t:"The eastern town is in a rain shadow: the air dropped its rain rising over the range", ok:true, why:"Right. The western side is windward and wet; the eastern side is leeward and dry."},
-     {t:"The eastern town is closer to the sea, so it gets less rain", why:"Being closer to the sea usually brings more moisture, not less. The mountains and wind explain it."},
-     {t:"The eastern town is higher, and high places are always dry", why:"Height alone doesn’t make places dry; many high slopes are very wet."},
-     {t:"Rain falls only in the morning, when the sun shines on the western side of the range and heats the ground there", why:"Rain is not controlled by which side the morning sun shines on."}]},
-   {id:"e2u22-q12", lesson:"e2u22-l2", level:3, q:"Moist air at sea level is 18 °C. It rises over mountains 2,500 m high, and clouds form from 1,000 m. Clear air changes by 10 °C per 1,000 m, and cloudy air cools by 6 °C per 1,000 m. What is its temperature back at sea level on the far side?", options:[
-     {t:"About 18 °C, the same as at the start", why:"The air ends warmer, because it cooled more slowly in cloud and warms fast as it sinks."},
-     {t:"About −1 °C", why:"That is its temperature at the top. It warms by about 25 °C as it sinks 2,500 m."},
-     {t:"About 24 °C", ok:true, why:"Right. 18 − 10 = 8 °C at 1,000 m; 8 − 9 = −1 °C at the top (1,500 m × 6 °C per 1,000 m); −1 + 25 = 24 °C at sea level."},
-     {t:"About 43 °C", why:"That adds 25 °C to the start. Work through the cooling on the way up first."}]},
-   /* ---- Lesson 3 (e2u22-l3) ---- */
-   {id:"e2u22-q13", lesson:"e2u22-l3", level:1, q:"In the Köppen system, what rule defines group A, tropical?", options:[
-     {t:"It rains in every month of the year", why:"Some tropical climates, like savanna, have a long dry season. The rule is about temperature."},
-     {t:"The warmest month is below 10 °C", why:"That is the rule for group E, polar."},
-     {t:"Every month averages 18 °C or warmer", ok:true, why:"Right. Group A is warm in every month."},
-     {t:"Evaporation is greater than rainfall", why:"That is the idea behind group B, dry."}]},
-   {id:"e2u22-q14", lesson:"e2u22-l3", level:1, q:"On a climate graph, what usually shows the monthly rain?", options:[
-     {t:"Bars, read on their own axis in millimeters", ok:true, why:"Right. Rain is usually shown as bars, with its own millimeter scale."},
-     {t:"A line, read on the left axis in degrees Celsius", why:"The line usually shows temperature."},
-     {t:"Colored dots for each rainy day", why:"Climate graphs show monthly averages, not individual days."},
-     {t:"A table under the graph only", why:"Many graphs come with a table, but the rain is drawn as bars."}]},
-   {id:"e2u22-q15", lesson:"e2u22-l3", level:2, q:"A climate graph shows the temperature line peaking in January and lowest in July, with every month between 12 °C and 23 °C. What can you say?", options:[
-     {t:"It is a Northern Hemisphere place with a tropical climate", why:"A January peak points to the Southern Hemisphere, and 12 °C is too cool for group A."},
-     {t:"It is a polar climate, because the temperatures are low", why:"Polar means the warmest month is below 10 °C. Here it reaches 23 °C."},
-     {t:"Nothing at all: you always need the rain bars before you can say anything about a climate", why:"The temperature line alone tells you the hemisphere and rules out several groups."},
-     {t:"It is a Southern Hemisphere place with a temperate (C) climate", ok:true, why:"Right. Summer in January shows the Southern Hemisphere, and a coldest month of 12 °C fits group C."}]},
-   {id:"e2u22-q16", lesson:"e2u22-l3", level:2, q:"Which biome would you expect where summers are hot and dry and winters are mild and wet?", options:[
-     {t:"Tundra", why:"Tundra is too cold for trees, with a warmest month below 10 °C."},
-     {t:"Mediterranean scrub", ok:true, why:"Right. Plants there survive dry summers, as in central Chile, around the Mediterranean or near Cape Town."},
-     {t:"Boreal forest", why:"Boreal forest has long cold winters."},
-     {t:"Tropical rainforest", why:"Rainforest needs heat and rain all year."}]},
-   {id:"e2u22-q17", lesson:"e2u22-l3", level:3, q:"Kenji’s textbook map puts a city in group C, but a website puts it in group D. The coldest month averages −1.5 °C. What is the most likely reason?", options:[
-     {t:"One of them must contain a typing error", why:"Not necessarily. Different versions of Köppen draw the C/D line at 0 °C or at −3 °C."},
-     {t:"They use different lines between C and D: 0 °C or −3 °C", ok:true, why:"Right. At −1.5 °C, the city is D with a 0 °C line, but C with a −3 °C line."},
-     {t:"The city’s climate changed between the two maps", why:"Possible over decades, but the simplest explanation here is the different C/D line."},
-     {t:"Köppen groups depend only on rain, so temperature doesn’t matter", why:"Groups C and D are defined by temperature."}]},
-   {id:"e2u22-q18", lesson:"e2u22-l3", level:3, q:"Oluwaseun compares two climate graphs. Graph 1: every month 25–28 °C, rain every month. Graph 2: every month 22–30 °C, almost no rain for six months. Which biomes fit best?", options:[
-     {t:"Graph 1 savanna; Graph 2 rainforest, since rain falls there in a few big storms", why:"This is reversed. Rain all year supports rainforest; a long dry season gives savanna."},
-     {t:"Both are hot deserts, because they are hot", why:"Deserts are defined by dryness. Graph 1 has rain every month."},
-     {t:"Both are temperate forest", why:"Every month is above 18 °C, so both are tropical, not temperate."},
-     {t:"Graph 1 rainforest; Graph 2 savanna", ok:true, why:"Right. Both are group A; the long dry season in Graph 2 points to savanna."}]},
-   /* ---- Lesson 4 (e2u22-l4) ---- */
-   {id:"e2u22-q19", lesson:"e2u22-l4", level:1, q:"What is the **lithosphere**?", options:[
-     {t:"The rigid outer layer of crust and upper mantle, broken into plates", ok:true, why:"Right. Plates are pieces of the lithosphere."},
-     {t:"The liquid metal layer around the inner core", why:"That is the outer core."},
-     {t:"The hot, weak layer of the mantle below the plates, which flows slowly and lets them move", why:"That is the asthenosphere, below the lithosphere."},
-     {t:"Only the ocean floor", why:"The lithosphere is under both oceans and continents."}]},
-   {id:"e2u22-q20", lesson:"e2u22-l4", level:1, q:"What happens at a **transform** plate boundary?", options:[
-     {t:"Plates move apart and new crust forms", why:"That is a divergent boundary."},
-     {t:"One plate sinks under another", why:"That is subduction, at a convergent boundary."},
-     {t:"Plates slide past each other sideways", ok:true, why:"Right. Examples include the San Andreas, Alpine and North Anatolian faults."},
-     {t:"Plates melt together at the boundary and join into one larger plate", why:"Plates don’t melt together at boundaries."}]},
-   {id:"e2u22-q21", lesson:"e2u22-l4", level:2, q:"Which pair of features is made where an ocean plate sinks under a continent?", options:[
-     {t:"A mid-ocean ridge and a rift valley", why:"Those form where plates move apart."},
-     {t:"A long straight fault with no volcanoes", why:"That describes a transform boundary."},
-     {t:"A trench and a chain of volcanoes", ok:true, why:"Right. Subduction makes a trench offshore and volcanoes on the continent, as along the Andes."},
-     {t:"Wide sand dunes and dry valleys", why:"Those are made by wind and water in deserts, not by plate boundaries."}]},
-   {id:"e2u22-q22", lesson:"e2u22-l4", level:2, q:"A plate moves 7 cm a year. About how far does it move in 10 million years?", options:[
-     {t:"700 km", ok:true, why:"Right. 7 cm × 10,000,000 = 70,000,000 cm = 700,000 m = 700 km."},
-     {t:"70 km", why:"That is the distance for 1 million years. Ten million years is ten times further."},
-     {t:"7,000 km", why:"Check the conversions: 100 cm in a meter and 1,000 m in a kilometer."},
-     {t:"7 km", why:"That is far too small. 7 cm a year for 10 million years is 700 km."}]},
-   {id:"e2u22-q23", lesson:"e2u22-l4", level:3, q:"Lucía finds marine fossils in rocks high in the Zagros Mountains of Iran. Which explanation fits plate tectonics?", options:[
-     {t:"The sea level was once thousands of meters higher than today, covering the mountain tops", why:"Sea level has changed, but never by enough to cover high mountains. The rocks themselves were lifted."},
-     {t:"Animals carried the fossils up the mountains", why:"The fossils are inside the rock layers, so they formed with the rock."},
-     {t:"The Zagros are volcanoes that brought sea floor up from inside the Earth", why:"The Zagros are fold mountains from a collision, not volcanoes."},
-     {t:"Sea-floor rocks were lifted as the Arabian and Eurasian plates collided", ok:true, why:"Right. Collision of continents crumples and lifts old sea-floor rocks into fold mountains."}]},
-   {id:"e2u22-q24", lesson:"e2u22-l4", level:3, q:"Dmitri reads that Iceland has volcanoes, frequent small earthquakes, and a valley that is slowly widening. Which boundary best explains all three?", options:[
-     {t:"A transform boundary, because transform faults always make volcanoes", why:"Transform boundaries have few volcanoes."},
-     {t:"A divergent boundary: the Mid-Atlantic Ridge", ok:true, why:"Right. Plates pulling apart cause rifting, earthquakes and volcanoes."},
-     {t:"A convergent boundary between two continents", why:"Continental collision makes fold mountains, not a widening valley."},
-     {t:"No boundary: Iceland is in the middle of a plate", why:"Iceland is on the Mid-Atlantic Ridge, a plate boundary."}]},
-   /* ---- Lesson 5 (e2u22-l5) ---- */
-   {id:"e2u22-q25", lesson:"e2u22-l5", level:1, q:"What does **intensity** measure?", options:[
-     {t:"The total energy released at the source", why:"That is what magnitude estimates."},
-     {t:"The shaking and its effects at one place", ok:true, why:"Right. One earthquake has one magnitude but many intensities."},
-     {t:"How deep the focus is", why:"Depth is a separate measurement, though it affects intensity."},
-     {t:"How long the aftershocks last", why:"Intensity is about shaking at a place, not the length of aftershocks."}]},
-   {id:"e2u22-q26", lesson:"e2u22-l5", level:1, q:"According to the USGS, what is the largest earthquake recorded with instruments?", options:[
-     {t:"Alaska, 1964, magnitude 9.2", why:"This is the second largest on the USGS list."},
-     {t:"Sumatra, 2004, magnitude 9.1", why:"This is third on the USGS list, tied in size with Japan 2011."},
-     {t:"Haiti, 2010, magnitude 7.0", why:"Haiti’s was one of the deadliest, but far from the largest."},
-     {t:"Chile, 1960, magnitude 9.5", ok:true, why:"Right. The 1960 earthquake in southern Chile is the largest recorded."}]},
-   {id:"e2u22-q27", lesson:"e2u22-l5", level:2, q:"Using about 32 times more energy per whole step, how much more energy does a magnitude 7.5 release than a 6.5?", options:[
-     {t:"About 32 times", ok:true, why:"Right. It is one whole step, so about 32 times more energy."},
-     {t:"About 2 times", why:"The scale is logarithmic; one step is much more than double."},
-     {t:"About 10 times", why:"10 times is the change in ground motion on a seismometer, not energy."},
-     {t:"About 1,000 times", why:"That is two steps. 7.5 and 6.5 are one step apart."}]},
-   {id:"e2u22-q28", lesson:"e2u22-l5", level:2, q:"Why do surface waves often cause the most damage to buildings?", options:[
-     {t:"They arrive first, before people can react", why:"P waves arrive first. Surface waves arrive last."},
-     {t:"They are the only waves that travel through rock", why:"P and S waves also travel through rock."},
-     {t:"They are usually the largest in amplitude and shake the ground strongly", ok:true, why:"Right. Surface waves usually have larger amplitudes and do more damage."},
-     {t:"They travel through the liquid outer core, which makes them much stronger by the time they reach the surface", why:"That is not why. Their large amplitude at the surface is the reason."}]},
-   {id:"e2u22-q29", lesson:"e2u22-l5", level:3, q:"After an earthquake, Priya’s town on hard rock reports intensity V, and her cousin’s town, the same distance away on a filled-in lake bed, reports VIII. What best explains the difference?", options:[
-     {t:"The two towns felt two different earthquakes with different magnitudes", why:"The question describes one earthquake. Its magnitude is the same for both towns."},
-     {t:"Intensity always rises with height above sea level", why:"Height is not the main factor. Soft ground is."},
-     {t:"Soft, wet ground can make shaking much stronger than on rock", ok:true, why:"Right. Ground conditions change intensity at the same distance."},
-     {t:"Her cousin’s town measured magnitude instead of intensity", why:"Both are intensity values (Roman numerals). The ground made the difference."}]},
-   {id:"e2u22-q30", lesson:"e2u22-l5", level:3, q:"A website says an earthquake will hit a city “next month”, based on animal behavior. What does this lesson suggest?", options:[
-     {t:"Be skeptical: no one can predict the date; scientists give long-term probabilities", ok:true, why:"Right. The USGS says no scientist has predicted a major earthquake. Long-term forecasts are probabilities."},
-     {t:"Trust it, because animals can sense coming earthquakes", why:"Claims about animals predicting earthquakes have not held up in testing."},
-     {t:"Leave the city at once to be safe", why:"Acting on an unfounded prediction causes harm. Prepare based on official hazard information instead."},
-     {t:"Trust it only if the website also gives a magnitude on the Richter scale and names the exact fault", why:"The scale named has nothing to do with whether a prediction is valid."}]},
-   /* ---- Lesson 6 (e2u22-l6) ---- */
-   {id:"e2u22-q31", lesson:"e2u22-l6", level:1, q:"What is a **lahar**?", options:[
-     {t:"A slow river of runny lava", why:"That is a lava flow."},
-     {t:"A cloud of ash high in the sky", why:"That is an ash cloud or plume."},
-     {t:"The wide bowl left after the top of a volcano collapses into its emptied magma chamber", why:"That is a caldera."},
-     {t:"A volcanic mudflow that follows valleys", ok:true, why:"Right. Lahars can travel tens of kilometers, as at Armero."}]},
-   {id:"e2u22-q32", lesson:"e2u22-l6", level:1, q:"Which type of volcano has very wide, gentle slopes built by runny lava?", options:[
-     {t:"A stratovolcano", why:"Stratovolcanoes are steep cones of lava and ash."},
-     {t:"A shield volcano", ok:true, why:"Right. Mauna Loa in Hawaiʻi is an example."},
-     {t:"A small cinder cone of loose fragments", why:"Cinder cones are small and steep."},
-     {t:"A caldera", why:"A caldera is a collapse bowl, not a type built by lava flows."}]},
-   {id:"e2u22-q33", lesson:"e2u22-l6", level:2, q:"Which sign would volcano scientists most likely treat as a warning that magma is rising?", options:[
-     {t:"A long dry season in the region around the volcano, which dries out the crater lake", why:"Weather does not show magma movement."},
-     {t:"Small earthquakes and swelling ground", ok:true, why:"Right. Rising magma breaks rock and pushes the ground up."},
-     {t:"More tourists visiting the crater", why:"Visitor numbers say nothing about the magma."},
-     {t:"The volcano has not erupted for 500 years", why:"Long quiet periods are common. Unrest signs, not quiet years, warn of eruptions."}]},
-   {id:"e2u22-q34", lesson:"e2u22-l6", level:2, q:"Why did ash from the 2010 Eyjafjallajökull eruption close much of Europe’s airspace?", options:[
-     {t:"The ash made the air too hot for planes to fly", why:"Ash far from the volcano is not hot. The danger is to engines."},
-     {t:"Lava flows reached the airports", why:"Lava stayed near the volcano in Iceland."},
-     {t:"The eruption caused a tsunami in the Atlantic", why:"It did not. The closures were because of ash."},
-     {t:"Ash can damage and stop jet engines", ok:true, why:"Right. Volcanic ash melts inside hot engines and can make them fail."}]},
-   {id:"e2u22-q35", lesson:"e2u22-l6", level:3, q:"A town is 40 km from a snow-capped stratovolcano, in a valley that drains from its slopes. Officials say “we’re too far away to worry about eruptions.” Which reply is best?", options:[
-     {t:"Lahars travel tens of kilometers along valleys, so plan for them", ok:true, why:"Right. Armero was 45 km away. Distance alone does not make a valley town safe."},
-     {t:"They are right, because every volcanic hazard stays within about 10 km of the crater, even in very large eruptions", why:"Lahars and ash travel much farther."},
-     {t:"Only lava is a danger, and it moves slowly", why:"Lava is usually slow, but lahars and pyroclastic flows are fast and deadly."},
-     {t:"The town should be abandoned at once", why:"Monitoring, hazard maps and plans can reduce risk without abandoning a town."}]},
-   {id:"e2u22-q36", lesson:"e2u22-l6", level:3, q:"Which comparison of Pinatubo (1991) and Armero (1985) fits the evidence in this lesson?", options:[
-     {t:"Pinatubo was a small eruption, so it was easy to survive", why:"Pinatubo was a very large eruption. Lives were saved by warnings and evacuation."},
-     {t:"Scientists failed to notice any signs of unrest at Nevado del Ruiz before the eruption, so no one was warned", why:"The volcano showed unrest, and scientists warned of lahars."},
-     {t:"Both had warnings; only at Pinatubo did they lead to evacuation", ok:true, why:"Right. The difference was whether warnings became action."},
-     {t:"Both disasters had about the same number of deaths", why:"About 23,000 died at Armero; at Pinatubo, hundreds died and thousands were saved."}]},
-   /* ---- Lesson 7 (e2u22-l7) ---- */
-   {id:"e2u22-q37", lesson:"e2u22-l7", level:1, q:"What causes most large tsunamis?", options:[
-     {t:"Strong winds over the ocean", why:"Wind makes ordinary waves that move only the surface."},
-     {t:"Very high tides", why:"Tides have nothing to do with tsunamis."},
-     {t:"Undersea earthquakes that lift or drop the sea floor", ok:true, why:"Right. A sudden vertical movement lifts or drops all the water above."},
-     {t:"Very heavy rain from tropical storms falling into the sea and raising its level", why:"Rain does not move enough water to make a tsunami."}]},
-   {id:"e2u22-q38", lesson:"e2u22-l7", level:1, q:"Why does a tsunami grow taller as it reaches the coast?", options:[
-     {t:"It slows in shallow water, so the water piles up", ok:true, why:"Right. Slowing compresses the wave and makes it taller."},
-     {t:"The wind pushes it up near land", why:"Tsunamis aren’t driven by wind."},
-     {t:"It picks up extra water from rivers and streams as it reaches the coast, so it gets bigger", why:"Rivers add very little water. The shallow sea floor is the cause."},
-     {t:"It speeds up in shallow water", why:"It slows down in shallow water. Speed depends on depth."}]},
-   {id:"e2u22-q39", lesson:"e2u22-l7", level:2, q:"A tsunami must cross 3,000 km of deep ocean at about 750 km/h. About how long will it take?", options:[
-     {t:"About 25 minutes", why:"That treats the speed as if it were per minute. 3,000 ÷ 750 = 4 hours."},
-     {t:"About 40 hours", why:"Check the division: 3,000 ÷ 750 = 4."},
-     {t:"About 2 hours 15 minutes", why:"That would be the time for about 1,700 km. Divide 3,000 by 750."},
-     {t:"About 4 hours", ok:true, why:"Right. 3,000 ÷ 750 = 4 hours."}]},
-   {id:"e2u22-q40", lesson:"e2u22-l7", level:2, q:"A tsunami warning has been issued and the first wave has passed with little damage. What should people on the coast do?", options:[
-     {t:"Go back to the beach, because the danger is over once the first wave has gone", why:"A tsunami is a series of waves, and later ones can be bigger."},
-     {t:"Stay on high ground until officials say it’s safe", ok:true, why:"Right. Waves can keep coming for hours."},
-     {t:"Go down to the shore to film the next wave", why:"Watching from the shore puts people in danger."},
-     {t:"Move into a basement for shelter", why:"Basements can flood. Go high, not low."}]},
-   {id:"e2u22-q41", lesson:"e2u22-l7", level:3, q:"A coastal town is 30 km from a subduction zone. Its plan relies only on official warnings sent by phone. What is the main weakness?", options:[
-     {t:"Phones don’t work near the sea", why:"Phones usually work. The problem is time."},
-     {t:"Nearby waves can arrive in minutes, before any phone warning", ok:true, why:"Right. Close to the source, shaking itself must be the warning."},
-     {t:"Subduction zones never cause tsunamis", why:"Most large tsunamis come from subduction zones."},
-     {t:"Official warnings are always wrong, so people should not listen to them at all", why:"They are valuable, but they may come too late for very close earthquakes."}]},
-   {id:"e2u22-q42", lesson:"e2u22-l7", level:3, q:"In 2012, a commission set up by Japan’s parliament studied the Fukushima Daiichi nuclear accident. What did it conclude?", options:[
-     {t:"It was a natural disaster that no one could have prepared for", why:"The commission rejected this view."},
-     {t:"It was caused by the earthquake alone, with no role for the tsunami", why:"The tsunami flooded the plant; that was central to the accident."},
-     {t:"Local residents were responsible for not evacuating", why:"The commission focused on the company and the regulators."},
-     {t:"It was “manmade”: TEPCO and regulators failed to prepare", ok:true, why:"Right. The commission named failures by the company and the regulators."}]},
-   /* ---- Lesson 8 (e2u22-l8) ---- */
-   {id:"e2u22-q43", lesson:"e2u22-l8", level:1, q:"What is the difference between **weathering** and **erosion**?", options:[
-     {t:"Weathering breaks rock where it is; erosion carries the pieces away", ok:true, why:"Right. Weathering breaks, erosion moves, deposition drops."},
-     {t:"Weathering happens only in bad weather; erosion happens only in good weather", why:"Both happen in all weather. They are different processes."},
-     {t:"They mean exactly the same thing", why:"They are different steps in the same chain."},
-     {t:"Erosion breaks rock; weathering moves it", why:"This is reversed."}]},
-   {id:"e2u22-q44", lesson:"e2u22-l8", level:1, q:"Which landform is typical of the **lower course** of a river?", options:[
-     {t:"A narrow V-shaped valley", why:"V-shaped valleys are typical of the steep upper course."},
-     {t:"A waterfall over hard rock", why:"Waterfalls are typical of the upper course."},
-     {t:"A delta at the mouth", ok:true, why:"Right. The slow river drops its load where it meets the sea."},
-     {t:"A U-shaped valley", why:"U-shaped valleys are carved by glaciers."}]},
-   {id:"e2u22-q45", lesson:"e2u22-l8", level:2, q:"Why does freeze-thaw weathering happen most in places where the temperature often goes above and below 0 °C?", options:[
-     {t:"Ice dissolves rock chemically", why:"Freeze-thaw is mechanical. Ice pushes rock apart."},
-     {t:"It needs constant freezing all year, with no melting at all, so only polar places get it", why:"It needs repeated freezing and melting."},
-     {t:"Water in cracks freezes, expands, melts and repeats", ok:true, why:"Right. Each cycle widens the crack a little more."},
-     {t:"Hot sun cracks the ice off the rock", why:"The ice pushes on the rock from inside cracks."}]},
-   {id:"e2u22-q46", lesson:"e2u22-l8", level:2, q:"On the outside of a river bend, what usually happens?", options:[
-     {t:"Erosion, because the water flows fastest there", ok:true, why:"Right. The fast water cuts into the outer bank."},
-     {t:"Deposition, because the water is slowest there", why:"Slow water and deposition are on the inside of the bend."},
-     {t:"Nothing changes", why:"Rivers keep changing their bends by erosion and deposition."},
-     {t:"Freeze-thaw weathering of the river bed", why:"The process in a bend is erosion by flowing water."}]},
-   {id:"e2u22-q47", lesson:"e2u22-l8", level:3, q:"A town builds a long seawall to protect its beach. A few years later, the next beach along the coast is shrinking fast. What is the most likely explanation?", options:[
-     {t:"Seawalls attract storms", why:"Seawalls do not change where storms go."},
-     {t:"The other beach was made of a different color of sand, which washes away faster than pale sand does", why:"Sand color does not explain faster erosion."},
-     {t:"Sea level fell by several meters", why:"Sea level is rising slowly, not falling by meters."},
-     {t:"The wall shifted wave energy and blocked sand supply along the coast", ok:true, why:"Right. Seawalls often move the problem along the coast."}]},
-   {id:"e2u22-q48", lesson:"e2u22-l8", level:3, q:"Sione sees a steep, dry valley in a desert with rounded stones on its floor and no river today. What most likely carved it?", options:[
-     {t:"Wind alone, blowing sand along the valley floor", why:"Wind moves sand and dust, but rounded stones in a channel point to flowing water."},
-     {t:"Rare flash floods", ok:true, why:"Right. Wadis and arroyos are cut by occasional flash floods."},
-     {t:"A glacier", why:"Glaciers make U-shaped valleys and leave moraines; this is a desert channel."},
-     {t:"An earthquake", why:"Earthquakes can break the ground, but they don’t make a channel full of rounded stones."}]},
-   /* ---- Lesson 9 (e2u22-l9) ---- */
-   {id:"e2u22-q49", lesson:"e2u22-l9", level:1, q:"What is a **storm surge**?", options:[
-     {t:"A sudden increase in a storm’s wind speed as it nears land", why:"That is intensification, not a surge."},
-     {t:"Sea water pushed onto the coast by a storm’s winds", ok:true, why:"Right. It is often the deadliest part of a tropical cyclone."},
-     {t:"Heavy rain falling in a short time", why:"That causes flash floods, but it is not a storm surge."},
-     {t:"A wave caused by an earthquake", why:"That is a tsunami."}]},
-   {id:"e2u22-q50", lesson:"e2u22-l9", level:1, q:"What is a hurricane called when it forms in the northwest Pacific?", options:[
-     {t:"A tornado", why:"Tornadoes are much smaller storms that form over land."},
-     {t:"A monsoon", why:"A monsoon is a seasonal change in wind direction, not a storm."},
-     {t:"A tsunami", why:"A tsunami is a wave caused by moving the sea floor, not a storm."},
-     {t:"A typhoon", ok:true, why:"Right. It is the same kind of storm with a regional name."}]},
-   {id:"e2u22-q51", lesson:"e2u22-l9", level:2, q:"Which describes an **agricultural** drought?", options:[
-     {t:"Soil is too dry for crops and pasture", ok:true, why:"Right. Agricultural drought is about soil moisture."},
-     {t:"Rain has been well below normal for several months in a row", why:"That is a meteorological drought."},
-     {t:"Reservoirs and rivers are very low", why:"That is a hydrological drought."},
-     {t:"Food prices are high", why:"Prices can rise during droughts, but that is not the definition."}]},
-   {id:"e2u22-q52", lesson:"e2u22-l9", level:2, q:"Why are cities often hotter than the countryside around them during a heat wave?", options:[
-     {t:"Cities are closer to the Sun", why:"Distance to the Sun is the same."},
-     {t:"Cities get more sunlight hours", why:"Sunlight hours are about the same nearby. The materials make the difference."},
-     {t:"Concrete and asphalt store heat, and there are fewer trees", ok:true, why:"Right. Cities can stay much hotter, especially at night."},
-     {t:"Heat waves happen only in cities, never in the countryside, because cities have more cars and factories", why:"Heat waves affect whole regions, but cities are often hotter."}]},
-   {id:"e2u22-q53", lesson:"e2u22-l9", level:3, q:"After a hurricane, a city floods because flood walls collapse before water reaches their tops. An investigation finds design faults. Who does this lesson suggest is responsible?", options:[
-     {t:"No one, because hurricanes are natural", why:"The hurricane is natural, but faulty defenses were human decisions."},
-     {t:"The residents, for living in the city", why:"This blames victims. The investigation pointed to design and construction faults."},
-     {t:"The agency that designed and built the flood walls", ok:true, why:"Right. In 2006 the Corps publicly accepted responsibility for the system’s failure."},
-     {t:"Weather forecasters, for not stopping the storm before it reached the coast and the city", why:"Forecasters warn; they can’t stop storms. The faults were in the flood walls."}]},
-   {id:"e2u22-q54", lesson:"e2u22-l9", level:3, q:"Two regions face the same drought. One has jobs programs, stable food prices and aid that arrives quickly. Based on Amartya Sen’s work, what would you expect?", options:[
-     {t:"Much less hunger in the region where people can still get food", ok:true, why:"Right. Incomes, prices and aid decide whether people can get food."},
-     {t:"Famine in both, because drought always causes famine", why:"Sen showed that drought does not always lead to famine."},
-     {t:"More hunger in the region with aid, because aid makes people lazy", why:"This blames people’s character and is not supported by Sen’s work."},
-     {t:"No difference, because only rainfall matters", why:"People’s means of getting food matter as well as rainfall."}]},
-   /* ---- Lesson 10 (e2u22-l10) ---- */
-   {id:"e2u22-q55", lesson:"e2u22-l10", level:1, q:"In UNDRR’s terms, what is **exposure**?", options:[
-     {t:"How strong and how likely a hazard is", why:"That is the hazard itself."},
-     {t:"How easily people and things are harmed", why:"That is vulnerability."},
-     {t:"How much money a country spends each year on disaster response and rebuilding", why:"That is part of capacity, not exposure."},
-     {t:"People and assets located where a hazard can reach", ok:true, why:"Right. Exposure is what is in harm’s way."}]},
-   {id:"e2u22-q56", lesson:"e2u22-l10", level:1, q:"When was the Sendai Framework for Disaster Risk Reduction adopted?", options:[
-     {t:"December 12, 2015", why:"That is the date the Paris Agreement was adopted, a different agreement."},
-     {t:"March 18, 2015", ok:true, why:"Right. It was adopted in Sendai, Japan, and covers 2015–2030."},
-     {t:"January 2005", why:"The earlier Hyogo Framework was adopted in 2005."},
-     {t:"March 2022", why:"That is when the UN launched Early Warnings for All."}]},
-   {id:"e2u22-q57", lesson:"e2u22-l10", level:2, q:"Which action reduces **vulnerability** rather than exposure?", options:[
-     {t:"Moving a school out of a flood zone", why:"Moving things out of harm’s way reduces exposure."},
-     {t:"Enforcing building codes on new homes", ok:true, why:"Right. People stay where they are, but their buildings are harmed less easily."},
-     {t:"Banning new homes on a floodplain", why:"Keeping people out of the hazard zone reduces exposure."},
-     {t:"Counting how many people live near a volcano and putting the number on a map", why:"Counting is useful risk knowledge, but it doesn’t reduce vulnerability by itself."}]},
-   {id:"e2u22-q58", lesson:"e2u22-l10", level:2, q:"What did engineers find about many buildings that collapsed in Türkiye’s 2023 earthquakes?", options:[
-     {t:"They had all been built exactly to the latest code", why:"Many collapsed buildings did not follow the codes."},
-     {t:"They were destroyed by a tsunami", why:"The damage came from shaking, not a tsunami."},
-     {t:"They were far from the epicenter and should have survived any earthquake, whatever its size or depth", why:"Distance doesn’t make weak buildings safe. Code compliance was the issue."},
-     {t:"Many broke the codes, and amnesties had let them be registered", ok:true, why:"Right. Unenforced codes and amnesties raised vulnerability."}]},
-   {id:"e2u22-q59", lesson:"e2u22-l10", level:3, q:"A report says Country Y “suffers disasters because its people are careless.” Which response fits this lesson?", options:[
-     {t:"Reject it: look for evidence on conditions and decisions, and who made them", ok:true, why:"Right. Explain disasters by conditions and decisions, with evidence, not by a people’s character."},
-     {t:"Agree, because some peoples are more careful than others, and the report says so clearly", why:"This blames a people’s supposed character, which the evidence does not support."},
-     {t:"Ignore the report, because disasters are purely natural", why:"Disasters are shaped by human decisions, so responsibility should be examined."},
-     {t:"Agree, but only for earthquakes", why:"The claim is unfair for any hazard."}]},
-   {id:"e2u22-q60", lesson:"e2u22-l10", level:3, q:"A government wants to show progress under the Sendai Framework. Which plan matches its four priorities best?", options:[
-     {t:"Wait for disasters and send more aid afterwards", why:"Sendai’s focus is on preventing and reducing risk, as well as on response."},
-     {t:"Build one large seawall and stop there", why:"One project is not a plan across all four priorities."},
-     {t:"Know the risk, govern it, invest in safety, and prepare", ok:true, why:"Right. These match the four priorities in order."},
-     {t:"Ban all building near rivers and the coast, and move everyone who already lives there", why:"Sendai stresses understanding risk and planning, not a single ban."}]},
-   /* ---- Lesson 11 (e2u22-l11) ---- */
-   {id:"e2u22-q61", lesson:"e2u22-l11", level:1, q:"In Early Warnings for All, which body leads the pillar on watching and forecasting hazards?", options:[
-     {t:"UNDRR", why:"UNDRR leads pillar 1, risk knowledge."},
-     {t:"ITU", why:"ITU leads pillar 3, warning communication."},
-     {t:"WMO", ok:true, why:"Right. The World Meteorological Organization leads forecasting."},
-     {t:"IFRC", why:"IFRC leads pillar 4, preparedness to respond."}]},
-   {id:"e2u22-q62", lesson:"e2u22-l11", level:1, q:"How does an earthquake early warning system give people a few seconds’ notice?", options:[
-     {t:"It detects P waves and alerts before the stronger waves come", ok:true, why:"Right. Electronic alerts travel faster than seismic waves."},
-     {t:"It predicts earthquakes several days before they happen, using small changes in the ground", why:"Earthquakes can’t be predicted. These systems detect an earthquake that has started."},
-     {t:"It watches animals for strange behavior", why:"Animal behavior has not proved useful for warnings."},
-     {t:"It measures the tides", why:"Tide gauges help tsunami warnings, not earthquake shaking alerts."}]},
-   {id:"e2u22-q63", lesson:"e2u22-l11", level:2, q:"In Bangladesh, cyclone deaths fell from about 500,000 in 1970 to 4,234 in 2007, according to Haque and colleagues (2012). Roughly how many times smaller is the 2007 figure?", options:[
-     {t:"About 12 times", why:"Check the division: 500,000 ÷ 4,234 is far more than 12."},
-     {t:"About 1,200 times", why:"That is ten times too big. 500,000 ÷ 4,234 ≈ 118."},
-     {t:"About 4 times", why:"The fall was much larger than that."},
-     {t:"About 120 times", ok:true, why:"Right. 500,000 ÷ 4,234 ≈ 118, about 120 times smaller."}]},
-   {id:"e2u22-q64", lesson:"e2u22-l11", level:2, q:"What is **anticipatory action**?", options:[
-     {t:"Sending aid only after the damage has been counted and the government has asked for help", why:"That is ordinary response, which comes later."},
-     {t:"Releasing agreed funds before a forecast hazard arrives", ok:true, why:"Right. Money arrives in time for families to prepare."},
-     {t:"Predicting earthquakes from animal behavior", why:"That is not a reliable method, and it is not anticipatory action."},
-     {t:"Building seawalls along every coast", why:"That is one kind of protection, not anticipatory action."}]},
-   {id:"e2u22-q65", lesson:"e2u22-l11", level:3, q:"A flood warning was sent only by text message in the national language. Afterwards, many older people and migrant workers said they never knew. Which link of the chain failed?", options:[
-     {t:"Detection and forecasting", why:"The flood was forecast, since a warning was sent."},
-     {t:"Warning communication", ok:true, why:"Right. The message did not reach everyone in a form they could receive and understand."},
-     {t:"Risk knowledge only", why:"The main failure was in how the message was sent."},
-     {t:"No link failed; those people were responsible", why:"This blames the people the system failed to reach."}]},
-   {id:"e2u22-q66", lesson:"e2u22-l11", level:3, q:"A city is 20 km from a likely earthquake source. Its early warning system needs 4 seconds to process an alert. P waves travel at about 6 km/s and S waves at about 3.5 km/s. What can you conclude?", options:[
-     {t:"The city gets about 2 seconds of warning, which may still help a little", why:"Check: P arrives after about 3.3 s, S after about 5.7 s. The gap is 2.4 s, but processing takes 4 s."},
-     {t:"The city gets about 12 seconds of warning", why:"12 seconds is for a place about 100 km away."},
-     {t:"Early warning works best for places closest to the epicenter", why:"The closest places get the least warning, or none."},
-     {t:"Maybe no useful warning: processing takes longer than the gap", ok:true, why:"Right. The gap is about 2.4 s, shorter than the 4 s processing time, so strong shaking may arrive first."}]},
-   /* ---- Lesson 12 (e2u22-l12) ---- */
-   {id:"e2u22-q67", lesson:"e2u22-l12", level:1, q:"How much warmer was 2011–2020 than 1850–1900, according to the IPCC’s 2023 Synthesis Report?", options:[
-     {t:"About 1.09 °C", ok:true, why:"Right. With a range of 0.95–1.20 °C."},
-     {t:"About 0.1 °C", why:"Far too small. The IPCC gives 1.09 °C."},
-     {t:"About 3 °C", why:"That is far more than has been observed so far."},
-     {t:"About 1.55 °C", why:"That is the WMO’s figure for the single year 2024, not the 2011–2020 average."}]},
-   {id:"e2u22-q68", lesson:"e2u22-l12", level:1, q:"In IPCC language, what probability does **very likely** mean?", options:[
-     {t:"99–100%", why:"That is “virtually certain”."},
-     {t:"66–100%", why:"That is “likely”."},
-     {t:"90–100%", ok:true, why:"Right. “Very likely” means a 90–100% probability, one step below “virtually certain”."},
-     {t:"33–66%", why:"That is “about as likely as not”."}]},
-   {id:"e2u22-q69", lesson:"e2u22-l12", level:2, q:"Which is an example of climate **adaptation** rather than mitigation?", options:[
-     {t:"Replacing coal power stations with solar and wind", why:"That cuts emissions: mitigation."},
-     {t:"Protecting a forest so it keeps storing carbon", why:"That limits emissions: mitigation."},
-     {t:"A city heat action plan", ok:true, why:"Right. It reduces harm from hotter weather."},
-     {t:"Taxing fuel to reduce its use", why:"That aims to cut emissions: mitigation."}]},
-   {id:"e2u22-q70", lesson:"e2u22-l12", level:2, q:"A news story says: “Climate change caused last week’s earthquake.” What does this lesson say?", options:[
-     {t:"Not supported: earthquakes come from the Earth’s interior", ok:true, why:"Right. Climate change mainly affects heat, rain, drought, storms and sea level."},
-     {t:"That is accurate: warming causes most earthquakes", why:"Earthquakes come from plate movement in the Earth’s interior."},
-     {t:"That is accurate, with high confidence according to the IPCC’s 2023 Synthesis Report", why:"The IPCC makes no such finding about earthquakes."},
-     {t:"No one can know what causes earthquakes", why:"Scientists understand earthquakes well; they can’t predict their timing."}]},
-   {id:"e2u22-q71", lesson:"e2u22-l12", level:3, q:"Fatima compares two countries: A has the highest total emissions since 1750 but medium emissions per person today; B has high emissions per person but small total emissions. What does this show?", options:[
-     {t:"Only per-person emissions matter, so A has no responsibility", why:"Cumulative emissions matter because CO2 builds up over time."},
-     {t:"Only total emissions matter, so B has no responsibility", why:"Per-person emissions also matter for fairness and future cuts."},
-     {t:"The people of A are more selfish than the people of B", why:"Measures describe activities and decisions, never a people’s character."},
-     {t:"The picture depends on the measure used", ok:true, why:"Right. Each measure answers a different question, which is one reason the sharing of duties is debated."}]},
-   {id:"e2u22-q72", lesson:"e2u22-l12", level:3, q:"A friend says: “Climate change is real, so all future storms will be worse, and there is nothing we can do.” Which reply best follows the IPCC?", options:[
-     {t:"Agree completely; it is too late to act", why:"The IPCC finds that choices now decide future risk; every tenth of a degree matters."},
-     {t:"Some hazards are increasing, and future change depends on choices now", ok:true, why:"Right. Report findings with their confidence: no doom and no denial."},
-     {t:"Climate change isn’t real, so storms won’t change", why:"The IPCC says human activities have unequivocally caused warming."},
-     {t:"Only tropical cyclones will change; heat waves and heavy rain will stay the same as they always were", why:"The IPCC finds clear changes in heat extremes and heavy rain."}]}
+   /* ---- e2u22-l1 ---- */
+   {id:"e2u22-q01", lesson:"e2u22-l1", level:1, q:"Which is the best description of an IR theory?", options:[
+     {t:"A simplified explanation of world politics that evidence can test", ok:true, why:"That is the core idea: a theory selects what matters, proposes how it works and sets out expectations that evidence can test."},
+     {t:"A personal opinion about which countries in the world are good or bad", why:"Opinions don’t have to state assumptions or be testable. Theories do, and they are not about which countries are good."},
+     {t:"A complete list of every fact about world politics", why:"A theory deliberately leaves things out, like a map. A list of every fact would explain nothing."},
+     {t:"A political party’s program for foreign policy", why:"That is an ideology or program. Theories aim to explain or understand, not to win votes."}
+   ]},
+   {id:"e2u22-q02", lesson:"e2u22-l1", level:2, q:"“Rich countries should cancel the debts of the poorest countries.” What kind of claim is this?", options:[
+     {t:"Normative: it says what ought to happen", ok:true, why:"“Should” marks a judgment about what is right. Reasons can support it, but evidence alone can’t settle it."},
+     {t:"Explaining: it identifies a cause and an effect", why:"It names no cause or effect; it recommends an action."},
+     {t:"Understanding: it reconstructs what an event meant to those involved", why:"It doesn’t describe anyone’s experience or beliefs; it states a view about what should be done."},
+     {t:"A statistic that can be checked in a database", why:"No data could prove that something should happen. Data could inform the argument but not settle it."}
+   ]},
+   {id:"e2u22-q04", lesson:"e2u22-l1", level:2, q:"Which is the best sign of a good IR theory?", options:[
+     {t:"It explains a lot with a little and says what would prove it wrong", ok:true, why:"Right. A good theory simplifies on purpose, fits the evidence across many cases and states expectations that evidence could count against."},
+     {t:"It includes every factor that could possibly matter", why:"A theory with everything in it would be as complicated as the world and would explain nothing. Good theories leave things out on purpose, like a metro map."},
+     {t:"It agrees with the reader’s own political views", why:"Agreement with your views is not a test. Theories are judged by how well they fit the evidence."},
+     {t:"No evidence could ever count against it", why:"That is a weakness. A theory that nothing could prove wrong can’t be tested at all."}
+   ]},
+   {id:"e2u22-q06", lesson:"e2u22-l1", level:3, q:"Mei reads two articles about the same summit. One focuses on which country gained military advantage; the other on how the agreement’s rules will be monitored. What is the best interpretation?", options:[
+     {t:"They use different lenses, so each notices different features", ok:true, why:"Right. The lenses are roughly realist and liberal. Different lenses direct attention to different evidence. Reading both gives a fuller picture."},
+     {t:"One of the articles must be false", why:"Both can be accurate; they are emphasizing different aspects of one event."},
+     {t:"The summit must really have been two separate events on different days", why:"One event can be described in very different ways depending on the lens used."},
+     {t:"Theories don’t affect how journalists write", why:"Writers, like everyone, use implicit theories that shape which facts they put first."}
+   ]},
+   {id:"e2u22-q09", lesson:"e2u22-l1", level:3, q:"Tomás says: “Waltz’s theory failed because it couldn’t predict exactly what one government would decide last week.” What would Waltz reply?", options:[
+     {t:"It explains broad patterns, not single decisions", ok:true, why:"Right. His was a theory of international politics explaining broad, recurring patterns, not a theory of foreign policy. Waltz stressed this distinction: his theory explains patterns such as balancing across the system, not one government’s choice."},
+     {t:"His theory predicts every decision of every government", why:"Waltz explicitly said it doesn’t; it explains system-wide patterns."},
+     {t:"Theories should never be tested against evidence", why:"Waltz thought theories should be tested, but against the kind of outcomes they claim to explain."},
+     {t:"Governments’ decisions are entirely random", why:"Waltz didn’t claim randomness; he said other theories, of foreign policy, are needed to explain specific decisions."}
+   ]},
+   {id:"e2u22-q46", lesson:"e2u22-l1", level:2, q:"A writer explains a conflict only by asking which firms and investors gain money from it. Which family of IR theory is this writer closest to?", options:[
+     {t:"Marxist", ok:true, why:"Right. Marxist lenses ask first who gains from the world economy."},
+     {t:"Realism", why:"Realism asks first who has power and who fears whom, not who makes money."},
+     {t:"Constructivism", why:"Constructivism asks first what ideas, identities and norms make possible."},
+     {t:"English School", why:"The English School asks first what shared rules hold states together."}
+   ]},
+   /* ---- e2u22-l6 ---- */
+   {id:"e2u22-q05", lesson:"e2u22-l6", level:1, q:"What did Peter Wilson argue in “The Myth of the ‘First Great Debate’” (1998)?", options:[
+     {t:"The “idealists” were not one school; the label came mostly from their critics", ok:true, why:"Right. Wilson showed that the neat idealist–realist debate is a simplification of a more varied history."},
+     {t:"Realists lost the first debate to the idealists", why:"Wilson didn’t argue that; he questioned whether the debate, as usually told, happened at all."},
+     {t:"The first debate was really about statistics and measurement, not about power at all", why:"That describes the second debate (traditionalists against behavioralists)."},
+     {t:"There have never been any disagreements in IR", why:"IR is full of disagreements. Wilson questioned one particular story about them."}
+   ]},
+   {id:"e2u22-q07", lesson:"e2u22-l6", level:1, q:"In the 1962 crisis, what did the Soviet Union agree to on October 28?", options:[
+     {t:"To remove its missiles from Cuba", ok:true, why:"Khrushchev announced the missiles would be removed. In return, the US promised not to invade Cuba and made a private promise about the missiles in Turkey."},
+     {t:"To place more missiles in Cuba", why:"The crisis ended with the missiles being withdrawn, not increased."},
+     {t:"To join a military alliance with the United States", why:"No alliance was formed. The two remained Cold War rivals."},
+     {t:"To hand Cuba to the United Nations", why:"Cuba remained an independent state. The UN played a mediating role only."}
+   ]},
+   {id:"e2u22-q08", lesson:"e2u22-l6", level:2, q:"Which statement about using IR theories is accurate?", options:[
+     {t:"Most scholars use more than one theory", ok:true, why:"Right. They judge each theory by what it explains and what it misses. No theory has won; analysts combine them, an approach called analytic eclecticism."},
+     {t:"Being a realist scholar means you personally favor war", why:"Realism explains why conflict happens. Many realists have opposed wars they saw as reckless."},
+     {t:"A single case that doesn’t fit proves a theory completely wrong", why:"IR theories describe tendencies. One odd case is a puzzle; many would be a problem."},
+     {t:"Theories are just political ideologies with academic names", why:"Theories aim to explain or understand; ideologies are programs for action. A liberal theorist may vote any way."}
+   ]},
+   {id:"e2u22-q47", lesson:"e2u22-l6", level:1, q:"What did the fund agreed by the ozone treaty’s parties in 1990 do?", options:[
+     {t:"It helps pay for developing countries to switch to safer chemicals", ok:true, why:"Right. Along with ten extra years to meet each deadline, the fund helped bring poorer countries into the treaty."},
+     {t:"It pays scientists to study the ozone layer over Antarctica", why:"Research mattered, but the fund’s job is to pay for the switch away from ozone-destroying chemicals in developing countries."},
+     {t:"It pays rich countries to keep making CFCs", why:"The treaty set out to end CFCs, not to keep them going."},
+     {t:"It buys military equipment for the UN", why:"The fund has nothing to do with military equipment."}
+   ]},
+   {id:"e2u22-q48", lesson:"e2u22-l6", level:1, q:"In the usual “great debates” story, what was the second debate (1950s–1960s) about?", options:[
+     {t:"History, law and philosophy against measurement and statistics", ok:true, why:"Right. “Traditional” scholars argued against “behavioralists” who wanted measurement and statistics."},
+     {t:"“Idealists” against realists", why:"That is the first debate in the usual story (1930s–1940s)."},
+     {t:"Realists, liberals and Marxists over the best picture of the world", why:"That is the inter-paradigm debate of the 1970s–1980s."},
+     {t:"Whether IR should study the environment", why:"That isn’t one of the debates in the usual story."}
+   ]},
+   {id:"e2u22-q49", lesson:"e2u22-l6", level:2, q:"A researcher explains a peace deal using realist ideas about power and constructivist ideas about identity. What is this approach called?", options:[
+     {t:"Analytic eclecticism", ok:true, why:"Right. Sil and Katzenstein (2010) used this name for combining ideas from several theories to explain one problem."},
+     {t:"Bandwagoning", why:"Bandwagoning is joining a rising power. It is about alliances, not about combining theories."},
+     {t:"Norm localization", why:"Norm localization is Acharya’s term for adapting outside norms to local beliefs."},
+     {t:"Neoclassical realism", why:"Neoclassical realism adds domestic factors to realism. It doesn’t combine realism with constructivism."}
+   ]},
+   /* ---- e2u22-l2 ---- */
+   {id:"e2u22-q10", lesson:"e2u22-l2", level:1, q:"What do realists mean by self-help?", options:[
+     {t:"Under anarchy, each state must in the end rely on itself for its security", ok:true, why:"Right. With no government above states, no one guarantees anyone’s survival."},
+     {t:"States should help each other whenever they can", why:"That is closer to a liberal or solidarist hope. Self-help is about relying on yourself."},
+     {t:"Citizens should improve themselves and their lives without any help from the government", why:"The term isn’t about personal development; it describes states under anarchy."},
+     {t:"International organizations protect weaker states", why:"Realists doubt that institutions can guarantee security; that doubt is the point of self-help."}
+   ]},
+   {id:"e2u22-q12", lesson:"e2u22-l2", level:1, q:"Which book is the classic text of classical realism?", options:[
+     {t:"Hans Morgenthau, *Politics Among Nations* (1948)", ok:true, why:"Right. It set out classical realism, with interest defined as power."},
+     {t:"Kenneth Waltz, *Theory of International Politics* (1979)", why:"That founded neorealism, which moved away from human nature toward structure."},
+     {t:"Hedley Bull, *The Anarchical Society* (1977)", why:"That is the classic of the English School."},
+     {t:"Cynthia Enloe, *Bananas, Beaches and Bases* (1989)", why:"That is a founding text of feminist IR."}
+   ]},
+   {id:"e2u22-q13", lesson:"e2u22-l2", level:2, q:"How does neorealism mainly differ from classical realism?", options:[
+     {t:"It stresses system structure, not human nature", ok:true, why:"Right. It explains power politics through the anarchic structure of the system. Waltz argued that structure pushes states into similar behavior whatever their leaders are like."},
+     {t:"It rejects the idea that states care about security", why:"Neorealists put security at the center."},
+     {t:"It says international institutions are the main actors", why:"Neorealists keep states at the center and doubt institutions’ independent effect."},
+     {t:"It focuses on gender and identity", why:"Those are feminist and constructivist concerns, not neorealist ones."}
+   ]},
+   {id:"e2u22-q16", lesson:"e2u22-l2", level:2, q:"Realists quote the Athenians in the Melian Dialogue: “the strong do what they can and the weak suffer what they must”. Why do many classicists doubt that Thucydides simply agreed with them?", options:[
+     {t:"He also shows Athens’ pride leading it to disaster", ok:true, why:"Right. So he may be warning against this attitude as much as describing it. That is why the realist claim on him is debated."},
+     {t:"He never wrote about Athens", why:"His *History of the Peloponnesian War* is about Athens and Sparta."},
+     {t:"He called himself a liberal", why:"Neither label existed in his time. The debate is about how to read his history."},
+     {t:"The Melian Dialogue was written by Hobbes", why:"Hobbes translated Thucydides into English, but the dialogue is Thucydides’ own."}
+   ]},
+   {id:"e2u22-q50", lesson:"e2u22-l2", level:2, q:"Two great powers are far ahead of all others. What would Kenneth Waltz call this system, and how did he judge it?", options:[
+     {t:"Bipolar, and more stable than a multipolar system", ok:true, why:"Right. Waltz argued that two superpowers watching each other leave less room for mistakes."},
+     {t:"Multipolar, and the most stable kind", why:"Multipolar means several great powers of similar size. Waltz thought it was less stable."},
+     {t:"Bipolar, and always heading for war", why:"Waltz thought bipolarity was the more stable structure, not a sure road to war."},
+     {t:"Anarchic, so polarity doesn’t matter", why:"Every system is anarchic for Waltz; polarity is how power is spread within that anarchy, and he thought it mattered a great deal."}
+   ]},
+   {id:"e2u22-q51", lesson:"e2u22-l2", level:2, q:"Which advice fits Hans Morgenthau’s idea of prudence?", options:[
+     {t:"Weigh an action’s likely results first, and pursue real interests, not crusades", ok:true, why:"Right. Morgenthau called prudence the highest virtue in politics, and he warned against ideological crusades."},
+     {t:"Always choose the boldest option to show strength", why:"Boldness for its own sake is the opposite of prudence."},
+     {t:"Follow international law whatever the consequences", why:"Morgenthau stressed weighing consequences. He doubted that law alone could keep the peace."},
+     {t:"Spread your own political system abroad whenever possible, because it is the best one", why:"Morgenthau warned against trying to remake the world in your own image."}
+   ]},
+   /* ---- e2u22-l7 ---- */
+   {id:"e2u22-q11", lesson:"e2u22-l7", level:2, q:"Which situation is the clearest example of a security dilemma?", options:[
+     {t:"Two states with no quarrel each arm for defense, and both end up less safe", ok:true, why:"Right. Each can’t read the other’s weapons. Neither wants conflict, but each defensive step looks like a possible threat to the other, so both arm and both feel less secure."},
+     {t:"A state invades its neighbor to seize its oil fields", why:"That is open aggression. The security dilemma is about states that want only safety, yet frighten each other."},
+     {t:"Two close allies hold a joint training exercise", why:"Allies don’t read each other’s forces as a threat, so no spiral starts."},
+     {t:"A small state joins the alliance of a strong neighbor because it fears a third state", why:"That is bandwagoning, a choice about alliances, not a spiral of mutual arming."}
+   ]},
+   {id:"e2u22-q14", lesson:"e2u22-l7", level:2, q:"Stephen Walt argued that states balance against threats, not only against raw power. Which of these is NOT one of his four parts of a threat?", options:[
+     {t:"How democratic the state’s elections are", ok:true, why:"Right. Walt’s four parts are power, nearness, offensive capability and how hostile the state’s intentions seem. The type of government is not one of them."},
+     {t:"How near the state is", why:"Nearness is one of Walt’s four parts: a close power is more threatening than a distant one."},
+     {t:"How much offensive capability it has", why:"Offensive capability is one of the four parts: forces that can attack are more threatening."},
+     {t:"How hostile its intentions seem", why:"Apparent intentions are one of the four parts: a state that makes claims on its neighbors’ land looks more threatening."}
+   ]},
+   {id:"e2u22-q15", lesson:"e2u22-l7", level:2, q:"What separates offensive from defensive realism?", options:[
+     {t:"They disagree about how much power states seek", ok:true, why:"Right. Offensive realists say states seek as much power as possible; defensive realists say states seek enough power to be secure. Mearsheimer (offensive) and Waltz (defensive) agree on anarchy but disagree about how much power states want."},
+     {t:"Offensive realists support war; defensive realists oppose it", why:"These are explanations of behavior, not personal positions on war."},
+     {t:"Defensive realists ignore the balance of power", why:"Defensive realists rely heavily on balancing. They say expansion backfires because others balance."},
+     {t:"Offensive realism is about domestic politics", why:"Adding domestic politics is the move of neoclassical realism."}
+   ]},
+   {id:"e2u22-q17", lesson:"e2u22-l7", level:3, q:"A commentator says: “Realism can’t explain why France and Germany, enemies in three wars, now find war between them unthinkable.” Which reply would a realist most likely give?", options:[
+     {t:"A shared threat and a US-led alliance pushed them to cooperate", ok:true, why:"Right. Their peace grew while a shared Soviet threat gave them strong reasons to cooperate, so threats and power help explain it too. Realists such as John Mearsheimer have argued that a common threat and the US presence in Europe, not friendship alone, kept the peace. Liberals and constructivists dispute how much this explains, especially since the peace outlasted the Cold War."},
+     {t:"France and Germany are secretly preparing to fight each other again", why:"There is no evidence of this, and realists don’t make such claims."},
+     {t:"Realism has nothing to say about Europe at all", why:"Realists have written a great deal about Europe’s security, including its peace after 1945."},
+     {t:"The two countries no longer have armies", why:"Both still have armed forces. The change is in their relationship, not in disarmament."}
+   ]},
+   {id:"e2u22-q18", lesson:"e2u22-l7", level:2, q:"An analyst warns: “If our leaders treat every neighbor as a threat, they may create the very threats they fear.” Which critique of realism is this?", options:[
+     {t:"Realism can be self-fulfilling", ok:true, why:"Right. Acting as if everyone is an enemy can push others to become enemies. That is one of the critiques the lesson lists."},
+     {t:"Realism did not foresee the peaceful end of the Cold War", why:"That is a different critique, about predicting big changes (Gaddis, 1992)."},
+     {t:"Realism leaves out what happens inside states", why:"That critique is about elections, ideology and government offices, not about creating threats."},
+     {t:"Realism reflects one masculine ideal", why:"That is the feminist critique by scholars such as Tickner. The analyst’s point is about a prophecy that fulfills itself."}
+   ]},
+   {id:"e2u22-q52", lesson:"e2u22-l7", level:1, q:"According to Robert Jervis (1978), when is the security dilemma milder?", options:[
+     {t:"When defensive weapons can be told apart from offensive ones, or defense has the advantage", ok:true, why:"Right. If the other side can see that your weapons can only defend, your build-up frightens it less."},
+     {t:"When both sides buy the same long-range missiles", why:"Weapons that can attack are hard to read as defensive, so the dilemma gets worse, not milder."},
+     {t:"When there is no communication between the two sides", why:"Less communication makes intentions harder to read, which makes the dilemma worse."},
+     {t:"When one side keeps its plans completely secret", why:"Secrecy makes uncertainty worse. Openness and inspections help."}
+   ]},
+   /* ---- e2u22-l3 ---- */
+   {id:"e2u22-q19", lesson:"e2u22-l3", level:1, q:"Which is one of Keohane and Nye’s three features of complex interdependence?", options:[
+     {t:"Multiple channels connect societies, not only governments", ok:true, why:"Right. Firms, scientists, officials and activists all link societies directly."},
+     {t:"Military security always tops the agenda", why:"The opposite: complex interdependence has no fixed hierarchy of issues."},
+     {t:"Force is the main tool between the states involved", why:"The opposite: force plays little role among states in complex interdependence."},
+     {t:"A world government enforces agreements", why:"There is no world government; complex interdependence describes relations within anarchy."}
+   ]},
+   {id:"e2u22-q20", lesson:"e2u22-l3", level:2, q:"Why did Robert Axelrod think repeated dealings help cooperation?", options:[
+     {t:"Cheating today can be punished tomorrow", ok:true, why:"Right. When players expect to meet again, they live in “the shadow of the future”. Repetition makes reputations and reciprocity matter, so cooperating can pay."},
+     {t:"Repeated dealings remove anarchy", why:"Anarchy remains; repetition changes incentives within it."},
+     {t:"Players forget earlier betrayals", why:"The opposite: players must remember who cheated. Only then can they punish cheating, and that is what makes cooperation pay."},
+     {t:"Repeated games guarantee equal gains for all players", why:"Repetition doesn’t equalize gains; it makes cooperation more attractive."}
+   ]},
+   {id:"e2u22-q24", lesson:"e2u22-l3", level:3, q:"Hana works for a ministry whose country imports almost all its energy from one supplier. The supplier cuts deliveries for a month. Her country has no reserves and no other suppliers. In Keohane and Nye’s terms, her country is…", options:[
+     {t:"Both highly sensitive and highly vulnerable", ok:true, why:"Right. It is hit quickly and hard (sensitive) and has no easy way to adjust (vulnerable). Unequal dependence like this gives the supplier power."},
+     {t:"Sensitive but not vulnerable", why:"With no reserves or alternatives, adjusting is very costly. So it is vulnerable too."},
+     {t:"Neither sensitive nor vulnerable", why:"A cut in almost all its energy would hurt quickly and be hard to replace."},
+     {t:"Protected by complex interdependence from any harm", why:"Interdependence can be unequal, and the side that depends less can use it to put pressure on the other. It doesn’t guarantee protection."}
+   ]},
+   {id:"e2u22-q25", lesson:"e2u22-l3", level:1, q:"Which book did Robert Keohane publish in 1984 to set out neoliberal institutionalism?", options:[
+     {t:"*After Hegemony*", ok:true, why:"Right. It argued that institutions help states cooperate even without a dominant power."},
+     {t:"*Perpetual Peace*", why:"That is Kant’s 1795 essay."},
+     {t:"*The Great Illusion*", why:"That is Norman Angell’s 1910 book."},
+     {t:"*The Tragedy of Great Power Politics*", why:"That is Mearsheimer’s 2001 book setting out offensive realism."}
+   ]},
+   {id:"e2u22-q26", lesson:"e2u22-l3", level:2, q:"A news article calls a free-market reform program “neoliberal” and says it is based on Keohane’s neoliberal institutionalism. What is wrong?", options:[
+     {t:"It confuses neoliberal economic policy with an IR theory", ok:true, why:"Right. Neoliberal economic policy and neoliberal institutionalism share a word but not a meaning. The IR theory is about cooperation through institutions."},
+     {t:"Nothing: they are the same idea", why:"They are different. Textbooks warn about exactly this confusion."},
+     {t:"Keohane was a realist, not a liberal", why:"Keohane is the leading figure of neoliberal institutionalism. The problem is the mix-up of terms."},
+     {t:"Neoliberal institutionalism is a theory of nuclear weapons", why:"It is a theory of how institutions help cooperation, not of nuclear weapons."}
+   ]},
+   {id:"e2u22-q53", lesson:"e2u22-l3", level:1, q:"In Stephen Krasner’s 1982 definition, what is an international regime?", options:[
+     {t:"The principles, norms, rules and procedures in one issue area", ok:true, why:"Right. The procedures are decision-making procedures. The rules on the ozone layer or on international aviation are examples."},
+     {t:"A government that rules over several countries at the same time", why:"In IR, a regime in Krasner’s sense is a set of rules in one issue area, not a government."},
+     {t:"A military alliance against a rising power", why:"That is balancing, a realist idea."},
+     {t:"The leader of a single country", why:"In everyday speech “regime” can mean a government, but Krasner’s definition is about rules in an issue area."}
+   ]},
+   /* ---- e2u22-l8 ---- */
+   {id:"e2u22-q21", lesson:"e2u22-l8", level:3, q:"Invented figures. A deal raises country P’s income from 100 to 120 and country Q’s from 100 to 160. P’s leaders reject it, saying Q will gain too much. Which concept explains their reasoning?", options:[
+     {t:"Relative gains: P gains, but its share of the total falls", ok:true, why:"Right. P’s share of the pair’s combined income falls from 50% to about 43%. 120 ÷ 280 ≈ 43%. Worrying about position compared with a rival is the realist relative-gains concern (Grieco, 1988)."},
+     {t:"Absolute gains: P would end up worse off than it was before the deal", why:"P would be better off in absolute terms (120 instead of 100). The objection is about relative position."},
+     {t:"The democratic peace", why:"Nothing here concerns democracy or war between democracies."},
+     {t:"Complex interdependence", why:"Complex interdependence describes dense, cooperative ties. It doesn’t explain rejecting a deal over relative position."}
+   ]},
+   {id:"e2u22-q22", lesson:"e2u22-l8", level:1, q:"What does the democratic peace claim?", options:[
+     {t:"Established democracies have rarely, if ever, fought each other", ok:true, why:"Right. It is a claim about pairs of democracies."},
+     {t:"Democracies never fight any wars", why:"Democracies have fought many wars against non-democracies."},
+     {t:"Democracies always win the wars they fight against other kinds of state", why:"That is a separate, debated claim, not the democratic peace."},
+     {t:"All countries will become democracies", why:"The democratic peace says nothing about whether every country will become democratic."}
+   ]},
+   {id:"e2u22-q23", lesson:"e2u22-l8", level:2, q:"Which is a critique of the democratic peace raised by Farber and Gowa (1995)?", options:[
+     {t:"A shared Cold War enemy may explain much of the peace", ok:true, why:"Right. They argued shared interests, not democracy itself, may account for the pattern after 1945."},
+     {t:"Democracies are more war-prone than all other kinds of state", why:"That isn’t their argument; they questioned the cause of peace among democracies."},
+     {t:"There have never been any democracies", why:"Their critique assumes democracies exist; it questions why they don’t fight each other."},
+     {t:"Trade always causes wars", why:"That isn’t their argument, and the claim is not supported."}
+   ]},
+   {id:"e2u22-q27", lesson:"e2u22-l8", level:2, q:"What did Edward Mansfield and Jack Snyder (1995) find about countries in the middle of an unstable change to democracy?", options:[
+     {t:"They can be especially likely to go to war", ok:true, why:"Right. This is one of the main critiques of using the democratic peace to justify quick or forced change: the transition itself can be dangerous."},
+     {t:"They never go to war with anyone", why:"Their finding was the opposite: such countries can be more war-prone, not less."},
+     {t:"They always become stable democracies within a year", why:"Their study was about the risks of unstable transitions, not about how fast they succeed."},
+     {t:"They prove that the democratic peace is false", why:"Their finding doesn’t disprove the peace between established democracies. It warns about the period of change."}
+   ]},
+   {id:"e2u22-q54", lesson:"e2u22-l8", level:2, q:"Why did Duncan Snidal (1991) argue that relative gains matter less when many countries take part in a deal?", options:[
+     {t:"With many partners, no single rival gains much compared with you", ok:true, why:"Right. Gains spread across many countries, so it is hard for any one rival to pull ahead because of the deal."},
+     {t:"Because many countries create a world government", why:"A large deal doesn’t create a world government. The point is about how gains are spread."},
+     {t:"Because big deals never involve security", why:"Some do. Snidal’s point was about the number of partners, not the topic."},
+     {t:"Because countries stop caring about gains at all", why:"They still care about gains. The concern about a single rival pulling ahead becomes weaker."}
+   ]},
+   {id:"e2u22-q55", lesson:"e2u22-l8", level:2, q:"Critics point to the US-backed overthrow of elected or parliamentary governments in Iran (1953) and Guatemala (1954). What do they argue this shows?", options:[
+     {t:"The peace between democracies may be narrower than it looks", ok:true, why:"Right. Democracies have used secret operations against elected or parliamentary governments. These were not open wars, so they don’t break the pattern as defined. But critics say they show its limits."},
+     {t:"Democracies fight open wars with each other all the time", why:"These were secret operations, not open wars. The critique is about the narrowness of the claim."},
+     {t:"Trade always prevents conflict", why:"These cases are about covert action, not trade."},
+     {t:"Iran and Guatemala were great powers at the time", why:"They were not. The point concerns how a powerful democracy acted toward weaker governments."}
+   ]},
+   /* ---- e2u22-l4 ---- */
+   {id:"e2u22-q28", lesson:"e2u22-l4", level:1, q:"Who wrote the 1992 article “Anarchy is What States Make of It”?", options:[
+     {t:"Alexander Wendt", ok:true, why:"Right. It appeared in *International Organization* and became a founding text of constructivism."},
+     {t:"Hedley Bull", why:"Bull wrote *The Anarchical Society* (1977), the English School classic."},
+     {t:"Kenneth Waltz", why:"Waltz’s structural view of anarchy is what Wendt was arguing against."},
+     {t:"Robert Keohane", why:"Keohane is the leading figure of neoliberal institutionalism."}
+   ]},
+   {id:"e2u22-q29", lesson:"e2u22-l4", level:2, q:"In Wendt’s three cultures of anarchy, states that compete but accept each other’s right to exist share which culture?", options:[
+     {t:"Lockean", ok:true, why:"Right. In a Lockean culture others are rivals, not enemies to be destroyed."},
+     {t:"Hobbesian", why:"In a Hobbesian culture others are enemies, and survival is by force."},
+     {t:"Kantian", why:"In a Kantian culture others are friends who settle disputes without war."},
+     {t:"Westphalian", why:"That isn’t one of Wendt’s three cultures."}
+   ]},
+   {id:"e2u22-q30", lesson:"e2u22-l4", level:2, q:"A new rule is adopted by dozens of states within a few years, partly so that they don’t look out of step with others. Which stage of the norm life cycle is this?", options:[
+     {t:"Cascade", ok:true, why:"Right. After a tipping point, a norm spreads quickly as states adopt it, partly to fit in."},
+     {t:"Emergence", why:"Emergence is the first stage, when norm entrepreneurs argue for a new rule. Here many states are already adopting it."},
+     {t:"Internalization", why:"Internalization is the last stage, when the norm is taken for granted. Fast adoption to fit in comes before that."},
+     {t:"Localization", why:"Localization, Acharya’s term, is about adapting an outside norm to local beliefs. It is not a stage of Finnemore and Sikkink’s cycle."}
+   ]},
+   {id:"e2u22-q31", lesson:"e2u22-l4", level:3, q:"France and Germany fought three wars between 1870 and 1945. Today both are armed, yet war between them is unthinkable. Which of Wendt’s cultures of anarchy describes their relationship now?", options:[
+     {t:"Kantian: they see each other as friends who settle disputes without war", ok:true, why:"Right. The anarchy is the same as before 1945; the shared understanding changed. Wendt used cases like this to argue that some regions have moved toward a Kantian culture."},
+     {t:"Hobbesian: each treats the other as an enemy", why:"That describes their relationship in the era of the wars, not today."},
+     {t:"Lockean: rivals who accept each other’s right to exist", why:"Lockean rivals still compete and may fight limited wars. War between France and Germany is now unthinkable, which is Kantian."},
+     {t:"None: a world government now rules them", why:"There is no world government. All three of Wendt’s cultures are forms of anarchy."}
+   ]},
+   {id:"e2u22-q35", lesson:"e2u22-l4", level:3, q:"Country Z’s leaders call a rival’s new naval base “a threat”, but call an ally’s very similar base “a guarantee of stability”. Which lens explains the difference most directly?", options:[
+     {t:"Constructivism: the same base means different things to friends and rivals", ok:true, why:"Right. The material facts are similar; the meanings differ because of shared identities. Weldes made the same kind of argument about missiles in Cuba and in Turkey."},
+     {t:"Complex interdependence: the country trades much more with its ally than with its rival", why:"Nothing here is about trade ties, and the question is why similar bases are read differently."},
+     {t:"The prisoner’s dilemma", why:"The dilemma explains why rational actors fail to cooperate. It doesn’t explain why similar facts are seen differently."},
+     {t:"World-systems theory", why:"World-systems theory is about core and periphery in the world economy, not about how bases are read."}
+   ]},
+   {id:"e2u22-q36", lesson:"e2u22-l4", level:1, q:"Which is a common critique of constructivism?", options:[
+     {t:"Ideas are hard to measure, and explanations can come after the fact", ok:true, why:"Right. Critics say it’s hard to show ideas caused behavior; constructivists answer with documents, speeches and careful case studies."},
+     {t:"It ignores ideas and identity, and it looks only at military and economic power", why:"Ideas and identity are at the center of constructivism."},
+     {t:"It says only weapons matter", why:"That is closer to a crude realism; constructivism argues meanings matter."},
+     {t:"It denies that states exist", why:"Most constructivists study states closely; they ask how state identities are formed."}
+   ]},
+   /* ---- e2u22-l9 ---- */
+   {id:"e2u22-q32", lesson:"e2u22-l9", level:1, q:"In Hedley Bull’s terms, what turns an international system into an international society?", options:[
+     {t:"Shared rules and common institutions", ok:true, why:"Right. States see themselves as bound by common rules. Shared rules and institutions such as diplomacy and international law mark a society."},
+     {t:"States trade with each other at all, even a little", why:"Trade can happen within a system. A society needs shared rules and institutions."},
+     {t:"One state conquers all the others", why:"That would end the society of states and create an empire."},
+     {t:"A world government is created", why:"Bull’s society is anarchical: there is no government above states."}
+   ]},
+   {id:"e2u22-q33", lesson:"e2u22-l9", level:2, q:"Embassies are protected and diplomats can’t be prosecuted by the host country’s courts, even in tense relationships. For the English School, this shows…", options:[
+     {t:"An institution of international society: diplomacy governed by shared rules", ok:true, why:"Right. States keep these rules (set out in the 1961 Vienna Convention) because all want their own diplomats protected."},
+     {t:"That a world government enforces diplomatic rules", why:"No world government enforces them; states keep them because of shared interests and expectations."},
+     {t:"The security dilemma", why:"The security dilemma concerns arming spirals, not diplomatic rules."},
+     {t:"That states have stopped competing", why:"States still compete; the rules let them do so within a society."}
+   ]},
+   {id:"e2u22-q34", lesson:"e2u22-l9", level:2, q:"Which position is solidarist, within the English School?", options:[
+     {t:"States can agree on more than sovereignty, such as stopping atrocities", ok:true, why:"Right. Protecting people from mass atrocities is one example. Solidarists such as Nicholas Wheeler argue for thicker shared values."},
+     {t:"International society should rest only on sovereignty and non-intervention", why:"That is the pluralist position."},
+     {t:"States always maximize their power", why:"That is offensive realism."},
+     {t:"There is no such thing as international society", why:"Both pluralists and solidarists believe in international society. They disagree about how much it shares."}
+   ]},
+   {id:"e2u22-q56", lesson:"e2u22-l9", level:1, q:"In Martin Wight’s three traditions, which one does the English School place itself in?", options:[
+     {t:"The rationalist tradition, linked with Grotius: a society of states", ok:true, why:"Right. It is in the middle, between the realist “state of war” and the revolutionist “community of humankind”."},
+     {t:"The realist tradition, linked with Hobbes: a state of war", why:"The English School sees more order than this tradition expects."},
+     {t:"The revolutionist tradition, linked with Kant: one community of all humankind", why:"The English School stays with a society of states, not one human community."},
+     {t:"None: it rejects all three", why:"Wight himself placed the English School in the middle tradition."}
+   ]},
+   {id:"e2u22-q57", lesson:"e2u22-l9", level:2, q:"Which of these is NOT one of the institutions of international society that Hedley Bull named?", options:[
+     {t:"A world government above states", ok:true, why:"Right. Bull’s society is “anarchical”: it has no government above states. His institutions are diplomacy, international law, the balance of power, great powers’ special responsibilities and war within agreed limits."},
+     {t:"Diplomacy", why:"Diplomacy is one of Bull’s five institutions."},
+     {t:"International law", why:"International law is one of Bull’s five institutions."},
+     {t:"The balance of power", why:"For Bull, a shared interest in stopping any one state from dominating is an institution too."}
+   ]},
+   {id:"e2u22-q58", lesson:"e2u22-l9", level:3, q:"Which reading of the ozone treaty fits the English School best?", options:[
+     {t:"International law at work: a treaty every state joined set binding rules", ok:true, why:"Right. Governments kept the rules and tightened them. International law is one of the core institutions of international society."},
+     {t:"Rich countries caused most of the damage, so poorer ones demanded money to help them switch", why:"That is the Marxist reading, about who pays."},
+     {t:"Scientists changed what CFCs meant", why:"That is the constructivist reading, about meanings."},
+     {t:"The strongest state backed it because its firms had substitutes", why:"That is the realist reading, about the interests of the most powerful."}
+   ]},
+   /* ---- e2u22-l5 ---- */
+   {id:"e2u22-q03", lesson:"e2u22-l5", level:2, q:"What did Robert Cox mean by “theory is always for someone and for some purpose”?", options:[
+     {t:"Every theory starts from a point of view and serves some interests", ok:true, why:"Right. This is true even when a theory claims to be neutral. Cox used this to separate problem-solving theory, which takes the order as given, from critical theory, which asks whom the order serves."},
+     {t:"Theories should be written only for governments", why:"Cox meant the opposite of a rule like this. He wanted scholars to notice whose interests a theory serves."},
+     {t:"Every theory is only a personal opinion, so none of them can ever be tested", why:"Cox did not say theories can’t be tested. He said they are never fully neutral."},
+     {t:"Only Marxist theories have a purpose", why:"His point applies to every theory, including critical ones."}
+   ]},
+   {id:"e2u22-q37", lesson:"e2u22-l5", level:1, q:"In world-systems theory, what typically flows from the periphery to the core?", options:[
+     {t:"Raw materials, low-wage labor and profits", ok:true, why:"Right. In Wallerstein’s picture, surplus flows inward to the core."},
+     {t:"High-value manufactured goods and technology", why:"Those usually flow outward from the core."},
+     {t:"Military protection", why:"World-systems theory is about economic flows, not protection."},
+     {t:"Nothing: the zones are unconnected", why:"The whole point is that the zones are tied together in one world economy."}
+   ]},
+   {id:"e2u22-q38", lesson:"e2u22-l5", level:1, q:"Which question did Cynthia Enloe make central to feminist IR?", options:[
+     {t:"Where are the women?", ok:true, why:"Right. Asking it reveals women’s work and lives that the usual story of world politics leaves out."},
+     {t:"Who has the most tanks?", why:"That is closer to a narrow realist measure of power."},
+     {t:"Which treaty came first?", why:"That is a question of chronology, not Enloe’s feminist lens."},
+     {t:"Which theory is the oldest?", why:"Enloe’s question is about whose lives are visible in world politics."}
+   ]},
+   {id:"e2u22-q41", lesson:"e2u22-l5", level:2, q:"Which statement about feminist IR is accurate?", options:[
+     {t:"Most of its scholars deny women are naturally peaceful", ok:true, why:"Right. Most feminist IR scholars reject that stereotype. They study how gender roles are built and used, not fixed natures."},
+     {t:"Feminist IR ignores war, security and nuclear strategy", why:"Tickner and Cohn wrote directly about security and nuclear strategy."},
+     {t:"Feminist IR only counts women leaders", why:"A gendered lens also looks at ideas, language and unpaid work."},
+     {t:"Feminist IR began with Resolution 1325", why:"Enloe (1989) and Tickner (1992) wrote well before the 2000 resolution. Feminist researchers and activists helped bring that resolution about."}
+   ]},
+   {id:"e2u22-q59", lesson:"e2u22-l5", level:1, q:"What did Lenin argue in *Imperialism, the Highest Stage of Capitalism*?", options:[
+     {t:"Rivalry for markets and colonies drove imperial expansion and the First World War", ok:true, why:"Right. The rivals were capitalist powers. Lenin tied empire and war to the needs of capitalism."},
+     {t:"Trade between rich countries makes war impossible", why:"That is closer to a misreading of Angell, a liberal. Lenin argued the opposite."},
+     {t:"Shared identities and ideas decide whether states become friends or enemies of each other", why:"That is a constructivist idea, Wendt’s."},
+     {t:"States form a society bound by shared rules", why:"That is the English School’s idea."}
+   ]},
+   {id:"e2u22-q60", lesson:"e2u22-l5", level:2, q:"Which fact do critics use to argue that Marxist lenses reduce politics to economics?", options:[
+     {t:"In 1914 most workers backed their own nations, not their class", ok:true, why:"Right. If class were everything, workers might have refused to fight each other. National loyalty proved stronger."},
+     {t:"Some countries export mostly raw materials", why:"That pattern supports the world-systems picture. It isn’t a critique of it."},
+     {t:"Wealth gaps between regions have lasted a long time", why:"Marxist lenses use this as evidence for their view."},
+     {t:"Capitalist powers competed for colonies", why:"That is Lenin’s own argument, not a critique of it."}
+   ]},
+   /* ---- e2u22-l10 ---- */
+   {id:"e2u22-q39", lesson:"e2u22-l10", level:2, q:"According to Edward Said, why did Orientalist images of “the East” matter politically?", options:[
+     {t:"They helped justify ruling the peoples they described", ok:true, why:"Right. Picturing a people as exotic, backward and unchanging made outside rule look natural, even kind. Said tied this kind of knowledge to imperial power."},
+     {t:"They were only art and had no effect on politics", why:"Said’s whole argument is that such images were bound up with power."},
+     {t:"They were written mainly by colonized peoples about themselves", why:"Said studied how Western writers, artists and scholars pictured others."},
+     {t:"They made trade between East and West fairer", why:"That isn’t Said’s argument. He focused on how knowledge served empire."}
+   ]},
+   {id:"e2u22-q45", lesson:"e2u22-l10", level:2, q:"Which reading of the ozone treaty is most clearly postcolonial?", options:[
+     {t:"Rich countries set the first rules; poorer ones won time and money only by pressing", ok:true, why:"Right. The rich countries had made most CFCs. Asking who wrote the rules, and how formerly colonized countries had to push for fair terms, is the postcolonial move."},
+     {t:"The most powerful state backed it because its firms had substitutes", why:"That is a realist reading, focused on the interests of the strongest player."},
+     {t:"Yearly reports and meetings made promises easy to check", why:"That is the liberal reading, focused on what institutions do."},
+     {t:"Scientists changed what CFCs meant, from wonder chemicals to dangerous pollutants of the sky", why:"That is the constructivist reading, focused on changing meanings."}
+   ]},
+   {id:"e2u22-q61", lesson:"e2u22-l10", level:1, q:"Who wrote in 1903 that “the problem of the twentieth century is the problem of the color-line”?", options:[
+     {t:"W. E. B. Du Bois", ok:true, why:"Right. It appears in *The Souls of Black Folk*. He meant that racial hierarchy shaped the whole world order."},
+     {t:"Edward Said", why:"Said wrote *Orientalism* in 1978, long after this sentence."},
+     {t:"Woodrow Wilson", why:"Wilson chaired the 1919 committee that set aside the racial equality clause."},
+     {t:"Hans Morgenthau", why:"Morgenthau was a classical realist writing from the 1940s."}
+   ]},
+   {id:"e2u22-q62", lesson:"e2u22-l10", level:2, q:"A poststructural scholar studies a leader’s speech about a rival country. What would she look at most closely?", options:[
+     {t:"The words and pairs of opposites that make some actions seem natural", ok:true, why:"Right. Poststructural scholars study discourse: how language frames “us” and “them” and what it makes seem normal."},
+     {t:"How many warships each country has", why:"That would be a realist question about the balance of power."},
+     {t:"How much the two countries trade", why:"That would be a liberal question about interdependence."},
+     {t:"Who profits from the countries’ mines", why:"That would be a Marxist question."}
+   ]},
+   {id:"e2u22-q63", lesson:"e2u22-l10", level:2, q:"Which is a common critique of postcolonialism in IR?", options:[
+     {t:"It is better at criticizing than at offering testable explanations", ok:true, why:"Right. Critics also say it can treat “the West” as one bloc. Defenders reply that seeing whose experience a theory rests on is the first step to better theory."},
+     {t:"It pays too much attention to great-power wars and too little to empire", why:"Postcolonialism is criticized for the opposite: it puts empire and the former colonies at the center."},
+     {t:"It denies that empires ever existed", why:"Empire is at the center of postcolonial work."},
+     {t:"It focuses only on the balance of power", why:"That would describe realism, not postcolonialism."}
+   ]},
+   {id:"e2u22-q64", lesson:"e2u22-l10", level:2, q:"What did Robert Vitalis show about the early field of IR in the United States?", options:[
+     {t:"Much early work openly studied race and “race development”", ok:true, why:"Right. One early journal was called the *Journal of Race Development*. He argues that the field later forgot this history, so its past looked more neutral than it was."},
+     {t:"The field began only after 1945", why:"Vitalis traces the field’s US roots to the early 1900s."},
+     {t:"Early scholars never wrote about empire", why:"Vitalis shows that empire and race were central topics."},
+     {t:"Race played no part in world politics, or in IR’s study of it, before 1950", why:"The 1919 equality clause and Du Bois’s writing show the opposite."}
+   ]},
+   /* ---- e2u22-l11 ---- */
+   {id:"e2u22-q40", lesson:"e2u22-l11", level:3, q:"Sione compares reports of a regional summit. One quotes only foreign ministers of large states; another also quotes Pacific Island leaders and civil society groups, and asks how decisions affect island communities. Which lenses does the second report reflect?", options:[
+     {t:"Global IR and postcolonial concerns: it widens whose voices and experiences count", ok:true, why:"Right. Including smaller states and affected communities as actors with their own views is what these lenses ask for."},
+     {t:"Offensive realism: it focuses on maximizing power", why:"The second report is about widening voices, not power maximization."},
+     {t:"The prisoner’s dilemma", why:"That is a model of cooperation problems, not a choice about whose voices to include."},
+     {t:"Neorealism: only great powers matter", why:"The second report does the opposite of focusing only on great powers."}
+   ]},
+   {id:"e2u22-q42", lesson:"e2u22-l11", level:1, q:"Who set out the Global IR agenda in his 2014 presidential address to the International Studies Association?", options:[
+     {t:"Amitav Acharya", ok:true, why:"Right. His address, “Global International Relations (IR) and Regional Worlds”, set out six dimensions of Global IR."},
+     {t:"Hedley Bull", why:"Bull was an English School scholar who died in 1985."},
+     {t:"Edward Said", why:"Said was a literary scholar. His *Orientalism* influenced postcolonial studies. He died in 2003."},
+     {t:"Immanuel Wallerstein", why:"Wallerstein developed world-systems theory."}
+   ]},
+   {id:"e2u22-q43", lesson:"e2u22-l11", level:2, q:"Which is one of the six dimensions of Acharya’s Global IR agenda?", options:[
+     {t:"Rejecting exceptionalism: no culture or country is uniquely special", ok:true, why:"Right. Global IR warns against exceptionalism of every kind, Western or non-Western."},
+     {t:"Replacing all existing theories with brand-new ones from outside the West", why:"Global IR aims to add to and widen existing theories, not replace them."},
+     {t:"Studying only European history", why:"Global IR asks for grounding in world history."},
+     {t:"Treating regions as unimportant", why:"Global IR puts regions and regionalism at the center."}
+   ]},
+   {id:"e2u22-q44", lesson:"e2u22-l11", level:3, q:"A columnist writes: “Chinese thought teaches that world order should be harmonious, so China’s foreign policy is always peaceful.” What would a careful Global IR scholar say?", options:[
+     {t:"Traditions are diverse, and ideas don’t automatically decide policy", ok:true, why:"Right. Critics also warn that “harmony” readings can serve state agendas. Global IR rejects essentialism and exceptionalism, and scholars such as Callahan have criticized uses of tianxia that present hierarchy as harmony."},
+     {t:"The columnist is right, because Global IR says each civilization has one view", why:"Global IR says the opposite: traditions are internally diverse."},
+     {t:"Chinese thought has nothing to say about world order", why:"Chinese scholars have developed several theories (tianxia, relational theory, moral realism). The problem is the sweeping claim."},
+     {t:"Only Western theories can describe Chinese policy", why:"Global IR argues that theories from many traditions can contribute. Chinese traditions are one example."}
+   ]},
+   {id:"e2u22-q65", lesson:"e2u22-l11", level:2, q:"Which detail would a Global IR reading of the ozone treaty bring forward?", options:[
+     {t:"An Egyptian scientist led the UN agency in charge, and developing countries won a fund", ok:true, why:"Right. Mostafa Tolba led the UN Environment Programme, and developing countries won extra time as well as a fund. Global IR asks who else shaped the outcome, beyond the most powerful states."},
+     {t:"The most powerful state’s firms had substitutes", why:"That is the realist reading."},
+     {t:"Yearly reports made cheating easy to spot", why:"That is the liberal reading."},
+     {t:"The words “ozone hole” made the danger easy for ordinary people everywhere to picture and fear", why:"That is a poststructural reading, about language."}
+   ]},
+   {id:"e2u22-q66", lesson:"e2u22-l11", level:3, q:"Mei wants to explain why two rival states keep building warships. Which plan fits the unit’s advice best?", options:[
+     {t:"Start with realism, then ask what other lenses notice and whose voice is missing", ok:true, why:"Right. Realism is strongest on arms races, but good analysts test it and add other lenses where they help."},
+     {t:"Use only Global IR, because it has now replaced all the other theories in the unit", why:"Global IR adds to other theories; it doesn’t replace them."},
+     {t:"Pick the lens she likes best and ignore the rest", why:"Liking a lens isn’t a test. Match the lens to the question, then check what it misses."},
+     {t:"Avoid theory, because the facts speak for themselves", why:"Everyone uses a lens, often without noticing. Choosing one on purpose is better."}
+   ]}
   ]
 });

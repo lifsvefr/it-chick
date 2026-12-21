@@ -1,1471 +1,1517 @@
-/* International Studies · Unit 15 · Development: ideas, measures and debates */
+/* International Studies · Unit 14 · Economics for international affairs */
 ICA.addUnit({
-  id:"e4u14", track:"e4", n:15, title:"Development: ideas, measures and debates", icon:"🌱",
-  blurb:"This unit covers development studies at seminar level. It asks what “development” means and how it is measured. The measures run from GDP and the international poverty line to Sen’s capabilities, the Human Development Index, multidimensional poverty and the “beyond GDP” agenda. It covers the rival theories, from modernization and dependency to post-development. It covers the East Asian developmental state and the Washington Consensus. It asks whether aid works, from the Sachs–Easterly debate to randomized trials and new donors. It ends with the deep causes of prosperity and inequality, told neutrally with the evidence on each side.",
+  id:"e4u14", track:"e4", n:14, title:"Economics for international affairs", icon:"📈",
+  blurb:"The economics toolkit that graduate programs in international affairs assume, built from zero with no equations. Learn how markets set prices, and what taxes, subsidies and price controls do. See how GDP, growth, inflation and jobs are measured, and why PPP and market exchange rates tell different stories. Then work out who gains and loses from trade and tariffs. Read the balance of payments and exchange rates, with the Asian crisis of 1997–98 as a case. Finally, read IMF and World Bank data like an analyst, with a dated comparison of two real economies.",
   goals:[
-    "Explain the difference between growth and human development, and use Sen’s capability approach to analyze a real case",
-    "Read the main development measures critically. These are GDP and GNI, the international poverty line, the HDI and the MPI. Use their current figures as of November 2026 and say what each one leaves out",
-    "Compare modernization, structuralist and dependency, world-systems and post-development theories. Include their key works and critics",
-    "Weigh the rival explanations of East Asia’s growth and the debate over the Washington Consensus and what replaced it",
-    "Assess the evidence and arguments on aid effectiveness, randomized trials and South–South cooperation. Do not take sides",
-    "Use the debates on institutions, geography and culture, and the evidence on global inequality, to argue a development question in a seminar"
+    "Use supply, demand and elasticity to predict what happens to prices and quantities. Do this when conditions change, and when governments tax, subsidize or cap prices",
+    "Explain how GDP is measured. Convert nominal figures into real ones. Read inflation and unemployment rates correctly",
+    "Choose between market exchange rates and purchasing power parity (PPP) for a comparison. Say why the choice changes the ranking of economies",
+    "Explain the gains from trade and the losers inside each country, and work out what a tariff or quota does to prices, imports, revenue and efficiency",
+    "Read a balance of payments, explain what moves exchange rates, compare fixed and floating regimes, and trace the economics of the 1997–98 Asian crisis",
+    "Find, check and compare IMF and World Bank figures (levels, growth rates, per person, real and nominal). Write a careful, dated paragraph about two economies"
   ],
   read:[
-    {book:"robeyns", where:"Chapter 2 “Core Ideas and the Framework” and Chapter 4 “Critiques and Debates”", note:"An open-access guide to the capability approach by one of its leading scholars. Read it alongside Lessons 1 and 5."},
-    {book:"hdr25", where:"The Overview, and the statistical annex tables on the HDI and its companion indices", note:"The 2025 edition of the report that introduced the HDI in 1990. A newer 2026 edition came out on December 1, 2026."},
-    {book:"eir", where:"Chapter 10 “Global Poverty and Wealth” (James Arvanitakis & David J. Hornsby)", note:"A short, free background chapter. The lessons go further; read it as a second voice."},
-    {book:"osecon", where:"Chapter 20 “Economic Growth” (especially 20.4 “Economic Convergence”) and Chapter 32, section 32.2 “Improving Countries’ Standards of Living”", note:"The economics behind growth and catching up, explained without heavy math."}
+    {book:"osecon", where:"Chapters 3 “Demand and Supply” and 5 “Elasticity”", note:"The micro foundations of Lesson 1, with many more examples. Its examples are mostly from the United States."},
+    {book:"osecon", where:"Chapters 19 “The Macroeconomic Perspective”, 21 “Unemployment” and 22 “Inflation”", note:"National accounts, unemployment and inflation for Lessons 2 and 5."},
+    {book:"osecon", where:"Chapters 23 “The International Trade and Capital Flows”, 29 “Exchange Rates and International Capital Flows”, 33 “International Trade” and 34 “Globalization and Protectionism”", note:"The open-economy chapters behind Lessons 3 and 4. Unit 15 cites them again for the politics."}
   ],
   lessons:[
   /* ===================== LESSON 1 ===================== */
-  {id:"e4u14-l1", title:"What “development” means: growth, freedom and measurement", minutes:60,
-   hook:{q:"In June 2025 the World Bank’s count of people in extreme poverty in 2022 rose from about 713 million to about 838 million, without anyone’s life changing. Why?", options:["A famine struck several countries in 2025","The World Bank adopted new price data and raised its poverty line from $2.15 to $3.00 a day","Population growth was revised sharply upward","Several countries stopped sending data"], answer:1, reveal:"**The measuring stick changed.** New 2021 price comparisons and updated national poverty lines in the poorest countries moved the international line from $2.15 to $3.00 a day. About 125 million more people fell below it for the same year. Measures are not neutral windows on reality: they embody choices about what development is. This lesson looks at those choices, from GDP to capabilities."},
+  {id:"e4u14-l1", title:"Markets and prices: supply, demand and what governments do", minutes:60,
+   hook:{q:"Many governments keep fuel prices below what fuel costs to supply. According to the IMF, how much did these **explicit** fossil-fuel subsidies cost worldwide in 2022?", options:["About 13 billion dollars","About 130 billion dollars","About 1.3 trillion dollars","About 13 trillion dollars"], answer:2, reveal:"**About 1.3 trillion dollars**, after more than doubling, according to the IMF’s 2023 update. Counting unpriced pollution as well, the IMF’s wider measure reached about 7 trillion dollars, or 7.1% of world GDP. Holding a price down is one of the most common things governments do, and one of the most debated. This lesson gives you the tools to see what it does: supply, demand and elasticity."},
    goals:[
-     "Distinguish economic growth from development, and say what GDP and GNI measure and miss",
-     "Explain Sen’s capability approach: resources, conversion factors, capabilities, functionings and agency",
-     "Describe how the HDI is built, why Mahbub ul Haq designed it, and its main critiques",
-     "Apply the international poverty line and the Multidimensional Poverty Index correctly. Use current figures",
-     "Summarize the “beyond GDP” agenda as of November 2026"
+     "Explain demand, supply and market equilibrium with an example",
+     "Tell a shift of a curve from a movement along it, and predict the effect of a shock in four steps",
+     "Use price elasticity to explain why some prices swing wildly and who bears a tax",
+     "Predict what taxes, subsidies, price ceilings and price floors do, and who gains and loses",
+     "Describe how mainstream and heterodox economists differ about markets, with named works"
    ],
    learn:[
-    {h:"Development of what, and for whom?", body:[
-      {lead:"Two countries have the same income per person. In one, most children finish secondary school and people live into their late seventies. In the other, many children leave school early and life is much shorter. Are they equally “developed”?"},
-      "For most of the twentieth century the answer was, roughly, yes. Development meant [[economic-growth|economic growth]], which is a rising output of goods and services per person. The primer introduced a different answer. It was Amartya Sen’s idea of development as freedom, with the [[human-development-index|Human Development Index]] (see {{development-ir}} and {{measuring-inequality}}). This unit takes the argument to seminar level.",
-      "Keep three questions apart. **What is development?** (a definition, which is partly a value judgment). **How do we measure it?** (indicators, each with blind spots). **What causes it?** (theories, Lessons 2 to 5). Many seminar arguments go wrong because people answer the third question while disagreeing, without noticing, about the first.",
-      {key:"Every development measure is a theory of the good life in disguise. Ask what it counts, what it leaves out, and who chose."}
+    {h:"Why prices matter in world politics", body:[
+      {lead:"A drought in a rice-growing region. A war that closes a shipping lane. A government that caps the price of bread. Each one moves prices, and prices move politics."},
+      "Graduate programs in international affairs expect you to follow arguments that start from a price. Why did a fuel subsidy reform bring people into the streets? Why does an export ban in one country raise food bills in another? Why do sanctions on an oil exporter change gas prices on the other side of the world? This lesson builds the tool behind all of these: a model of how buyers and sellers meet in a market.",
+      "A [[market-economics|market]] is any arrangement in which buyers and sellers trade a good or service, from a village fish market to the global oil market. The Austrian economist Friedrich Hayek argued in “The Use of Knowledge in Society” (1945) that prices act as signals. A rising price tells millions of people, who never meet, that something has become scarcer. They should use it carefully or produce more of it. Economists of many schools accept the signaling idea. They disagree about how well markets work without help, which we come back to at the end.",
+      {key:"A price is a signal of scarcity. When something stops a price from moving, the scarcity does not disappear; it shows up somewhere else."}
     ]},
-    {h:"Growth as development, and its limits", body:[
-      "[[gdp|Gross domestic product]] (GDP) is the market value of final goods and services produced in a country in a year. [[gni|Gross national income]] (GNI) adds income residents earn abroad and subtracts income sent out. The World Bank’s income groups use GNI per person. Both are averages, measured in money. Unit 14 shows how these totals are built ({{national-accounts-gdp}}) and why comparing them across countries depends on whether you convert at market exchange rates or PPP ({{ppp-vs-market-rates}}).",
-      "The case for growth is strong. Poverty fell fastest where economies grew fastest, in East and then South Asia. David Dollar and Aart Kraay’s much-cited paper “Growth Is Good for the Poor” (2002) found that, on average across countries, incomes of the poorest fifth rose in step with average incomes. Growth also pays for schools, clinics and pensions.",
-      "The case against equating the two is just as old. Simon Kuznets built the first US national accounts. In his 1934 report to the US Senate, he warned that the welfare of a nation can scarcely be inferred from a measure of national income. GDP counts output, not who gets it. It ignores unpaid care work, mostly done by women. It counts the cleanup after a disaster as a gain. And it says nothing about depleting forests, fish or the climate.",
-      "One of Sen’s best-known illustrations in *Development as Freedom* (1999) is about survival. He noted that African American men in the United States were far richer in income than people in China or the Indian state of Kerala. Yet, he pointed out, they had a lower chance of reaching advanced ages than men there. Income was not turning into the most basic freedom, staying alive."
-    ]},
-    {h:"Sen’s capability approach", body:[
-      "Amartya Sen ({{amartya-sen}}) received the 1998 economics Nobel prize for contributions to welfare economics. He built the [[capability|capability]] approach from the late 1970s. His main works are *Commodities and Capabilities* (1985) and *Development as Freedom* (1999). Its vocabulary is now standard in seminars:",
+    {h:"Demand, supply and equilibrium", body:[
+      "**[[demand-economics|Demand]]** is how much buyers want to buy at each possible price, holding everything else constant (economists say [[ceteris-paribus|*ceteris paribus*]]). The **law of demand** says that, other things equal, people buy less of a good when its price rises. **[[supply-economics|Supply]]** is how much sellers want to sell at each price; at higher prices producing more becomes worthwhile, so the quantity supplied rises.",
       {table:[
-        ["Term","Meaning","Example"],
-        ["Resources (means)","Income, goods, services","A bicycle; a school place"],
-        ["[[conversion-factor|Conversion factors]]","Personal, social and environmental conditions that turn resources into freedoms","Health; roads; norms about who may ride"],
-        ["[[capability|Capabilities]]","Real freedoms: the combinations of beings and doings a person could achieve","Being able to reach the market or attend school"],
-        ["[[functioning|Functionings]]","What a person actually is and does","Riding to market today; being literate"],
-        ["Agency","The freedom to pursue goals one has reason to value, including for others","Choosing to fast, or to campaign"]
+        ["Price of rice (per kg)","Buyers want (tonnes)","Sellers offer (tonnes)","Result"],
+        ["0.80","140","60","Shortage of 80"],
+        ["1.00","120","80","Shortage of 40"],
+        ["1.20","100","100","Equilibrium"],
+        ["1.40","80","120","Surplus of 40"],
+        ["1.60","60","140","Surplus of 80"]
       ]},
-      "For Sen, development is the **expansion of capabilities** (what people are really able to do and be). Freedom is both its end and its main means. He named five instrumental freedoms that reinforce each other. They are political freedoms, economic facilities, social opportunities (such as schooling and health care), transparency guarantees and protective security.",
-      {fig:'<svg viewBox="0 0 340 420"><defs><marker id="e4u14-l1-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-soft" x="20" y="10" width="300" height="58" rx="8" stroke-width="2"/><text x="170" y="34" text-anchor="middle">Resources</text><text class="s" x="170" y="54" text-anchor="middle">income, goods and services</text><path class="d-ink" d="M60 70 V114" stroke-width="2" marker-end="url(#e4u14-l1-a)"/><text class="s" x="76" y="88">conversion factors: personal,</text><text class="s" x="76" y="104">social and environmental</text><rect class="d-gold" x="20" y="120" width="300" height="58" rx="8" stroke-width="2"/><text x="170" y="144" text-anchor="middle">Capabilities</text><text class="s" x="170" y="164" text-anchor="middle">real freedoms: what you can be and do</text><path class="d-ink" d="M60 180 V224" stroke-width="2" marker-end="url(#e4u14-l1-a)"/><text class="s" x="76" y="206">choice: the person’s agency</text><rect class="d-sage" x="20" y="230" width="300" height="58" rx="8" stroke-width="2"/><text x="170" y="254" text-anchor="middle">Functionings</text><text class="s" x="170" y="274" text-anchor="middle">what you actually are and do</text><rect class="d-panel" x="20" y="304" width="300" height="108" rx="8"/><text class="s" x="32" y="326">Example: a bicycle is a resource. It gives</text><text class="s" x="32" y="344">mobility only if the rider is healthy, there</text><text class="s" x="32" y="362">are roads and norms let her ride. Being able</text><text class="s" x="32" y="380">to reach the market is a capability; riding</text><text class="s" x="32" y="398">there today is a functioning.</text></svg>', alt:"Three boxes stacked from top to bottom with arrows between them. Resources (income, goods and services) lead, through conversion factors that are personal, social and environmental, to capabilities, the real freedoms of what you can be and do. Capabilities lead, through the person’s choice or agency, to functionings, what you actually are and do. A panel below gives an example: a bicycle is a resource; it gives mobility only if the rider is healthy, there are roads and norms let her ride; being able to reach the market is a capability; riding there today is a functioning.", cap:"The capability approach separates means (resources) from ends (capabilities and functionings). Conversion factors explain why equal incomes can mean unequal freedoms."},
-      "Two debates follow. Martha Nussbaum (*Women and Human Development*, 2000; *Creating Capabilities*, 2011) proposed a list of ten central capabilities as a basis for constitutional guarantees. Her list runs from life and bodily health to play and control over one’s environment. Sen refuses to fix a list, arguing that public reasoning in each society should choose. Scholars working within the approach, such as Ingrid Robeyns, note the cost of that openness. In their view, the approach is a framework, not a full theory, and needs to be specified before it can guide a study.",
-      {ex:"**Task:** Priya and Tomás live in the same town and earn the same income. Priya uses a wheelchair; the town’s buses have steps and the clinic is up a hill. Tomás has no disability. Use the {{capability-approach|capability approach}} to compare their development.\n1. First I compare **resources**, because that is where a GDP-style view stops. Equal incomes: on that measure, they are equally well off.\n2. Next I list **conversion factors** in all three kinds. Personal: Priya’s impairment. Environmental and social: buses with steps, a clinic on a hill, and, suppose, employers who assume a wheelchair user cannot do office work.\n3. Then I ask what **capabilities** each has: the real freedom to reach work, see a doctor or join a community meeting. Tomás can do all three; Priya can reach the clinic only with paid help, which uses part of her income.\n4. Then I look at **functionings**, what each actually does. If Tomás chooses not to attend meetings, that is his choice; if Priya cannot attend, that is a capability shortfall.\n5. Finally I draw the policy implication. Equalizing income would not equalize freedoms; low-floor buses or a ramp would expand Priya’s capabilities at a modest cost.\n**Result:** “Priya and Tomás have equal incomes but unequal capabilities, because of personal and environmental conversion factors. On Sen’s view she is less developed in the sense that matters, and the best remedy is to change those factors, not only her income.”\n**Common mistake:** treating “capabilities” as a fancy word for skills. A capability is a real **freedom**: what a person could do or be, given their resources and circumstances.", label:"Example: the capability lens on two neighbors"}
+      "In this invented weekly rice market, only one price clears the market: at 1.20 a kilogram, buyers want exactly what sellers offer. That is the [[market-equilibrium|equilibrium]]. Below it there is a [[shortage|shortage]]: lines form and sellers find they can charge more. Above it there is a [[market-surplus|surplus]]: unsold rice piles up and sellers cut prices. Either way the price is pushed toward 1.20.",
+      {fig:'<svg viewBox="0 0 340 384"><path class="d-ink" d="M50 20 V290 H326" fill="none" stroke-width="2"/><path class="d-rose" d="M70 50 L300 260" fill="none" stroke-width="3"/><path class="d-sage" d="M70 260 L300 50" fill="none" stroke-width="3"/><path class="d-soft" d="M50 155 H185" fill="none" stroke-width="1.5" stroke-dasharray="4 4"/><path class="d-ink" d="M50 210 H322" fill="none" stroke-width="2" stroke-dasharray="7 4"/><circle class="d-inkf" cx="185" cy="155" r="5"/><text x="180" y="138">E</text><text x="56" y="16">Price</text><text x="326" y="310" text-anchor="end">Quantity</text><text x="306" y="272">D</text><text x="306" y="50">S</text><text class="s" x="8" y="160">1.20</text><text class="s" x="8" y="215">1.00</text><text class="s" x="262" y="204">Ceiling</text><path class="d-ink" d="M125 226 V234 H245 V226" fill="none" stroke-width="1.5"/><text class="s" x="185" y="252" text-anchor="middle">Shortage: 40 t</text><text class="s" x="10" y="334">E: equilibrium, 1.20 a kg and 100 tonnes.</text><text class="s" x="10" y="352">At a ceiling of 1.00, buyers want 120 t</text><text class="s" x="10" y="370">but sellers offer only 80 t.</text></svg>', alt:"A supply and demand graph. Price is on the vertical axis and quantity on the horizontal axis. The demand line D slopes down from top left to bottom right; the supply line S slopes up from bottom left to top right. They cross at point E, the equilibrium, at a price of 1.20. A dashed horizontal line marks a price ceiling at 1.00, below E. At that price the demand line is far to the right of the supply line; a bracket between them is labeled shortage of 40 tonnes.", cap:"The rice market from the table. A ceiling below the equilibrium price creates a shortage, because buyers want more and sellers offer less."}
     ]},
-    {h:"From an idea to an index: Haq and the HDI", body:[
-      "The Pakistani economist {{mahbub-ul-haq|Mahbub ul Haq}} turned the idea into a tool. His team at the UN Development Programme published the first [[human-development-report|Human Development Report]] in 1990. It states that “human development is a process of enlarging people’s choices”. Haq wanted a single number simple enough to compete with GDP for headlines.",
-      "The HDI today combines three dimensions. The first is a long and healthy life (life expectancy at birth). The second is knowledge (mean years of schooling of adults and expected years of schooling of children). The third is a decent standard of living (the logarithm of GNI per person, in PPP dollars). Since 2010 the three normalized indices have been combined by a **geometric mean**. This means a very low score in one dimension can’t be fully offset by a high score in another.",
-      "Critics raise three points. The weights and caps are arbitrary; Martin Ravallion showed that they imply contestable trade-offs, for example between longevity and income. The three components are highly correlated with income, so the HDI adds less than it seems. And it leaves out freedom, inequality and environmental damage, which UNDP partly answers with companion indices (inequality-adjusted, gender-related and planetary pressures-adjusted). Defenders reply that the HDI did what Haq intended: it changed the conversation.",
-      "The latest edition is the *Human Development Report 2026*, “Thriving Together: Advancing Human Development on a Shared Path for People and Nature” (December 1, 2026). The one before it was the *Human Development Report 2025*, “A matter of choice: People and possibilities in the age of AI” (May 2025)."
-    ]},
-    {h:"Counting the poor: lines and dimensions", body:[
-      "The primer showed how to apply the [[international-poverty-line|international poverty line]] in [[purchasing-power-parity|PPP]] dollars. Its history matters for seminars: each new round of global price data has moved it.",
-      {fig:'<svg viewBox="0 0 340 340"><text x="170" y="20" text-anchor="middle">The World Bank’s extreme poverty line</text><text x="10" y="55">1990</text><rect class="d-soft" x="70" y="40" width="70" height="20" rx="3" stroke-width="2"/><text class="s" x="70" y="76">$1.00 a day · 1985 PPP</text><text x="10" y="107">2008</text><rect class="d-soft" x="70" y="92" width="88" height="20" rx="3" stroke-width="2"/><text class="s" x="70" y="128">$1.25 a day · 2005 PPP</text><text x="10" y="159">2015</text><rect class="d-lup" x="70" y="144" width="133" height="20" rx="3" stroke-width="2"/><text class="s" x="70" y="180">$1.90 a day · 2011 PPP</text><text x="10" y="211">2022</text><rect class="d-lup" x="70" y="196" width="151" height="20" rx="3" stroke-width="2"/><text class="s" x="70" y="232">$2.15 a day · 2017 PPP</text><text x="10" y="263">2025</text><rect class="d-gold" x="70" y="248" width="210" height="20" rx="3" stroke-width="2"/><text class="s" x="70" y="284">$3.00 a day · 2021 PPP (current)</text><text class="s" x="170" y="312" text-anchor="middle">Each line is in its own round of PPP dollars,</text><text class="s" x="170" y="328" text-anchor="middle">so the numbers are not directly comparable.</text></svg>', alt:"Five horizontal bars of increasing length, one for each year the World Bank set a new extreme poverty line: 1990, one dollar a day in 1985 PPP; 2008, 1.25 dollars in 2005 PPP; 2015, 1.90 dollars in 2011 PPP; 2022, 2.15 dollars in 2017 PPP; 2025, 3.00 dollars in 2021 PPP, the current line. A note says each line is in its own round of PPP dollars, so the numbers are not directly comparable.", cap:"Simplified: an interim line of about $1.08 (1993 PPP) around 2000 is left out. Each rise reflects new price data and, in 2025, also higher national poverty lines in the poorest countries."},
-      "In June 2025 the Bank set the line at **$3.00 a day in 2021 PPP dollars**, the rounded median of national poverty lines in 23 low-income countries. It set higher lines of $4.20 and $8.30 for lower-middle and upper-middle-income countries. Its September 2026 update estimates that about **824 million people (10.1%) lived in extreme poverty in 2024**, with a nowcast of 9.8% for 2026. Its *Poverty, Prosperity and Planet Report 2026* warns that progress has stalled. The Bank also tracks a [[societal-poverty-line|societal poverty line]] that rises with a country’s median income, and a “prosperity gap” measured against $28 a day.",
-      "Money lines miss deprivations that money can’t easily buy. The global [[multidimensional-poverty-index|Multidimensional Poverty Index]] (MPI) was built by Sabina Alkire and colleagues at Oxford with UNDP and first published in 2010. It counts ten indicators at the household level:",
+    {h:"Shifts and movements: four steps", body:[
+      "The most common beginner’s mistake is to confuse a **movement along** a curve with a **shift of** the curve. A change in the good’s own price moves you along the demand curve. A change in anything else that affects buyers (income, tastes, the price of a substitute, population, expectations) shifts the whole curve. The same goes for supply: costs, technology, weather, the number of sellers and taxes shift it.",
+      "OpenStax’s *Principles of Economics* teaches a four-step method that works on any news story. (1) Draw the market before the event. (2) Decide whether the event shifts demand, supply or both. (3) Decide which way. (4) Compare the new equilibrium with the old.",
       {table:[
-        ["Dimension (weight)","Indicators"],
-        ["Health (1/3)","Nutrition; child mortality"],
-        ["Education (1/3)","Years of schooling; school attendance"],
-        ["Living standards (1/3)","Cooking fuel; sanitation; drinking water; electricity; housing; assets"]
+        ["Event","What shifts","New price","New quantity"],
+        ["Drought cuts the rice harvest","Supply, to the left","Up","Down"],
+        ["Incomes rise and people buy more meat","Demand for meat, to the right","Up","Up"],
+        ["A new solar panel technology cuts costs","Supply, to the right","Down","Up"],
+        ["A rumor that coffee causes illness","Demand, to the left","Down","Down"]
       ]},
-      "A person is MPI-poor if deprived in at least a third of the weighted indicators. The index multiplies the **incidence** (H, the share who are poor) by the **intensity** (A, the average share of indicators in which poor people are deprived): MPI = H × A. The 2026 global MPI (October 2026) finds **1.2 billion people, 18.9%** of 6.3 billion in 108 countries, in acute multidimensional poverty. Money-poor and MPI-poor people overlap only partly. This is why both are measured.",
-      {warn:"Don’t compare a poverty count made on one line or PPP round with a count made on another. Ask for the line, the price base and the year of the data."},
-      {ex:"**Task:** a village of four households (18 people) is surveyed on the ten MPI indicators. Compute its MPI.\n1. First I set the **weights**, because the MPI is a weighted count. Health and education indicators weigh 1/6 each (two per dimension); the six living-standard indicators weigh 1/18 each.\n2. Next I score each household by adding the weights of its deprivations.\n• A (4 people): nutrition (1/6), cooking fuel and sanitation (2/18) = **0.28**.\n• B (5 people): years of schooling and nutrition (2/6), cooking fuel and electricity (2/18) = **0.44**.\n• C (3 people): child mortality, school attendance and years of schooling (3/6), water, sanitation and housing (3/18) = **0.67**.\n• D (6 people): cooking fuel, sanitation, housing and assets (4/18) = **0.22**.\n3. Then I apply the **poverty cut-off** of one-third (0.33). B and C are MPI-poor; A and D are deprived but not poor. Everyone in a poor household counts as poor.\n4. Then I compute **incidence**: H = (5 + 3) ÷ 18 = **44.4%**.\n5. Then **intensity**, the average score among the poor: A = (5 × 0.44 + 3 × 0.67) ÷ 8 = **52.8%**.\n6. Finally MPI = H × A = 0.444 × 0.528 = **0.235**.\n**Result:** “44% of the village is multidimensionally poor, deprived on average in just over half of the weighted indicators (MPI = 0.235). Household D is not counted as poor, a reminder that the cut-off is a choice.”\n**Common mistake:** reporting H alone. Two villages with the same headcount can differ in intensity, and policies that reduce intensity lower the MPI even before anyone crosses the line.", label:"Example: computing an MPI (invented figures)"}
+      {warn:"“Higher prices reduce demand” is sloppy. Higher prices reduce the **quantity demanded**, a movement along the curve. “Demand fell” means the whole curve moved, for a reason other than the price."}
     ]},
-    {h:"Beyond GDP, as of November 2026", body:[
-      "The search for better compasses has a long history. Bhutan’s fourth king is credited with the idea of [[gross-national-happiness|Gross National Happiness]] in the 1970s. Bhutan’s 2008 constitution asks the state to promote conditions for it. In 2009 the [[stiglitz-sen-fitoussi-commission|Stiglitz–Sen–Fitoussi Commission]], set up by France’s president, recommended dashboards of well-being and sustainability alongside GDP.",
-      "The UN took the idea up in the Pact for the Future (2024; see {{pact-for-the-future}}). On May 7, 2026, the Secretary-General’s independent High-Level Expert Group on Beyond GDP presented its report, *Counting what counts: A compass of progress for people and planet*. The group, co-chaired by Kaushik Basu and Nora Lustig, proposed a dashboard of 31 indicators, about half drawn from the SDGs. Intergovernmental consultations followed. An elements paper was finalized in September 2026, and governments remain divided over whether the framework should include a single headline number.",
-      "Skeptics argue that dashboards spread attention thinly and that no single rival number has dethroned GDP because GDP answers a narrower question well. Supporters reply that what is measured is what gets managed. They add that GDP alone rewards depleting nature (Unit 17 takes up the environmental side; Unit 18 the SDG indicators).",
-      {terms:["economic-growth","gdp","gni","capability","functioning","conversion-factor","human-development","human-development-report","multidimensional-poverty-index","poverty-headcount","societal-poverty-line","gross-national-happiness","stiglitz-sen-fitoussi-commission"]}
+    {h:"Elasticity: how strongly people respond", body:[
+      "Supply and demand tell you the direction of a change; [[price-elasticity-of-demand|elasticity]] tells you its size. The price elasticity of demand compares the percentage change in quantity with the percentage change in price. If a 10% rise in bus fares cuts rides by 3%, the elasticity is 3 ÷ 10 = 0.3 (economists usually drop the minus sign). Below 1, demand is **inelastic**: people keep buying. Above 1, it is **elastic**: they switch or go without.",
+      "Demand is inelastic for necessities with few substitutes, such as staple food, fuel and medicines, especially in the short run. It is elastic for luxuries and for goods with close substitutes, such as one brand of soft drink. Supply has an elasticity too: oil fields, harvests and factories can’t expand overnight, so supply is often inelastic in the short run.",
+      "This explains a pattern you will meet again and again in international affairs. When both demand and supply are inelastic, a small shock produces a **large** price swing. A modest cut in world oil output, or a few export bans on wheat, can send prices up by far more than the quantity lost. It also explains why a seller facing inelastic demand earns **more** revenue when the price rises. In the bus example, a 10% fare rise with only 3% fewer riders brings in more money.",
+      {ex:"A city raises its bus fare from 1.00 to 1.20, a 20% rise. Daily rides fall from 50,000 to 47,000, a 6% fall. Elasticity = 6 ÷ 20 = **0.3**, inelastic. Fare revenue rises from 50,000 to 47,000 × 1.20 = **56,400** a day.", label:"Example (invented figures)"}
+    ]},
+    {h:"Taxes and subsidies: who really pays?", body:[
+      "A tax on a good drives a wedge between what buyers pay and what sellers keep. Who bears the burden, the [[tax-incidence|tax incidence]], does not depend on who hands the money to the government. It depends on elasticities: **the side of the market that is less able to walk away pays more**.",
+      {ex:"Before a tax, fuel sells at 1.00 a liter and 100 million liters are sold. The government adds a tax of 0.30 a liter. Buyers, who have few alternatives, now pay 1.24; sellers keep 0.94. Buyers bear 0.24 of the 0.30 (80%) and sellers 0.06 (20%). Sales fall to 90.4 million liters, and the tax raises 0.30 × 90.4 = 27.1 million.", label:"Example: tax incidence (invented figures)"},
+      "The trades that no longer happen are a loss to both sides that nobody collects as revenue: economists call it the [[deadweight-loss|deadweight loss]]. In the example, the 9.6 million liters no longer sold were worth more to buyers than they cost to produce.",
+      "A [[subsidy-economics|subsidy]] is a tax in reverse: the government pays part of the price, so buyers pay less, sellers receive more and more is traded. Subsidies can serve real goals, such as cheap food for the poor or support for new clean-energy industries. Their costs are budgetary: money not spent on schools or clinics. They are also distributive. The IMF notes that fuel subsidies benefit rich households more than poor ones, because the rich use more fuel. That is why removing a subsidy is so politically hard, and why governments that do it often pair it with cash transfers to poorer households."
+    ]},
+    {h:"Price ceilings and floors", body:[
+      "Governments sometimes set prices directly. A [[price-ceiling|price ceiling]] is a legal maximum, such as a cap on rents, bread or fuel. If it is set below the equilibrium, it creates a shortage, as in the diagram above. At 1.00 a kilogram, buyers want 120 tonnes but sellers offer 80. Shortages are rationed in other ways: lines, connections, black markets, falling quality.",
+      "A [[price-floor|price floor]] is a legal minimum, such as a guaranteed price for farmers or a minimum wage. Set above the equilibrium, it creates a surplus. Think of unsold grain that the state must buy and store, as with Europe’s farm price supports in past decades. In the simplest model of a minimum wage, the surplus is workers who want jobs but can’t find them.",
+      "The simple model is a starting point, not the last word. David Card and Alan Krueger studied fast-food restaurants in New Jersey and Pennsylvania (*American Economic Review*, 1994). They found no fall in employment after a minimum-wage rise. Card shared the 2021 economics Nobel prize partly for such work. One explanation they discussed: employers with power to set wages (economists call this monopsony) do not behave as in the textbook diagram. Not everyone agreed. David Neumark and William Wascher (*American Economic Review*, 2000) re-examined the case with payroll records and found job losses, and the debate continues. Rent control shows the other side of the caution. Rebecca Diamond, Tim McQuade and Franklin Qian (*American Economic Review*, 2019) studied San Francisco’s expansion of rent control. It helped sitting tenants stay, but landlords cut the supply of rental housing. Evidence, not the diagram alone, decides each case."
+    ]},
+    {h:"Markets and their critics", body:[
+      "Most economists teach that competitive markets use resources efficiently, and that interventions should target a specific problem. Economists themselves name cases of [[market-failure|market failure]]. These include [[externality|externalities]] such as pollution (Unit 17), [[public-good|public goods]] that markets under-supply, firms with market power, and missing information. Seminars also meet older and wider critiques:",
+      {table:[
+        ["View","Claim about markets","Names to know"],
+        ["Mainstream (neoclassical)","Prices coordinate well; fix specific failures","Most textbooks, e.g. OpenStax"],
+        ["Austrian","Prices carry knowledge no planner has","Hayek 1945"],
+        ["Keynesian","Whole economies can get stuck with idle workers","Keynes, *General Theory* (1936)"],
+        ["Institutional and Polanyian","Markets are built by states and embedded in society","Polanyi, *The Great Transformation* (1944)"],
+        ["Behavioral","People don’t always choose as the model assumes","Kahneman; Thaler (Nobel 2017)"]
+      ]},
+      "Karl Polanyi’s idea of the [[double-movement|double movement]], society pushing back against unregulated markets, returns in Unit 15 on political economy. In a seminar, use supply and demand as a tool for predicting effects. When you judge whether an intervention is wise, say which school’s assumptions you rely on.",
+      {terms:["market-economics","demand-economics","supply-economics","ceteris-paribus","market-equilibrium","shortage","market-surplus","price-elasticity-of-demand","tax-incidence","deadweight-loss","subsidy-economics","price-ceiling","price-floor","market-failure","public-good"]}
     ]}
    ],
    try:[
-    {id:"e4u14-l1-x1", type:"mcq", q:"Hana compares two countries with the same GNI per person. In one, life expectancy is nine years higher. Which statement fits the lesson best?", options:[
-      {t:"Income is a means; how far it becomes longer lives depends on other conditions", ok:true, why:"Right: conditions such as health systems and who gets the income. That is the core of the capability approach, and the reason the HDI adds health and education to income."},
-      {t:"The measurements must be wrong, because equal income always means equal development", why:"That assumes what is in question. Countries with similar incomes really do differ widely in health and schooling."},
-      {t:"The country with longer lives must have higher GDP growth", why:"Growth rates and income levels are different things, and neither guarantees longer lives."},
-      {t:"Life expectancy is not a development indicator", why:"It is one of the HDI’s three dimensions and one of Sen’s favorite examples of a basic capability."}
+    {id:"e4u14-l1-x1", type:"number", q:"Use the rice table in the lesson. The government sets a **price ceiling of 0.80** a kilogram. How many tonnes is the shortage?", answer:80, tol:0, unit:"tonnes", why:"At 0.80, buyers want 140 tonnes and sellers offer 60. The shortage is 140 − 60 = 80 tonnes. A lower ceiling makes the shortage bigger, because it raises the quantity demanded and cuts the quantity supplied at the same time.", wrongs:[
+      {v:40, tol:0, why:"40 tonnes is the shortage at a ceiling of 1.00. At 0.80 the gap is wider."},
+      {v:60, tol:0, why:"60 tonnes is what sellers offer at 0.80, not the gap between buyers and sellers."},
+      {v:140, tol:0, why:"140 tonnes is what buyers want at 0.80. Subtract what sellers offer."}
     ]},
-    {id:"e4u14-l1-x2", type:"sort", q:"In the capability approach, is each item a **resource**, a **capability** or a **functioning**?", buckets:["Resource (means)","Capability (real freedom)","Functioning (achieved)"], items:[
-      {t:"A monthly cash transfer of a fixed amount", b:0, why:"Money is a means; what it becomes depends on conversion factors."},
-      {t:"Being able to attend secondary school if she chooses", b:1, why:"A real, effective opportunity: a capability."},
-      {t:"Being well nourished this year", b:2, why:"A state of being actually achieved: a functioning."},
-      {t:"A sack of rice from a food bank", b:0, why:"A good, so a resource; whether it becomes being well nourished depends on conversion factors such as health and cooking fuel."},
-      {t:"Being free to take part in the life of the community", b:1, why:"An opportunity the person may or may not use: a capability."},
-      {t:"Voting in last month’s election", b:2, why:"Something actually done: a functioning (the freedom to vote is the capability)."}
+    {id:"e4u14-l1-x2", type:"sort", q:"Each event hits one market. Does it shift **demand** or **supply** in that market?", buckets:["Shifts demand","Shifts supply"], items:[
+      {t:"Floods destroy part of the wheat harvest (market: wheat)", b:1, why:"Weather changes how much sellers can offer at each price."},
+      {t:"Incomes rise in a large country that eats more meat as it gets richer (market: meat)", b:0, why:"Income changes how much buyers want at each price."},
+      {t:"A cheaper way to make batteries is invented (market: batteries)", b:1, why:"Lower production costs let sellers offer more at each price."},
+      {t:"The price of tea rises (market: coffee, a substitute)", b:0, why:"A more expensive substitute makes buyers want more coffee at every coffee price."},
+      {t:"A new tax is charged to every seller per liter of fuel (market: fuel)", b:1, why:"A tax on sellers raises their cost of supplying each liter, shifting supply."},
+      {t:"Tourists stop visiting after a travel warning (market: hotel rooms)", b:0, why:"Fewer would-be buyers shift demand for rooms to the left."}
     ]},
-    {id:"e4u14-l1-x3", type:"mcq", q:"Why has the HDI combined its three dimension indices with a geometric mean since 2010, rather than a simple average?", options:[
-      {t:"So that a very low score in one dimension can’t be fully offset by a high score in another", ok:true, why:"Right. With a geometric mean, a country with high income but very poor health scores lower than a simple average would give it."},
-      {t:"To give income twice the weight of health and education", why:"The three dimensions are treated symmetrically; income is already logged to reduce its weight."},
-      {t:"Because geometric means are always higher, making progress look better", why:"A geometric mean is never higher than the simple average of the same numbers."},
-      {t:"To add inequality and the environment to the index", why:"Companion indices handle those (the inequality-adjusted and planetary pressures-adjusted HDIs). The mean does not."}
+    {id:"e4u14-l1-x3", type:"mcq", q:"A country’s newspapers write: “Higher bread prices reduced demand for bread.” What is the most precise correction?", options:[
+      {t:"Higher prices reduced the **quantity demanded**, not demand", ok:true, why:"Right: a movement along the demand curve, not a shift of it. The good’s own price moves you along the curve. “Demand fell” would mean the curve itself moved for some other reason, such as lower incomes."},
+      {t:"Higher prices increased demand, because people expect prices to rise further", why:"Expectations can shift demand, but nothing in the sentence suggests that, and it contradicts the law of demand as stated."},
+      {t:"Prices cannot affect demand at all; only incomes can", why:"Prices do affect how much people buy. The point is the vocabulary: a price change moves you along the curve."},
+      {t:"The sentence is correct as written", why:"It mixes up a movement along the curve with a shift of the curve, the most common mistake in reading markets."}
     ]},
-    {id:"e4u14-l1-x4", type:"match", q:"Match each measure to what it counts.", pairs:[
-      ["International poverty line","Whether a person’s daily consumption or income is below $3.00 in 2021 PPP dollars","The World Bank’s extreme poverty line since June 2025."],
-      ["Multidimensional Poverty Index","Overlapping household deprivations in health, education and living standards","Ten indicators; poor if deprived in a third or more of them (weighted)."],
-      ["Human Development Index","A country’s average achievement in health, knowledge and living standards","Three dimensions combined by a geometric mean."],
-      ["GNI per person","Average income of a country’s residents in money terms","The basis of the World Bank’s income groups."],
-      ["Societal poverty line","A poverty line that rises with a country’s median income","It reflects the idea that needs grow as societies get richer."]
+    {id:"e4u14-l1-x4", type:"number", q:"Invented figures: a government raises the price of subsidized cooking gas by 25%. Households cut their use by 5%. What is the **price elasticity of demand**? (Ignore the minus sign.)", answer:0.2, tol:0.005, unit:"", why:"Elasticity = percentage change in quantity ÷ percentage change in price = 5 ÷ 25 = **0.2**. Demand is very inelastic: households keep cooking, so the price rise mostly raises their spending rather than cutting their use.", wrongs:[
+      {v:5, tol:0, why:"You divided the price change by the quantity change (25 ÷ 5). Put the quantity change on top."},
+      {v:20, tol:0, why:"20 is the difference between the two percentages, not their ratio."},
+      {v:0.05, tol:0.001, why:"0.05 is the 5% change in quantity written as a decimal. Divide it by the 25% change in price."}
     ]},
-    {id:"e4u14-l1-x5", type:"number", q:"In a district survey, 30% of people are multidimensionally poor (H), and on average they are deprived in 50% of the weighted indicators (A). What is the district’s MPI value? (Give it as a decimal between 0 and 1.)", answer:0.15, tol:0.005, unit:"", why:"MPI = H × A = 0.30 × 0.50 = **0.15**. The index rises if more people are poor (H) or if the poor are more deprived (A), which is why it is called an adjusted headcount.", wrongs:[
-      {v:0.8, tol:0.005, why:"That adds H and A (0.30 + 0.50). The MPI multiplies them."},
-      {v:15, tol:0.5, why:"That mixes a percentage with a decimal (30 × 0.5). Use 0.30 × 0.50."},
-      {v:0.6, tol:0.005, why:"That divides H by A (0.30 ÷ 0.50). The formula multiplies incidence by intensity."}
-    ], hint2:"Write both as decimals, then multiply."},
-    {id:"e4u14-l1-x6", type:"spot", q:"A news story reports the World Bank’s poverty update. Tap each sentence that is **wrong or misleading**.", ask:"wrong or misleading", parts:[
-      {t:"The World Bank now draws the extreme poverty line at $3.00 a day.", flag:false, why:"Correct, since June 2025, in 2021 PPP dollars."},
+    {id:"e4u14-l1-x5", type:"mcq", q:"Two goods face the same new tax per unit. In both markets, sellers find it hard to change output quickly. For good A, buyers have many close substitutes; for good B, they have almost none. Who bears most of each tax?", options:[
+      {t:"Sellers bear most of the tax on A; buyers bear most of the tax on B", ok:true, why:"Right. The side that can walk away more easily pays less. A’s buyers can switch, so sellers absorb the tax; B’s buyers can’t, so the price they pay rises by most of the tax."},
+      {t:"Whoever pays the money to the government bears it in both cases", why:"Who hands over the money doesn’t decide the burden. Incidence depends on how easily each side can respond."},
+      {t:"Buyers bear most of both taxes, because taxes are always passed on", why:"Taxes are passed on fully only when buyers can’t respond at all. With good substitutes, buyers switch instead."},
+      {t:"The burden is always split 50–50", why:"An even split happens only when both sides respond equally, which is a special case."}
+    ]},
+    {id:"e4u14-l1-x6", type:"match", q:"Match each policy with its most likely side effect in the simple supply-and-demand model.", pairs:[
+      ["A rent cap set below the market rent","A shortage of rental housing","Buyers want more, sellers offer less at the capped price."],
+      ["A guaranteed grain price set above the market price","A surplus that the state must buy or store","Farmers grow more and buyers buy less at the floor."],
+      ["A per-unit tax on fuel","Higher prices paid, lower prices kept, fewer liters sold","The tax drives a wedge between buyers and sellers."],
+      ["A per-unit subsidy on fertilizer","Lower prices paid, more fertilizer used, a budget cost","The subsidy is a tax in reverse."]
+    ]},
+    {id:"e4u14-l1-x7", type:"spot", q:"A student’s summary of the debates. Tap each sentence that **gets it wrong**.", ask:"gets it wrong", parts:[
+      {t:"Hayek argued in 1945 that prices pass on information that no single planner could gather.", flag:false, why:"Correct: that is the argument of “The Use of Knowledge in Society”."},
       " ",
-      {t:"When the line rose in 2025, the count for 2022 jumped by about 125 million, which shows that poverty got much worse that year.", flag:true, why:"Misleading. The jump came from a new line and new price data applied to the same year, not from changes in people’s lives."},
+      {t:"Card and Krueger’s 1994 study found that a minimum-wage rise caused large job losses in fast food.", flag:true, why:"Wrong. They found no fall in employment, which is why the study became famous."},
       " ",
-      {t:"The $3.00 is converted at market exchange rates, so it buys the same everywhere.", flag:true, why:"Wrong. The line is in purchasing power parity dollars, which adjust for price levels; market exchange rates would not."},
+      {t:"Polanyi argued that markets are embedded in society and provoke a protective counter-movement.", flag:false, why:"Correct: the double movement, in *The Great Transformation* (1944)."},
       " ",
-      {t:"Its September 2026 update puts extreme poverty at about one person in ten in 2024.", flag:false, why:"Correct: about 824 million people, 10.1%."},
+      {t:"Because prices are signals, economists of all schools agree that governments should never set prices.", flag:true, why:"Wrong. Economists accept the signaling idea but disagree, by school and by case, about when interventions help."},
       " ",
-      {t:"Measures such as the MPI count deprivations in health, schooling and living standards that a money line can miss.", flag:false, why:"Correct. That is why the two counts identify partly different people."}
+      {t:"Externalities such as pollution are an example of market failure.", flag:false, why:"Correct: the price leaves out a cost that falls on others."}
     ]},
-    {id:"e4u14-l1-x7", type:"order", q:"Put these milestones in the search for measures beyond GDP in order, from earliest to latest.", items:[
-      {t:"Kuznets warns that a nation’s welfare can scarcely be inferred from national income", why:"1934, in the report that founded US national accounts."},
-      {t:"Bhutan’s king is credited with the idea of Gross National Happiness", why:"The 1970s."},
-      {t:"The first Human Development Report introduces the HDI", why:"1990, led by Mahbub ul Haq."},
-      {t:"The Stiglitz–Sen–Fitoussi Commission recommends well-being dashboards", why:"2009."},
-      {t:"A UN expert group proposes a 31-indicator Beyond GDP dashboard", why:"Presented on May 7, 2026."}
-    ]},
-    {id:"e4u14-l1-x8", type:"explain", q:"Two people earn exactly the same income. Use Sen’s capability approach to explain why they may not be equally “developed”, with an example of your own. Then say why GDP per person would miss the difference.", size:"3–5 sentences", hint:"Separate the means (income) from the ends (real freedoms). What turns one into the other?", model:"Sen separates resources, such as income, from capabilities: the real freedoms a person has to be and do things they value. Conversion factors, which can be personal, social or environmental, decide how far resources turn into freedoms. Suppose Amara and Kofi earn the same, but Amara lives where the nearest clinic is out of reach and local norms stop women traveling alone. Her income buys her fewer real freedoms, such as seeing a doctor. GDP per person counts only money, as an average, so it would show them as equally well off. For Sen, development means expanding capabilities, not only income.", points:["Separates resources (income) from capabilities (real freedoms)", "Names conversion factors as what turns resources into freedoms", "Gives an example where equal incomes give unequal freedoms", "Explains that GDP per person counts only money, as an average", "States that, for Sen, development means expanding capabilities"]}
+    {id:"e4u14-l1-x8", type:"explain", q:"A government caps the price of bread below its market equilibrium price. Use supply and demand to explain what happens, and why the lesson says that “the scarcity does not disappear”. Then say why the simple model is not the last word.", size:"3–5 sentences", hint:"At the capped price, compare how much buyers want with how much sellers offer.", model:"At the equilibrium price, buyers want exactly what sellers offer. A ceiling below it raises the quantity buyers want. This is a movement along the demand curve. It also lowers the quantity sellers offer, a movement along the supply curve. The gap is a shortage. The price can no longer signal scarcity, so the bread is rationed in other ways: lines, connections, black markets or falling quality. The scarcity has not gone. It appears somewhere else. The model is only a starting point, and evidence decides each case. Rent control in San Francisco helped sitting tenants stay, but landlords cut the supply of rental housing.", points:["Says buyers want more and sellers offer less at the capped price", "Names the result as a shortage", "Explains that the shortage is rationed by lines, black markets or lower quality", "Links this to the idea that a price signals scarcity", "Says evidence, not the diagram alone, decides real cases, with an example"]}
    ],
    apply:{
-    intro:"Turn the measures into analysis. You need only a browser and a notebook; all the data are free.",
+    intro:"Use the four-step method and the vocabulary on real prices. You need only a browser and a notebook.",
     tasks:[
-     {t:"One country, three measures", how:[
-       "Choose a country (not necessarily your own).",
-       "Find its GNI per person and income group in the World Bank’s country classifications. Find its HDI value and rank on hdr.undp.org. If it is covered, find its global MPI on ophi.org.uk.",
-       "Write three sentences: what each measure says, where they disagree, and what all three miss (for example inequality, freedom or the environment)."
-     ], write:"Country… GNI per person and group… HDI value and rank… MPI and share poor… Where they disagree… What all three miss…"},
-     {t:"A capability map", how:[
-       "Pick one resource that a government or NGO provides, such as a public library, a clinic, a bus route or a cash transfer.",
-       "Imagine three different users (for example an older man with poor eyesight, a girl in a rural area, a migrant worker without local papers).",
-       "For each, list the conversion factors that help or block turning the resource into a capability."
-     ], write:"Resource… User 1 and conversion factors… User 2… User 3… What a fair policy would add…"},
+     {t:"Read a price story", how:[
+       "Find a recent news story about a price that changed sharply anywhere in the world: food, fuel, rent, a currency or a mineral.",
+       "Apply the four steps: what was the market before, what shifted (demand, supply or both), which way, and what happened to price and quantity.",
+       "Say whether demand or supply looks elastic or inelastic here, and why."
+     ], write:"Story and date… Market… What shifted and which way… Effect on price and quantity… Elastic or inelastic, and why…"},
+     {t:"Who bears it?", how:[
+       "Pick one tax, subsidy or price control in a country you know. Examples: a fuel subsidy, a sugar tax, a rent cap or a minimum crop price.",
+       "Using the lesson’s ideas, say who gains, who loses and whether there is a shortage, a surplus or a budget cost.",
+       "Note one piece of evidence you would need before judging whether the policy works."
+     ], write:"Policy and country… Who gains… Who loses… Shortage, surplus or cost… Evidence I would need…"},
      {t:"Seminar questions", how:[
        "Choose one and write 150–250 words with a position and a counter-argument.",
-       "1. Should development be defined by income growth, by capabilities, or by something else?",
-       "2. Is a single index such as the HDI more useful than a dashboard of 31 indicators?",
-       "3. Who should decide what counts as poverty: experts, governments or poor people themselves?"
+       "1. Should a government with many poor households keep fuel prices below cost? Weigh the IMF’s view against the political case for subsidies.",
+       "2. Does the Card and Krueger study show that the simple supply-and-demand model is wrong, or only that it needs the right assumptions?",
+       "3. Is “the market” a natural thing that governments interfere with, or something that states create? Use Hayek and Polanyi."
      ], write:"My question… My position… Evidence… Counter-argument…"}
     ],
-    proof:"Notes comparing one country on three measures, a capability map for one resource and three users, and a seminar paragraph with a counter-argument."
+    proof:"A news story analyzed in four steps, one policy with its winners and losers, and a seminar paragraph with a counter-argument."
    },
    read:[
-    {book:"robeyns", where:"Chapter 2 “Core Ideas and the Framework”", note:"Read after this lesson: the clearest open guide to functionings, capabilities and conversion factors."},
-    {book:"hdr25", where:"The Overview and the statistical annex tables on the HDI and its companion indices", note:"Current HDI values and the companion indices, in UNDP’s own presentation."},
-    {book:"osecon", where:"Chapter 19, section 19.5 “How Well GDP Measures the Well-Being of Society”", note:"The economist’s view of what GDP misses, in plain words."}
+    {book:"osecon", where:"Chapter 3 “Demand and Supply”, sections 3.1 “Demand, Supply, and Equilibrium in Markets for Goods and Services” to 3.4 “Price Ceilings and Price Floors”", note:"The model step by step, including the four-step process and rent control."},
+    {book:"osecon", where:"Chapter 5 “Elasticity”, sections 5.1 “Price Elasticity of Demand and Price Elasticity of Supply” and 5.3 “Elasticity and Pricing”", note:"Section 5.3 includes tax incidence. The book uses the midpoint method for percentage changes."},
+    {book:"osecon", where:"Chapter 3, section 3.5 “Demand, Supply, and Efficiency”", note:"Consumer and producer surplus and why price controls create a deadweight loss; Lesson 3 uses these ideas for tariffs."}
    ]
   },
   /* ===================== LESSON 2 ===================== */
-  {id:"e4u14-l2", title:"Theories of development: modernization, dependency and beyond", minutes:60,
-   hook:{q:"In 1969 the Brazilian sociologist Fernando Henrique Cardoso co-wrote one of the classics of dependency theory. What did he go on to become?", options:["President of Brazil, from 1995 to 2002","Managing Director of the IMF","UN Secretary-General","President of the World Bank"], answer:0, reveal:"**President of Brazil (1995–2002)**, after serving as finance minister while the Real Plan, which stabilized the currency in 1994, was prepared. His governments privatized several state firms and opened the economy. People still argue over how far that departed from his earlier analysis, which had always said that growth was possible inside dependency. Theories of development are practical too: their authors have run ministries, banks and countries. This lesson maps the main theories and their critics."},
+  {id:"e4u14-l2", title:"Measuring an economy: GDP, growth, inflation and jobs", minutes:60,
+   hook:{q:"Which was the largest economy in the world in 2021?", options:["The United States, by every measure","China, by every measure","It depends on how you convert other currencies into dollars","Japan"], answer:2, reveal:"**It depends on the yardstick.** Converted at market exchange rates, the US economy (about 23.6 trillion dollars) was larger than China’s (about 18.2 trillion). Converted at purchasing power parity, which adjusts for lower prices in China, China’s was larger. It was about 28.8 trillion, or 18.9% of world output, against 15.5% for the United States (World Bank, International Comparison Program 2021). This lesson explains how economies are measured and which yardstick fits which question."},
    goals:[
-     "Explain how “development” became a global project after 1945",
-     "Summarize modernization theory (Rostow, Lewis) and its critics",
-     "Explain the Prebisch–Singer hypothesis and the dependency school. Include Cardoso and Faletto’s “dependent development”",
-     "Describe post-development (Ferguson, Escobar) and the main replies to it",
-     "Read one real economy through several theories"
+     "Explain what GDP counts, using value added, and why the production, expenditure and income approaches give the same total",
+     "Convert nominal figures to real ones and calculate a growth rate",
+     "Explain how inflation is measured with a price index, and why central banks care",
+     "Read unemployment and participation rates correctly. This includes economies with large informal sectors (work outside official records)",
+     "Choose between market exchange rates and PPP for a comparison, and say what GDP misses"
    ],
    learn:[
-    {h:"Inventing “development” after 1945", body:[
-      {lead:"In his inaugural address on January 20, 1949, US President Harry Truman announced a “bold new program”. It would make scientific and industrial progress available for the “improvement and growth of underdeveloped areas”. It became known as [[point-four|Point Four]]."},
-      "Historians and critics often date the modern development project from that speech. Writing in *The Development Dictionary* (1992), the Mexican activist Gustavo Esteva put it sharply. On that day, he wrote, some two billion people became “underdeveloped”, defined by what they lacked. Decolonization (Unit 1, {{third-world-project}}), the Cold War competition for allies and the new Bretton Woods institutions all made development a matter of world politics.",
-      "A new field, **development economics**, offered the first recipes. Paul Rosenstein-Rodan (1943) argued for a coordinated [[big-push|big push]] of investment, because a single factory fails when nobody nearby can afford its goods. W. Arthur Lewis, born in Saint Lucia, described a [[dual-sector-model|dual economy]] in 1954. In his model, workers move from a low-productivity traditional sector into a modern one. Growth continues as long as the modern sector can draw on surplus labor. Lewis shared the 1979 economics Nobel prize."
+    {h:"What national accounts measure", body:[
+      {lead:"When a minister says “the economy grew by 4% last year”, a whole system of statistics stands behind that sentence. Graduate seminars, IMF reports and news stories all assume you can read it."},
+      "That system is the [[national-accounts|national accounts]], set out in an international manual, the [[system-of-national-accounts|System of National Accounts]] (SNA). The first version appeared in 1953. The current one, the **2025 SNA**, was adopted by the UN Statistical Commission on March 5, 2025. Countries are expected to bring it in over the following years. Its headline number is [[gdp|gross domestic product]] (GDP). GDP is the market value of all **final** goods and services produced within a country in a period, usually a year or a quarter.",
+      "“Final” matters. Wheat that becomes flour that becomes bread is counted once, as bread. Statisticians do this by adding up each producer’s [[value-added|value added]]: what it sells minus what it bought from other producers.",
+      {fig:'<svg viewBox="0 0 340 330"><defs><marker id="e4u14-l2-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-sage" x="20" y="10" width="300" height="54" rx="8" stroke-width="2"/><text x="34" y="33">Farmer sells wheat: 30</text><text class="s" x="34" y="53">bought nothing · value added 30</text><path class="d-ink" d="M170 66 V86" stroke-width="2" marker-end="url(#e4u14-l2-a)"/><rect class="d-gold" x="20" y="90" width="300" height="54" rx="8" stroke-width="2"/><text x="34" y="113">Miller sells flour: 50</text><text class="s" x="34" y="133">bought wheat 30 · value added 20</text><path class="d-ink" d="M170 146 V166" stroke-width="2" marker-end="url(#e4u14-l2-a)"/><rect class="d-lup" x="20" y="170" width="300" height="54" rx="8" stroke-width="2"/><text x="34" y="193">Baker sells bread: 90</text><text class="s" x="34" y="213">bought flour 50 · value added 40</text><rect class="d-panel" x="20" y="240" width="300" height="80" rx="8" stroke-width="2"/><text x="170" y="264" text-anchor="middle">GDP = 30 + 20 + 40 = 90</text><text class="s" x="170" y="286" text-anchor="middle">= the value of the final bread</text><text class="s" x="170" y="306" text-anchor="middle">Adding all sales (170) double-counts</text></svg>', alt:"Three boxes linked by downward arrows. The farmer sells wheat for 30, having bought nothing, so value added is 30. The miller buys the wheat for 30 and sells flour for 50, adding 20. The baker buys the flour for 50 and sells bread for 90, adding 40. A summary box says GDP equals 30 plus 20 plus 40, which is 90, the value of the final bread; adding all sales, 170, would double-count.", cap:"Value added along a chain (invented figures). GDP counts each stage’s contribution once."}
     ]},
-    {h:"Modernization theory", body:[
-      "The primer listed Walt Rostow’s five [[stages-of-growth|stages of growth]] (see {{theories-global-inequality}}). Read the book’s full title: *The Stages of Economic Growth: A Non-Communist Manifesto* (1960). Rostow, later national security adviser to President Lyndon Johnson, offered a Cold War alternative to Marxism. In his account, every society could follow the path of the first industrializers. For Rostow, the critical moment was [[take-off|take-off]], when investment rose sharply and new leading industries drove growth.",
-      "Modernization theory was broader than economics. Sociologists and political scientists linked development to changing values, urbanization, literacy and mass media. Daniel Lerner’s *The Passing of Traditional Society* (1958) studied the Middle East. Seymour Martin Lipset (1959) argued that richer societies were more likely to sustain democracy. Nils Gilman’s history *Mandarins of the Future* (2003) shows how closely this scholarship was tied to US foreign policy.",
-      "Critics made four points that still recur in seminars:",
+    {h:"Three ways to count, one total", body:[
+      "GDP can be measured three ways, and in principle they give the same answer, because every sale is someone’s spending and someone’s income:",
       {list:[
-        "**Ethnocentrism:** it treated the West’s path as the universal model. It treated “traditional” societies as obstacles ([[eurocentrism]]; see [[modernization-theory|modernization theory]] in the primer).",
-        "**History:** latecomers face a world in which others have already industrialized, so the path can’t simply be repeated (Lesson 3 takes this up).",
-        "**Internal causes only:** it looked for obstacles inside poor countries and ignored colonialism, trade and finance.",
-        "**Politics:** “modernizing” regimes, often authoritarian, received aid in its name."
+        "**Production**: add up value added in every industry (farming, manufacturing, services).",
+        "**Expenditure**: add up spending on final goods and services. This has four parts: household **consumption**, business **investment** (machines, buildings, stocks), **government** purchases, and **exports minus imports** ([[net-exports|net exports]]).",
+        "**Income**: add up wages, profits, rents and taxes on production, less subsidies."
       ]},
-      "Defenders reply that the core claim has held up well: rising productivity, schooling and urbanization go together. They add that East Asia’s rise looks more like modernization than its critics expected."
-    ]},
-    {h:"Structuralism and dependency from Latin America", body:[
-      "The strongest challenge came from Latin America. {{raul-prebisch|Raúl Prebisch}} led the UN Economic Commission for Latin America (ECLA) from 1950 to 1963. His 1949 report was published in English in 1950 as *The Economic Development of Latin America and its Principal Problems*. In it he argued that the world economy has a **center** that makes manufactures and a **periphery** that exports raw materials. Hans Singer reached a similar conclusion in 1950. The [[prebisch-singer-thesis|Prebisch–Singer hypothesis]] holds that the prices of primary commodities tend to fall over time relative to the prices of manufactures. On this view, the [[terms-of-trade|terms of trade]] therefore move against the periphery.",
-      {ex:"Suppose a coffee exporter needs to buy tractors. At first a tractor costs $20,000 and a bag of coffee sells for $200: one tractor costs 100 bags. Years later the tractor costs $25,000 and coffee $125 a bag: the same tractor now costs **200 bags**. The farmers work as hard as before, but each bag buys half as much machinery. (Invented figures.)", label:"Example"},
-      "The policy answer was [[import-substitution|import substitution]] industrialization (making at home what had been imported) and regional integration. Prebisch was the first head of UNCTAD (1964–69). Through UNCTAD, the policy also included demands for fairer trade rules. These fed the [[new-international-economic-order|New International Economic Order]] (Unit 1).",
-      "**[[dependency-theory|Dependency theory]]** radicalized the argument in the 1960s. Andre Gunder Frank’s essay “The Development of Underdevelopment” (*Monthly Review*, 1966) argued that underdevelopment is not an original state. In his view, it is a product of the same world capitalism that developed the core: a chain of metropolis and satellite drains surplus upward. Walter Rodney’s *How Europe Underdeveloped Africa* (1972) and Samir Amin’s work extended the argument to Africa.",
-      "Fernando Henrique Cardoso and Enzo Faletto wrote *Dependency and Development in Latin America* (Spanish 1969, English 1979). It offered a subtler version: [[dependent-development|dependent development]]. In their account, growth and industrialization can happen in dependent countries. They happen through alliances of the state, local business and multinational firms. But they happen on terms shaped by outsiders and by local class coalitions. Peter Evans’s *Dependent Development* (1979) applied the idea to Brazil.",
-      "How has the theory fared? Long-run studies of commodity prices generally support a downward trend for many commodities, with long swings and booms, such as the 2000s. But East Asia’s export-led growth, and later China’s, fit badly with the strong claim that ties to the core block development. Critics also noted that “delinking” strategies rarely worked."
-    ]},
-    {h:"World-systems: a reminder", body:[
-      "Immanuel Wallerstein’s [[world-systems-theory|world-systems theory]] (from 1974) turned dependency into a historical sociology of the capitalist world-economy since the sixteenth century. It has a core, a periphery and a **semi-periphery** in between (see {{theories-global-inequality}} and Unit 2’s {{marxism-ir|Marxist and critical theory}}). The semi-periphery answers the East Asian puzzle. Countries can move up, though the hierarchy itself remains.",
-      "The timeline puts the main works of this lesson in order.",
-      {fig:'<svg viewBox="0 0 340 446"><rect class="d-lup" x="14" y="11" width="14" height="14" rx="3" stroke-width="2"/><text class="s" x="34" y="22">Modernization</text><rect class="d-rose" x="14" y="35" width="14" height="14" rx="3" stroke-width="2"/><text class="s" x="34" y="46">Structuralism, dependency</text><rect class="d-gold" x="214" y="11" width="14" height="14" rx="3" stroke-width="2"/><text class="s" x="234" y="22">World-systems</text><rect class="d-sage" x="214" y="35" width="14" height="14" rx="3" stroke-width="2"/><text class="s" x="234" y="46">Post-development</text><path class="d-ink" d="M62 86 V426" stroke-width="2"/><text x="12" y="91">1949</text><circle class="d-lup" cx="62" cy="86" r="8" stroke-width="2"/><text class="s" x="78" y="90">Truman’s “Point Four” speech</text><text x="12" y="125">1950</text><circle class="d-rose" cx="62" cy="120" r="8" stroke-width="2"/><text class="s" x="78" y="124">Prebisch and Singer: terms of trade</text><text x="12" y="159">1954</text><circle class="d-lup" cx="62" cy="154" r="8" stroke-width="2"/><text class="s" x="78" y="158">Lewis: the dual economy</text><text x="12" y="193">1960</text><circle class="d-lup" cx="62" cy="188" r="8" stroke-width="2"/><text class="s" x="78" y="192">Rostow: five stages of growth</text><text x="12" y="227">1966</text><circle class="d-rose" cx="62" cy="222" r="8" stroke-width="2"/><text class="s" x="78" y="226">Frank: development of underdevelopment</text><text x="12" y="261">1969</text><circle class="d-rose" cx="62" cy="256" r="8" stroke-width="2"/><text class="s" x="78" y="260">Cardoso &amp; Faletto: dependent development</text><text x="12" y="295">1972</text><circle class="d-rose" cx="62" cy="290" r="8" stroke-width="2"/><text class="s" x="78" y="294">Rodney: How Europe Underdeveloped Africa</text><text x="12" y="329">1974</text><circle class="d-gold" cx="62" cy="324" r="8" stroke-width="2"/><text class="s" x="78" y="328">Wallerstein: The Modern World-System</text><text x="12" y="363">1990</text><circle class="d-sage" cx="62" cy="358" r="8" stroke-width="2"/><text class="s" x="78" y="362">Ferguson: The Anti-Politics Machine</text><text x="12" y="397">1992</text><circle class="d-sage" cx="62" cy="392" r="8" stroke-width="2"/><text class="s" x="78" y="396">Sachs (ed.): The Development Dictionary</text><text x="12" y="431">1995</text><circle class="d-sage" cx="62" cy="426" r="8" stroke-width="2"/><text class="s" x="78" y="430">Escobar: Encountering Development</text></svg>', alt:"A vertical timeline of key works in development theory, color-coded by school. Modernization: 1949 Truman’s Point Four speech; 1954 Lewis, the dual economy; 1960 Rostow, five stages of growth. Structuralism and dependency: 1950 Prebisch and Singer on the terms of trade; 1966 Frank, the development of underdevelopment; 1969 Cardoso and Faletto, dependent development; 1972 Rodney, How Europe Underdeveloped Africa. World-systems: 1974 Wallerstein, The Modern World-System. Post-development: 1990 Ferguson, The Anti-Politics Machine; 1992 Sachs (editor), The Development Dictionary; 1995 Escobar, Encountering Development.", cap:"Key works by school. The schools overlapped in time and argued with each other; modernization ideas did not end in 1960, nor dependency in 1974."}
-    ]},
-    {h:"Post-development", body:[
-      "From around 1990 a different critique asked not how to achieve development but what the idea itself does. It drew on Michel Foucault’s analysis of [[discourse]] (see {{poststructuralism}}).",
       {table:[
-        ["Work","Argument"],
-        ["James Ferguson, *The Anti-Politics Machine* (1990)","A World Bank-backed project in Lesotho largely failed at its stated aims. It expanded state bureaucratic power and presented political questions as technical ones. This is an [[anti-politics-machine|anti-politics machine]]"],
-        ["Wolfgang Sachs (ed.), *The Development Dictionary* (1992)","Key words of development (needs, poverty, progress) carry Western assumptions"],
-        ["Arturo Escobar, *Encountering Development* (1995)","Development is a [[development-discourse|discourse]]. It made Asia, Africa and Latin America into a “Third World” defined by lack. It made peasants, women and nature objects of expert planning. His case is Colombia"],
-        ["James C. Scott, *Seeing Like a State* (1998)","“High-modernist” schemes, such as Tanzania’s forced villagization in the 1970s, fail when states impose simplified plans on complex lives"]
+        ["Spending in “Nalua”","Amount"],
+        ["Household consumption","600"],
+        ["Investment","200"],
+        ["Government purchases","150"],
+        ["Exports","300"],
+        ["Imports (subtracted)","−250"],
+        ["**GDP**","**1,000**"]
       ]},
-      "Post-development writers look for **alternatives to development** rather than alternative development. They often look in social movements and indigenous ideas. Ecuador’s 2008 constitution (*sumak kawsay*) and Bolivia’s 2009 constitution wrote [[buen-vivir|buen vivir]] into law. It means “living well” in harmony with community and nature. Degrowth thinkers in rich countries make a parallel argument (Unit 17). The critique also has older Asian roots. Mohandas Gandhi’s *Hind Swaraj* (1909) rejected industrial civilization as a goal. Vandana Shiva’s *Staying Alive* (1988) argued that “maldevelopment” in India harmed women and ecosystems together.",
-      "The replies are pointed. Ray Kiely (1999) and Jan Nederveen Pieterse (2000) argued that post-development romanticizes the local and treats “development” as one monolithic thing. They also argued that it has little to say to people who want clean water, vaccines and schooling. Many poor people, the critics note, say they want these things. Escobar’s 2011 edition answered some critics by reframing the project as “pluriversal” studies."
+      "Imports are subtracted not because they are bad. They were produced elsewhere, and they are already counted inside the other spending items. A tariff that cuts imports does not automatically raise GDP; Lesson 3 explains why.",
+      "Two neighbors of GDP appear in development reports. [[gni|Gross national income]] (GNI) adds income that residents earn abroad and subtracts income paid to non-residents. It matters for countries with many workers or investors overseas. The World Bank uses GNI per person for its income groups (Unit 16). **GDP per person** ([[per-capita|per capita]]) divides by population and is the usual first measure of living standards."
     ]},
-    {h:"Using the theories today", body:[
-      {ex:"Bangladesh’s garment industry grew from a few factories around 1980 into one of the world’s largest export industries, employing millions, many of them women.\n\n• **Modernization:** a textbook take-off through light manufacturing, with rising female employment and schooling.\n• **Structuralist or dependency:** a low-value niche in chains controlled by foreign brands, with constant price pressure; the Rana Plaza collapse of April 2013, which killed more than 1,100 workers, showed who bore the risks.\n• **World-systems:** a peripheral or semi-peripheral position, with mobility possible but not guaranteed.\n• **Post-development:** who defined this as progress, and what do workers’ own organizations demand?", label:"Example: one economy, four theories"},
-      "A good seminar paper does not crown one theory. It says which question each theory answers best and what evidence would tell them apart.",
-      {terms:["point-four","big-push","dual-sector-model","stages-of-growth","take-off","prebisch-singer-thesis","terms-of-trade","development-of-underdevelopment","dependent-development","development-discourse","anti-politics-machine","buen-vivir"]}
+    {h:"Nominal and real: taking out inflation", body:[
+      "GDP measured at the prices of the day is [[nominal-gdp|nominal GDP]]. It can rise just because prices rose. [[real-gdp|Real GDP]] values output at the prices of a fixed base year, so it moves only when the quantity of goods and services changes (see [[nominal-vs-real]]). The ratio of the two is the [[gdp-deflator|GDP deflator]], a broad price index.",
+      {ex:"Nominal GDP rises from 1,000 to 1,100: up 10%. Over the same year prices rose 6%. Real GDP = 1,100 ÷ 1.06 = 1,037.7, so real growth is **about 3.8%**. The quick approximation, 10% − 6% = 4%, works for small numbers but drifts when inflation is high.", label:"Example: nominal to real (invented figures)"},
+      "**Economic growth** in news and IMF reports almost always means the percentage change in real GDP. A **recession** is a broad fall in activity. A common rule of thumb is two quarters in a row of falling real GDP, though some official bodies use wider evidence. The rise and fall of activity around its trend is the **business cycle**.",
+      {warn:"Always ask: nominal or real? Total or per person? Local currency or dollars? A country can post high nominal growth in its own currency, a fall in dollars and modest real growth, all in the same year. Lesson 5 shows a real case."}
+    ]},
+    {h:"Inflation: measuring the cost of living", body:[
+      "[[inflation|Inflation]] is a general rise in prices. Statistical offices measure it with a [[consumer-price-index|consumer price index]] (CPI). The CPI tracks the cost of a fixed basket of goods and services that typical households buy, compared with a base period (see [[price-index]]). If the basket cost 200 last year and 214 this year, inflation is 14 ÷ 200 = **7%**.",
+      "Prices falling across the board is [[deflation|deflation]]. It can trap an economy if people delay spending. Japan’s long experience with falling or flat prices (Unit 4) is the classic case. At the other extreme is [[hyperinflation|hyperinflation]]. Following Phillip Cagan (1956), it is often defined as prices rising more than 50% a month, as in Germany in 1923 or Zimbabwe in 2008. Money then stops doing its job.",
+      "Why does inflation matter for international affairs? It erodes wages and savings, hits people on fixed incomes, and has toppled governments. Most central banks today aim for low, stable inflation. Many follow [[inflation-targeting|inflation targeting]], which New Zealand pioneered in 1990. The bank announces a numerical target and adjusts interest rates to meet it. Raising interest rates cools spending and usually strengthens the currency (Lesson 4).",
+      {tip:"A CPI basket reflects average spending. Poorer households spend more of their budget on food and fuel. So when food prices jump, their own inflation rate can be far higher than the headline figure."}
+    ]},
+    {h:"Unemployment and the labor market", body:[
+      "Under the International Labour Organization’s standard definition, a person is **unemployed** if they are of working age, without work, available to work and actively looking. The [[labour-force|labor force]] is the employed plus the unemployed. The [[unemployment-rate|unemployment rate]] is the unemployed as a share of the labor force, not of the whole population.",
+      {ex:"Of 1,000 working-age adults, 570 have jobs, 30 are looking for work and 400 are neither (students, carers, retirees, people who have given up). Labor force = 570 + 30 = 600. Unemployment rate = 30 ÷ 600 = **5%**. Participation rate = 600 ÷ 1,000 = **60%**.", label:"Example (invented figures)"},
+      "The rate can mislead in two directions. In many low-income economies measured unemployment is low, because few people can afford to have no work at all. They take whatever informal work exists (see [[informal-economy]]), often part-time or poorly paid. And people who give up looking drop out of the labor force, which **lowers** the unemployment rate. So analysts read it alongside the [[labour-force-participation-rate|participation rate]] and measures of underemployment."
+    ]},
+    {h:"Comparing countries: market rates or PPP?", body:[
+      "To compare GDP across countries you must put it in one currency. The obvious method uses the [[market-exchange-rate|market exchange rate]]. But prices of haircuts, rent and street food are much lower in poorer countries, so a dollar converted at market rates buys far more there. [[purchasing-power-parity|Purchasing power parity]] (PPP) rates correct for this. They come from the World Bank’s [[international-comparison-program|International Comparison Program]] (ICP), which priced comparable goods in 176 economies for 2021.",
+      {fig:'<svg viewBox="0 0 340 262"><text x="10" y="20">GDP in 2021 (trillion dollars)</text><text class="s" x="10" y="48">At market exchange rates</text><rect class="d-lup" x="10" y="56" width="236" height="26" rx="4" stroke-width="1.5"/><text x="18" y="74">United States 23.6</text><rect class="d-gold" x="10" y="88" width="182" height="26" rx="4" stroke-width="1.5"/><text x="18" y="106">China 18.2</text><text class="s" x="10" y="142">At purchasing power parity</text><rect class="d-gold" x="10" y="150" width="288" height="26" rx="4" stroke-width="1.5"/><text x="18" y="168">China 28.8</text><rect class="d-lup" x="10" y="182" width="236" height="26" rx="4" stroke-width="1.5"/><text x="18" y="200">United States 23.6</text><text class="s" x="10" y="232">The US figure is the same in both:</text><text class="s" x="10" y="250">the US dollar is the yardstick.</text></svg>', alt:"Two pairs of horizontal bars. At market exchange rates, the United States bar is 23.6 trillion dollars and the China bar 18.2 trillion. At purchasing power parity, China’s bar is longer, 28.8 trillion, and the United States stays at 23.6 trillion. A note says the US figure is the same in both because the US dollar is the yardstick.", cap:"One year, two rankings. Sources: World Bank ICP 2021 (PPP) and World Development Indicators, July 2026 update (market rates)."},
+      "The ICP found the world economy was 152.4 trillion dollars in PPP terms in 2021, with China 18.9%, the United States 15.5% and India 7.2%. The rule of thumb: use **PPP to compare living standards** and the volume of output. Use **market exchange rates** for anything paid across borders, such as debts, oil or arms purchases, or contributions to an international budget. Both are legitimate; the mistake is not saying which one you used.",
+      {tip:"*The Economist*’s Big Mac index compares the price of one burger around the world. It is a light-hearted version of the same idea. If a burger costs much less in dollars in one country, that country’s currency buys more at home than its exchange rate suggests."}
+    ]},
+    {h:"What the numbers miss", body:[
+      "GDP measures market output. It leaves out most unpaid care and household work, as Marilyn Waring’s *If Women Counted* (1988) argued. It counts rebuilding after a disaster as a gain. It says nothing about inequality or the loss of forests and fish. Unit 16 takes up these debates and the “beyond GDP” agenda in depth (see {{beyond-gdp}}). For this unit, the practical lesson is narrower: GDP answers the question “how much was produced and sold?” well, and other questions badly. Lesson 5 adds a second caution: the numbers themselves are estimates, revised and sometimes rebased.",
+      {terms:["national-accounts","system-of-national-accounts","value-added","net-exports","nominal-gdp","real-gdp","gdp-deflator","consumer-price-index","deflation","hyperinflation","inflation-targeting","labour-force","unemployment-rate","labour-force-participation-rate","market-exchange-rate","international-comparison-program"]}
     ]}
    ],
    try:[
-    {id:"e4u14-l2-x1", type:"mcq", q:"Why do critics such as Escobar and Esteva treat Truman’s 1949 Point Four speech as a turning point?", options:[
-      {t:"It framed much of the world as “underdeveloped”", ok:true, why:"Right: defined by what it lacked, with development as a program run by outside experts. Post-development writers date the development era from this framing, not from any change in people’s lives."},
-      {t:"It created the World Bank", why:"The World Bank was agreed at Bretton Woods in 1944."},
-      {t:"It announced the end of colonial empires", why:"Decolonization was a separate, longer process driven largely by independence movements."},
-      {t:"It introduced the Human Development Index to the UN", why:"The HDI dates from 1990."}
+    {id:"e4u14-l2-x1", type:"number", q:"Invented figures: a cotton farm sells cotton for 20 to a spinner. The spinner sells yarn for 45 to a clothing maker, who sells shirts to shoppers for 100. What do these activities add to **GDP**?", answer:100, tol:0, unit:"", why:"Value added: farm 20, spinner 45 − 20 = 25, clothing maker 100 − 45 = 55. Total 20 + 25 + 55 = **100**, the value of the final shirts.", wrongs:[
+      {v:165, tol:0, why:"165 adds up every sale (20 + 45 + 100), counting the cotton and yarn twice."},
+      {v:55, tol:0, why:"55 is only the clothing maker’s value added. Add the earlier stages too."},
+      {v:80, tol:0, why:"80 leaves out the farm’s 20. The farm’s value added counts too."}
     ]},
-    {id:"e4u14-l2-x2", type:"sort", q:"Which theory would make each claim?", buckets:["Modernization","Structuralism or dependency","Post-development"], items:[
-      {t:"Poor countries need higher savings, new technology and modern values to reach take-off.", b:0, why:"Rostow’s internal obstacles and stages."},
-      {t:"Falling commodity prices relative to manufactures drain gains from exporters of raw materials.", b:1, why:"The Prebisch–Singer hypothesis."},
-      {t:"Underdevelopment was produced by the same world capitalism that developed the core.", b:1, why:"Frank’s “development of underdevelopment”."},
-      {t:"“Development” is a discourse that defines people by lack and hands their lives to experts.", b:2, why:"Escobar’s argument in *Encountering Development*."},
-      {t:"Mass literacy, urbanization and media turn traditional societies into modern ones.", b:0, why:"Sociological modernization theory, for example Lerner (1958)."},
-      {t:"Alternatives to development can be found in social movements and ideas such as buen vivir.", b:2, why:"Post-development looks for alternatives to development, not alternative development."}
+    {id:"e4u14-l2-x2", type:"sort", q:"In the expenditure approach, where does each item go?", buckets:["Consumption","Investment","Government purchases","Net exports"], items:[
+      {t:"A family buys groceries", b:0, why:"Household spending on goods and services."},
+      {t:"A firm buys new machines for its factory", b:1, why:"Spending on capital goods is investment."},
+      {t:"The state pays teachers’ salaries", b:2, why:"Government purchases of services, here teaching."},
+      {t:"A foreign tourist pays for hotel nights", b:3, why:"Selling services to non-residents is an export."},
+      {t:"A domestic factory sells tractors to a buyer abroad", b:3, why:"Sales to non-residents are exports, the positive part of net exports."},
+      {t:"A construction company builds a new office block", b:1, why:"New buildings are investment."}
     ]},
-    {id:"e4u14-l2-x3", type:"number", q:"A country exports cocoa to buy trucks. At first a truck costs $40,000 and a tonne of cocoa sells for $2,000. Later the truck costs $45,000 and cocoa $1,500 a tonne. How many tonnes of cocoa does one truck cost now? (Invented figures.)", answer:30, tol:0.1, unit:"tonnes", why:"$45,000 ÷ $1,500 = **30 tonnes**, up from $40,000 ÷ $2,000 = 20 tonnes. The terms of trade have moved against the cocoa exporter: each tonne buys less machinery, the Prebisch–Singer worry.", wrongs:[
-      {v:20, tol:0.1, why:"That is the original price in tonnes. Use the new prices."},
-      {v:22.5, tol:0.1, why:"That divides the new truck price by the old cocoa price ($45,000 ÷ $2,000). Both prices changed."},
-      {v:26.7, tol:0.1, why:"That divides the old truck price by the new cocoa price ($40,000 ÷ $1,500). Use the new truck price too."}
-    ], hint2:"Divide the new truck price by the new cocoa price."},
-    {id:"e4u14-l2-x4", type:"match", q:"Match each author to the argument.", pairs:[
-      ["Raúl Prebisch","The world economy has a center and a periphery, and the periphery’s terms of trade tend to decline","ECLA, 1949–50."],
-      ["Andre Gunder Frank","Underdevelopment is produced by a chain of metropolis–satellite exploitation","“The Development of Underdevelopment” (1966)."],
-      ["Cardoso and Faletto","Industrial growth can happen inside dependency, shaped by alliances of state, local and foreign capital","*Dependency and Development in Latin America* (1969)."],
-      ["Walt Rostow","Societies pass through five stages, with a decisive take-off","*The Stages of Economic Growth* (1960)."],
-      ["James Ferguson","A failing project can still expand state power while presenting politics as technical problems","*The Anti-Politics Machine* (1990), on Lesotho."]
+    {id:"e4u14-l2-x3", type:"number", q:"Invented figures: nominal GDP grows by 15% in a year in which the GDP deflator rises by 10%. What is **real** growth, to one decimal place?", answer:4.5, tol:0.1, unit:"%", why:"Real growth = 1.15 ÷ 1.10 − 1 = 0.0455, about **4.5%**. The shortcut 15 − 10 = 5% overstates it slightly; the gap grows as inflation rises.", wrongs:[
+      {v:5, tol:0.05, why:"5% is the subtraction shortcut. Divide instead: 1.15 ÷ 1.10."},
+      {v:25, tol:0.1, why:"You added inflation instead of removing it."},
+      {v:1.5, tol:0.1, why:"1.5 is 15 ÷ 10, a ratio of the two rates, not real growth."}
     ]},
-    {id:"e4u14-l2-x5", type:"mcq", q:"Cardoso and Faletto’s “dependent development” differs from Frank’s version of dependency mainly because it…", options:[
-      {t:"accepts that dependent countries can industrialize", ok:true, why:"Right, and it stresses local class alliances and the state. They rejected the idea that dependency simply blocks growth, and looked at how internal coalitions shape it."},
-      {t:"denies that the world economy has a core and a periphery", why:"They kept the structural picture; they changed what it predicts."},
-      {t:"argues that free trade will make all countries converge", why:"That is closer to liberal economics than to any dependency writer."},
-      {t:"was written by Wallerstein", why:"Wallerstein developed world-systems theory from 1974."}
+    {id:"e4u14-l2-x4", type:"mcq", q:"Country K’s unemployment rate falls from 8% to 6% in a year in which almost no new jobs were created. What is the most likely explanation?", options:[
+      {t:"Discouraged job-seekers stopped looking and left the labor force", ok:true, why:"Right. People who stop looking are no longer counted as unemployed, so the rate falls even though no one found work. Check the participation rate."},
+      {t:"The country’s GDP must have risen sharply", why:"Without new jobs, nothing in the scenario points to strong growth."},
+      {t:"The unemployment rate is measured as a share of the whole population, which grew", why:"It is a share of the labor force, not of the whole population."},
+      {t:"Inflation fell, which lowers unemployment automatically", why:"Inflation and unemployment are measured separately. A fall in one does not automatically change the other."}
     ]},
-    {id:"e4u14-l2-x6", type:"spot", q:"A student’s essay summarizes the theories. Tap each sentence that **gets it wrong**.", ask:"gets it wrong", parts:[
-      {t:"Rostow subtitled his book “A Non-Communist Manifesto”, signaling its Cold War purpose.", flag:false, why:"Correct."},
+    {id:"e4u14-l2-x5", type:"match", q:"Match each question with the better measure.", pairs:[
+      ["Which country’s people can buy more goods and services at home?","GDP per person at PPP","PPP adjusts for local prices."],
+      ["How large a contribution can a country pay into an international budget in dollars?","GDP at market exchange rates","Payments abroad are made at market rates."],
+      ["Did the volume of output grow last year?","Real GDP growth","Real figures remove price changes."],
+      ["How fast is the cost of a typical household basket rising?","Consumer price index inflation","The CPI tracks a fixed basket."],
+      ["How much income do residents earn, including from abroad?","Gross national income","GNI adds income from abroad and subtracts income paid out."]
+    ]},
+    {id:"e4u14-l2-x6", type:"spot", q:"A briefing note on a lower-middle-income country. Tap each sentence that **gets it wrong**.", ask:"gets it wrong", parts:[
+      {t:"Its GDP at PPP is well above its GDP at market exchange rates, because local prices are low.", flag:false, why:"Correct: in poorer countries PPP-based GDP is usually well above market-rate GDP."},
       " ",
-      {t:"Dependency theory was founded by Immanuel Wallerstein in the 1980s.", flag:true, why:"Wrong. Dependency grew from Latin American structuralism in the 1950s–60s (Prebisch, Frank, Cardoso and Faletto); Wallerstein’s world-systems theory came from 1974."},
+      {t:"Its unemployment rate of 4% proves that almost everyone who wants a good job has one.", flag:true, why:"Wrong. Low measured unemployment often reflects informal work and underemployment, not good jobs for all."},
       " ",
-      {t:"The Prebisch–Singer hypothesis predicts that raw-material prices tend to fall relative to manufactures.", flag:false, why:"Correct."},
+      {t:"Nominal GDP rose 18% last year, so living standards rose by 18%.", flag:true, why:"Wrong. Nominal growth includes inflation and says nothing about population growth. Use real GDP per person."},
       " ",
-      {t:"Post-development scholars argue that poor countries should simply copy Western growth more quickly.", flag:true, why:"Wrong. Post-development questions the whole idea of catching up and looks for alternatives to development."},
+      {t:"GDP leaves out most unpaid care work done in households.", flag:false, why:"Correct: unpaid household work is mostly outside GDP."},
       " ",
-      {t:"Critics of post-development say it romanticizes the local and offers little to people who want health care and schooling.", flag:false, why:"Correct: the critique made by Kiely (1999) and Nederveen Pieterse (2000)."}
+      {t:"Its imports are subtracted in the expenditure approach because they were produced abroad.", flag:false, why:"Correct: they are already inside consumption and investment, so they are taken out to count only domestic output."}
     ]},
-    {id:"e4u14-l2-x7", type:"mcq", q:"Which fact fits least well with the strong form of dependency theory?", options:[
-      {t:"South Korea and Taiwan industrialized rapidly while closely tied to the US and Japanese economies", ok:true, why:"Right. Strong dependency predicted that close ties to the core would block development; East Asia grew through them (though with heavy state guidance)."},
-      {t:"Many Latin American countries exported raw materials in the 1950s", why:"That is consistent with the theory’s starting point."},
-      {t:"Commodity prices have fluctuated with booms and busts", why:"Booms complicate the trend but don’t refute the structural argument."},
-      {t:"UNCTAD was created in 1964", why:"That was an institutional success for structuralist ideas, not a test of them."}
+    {id:"e4u14-l2-x7", type:"mcq", q:"A think-tank ranks countries by their share of world GDP to argue about who should pay for a global climate fund in dollars. Which measure suits that argument best, and why?", options:[
+      {t:"Market exchange rates, as payments are made in dollars", ok:true, why:"Right: contributions are paid in dollars bought at market rates, and for money that crosses borders, market rates are the relevant conversion. PPP would overstate what poorer countries can pay in dollars."},
+      {t:"PPP, because it is always more accurate", why:"PPP is better for comparing living standards, not for payments made abroad. Neither is “always” better."},
+      {t:"Nominal GDP in each country’s own currency, with no conversion", why:"Figures in different currencies can’t be ranked against each other."},
+      {t:"The consumer price index", why:"The CPI measures inflation, not the size of an economy."}
     ]},
-    {id:"e4u14-l2-x8", type:"explain", q:"Compare how modernization theory and dependency theory explain why a country stays poor. Then explain how East Asia’s growth has been used against the strong version of dependency theory.", size:"3–5 sentences", hint:"One theory looks for causes inside poor countries; the other looks at their place in the world economy.", model:"Modernization theory, as in Rostow, looks for obstacles inside poor countries, such as low investment or “traditional” values, and assumes every society can follow the first industrializers to take-off. Dependency theory looks at the world economy instead. Building on Prebisch and Singer’s claim that commodity prices tend to fall relative to manufactures, Frank argued that world capitalism produces underdevelopment in the periphery. Critics reply that East Asia’s export-led growth, and later China’s, fits badly with the strong claim that ties to the core block development. Cardoso and Faletto’s “dependent development” allows growth, but on terms shaped by outsiders.", points:["Says modernization theory finds the causes inside poor countries", "Says dependency theory finds them in the world economy (center and periphery)", "Mentions the Prebisch–Singer terms-of-trade argument or Frank", "Explains why East Asia’s export-led growth challenges the strong version", "Mentions Cardoso and Faletto’s dependent development as a subtler version"]}
+    {id:"e4u14-l2-x8", type:"explain", q:"A report says nominal GDP rose 10% this year, while prices rose 6%. Explain why this does not mean the economy grew 10%, work out the real growth rate, and name two other questions you should ask about any growth figure.", size:"3–5 sentences", prompt:"Nominal GDP is measured at…", hint:"Divide by 1.06, not just subtract. Then think about population and currency.", model:"Nominal GDP values output at the prices of the day, so it can rise just because prices rose. Real GDP values output at fixed base-year prices, so it moves only when the quantity of goods and services changes. Suppose nominal GDP rose from 1,000 to 1,100 while prices rose 6%. Then real GDP is 1,100 ÷ 1.06 ≈ 1,037.7. Real growth is about 3.8%, not 10%. The quick subtraction, 10 − 6 = 4%, works only for small numbers. I would also ask whether the figure is a total or per person. I would ask whether it is in local currency or dollars, because a falling currency can change the dollar story.", points:["Defines nominal GDP as measured at current prices", "Defines real GDP as measured at fixed base-year prices", "Calculates real growth correctly, at about 3.8%", "Asks whether the figure is total or per person", "Asks whether it is in local currency or dollars"]}
    ],
    apply:{
-    intro:"Read founding texts and test the theories on a real economy. All sources are free online.",
+    intro:"Meet the numbers at their source. Everything here is free.",
     tasks:[
-     {t:"Read Point Four in the original", how:[
-       "Find the text of Harry Truman’s inaugural address of January 20, 1949 (the Truman Library and the Avalon Project at Yale publish it free).",
-       "Read the section that begins “Fourth”. Copy three words or phrases that describe the people it is about.",
-       "Write two sentences: how would a modernization theorist read the passage, and how would Escobar?"
-     ], write:"Three words or phrases… A modernization reading… Escobar’s reading…"},
-     {t:"One economy, four theories", how:[
-       "Choose a country and its main export. Examples are copper in Zambia, garments in Cambodia, soybeans in Paraguay, palm oil in Malaysia, or remittances in Tonga.",
-       "Write one sentence on how each theory in this lesson would explain the country’s position.",
-       "Name one piece of evidence that would help you decide between two of them."
-     ], write:"Country and export… Modernization… Structuralism or dependency… World-systems… Post-development… Evidence that would decide…"},
+     {t:"Read a GDP release", how:[
+       "Find the latest GDP release from the national statistics office of a country you choose (search “[country] statistics office GDP release”).",
+       "Note the period, whether the headline growth figure is real or nominal, quarterly or yearly, and which parts of spending or which industries grew fastest.",
+       "Note one thing the release says will be revised later."
+     ], write:"Country, office and date… Headline figure (real or nominal, period)… Fastest-growing parts… What will be revised…"},
+     {t:"Two yardsticks", how:[
+       "In the World Bank’s World Development Indicators (data.worldbank.org), look up GDP per person for two countries. Find it in current US dollars and in PPP dollars (search for “GDP per capita, PPP”).",
+       "Note the year and both values for each country, and how much bigger the PPP figure is.",
+       "Write which yardstick you would use for a paragraph on living standards and which for a paragraph on debt repayment, and why."
+     ], write:"Countries and year… Current US$… PPP… Ratio… Yardstick for living standards… for debt… Why…"},
      {t:"Seminar questions", how:[
        "Choose one and write 150–250 words with a position and a counter-argument.",
-       "1. Was dependency theory refuted by East Asia, or only its strongest version?",
-       "2. Is post-development a useful critique or a dead end for practical policy?",
-       "3. Does modernization theory deserve a second look today?"
+       "1. Should the size of a country’s economy be measured at market exchange rates or at PPP when discussing its power in world politics?",
+       "2. Do low measured unemployment rates in many low-income countries describe a success or hide a problem?",
+       "3. Is GDP a good enough measure for a finance ministry, even if it is a poor measure of well-being?"
      ], write:"My question… My position… Evidence… Counter-argument…"}
     ],
-    proof:"Notes on the Point Four text read two ways, one economy analyzed through four theories with a deciding piece of evidence, and a seminar paragraph with a counter-argument."
+    proof:"Notes on one real GDP release, a two-yardstick comparison with years, and a seminar paragraph with a counter-argument."
    },
    read:[
-    {book:"eirt", where:"Chapter 5 “Marxism” and Chapter 9 “Postcolonialism”", note:"The IR theory background to dependency, world-systems and post-development."},
-    {book:"eirt", where:"Chapter 17 “Global South Perspectives”", note:"How Latin American, African and Asian scholars have theorized the world economy and development."},
-    {book:"eir", where:"Chapter 10 “Global Poverty and Wealth” (James Arvanitakis & David J. Hornsby)", note:"A short overview of poverty, wealth and the theories that explain them."}
+    {book:"osecon", where:"Chapter 19 “The Macroeconomic Perspective”, sections 19.1 “Measuring the Size of the Economy: Gross Domestic Product” to 19.4 “Comparing GDP among Countries”", note:"GDP, nominal and real values, growth over time and cross-country comparison, with worked tables."},
+    {book:"osecon", where:"Chapter 21 “Unemployment”, section 21.1 “How Economists Define and Compute Unemployment Rate”, and Chapter 22 “Inflation”, sections 22.1 “Tracking Inflation” and 22.2 “How to Measure Changes in the Cost of Living”", note:"The definitions and the arithmetic. The book’s data are for the United States; the ILO definition used here is the international one."},
+    {book:"osecon", where:"Chapter 19, section 19.5 “How Well GDP Measures the Well-Being of Society”", note:"Background for Unit 16’s debates about going beyond GDP."}
    ]
   },
   /* ===================== LESSON 3 ===================== */
-  {id:"e4u14-l3", title:"States, markets and the East Asian experience", minutes:65,
-   hook:{q:"The World Bank’s *World Development Report 2024* looked at how many middle-income economies have reached high-income status since 1990. Roughly how many?", options:["About 3","34","About 100","All but a handful"], answer:1, reveal:"**34**, while 108 economies were still middle income at the end of 2023. Climbing from middle to high income is rare. That is why the handful of East Asian economies that did it fast, such as South Korea and Taiwan, became the most argued-over cases in development. This lesson asks what states and markets each did there, and what the Washington Consensus and its successors drew from the story."},
+  {id:"e4u14-l3", title:"Trade: who gains, who loses, and what tariffs do", minutes:60,
+   hook:{q:"A country puts a 20% tariff on imported bicycles. Who hands the tariff money to that country’s customs service?", options:["The government of the exporting country","The foreign factory that made the bicycles","The importing firm in the country that set the tariff","Nobody: a tariff is a ban, not a payment"], answer:2, reveal:"**The importer**, a firm or person in the country that set the tariff, pays it at the border. Who bears the cost in the end is a different question: the tax incidence question from Lesson 1. The cost can be passed on to buyers as higher prices. It can be squeezed out of the foreign seller as a lower price, or absorbed in profits. This lesson works out what tariffs and quotas really do, after a look at why countries trade at all."},
    goals:[
-     "Explain Gerschenkron’s idea of late development and why latecomers may need a bigger role for the state",
-     "Compare Amsden, Wade and Evans on how East Asian states guided growth",
-     "Explain the debate over why developmental states emerged where they did",
-     "Summarize the World Bank’s *East Asian Miracle* (1993) and its critics",
-     "Describe the Washington Consensus, the post-Washington Consensus and later alternatives, neutrally"
+     "Explain comparative advantage through opportunity cost, and the main theories of why countries trade",
+     "Use consumer and producer surplus to show the national gains from trade and the concentrated losses",
+     "Work out the effects of a tariff on price, imports, domestic output, revenue and deadweight loss",
+     "Compare tariffs with quotas, subsidies, standards and export restrictions",
+     "Explain why value chains change trade policy, and set out the mainstream and heterodox views on trade"
    ],
    learn:[
-    {h:"The latecomer problem", body:[
-      {lead:"In 1960 South Korea’s income per person was below that of several Latin American countries. A generation later it was an industrial exporter of ships, cars and chips. Unit 1 and Unit 4 told the outline; this lesson goes into the scholarly fight."},
-      "The economic historian Alexander Gerschenkron gave the debate its starting point in *Economic Backwardness in Historical Perspective* (1962). He argued that [[late-development|late developers]] industrialize differently from Britain, the first. In his account, the further behind a country is, the larger the role of big banks or the state in mobilizing capital. The spurt, he argued, is also faster when it comes. Germany used banks; Russia, the state.",
-      "That challenged both modernization theory (there is no single path) and laissez-faire economics (markets alone may not coordinate a leap). East Asia became the test case for a newer question. Can a state deliberately steer a market economy toward industries it can’t yet compete in, without wasting resources or feeding corruption? Governments call this [[industrial-policy|industrial policy]]."
-    ]},
-    {h:"Three classics of the developmental state", body:[
-      "Chalmers Johnson coined the [[developmental-state|developmental state]] for Japan in 1982 ({{chalmers-johnson}}). Three books then made the idea comparative:",
+    {h:"Why countries trade: opportunity cost", body:[
+      {lead:"The primer showed that two countries can both gain from trade even when one is better at making everything (see {{global-trade}}). Here is the reasoning behind that surprising claim, so that later units can build on it."},
+      "Every choice has an [[opportunity-cost|opportunity cost]]: what you give up to make it. A country’s [[production-possibilities-frontier|production possibilities frontier]] shows the combinations of goods it could make with all its resources. Moving along it means giving up some of one good to get more of another.",
       {table:[
-        ["Work","Case","Core argument"],
-        ["Alice Amsden, *Asia’s Next Giant* (1989)","South Korea","Late industrializers grow by **learning** borrowed technology. The state deliberately set some prices “wrong” (cheap credit, protection) to make new industries profitable ([[getting-prices-wrong|getting prices wrong]]), but in exchange imposed **performance standards**, above all export targets, on the big business groups. In later work (*The Rise of “the Rest”*, 2001) she called this two-way exchange a “reciprocal control mechanism”, or **reciprocity**"],
-        ["Robert Wade, *Governing the Market* (1990)","Taiwan","A [[governed-market|governed market]]. The state sometimes **led** the market into new sectors. It sometimes **followed** firms that were already moving. It used public enterprises, credit and trade controls"],
-        ["Peter Evans, *Embedded Autonomy* (1995)","Korea, Brazil, India, Zaire","Effective states have a coherent, merit-based bureaucracy (**autonomy**) and dense ties to business (**embeddedness**). This is [[embedded-autonomy|embedded autonomy]]"]
+        ["One worker-day makes…","Rice","or Bicycles","Cost of 1 bicycle"],
+        ["Selu","4 sacks","2 bicycles","2 sacks"],
+        ["Varn","1 sack","1 bicycle","1 sack"]
       ]},
-      "Evans placed states on a spectrum. A [[predatory-state|predatory state]], his example being Mobutu’s Zaire, extracts resources without producing anything in return. A developmental state such as Korea transforms industry. **Intermediate** states such as Brazil and India have pockets of competence among patronage. He also named the roles a state can play: custodian (regulator), demiurge (producer), midwife (helping new firms emerge) and husbandry (nursing existing firms). He studied them through the computer industries of the 1970s and 1980s.",
-      "All three insist that discipline mattered as much as support. Korean firms that missed export targets could lose credit. That, they argue, is why East Asian protection did not breed the complacent firms that critics saw in some import-substituting economies.",
-      {fig:'<svg viewBox="0 0 340 350"><defs><marker id="e4u14-l3-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><path class="d-ink" d="M29 330 V18" stroke-width="2" marker-end="url(#e4u14-l3-a)"/><text class="s" x="16" y="174" text-anchor="middle" transform="rotate(-90 16 174)">more state direction</text><rect class="d-rose" x="40" y="10" width="294" height="72" rx="8" stroke-width="2"/><text x="52" y="34">Developmental state</text><text class="s" x="52" y="54">Johnson 1982, Amsden 1989: the state</text><text class="s" x="52" y="71">picks sectors and disciplines firms</text><rect class="d-gold" x="40" y="92" width="294" height="72" rx="8" stroke-width="2"/><text x="52" y="116">Governed market</text><text class="s" x="52" y="136">Wade 1990 (Taiwan): the state leads in</text><text class="s" x="52" y="153">some sectors, follows the market in others</text><rect class="d-lup" x="40" y="174" width="294" height="72" rx="8" stroke-width="2"/><text x="52" y="198">Market-friendly, with some help</text><text class="s" x="52" y="218">World Bank 1993: fundamentals did most;</text><text class="s" x="52" y="235">a few interventions worked, hard to copy</text><rect class="d-soft" x="40" y="256" width="294" height="72" rx="8" stroke-width="2"/><text x="52" y="280">Washington Consensus</text><text class="s" x="52" y="300">Williamson 1989: stabilize, open up,</text><text class="s" x="52" y="317">privatize, secure property rights</text></svg>', alt:"A vertical arrow labeled “more state direction” runs up the left side, next to four stacked boxes. Top: developmental state, Johnson 1982 and Amsden 1989, the state picks sectors and disciplines firms. Second: governed market, Wade 1990 on Taiwan, the state leads in some sectors and follows the market in others. Third: market-friendly with some help, World Bank 1993, fundamentals did most of the work and a few interventions worked but are hard to copy. Bottom: the Washington Consensus, Williamson 1989, stabilize, open up, privatize and secure property rights.", cap:"Positions in the debate, from more to less state direction. A simplification: each author made careful qualifications."}
+      "In this invented example Selu is better at both goods: an [[absolute-advantage|absolute advantage]]. But a bicycle costs Varn only one sack of rice in lost output, against two sacks in Selu. So Varn has the [[comparative-advantage|comparative advantage]] in bicycles and Selu in rice. Suppose each specializes in its low-cost good, and they trade at a price between one and two sacks per bicycle. Then both can consume more than they could make alone. David Ricardo set out the idea in 1817. Unit 15 works through a full numerical version, with output before and after.",
+      "Why do opportunity costs differ? The **Heckscher–Ohlin** model (Eli Heckscher, 1919; Bertil Ohlin, 1933) says countries export goods that use their abundant factors intensively. Labor-abundant countries export labor-intensive goods such as garments. Capital-rich or land-rich countries export machinery or grain. Paul Krugman’s “new trade theory” (Nobel 2008) adds that much trade is between similar countries in similar goods. Economies of scale and consumers’ taste for variety drive it."
     ]},
-    {h:"Why there? The origins debate", body:[
-      "If developmental states work, why are they rare? Richard Doner, Bryan Ritchie and Dan Slater’s article “Systemic Vulnerability and the Origins of Developmental States” (*International Organization*, 2005) offered an influential answer for Asia. In their account, leaders build capable developmental institutions when they face three pressures at once. These are the threat of mass unrest that forces them to deliver broad benefits, serious external security threats, and hard budget constraints such as few natural resources. South Korea, Taiwan and Singapore faced all three. Thailand, Malaysia, Indonesia and the Philippines, they argue, faced fewer and built weaker versions. They call this [[systemic-vulnerability|systemic vulnerability]].",
-      "Other scholars stress history. Atul Kohli (*State-Directed Development*, 2004) traces Korea’s state partly to the Japanese colonial period. Others reply that this underplays colonial violence and the break after 1945. Many point to the Cold War: US aid, land reform and open US markets. And most of these states were authoritarian at their fastest growth, repressing labor and dissent. South Korea and Taiwan democratized from the late 1980s. A seminar paper should keep both facts in view without treating one as the price of the other.",
-      {ex:"**Task:** use Doner, Ritchie and Slater’s [[systemic-vulnerability|systemic vulnerability]] argument to compare South Korea and the Philippines from the 1960s to the 1980s.\n1. First I write the three conditions as **questions**, because I need the same test for both cases. (a) Did leaders face a credible threat of mass unrest that forced broad benefits? (b) Did they face a serious external security threat? (c) Were they short of easy revenue such as natural resources or aid that needed no effort?\n2. Next I code each case.\n• South Korea: (a) yes, rulers feared popular unrest, sharpened by the 1960 student uprising that toppled Syngman Rhee; (b) yes, North Korea across the armistice line; (c) yes, few natural resources, and US aid fell from the late 1950s.\n• The Philippines: (a) present but weaker as a constraint on elites; (b) much weaker, with no comparable external threat; (c) less pressing, with agricultural exports and US-linked finance.\n3. Then I compare the **prediction** with the **outcome**. The theory predicts a capable developmental state in Korea and a weaker one in the Philippines. That matches what the literature describes.\n4. Then I look for **rival explanations**, because a match is not proof. Kohli would point to Korea’s colonial legacy; others to land reform and US markets. I note which evidence would separate them: did Korean leaders build new institutions in response to threats, as the theory says, or inherit them?\n**Result:** “Systemic vulnerability fits the contrast: Korea faced all three pressures and built a disciplined developmental state; the Philippines faced fewer and did not. The comparison supports the theory but cannot rule out historical and Cold War explanations without process tracing inside each case.”\n**Common mistake:** coding with hindsight. Code the pressures from evidence about the time, not from what you know happened next; otherwise the test is circular.", label:"Example: testing systemic vulnerability on two cases"}
+    {h:"Winners and losers inside a country", body:[
+      "Supply and demand show who gains. [[consumer-surplus|Consumer surplus]] is the difference between what buyers would have been willing to pay and what they actually pay. [[producer-surplus|Producer surplus]] is the difference between the price sellers receive and the lowest price they would have accepted. Together they measure the gains from a market.",
+      "When a country opens to cheaper imports, its domestic price falls to the [[world-price|world price]]. Buyers gain consumer surplus; domestic producers of that good lose producer surplus. In the standard model buyers’ gains are larger than producers’ losses, so the country as a whole gains. That is the mainstream case for trade.",
+      "But the gains are spread thinly over millions of buyers, while the losses fall heavily on particular workers, firms and towns. The [[stolper-samuelson|Stolper–Samuelson]] theorem predicts that trade lowers the returns of a country’s scarce factor. Studies of the [[china-shock|“China shock”]] found lasting job losses in exposed regions (Unit 15). Economists usually answer with the **compensation principle**: winners could compensate losers and still be better off. Whether governments actually do so, through retraining, regional aid or [[trade-adjustment-assistance|trade adjustment assistance]], is a political question, and often they don’t.",
+      {key:"Trade usually raises a country’s total income, and it usually creates losers. Both claims are true; seminar arguments go wrong when they deny either one."}
     ]},
-    {h:"The World Bank’s East Asian Miracle", body:[
-      "In 1993 the World Bank published [[east-asian-miracle|*The East Asian Miracle: Economic Growth and Public Policy*]]. It studied eight [[high-performing-asian-economies|high-performing Asian economies]] from 1965 to 1990: Japan; the four “tigers” (Hong Kong, South Korea, Singapore, Taiwan); and Indonesia, Malaysia and Thailand.",
-      "Its verdict was a compromise. Most of the growth, it argued, came from getting the **fundamentals** right: macroeconomic stability, high saving and investment, broad schooling, agricultural development and openness to foreign technology. Some selective interventions, such as directed credit and export promotion, had worked in Japan, Korea and Taiwan, the report said. But in its view they worked only under conditions (capable bureaucracies, strict performance tests) that were hard to copy elsewhere. Its recommended model was “market-friendly”.",
-      "Robert Wade read the report as “paradigm maintenance” (*New Left Review*, 1996). In his account, Japan’s government had pressed the Bank to take industrial policy seriously and paid for the study. It got an acknowledgment, Wade argued, but the Bank’s market-led framework survived. Amsden and others said the report’s own evidence supported a bigger role for the state than its conclusions admitted. From the other side, Paul Krugman’s “The Myth of Asia’s Miracle” (1994) argued that growth came mostly from more inputs, not rising efficiency. The 1997–98 Asian financial crisis (Unit 1; Unit 16 covers financial crises) then reopened every argument.",
-      {ex:"**Task:** South Korea’s government directed cheap credit to chosen industries in the 1970s. Show how *The East Asian Miracle* (1993) and Amsden (1989) would read this, and how you could judge between them.\n1. First I state the **fact both sides accept**: the state steered credit at below-market rates to firms in heavy and chemical industries, and expected them to export.\n2. Next I write the **World Bank’s reading**. Directed credit worked in Korea only because of special conditions (a capable bureaucracy, strict export tests). Most growth came from fundamentals: saving, schooling, stability. The lesson for others: be careful, as the conditions are hard to copy.\n3. Then **Amsden’s reading**. “Getting prices wrong” on purpose, with performance discipline, was central: firms learned technology they would not have mastered at market prices. Without it, Korea would have stayed in light industry longer.\n4. Then I ask what **evidence would separate them**. Did the industries that received cheap credit grow faster in productivity than similar industries that did not? Did they become competitive exporters without continuing support? Krugman’s view adds a third test: was growth mostly more inputs, or rising efficiency?\n5. Finally I note why the disagreement matters for **policy today**, when industrial policy is back in fashion.\n**Result:** “Both readings accept that Korea directed credit; they disagree over whether it drove growth or merely did little harm under unusual conditions. The evidence that would settle it, industry-level productivity in favored versus unfavored sectors, is what later studies have tried to measure, with mixed results.”\n**Common mistake:** treating the debate as about facts. Both sides know what Korea did; the fight is over the counterfactual: what would have happened without it.", label:"Example: one policy, two readings"}
+    {h:"What a tariff does", body:[
+      "A [[tariff|tariff]] is a tax on imports. For a country too small to affect the world price, a tariff raises the domestic price by the amount of the tariff. Follow the effects with invented figures for bicycles:",
+      {table:[
+        ["","Free trade","With a 20 tariff"],
+        ["Price in the country","100","120"],
+        ["Bought by residents","500","400"],
+        ["Made at home","100","160"],
+        ["Imports","400","240"]
+      ]},
+      {fig:'<svg viewBox="0 0 340 424"><path class="d-ink" d="M50 14 V290 H326" fill="none" stroke-width="2"/><polygon class="d-sage" points="50,180 130,180 100,220 50,220" stroke-width="1"/><polygon class="d-rose" points="100,220 130,180 130,220" stroke-width="1"/><rect class="d-gold" x="130" y="180" width="120" height="40" stroke-width="1"/><polygon class="d-rose" points="250,180 250,220 300,220" stroke-width="1"/><path class="d-ink" d="M50 20 L326 241" fill="none" stroke-width="2.5"/><path class="d-ink" d="M50 287 L250 20" fill="none" stroke-width="2.5"/><path class="d-soft" d="M50 220 H326 M50 180 H326" fill="none" stroke-width="1.5" stroke-dasharray="5 4"/><text x="74" y="206">a</text><text x="118" y="214">b</text><text x="186" y="206">c</text><text x="262" y="214">d</text><text x="56" y="12">Price</text><text x="326" y="308" text-anchor="end">Quantity</text><text x="312" y="262">D</text><text x="256" y="24">S</text><text class="s" x="12" y="185">120</text><text class="s" x="12" y="225">100</text><text class="s" x="10" y="332">Dashed lines: world price 100, and 120</text><text class="s" x="10" y="348">with a tariff of 20.</text><text class="s" x="10" y="368">a: gain to home producers (2,600)</text><text class="s" x="10" y="384">c: tariff revenue (4,800)</text><text class="s" x="10" y="400">b and d: deadweight loss (600 + 1,000)</text><text class="s" x="10" y="416">Buyers lose a + b + c + d (9,000)</text></svg>', alt:"A supply and demand graph for bicycles in a small country. A demand line D slopes down and a supply line S slopes up. Two dashed horizontal lines mark the world price of 100 and the tariff-inclusive price of 120. Between the two lines are four shaded areas. Area a, on the left between the price axis and the supply line, is the gain to home producers. Area b, a small triangle next to the supply line, and area d, a triangle next to the demand line, are deadweight losses. Area c, the rectangle between them, is tariff revenue. Buyers lose all four areas.", cap:"The effects of a tariff (invented figures). Buyers’ loss is larger than producers’ gain plus revenue; the difference is the deadweight loss."},
+      "Buyers lose 9,000 in consumer surplus. Domestic bicycle makers gain 2,600 (area a), and the government collects 20 on each of 240 imported bicycles, 4,800 (area c). The rest, 1,600, is lost to everyone. Area b is the waste of making bicycles at home that cost more than imports. Area d is the purchases that no longer happen. That is the [[deadweight-loss|deadweight loss]] of the tariff.",
+      "Two refinements matter in practice. A **large** country can push the world price down by buying less, so foreign sellers pay part of its tariff. Economists call the tariff that best exploits this an [[optimal-tariff|optimal tariff]], and note that it invites retaliation. Also, the revenue and protection go to a few groups, while the cost is spread across all buyers. That helps explain why tariffs survive politically (Unit 15)."
     ]},
-    {h:"The Washington Consensus and after", body:[
-      "John Williamson coined the phrase [[washington-consensus|Washington Consensus]] in a paper for a 1989 conference, published in 1990 as “What Washington Means by Policy Reform”. By “Washington” he meant the technocratic Washington of the IMF, the World Bank and the US Treasury. He listed ten reforms they broadly agreed Latin America needed:",
-      {ol:["Fiscal discipline","Reordering public spending toward health, education and infrastructure","Tax reform (broad base, moderate rates)","Market-determined interest rates","Competitive exchange rates","Trade liberalization","Openness to foreign direct investment","Privatization","Deregulation","Secure property rights"]},
-      "The term soon became shorthand for [[structural-adjustment|structural adjustment]] and “neoliberalism”. Williamson objected to this, pointing out that his list did not include full liberalization of short-term capital flows. Supporters credit the reforms with ending hyperinflation and debt crises in parts of Latin America. Critics point to slow growth, rising inequality and crises in the 1990s.",
-      "What came next was less a new consensus than a set of corrections:",
+    {h:"Quotas, subsidies and other barriers", body:[
+      "An [[import-quota|import quota]] limits the quantity of imports instead of taxing them. With a quota the domestic price also rises. But the gap between the domestic and world price goes to whoever holds the right to import: the [[quota-rent|quota rent]]. If licenses are handed out free, or if the exporter agrees to “voluntary” limits, those rents go to traders or foreign firms instead of the treasury. OpenStax’s chapter on protectionism traces the costs of US sugar quotas to buyers.",
       {list:[
-        "The [[post-washington-consensus|post-Washington Consensus]] is associated with Joseph Stiglitz, then World Bank chief economist, in a 1998 lecture. In this view, markets need strong institutions, regulation, competition and social protection. Financial liberalization without regulation is dangerous.",
-        "Dani Rodrik’s “one economics, many recipes” (2007): sound principles can be met by very different policies. On this view, countries should diagnose their own binding constraints on growth.",
-        "The Commission on Growth and Development, chaired by Michael Spence. Its *Growth Report* (2008) studied 13 economies that had grown at 7% a year or more for at least 25 years, and found pragmatism rather than one model.",
-        "Ha-Joon Chang’s *Kicking Away the Ladder* (2002): today’s rich countries used protection and subsidies when they were catching up. In Chang’s view, they now deny those tools to others.",
-        "The [[beijing-consensus|“Beijing Consensus”]] (Joshua Cooper Ramo, 2004): China’s gradual, experimental, state-heavy path as a model. Many scholars doubt that China’s path can be copied or that a single “China model” exists."
+        "**Subsidies** to domestic producers raise their output without raising the price buyers pay, but cost the budget; export subsidies are restricted by WTO rules.",
+        "**[[non-tariff-measure|Non-tariff measures]]** include product standards, food-safety rules, licensing and customs procedures. Many protect health or the environment; some are protection in disguise. Telling them apart is a frequent subject of trade disputes.",
+        "**[[export-restriction|Export restrictions]]** keep goods at home to hold domestic prices down. India’s ban on exports of non-basmati white rice, from July 2023 until it was lifted in late 2024, is an example. Demand for staple food is inelastic. So such restrictions by large exporters can push world prices up sharply for importing countries."
       ]},
-      "As of November 2026, industrial policy is back in the mainstream. Many governments, rich and poor, subsidize strategic sectors such as semiconductors and clean energy (Unit 16 and Unit 17). Economists still disagree about when it works. The World Bank’s *World Development Report 2024* frames the challenge as escaping a [[middle-income-trap|middle-income trap]]. In its account, countries must move from investment to adopting foreign technology and then to innovation."
+      {tip:"A tariff raises revenue; a quota with free licenses gives that money away. That is one reason why economists who accept some protection still usually prefer tariffs to quotas."},
+      {ex:"**Task:** use the bicycle market from the tariff section (world price 100). The government does not use a tariff of 20. It allows only 240 imported bicycles a year. Who gains and who loses?\n1. First I find the new **domestic price**. A quota works through price too. With only 240 imports, the price rises until home buyers want exactly 240 more bicycles than home makers supply. From the tariff table, that happens at **120**. Residents buy 400, home makers sell 160, and imports are 240.\n2. Next I note what is **the same** as under the tariff. Buyers still lose 9,000 in consumer surplus. Home makers still gain 2,600. The deadweight loss is still 1,600.\n3. Then I find **what is different**. This is the gap between the domestic price (120) and the world price (100) on each imported bicycle. 20 × 240 = **4,800**. Under the tariff this was government revenue. Under a quota it is the [[quota-rent|quota rent]], and it goes to whoever holds the import licenses.\n4. Then I compare three ways of handing out licenses.\n• Auctioned by the government: the treasury gets about 4,800, as with a tariff.\n• Given free to local importers: they keep 4,800.\n• A “voluntary” export restraint run by the exporting country: foreign firms keep 4,800, so the importing country loses 1,600 + 4,800 = **6,400** in all.\n**Result:** a short table of the three cases, and one sentence: “A quota that produces the same price as a tariff has the same effects on buyers and home makers. But the 4,800 that a tariff would raise goes to license holders. Under a voluntary export restraint it leaves the country.”\n**Common mistake:** assuming a quota “costs nothing” because no tax is collected. Buyers pay the same higher price. The only question is who receives the difference.", label:"Example: a quota instead of a tariff (invented figures)"}
     ]},
-    {h:"Beyond East Asia", body:[
-      "The Malawian economist Thandika Mkandawire (2001) challenged the common view that developmental states were impossible in Africa. He pointed out that Botswana and Mauritius had grown fast for decades. Many African states, he added, had grown well in the 1960s and 1970s before the debt crisis. Since the 2000s Ethiopia and Rwanda have often been debated as would-be developmental states. They are praised for growth and service delivery and criticized for authoritarian rule. Vietnam’s Đổi Mới reforms (from 1986) and India’s 1991 liberalization are other cases where scholars disagree about how much credit belongs to the state and how much to markets.",
-      {h:"Common misconceptions"},
-      {table:[["Misconception","Closer to the truth"],["The World Bank said East Asia grew by free markets alone.","*The East Asian Miracle* credited fundamentals but accepted that some interventions worked in special conditions."],["The Washington Consensus told countries to cut health and education.","Williamson’s list asked to redirect spending toward them; adjustment programs in practice varied."],["Developmental states were simply strong dictatorships.","Scholars stress capable bureaucracies and performance discipline; many dictatorships were predatory."],["Industrial policy always fails.","The evidence is mixed: it depends on capacity, discipline and competition."]]},
-      {terms:["late-development","industrial-policy","getting-prices-wrong","governed-market","embedded-autonomy","predatory-state","systemic-vulnerability","east-asian-miracle","high-performing-asian-economies","post-washington-consensus","beijing-consensus","middle-income-trap"]}
+    {h:"Trade in value chains", body:[
+      "Much of today’s trade is in parts and tasks, not finished goods. A phone or a car crosses many borders as components before it is sold. The World Bank’s *World Development Report 2020* estimates that global value chains account for almost half of world trade (see {{global-value-chains}}).",
+      "This changes how to read trade numbers and policies. Gross exports count the full value of a good each time it crosses a border. So a country that assembles imported parts can show large exports while adding little value. Measures of [[trade-in-value-added|trade in value added]], such as the OECD–WTO TiVA database, trace where value is actually created. And a tariff on imported inputs is a tax on one’s own exporters, who now pay more for parts. Unit 15 takes up who captures the value and the politics of “de-risking”.",
+      {ex:"**Task:** a factory in the fictional country of Selu assembles phones from imported parts. Parts cost 80 at world prices; the finished phone sells for 100 on the world market. Selu puts a 10% tariff on imported parts. What happens to the factory?\n1. First I find the factory’s **value added**, because that is what pays its workers and owners: 100 − 80 = **20** per phone.\n2. Next I apply the tariff to the parts: 80 × 1.10 = **88**. The phone still sells for 100, because Selu’s factory is too small to change the world price.\n3. Then I recompute value added: 100 − 88 = **12**. It falls from 20 to 12, a cut of **40%**, although the tariff is only 10%. The tariff on inputs works like a heavy tax on assembly.\n4. Then I compare with the opposite policy: a 10% tariff on finished phones, parts duty-free. For phones sold at home, the price rises to 110, and value added rises from 20 to 30, a gain of **50%**. Economists call this kind of calculation the **effective rate of protection**: protection measured on value added, not on the product’s price.\n5. Finally I connect it to the trade data. Selu’s gross exports count 100 per phone, but only 20 is created in Selu. [[trade-in-value-added|Trade in value added]] measures would record 20.\n**Result:** “A 10% tariff on imported parts cuts the assembler’s value added by 40%, because the tariff falls on 80% of its costs while its selling price cannot rise. In value chains, protecting inputs can mean penalizing exporters.”\n**Common mistake:** judging a tariff by its headline rate. In value chains, the same rate can mean a large tax on one industry and large protection for another.", label:"Example: when a tariff hits your own exporters (invented figures)"}
+    ]},
+    {h:"Schools of thought on trade", body:[
+      "The case for trade is one of the strongest results in mainstream economics, but its policy conclusions are contested. Present each view with its names:",
+      {table:[
+        ["School","Core claim","Names to know"],
+        ["Mainstream (Ricardian and neoclassical)","Trade raises national income; help losers directly rather than block trade","Ricardo 1817; Heckscher–Ohlin; Krugman"],
+        ["Developmentalist","New industries need temporary protection to catch up","Hamilton 1791; List 1841; Chang, *Kicking Away the Ladder* (2002)"],
+        ["Structuralist","Commodity exporters face falling terms of trade","Prebisch and Singer (1950; Unit 16)"],
+        ["Critics of hyperglobalization","Deep integration can clash with democracy and social bargains","Rodrik, *The Globalization Paradox* (2011)"]
+      ]},
+      "Many mainstream economists accept the developmentalist [[infant-industry-argument|infant-industry argument]] in principle. The dispute is over whether governments can pick the right industries and remove protection later. Ha-Joon Chang argues that today’s rich countries, from Britain to the United States, protected their industries while developing. Now, he says, they “kick away the ladder” by urging free trade on others. Critics reply that protection also produced many failures, and that East Asia’s successes relied on export competition (Unit 16 covers the developmental state debate).",
+      {terms:["production-possibilities-frontier","consumer-surplus","producer-surplus","world-price","trade-adjustment-assistance","optimal-tariff","import-quota","quota-rent","non-tariff-measure","export-restriction","trade-in-value-added","infant-industry-argument"]}
     ]}
    ],
    try:[
-    {id:"e4u14-l3-x1", type:"match", q:"Match each scholar to the idea.", pairs:[
-      ["Alexander Gerschenkron","The more backward a country, the bigger the role of banks or the state in its industrial spurt","*Economic Backwardness in Historical Perspective* (1962)."],
-      ["Alice Amsden","Subsidies in exchange for performance standards, especially export targets","*Asia’s Next Giant* (1989), on South Korea."],
-      ["Robert Wade","A governed market, in which the state sometimes leads and sometimes follows","*Governing the Market* (1990), on Taiwan."],
-      ["Peter Evans","Embedded autonomy: a coherent bureaucracy with close ties to business","*Embedded Autonomy* (1995)."],
-      ["Doner, Ritchie and Slater","Developmental states emerge under systemic vulnerability","*International Organization* (2005)."]
+    {id:"e4u14-l3-x1", type:"number", q:"Invented figures: in Country P one worker-day makes 6 tonnes of tea or 3 radios. In Country Q it makes 2 tonnes of tea or 2 radios. What is **P’s opportunity cost of one radio**, in tonnes of tea?", answer:2, tol:0, unit:"tonnes of tea", why:"In P, a day spent on 3 radios gives up 6 tonnes of tea, so 1 radio costs 6 ÷ 3 = **2 tonnes**. In Q a radio costs 2 ÷ 2 = 1 tonne. So Q has the comparative advantage in radios and P in tea, even though P is better at both.", wrongs:[
+      {v:0.5, tol:0.01, why:"0.5 is P’s cost of a tonne of tea in radios (3 ÷ 6). The question asks for the cost of a radio in tea."},
+      {v:1, tol:0, why:"1 tonne is Q’s opportunity cost of a radio, not P’s."},
+      {v:3, tol:0, why:"3 is how many radios P makes in a day, not what one radio costs."}
     ]},
-    {id:"e4u14-l3-x2", type:"mcq", q:"In Evans’s terms, a government whose officials are appointed through patronage and which extracts wealth from society while providing little in return is…", options:[
-      {t:"a predatory state", ok:true, why:"Right. Evans’s example was Mobutu’s Zaire."},
-      {t:"a developmental state", why:"Developmental states have coherent, merit-based bureaucracies that pursue transformation."},
-      {t:"an intermediate state", why:"Intermediate states such as Brazil and India have pockets of competence mixed with patronage. They do sometimes help development."},
-      {t:"a governed market", why:"That is Wade’s description of how Taiwan’s state worked with markets, not a type of failed state."}
+    {id:"e4u14-l3-x2", type:"mcq", q:"In the lesson’s bicycle example, the tariff is removed and the domestic price falls back to the world price. Which statement fits the standard model?", options:[
+      {t:"Buyers gain more than producers lose, so the country gains overall", ok:true, why:"Right, though bicycle makers are worse off. Consumer surplus rises by more than producer surplus falls; the gains are spread out and the losses concentrated."},
+      {t:"Everyone in the country gains, including bicycle makers", why:"Domestic producers lose producer surplus when the price falls. Trade creates losers."},
+      {t:"The country loses, because it imports more", why:"In the model imports are not a loss: buyers get bicycles more cheaply than they can be made at home."},
+      {t:"Nothing changes for buyers, because foreign firms keep the difference", why:"For a small country the domestic price falls to the world price, so buyers pay less."}
     ]},
-    {id:"e4u14-l3-x3", type:"sort", q:"Which reading of East Asia’s growth does each piece of evidence support more?", buckets:["A strong state role","Market fundamentals"], items:[
-      {t:"Korean business groups lost cheap credit when they missed export targets.", b:0, why:"Discipline tied to subsidies is Amsden’s central evidence."},
-      {t:"Saving and investment rates were very high.", b:1, why:"High saving and investment are among the World Bank’s fundamentals."},
-      {t:"Taiwan used public enterprises to enter petrochemicals and steel.", b:0, why:"Wade’s state leading the market."},
-      {t:"Inflation and budget deficits were mostly kept low.", b:1, why:"Macroeconomic stability, a core fundamental in *The East Asian Miracle*."},
-      {t:"Schooling spread quickly, first at primary and then at secondary level.", b:1, why:"Broad-based education is one of the fundamentals in *The East Asian Miracle*."},
-      {t:"Planners chose target industries in successive five-year plans.", b:0, why:"Deliberate sectoral targeting is industrial policy."}
+    {id:"e4u14-l3-x3", type:"sort", q:"After the 20 tariff on bicycles in the lesson, is each effect a **gain**, a **loss** or **revenue**?", buckets:["Gain to a group","Loss","Government revenue"], items:[
+      {t:"Domestic bicycle makers sell 160 instead of 100, at 120 each", b:0, why:"Producers gain producer surplus (area a, 2,600)."},
+      {t:"Residents pay 120 instead of 100 and buy 400 instead of 500", b:1, why:"Buyers lose consumer surplus (9,000 in all)."},
+      {t:"20 collected on each of 240 imported bicycles", b:2, why:"Tariff revenue (area c, 4,800)."},
+      {t:"Bicycles made at home that cost more than imports", b:1, why:"Area b, part of the deadweight loss."},
+      {t:"100 bicycles that are no longer bought at all", b:1, why:"Area d, the other part of the deadweight loss."}
     ]},
-    {id:"e4u14-l3-x4", type:"mcq", q:"According to Doner, Ritchie and Slater, why did South Korea and Taiwan build stronger developmental institutions than Thailand or the Philippines?", options:[
-      {t:"Their leaders faced unrest, external threats and scarce resources at once", ok:true, why:"Right: the threat of mass unrest, serious external security threats and tight resource constraints. Systemic vulnerability gave elites strong reasons to build capable institutions that delivered broad growth."},
-      {t:"Their cultures valued hard work more", why:"The article explains the difference through political conditions, not cultural traits. It does this on purpose."},
-      {t:"They followed the Washington Consensus more closely than their neighbors", why:"The Washington Consensus came much later (1989) and these states were interventionist."},
-      {t:"They had larger natural resource exports", why:"The opposite: scarce resources were one of the pressures."}
+    {id:"e4u14-l3-x4", type:"number", q:"Invented figures: world price 100. At 100, residents buy 400 tablets and local firms make 100. At 130 they buy 280 and local firms make 160. A quota allows only **120** imports, so the domestic price rises to 130. Licenses are given free to importers. How large is the **quota rent**?", answer:3600, tol:0, unit:"", why:"Each licensed tablet is bought abroad at 100 and sold at home at 130, a gain of 30. Quota rent = 30 × 120 = **3,600**, kept by the license holders. A tariff of 30 would have given the same price and sent 3,600 to the treasury instead.", wrongs:[
+      {v:9000, tol:0, why:"9,000 is 30 × 300, using imports under free trade (400 − 100). Under the quota only 120 come in."},
+      {v:30, tol:0, why:"30 is the gap per tablet. Multiply by the 120 tablets imported."},
+      {v:15600, tol:0, why:"15,600 is 130 × 120, the full value of imports at the home price, not the rent."}
     ]},
-    {id:"e4u14-l3-x5", type:"sort", q:"Was each policy on Williamson’s original 1989–90 list?", buckets:["On the list","Not on the list"], items:[
-      {t:"Fiscal discipline", b:0, why:"Item 1."},
-      {t:"Competitive exchange rates", b:0, why:"Item 5."},
-      {t:"Full, rapid opening to short-term capital flows", b:1, why:"Williamson listed openness to foreign direct investment only. Later he stressed that capital account liberalization was not part of his list."},
-      {t:"Secure property rights", b:0, why:"Item 10."},
-      {t:"Targeted subsidies for chosen industries", b:1, why:"Industrial policy was not on the list; deregulation and trade liberalization were."},
-      {t:"Redirecting public spending toward health, education and infrastructure", b:0, why:"Item 2, often forgotten by critics and supporters alike."}
+    {id:"e4u14-l3-x5", type:"match", q:"Match each trade measure with its description.", pairs:[
+      ["Tariff","A tax on imports, collected at the border","Raises the home price and earns revenue."],
+      ["Import quota","A limit on the quantity that may be imported","The price gap becomes a quota rent."],
+      ["Export restriction","Keeping a good at home to hold its domestic price down","Can raise world prices for importing countries."],
+      ["Non-tariff measure","A standard, license or procedure that affects trade","May protect health or be hidden protection."],
+      ["Production subsidy","A payment to home producers that does not raise the price buyers pay","It costs the budget instead."]
     ]},
-    {id:"e4u14-l3-x6", type:"order", q:"Put these events in the states-versus-markets debate in order.", items:[
-      {t:"Williamson names the Washington Consensus", why:"1989 conference paper, published 1990."},
-      {t:"The World Bank publishes *The East Asian Miracle*", why:"1993."},
-      {t:"The Asian financial crisis begins in Thailand", why:"July 1997."},
-      {t:"Ramo describes a “Beijing Consensus”", why:"2004."},
-      {t:"The Growth Commission publishes *The Growth Report*", why:"2008."},
-      {t:"The World Bank’s World Development Report focuses on the middle-income trap", why:"2024."}
+    {id:"e4u14-l3-x6", type:"mcq", q:"A country assembles laptops from imported parts and exports them. It raises tariffs on imported parts “to protect national industry”. What is the most likely first effect on its laptop exporters?", options:[
+      {t:"Their costs rise, so they become less competitive abroad", ok:true, why:"Right. In a value chain, a tariff on inputs is a tax on one’s own exporters."},
+      {t:"Their exports rise, because tariffs always help domestic firms", why:"Tariffs protect firms that compete with imports, not firms that use imports as inputs."},
+      {t:"Nothing changes, because tariffs are paid by foreign suppliers", why:"Importers pay tariffs at the border; much of the cost usually reaches the buyers of the parts."},
+      {t:"The country’s gross exports fall, but its value added rises automatically", why:"Nothing makes value added rise automatically; higher input costs usually cut both."}
     ]},
-    {id:"e4u14-l3-x7", type:"spot", q:"An op-ed draws lessons from East Asia. Tap each sentence that is **wrong or unsupported**.", ask:"wrong or unsupported", parts:[
-      {t:"East Asia proves that free markets alone, with no state guidance, produce miracles.", flag:true, why:"Unsupported. Even the World Bank’s market-friendly account acknowledged selective interventions. Amsden and Wade documented extensive state guidance."},
-      " ",
-      {t:"Most of the high-performing economies kept inflation and deficits under control.", flag:false, why:"Broadly accepted by all sides."},
-      " ",
-      {t:"The Washington Consensus told governments to cut all spending on health and education.", flag:true, why:"Wrong. Williamson’s list called for reordering spending toward health, education and infrastructure, though adjustment programs in practice sometimes cut them."},
-      " ",
-      {t:"Scholars disagree about whether the developmental state can be copied today.", flag:false, why:"Correct: one of the live questions."},
-      " ",
-      {t:"Because Korea grew under authoritarian rule, dictatorship causes growth.", flag:true, why:"Unsupported. Many authoritarian states stagnated; one case can’t establish a general causal claim."}
+    {id:"e4u14-l3-x7", type:"sort", q:"Which school of thought does each claim belong to?", buckets:["Mainstream","Developmentalist","Critics of hyperglobalization"], items:[
+      {t:"Help displaced workers directly instead of blocking imports", b:0, why:"The compensation principle, the mainstream answer to trade’s losers."},
+      {t:"Rich countries protected their own industries, then urged free trade on others", b:1, why:"Chang’s “kicking away the ladder” argument."},
+      {t:"Deep integration can conflict with democratic choices and national social bargains", b:2, why:"Rodrik’s globalization paradox."},
+      {t:"New industries may need temporary protection before they can compete", b:1, why:"The infant-industry argument of Hamilton and List."},
+      {t:"Comparative advantage means both countries can gain even if one is better at everything", b:0, why:"Ricardo’s result, the core of the mainstream case."}
     ]},
-    {id:"e4u14-l3-x8", type:"explain", q:"Critics found that protection often bred complacent, uncompetitive firms in some import-substituting economies. According to Amsden and other developmental-state scholars, South Korea’s cheap credit and protection did not have that effect. Explain why.", size:"3–5 sentences", hint:"Support came with conditions. What did firms have to give in return?", model:"Amsden argued that Korea’s state deliberately “got prices wrong”: it gave chosen industries cheap credit and protection so that new industries were profitable while firms learned borrowed technology. But the support came with conditions. The big business groups had to meet performance standards, above all export targets, and firms that missed them could lose credit. Amsden called this two-way exchange reciprocity, and exporting also forced firms to compete in world markets. That discipline, she, Wade and Evans argue, is why protection did not breed complacency. The World Bank’s 1993 report accepted that some interventions worked, but said the conditions were hard to copy.", points:["Explains “getting prices wrong”: cheap credit and protection for chosen industries", "Says support came with performance standards, especially export targets", "Says firms that missed targets could lose credit (discipline or reciprocity)", "Attributes the argument to Amsden or other developmental-state scholars", "Notes a different reading, such as the World Bank’s view that the conditions were hard to copy"]}
+    {id:"e4u14-l3-x8", type:"explain", q:"In the standard model, a tariff on imported bicycles helps home producers and raises revenue, yet makes the country as a whole worse off. Explain why, and then explain why tariffs often survive politically anyway.", size:"3–5 sentences", hint:"Compare the buyers’ loss with the producers’ gain plus the revenue. What is left over?", model:"A tariff raises the domestic price by the amount of the tariff. Buyers lose consumer surplus, because they pay more and buy fewer bicycles. Home producers gain some producer surplus, and the government collects revenue on the imports that remain. But the buyers’ loss is larger than the producers’ gain plus the revenue; the difference is the deadweight loss. It comes from making bicycles at home that cost more than imports, and from purchases that no longer happen. Tariffs survive politically because the protection and revenue go to a few groups, while the cost is spread thinly across all buyers.", points:["Says the tariff raises the domestic price", "Explains that buyers lose consumer surplus", "Explains that producers gain and the government collects revenue", "Explains the deadweight loss: buyers’ loss is larger than the gains", "Explains the politics: concentrated gains, spread-out costs"]}
    ],
    apply:{
-    intro:"Read the original texts and test the ideas on a case. Everything is free online.",
+    intro:"Look up real trade measures and trace their effects. All the tools here are free.",
     tasks:[
-     {t:"Williamson in the original", how:[
-       "Open “What Washington Means by Policy Reform” on the Peterson Institute’s website (piie.com).",
-       "Choose one country you know something about. For each of the ten items, note whether it adopted the reform in the 1990s or 2000s, partly, or not at all.",
-       "Write two sentences on what the list leaves out compared with Amsden’s or Wade’s account."
-     ], write:"Country… The ten items, adopted or not… What the list leaves out…"},
-     {t:"Autonomy and embeddedness check", how:[
-       "Pick a government agency that promotes industry or investment in any country. Examples are an export promotion board, a development bank or a special economic zone authority.",
-       "Using its website and one news report, find evidence on how staff are recruited (merit or patronage) and how it consults business.",
-       "Place it on Evans’s spectrum, and say what evidence would change your mind."
-     ], write:"Agency and country… Recruitment… Ties to business… Predatory, intermediate or developmental?… What would change my mind…"},
+     {t:"Find a real tariff", how:[
+       "Open the WTO’s Tariff & Trade Data portal (ttd.wto.org) or the World Bank’s WITS site (wits.worldbank.org).",
+       "Choose a country and one product (rice, cars, clothing, solar panels) and note the applied tariff and the year of the data.",
+       "Using the lesson, say who in that country gains and who loses from this tariff, and roughly how."
+     ], write:"Country, product and year… Tariff… Who gains… Who loses… What else I would want to know…"},
+     {t:"An export restriction", how:[
+       "Find a news report about one country restricting exports of a food, fertilizer or mineral.",
+       "Note why the government said it acted, and what happened to prices at home and abroad.",
+       "Explain the effect with supply, demand and elasticity."
+     ], write:"Country, good and date… Stated reason… Prices at home… Prices abroad… My explanation…"},
      {t:"Seminar questions", how:[
        "Choose one and write 150–250 words with a position and a counter-argument.",
-       "1. Can the East Asian developmental state be copied today, under WTO rules and in democracies?",
-       "2. Was the Washington Consensus wrong, or wrongly applied?",
-       "3. Is the “middle-income trap” a useful idea or a misleading metaphor?"
+       "1. If trade raises national income but creates concentrated losers, what do governments owe the losers?",
+       "2. Is Chang right that free-trade advice “kicks away the ladder” for developing countries?",
+       "3. Are tariffs on imported inputs ever a sensible industrial policy in a world of value chains?"
      ], write:"My question… My position… Evidence… Counter-argument…"}
     ],
-    proof:"A ten-item check of one country against Williamson’s list, an evidence-based placement of one agency on Evans’s spectrum, and a seminar paragraph with a counter-argument."
+    proof:"One real tariff, with its winners and losers. One export restriction explained with supply and demand. A seminar paragraph with a counter-argument."
    },
    read:[
-    {book:"osecon", where:"Chapter 32, section 32.2 “Improving Countries’ Standards of Living”", note:"A textbook account of how East Asian economies grew, to set against the political economy debate."},
-    {book:"ospol", where:"Chapter 16, section 16.5 “From the 1990s to the 2020s: Current Issues in IPE”", note:"Background on the post-Cold War policy consensus and its critics."},
-    {book:"eirt", where:"Chapter 16 “Asian Perspectives” (Pichamon Yeophantong)", note:"How Asian ideas and experience have entered IR and political economy."}
+    {book:"osecon", where:"Chapter 33 “International Trade”, sections 33.1 “Absolute and Comparative Advantage”, 33.3 “Intra-Industry Trade between Similar Economies” and 33.4 “The Benefits of Reducing Barriers to International Trade”", note:"Comparative advantage, trade between similar economies and the gains from lower barriers."},
+    {book:"osecon", where:"Chapter 34 “Globalization and Protectionism”, sections 34.1 “Protectionism: An Indirect Subsidy from Consumers to Producers” and 34.3 “Arguments in Support of Restricting Imports”", note:"The supply-and-demand analysis of protection (including the sugar quota case) and the arguments for restricting imports."},
+    {book:"wdr2020", where:"Overview", note:"The World Bank’s account of global value chains. Read it as one institution’s view."}
    ]
   },
   /* ===================== LESSON 4 ===================== */
-  {id:"e4u14-l4", title:"Aid and its effectiveness", minutes:65,
-   hook:{q:"The OECD published preliminary data. By how much did official development assistance from its Development Assistance Committee members fall in 2025?", options:["About 2%","About 9%","About 23%","About 50%"], answer:2, reveal:"**23.1%**, to US$174.3 billion. The OECD calls it the largest annual contraction on record, and says the United States alone drove three-quarters of the decline. Germany became the largest provider for the first time. Whether those cuts matter depends on a question economists have fought over for decades: does aid work? This lesson follows that fight, from grand plans to randomized trials and new donors."},
+  {id:"e4u14-l4", title:"Money across borders: the balance of payments and exchange rates", minutes:65,
+   hook:{q:"Every international transaction is recorded twice in a country’s balance of payments, once as a credit and once as a debit. So what do all its accounts add up to?", options:["The trade deficit","Zero, apart from statistical errors and omissions","The country’s GDP","The central bank’s reserves"], answer:1, reveal:"**Zero**, in principle. Suppose a country buys more from abroad than it sells: a current account deficit. It must pay for the difference by borrowing from foreigners or selling them assets. That shows up on the financial account. In practice the data never balance exactly, so statisticians add a line called net errors and omissions. This is the key to reading deficits calmly. A deficit is not money that vanished. It is a choice about borrowing that may be sensible or dangerous."},
    goals:[
-     "Define official development assistance and describe the 2025 fall in aid accurately",
-     "Compare the arguments of Sachs, Easterly and Moyo, and what cross-country evidence shows",
-     "Explain the aid effectiveness agenda from Paris (2005) to Busan (2011)",
-     "Explain how randomized controlled trials work in development, and the main criticisms of them",
-     "Describe South–South cooperation and new donors neutrally, with each side’s arguments"
+     "Read a balance of payments and explain why its accounts sum to zero",
+     "Use the saving–investment identity to explain current account deficits and surpluses",
+     "Explain what an exchange rate is, quote changes correctly and list what moves exchange rates",
+     "Compare floating, managed, pegged and shared-currency regimes. Explain how reserves defend a peg",
+     "Trace the economics of the 1997–98 Asian crisis and the debates about it"
    ],
    learn:[
-    {h:"What aid is, and what happened in 2025", body:[
-      {lead:"Aid is a small river compared with trade, investment and the money migrants send home, yet it carries large hopes and larger arguments."},
-      "The primer defined [[official-development-assistance|official development assistance]] (ODA) and the UN target of 0.7% of national income (see {{development-ir}}). ODA is counted by the OECD’s [[development-assistance-committee|Development Assistance Committee]] (DAC), the club of mostly rich donors. The DAC adopted ODA as the “gold standard” of aid in 1969. Grants and concessional loans count; military aid does not.",
-      "Aid fell sharply in 2025. On the OECD’s preliminary figures (April 2026), DAC members gave **US$174.3 billion, 23.1% less than in 2024**, the largest annual contraction on record. The OECD attributes about three-quarters of the fall to the United States. There, the US Agency for International Development stopped implementing foreign assistance on July 1, 2025, and remaining programs moved to the State Department. Most other members also gave less: only eight kept their ODA level or increased it. Germany became the largest DAC provider, with US$29.1 billion.",
-      "Supporters of the cuts make several arguments. Some say aid should serve donors’ national interests. Others say recipients should rely more on their own taxes and trade, or that budgets are needed at home. Critics point to health and humanitarian programs that lost funding. Both sides often invoke the research below, which is more mixed than either side’s slogans."
+    {h:"The balance of payments", body:[
+      {lead:"A country’s [[balance-of-payments|balance of payments]] (BoP) is its accounts with the rest of the world for a period. It records everything it sells, buys, earns, gives and borrows across borders."},
+      "The IMF sets the international standard. The sixth edition of its manual (BPM6, 2009) is being replaced by a seventh, **BPM7**. It was released in March 2025 alongside the 2025 SNA. The recommended time for countries to bring in both is 2029–2030. The basic structure stays the same:",
+      {fig:'<svg viewBox="0 0 340 372"><rect class="d-lup" x="10" y="10" width="320" height="112" rx="8" stroke-width="2"/><text x="22" y="34">Current account</text><text class="s" x="22" y="56">Goods and services (trade balance)</text><text class="s" x="22" y="76">Primary income: wages, interest,</text><text class="s" x="22" y="92">dividends and profits</text><text class="s" x="22" y="112">Secondary income: remittances, aid</text><rect class="d-soft" x="10" y="134" width="320" height="56" rx="8" stroke-width="2"/><text x="22" y="158">Capital account</text><text class="s" x="22" y="178">Usually small: e.g. debt forgiveness</text><rect class="d-gold" x="10" y="202" width="320" height="94" rx="8" stroke-width="2"/><text x="22" y="226">Financial account</text><text class="s" x="22" y="248">Direct investment · portfolio investment</text><text class="s" x="22" y="266">Other investment (loans, deposits)</text><text class="s" x="22" y="284">Reserve assets of the central bank</text><rect class="d-panel" x="10" y="308" width="320" height="56" rx="8" stroke-width="2"/><text class="s" x="170" y="330" text-anchor="middle">Current + capital = financial account</text><text class="s" x="170" y="350" text-anchor="middle">(net lending), plus errors and omissions</text></svg>', alt:"Three stacked boxes. The current account contains goods and services, which make up the trade balance. It also has primary income, such as wages, interest, dividends and profits, and secondary income, such as remittances and aid. The capital account is usually small, for example debt forgiveness. The financial account contains direct investment, portfolio investment, other investment such as loans and deposits, and the central bank’s reserve assets. A bottom box says the current plus capital account equals the financial account, or net lending, plus errors and omissions.", cap:"The structure of the balance of payments under the IMF’s manual."},
+      "The [[current-account|current account]] records three things. First, trade in goods and services (the [[trade-balance|trade balance]]). Second, [[primary-income|primary income]], such as interest and profits paid to foreign owners. Third, **secondary income**: transfers such as [[remittances|remittances]] and aid. For countries such as Nepal, Tajikistan or Tonga, remittances are a large part of national income. The [[financial-account|financial account]] records the purchase and sale of assets. These include [[foreign-direct-investment|foreign direct investment]] (FDI): a lasting stake in a firm, usually 10% or more of the voting power. They also include shares and bonds (portfolio investment), loans and deposits, and changes in the central bank’s reserves.",
+      {ex:"“Karavia” exports goods worth 120 and imports 150 (−30). It sells services worth 40 and buys 30 (+10). It pays 10 more in interest and profits abroad than it receives (−10). It receives 20 in remittances (+20). Its current account is −30 + 10 − 10 + 20 = **−10**. To pay for this, it must take in a net 10 on the financial account. For instance, foreigners build a factory worth 15, while residents buy 5 of foreign bonds.", label:"Example (invented figures)"}
     ]},
-    {h:"The big debate: Sachs, Easterly and Moyo", body:[
-      "Three books defined the argument of the 2000s:",
+    {h:"Deficits, surpluses and the saving–investment identity", body:[
+      "Is a current account deficit bad? Not in itself. A useful identity, the [[saving-investment-identity|saving–investment identity]], says that a country’s current account balance equals its national saving minus its domestic investment. Say a country invests 26% of GDP but saves only 22%. It must borrow the other 4% from abroad, so it runs a current account deficit of about 4% of GDP.",
+      "So the question is **what the borrowing pays for**. Borrowing to build ports and factories that will raise future exports can be sensible; many fast-growing economies ran deficits. Borrowing to fund consumption, a property bubble or a government that can’t raise taxes is riskier, especially if the debt is short-term and in foreign currency. Surpluses aren’t simply “good” either: a large surplus means a country saves more than it invests at home and lends the rest abroad. Germany, China and Japan have been criticized for large surpluses, and the United States for large deficits; economists disagree about how much this matters.",
+      {warn:"A bilateral trade deficit with one partner tells you little. Overall balances reflect saving and investment across the whole economy, not unfair dealing by any single partner."}
+    ]},
+    {h:"Exchange rates: the price of a currency", body:[
+      "An [[exchange-rate|exchange rate]] is the price of one currency in terms of another. Most are quoted as units of local currency per US dollar. If the rate moves from 25 to 50 baht per dollar, the baht has **depreciated**: it buys fewer dollars. The dollar has **appreciated** against the baht ([[currency-depreciation|depreciation]] and [[currency-appreciation|appreciation]]).",
+      {ex:"An imported medicine costs 10 dollars. At 25 baht per dollar it costs 250 baht; at 50 baht per dollar, **500 baht**. The baht’s value fell from 0.04 to 0.02 dollars, a 50% depreciation. Seen from the other side, the dollar gained 100% against the baht. Both are correct; always say which currency you are describing.", label:"Example: reading a currency move"},
+      "Exchange rates are set, for floating currencies, by supply and demand in the foreign-exchange market (Lesson 1’s tools again). Foreigners demand a currency to buy its exports and assets; residents supply it when they buy imports and foreign assets. What shifts those curves?",
       {table:[
-        ["Book","Core argument","Main criticism"],
-        ["Jeffrey Sachs, *The End of Poverty* (2005)","The poorest are caught in a [[poverty-trap|poverty trap]]: too poor to save, invest or fight disease. A large, coordinated [[big-push|big push]] of aid for health, farming, schooling and infrastructure can lift them out; he championed the Millennium Villages","Top-down; the Millennium Villages were launched without a rigorous comparison design, so their effects were hard to judge"],
-        ["William Easterly, *The White Man’s Burden* (2006)","[[planners-and-searchers|Planners]] announce grand goals and answer to donors; **searchers** find what works by trial and feedback from the people served. Aid should be small, specific and accountable","Underplays aid’s clear successes, such as vaccination and disease control"],
-        ["Dambisa Moyo, *Dead Aid* (2009)","Large, open-ended aid to African governments encourages [[aid-dependency|aid dependency]], corruption and weak accountability to citizens. Governments should phase it out over years and turn to bond markets, trade and investment","Generalizes from budget support to all aid; humanitarian and health aid are different"]
+        ["Force","Effect on the currency","Time frame"],
+        ["Higher interest rates at home","Attracts investors: tends to appreciate","Days to months"],
+        ["Higher inflation than partners","Erodes purchasing power: tends to depreciate","Years"],
+        ["Fall in the price of a main export","Less foreign demand: tends to depreciate","Months"],
+        ["Political or financial risk","Investors leave: tends to depreciate","Can be sudden"]
       ]},
-      "Behind the books lay a statistical debate. Craig Burnside and David Dollar (*American Economic Review*, 2000) found that aid raised growth in countries with good policies. This influential result encouraged donors to be selective. William Easterly, Ross Levine and David Roodman (2004) added more data and the result disappeared. Later studies disagree about whether aid’s average effect on growth is small and positive or close to zero. Most agree that growth is the wrong yardstick for aid aimed at health or schooling.",
-      {key:"“Does aid work?” is too big a question. Ask: which aid, for what goal, delivered how, and compared with what?"}
+      "Over long periods, currencies tend to move toward what relative inflation rates imply, a version of PPP. In the short run, capital flows and expectations dominate. Economists distinguish the nominal rate from the [[real-exchange-rate|real exchange rate]], which adjusts for price levels and measures competitiveness. A depreciation makes exports cheaper abroad and imports more expensive at home. It can boost exporters, but it also raises inflation and the burden of debts owed in foreign currency (see [[original-sin-debt]])."
     ]},
-    {h:"From Paris to Busan", body:[
-      "Donors also asked how aid is delivered. A recipient ministry might host dozens of donor missions a year, each with its own reports. A share of aid was also [[tied-aid|tied]] to buying goods from the donor’s own firms. A series of high-level forums tried to fix this. The [[paris-declaration|Paris Declaration on Aid Effectiveness]] (2005) set five principles with monitored targets:",
-      {list:[
-        "**Ownership:** recipient governments set their own strategies ([[country-ownership|country ownership]]).",
-        "**Alignment:** donors support those strategies and use the country’s own systems.",
-        "**Harmonization:** donors coordinate and simplify.",
-        "**Managing for results.**",
-        "**Mutual accountability** of donors and recipients."
+    {h:"Fixed, floating and in between", body:[
+      "Governments choose an exchange-rate regime. The IMF classifies every member’s regime each year in its *Annual Report on Exchange Arrangements and Exchange Restrictions*. The range runs from free floats to giving up a national currency altogether:",
+      {fig:'<svg viewBox="0 0 340 330"><defs><marker id="e4u14-l4-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><path class="d-ink" d="M24 18 V310" stroke-width="2" marker-end="url(#e4u14-l4-a)"/><text class="s" x="34" y="16">More flexibility</text><rect class="d-sage" x="40" y="26" width="290" height="50" rx="6" stroke-width="1.5"/><text x="50" y="46">Free float</text><text class="s" x="50" y="66">Market sets the rate: e.g. Japan</text><rect class="d-lup" x="40" y="84" width="290" height="50" rx="6" stroke-width="1.5"/><text x="50" y="104">Managed float</text><text class="s" x="50" y="124">Floats, with frequent intervention</text><rect class="d-gold" x="40" y="142" width="290" height="50" rx="6" stroke-width="1.5"/><text x="50" y="162">Soft peg or crawl</text><text class="s" x="50" y="182">Held near a target that can change</text><rect class="d-rose" x="40" y="200" width="290" height="50" rx="6" stroke-width="1.5"/><text x="50" y="220">Hard peg: currency board</text><text class="s" x="50" y="240">Fixed by law: e.g. Hong Kong, 1983</text><rect class="d-panel" x="40" y="258" width="290" height="50" rx="6" stroke-width="1.5"/><text x="50" y="278">No national currency</text><text class="s" x="50" y="298">Ecuador uses the dollar; euro area</text><text class="s" x="34" y="326">More fixity</text></svg>', alt:"A vertical spectrum with an arrow from more flexibility at the top to more fixity at the bottom. It has five boxes. First, free float, where the market sets the rate, for example Japan. Second, managed float, which floats with frequent intervention. Third, soft peg or crawl, held near a target that can change. Fourth, hard peg or currency board, fixed by law, for example Hong Kong since 1983. Fifth, no national currency, as in Ecuador, which uses the US dollar, or the euro area.", cap:"The spectrum of exchange-rate regimes, following OpenStax’s “spectrum of exchange rate policies”."},
+      "Each choice trades off something. A [[fixed-exchange-rate|fixed rate]] gives traders certainty and can anchor inflation. But if capital moves freely, the central bank must give up its own interest-rate policy. This is the [[impossible-trinity|impossible trinity]], which Unit 15 develops. A float absorbs shocks but can be volatile. Milton Friedman’s “The Case for Flexible Exchange Rates” (1953) is the classic argument for floating. Guillermo Calvo and Carmen Reinhart’s “Fear of Floating” (2002) showed that many countries that say they float in fact intervene heavily. Foreign-currency debts are often the reason.",
+      "To hold a peg, a central bank needs [[foreign-exchange-reserves|foreign-exchange reserves]]. When people sell its currency, it [[foreign-exchange-intervention|intervenes]] by buying its own currency with dollars. It may also raise interest rates. Markets may come to believe the reserves will run out. Then a [[speculative-attack|speculative attack]] can become self-fulfilling: everyone sells before the devaluation, which makes the devaluation happen."
+    ]},
+    {h:"Case: the Asian crisis of 1997–98", body:[
+      "Unit 2 read the 1997–98 crisis through rival IR theories, and Unit 15 compares it with other crises. Here are the economic mechanics. In the early 1990s Thailand, Indonesia, Korea and their neighbors grew fast. They kept their currencies pegged or tightly managed against the dollar. Banks and firms borrowed heavily abroad to fund property and investment. Much of it was **short-term and in dollars**, and much of it was unhedged. Thailand ran a large current account deficit.",
+      {ol:[
+        "**Mid-1997**: speculative attacks on the baht. Thailand’s reserves ran low, and on July 2 it let the baht float. It fell sharply.",
+        "**Contagion**: investors pulled money out of economies with similar weaknesses. These were Indonesia, Malaysia, the Philippines and Korea (see [[financial-contagion]] and [[sudden-stop]]). By early October the rupiah had lost about 30% of its value.",
+        "**Rescues**: IMF-supported packages for Thailand (approved August 20, 1997; about 17.2 billion dollars in all) and Indonesia (November 5, 1997). Korea’s followed on December 4, 1997: about 58 billion dollars in all, about 21 billion of it from the IMF.",
+        "**Balance sheets**: as currencies fell, dollar debts swelled in local currency; firms and banks failed. In 1998 Indonesia’s GDP fell by about 13–14% and Korea’s by about 5–7%. The IMF’s early estimates were at the higher end; later revised data are lower.",
+        "**Adjustment**: imports collapsed and current accounts swung into surplus within a year. Afterwards, the region built large reserves and the Chiang Mai swap network (Unit 13)."
       ]},
-      "The Accra Agenda for Action (2008) added a role for parliaments and civil society. The fourth forum was in Busan, South Korea (November 29–December 1, 2011). It produced the [[busan-partnership|Busan Partnership for Effective Development Co-operation]]. It was built on four principles: ownership by developing countries, a focus on results, inclusive partnerships, and transparency and mutual accountability. It brought in South–South providers, though only “on a voluntary basis”. It also led to the Global Partnership for Effective Development Co-operation.",
-      {ex:"**Task:** a donor funds a fictional water project in Ostavia. It drew up the plan with its own consultants, runs it through a separate project office with its own accounts, reports only to its capital, and buys pumps from firms in its own country. Score it against the [[paris-declaration|Paris Declaration]].\n1. First I list the **five principles** as questions, because the declaration is a checklist with monitored targets.\n2. Next I score each one.\n• **Ownership**: is it in Ostavia’s own water strategy? It was planned by outside consultants: **weak**.\n• **Alignment**: does it use Ostavia’s budget, procurement and audit systems? A separate project office: **weak**. Buying pumps from the donor’s firms is [[tied-aid|tied aid]], which the declaration aimed to reduce.\n• **Harmonization**: is it coordinated with other water donors? No information, so I mark it **unknown** and say what I would check.\n• **Managing for results**: are there measurable targets, such as households connected? Suppose yes: **adequate**.\n• **Mutual accountability**: does it report to Ostavia’s ministry and parliament? Only to the donor’s capital: **weak**.\n3. Then I suggest **changes** linked to each weak score: plan with the ministry; run funds through the national budget with extra audit if needed; untie procurement; share reports with parliament.\n4. Finally I note the **donor’s likely defense**, because a fair assessment includes it: separate systems can reduce the risk of money going missing where national systems are weak.\n**Result:** “The project scores weakly on ownership, alignment and mutual accountability, adequately on results, and cannot be judged on harmonization without more information. Its design reflects the practices the Paris Declaration set out to change, though the donor could point to fiduciary risk.”\n**Common mistake:** judging aid only by its results. The Paris agenda is about how aid is delivered and who leads, which also affects whether results last.", label:"Example: scoring a project against the Paris principles"},
-      "Monitoring showed progress on some targets and little on others. Critics on both sides note that donors’ attention shifted from aid effectiveness to “development effectiveness” and private finance (Unit 16)."
-    ]},
-    {h:"The randomista turn", body:[
-      "While macro-level studies stalled, a group of economists asked smaller questions with a method borrowed from medicine. A [[randomised-controlled-trial|randomized controlled trial]] (RCT) assigns a program by lottery, so the treated and untreated groups differ only by chance. The difference in outcomes then estimates the program’s effect (see [[random-assignment|random assignment]]).",
-      {fig:'<svg viewBox="0 0 340 452"><defs><marker id="e4u14-l4-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-panel" x="20" y="8" width="300" height="50" rx="8" stroke-width="2"/><text x="170" y="30" text-anchor="middle">Eligible schools, villages</text><text x="170" y="48" text-anchor="middle">or households</text><path class="d-ink" d="M170 60 V84" stroke-width="2" marker-end="url(#e4u14-l4-a)"/><rect class="d-gold" x="60" y="88" width="220" height="40" rx="20" stroke-width="2"/><text x="170" y="113" text-anchor="middle">Random assignment</text><path class="d-ink" d="M130 130 L90 156" stroke-width="2" marker-end="url(#e4u14-l4-a)"/><path class="d-ink" d="M210 130 L250 156" stroke-width="2" marker-end="url(#e4u14-l4-a)"/><rect class="d-sage" x="14" y="160" width="150" height="62" rx="8" stroke-width="2"/><text x="89" y="184" text-anchor="middle">Treatment</text><text class="s" x="89" y="204" text-anchor="middle">gets the program</text><rect class="d-soft" x="176" y="160" width="150" height="62" rx="8" stroke-width="2"/><text x="251" y="184" text-anchor="middle">Control</text><text class="s" x="251" y="204" text-anchor="middle">does not (yet)</text><path class="d-ink" d="M89 224 L130 250" stroke-width="2" marker-end="url(#e4u14-l4-a)"/><path class="d-ink" d="M251 224 L210 250" stroke-width="2" marker-end="url(#e4u14-l4-a)"/><rect class="d-lup" x="20" y="254" width="300" height="58" rx="8" stroke-width="2"/><text x="170" y="278" text-anchor="middle">Compare average outcomes</text><text class="s" x="170" y="298" text-anchor="middle">difference = the program’s effect here</text><rect class="d-rose" x="20" y="328" width="300" height="116" rx="8" stroke-width="2"/><text x="32" y="352">What the trial can’t tell you alone</text><text class="s" x="32" y="374">• Would it work in another place or year?</text><text class="s" x="32" y="394">• Would it work at scale, run by government?</text><text class="s" x="32" y="414">• Did it affect people outside the trial?</text><text class="s" x="32" y="434">• Why did it work, and for whom?</text></svg>', alt:"A flow diagram. Eligible schools, villages or households go through random assignment into two groups: a treatment group that gets the program and a control group that does not, or not yet. Both feed into a comparison of average outcomes, where the difference is the program’s effect in that setting. A panel below lists what the trial can’t tell you alone: would it work in another place or year; would it work at scale, run by government; did it affect people outside the trial; and why did it work, and for whom.", cap:"The logic of a randomized controlled trial, and the questions it leaves open."},
-      "In the mid-1990s Michael Kremer and colleagues ran field experiments on schooling in western Kenya. Abhijit Banerjee and Esther Duflo, with Sendhil Mullainathan, founded the Poverty Action Lab at MIT in 2003 (now the Abdul Latif Jameel Poverty Action Lab, J-PAL). Banerjee and Duflo’s *Poor Economics* (2011) argued for testing specific interventions one by one. In 2019 Banerjee, Duflo and Kremer shared the economics Nobel prize “for their experimental approach to alleviating global poverty”. The Nobel committee noted that more than five million Indian children had benefited from remedial tutoring programs evaluated this way.",
-      "Some results changed practice: free distribution of bed nets, remedial teaching at the right level for each child, and cash transfers. Others overturned hopes, such as the 2015 set of microcredit trials, which found modest average effects (Unit 18 covers microfinance).",
-      {ex:"**Task:** an NGO offers after-school reading tutoring. Of 200 eligible schools, 100 are chosen by lottery to receive it. After a year, 52% of students in tutored schools pass a reading test, against 40% in the others. What can you conclude?\n1. First I check the **randomization**, because it is what makes the comparison fair. Were the groups similar before the program? Suppose baseline pass rates were 39% and 40%: balanced, as a lottery should give.\n2. Next I estimate the **effect**: 52% − 40% = **12 percentage points**. Because only chance decided who got tutoring, the difference estimates what tutoring did, on average, in these schools.\n3. Then I check whether the difference could be **chance**. With 100 schools in each group, the researchers report a confidence interval; suppose it runs from 8 to 16 points, so the effect is clearly positive.\n4. Then I ask about **[[external-validity|external validity]]**. The NGO chose motivated tutors and ran the program closely. Would a national ministry get the same result in another region? Recall the Kenyan contract-teacher study, where results differed when the government ran the program.\n5. Then I ask what the **average hides**. Did weak readers gain most, or did students near the passing score? That shapes who should be targeted.\n6. Finally I note the **cost**, because a policy decision needs it: points gained per dollar, compared with other options.\n**Result:** “The trial shows that this tutoring raised pass rates by about 12 points in these 100 schools when run by this NGO. Whether it would work at national scale, run by government, is a separate question that needs further evidence.”\n**Common mistake:** treating an internally valid result as a general law. A trial answers “did it work here?”; scaling up asks “will it work there?”.", label:"Example: reading a randomized trial (invented figures)"}
-    ]},
-    {h:"Critics of the trials", body:[
-      "The critics include other Nobel laureates. Angus Deaton (Nobel 2015) and the philosopher Nancy Cartwright argued in “Understanding and Misunderstanding Randomized Controlled Trials” (2018) that RCTs are not automatically the gold standard. Their main points, with others’:",
-      {list:[
-        "**[[external-validity|External validity]]:** a result from one district and year may not hold elsewhere. In one Kenyan study, contract teachers raised test scores when an NGO ran the program but not when the government did.",
-        "**Averages hide variation:** a program can help some people and harm others.",
-        "**Small questions:** trials can test a bed net but not a land reform, a trade policy or an institution. Lant Pritchett and others argue that the big gains come from growth, which RCTs can’t study.",
-        "**Ethics and power:** researchers from rich countries randomize the lives of poor people. This raises questions of consent and of withholding benefits. It also raises the question of who sets the research agenda.",
-        "**Contested results:** Edward Miguel and Michael Kremer’s deworming findings (2004) were re-analyzed in 2015, setting off the “worm wars” over what the data showed."
-      ]},
-      "Defenders reply that trials now come with theory, replication across countries and long follow-ups. They add that the alternative is often no evidence at all."
-    ]},
-    {h:"New and returning donors", body:[
-      "[[south-south-cooperation|South–South cooperation]] is not new. The Kuwait Fund (1961), the Abu Dhabi Fund (1971) and the Saudi Fund for Development (1974) are decades old. India’s technical cooperation program dates from 1964. South Korea, once a major aid recipient, joined the DAC in 2010. Japan’s aid, with its loans for infrastructure and stress on recipients’ self-help, is covered in Unit 4 ({{japan-development-cooperation}}).",
-      "China is now a major provider. Its 2021 white paper, *China’s International Development Cooperation in the New Era*, presents its aid as South–South cooperation based on equality and non-interference. Since 2018 the aid has been overseen by the China International Development Cooperation Agency. Much of its finance comes as loans rather than grants. So researchers such as AidData estimate it from project records (Unit 16 covers {{china-overseas-lending|China’s overseas lending}} and the debt debate).",
-      "Views on these [[non-dac-donors|non-DAC providers]] differ. Recipient governments often value speed, infrastructure, fewer policy conditions and the language of partnership. Critics, including some DAC donors and civil society groups, point to less transparency, loans tied to the provider’s own firms, and weaker attention to governance and the environment. Researchers stress that DAC donors also tie aid and pursue interests, so comparisons need the same yardstick for both.",
-      {h:"Common misconceptions"},
-      {table:[["Misconception","Closer to the truth"],["Aid is a large share of rich countries’ spending.","Most DAC donors give well under the 0.7% of national income target; only a few meet it."],["A randomized trial shows what works everywhere.","It shows what worked in one setting; whether it travels is a separate question."],["China’s development finance is mostly grants like DAC aid.","Much of it is loans, often at near-commercial terms, which is why it is counted differently."],["Aid effectiveness means giving more aid.","The Paris and Busan agendas are mainly about how aid is delivered and who leads."]]},
-      {terms:["development-assistance-committee","poverty-trap","planners-and-searchers","aid-dependency","tied-aid","paris-declaration","country-ownership","busan-partnership","randomised-controlled-trial","non-dac-donors"]}
+      "The debate is still alive. The IMF later judged that its programs’ first fiscal targets had been “too tight”. In November 1997 sixteen Indonesian banks were closed with no clear guarantee for depositors. The IMF accepted that this uncertainty helped speed up bank runs. Joseph Stiglitz (*Globalization and Its Discontents*, 2002) argued that high interest rates and austerity deepened the slump. Steven Radelet and Jeffrey Sachs (1998) called it a financial panic that better crisis management could have stopped. Others stressed **moral hazard** (see [[moral-hazard]]): lenders and borrowers had expected to be rescued. Defenders of the IMF argued that high interest rates were needed to stop currencies falling further. Malaysia’s capital controls of September 1998 remain a test case for both sides (Unit 15).",
+      {terms:["balance-of-payments","current-account","trade-balance","primary-income","financial-account","foreign-direct-investment","saving-investment-identity","exchange-rate","currency-depreciation","currency-appreciation","real-exchange-rate","fixed-exchange-rate","foreign-exchange-reserves","foreign-exchange-intervention","speculative-attack"]}
     ]}
    ],
    try:[
-    {id:"e4u14-l4-x1", type:"spot", q:"A blog post comments on the 2025 aid figures. Tap each sentence that is **wrong or unsupported**.", ask:"wrong or unsupported", parts:[
-      {t:"The OECD’s preliminary data show DAC aid fell by about 23% in 2025.", flag:false, why:"Correct: 23.1%, to US$174.3 billion."},
+    {id:"e4u14-l4-x1", type:"number", q:"Invented figures for “Morea”: goods exports 200, goods imports 260, services exports 50, services imports 30, net primary income −15, remittances received 35. What is its **current account balance**?", answer:-20, tol:0, unit:"", why:"Goods −60, services +20, primary income −15, secondary income +35: −60 + 20 − 15 + 35 = **−20**. Morea must take in a net 20 on its financial account, by borrowing or selling assets.", wrongs:[
+      {v:-60, tol:0, why:"−60 is only the goods balance. The current account also includes services and both kinds of income."},
+      {v:-40, tol:0, why:"−40 is the goods and services balance (the trade balance). Add primary and secondary income."},
+      {v:-90, tol:0, why:"You subtracted the remittances instead of adding them. Remittances received are a credit."}
+    ]},
+    {id:"e4u14-l4-x2", type:"sort", q:"Which account of the balance of payments records each transaction?", buckets:["Current account","Financial account"], items:[
+      {t:"A nurse working abroad sends money home to her family", b:0, why:"A remittance is secondary income, in the current account."},
+      {t:"A foreign carmaker builds a factory in the country", b:1, why:"Foreign direct investment, in the financial account."},
+      {t:"A foreign pension fund buys government bonds", b:1, why:"Portfolio investment, in the financial account."},
+      {t:"The country pays interest on its foreign loans", b:0, why:"Interest is primary income, in the current account."},
+      {t:"Tourists from abroad pay for hotels and tours", b:0, why:"An export of services, in the current account."},
+      {t:"The central bank sells dollars from its reserves", b:1, why:"Changes in reserve assets are in the financial account."}
+    ]},
+    {id:"e4u14-l4-x3", type:"number", q:"Invented figures: the “kora” moves from 40 to 50 kora per US dollar. By what **percentage did the kora depreciate** against the dollar?", answer:20, tol:0.2, unit:"%", why:"One kora was worth 1 ÷ 40 = 0.025 dollars and is now worth 1 ÷ 50 = 0.020. The fall is 0.005 ÷ 0.025 = **20%**. The dollar, meanwhile, rose 25% against the kora (from 40 to 50 kora).", wrongs:[
+      {v:25, tol:0.2, why:"25% is how much the dollar appreciated (10 ÷ 40). The kora’s own value fell by 20%."},
+      {v:10, tol:0, why:"10 is the change in kora per dollar, not a percentage."},
+      {v:80, tol:0, why:"80% is the kora’s new value as a share of its old value (40 ÷ 50). The fall is 100% − 80%."}
+    ]},
+    {id:"e4u14-l4-x4", type:"mcq", q:"A country invests 30% of its GDP and saves 25%. What does the saving–investment identity tell you?", options:[
+      {t:"It runs a current account deficit of about 5% of GDP, financed by borrowing from abroad or selling assets", ok:true, why:"Right. Investment above national saving must be financed from abroad, which is the current account deficit."},
+      {t:"It runs a current account surplus of 5%, because it invests so much", why:"Investing more than you save means borrowing from abroad, which is a deficit."},
+      {t:"Its trade must be balanced, because saving and investment are domestic matters", why:"The identity links domestic saving and investment directly to the current account."},
+      {t:"It proves that the country’s trade partners are behaving unfairly", why:"The identity is about saving and investment at home; it says nothing about partners’ conduct."}
+    ]},
+    {id:"e4u14-l4-x5", type:"order", q:"Put the steps of a speculative attack on a pegged currency in a typical order.", items:[
+      {t:"Markets start to doubt that the central bank has enough reserves", why:"Doubts come first: a large deficit, short-term foreign debt or falling reserves."},
+      {t:"Investors and firms sell the currency before it can be devalued", why:"If a devaluation is expected, selling now avoids a loss."},
+      {t:"The central bank sells reserves and raises interest rates to defend the peg", why:"Intervention and higher rates try to stop the selling."},
+      {t:"Reserves run low and the peg is abandoned", why:"The selling uses up reserves, which makes devaluation happen: the attack fulfills itself."},
+      {t:"The currency falls and foreign-currency debts swell in local terms", why:"The balance-sheet damage that turns a currency crisis into a wider crisis."}
+    ]},
+    {id:"e4u14-l4-x6", type:"match", q:"Match each regime with an example from the lesson.", pairs:[
+      ["Free float","Japan’s yen","The market sets the rate."],
+      ["Currency board","The Hong Kong dollar since 1983","Fixed by law and backed by reserves."],
+      ["Dollarization","Ecuador’s use of the US dollar","The country uses another country’s currency instead of its own."],
+      ["Monetary union","The euro area","Members share one currency and one central bank."]
+    ]},
+    {id:"e4u14-l4-x7", type:"spot", q:"A student’s account of the Asian crisis. Tap each sentence that **gets it wrong**.", ask:"gets it wrong", parts:[
+      {t:"Before 1997 many banks and firms in the region had borrowed short-term in dollars.", flag:false, why:"Correct, and much of that borrowing was unhedged."},
       " ",
-      {t:"Aid fell because extreme poverty had ended.", flag:true, why:"Wrong. About one person in ten was still in extreme poverty in 2024; the fall reflects donors’ budget and policy decisions, above all in the United States."},
+      {t:"Thailand floated the baht on July 2, 1997, and it fell sharply.", flag:false, why:"Correct."},
       " ",
-      {t:"The OECD says the United States accounted for about three-quarters of the decline.", flag:false, why:"Correct."},
+      {t:"As local currencies fell, dollar debts became smaller in local currency, easing the crisis.", flag:true, why:"Wrong. A falling currency makes dollar debts larger in local currency. That balance-sheet effect deepened the crisis."},
       " ",
-      {t:"Research has proved that all aid is wasted, so the cuts will make no difference.", flag:true, why:"Unsupported. The evidence is mixed at the macro level and strongly positive for some specific programs, such as vaccination."},
+      {t:"The IMF later accepted that its programs’ initial fiscal targets had been too tight.", flag:false, why:"Correct: the IMF said so in its own review."},
       " ",
-      {t:"Germany became the largest DAC provider for the first time.", flag:false, why:"Correct, with US$29.1 billion."}
+      {t:"Current account deficits in the crisis countries grew larger in 1998.", flag:true, why:"Wrong. Imports collapsed and current accounts swung into surplus."}
     ]},
-    {id:"e4u14-l4-x2", type:"match", q:"Match each author to the argument.", pairs:[
-      ["Jeffrey Sachs","The poorest are in a poverty trap that a coordinated big push of aid can break","*The End of Poverty* (2005)."],
-      ["William Easterly","Searchers who get feedback from the people served beat planners with grand goals","*The White Man’s Burden* (2006)."],
-      ["Dambisa Moyo","Open-ended aid to African governments breeds dependency and should be phased out","*Dead Aid* (2009)."],
-      ["Banerjee and Duflo","Test specific interventions, one at a time, with field experiments","*Poor Economics* (2011)."],
-      ["Deaton and Cartwright","Randomized trials are not automatically the gold standard; results may not travel","Their 2018 article."]
-    ]},
-    {id:"e4u14-l4-x3", type:"mcq", q:"A donor funds a national health plan, sends one joint mission with other donors a year, and channels money through the recipient’s own budget. Which Paris principles does this mostly illustrate?", options:[
-      {t:"Ownership, alignment and harmonization", ok:true, why:"Right. The plan is the recipient’s (ownership), the donor uses its systems (alignment) and coordinates with others (harmonization)."},
-      {t:"Tied aid, spent through the donor’s firms", why:"Tied aid requires buying from the donor’s firms, the opposite of using country systems."},
-      {t:"A big push through large-scale funding", why:"The big push is Sachs’s argument about scale, not about delivery."},
-      {t:"Conditionality", why:"Conditionality attaches policy demands; the scenario is about who leads and how aid is channeled."}
-    ]},
-    {id:"e4u14-l4-x4", type:"number", q:"In a school trial, children in randomly chosen treatment schools attended 82% of school days and children in control schools 76%. What is the estimated effect of the program on attendance, in percentage points?", answer:6, tol:0.1, unit:"percentage points", why:"82 − 76 = **6 percentage points**. Because schools were assigned by lottery, the groups differ only by chance, so the difference estimates the program’s effect in this setting.", wrongs:[
-      {v:7.9, tol:0.1, why:"That is the relative increase (6 ÷ 76 = 7.9%), not the difference in percentage points."},
-      {v:82, tol:0.1, why:"That is the treatment group’s attendance, not the effect. You need the comparison with the control group."},
-      {v:158, tol:0.1, why:"That adds the two groups. The effect is the difference."}
-    ], hint2:"Subtract the control group’s rate from the treatment group’s rate."},
-    {id:"e4u14-l4-x5", type:"mcq", q:"A tutoring program run by an NGO raised test scores in a randomized trial in one region. A ministry wants to roll it out nationally with its own staff. Which concern from the RCT critics matters most?", options:[
-      {t:"External validity: the result may not hold when a different organization runs it at scale in other places", ok:true, why:"Right. In one Kenyan study, contract teachers raised scores under an NGO but not under the government."},
-      {t:"Internal validity: random assignment means the trial’s own result can’t be trusted", why:"Randomization is what makes the trial’s internal comparison credible. The worry is about transferring the result elsewhere."},
-      {t:"The program can’t have worked because aid never works", why:"The trial showed an effect; the question is whether it travels."},
-      {t:"Trials only measure growth, not test scores", why:"Trials measure specific outcomes such as test scores; it is growth they can’t easily study."}
-    ]},
-    {id:"e4u14-l4-x6", type:"sort", q:"Is each claim about non-DAC providers, such as China or Gulf funds, more often made by **supporters** or by **critics**?", buckets:["Supporters often say","Critics often say"], items:[
-      {t:"They build roads, ports and power plants quickly.", b:0, why:"Speed and infrastructure are the most common praise from recipient governments."},
-      {t:"They publish less information about loan terms.", b:1, why:"Transparency is a frequent criticism, which AidData’s work tries to address."},
-      {t:"They attach fewer policy conditions and respect sovereignty.", b:0, why:"Non-interference is a central theme of South–South cooperation."},
-      {t:"Projects are often tied to the provider’s own firms.", b:1, why:"A common criticism, though researchers note DAC donors also tie aid."},
-      {t:"They treat recipients as equal partners with shared experience of development.", b:0, why:"The language of partnership is central to South–South cooperation."},
-      {t:"They pay less attention to environmental and social safeguards.", b:1, why:"A criticism made by some civil society groups and DAC donors."}
-    ]},
-    {id:"e4u14-l4-x7", type:"mcq", q:"What did the Busan Partnership (2011) do that earlier aid effectiveness agreements had not?", options:[
-      {t:"It brought in South–South providers, on a voluntary basis", ok:true, why:"Right. Busan’s outcome document is a reference for South–South partners on a voluntary basis, and it led to the Global Partnership for Effective Development Co-operation."},
-      {t:"It created the 0.7% target", why:"The 0.7% target dates from a UN General Assembly resolution of 1970."},
-      {t:"It abolished tied aid worldwide", why:"No agreement abolished tied aid; the DAC has recommendations to untie parts of it."},
-      {t:"It set up the OECD’s Development Assistance Committee (DAC)", why:"The DAC dates from the early 1960s."}
-    ]},
-    {id:"e4u14-l4-x8", type:"explain", q:"A politician says: “Research proves that aid doesn’t work.” Explain why scholars call “Does aid work?” too big a question, using the Burnside and Dollar debate and the randomized trials as examples.", size:"3–5 sentences", hint:"Which aid, for what goal, delivered how, compared with what?", model:"Scholars say the question should be split: which aid, for what goal, delivered how, and compared with what? Cross-country studies show why. Burnside and Dollar (2000) found that aid raised growth where policies were good, but when Easterly, Levine and Roodman (2004) added data, the result disappeared, and later studies still disagree about the average effect. Most agree that growth is the wrong yardstick for aid aimed at health or schooling. Randomized trials ask smaller questions, and some specific programs, such as bed nets or remedial teaching, worked in the settings tested. So the evidence is mixed, not proof either way.", points:["Splits the question: which aid, for what goal, delivered how, compared with what", "Describes the Burnside and Dollar finding and how it disappeared with more data", "Says growth is the wrong yardstick for health or schooling aid", "Gives an example of a specific program that trials found worked", "Concludes that the evidence is mixed rather than proving either side"]}
+    {id:"e4u14-l4-x8", type:"explain", q:"Is a current account deficit bad? Use the saving–investment identity to explain where a deficit comes from, and what makes one more or less risky. You may use Thailand before 1997 as an example.", size:"3–5 sentences", hint:"Current account balance = national saving − domestic investment. Then ask what the borrowing pays for.", model:"The saving–investment identity says a country’s current account balance equals its national saving minus its domestic investment. Suppose a country invests 26% of GDP but saves only 22%. It must borrow the other 4% from abroad, so it runs a current account deficit of about 4% of GDP. A deficit is not bad in itself. The question is what the borrowing pays for. Borrowing to build ports and factories that will raise future exports can be sensible. Borrowing for consumption, a property bubble or a government that cannot raise taxes is riskier. It is riskiest when the debt is short-term and in foreign currency, as much of Thailand’s was before 1997.", points:["States the saving–investment identity", "Shows how investment above saving creates a deficit, with numbers or an example", "Says a deficit is not bad in itself; it depends on what the borrowing pays for", "Contrasts productive borrowing with riskier uses", "Names short-term or foreign-currency debt as an added risk"]}
    ],
    apply:{
-    intro:"Work with real aid data and real evaluations. All the tools are free and need no account.",
+    intro:"Read real external accounts and exchange-rate decisions. Everything here is free.",
     tasks:[
-     {t:"Follow the money", how:[
-       "Choose a recipient country. Use the IATI d-portal (d-portal.org) or the OECD Data Explorer to find its largest donors and the sectors they fund.",
-       "Note which donors are DAC members and which are not, and whether you can find data on the non-DAC ones.",
-       "Write two sentences on what the data show and what they leave out."
-     ], write:"Country… Largest donors… Main sectors… DAC and non-DAC… What the data leave out…"},
-     {t:"Read an evaluation", how:[
-       "Open the J-PAL website (povertyactionlab.org) or the 3ie Development Evidence Portal. Choose one randomized evaluation from a region you are interested in.",
-       "Summarize the program, the outcome measured and the result in three sentences.",
-       "List two external-validity questions you would ask before recommending it elsewhere."
-     ], write:"Program and place… Outcome and result… Two external-validity questions…"},
+     {t:"Read a balance of payments", how:[
+       "Find the latest balance of payments release from the central bank or statistics office of a country you choose.",
+       "Note the period and the current account balance, its main parts (goods, services, primary and secondary income) and the largest items on the financial account.",
+       "Write two sentences on what is financing any deficit (or where any surplus is going) and whether that looks safe."
+     ], write:"Country, source and period… Current account and its parts… Main financial account items… Is it safe, and why…"},
+     {t:"One currency, one year", how:[
+       "Pick one currency and look up its rate against the US dollar a year ago and today, on the central bank’s website.",
+       "Work out the percentage change in both directions, as in the kora exercise.",
+       "Find one reason given in the news or by the central bank, and say which force in the lesson’s table it is."
+     ], write:"Currency and dates… Rates… Change in the currency’s value… Change in the dollar’s value… Reason and which force…"},
      {t:"Seminar questions", how:[
        "Choose one and write 150–250 words with a position and a counter-argument.",
-       "1. Easterly or Sachs: who was more right about aid?",
-       "2. Have randomized trials improved development policy, or narrowed it?",
-       "3. Should South–South providers follow the DAC’s rules, or should the DAC learn from them?"
+       "1. Was the 1997–98 Asian crisis mainly the result of weak domestic policies or of a financial panic? Use Stiglitz, Radelet and Sachs, and the IMF’s own review.",
+       "2. Should a small, open developing economy fix its exchange rate or let it float?",
+       "3. Are large current account surpluses a problem for the world economy, or only for the countries that run deficits?"
      ], write:"My question… My position… Evidence… Counter-argument…"}
     ],
-    proof:"Notes on one country’s main aid flows and the data gaps, a summary of one randomized evaluation with two external-validity questions, and a seminar paragraph with a counter-argument."
+    proof:"Notes on one real balance of payments release, a currency’s change worked out in both directions, and a seminar paragraph with a counter-argument."
    },
    read:[
-    {book:"eir", where:"Chapter 10 “Global Poverty and Wealth” (James Arvanitakis & David J. Hornsby)", note:"Read after this lesson: how aid fits into the wider politics of poverty and wealth."},
-    {book:"osecon", where:"Chapter 32, section 32.2 “Improving Countries’ Standards of Living”", note:"The textbook’s short discussion of whether foreign aid supports growth."},
-    {book:"ospol", where:"Section 16.6 “Considering Poverty, Inequality, and the Environmental Crisis”", note:"A political science overview of global poverty and the responses to it."}
+    {book:"osecon", where:"Chapter 23 “The International Trade and Capital Flows”, sections 23.1 “Measuring Trade Balances”, 23.3 “Trade Balances and Flows of Financial Capital” and 23.4 “The National Saving and Investment Identity”", note:"The current account and the saving–investment identity, with worked problems."},
+    {book:"osecon", where:"Chapter 29 “Exchange Rates and International Capital Flows”, sections 29.1 “How the Foreign Exchange Market Works” to 29.4 “Exchange Rate Policies”", note:"Supply and demand for currencies, the effects of exchange rates and the spectrum of regimes."},
+    {book:"osecon", where:"Chapter 23, section 23.5 “The Pros and Cons of Trade Deficits and Surpluses”", note:"Why deficits are neither good nor bad in themselves."}
    ]
   },
   /* ===================== LESSON 5 ===================== */
-  {id:"e4u14-l5", title:"Institutions, geography and inequality", minutes:65,
-   hook:{q:"Acemoglu, Johnson and Robinson compared places colonized by Europeans. Those that were relatively prosperous around 1500 (for example, the Aztec and Inca lands or Mughal India) are, on average, now…", options:["Relatively richer than places that were poor in 1500","Relatively poorer: a “reversal of fortune”","About the same as the others","Impossible to compare"], answer:1, reveal:"**Relatively poorer.** In their 2002 article “Reversal of Fortune”, they argued that Europeans set up extractive institutions where there were dense populations and wealth to seize. Where there were not, in their account, Europeans set up settler institutions. Geography had not changed, so they took the reversal as evidence that institutions matter most. Their work won the 2024 economics Nobel prize. This lesson weighs it against geography, culture and inequality arguments."},
+  {id:"e4u14-l5", title:"Reading the numbers like an analyst", minutes:60,
+   hook:{q:"In October 2026 the IMF projected that Bangladesh’s GDP per person would pass India’s in 2026, measured at market exchange rates. Measured at purchasing power parity, which country did it project to be ahead?", options:["Bangladesh, by a wide margin","India","Neither: the two figures were identical","The IMF does not publish PPP figures"], answer:1, reveal:"**India.** News reports of the IMF’s October 2026 *World Economic Outlook* gave these projections for 2026. At market rates: about 2,890 dollars per person for Bangladesh and 2,750 for India. At PPP: about 10,900 and 13,000 international dollars. Neither figure is “the truth”: they answer different questions. This lesson shows how to find, check and compare such numbers. It ends with a worked comparison of the two economies."},
    goals:[
-     "Distinguish proximate from fundamental causes of prosperity",
-     "Explain the institutions argument of Acemoglu, Johnson and Robinson, and its main critics",
-     "Weigh geography and culture arguments, handling culture without national-character claims",
-     "Describe the elephant curve, its critics and Piketty’s argument in brief",
-     "Build a seminar argument on a development question with evidence and a counter-argument"
+     "Find the IMF’s World Economic Outlook and the World Bank’s World Development Indicators, and explain why their figures can differ",
+     "Use growth rates, compound annual growth, percentage points and per-person figures correctly",
+     "Choose the right kind of dollars (current, constant, PPP) for a question",
+     "Handle fiscal years, projections, revisions and rebasing",
+     "Write a dated, careful comparison of two economies from published figures"
    ],
    learn:[
-    {h:"Why are some countries rich?", body:[
-      {lead:"Growth accounting can tell you that a country got richer because it had more machines, more schooling and better technology. It can’t tell you why one country accumulated them and its neighbor didn’t."},
-      "Economists distinguish **proximate** causes (capital, labor, skills, technology) from **fundamental** causes. Fundamental causes are the deeper conditions that explain why some societies invest and innovate. Three families of answer compete, often in combination. They are **institutions** (the rules of the game), **geography** (climate, disease, location) and **culture** (shared values and norms). A fourth strand, history and colonialism, runs through all three.",
-      "Remember Lesson 1: “rich” here usually means GDP per person, one measure of development. Many of these studies would look different with life expectancy or capabilities as the outcome."
-    ]},
-    {h:"Institutions: Acemoglu, Johnson and Robinson", body:[
-      "Daron Acemoglu, Simon Johnson and James Robinson wrote “The Colonial Origins of Comparative Development” (*American Economic Review*, 2001). It is one of the most cited papers in economics. Its puzzle is that institutions and income go together. But rich countries may simply afford better institutions (reverse causation; see [[reverse-causality]]). The authors needed something that shaped institutions but did not directly affect income today. That is an [[instrumental-variable|instrumental variable]].",
-      "Their answer was the death rate of early European settlers. In their account, where settlers died in large numbers from malaria and yellow fever, Europeans set up colonies to extract resources, with few protections for most people. Where settlers survived, they built institutions with property rights and checks on power for themselves. Those early institutions, they argue, persisted.",
-      {fig:'<svg viewBox="0 0 340 388"><defs><marker id="e4u14-l5-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-soft" x="8" y="8" width="190" height="48" rx="8" stroke-width="2"/><text x="103" y="29" text-anchor="middle">Settler mortality</text><text class="s" x="103" y="47" text-anchor="middle">disease risk for Europeans</text><path class="d-ink" d="M103 57 V75" stroke-width="2" marker-end="url(#e4u14-l5-a)"/><rect class="d-soft" x="8" y="78" width="190" height="48" rx="8" stroke-width="2"/><text x="103" y="99" text-anchor="middle">Type of colony</text><text class="s" x="103" y="117" text-anchor="middle">settle or extract?</text><path class="d-ink" d="M103 127 V145" stroke-width="2" marker-end="url(#e4u14-l5-a)"/><rect class="d-gold" x="8" y="148" width="190" height="48" rx="8" stroke-width="2"/><text x="103" y="169" text-anchor="middle">Early institutions</text><text class="s" x="103" y="187" text-anchor="middle">rules on property and power</text><path class="d-ink" d="M103 197 V215" stroke-width="2" marker-end="url(#e4u14-l5-a)"/><rect class="d-gold" x="8" y="218" width="190" height="48" rx="8" stroke-width="2"/><text x="103" y="239" text-anchor="middle">Institutions today</text><text class="s" x="103" y="257" text-anchor="middle">inclusive or extractive</text><path class="d-ink" d="M103 267 V285" stroke-width="2" marker-end="url(#e4u14-l5-a)"/><rect class="d-lup" x="8" y="288" width="190" height="48" rx="8" stroke-width="2"/><text x="103" y="309" text-anchor="middle">Income per person</text><text class="s" x="103" y="327" text-anchor="middle">today: the outcome</text><rect class="d-sage" x="210" y="70" width="106" height="86" rx="8" stroke-width="2"/><text x="263" y="92" text-anchor="middle">Geography</text><text class="s" x="263" y="110" text-anchor="middle">(Sachs): disease,</text><text class="s" x="263" y="126" text-anchor="middle">soils, distance</text><text class="s" x="263" y="142" text-anchor="middle">to the sea</text><rect class="d-rose" x="210" y="176" width="106" height="86" rx="8" stroke-width="2"/><text x="263" y="198" text-anchor="middle">Human</text><text x="263" y="214" text-anchor="middle">capital</text><text class="s" x="263" y="232" text-anchor="middle">(Glaeser et al.):</text><text class="s" x="263" y="248" text-anchor="middle">settlers’ skills</text><path class="d-ink" d="M316 113 H328 V324 H202" stroke-width="2" fill="none" stroke-dasharray="5 4" marker-end="url(#e4u14-l5-a)"/><path class="d-ink" d="M263 262 V302 H202" stroke-width="2" fill="none" stroke-dasharray="5 4" marker-end="url(#e4u14-l5-a)"/><text class="s" x="170" y="362" text-anchor="middle">Solid: the colonial-origins chain (2001).</text><text class="s" x="170" y="380" text-anchor="middle">Dashed: routes their critics propose.</text></svg>', alt:"Left: a vertical chain of five boxes joined by solid arrows. Settler mortality (disease risk for Europeans) leads to the type of colony (settle or extract), then to early institutions (rules on property and power), then to institutions today (inclusive or extractive), then to income per person today, the outcome. Right: two boxes for rival explanations, each with a dashed arrow straight to income per person: geography (Sachs), meaning disease, soils and distance to the sea; and human capital (Glaeser and co-authors), meaning settlers’ skills. A note says solid arrows show the colonial-origins chain from 2001 and dashed arrows show routes their critics propose.", cap:"The colonial-origins argument as a causal chain, with two rival routes. Each arrow is a claim that can be tested."},
-      "*Why Nations Fail* (2012), by Acemoglu and Robinson, generalized the argument. [[inclusive-institutions|Inclusive institutions]] spread political power and economic opportunity widely and protect property and contracts. [[extractive-institutions|Extractive institutions]] concentrate power and wealth in a narrow elite. Paths diverge at [[critical-juncture|critical junctures]] such as the Black Death or colonization. Small initial differences then grow. The authors highlight a [[natural-experiment|natural experiment]]: Korea, one people divided in 1945, under very different institutions. In 2024 the three authors shared the economics Nobel prize “for studies of how institutions are formed and affect prosperity”."
-    ]},
-    {h:"Critics and rivals", body:[
-      "The argument has drawn strong criticism from several directions:",
+    {h:"Where the numbers come from", body:[
+      {lead:"Almost every economic figure you quote in a seminar starts with a national statistics office or central bank. An international organization then collects it, checks it and sometimes adjusts it."},
+      "Two databases cover most needs:",
       {list:[
-        "**Data:** David Albouy (*American Economic Review*, 2012) argued that many settler-mortality figures were assigned from other places or from soldiers on campaign. He argued that the results weaken when this is corrected. The authors replied and defended their estimates.",
-        "**Human capital:** Edward Glaeser and co-authors (“Do Institutions Cause Growth?”, 2004) argued that settlers brought skills and schooling as well as institutions. They also argued that growth often comes first and better institutions later.",
-        "**Geography:** Jeffrey Sachs, with John Gallup and Andrew Mellinger (1999), argued that tropical disease, poor soils and distance from the sea directly hold incomes down. Reviewing *Why Nations Fail* in 2012, Sachs called its account of institutions too narrow. Jared Diamond’s *Guns, Germs, and Steel* (1997) told a very long-run geographical story. Dani Rodrik and co-authors answered with a paper titled “Institutions Rule” (2004).",
-        "**China:** fast growth under a single-party state is hard to fit. Acemoglu and Robinson predicted that “extractive growth” would run out. Yuen Yuen Ang (*How China Escaped the Poverty Trap*, 2016) argued instead that China’s institutions adapted through directed improvisation.",
-        "**Colonialism:** some postcolonial scholars say the theory turns colonial violence into a story about “institutions”, with European settler societies as the benchmark. Economists have used similar tools to trace colonial extraction directly. Nathan Nunn (2008) linked Africa’s slave trades to lower incomes today. Melissa Dell (2010) did the same for Peru’s colonial forced-labor system (the *mita*)."
-      ]}
+        "The IMF’s **[[world-economic-outlook|World Economic Outlook]]** (WEO) database is updated twice a year, in April and October, with the report of the same name. It covers GDP, inflation, unemployment, the current account and public finances from 1980. It adds **projections** for about five years ahead. The October 2026 edition was published on October 13, 2026.",
+        "The World Bank’s **[[world-development-indicators|World Development Indicators]]** (WDI) hold about 1,600 indicators for 217 economies, from GDP to school enrollment and emissions (see {{political-economic-datasets}}). WDI reports past values and not projections.",
+        "For one country in depth, read the IMF’s [[article-iv-consultation|Article IV]] report, the regular check-up the Fund carries out with each member, usually every year. It contains tables, projections and the staff’s view of risks."
+      ]},
+      "The same indicator can differ between sources, for three reasons. Figures are revised as better data arrive, so each release is a [[data-vintage|vintage]]. Databases convert currencies at slightly different rates and handle fiscal years differently. And countries now and then [[gdp-rebasing|rebase]] their accounts, updating the base year and adding new industries. In April 2014 Nigeria moved its base year from 1990 to 2010. Its measured GDP for 2013 rose by about 89%, with no change in what anyone produced. Morten Jerven’s *Poor Numbers* (2013) shows how thin the statistical foundations are in many African countries. Users should always ask how a number was made.",
+      {key:"Before you use a number, know its source, its vintage, its unit and its year. Before you compare two numbers, make sure all four match."}
     ]},
-    {h:"Culture arguments, handled with care", body:[
-      "Cultural explanations have a long history, from Max Weber’s *The Protestant Ethic and the Spirit of Capitalism* (1904–05) to David Landes’s *The Wealth and Poverty of Nations* (1998). They need special care in seminars.",
-      "Consider one cautionary tale. In *The Religion of China* (1915), Weber argued that Confucianism held back capitalist development. Decades later, as East Asian economies boomed, some writers credited “Confucian values” with the boom (the [[asian-values|“Asian values”]] debate, see Unit 11). When the same culture explains both stagnation and success, it may be explaining neither.",
-      "Better research measures specific, changeable traits rather than national characters. Nathan Nunn and Leonard Wantchekon (2011) found lower trust today in African ethnic groups that were more heavily exposed to the slave trades. Their study treats culture as a product of history, not an essence. Unit 4 warned against [[nihonjinron|nihonjinron]]-style claims. The same rule applies to every region."
+    {h:"The analyst’s arithmetic", body:[
+      "A few tools cover most of what seminars and briefing papers need:",
+      {table:[
+        ["Tool","What it does","Example"],
+        ["Growth rate","Change ÷ starting value","From 200 to 214 is 7%"],
+        ["Percentage points","The difference between two rates","Inflation from 4% to 6% is up 2 points, or 50%"],
+        ["Per person","Total ÷ population","GDP ÷ people"],
+        ["Index number","Each value ÷ base value × 100","Base year = 100"],
+        ["Compound annual growth","The steady yearly rate that links two values","See below"]
+      ]},
+      "Growth compounds. If real GDP per person rises by 26.9% over six years, the average annual rate is **not** 26.9 ÷ 6 = 4.5%. The [[compound-annual-growth-rate|compound annual growth rate]] (CAGR) is the rate that, applied six times, gives a total rise of 26.9%: about **4.0%** a year. The difference grows with time and with the rate.",
+      "The [[rule-of-70|rule of 70]] is a quick check. Divide 70 by an annual growth rate to get the number of years it takes to double. At 2% a year, income doubles in about 35 years; at 7%, in about 10. This explains why a few points of growth, kept up for decades, separate the East Asian economies from slower growers (Unit 16).",
+      {ex:"**Task:** a headline says: “Norland’s economy grew 50% in ten years: Norlanders are 50% richer.” Real GDP rose from 400 billion to 600 billion; the population rose from 50 million to 60 million. Check the claim.\n1. First I check whether the figures are **real**, because nominal growth includes inflation. Here they are in constant prices, so the 50% is real growth of the whole economy.\n2. Next I find the **compound annual growth rate**: the rate that, applied ten times, turns 400 into 600. (600 ÷ 400) to the power 1/10 = 1.0414, so about **4.1% a year**, not 50 ÷ 10 = 5%.\n3. Then I put it **per person**, because the headline is about Norlanders, not the economy. GDP per person went from 400 ÷ 50 = 8,000 to 600 ÷ 60 = 10,000 per person: a rise of **25%**, or about **2.3% a year**.\n4. Then I use the [[rule-of-70|rule of 70]] as a sanity check. At 2.3% a year, income per person doubles in about 70 ÷ 2.3 ≈ **30 years**. At 4.1%, total GDP would double in about 17 years.\n5. Finally I ask what the average hides. A 25% rise in GDP per person says nothing about how the gains were shared.\n**Result:** “Norland’s real GDP grew by 50% over the decade (about 4.1% a year), but its population grew by 20%, so real GDP per person rose by 25% (about 2.3% a year). Whether typical Norlanders are 25% better off depends on how the gains were distributed.”\n**Common mistake:** dividing total growth by the number of years. Growth compounds, so simple division overstates the annual rate, and the gap grows with time.", label:"Example: checking a growth headline (invented figures)"},
+      {tip:"When growth rates swing a lot, a chart on a [[log-scale|logarithmic scale]] shows equal growth rates as equal slopes. Many long-run GDP charts use one."}
     ]},
-    {h:"Global inequality: the elephant and its critics", body:[
-      "[[global-inequality|Global inequality]] can mean inequality **between** countries (comparing average incomes), **within** them, or among all the world’s people as if they lived in one country. For most of the past two centuries the gap between countries grew (Lant Pritchett’s “Divergence, Big Time”, 1997). Since about 2000, many poorer countries have grown faster than rich ones, so [[convergence]] has become a live question. Small differences in growth compound. A handy rule is that income doubles in roughly 70 ÷ (growth rate in %) years: about 10 years at 7% a year but 35 years at 2%.",
-      "Christoph Lakner and Branko Milanovic studied 1988–2008. Milanovic’s *Global Inequality* (2016) made the study popular, and Unit 1 already met it. It produced the [[elephant-curve|elephant curve]]:",
-      {fig:'<svg viewBox="0 0 340 352"><path class="d-ink" d="M40 230 H324" stroke-width="2"/><path class="d-ink" d="M40 230 V24" stroke-width="2"/><path class="d-ink" d="M50 186 C80 168 115 112 150 92 C172 80 188 70 200 72 C216 76 228 120 244 168 C254 198 262 214 272 216 C288 216 300 190 318 96" stroke-width="3" fill="none"/><circle class="d-gold" cx="200" cy="72" r="7" stroke-width="2"/><circle class="d-rose" cx="270" cy="216" r="7" stroke-width="2"/><circle class="d-sage" cx="318" cy="96" r="7" stroke-width="2"/><text x="200" y="56" text-anchor="middle">A</text><text x="270" y="204" text-anchor="middle">B</text><text x="318" y="80" text-anchor="middle">C</text><text class="s" x="182" y="250" text-anchor="middle">global income percentile</text><text class="s" x="182" y="266" text-anchor="middle">(poorest → richest)</text><text class="s" x="22" y="128" text-anchor="middle" transform="rotate(-90 22 128)">real income growth</text><text class="s" x="14" y="294">A: the global middle, much of it in Asia</text><text class="s" x="14" y="314">B: many in rich countries’ lower middle class</text><text class="s" x="14" y="334">C: the global top 1%</text></svg>', alt:"A stylized curve shaped like an elephant’s back and trunk. The horizontal axis is global income percentile from poorest to richest; the vertical axis is real income growth. Growth is moderate for the poorest, rises to a peak in the middle (point A, the global middle, much of it in Asia), falls to near zero at around the 80th percentile (point B, many in rich countries’ lower middle class), then rises steeply at the very top (point C, the global top 1%).", cap:"Stylized, after Lakner and Milanovic (2016): real income growth by global income percentile, 1988–2008. Not drawn to scale."},
-      "Critics urge caution. Adam Corlett of the Resolution Foundation (2016) argued that the chart is easily over-read. In his analysis, each point mixes different countries, and population growth and weak performers such as Japan and former communist economies shape the dip. He also found that lower and middle incomes in most rich Western countries did not generally stagnate. Others note that in **absolute** dollars the top gained far more than the middle.",
-      {ex:"**Task:** a classmate says: “The elephant curve proves the Western working class lost out from globalisation.” Read the chart carefully and assess the claim.\n1. First I read the **axes**, because the chart is easy to misread. Horizontal: people ranked by income across the whole world, from poorest to richest percentile. Vertical: the real income growth of each percentile between 1988 and 2008.\n2. Next I note what a point means. It compares the person at, say, the 80th percentile in 1988 with the person at the 80th percentile in 2008. These need not be the same people, or even people in the same countries. Charts of this kind are called **anonymous**.\n3. Then I describe the **shape** in words: strong growth around the middle of the world distribution (much of it in Asia), weak growth somewhere around the upper-middle, and strong growth at the very top.\n4. Then I test the classmate’s claim against the **critique**. Corlett showed that the dip mixes different countries: Japan’s weak growth and the collapse of former communist economies pull it down. In his reading, lower and middle incomes in most rich countries did not stagnate; the US was the main exception. So the dip is not simply “the Western working class”.\n5. Then I add the **absolute** view: in dollars, the top 1% gained far more than the middle, even when percentage growth was similar.\n6. Finally I write a qualified sentence.\n**Result:** “The elephant curve shows that people around the global middle gained most in percentage terms between 1988 and 2008, and those around the upper-middle least. But because the chart compares positions, not people, and its dip mixes several countries’ experiences, it cannot by itself show that working-class incomes in Western countries stagnated.”\n**Common mistake:** reading a percentile chart as if each point followed the same group of people over time.", label:"Example: reading the elephant curve step by step"},
-      "Thomas Piketty’s *Capital in the Twenty-First Century* (French 2013, English 2014) looked within countries. His summary inequality is [[r-greater-than-g|r > g]]. It says that when the return on wealth exceeds the growth rate of the economy, inherited wealth tends to grow faster than incomes from work. In his account, wealth then concentrates unless policy intervenes. He proposed a global wealth tax. Critics, including Acemoglu and Robinson (2015), replied that institutions and politics drive inequality, not a general law."
+    {h:"Which dollars? Matching the measure to the question", body:[
+      "WDI and the WEO each publish GDP in several kinds of dollars. Choosing the right one is half of a good comparison:",
+      {table:[
+        ["Measure","Use it for","Watch out"],
+        ["[[current-prices|Current US dollars]] (market rates)","Size in world markets; debts, imports, contributions","Moves with exchange rates and inflation"],
+        ["[[constant-prices|Constant US dollars]] (e.g. 2015 prices)","Real growth over time","Not for comparing living standards between countries"],
+        ["Current PPP dollars","Living standards in one year","PPP rates are estimates, revised with each ICP round"],
+        ["Constant PPP dollars (e.g. 2021)","Living standards across countries and years","Best for long comparisons; still an estimate"]
+      ]},
+      "PPP figures are in [[international-dollar|international dollars]]. An international dollar buys in each country what one US dollar buys in the United States. For the poverty line and long-run comparisons, the World Bank now uses 2021 PPPs from the International Comparison Program (Lesson 2; see [[international-poverty-line]])."
     ]},
-    {h:"Arguing a development question", body:[
-      "A strong seminar answer on “why did X develop?” does five things:",
-      {ol:["**Defines the outcome:** income, poverty, capabilities or something else.","**Names a mechanism**, not just a factor: how did institutions or geography produce the result?","**Uses more than one kind of evidence:** cross-country statistics, case studies, history, experiments.","**Tests rivals:** what would we expect to see if geography, not institutions, mattered most?","**Answers a counter-argument** fairly, then says what remains uncertain."]},
-      {ex:"**Question:** Why did Botswana grow so fast after independence in 1966?\n\n• **Institutions:** Acemoglu, Johnson and Robinson (2003) credited pre-colonial institutions that limited chiefs’ power, and leaders who kept them.\n• **Resources:** diamonds, discovered soon after independence, gave revenue; the question is why they didn’t become a [[resource-curse|resource curse]].\n• **Geography:** landlocked and dry, which makes it a hard case for simple geographic stories.\n• **Counter-argument:** high inequality and dependence on diamonds remain; growth is not the whole of development.", label:"Example"},
-      {h:"Common misconceptions"},
-      {table:[["Misconception","Closer to the truth"],["The 2024 Nobel prize settled the debate: institutions explain everything.","The prize recognized influential research. Arguments about geography, human capital and history remain active."],["Geography is destiny.","Geography’s effects change with technology and policy. Malaria can be controlled, and landlocked Botswana grew fast."],["Culture is fixed and explains national success.","Traits such as trust are shaped by history and can change; the same culture has been used to explain opposite outcomes."],["Global inequality has risen everywhere.","Many poorer countries have grown faster than rich ones since about 2000, while inequality within many countries rose from the 1980s."]]},
-      {terms:["inclusive-institutions","extractive-institutions","critical-juncture","geography-hypothesis","culture-hypothesis","global-inequality","convergence","elephant-curve","r-greater-than-g"]}
+    {h:"Years, projections and revisions", body:[
+      "Many countries measure their accounts over a [[fiscal-year|fiscal year]] rather than a calendar year. The IMF’s statistical appendix notes that Bangladesh’s national accounts run from July to June and India’s from April to March. Databases label these years in their own ways. That is one reason why IMF and World Bank figures for the same “year” rarely match exactly.",
+      "WEO figures for the current and future years are [[economic-projection|projections]], not data. For example, the October 2026 WEO projected India’s growth (on its fiscal-year basis) at 7.0% for both 2026 and 2027, as widely reported. Projections are revised in every edition, so always quote the edition. Write “the IMF projected in October 2026…”, never “India will grow by 7%”.",
+      {warn:"Never mix vintages in one table. A 2025 figure from the April edition and a 2026 figure from the October edition can show a change that is really a revision."}
+    ]},
+    {h:"Worked comparison: Bangladesh and India", body:[
+      "Bangladesh (about 174 million people in 2024) and India are neighbors. Their sizes are very different, but their income levels are similar. Here is what the World Bank’s WDI (July 2026 update) shows for GDP per person:",
+      {table:[
+        ["Year","Bangladesh (current US$)","India (current US$)"],
+        ["2019","2,130","2,041"],
+        ["2023","2,551","2,434"],
+        ["2024","2,593","2,592"],
+        ["2025","2,597","2,702"]
+      ]},
+      {fig:'<svg viewBox="0 0 340 470"><text x="10" y="18">GDP per person, current US$</text><path class="d-soft" d="M60 168 H320 M60 104 H320 M60 40 H320" fill="none" stroke-width="1"/><path class="d-ink" d="M60 40 V200 H320" fill="none" stroke-width="1.5"/><text class="s" x="8" y="172">2,000</text><text class="s" x="8" y="108">2,400</text><text class="s" x="8" y="44">2,800</text><path class="d-rose" d="M60 147.2 L103.3 128.2 M103.3 128.2 L146.7 90.7 M146.7 90.7 L190 53.4 M190 53.4 L233.3 79.8 M233.3 79.8 L276.7 73.1 M276.7 73.1 L320 72.4" fill="none" stroke-width="3"/><path class="d-lup" d="M60 161.4 L103.3 182.9 M103.3 182.9 L146.7 129.7 M146.7 129.7 L190 123.2 M190 123.2 L233.3 98.5 M233.3 98.5 L276.7 73.3 M276.7 73.3 L320 55.6" fill="none" stroke-width="3" stroke-dasharray="7 4"/><text class="s" x="60" y="218" text-anchor="middle">2019</text><text class="s" x="190" y="218" text-anchor="middle">2022</text><text class="s" x="318" y="218" text-anchor="middle">2025</text><text x="10" y="248">Real GDP per person, 2019 = 100</text><path class="d-soft" d="M60 366.7 H320 M60 333.3 H320 M60 300 H320 M60 266.7 H320" fill="none" stroke-width="1"/><path class="d-ink" d="M60 260 V400 H320" fill="none" stroke-width="1.5"/><text class="s" x="22" y="371">100</text><text class="s" x="22" y="338">110</text><text class="s" x="22" y="304">120</text><text class="s" x="22" y="271">130</text><path class="d-rose" d="M60 366.7 L103.3 358 M103.3 358 L146.7 337.3 M146.7 337.3 L190 315.5 M190 315.5 L233.3 298.2 M233.3 298.2 L276.7 286.3 M276.7 286.3 L320 277.1" fill="none" stroke-width="3"/><path class="d-lup" d="M60 366.7 L103.3 389 M103.3 389 L146.7 361.6 M146.7 361.6 L190 338.7 M190 338.7 L233.3 316.1 M233.3 316.1 L276.7 292.5 M276.7 292.5 L320 265.5" fill="none" stroke-width="3" stroke-dasharray="7 4"/><text class="s" x="60" y="418" text-anchor="middle">2019</text><text class="s" x="190" y="418" text-anchor="middle">2022</text><text class="s" x="318" y="418" text-anchor="middle">2025</text><path class="d-rose" d="M14 440 H44" fill="none" stroke-width="3"/><text class="s" x="50" y="444">Bangladesh</text><path class="d-lup" d="M150 440 H180" fill="none" stroke-width="3" stroke-dasharray="7 4"/><text class="s" x="186" y="444">India (dashed)</text><text class="s" x="10" y="464">Source: World Bank WDI, July 2026 update</text></svg>', alt:"Two line charts, each with a solid line for Bangladesh and a dashed line for India, from 2019 to 2025. The upper chart shows GDP per person in current US dollars. Bangladesh rises from about 2,130 to a peak of about 2,720 in 2022, dips in 2023 and ends near 2,600. India falls in 2020, then rises steadily from about 1,900 to about 2,700 in 2025, overtaking Bangladesh in 2025. The lower chart shows real GDP per person as an index with 2019 equal to 100. Bangladesh rises smoothly to about 127. India drops to about 93 in 2020 and then climbs faster, to about 130 in 2025.", cap:"Dollar values and real growth tell different stories. Computed from World Bank WDI series (current and constant 2015 US dollars)."},
+      "Read it like an analyst. In **real** terms (constant 2015 prices), GDP per person rose 26.9% in Bangladesh between 2019 and 2025: about 4.0% a year. In India it rose 30.3%, about 4.5% a year, despite India’s deeper fall in 2020. In **current dollars** the story is bumpier. In 2023 Bangladesh’s dollar figure fell by 6.1%, although real output per person grew by 4.5%. The taka lost value against the dollar, so the same output was worth fewer dollars. By 2024 the two countries were level at about 2,590 dollars. In 2025 India moved ahead.",
+      "As reported in the press, the IMF’s October 2026 projections put Bangladesh back ahead at market rates in 2026 (about 2,890 against 2,750 dollars). At PPP, India stays about a fifth ahead (about 13,000 against 10,900 international dollars). So the headline “Bangladesh overtakes India” is true for one measure, in one vintage, for a projected year. It is mostly about exchange rates. A careful sentence names the measure, the source and the date."
+    ]},
+    {h:"Writing it up", body:[
+      {ex:"“The World Bank’s World Development Indicators (July 2026 update) give GDP per person in 2025 at market exchange rates. It was about 2,600 US dollars in Bangladesh and 2,700 in India. Real GDP per person grew faster in India between 2019 and 2025 (about 4.5% a year against 4.0%). The IMF’s October 2026 projections suggest Bangladesh will edge ahead at market rates in 2026. At purchasing power parity, India remains about a fifth ahead. Both averages hide wide inequality within each country.”", label:"A model paragraph"},
+      "A checklist for any number you put in a paper or brief:",
+      {ol:[
+        "**Source and vintage**: which database, which edition or update?",
+        "**Unit**: local currency, current dollars, constant dollars or PPP? Total or per person?",
+        "**Year**: calendar or fiscal? Data or projection?",
+        "**Comparison**: same source, vintage and unit for every country and year?",
+        "**Meaning**: what the number does not show, such as distribution, informal work or data quality."
+      ]},
+      "Unit 16 uses these tools for poverty and inequality data, Unit 15 for trade, debt and reserves, and Unit 18 for the SDG indicators. For hands-on practice, see the Data Literacy track’s units “Describing data” and “R for wrangling and charts”. They show how to load and plot series like these yourself.",
+      {terms:["world-economic-outlook","world-development-indicators","article-iv-consultation","data-vintage","gdp-rebasing","compound-annual-growth-rate","rule-of-70","current-prices","constant-prices","international-dollar","fiscal-year","economic-projection"]}
     ]}
    ],
    try:[
-    {id:"e4u14-l5-x1", type:"sort", q:"Which family of explanation does each claim belong to?", buckets:["Institutions","Geography","Culture"], items:[
-      {t:"Secure property rights and limits on rulers encourage people to invest.", b:0, why:"The core institutional mechanism."},
-      {t:"Malaria and tropical diseases reduce productivity and life spans.", b:1, why:"Sachs’s geography argument (though disease also affected colonial institutions)."},
-      {t:"Higher levels of trust make trade and cooperation cheaper.", b:2, why:"A cultural trait, measured as a changeable norm."},
-      {t:"Landlocked countries pay more to reach world markets.", b:1, why:"Location and transport costs are geographical."},
-      {t:"Elites who control both politics and the economy block new competitors.", b:0, why:"Extractive institutions in Acemoglu and Robinson’s sense."},
-      {t:"Religious ideas shape attitudes to work and saving.", b:2, why:"Weber’s classic cultural argument."}
+    {id:"e4u14-l5-x1", type:"number", q:"Invented figures: a country’s real GDP per person rises from 1,000 to 1,500 over 10 years. What is the **compound annual growth rate**, to one decimal place?", answer:4.1, tol:0.1, unit:"%", why:"Total rise 1.5 times. The yearly rate r must satisfy: (1 + r) multiplied by itself 10 times = 1.5. So r = 1.5 to the power 1/10, minus 1 ≈ 0.0414: about **4.1%** a year. Simple division (50% ÷ 10 = 5%) overstates it because growth compounds.", wrongs:[
+      {v:5, tol:0.05, why:"5% is 50% ÷ 10, which ignores compounding. Each year’s growth builds on a larger base."},
+      {v:50, tol:0.5, why:"50% is the total rise over ten years, not the yearly rate."},
+      {v:15, tol:0.5, why:"15 is 1,500 ÷ 100; it is not a growth rate."}
     ]},
-    {id:"e4u14-l5-x2", type:"order", q:"Put the links in Acemoglu, Johnson and Robinson’s colonial-origins chain in order.", items:[
-      {t:"Disease risk for European settlers", why:"The starting point, measured by settler mortality."},
-      {t:"Whether Europeans settled or set up extractive colonies", why:"High mortality discouraged settlement."},
-      {t:"Early institutions, with or without protections for most people", why:"Settlers built institutions that protected themselves; extractive colonies did not."},
-      {t:"Institutions today", why:"Early institutions persisted."},
-      {t:"Income per person today", why:"The outcome to be explained."}
+    {id:"e4u14-l5-x2", type:"mcq", q:"An article says: “Inflation in Country R jumped by 3% this year, from 6% to 9%.” What is the precise way to say it?", options:[
+      {t:"Inflation rose by 3 percentage points", ok:true, why:"Right: a rise of 3 percentage points, which is a 50% increase in the rate. The gap between two rates is in percentage points; 3 is half of 6."},
+      {t:"Prices rose by 3% this year", why:"Prices rose by 9% this year. The 3 refers to the change in the inflation rate."},
+      {t:"Inflation rose by 50 percentage points", why:"The rate went from 6% to 9%, a 3-point rise. The 50% describes the proportional change."},
+      {t:"The sentence is already precise", why:"“Jumped by 3%” confuses a rise of 3 percentage points with a 3% rise in the rate."}
     ]},
-    {id:"e4u14-l5-x3", type:"mcq", q:"Glaeser and co-authors (2004) accept that former settler colonies are richer today. What alternative explanation do they offer?", options:[
-      {t:"Settlers brought skills, and good institutions followed growth", ok:true, why:"Right: human capital (skills and schooling), with better institutions often following growth. If skills, not institutions, traveled with settlers, the settler-mortality evidence can’t separate the two."},
-      {t:"Settler colonies had better climates and soils for growing crops", why:"That is closer to the geography argument of Sachs."},
-      {t:"Settler mortality figures were invented", why:"Albouy questioned how the figures were assembled; Glaeser and co-authors made a different point."},
-      {t:"Culture determines everything", why:"Their argument is about human capital and the order of causation."}
+    {id:"e4u14-l5-x3", type:"match", q:"Match each analysis with the best kind of figure.", pairs:[
+      ["How fast has the volume of output per person grown since 2015?","Constant prices (real) per person","Real figures remove inflation."],
+      ["How large is the economy relative to its foreign debt in dollars?","GDP in current US dollars","Debt is paid at market exchange rates."],
+      ["Who has the higher living standard this year?","GDP per person in PPP dollars","PPP adjusts for local price levels."],
+      ["What will growth be next year?","An IMF WEO projection, with its edition","Future years are projections, not data."]
     ]},
-    {id:"e4u14-l5-x4", type:"match", q:"On the stylized elephant curve for 1988–2008, match each point to the group it mainly represents.", pairs:[
-      ["The high point in the middle","The global middle, much of it in China and elsewhere in Asia","Large real gains for hundreds of millions of people."],
-      ["The dip near the 80th percentile","Many in rich countries’ lower middle class, plus some weak performers","Corlett (2016) stresses that this point mixes different countries."],
-      ["The rising trunk at the far right","The global top 1%","Strong relative gains and very large absolute gains."],
-      ["The far left","The world’s poorest","Gains there were smaller than in the middle, in percentage terms."]
+    {id:"e4u14-l5-x4", type:"sort", q:"Is each statement a **projection** or **past data**, as of November 2026?", buckets:["Projection","Past data"], items:[
+      {t:"The IMF’s October 2026 figure for India’s growth in 2027", b:0, why:"A future year: a projection that will be revised."},
+      {t:"WDI’s figure for Bangladesh’s GDP per person in 2024", b:1, why:"WDI reports past values (which can still be revised)."},
+      {t:"The IMF’s October 2026 figure for Bangladesh’s GDP per person in 2026", b:0, why:"The year was not over when the WEO was published, so this is a projection."},
+      {t:"WDI’s figure for India’s real GDP per person in 2020", b:1, why:"A past year, reported from national accounts."}
     ]},
-    {id:"e4u14-l5-x5", type:"mcq", q:"In plain words, what does Piketty’s inequality r > g imply?", options:[
-      {t:"Inherited wealth tends to grow faster than incomes from work", ok:true, why:"Right. When the return on wealth exceeds the economy’s growth rate, inherited wealth tends to grow faster than incomes from work, so wealth concentrates. Piketty argues policy, such as progressive taxes on wealth, is needed to counter the tendency."},
-      {t:"Rich countries always grow faster than poor ones", why:"r > g compares the return on capital with growth inside an economy, not growth across countries."},
-      {t:"Interest rates should always be kept higher than the growth rate", why:"It is a description of a tendency, not a policy rule."},
-      {t:"Inequality between countries must rise", why:"His book focuses mainly on inequality within countries."}
+    {id:"e4u14-l5-x5", type:"mcq", q:"In the worked comparison, Bangladesh’s GDP per person in current dollars fell by 6.1% in 2023 while real GDP per person rose by 4.5%. What best explains the gap?", options:[
+      {t:"The taka lost value against the dollar", ok:true, why:"Right: the same output was worth fewer dollars. Current-dollar figures convert at the market exchange rate, so a depreciation lowers them even when output grows."},
+      {t:"Bangladesh’s output fell in 2023", why:"Real output per person rose by 4.5%. It was the dollar value that fell."},
+      {t:"Population fell sharply in 2023", why:"Both figures are per person, so a population change would affect both, not just one."},
+      {t:"The World Bank made an arithmetic error", why:"Nothing suggests an error; the gap is exactly what a currency fall produces."}
     ]},
-    {id:"e4u14-l5-x6", type:"spot", q:"A seminar paragraph argues about development. Tap each sentence that has a **flaw in its reasoning**.", ask:"a flaw in its reasoning", parts:[
-      {t:"Country A is poor because its people are naturally less hard-working.", flag:true, why:"A national-character claim with no evidence; it explains nothing that can be tested and repeats an old stereotype."},
+    {id:"e4u14-l5-x6", type:"spot", q:"A draft policy brief. Tap each sentence that **needs fixing**.", ask:"needs fixing", parts:[
+      {t:"India will grow by 7.0% in 2027.", flag:true, why:"This is an IMF projection, not a fact. Write “the IMF projected in October 2026 that…”."},
       " ",
-      {t:"Countries with stronger property rights are richer, so property rights always cause growth.", flag:true, why:"Correlation read as causation. Richer countries may afford better institutions. This is the reverse causation problem that settler mortality was meant to solve."},
+      {t:"According to the World Bank’s WDI (July 2026 update), India’s GDP per person in 2025 was about 2,700 US dollars at market exchange rates.", flag:false, why:"Fine: source, vintage, unit and year are all given."},
       " ",
-      {t:"To test the institutions argument, I compare it with geography and human-capital explanations.", flag:false, why:"Good practice: testing rivals."},
+      {t:"Bangladesh’s 2026 GDP per person from the October WEO is compared with India’s 2026 figure from the April WEO.", flag:true, why:"Mixed vintages. Use the same edition for both countries."},
       " ",
-      {t:"I define development here as income per person, while noting that capabilities might give a different answer.", flag:false, why:"Good practice: define the outcome and its limits."},
+      {t:"At PPP, both countries’ figures are several times their market-rate figures. This is because many goods and services cost less there than in the United States.", flag:false, why:"Fine: PPP adjusts for local price levels, and both countries’ prices are well below US prices."},
       " ",
-      {t:"Because Korea’s two halves differ, institutions explain the whole of every country’s income.", flag:true, why:"Over-generalization from one natural experiment. Korea is strong evidence for one case, not a universal law."}
+      {t:"Bangladesh is projected to edge ahead at market rates. So the typical Bangladeshi household is now richer than the typical Indian household.", flag:true, why:"An average at market rates says nothing about the typical household or about purchasing power; at PPP India is ahead."}
     ]},
-    {id:"e4u14-l5-x7", type:"number", q:"Using the rule of 70, roughly how many years does it take for income per person to double if it grows at 3.5% a year?", answer:20, tol:1, unit:"years", why:"70 ÷ 3.5 = **20 years** (the exact figure with compounding is about 20.1). Small differences in growth rates matter: at 7% a year, income doubles in about 10 years.", wrongs:[
-      {v:28.6, tol:0.6, why:"That is 100 ÷ 3.5, which ignores compounding (growth on growth). The rule of 70 accounts for it."},
-      {v:35, tol:1, why:"That is 70 ÷ 2, the doubling time at 2% a year. Divide by the growth rate given, 3.5."},
-      {v:245, tol:2, why:"That multiplies 70 by 3.5. Divide instead."}
-    ], hint2:"Divide 70 by the growth rate in percent."},
-    {id:"e4u14-l5-x8", type:"explain", q:"Explain why Acemoglu, Johnson and Robinson used the death rates of early European settlers to study whether institutions cause prosperity. Then give one criticism of their argument, with its author.", size:"3–5 sentences", hint:"Start with the problem: institutions and income go together, but which causes which?", model:"Institutions and income go together, but that alone cannot show that institutions cause prosperity: rich countries might simply afford better institutions, which is reverse causation. So the authors needed something that shaped institutions but did not directly affect income today. They chose settler death rates. Where settlers died in large numbers, Europeans set up colonies to extract resources; where they survived, they built property rights and checks on power, and those institutions persisted. Critics disagree: Albouy argued that many mortality figures came from other places, Glaeser and co-authors that settlers also brought skills, and Sachs that geography affects income directly.", points:["Names the reverse-causation problem", "Explains why they needed something that shaped institutions but not income directly", "Describes the chain: settler deaths, type of colony, early institutions that persisted", "Gives one criticism and attributes it (Albouy, Glaeser or Sachs)"]}
+    {id:"e4u14-l5-x7", type:"number", q:"Use the rule of 70. If a country’s real GDP per person grows steadily at **3.5%** a year, about how many years does it take to double?", answer:20, tol:0.5, unit:"years", why:"70 ÷ 3.5 = **20 years**. The exact figure at 3.5% is a little over 20, so the rule of thumb is close.", wrongs:[
+      {v:35, tol:0.5, why:"35 years is the doubling time at 2%. Divide 70 by 3.5."},
+      {v:28.6, tol:0.5, why:"You divided 100 by 3.5. The rule uses 70, because growth compounds."},
+      {v:245, tol:1, why:"You multiplied 70 by 3.5 instead of dividing."}
+    ]},
+    {id:"e4u14-l5-x8", type:"explain", q:"A headline says: “Bangladesh overtakes India.” Using the four things an analyst checks before comparing two numbers, explain how this can be true and misleading at the same time.", size:"3–5 sentences", hint:"Source, vintage, unit, year. Is the figure data or a projection? Market rates or PPP?", model:"Before comparing numbers, an analyst checks the source, vintage, unit and year. The claim is true for one measure: the IMF’s October 2026 projections put Bangladesh ahead in GDP per person at market exchange rates in 2026. But that is a projection, not data, from one edition that will be revised. It is also mostly about exchange rates: in 2023 Bangladesh’s dollar figure fell because the taka lost value, even though real output per person grew. At purchasing power parity, India stays about a fifth ahead, and real GDP per person grew faster in India from 2019 to 2025. A careful sentence names the measure, the source and the date.", points:["Names the four checks: source, vintage, unit and year", "Says the claim holds only at market exchange rates", "Notes that the 2026 figure is a projection from one edition", "Explains how exchange-rate moves change dollar figures", "Gives the PPP or real-growth comparison, where India is ahead"]}
    ],
    apply:{
-    intro:"Test the big explanations on real cases and data. Everything is free online.",
+    intro:"Build your own dated comparison from the original sources. Everything here is free and needs no account.",
     tasks:[
-     {t:"Two neighbors, three explanations", how:[
-       "Choose two neighboring countries with different incomes today. Examples are Haiti and the Dominican Republic, Botswana and Zimbabwe, Costa Rica and Nicaragua, or Malaysia and Indonesia.",
-       "Find their GDP per person on the World Bank’s data site and one measure of institutions (for example the Worldwide Governance Indicators).",
-       "Write one sentence each on what institutions, geography and culture or history would say about the gap, and which evidence would decide."
-     ], write:"The pair… Incomes… Institutional measure… Institutions say… Geography says… Culture or history says… Deciding evidence…"},
-     {t:"Read the elephant", how:[
-       "Find a version of the elephant curve (Milanovic’s or a reputable news explainer). Also find Corlett’s 2016 critique on the Resolution Foundation website.",
-       "List two things the chart shows and two things it can’t show.",
-       "Write one sentence a careful seminar speaker would say about it."
-     ], write:"What it shows… What it can’t show… A careful sentence…"},
-     {t:"Seminar questions", how:[
-       "Choose one and write 150–250 words with a position and a counter-argument, using the five steps from the lesson.",
-       "1. Do institutions rule, or are they a result of growth?",
-       "2. Can China’s growth be explained by the institutions framework?",
-       "3. Which matters more for justice: inequality between countries or within them?"
-     ], write:"My question… Outcome defined… Mechanism… Evidence… Rival tested… Counter-argument…"}
+     {t:"Two economies, one table", how:[
+       "Choose two economies you are interested in. Open the World Bank’s DataBank (databank.worldbank.org) and choose World Development Indicators.",
+       "Select four series for the last six years: GDP per capita (current US$), GDP per capita, PPP (constant 2021 international $), GDP growth (annual %) and inflation.",
+       "Download or copy the table and note the date of the update.",
+       "Calculate each country’s compound annual growth of real GDP per person over the period."
+     ], write:"Countries, years and update date… Values… Compound annual growth… What surprised me…"},
+     {t:"Check a projection", how:[
+       "Open the IMF’s World Economic Outlook database (data.imf.org, “World Economic Outlook”).",
+       "Find the latest projections for one of your countries: real GDP growth and inflation for this year and next.",
+       "Note the edition. If you can, find the same figures in the previous edition and note how they changed."
+     ], write:"Country and edition… Projections… Previous edition… Change and possible reasons…"},
+     {t:"Write the paragraph", how:[
+       "Using the lesson’s model and checklist, write a 120–180 word paragraph comparing your two economies.",
+       "Name the source, vintage, unit and year of every number, and add one sentence on what the numbers do not show."
+     ], write:"My paragraph…"}
     ],
-    proof:"A three-explanation comparison of two neighboring countries with deciding evidence, notes on what the elephant curve can and can’t show, and a five-step seminar paragraph."
+    proof:"A dated table for two economies with compound growth rates, a WEO projection with its edition, and a careful written comparison."
    },
    read:[
-    {book:"osecon", where:"Chapter 20, section 20.4 “Economic Convergence”", note:"The textbook’s account of why poorer countries may or may not catch up."},
-    {book:"robeyns", where:"Chapter 4 “Critiques and Debates”", note:"How the capability approach answers critics, useful when you define “development” in a paper."},
-    {book:"eirt", where:"Chapter 17 “Global South Perspectives”", note:"Perspectives from the Global South on inequality and the world economy."}
+    {book:"osecon", where:"Chapter 19 “The Macroeconomic Perspective”, sections 19.2 “Adjusting Nominal Values to Real Values”, 19.3 “Tracking Real GDP over Time” and 19.4 “Comparing GDP among Countries”", note:"Real values, growth over time and cross-country conversion, with practice problems."},
+    {book:"osecon", where:"Chapter 20 “Economic Growth”, section 20.2 “Labor Productivity and Economic Growth”", note:"Its part “The Power of Sustained Economic Growth” shows how compound growth works, and why small growth rates sustained for decades make a large difference."},
+    {book:"osecon", where:"Chapter 32 “Macroeconomic Policy Around the World”, section 32.1 “The Diversity of Countries and Economies across the World”", note:"Background for comparing economies of very different sizes and incomes."}
    ]
   }
   ],
-  checkpoint:["e4u14-q02","e4u14-q06","e4u14-q09","e4u14-q12","e4u14-q15","e4u14-q20","e4u14-q23","e4u14-q27","e4u14-q31","e4u14-q36","e4u14-q39","e4u14-q44"],
+  checkpoint:["e4u14-q02","e4u14-q05","e4u14-q06","e4u14-q11","e4u14-q15","e4u14-q17","e4u14-q20","e4u14-q23","e4u14-q29","e4u14-q34","e4u14-q41","e4u14-q43"],
   cpBank:[
-   {id:"e4u14-cp01", lesson:"e4u14-l1", level:2, q:"Neither Ravi nor Esi eats today. Ravi is fasting for religious reasons and has food at home. Esi has no money for food. In Sen’s terms, what is the key difference?", options:[
-     {t:"Their functionings differ: one eats and the other does not", why:"Today neither of them eats, so their functioning (what they actually do) is the same."},
-     {t:"Their capabilities differ: Ravi could eat if he chose, Esi could not", ok:true, why:"Yes. A capability is a real freedom. Ravi has the freedom to be well fed and uses his agency to fast; Esi lacks it."},
-     {t:"Their conversion factors are the same, so there is no difference", why:"The difference is not in conversion factors but in the real freedom each person has."},
-     {t:"There is no difference, because development is measured by what people actually do", why:"Sen’s point is the reverse: development is the expansion of capabilities, so the freedom to choose matters, not just the outcome."}]},
-   {id:"e4u14-cp02", lesson:"e4u14-l1", level:2, q:"Two invented countries. **A** scores 0.9 on health, 0.9 on education and 0.3 on income. **B** scores 0.7 on all three. Both have a simple average of 0.7. On today’s HDI method, which scores higher?", options:[
-     {t:"A, because its health and education scores are higher", why:"High scores in two dimensions cannot fully make up for a very low one under a geometric mean."},
-     {t:"They tie, because the HDI uses a simple average", why:"Since 2010 the HDI has used a geometric mean, not a simple average."},
-     {t:"B, because a geometric mean penalizes one very low score", ok:true, why:"Right. A’s geometric mean is about 0.62, B’s is 0.7: the method stops a very low score in one dimension being fully offset by the others."},
-     {t:"A, because income is given double weight in the HDI formula", why:"Income is one of three dimensions and is not double-weighted; the HDI uses the logarithm of GNI per person."}]},
-   {id:"e4u14-cp03", lesson:"e4u14-l1", level:1, q:"Two students argue about whether trade made an invented country “develop”. One looks only at GDP per person; the other at schooling and life expectancy. What should they settle first?", options:[
-     {t:"Which grand theory of development is correct for every country", why:"Theories answer “what causes development?”, which they cannot test until they agree on what they are explaining."},
-     {t:"Which dataset has the most countries", why:"Data coverage matters, but it does not solve the real problem: they are measuring different things."},
-     {t:"Whether trade is good or bad in general", why:"That is a broader and more normative question; it skips over their hidden disagreement about the outcome."},
-     {t:"What they mean by development and how they will measure it", ok:true, why:"Yes. The lesson warns that many arguments about causes go wrong because people disagree, without noticing, about the definition and measure."}]},
-   {id:"e4u14-cp04", lesson:"e4u14-l5", level:3, q:"A paper concludes that “institutions explain development”. Its only outcome variable is GDP per person in one year. Drawing on Lessons 1 and 5, what is the sharpest critique?", options:[
-     {t:"It defines development narrowly. Other outcomes, such as life expectancy, might differ", ok:true, why:"Right. Lesson 5 notes that “rich” usually means GDP per person, and Lesson 1 shows that any one measure leaves things out."},
-     {t:"GDP is never a useful measure, so the paper’s data and findings should be discarded", why:"Too strong. GDP answers a narrower question well; the point is that it is one measure among several."},
-     {t:"Institutions cannot be measured at all, so no cross-country study of them is ever possible", why:"Researchers do measure institutions, and the colonial-origins debate is about how well. The problem here is the outcome variable."},
-     {t:"It should have used the elephant curve of global income growth instead of GDP", why:"The elephant curve shows growth across the global income distribution. It is not an alternative outcome for a cross-country study."}]},
-   {id:"e4u14-cp05", lesson:"e4u14-l2", level:2, q:"A government moves scattered farmers into planned grid villages so that it can deliver services and collect taxes more easily. It ignores local farming knowledge, and harvests fall. Which work analyzes this kind of scheme?", options:[
-     {t:"Rostow, *The Stages of Economic Growth*", why:"Rostow described stages toward take-off. He did not analyze why state plans fail when imposed on complex lives."},
-     {t:"Scott, *Seeing Like a State*", ok:true, why:"Yes. Scott argued that “high-modernist” schemes, such as Tanzania’s villagization, fail when states impose simplified plans."},
-     {t:"Prebisch, on the terms of trade", why:"Prebisch analyzed the falling prices of commodity exports relative to manufactures. He did not analyze resettlement schemes."},
-     {t:"Lewis, on the dual economy", why:"Lewis described labor moving from a traditional to a modern sector. He did not study failed state planning."}]},
-   {id:"e4u14-cp06", lesson:"e4u14-l2", level:1, q:"An adviser says one clinic or one road fails on its own, so donors should fund health, farming, schools and roads together, at scale. Which idea is this, and where does it come from?", options:[
-     {t:"Searchers, Easterly’s idea of small, tested projects", why:"Easterly argued the opposite: small, specific steps with feedback, not a large coordinated plan."},
-     {t:"Getting prices wrong, Amsden’s idea about Korean industrial policy", why:"That describes cheap credit and protection for new industries in return for performance standards."},
-     {t:"The big push, from Rosenstein-Rodan, which Sachs applied to aid", ok:true, why:"Right. Rosenstein-Rodan (1943) argued for coordinated investment; Sachs’s *The End of Poverty* called for a big push of aid."},
-     {t:"Dependent development, from Cardoso and Faletto", why:"That is a version of dependency theory about growth on terms shaped by outsiders, not a plan for aid."}]},
-   {id:"e4u14-cp07", lesson:"e4u14-l3", level:2, q:"Ji-woo argues that every country must follow the same stages of growth that Britain did. Which scholar’s work, from Lesson 3, most directly challenges this?", options:[
-     {t:"Williamson, because the Washington Consensus set one path for every country to follow", why:"Williamson listed policy reforms. He did not study whether industrialization follows one historical path."},
-     {t:"Gerschenkron: late developers industrialize differently, using banks or the state", ok:true, why:"Yes. Gerschenkron showed that the further behind a country is, the bigger the role of banks or the state. There is no single path, against Rostow."},
-     {t:"Krugman, because East Asian growth came mostly from more inputs", why:"Krugman’s argument is about the sources of East Asia’s growth, not about whether all countries follow Britain’s path."},
-     {t:"Piketty, because r > g means wealth concentrates", why:"Piketty is about inequality within countries, not about paths of industrialization."}]},
-   {id:"e4u14-cp08", lesson:"e4u14-l3", level:2, q:"A ministry does not make chips itself. It offers shared laboratories, training and early loans so that new private chip firms can start. Which of Evans’s state roles is this?", options:[
-     {t:"Custodian", why:"A custodian regulates. This ministry is helping firms come into being, not just setting rules."},
-     {t:"Demiurge", why:"A demiurge produces goods itself, for example through a state company. This ministry does not make chips."},
-     {t:"Husbandry", why:"Husbandry nurses firms that already exist. Here the aim is to help new firms emerge."},
-     {t:"Midwife", ok:true, why:"Right. The midwife role helps new private firms emerge, as Evans found in the computer industries he studied."}]},
-   {id:"e4u14-cp09", lesson:"e4u14-l3", level:3, q:"A finance minister fully opens the country to short-term capital flows, without new bank regulation, “as the Washington Consensus requires”. How would Williamson and Stiglitz each respond?", options:[
-     {t:"Both would approve, because opening to capital flows was the very core of the consensus", why:"Williamson objected that full liberalization of short-term capital flows was not on his list, and Stiglitz warned against it."},
-     {t:"Williamson would approve; Stiglitz would say the problem is too much regulation", why:"Both halves are wrong: Williamson left this off his list, and Stiglitz called for stronger regulation."},
-     {t:"Williamson: not on his list. Stiglitz: liberalization without regulation is dangerous", ok:true, why:"Yes. Williamson resisted reading his list as full neoliberalism. Stiglitz’s post-Washington Consensus stressed institutions and regulation."},
-     {t:"Neither would comment, because capital flows are not a development issue", why:"Both wrote directly about it, and the 1997–98 Asian financial crisis made it a central development debate."}]},
-   {id:"e4u14-cp10", lesson:"e4u14-l4", level:1, q:"Agency X announces a master plan from headquarters to end hunger in a region within ten years. Team Y tests seed varieties with farmers and keeps only what works for them. In Easterly’s terms, what are X and Y?", options:[
-     {t:"X is a planner, Y is a searcher", ok:true, why:"Right. Planners announce grand goals and answer to donors; searchers find what works through trial and feedback from the people served."},
-     {t:"X is a searcher, Y is a planner", why:"This reverses Easterly’s terms. The grand plan from headquarters is the planner."},
-     {t:"Both are planners, because both have goals", why:"Having a goal is not the test. The difference is top-down plans versus trial and feedback."},
-     {t:"Both are examples of Moyo’s aid dependency", why:"Moyo criticized open-ended aid to governments. The scenario contrasts two ways of working, which is Easterly’s distinction."}]},
-   {id:"e4u14-cp11", lesson:"e4u14-l4", level:3, q:"A donor cites one study finding that aid raises growth only in countries with good policies, and cuts all aid, including vaccination, to the others. What is the best caution?", options:[
-     {t:"The study is final, because it was published in a top journal", why:"Publication is not proof. When Easterly, Levine and Roodman added more data, the result disappeared."},
-     {t:"It did not survive more data, and growth is the wrong yardstick for health aid", ok:true, why:"Right. Burnside and Dollar’s result weakened with new data, and most researchers agree that health aid should be judged by health outcomes, not growth."},
-     {t:"Aid always raises growth everywhere, so donors never need to be selective at all", why:"The research is mixed. Later studies disagree about whether aid’s effect on growth is small and positive or close to zero."},
-     {t:"Vaccination should be judged by GDP growth, like all aid", why:"This repeats the donor’s mistake. Lesson 1 warns that a measure carries a view of what matters, and vaccines aim at health."}]},
-   {id:"e4u14-cp12", lesson:"e4u14-l5", level:3, q:"A critic says that places where European settlers died of malaria may still be poor today **because of malaria itself**. Which assumption of the colonial-origins argument does this challenge?", options:[
-     {t:"That institutions and income are correlated", why:"The critic does not deny the correlation. The question is what causes what."},
-     {t:"That colonies were either settled by Europeans or used for extracting resources", why:"The critic accepts the colonial history and questions a later link in the argument."},
-     {t:"That richer countries can afford better institutions", why:"That is the reverse-causation problem the instrument was meant to solve, not the assumption under attack."},
-     {t:"That settler mortality affects income today only through institutions", ok:true, why:"Yes. An instrument must not affect the outcome directly. Sachs and other geography critics argue that disease holds incomes down directly."}]}
+   {id:"e4u14-cp01", lesson:"e4u14-l1", level:1, q:"A new deep-water port halves the cost of shipping bananas from a growing region to its main market. In that market, what shifts?", options:[
+     {t:"Demand for bananas shifts left", why:"Shipping costs affect sellers, not how many bananas buyers want at each price."},
+     {t:"Supply of bananas shifts right", ok:true, why:"Yes. Lower costs let sellers offer more at every price, so price tends to fall and quantity to rise."},
+     {t:"Supply of bananas shifts left", why:"A cost cut makes supplying cheaper, which shifts supply to the right, not the left."},
+     {t:"Nothing shifts; the market moves along its curves", why:"A change in costs is a change in conditions, which shifts the supply curve itself."}]},
+   {id:"e4u14-cp02", lesson:"e4u14-l1", level:2, q:"The only ferry to an island raises fares by 10%. Islanders have no other way to reach the mainland, and trips fall by just 2%. What happens to the ferry’s fare revenue?", options:[
+     {t:"It falls, because fewer people travel", why:"Fewer trips, but each pays 10% more; with demand this inelastic, revenue rises."},
+     {t:"It stays the same, because price and quantity changes always cancel", why:"They cancel only when elasticity is exactly 1. Here it is 0.2."},
+     {t:"It rises by roughly 8%", ok:true, why:"Yes. Elasticity is 2 ÷ 10 = 0.2. Revenue is about 1.10 × 0.98 = 1.078 times the old level."},
+     {t:"It doubles, because islanders must pay any price", why:"Islanders still cut trips a little, and nothing suggests revenue doubles from a 10% rise."}]},
+   {id:"e4u14-cp03", lesson:"e4u14-l2", level:2, q:"In a mineral-rich country, most mines are foreign-owned and send their profits abroad. How will its GNI compare with its GDP?", options:[
+     {t:"GNI will be higher, because the mines produce a lot", why:"Production counts in GDP; the profits paid abroad are then subtracted to get GNI."},
+     {t:"They will be equal, because the mines and all their output are inside the country", why:"Location puts the output in GDP, but GNI depends on who receives the income."},
+     {t:"GNI cannot be calculated for such a country", why:"GNI is published for almost every country; it simply adjusts for income flows."},
+     {t:"GNI will be lower, as profits paid abroad are subtracted", ok:true, why:"Yes. GNI adds income residents earn abroad and subtracts income sent to non-residents."}]},
+   {id:"e4u14-cp04", lesson:"e4u14-l2", level:3, q:"Invented figures: a country’s nominal GDP rises by 12% in a year, prices rise by 8%, and population grows by 2%. Roughly how much did real GDP **per person** grow?", options:[
+     {t:"About 12.0%", why:"That is nominal growth of the total, before removing inflation or dividing by population."},
+     {t:"About 4.0%", why:"That removes inflation but forgets that there are 2% more people to share the output."},
+     {t:"About 1.7%", ok:true, why:"Yes. 1.12 ÷ 1.08 ÷ 1.02 is about 1.017, so real output per person grew by about 1.7%."},
+     {t:"About 6.0%", why:"6% adds population growth instead of dividing by it."}]},
+   {id:"e4u14-cp05", lesson:"e4u14-l3", level:2, q:"A very large importer of a commodity puts a tariff on it. World sellers have few other buyers, so the world price falls. Who pays part of the tariff?", options:[
+     {t:"Foreign sellers, who now receive a lower price", ok:true, why:"Yes. A large buyer can push the world price down, shifting part of the burden abroad. This is the optimal-tariff idea, and it invites retaliation."},
+     {t:"Only the importer’s own consumers, as always", why:"For a small country that is true; a large buyer can shift part of the cost to foreign sellers."},
+     {t:"Nobody, because the tariff revenue cancels the cost", why:"Revenue is a transfer, not a cancellation; someone still pays it."},
+     {t:"The WTO, which reimburses tariffs", why:"The WTO does not pay or reimburse tariffs."}]},
+   {id:"e4u14-cp06", lesson:"e4u14-l3", level:3, q:"A country with no domestic producers puts a 15% tariff on an imported medicine that patients cannot do without. Combining Lessons 1 and 3, what follows?", options:[
+     {t:"Domestic producers gain a lot, as in the bicycle example", why:"There are no domestic producers, so nobody at home gains producer surplus."},
+     {t:"Patients bear most of the cost; the tariff raises revenue but protects no industry", ok:true, why:"Yes. With inelastic demand, buyers absorb most of the tariff, and with no local producers it works as a tax, not protection."},
+     {t:"Imports fall sharply, so revenue is close to zero", why:"With inelastic demand, imports fall only a little, so the tariff raises revenue."},
+     {t:"Foreign makers bear all of it, because patients must keep buying the medicine whatever it costs", why:"Patients’ inability to do without is exactly why the burden falls mostly on them."}]},
+   {id:"e4u14-cp07", lesson:"e4u14-l4", level:1, q:"A foreign company buys 40% of the voting shares of a local airline and joins its board. How is this recorded?", options:[
+     {t:"As an export of services in the current account", why:"No service is sold; ownership of an asset changes hands."},
+     {t:"As secondary income, like a remittance", why:"Secondary income covers transfers such as remittances and aid, not purchases of shares."},
+     {t:"As direct investment in the financial account", ok:true, why:"Yes. A lasting stake of 10% or more of voting power is direct investment."},
+     {t:"It is not recorded because it is a private deal", why:"Private cross-border transactions are what the balance of payments records."}]},
+   {id:"e4u14-cp08", lesson:"e4u14-l4", level:2, q:"A country imports most of its fuel and much of its food. Its currency falls 30% against the dollar. What is the likely effect on its consumer price index?", options:[
+     {t:"It falls, because exports become cheaper", why:"Cheaper exports help foreign buyers; at home, imported goods become more expensive."},
+     {t:"It rises, as imported fuel and food cost more in local currency", ok:true, why:"Yes. A depreciation raises import prices, which feed into the CPI basket, hitting poorer households hardest."},
+     {t:"It stays the same, because the CPI basket counts only goods made inside the country", why:"The CPI basket includes imported goods households buy, such as fuel and food."},
+     {t:"It cannot change, because the CPI is fixed in a base year", why:"The basket is fixed, but its cost is measured every period, so the index moves."}]},
+   {id:"e4u14-cp09", lesson:"e4u14-l4", level:3, q:"A small country pegs its currency to the dollar and allows capital to move freely. It falls into recession and wants to cut interest rates. What is its dilemma?", options:[
+     {t:"None; a peg lets it set any interest rate it likes", why:"With free capital flows, rates below those abroad push money out and put pressure on the peg."},
+     {t:"It must first ask the IMF to change the peg", why:"Members choose their own regimes; the IMF does not set pegs."},
+     {t:"Cutting rates would make its currency appreciate", why:"Lower rates usually push a currency down, not up."},
+     {t:"Lower rates would push capital out and drain reserves, so it must choose between the peg and the rate cut", ok:true, why:"Yes. This is the impossible trinity: with a fixed rate and free capital, it cannot also run its own monetary policy."}]},
+   {id:"e4u14-cp10", lesson:"e4u14-l5", level:1, q:"Amara needs the IMF’s growth projection for next year for twenty countries, from one consistent source. Where should she look first?", options:[
+     {t:"The World Development Indicators", why:"WDI reports past values, not IMF projections."},
+     {t:"The International Comparison Program", why:"The ICP produces price comparisons (PPPs), not growth projections."},
+     {t:"The World Economic Outlook database, noting the edition", ok:true, why:"Yes. The WEO gives projections for all members, updated in April and October."},
+     {t:"Each country’s latest consumer price index release from its statistics office", why:"CPI releases report inflation, not growth projections, and are not one consistent source."}]},
+   {id:"e4u14-cp11", lesson:"e4u14-l5", level:2, q:"Kiri wants to compare what a typical monthly pension buys in two countries for a social-policy essay. Which conversion fits best?", options:[
+     {t:"Purchasing power parity, because it adjusts for local prices", ok:true, why:"Yes. The question is what the pension buys at home, which is what PPP measures."},
+     {t:"Market exchange rates, because a pension is an amount of money like any other", why:"Market rates suit payments across borders; what a pension buys locally depends on local prices."},
+     {t:"Constant 2015 US dollars at market rates", why:"Constant dollars remove inflation over time but do not adjust for price differences between countries."},
+     {t:"No conversion; compare the local amounts directly", why:"Amounts in different currencies cannot be compared without converting them."}]},
+   {id:"e4u14-cp12", lesson:"e4u14-l5", level:3, q:"A report divides a country’s external debt, owed in dollars, by its GDP at PPP, and concludes that the debt burden is small. What is the main problem?", options:[
+     {t:"Nothing; PPP is always the more accurate measure", why:"PPP suits living standards; it is not more accurate for every question."},
+     {t:"Debt should be compared with exports, never with GDP", why:"Debt-to-exports is a useful ratio too, but debt-to-GDP is standard; the problem is the conversion."},
+     {t:"Dollar debt is repaid at market rates, so dividing by PPP-based GDP understates the burden", ok:true, why:"Yes. For a lower-income country PPP-based GDP is much larger than market-rate GDP, so the ratio looks far smaller than the real burden."},
+     {t:"The report should have used real GDP growth instead", why:"Growth rates matter for debt dynamics, but the error here is the mismatch between dollar debt and PPP GDP."}]}
   ],
   codex:[
-   {id:"capability-approach", title:"The capability approach", aka:["capabilities approach","development as freedom","functionings and capabilities"], tags:["development","theory","well-being"],
-    summary:"Sen’s framework that judges development by people’s real freedoms to be and do what they have reason to value, not by income alone.",
+   {id:"supply-and-demand", title:"Supply and demand", aka:["demand and supply","market equilibrium","law of demand","law of supply","shortage","surplus"], tags:["economics","markets"],
+    summary:"How buyers and sellers together set prices and quantities, and how to predict what a shock does to a market.",
     levels:{
      starter:[
-      "Two people have the same income. One is healthy and lives near a good school and a clinic; the other has a disability, lives far from services and faces rules that keep her at home. Are they equally well off?",
-      "The **capability approach**, developed by the economist Amartya Sen, says no. What matters is not what people own but what they are actually free to be and do: to be healthy, educated, safe, and able to take part in community life. These real freedoms are called **capabilities**; the things people actually achieve are **functionings**.",
-      "Income still matters, but as a means. Whether it turns into freedom depends on **conversion factors**: health, skills, roads, laws and social norms.",
-      {key:"Development is the expansion of people’s real freedoms, and income is one tool among several."}
+      "A market is wherever buyers and sellers trade: a fish market, a rental market, the world oil market. **Demand** is how much buyers want at each price; **supply** is how much sellers offer at each price.",
+      "Picture a village market at the end of the day. If the price of tomatoes is too high, tomatoes are left over and sellers cut the price. If it is too low, they sell out early and could have charged more. The price that leaves neither lines nor leftovers is the **equilibrium**.",
+      "People buy less when a price rises (the law of demand) and sellers offer more (the law of supply). A shortage pushes prices up; a surplus pushes them down.",
+      {key:"Prices move until the quantity buyers want matches the quantity sellers offer."}
      ],
      builder:[
-      "**Key works.** Sen’s Tanner Lecture “Equality of What?” (1979), *Commodities and Capabilities* (1985) and *Development as Freedom* (1999). Martha Nussbaum developed a philosophical version in *Women and Human Development* (2000) and *Creating Capabilities* (2011). Ingrid Robeyns’s open-access *Wellbeing, Freedom and Social Justice* (2017) is the standard guide.",
-      {table:[["Concept","Meaning"],["Functionings","Beings and doings achieved: being nourished, reading, taking part"],["Capabilities","The set of functionings a person could achieve: real freedom of choice"],["Conversion factors","Personal (health, skills), social (norms, laws) and environmental (climate, infrastructure) conditions"],["Agency","Pursuing goals one values, including goals beyond one’s own well-being"]]},
-      "**Instrumental freedoms.** In *Development as Freedom* Sen lists political freedoms, economic facilities, social opportunities, transparency guarantees and protective security, which reinforce each other.",
-      "**Uses.** The approach underpins the Human Development Index (1990), the Multidimensional Poverty Index (2010), studies of disability, gender and education, and migration research such as de Haas’s aspirations–capabilities framework (see {{aspirations-capabilities}})."
+      "**Movements versus shifts.** A change in the good’s own price moves you along a curve. Anything else shifts the curve. For demand: incomes, tastes, prices of substitutes and complements, population and expectations. For supply: costs, technology, weather, the number of sellers, taxes and subsidies.",
+      "**The four-step method** (OpenStax): draw the market; decide which curve an event shifts; decide the direction; compare the new equilibrium with the old.",
+      {table:[
+        ["Shift","Price","Quantity"],
+        ["Demand rises","Up","Up"],
+        ["Demand falls","Down","Down"],
+        ["Supply rises","Down","Up"],
+        ["Supply falls","Up","Down"]
+      ]},
+      "When both curves shift at once, one of the two outcomes (price or quantity) becomes uncertain. You need the sizes of the shifts to say which way it goes.",
+      "In international affairs the same tools explain food price spikes after poor harvests and the effect of sanctions on an oil exporter. They also explain currency markets (Lesson 4 of Unit 14)."
      ],
      pro:[
-      "**The list debate.** Nussbaum proposes ten central capabilities (life; bodily health; bodily integrity; senses, imagination and thought; emotions; practical reason; affiliation; other species; play; control over one’s environment) as thresholds a just constitution should guarantee. Sen refuses a fixed list, arguing that democratic public reasoning should select and weight capabilities in each context. Critics of Nussbaum see paternalism; critics of Sen see indeterminacy.",
-      "**Operationalizing it.** Capabilities are freedoms, which are hard to observe; most studies measure functionings and infer capabilities. Researchers must choose dimensions, indicators, thresholds and weights, each a value judgment that should be stated.",
-      "**Other critiques.** Some argue the approach is too individualistic (replies stress “collective capabilities” and social conversion factors); some Marxist and feminist critics say it underplays power and structure; libertarians object to its redistributive implications. Robeyns calls it a framework that must be combined with other theories to explain anything.",
-      {tip:"In a research paper, say which capabilities you study, why, how you measure them, and whether you measure freedoms or achieved functionings."}
+      "**What the model assumes.** The textbook model describes a competitive market: many buyers and sellers, a standard product, good information and no single participant able to set the price. Where firms have market power (monopoly), where buyers have power over sellers (monopsony, as in some labor markets), or where information is lopsided, outcomes differ.",
+      "**Ceteris paribus.** Each curve holds everything else constant. In real data, many things change at once, so economists use statistical methods to separate demand from supply effects. Simply plotting prices against quantities over time does not trace out either curve.",
+      "**Markets as institutions.** Hayek (1945) stressed prices as a way of using knowledge no one holds in full. Polanyi (1944) stressed that markets are built and regulated by states, laws and norms. Both views are useful: the first for predicting how prices respond, the second for asking who designed the market and for whom.",
+      "**Seminar use.** State your shock, the curve it shifts and your assumption about elasticities. If your conclusion depends on the market being competitive, say so."
      ]
     },
-    related:["amartya-sen","human-development-paradigm","poverty-measurement","beyond-gdp","aspirations-capabilities","measuring-inequality"],
-    read:[{book:"robeyns", where:"Chapter 2 “Core Ideas and the Framework”"}],
-    sources:[{t:"Nobel Prize: press release, Sveriges Riksbank Prize in Economic Sciences 1998", url:"https://www.nobelprize.org/prizes/economic-sciences/1998/press-release/"},{t:"Open Book Publishers: Robeyns, Wellbeing, Freedom and Social Justice (2017)", url:"https://www.openbookpublishers.com/books/10.11647/obp.0130"},{t:"UNDP Human Development Reports: About human development", url:"https://hdr.undp.org/about/human-development"}],
+    related:["elasticity","price-interventions","gains-from-trade"],
+    read:[{book:"osecon", where:"Chapter 3 “Demand and Supply”, sections 3.1–3.3"}],
+    sources:[{t:"OpenStax, Principles of Economics 3e (2022)", url:"https://openstax.org/details/books/principles-economics-3e"},{t:"OpenStax Principles of Economics source repository (chapter and section titles)", url:"https://github.com/openstax/osbooks-principles-economics-bundle"}],
     checked:"2026-11"},
-
-   {id:"human-development-paradigm", title:"Human development and the HDI", aka:["human development approach","Human Development Report","HDI","Mahbub ul Haq"], tags:["development","measurement","UN"],
-    summary:"UNDP’s people-centered view of development, launched with the first Human Development Report and the Human Development Index in 1990.",
+   {id:"elasticity", title:"Elasticity", aka:["price elasticity of demand","price elasticity of supply","elastic","inelastic"], tags:["economics","markets"],
+    summary:"How strongly buyers and sellers respond to a price change, and why it decides price swings, revenue and who bears a tax.",
     levels:{
      starter:[
-      "In 1990 the UN Development Programme published the first **Human Development Report**. Its opening message: development is about people, and about enlarging their choices, not only about the size of the economy.",
-      "The report introduced the **Human Development Index (HDI)**, which combines three things: a long and healthy life, knowledge and a decent standard of living. Countries with similar incomes can have very different HDI values, which is the point.",
-      "The idea came from the Pakistani economist Mahbub ul Haq, working with Amartya Sen and others.",
-      {key:"The HDI was designed to rival GDP for attention, not to measure everything."}
+      "Elasticity measures how much people respond when a price changes. If bus fares rise 10% and rides fall 3%, riders responded only a little: demand is **inelastic**. If a soft drink’s price rises 10% and sales fall 25% because people switch brands, demand is **elastic**.",
+      "Think of a rubber band. An elastic band stretches a lot when you pull it; an inelastic one hardly moves. Necessities with no substitutes (staple food, fuel, medicine) are inelastic; things with close substitutes are elastic.",
+      {key:"Elasticity = percentage change in quantity ÷ percentage change in price. Below 1 is inelastic; above 1 is elastic."}
      ],
      builder:[
-      "**How it is built (current method).** Health: life expectancy at birth. Knowledge: mean years of schooling (adults 25+) and expected years of schooling (children). Standard of living: the logarithm of GNI per person in PPP dollars. Each is normalized between a minimum and maximum, and the three indices are combined by a **geometric mean**, used since 2010 so that weak performance in one dimension is not fully offset by another.",
-      "**Companion indices.** UNDP publishes an inequality-adjusted HDI, a gender development index, a gender inequality index, a planetary pressures-adjusted HDI and, with Oxford’s OPHI, the global Multidimensional Poverty Index.",
-      "**As of December 2026.** The latest edition is the *Human Development Report 2026*, “Thriving Together: Advancing Human Development on a Shared Path for People and Nature” (December 1, 2026). The one before it was the *Human Development Report 2025*, “A matter of choice: People and possibilities in the age of AI” (May 6, 2025).",
-      "**Using it.** Compare a country’s HDI rank with its GNI rank: a large gap points to unusually good or poor conversion of income into health and schooling."
+      "**Why it matters.** (1) **Price swings**: when both demand and supply are inelastic, small shocks cause large price changes, as in oil and grain markets. (2) **Revenue**: with inelastic demand, a price rise raises sellers’ revenue; with elastic demand it lowers it. (3) **Tax incidence**: the side that responds less bears more of a tax.",
+      {table:[
+        ["Elasticity","Price up 10% → revenue","Example"],
+        ["0.3 (inelastic)","Rises","Bus fares, fuel"],
+        ["1 (unit)","Unchanged","Special case"],
+        ["2 (elastic)","Falls","One brand among many"]
+      ]},
+      "**Time matters.** Demand and supply are usually more elastic in the long run: people buy smaller cars, farmers plant other crops, new oil fields open. So short-run price spikes often fade.",
+      "Supply has its own elasticity. Harvests and mines can’t expand quickly, so supply of many commodities is inelastic in the short run."
      ],
      pro:[
-      "**Critiques.** (1) Weights and caps are arbitrary; Martin Ravallion showed that the HDI’s functional form implies contestable valuations, for example of extra years of life in poor versus rich countries. (2) Components correlate strongly with income, so the index adds less than it seems. (3) It leaves out political freedom, security, inequality and environmental sustainability, though companion indices address some of these. (4) Data for some countries are modeled or old.",
-      "**Defense.** Haq’s aim was political: a simple number that would make ministries talk about health and schooling. On that test it succeeded; the national and regional human development reports it spawned are a major source of data.",
-      "**In research.** Treat the HDI as a summary, not a variable with a clear causal meaning. For explanation, use its components or richer data; for description, report the HDI with its components and the inequality-adjusted value."
+      "**Measurement.** OpenStax computes percentage changes with the **midpoint method**: it divides each change by the average of the old and new values. Then the answer is the same whether the price rises or falls. Simple percentage changes from the starting point, used in this unit’s exercises, give slightly different numbers for large changes.",
+      "**Other elasticities.** The income elasticity of demand shows how purchases change as incomes rise; for example, food’s share of spending falls as countries grow richer. The cross-price elasticity shows whether goods are substitutes or complements.",
+      "**In policy.** Fuel and staple-food subsidies are expensive partly because demand is inelastic: cutting them raises prices sharply before people adjust, which is why reforms are politically risky. Commodity exporters’ revenues swing widely, because world demand and supply for their exports are inelastic in the short run. This is one reason structuralists worried about dependence on primary exports (Unit 16)."
      ]
     },
-    related:["capability-approach","mahbub-ul-haq","poverty-measurement","beyond-gdp","measuring-inequality"],
-    read:[{book:"hdr25", where:"The Overview and the statistical annex"}],
-    sources:[{t:"UNDP: Human Development Index (data center)", url:"https://hdr.undp.org/data-center/human-development-index"},{t:"UNDP: Human Development Report 1990", url:"https://hdr.undp.org/content/human-development-report-1990"},{t:"UNDP: Human Development Report 2025", url:"https://hdr.undp.org/content/human-development-report-2025"}],
+    related:["supply-and-demand","price-interventions"],
+    read:[{book:"osecon", where:"Chapter 5 “Elasticity”, sections 5.1 and 5.3"}],
+    sources:[{t:"OpenStax, Principles of Economics 3e (2022)", url:"https://openstax.org/details/books/principles-economics-3e"}],
     checked:"2026-11"},
-
-   {id:"poverty-measurement", title:"Measuring poverty: lines and dimensions", aka:["international poverty line","$3.00 a day","Multidimensional Poverty Index","MPI","prosperity gap"], tags:["development","measurement","poverty"],
-    summary:"How the World Bank’s poverty lines and the global Multidimensional Poverty Index count the poor, with figures as of November 2026.",
+   {id:"price-interventions", title:"Taxes, subsidies and price controls", aka:["price ceiling","price floor","tax incidence","deadweight loss","fuel subsidies","rent control","minimum wage"], tags:["economics","policy"],
+    summary:"What governments do to prices, who gains and loses, and what the evidence on ceilings, floors and subsidies shows.",
     levels:{
      starter:[
-      "To count the world’s poor you need a line. Since June 2025 the World Bank’s **international poverty line** has been **$3.00 a day** per person, in 2021 purchasing power parity (PPP) dollars: what $3.00 would buy in the United States, adjusted to local prices.",
-      "On that line, the Bank’s September 2026 update estimates that about **824 million people, roughly one in ten**, lived in extreme poverty in 2024.",
-      "Money is not everything. The **Multidimensional Poverty Index (MPI)** counts people who lack several basics at once, such as nutrition, schooling, clean water and electricity. Its 2026 edition finds **1.2 billion people** in acute multidimensional poverty.",
-      {key:"Always ask which line, which price base and which year a poverty figure uses."}
+      "Governments change prices in four main ways. A **tax** raises the price buyers pay and lowers what sellers keep. A **subsidy** does the opposite. A **price ceiling** is a legal maximum, such as a rent cap. A **price floor** is a legal minimum, such as a guaranteed crop price or a minimum wage.",
+      "Imagine capping the price of bread below what it costs bakers to make enough. Shoppers want more, bakers make less, and the shelves empty. The shortage is the price that was not allowed to show itself.",
+      {key:"Holding a price down does not remove scarcity; it moves it into lines, shortages or the budget."}
      ],
      builder:[
-      "**The lines.** Roughly $1 a day (1990, 1985 PPP); $1.25 (2008, 2005 PPP); $1.90 (2015, 2011 PPP); $2.15 (2022, 2017 PPP); $3.00 (June 2025, 2021 PPP). The $3.00 line is the rounded median of national poverty lines in 23 low-income countries. Higher lines of $4.20 and $8.30 a day are used for lower-middle and upper-middle-income countries. The 2025 change raised the 2022 extreme poverty count from about 713 million to about 838 million, mainly because of new price data and higher national lines.",
-      "**Latest figures.** The September 2026 update estimates 824.3 million people (10.1%) in extreme poverty in 2024 and a nowcast of 9.8% for 2026. The Bank also reports a societal poverty line that rises with median income and a prosperity gap measured against $28 a day.",
-      "**The MPI.** Ten indicators in three equally weighted dimensions: health (nutrition, child mortality), education (years of schooling, attendance) and living standards (cooking fuel, sanitation, drinking water, electricity, housing, assets). A person is poor if deprived in at least a third of the weighted indicators. MPI = H × A, where H is the share of people who are poor and A the average intensity of their deprivation. The 2026 global MPI covers 108 countries: 1.2 billion of 6.3 billion people (18.9%)."
+      "**Tax incidence.** Who bears a tax depends on elasticities, not on who pays it to the government. In Unit 14’s example, a 0.30 tax on fuel raised the buyers’ price from 1.00 to 1.24 and cut sellers’ price to 0.94: buyers bore 80%.",
+      "**Deadweight loss.** Taxes and controls stop some trades that would have benefited both sides. The value of those lost trades is the deadweight loss: a cost to the economy that nobody collects.",
+      "**Ceilings** below equilibrium cause shortages and rationing by waiting in line, connections or black markets. **Floors** above equilibrium cause surpluses: unsold produce, or in the simple labor-market model, unemployment.",
+      "**Subsidies at scale.** The IMF estimated explicit fossil-fuel subsidies at about 1.3 trillion dollars in 2022, and 7 trillion (7.1% of world GDP) including unpriced environmental costs. It notes that fuel subsidies benefit richer households more than poorer ones."
      ],
      pro:[
-      "**Why lines move.** PPP rounds change relative prices; the 2021 PPPs raised measured consumption by about 13% on average, more in low-income countries, so the line had to rise to keep its meaning. The World Bank attributes about $0.35 of the 2025 increase to the new PPPs and the remaining $0.50 to higher national poverty lines in low-income countries. Comparisons across lines and rounds are invalid without recalculation.",
-      "**Debates.** Some scholars (for example Robert Allen, Sanjay Reddy and Thomas Pogge in different ways) have criticized the PPP-based lines as too low or too disconnected from the cost of basic needs. Others defend them as transparent and anchored in poor countries’ own lines. Household surveys measure consumption in some countries and income in others, and miss people outside households, such as many refugees or homeless people.",
-      "**MPI debates.** Critics question its weights and cut-off and the mixing of inputs (school attendance) with outcomes (nutrition); defenders note that it identifies who is deprived in what, which guides policy. Many countries publish their own national MPIs with locally chosen indicators.",
-      {warn:"Global poverty figures are estimates with modeling for years and countries without surveys. Cite the vintage (for example “September 2026 update”)."}
+      "**Evidence tests the model.** Card and Krueger (*American Economic Review*, 1994) found no fall in fast-food jobs after New Jersey’s minimum-wage rise. One explanation is monopsony, where employers set wages. Neumark and Wascher (*American Economic Review*, 2000) re-examined the case with payroll data and found job losses. Diamond, McQuade and Qian (*American Economic Review*, 2019) found San Francisco’s rent-control expansion helped sitting tenants stay but reduced rental supply. Both cases, minimum wages and rent control, are now standard seminar references for “it depends”.",
+      "**Political economy.** Subsidies are easy to start and hard to stop because their benefits are visible and their costs spread out. Reforms are often paired with targeted cash transfers or phased in, and debated as matters of fairness and state legitimacy as much as efficiency.",
+      "**Second-best cases.** Where a market already has a failure (pollution, market power), a tax or control can improve outcomes. A carbon tax is designed to correct an externality, not to raise prices for their own sake (Unit 17)."
      ]
     },
-    related:["capability-approach","human-development-paradigm","measuring-inequality","beyond-gdp"],
-    read:[{book:"osecon", where:"Chapter 19, section 19.5 “How Well GDP Measures the Well-Being of Society”"}],
-    sources:[{t:"World Bank: June 2025 update to global poverty lines (factsheet)", url:"https://www.worldbank.org/en/news/factsheet/2025/06/05/june-2025-update-to-global-poverty-lines"},{t:"World Bank Data Blog: September 2026 global poverty update", url:"https://blogs.worldbank.org/en/opendata/september-2026-global-poverty-update-from-the-world-bank--one-in"},{t:"UNDP: 2026 Global Multidimensional Poverty Index", url:"https://hdr.undp.org/content/2026-global-multidimensional-poverty-index-mpi"}],
+    related:["supply-and-demand","elasticity","tariffs-and-quotas"],
+    read:[{book:"osecon", where:"Chapter 3, sections 3.4 “Price Ceilings and Price Floors” and 3.5 “Demand, Supply, and Efficiency”; Chapter 5, section 5.3"}],
+    sources:[{t:"IMF Blog: Fossil Fuel Subsidies Surged to Record $7 Trillion (24 August 2023)", url:"https://www.imf.org/en/blogs/articles/2023/08/24/fossil-fuel-subsidies-surged-to-record-7-trillion"},{t:"IMF Working Paper 2023/169: IMF Fossil Fuel Subsidies Data, 2023 Update", url:"https://www.imf.org/en/publications/wp/issues/2023/08/22/imf-fossil-fuel-subsidies-data-2023-update-537281"}],
     checked:"2026-11"},
-
-   {id:"beyond-gdp", title:"Beyond GDP", aka:["measuring progress","well-being measurement","Gross National Happiness","Stiglitz–Sen–Fitoussi Commission"], tags:["development","measurement","UN"],
-    summary:"The long effort to measure progress by well-being, fairness and sustainability as well as output, up to the UN expert group’s 2026 dashboard.",
+   {id:"national-accounts-gdp", title:"National accounts and GDP", aka:["GDP","gross domestic product","System of National Accounts","SNA","2025 SNA","value added","nominal and real GDP","GDP deflator"], tags:["economics","measurement"],
+    summary:"How GDP is defined and measured, how nominal figures become real ones, and the international manual behind it.",
     levels:{
      starter:[
-      "GDP measures how much an economy produces. It doesn’t say whether people are healthy, whether gains are shared, or whether a country is using up its forests and climate.",
-      "“**Beyond GDP**” is the name for efforts to add those missing pieces. Bhutan’s idea of **Gross National Happiness**, the UN’s Human Development Index and many national well-being dashboards are examples.",
-      "In May 2026 a UN expert group proposed a global dashboard of 31 indicators to be used alongside GDP.",
-      {key:"The aim is not to abolish GDP but to stop it being the only compass."}
+      "GDP is the market value of all final goods and services produced in a country in a period. It is the most quoted number in economics.",
+      "Picture bread. The farmer’s wheat, the miller’s flour and the baker’s loaf are counted once, as the loaf. Statisticians add each producer’s **value added**: what it sells minus what it bought.",
+      "GDP can be counted three ways, and they should agree. Count production, or spending (consumption, investment, government purchases and net exports), or income (wages, profits, rents and taxes).",
+      {key:"Ask of any GDP number: nominal or real, total or per person, which currency, which year?"}
      ],
      builder:[
-      {table:[["Year","Milestone"],["1934","Simon Kuznets warns that national income can’t measure a nation’s welfare"],["1970s","Bhutan’s fourth king is credited with the idea of Gross National Happiness"],["1990","First Human Development Report and the HDI"],["2009","Stiglitz–Sen–Fitoussi Commission report recommends well-being and sustainability dashboards"],["2024","Pact for the Future asks for measures that complement GDP"],["May 2026","UN High-Level Expert Group report *Counting what counts*: a 31-indicator dashboard"]]},
-      "**The 2026 report.** Co-chaired by Kaushik Basu and Nora Lustig, the group defined progress as equitable, inclusive and sustainable well-being grounded in peace, human rights and respect for the planet. About half of its 31 indicators come from the SDGs; countries can adapt the dashboard. It was presented at UN headquarters on May 7, 2026, launching intergovernmental consultations; an elements paper was finalized on September 4, 2026."
+      "**Nominal and real.** Nominal GDP uses current prices; real GDP uses the prices of a base year, so it moves only with quantities. The GDP deflator (nominal ÷ real) is a broad price index. Real growth ≈ nominal growth minus inflation for small numbers; divide for precision (1.10 ÷ 1.06 − 1 = 3.8%).",
+      "**GDP and GNI.** GNI adds income residents receive from abroad and subtracts income paid to non-residents. It is lower than GDP where foreign owners take profits home and higher where residents earn a lot abroad.",
+      "**The manual.** National accounts follow the UN **System of National Accounts**. The first SNA appeared in 1953. The UN Statistical Commission adopted the 2025 SNA on March 5, 2025. It was released together with the IMF’s new balance of payments manual (BPM7), and countries are asked to bring both in by 2029–2030.",
+      "**Recession** is a broad fall in activity; two consecutive quarters of falling real GDP is a common rule of thumb, not a universal official definition."
      ],
      pro:[
-      "**The headline-number question.** As of November 2026, governments are divided over whether the framework should include a single headline index. Advocates of one number say only a number can compete with GDP in the news; advocates of dashboards say any single index hides trade-offs and smuggles in weights.",
-      "**Other approaches.** Composite indices (HDI, the Genuine Progress Indicator), subjective well-being surveys (life satisfaction, as in the World Happiness Report), wealth accounting (natural, produced and human capital) and the UN System of Environmental-Economic Accounting each answer different questions.",
-      "**Critiques.** Some economists argue that GDP is a well-defined measure of market output and should simply be used for what it is; others warn that well-being indices can be manipulated or used to distract from poor economic performance. Statistical capacity in many low-income countries is a binding constraint.",
-      "**Links.** See {{sustainable-development-idea}} for the environmental side and the SDG indicator framework ({{sdg-indicator-framework}})."
+      "**Hard cases.** Services, housing (owners are imputed a rent), the informal economy, financial services and digital products are hard to measure; statisticians use surveys, tax data and models. Updates to the SNA try to keep up, for example with digitalization.",
+      "**Base years and rebasing.** Real series are tied to a base year whose price structure ages. Rebasing to a newer year, and adding new industries, can change the level of GDP sharply (Lesson 5 of Unit 14).",
+      "**Critiques.** GDP leaves out unpaid household work (Waring, 1988), inequality and environmental depletion. Unit 16 covers the beyond-GDP debate; national accountants also build satellite accounts for the environment and for unpaid work alongside the core SNA."
      ]
     },
-    related:["human-development-paradigm","capability-approach","pact-for-the-future","sustainable-development-idea","sdg-indicator-framework"],
-    sources:[{t:"United Nations: Beyond GDP events and news (report presented 7 May 2026)", url:"https://www.un.org/en/node/236425"},{t:"UNCTAD: Counting what counts – A compass of progress for people and planet (2026)", url:"https://unctad.org/publication/counting-what-counts-compass-progress-people-and-planet"}],
+    related:["beyond-gdp","ppp-vs-market-rates","growth-arithmetic","inflation-and-unemployment"],
+    read:[{book:"osecon", where:"Chapter 19 “The Macroeconomic Perspective”, sections 19.1–19.3"}],
+    sources:[{t:"IMF Press Release 25/072: IMF and the Statistical Community Release New Global Standards for Macroeconomic Statistics (20 March 2025)", url:"https://www.imf.org/en/News/Articles/2025/03/20/pr25072-imf-and-statistical-community-release-new-global-standards-for-macroeconomic-stats"},{t:"UN Statistics Division: 2025 System of National Accounts", url:"https://unstats.un.org/unsd/nationalaccount/sna2025.asp"}],
     checked:"2026-11"},
-
-   {id:"dependency-debates", title:"Structuralism and dependency", aka:["dependency theory","dependencia","Prebisch–Singer hypothesis","ECLA school","dependent development"], tags:["development","theory","Latin America"],
-    summary:"The Latin American-born theories that explained underdevelopment by a country’s position in the world economy, from Prebisch’s structuralism to dependency and its critics.",
+   {id:"inflation-and-unemployment", title:"Inflation and unemployment", aka:["consumer price index","CPI","deflation","hyperinflation","inflation targeting","unemployment rate","labor force","participation rate","ILO definition"], tags:["economics","measurement"],
+    summary:"How inflation and unemployment are measured, what the figures hide, and why governments and central banks watch them.",
     levels:{
      starter:[
-      "Modernization theory looked for the causes of poverty inside poor countries. **Structuralists** and **dependency** theorists looked outside, at how poor countries are linked to rich ones.",
-      "The Argentine economist Raúl Prebisch argued around 1950 that the world economy has a **center** making manufactured goods and a **periphery** exporting raw materials, and that the prices of raw materials tend to fall compared with manufactures. Exporters of coffee, copper or cocoa must sell more and more to buy the same machines.",
-      "In the 1960s dependency theorists went further: underdevelopment was produced by the same world system that enriched the core.",
-      {key:"Dependency asks not “what is wrong with poor countries?” but “how are they connected to rich ones?”."}
+      "**Inflation** is a general rise in prices. Statistics offices price a fixed basket of what households buy; the percentage rise in its cost over a year is the inflation rate.",
+      "**Unemployment** counts people who have no work but are available and looking. The unemployment rate is their share of the **labor force** (the employed plus the unemployed), not of the whole population.",
+      "Both numbers shape politics. High inflation erodes wages and savings; high unemployment wastes lives and skills. Governments have fallen over each.",
+      {key:"Inflation: change in the cost of a basket ÷ its starting cost. Unemployment rate: unemployed ÷ labor force."}
      ],
      builder:[
-      {table:[["Strand","Key works","Claim"],["Structuralism","Prebisch (1949/1950); Singer (1950)","Declining terms of trade; industrialize through import substitution"],["Radical dependency","Frank (1966); Rodney (1972); Amin (1970s)","Underdevelopment is produced by capitalist exploitation; delinking may be needed"],["Dependent development","Cardoso & Faletto (1969); Evans (1979)","Growth is possible inside dependency, shaped by alliances of state, local and foreign capital"],["World-systems","Wallerstein (from 1974)","A single capitalist world-economy with core, semi-periphery and periphery"]]},
-      "**Policy influence.** ECLA (now ECLAC) and UNCTAD carried structuralist ideas into import substitution industrialization, regional integration and the 1974 call for a New International Economic Order.",
-      "**In Asia and Africa.** Rodney’s and Amin’s work shaped African debates; in Asia, dependency ideas influenced critiques of plantation and mineral economies, though East Asia’s export-led growth became the main counter-example."
+      "**Inflation’s extremes.** Deflation (falling prices) can trap an economy as people delay spending; Japan lived with flat or falling prices for long periods (Unit 4). Hyperinflation, often defined after Phillip Cagan (1956) as more than 50% a month, destroys money’s usefulness, as in Germany in 1923 and Zimbabwe in 2008.",
+      "**Central banks.** Many target low, stable inflation. New Zealand pioneered formal inflation targeting in 1990; many central banks now announce a target and adjust interest rates to meet it.",
+      "**The ILO definition.** The 19th International Conference of Labour Statisticians (2013) set the current standard. The unemployed are working-age people without a job who looked for work in a recent period and were available to start. The labor force is everyone of working age who supplies labor: the employed and the unemployed.",
+      "**Reading them together.** The **participation rate** (labor force ÷ working-age population) shows whether a falling unemployment rate reflects new jobs or people giving up."
      ],
      pro:[
-      "**Evidence.** Long-run studies of commodity prices generally find a downward trend relative to manufactures for many commodities, with long cycles and booms (such as 2003–2011), so the Prebisch–Singer hypothesis is often described as broadly supported but highly variable by commodity and period.",
-      "**Critiques.** (1) East Asia and later China grew through deep integration with the core. (2) Import substitution often produced inefficient, protected industries and balance-of-payments crises. (3) Radical dependency was hard to test and often treated the periphery’s own states and classes as passive. Cardoso and Faletto answered the last point, which is why their version aged best.",
-      "**Afterlives.** Dependency ideas reappear in debates on global value chains (who captures value), commodity dependence, debt and “neo-extractivism”, and in critical IPE ({{ipe-schools}}). Ha-Joon Chang and others revived the structuralist case for industrial policy.",
-      {tip:"In a seminar, separate the structuralist claim about prices (testable with data) from the broader dependency claim about the world system (harder to test)."}
+      "**What the CPI misses.** A national basket reflects average spending; poorer households spend more on food and fuel, so their inflation can differ from the headline. Baskets are updated with a lag, and quality change is hard to price.",
+      "**Unemployment in low-income economies.** Where there is little social protection, few people can afford to have no work at all. So measured unemployment is low, while informal work and underemployment are high. The ILO’s wider measures of labor underutilization, and data on informal employment, matter more than the headline rate in such cases.",
+      "**Debates.** Economists disagree about three things: the short-run trade-off between inflation and unemployment, the costs of moderate inflation, and how central banks should weigh jobs against prices. Name the school (Keynesian, monetarist, newer approaches) when a seminar argument depends on it."
      ]
     },
-    related:["raul-prebisch","theories-global-inequality","post-development","developmental-state-debate","third-world-project","ipe-schools"],
-    read:[{book:"eirt", where:"Chapter 5 “Marxism” and Chapter 17 “Global South Perspectives”"}],
-    sources:[{t:"UNCTAD: Raúl Prebisch, former Secretary-General", url:"https://unctad.org/osg/former-secretaries-general-and-officers-charge/raul-prebisch"}],
+    related:["national-accounts-gdp","growth-arithmetic"],
+    read:[{book:"osecon", where:"Chapter 21, section 21.1, and Chapter 22, sections 22.1–22.2"}],
+    sources:[{t:"ILOSTAT: Statistics on work, employment and labor underutilization (19th ICLS resolution, 2013)", url:"https://ilostat.ilo.org/methods/concepts-and-definitions/description-work-statistics-icls19"},{t:"OpenStax, Principles of Economics 3e (2022)", url:"https://openstax.org/details/books/principles-economics-3e"}],
     checked:"2026-11"},
-
-   {id:"post-development", title:"Post-development", aka:["post-development theory","development as discourse","alternatives to development","anti-politics machine"], tags:["development","theory","critical"],
-    summary:"The critique, from about 1990, that “development” is a discourse of Western expertise that defines people by lack, and the search for alternatives to it.",
+   {id:"ppp-vs-market-rates", title:"PPP and market exchange rates", aka:["purchasing power parity","International Comparison Program","ICP","international dollars","price level index","Big Mac index"], tags:["economics","measurement","development"],
+    summary:"Two ways of converting GDP into one currency, why they rank economies differently, and when to use each.",
     levels:{
      starter:[
-      "Most theories ask how to achieve development. **Post-development** asks what the idea of development itself does.",
-      "Its writers argue that after 1945 “development” turned much of the world into a “Third World” defined by what it lacked, and gave experts, donors and states the right to remake people’s lives. Projects often failed on their own terms but still changed who held power.",
-      "They look for **alternatives to development**, often in social movements and local or indigenous ideas such as *buen vivir* (“living well”).",
-      {key:"Post-development is a critique of the development project, not a plan for faster growth."}
+      "To compare economies you must convert their GDP into one currency. Using **market exchange rates** is simple. But a dollar buys much more of many goods and services in a poorer country, where haircuts, rent and food cost less.",
+      "**Purchasing power parity** (PPP) rates correct for those price differences. They are estimated by the World Bank’s International Comparison Program (ICP), which compares prices of similar goods across countries.",
+      "The choice matters. In 2021 the US economy was larger than China’s at market exchange rates, but China’s was larger at PPP.",
+      {key:"PPP for living standards and volumes; market rates for anything paid across borders."}
      ],
      builder:[
-      {table:[["Work","Key idea"],["James Ferguson, *The Anti-Politics Machine* (1990)","In Lesotho, a development project failed in its aims but expanded bureaucratic state power and turned political questions into technical ones"],["Wolfgang Sachs (ed.), *The Development Dictionary* (1992)","Key words such as needs, poverty and progress carry Western assumptions"],["Arturo Escobar, *Encountering Development* (1995; new edition 2011)","Development as a discourse that made the Third World; case study of Colombia"],["James C. Scott, *Seeing Like a State* (1998)","High-modernist schemes fail when states impose simplified plans, as in Tanzania’s villagization"]]},
-      "**Roots.** Michel Foucault’s analysis of discourse and power (see {{poststructuralism}}), postcolonial theory, Gandhi’s *Hind Swaraj* (1909) and ecofeminism (Vandana Shiva, *Staying Alive*, 1988).",
-      "**Alternatives.** Ecuador’s 2008 constitution and Bolivia’s 2009 constitution adopted *buen vivir* / *vivir bien*; degrowth and “pluriverse” thinking continue the line."
+      {table:[
+        ["2021","Market exchange rates","PPP"],
+        ["China","About 18.2 trillion dollars","28.8 trillion (18.9% of world)"],
+        ["United States","About 23.6 trillion","23.6 trillion (15.5%)"],
+        ["India","Not shown here","11.0 trillion (7.2%)"]
+      ]},
+      "The ICP 2021 round covered 176 economies and put world GDP at 152.4 trillion dollars in PPP terms. Because price levels are higher in high-income countries, exchange-rate comparisons overstate their size relative to lower-income economies, as the World Bank notes. Low-income economies made up barely 1% of global GDP even at PPP.",
+      "US figures are the same in both columns because the US dollar is the reference currency.",
+      "**Use PPP** for living standards, poverty lines (the World Bank’s $3.00 line is in 2021 PPP dollars) and the volume of output. **Use market rates** for debts, trade, aid budgets, arms purchases and contributions to international bodies."
      ],
      pro:[
-      "**Critiques.** Ray Kiely (1999) and Jan Nederveen Pieterse (2000) argued that post-development (1) treats development as monolithic, ignoring real variation and improvements in health and literacy; (2) romanticizes the local and “tradition”; (3) offers critique without a practical program; and (4) can ignore what poor people themselves say they want. Some critics add that buen vivir went hand in hand with continued mineral extraction in Ecuador and Bolivia.",
-      "**Replies.** Escobar’s 2011 introduction reframed the project as “pluriversal studies”, and many scholars now use post-development as a method (asking who defines problems and who is silenced) rather than a blanket rejection.",
-      "**Using it.** Ferguson’s ethnography is a model for studying development projects as political events. Pair it with methods from {{discourse-analysis}} and fieldwork ethics ({{fieldwork-ethics}})."
+      "**Estimates, not facts.** PPPs come from large price surveys, are revised with each ICP round, and are extrapolated between rounds. Comparing goods of similar quality across very different economies is hard; services and housing are especially tricky.",
+      "**Power debates.** IR scholars disagree about which measure better captures power. PPP shows the resources a state can command at home (soldiers’ pay, construction); market rates show what it can buy abroad (technology, influence). Many analysts report both.",
+      "**The Big Mac index.** *The Economist*’s index compares one standard product’s price across countries. It illustrates the logic of PPP but is not a substitute for the ICP."
      ]
     },
-    related:["dependency-debates","capability-approach","poststructuralism","postcolonialism-ir","green-theory-ir","discourse-analysis"],
-    read:[{book:"eirt", where:"Chapter 9 “Postcolonialism”"}],
-    sources:[{t:"Princeton University Press: Escobar, Encountering Development (new edition)", url:"https://press.princeton.edu/books/paperback/9780691150451/encountering-development"}],
+    related:["national-accounts-gdp","imf-world-bank-data","exchange-rates"],
+    read:[{book:"osecon", where:"Chapter 19, section 19.4 “Comparing GDP among Countries”"}],
+    sources:[{t:"World Bank press release: Global Purchasing Power Parities Data Released for 2021 (30 May 2024)", url:"https://www.worldbank.org/en/news/press-release/2024/05/30/global-purchasing-power-parities-data-released-for-2021"},{t:"World Bank ICP 2021: Size of economies", url:"https://www.worldbank.org/en/programs/icp/brief/ICP2021_DataViz_1"},{t:"FRED: Gross Domestic Product for China (World Bank WDI series, current US dollars)", url:"https://fred.stlouisfed.org/data/MKTGDPCNA646NWDB"}],
     checked:"2026-11"},
-
-   {id:"developmental-state-debate", title:"The developmental state debate", aka:["East Asian miracle","governed market","embedded autonomy","industrial policy in East Asia"], tags:["development","political economy","East Asia"],
-    summary:"The argument over how much East Asia’s rapid growth owed to state guidance of markets, and whether it can be repeated.",
+   {id:"gains-from-trade", title:"Gains from trade", aka:["comparative advantage","opportunity cost","Heckscher–Ohlin","production possibilities frontier","consumer surplus","producer surplus","compensation principle"], tags:["economics","trade"],
+    summary:"Why specialization and trade raise total income, which theories explain trade patterns, and who loses inside each country.",
     levels:{
      starter:[
-      "From the 1950s to the 1990s, Japan, then South Korea, Taiwan, Hong Kong and Singapore, and later Southeast Asian economies and China grew faster than almost any economies in history.",
-      "One school says markets did the work: saving, schooling, stable prices and trade. Another says capable states guided markets: they chose industries, steered credit to them and punished firms that failed to export. The second view gave us the idea of the **developmental state**.",
-      "Most scholars now accept that both mattered and argue about the mix, and about whether any country can copy it today.",
-      {key:"The question is not “state or market?” but “what kind of state, doing what, under which conditions?”."}
+      "Trade lets each country do more of what it does at relatively low cost and buy the rest. Even a country that is better at making everything gains by specializing where its advantage is greatest. That is **comparative advantage**, set out by David Ricardo in 1817.",
+      "A household analogy: one partner may be faster at both cooking and accounts. But if each does what they are relatively best at, the household gets more done.",
+      "But trade has losers too. Cheaper imports help buyers and hurt the firms and workers who competed with them.",
+      {key:"Trade usually raises total income and usually creates concentrated losers."}
      ],
      builder:[
-      {table:[["Work","Argument"],["Gerschenkron (1962)","Late developers need bigger roles for banks or states"],["Johnson (1982)","Japan’s plan-rational developmental state, led by MITI"],["Amsden (1989)","Korea: subsidies in return for performance; “getting prices wrong”"],["Wade (1990)","Taiwan: a governed market, leading and following"],["World Bank (1993)","Eight high-performing Asian economies, 1965–90: mainly fundamentals, some interventions"],["Evans (1995)","Embedded autonomy; predatory, intermediate and developmental states"],["Doner, Ritchie & Slater (2005)","Systemic vulnerability explains where developmental states emerged"]]},
-      "**Why it mattered in IR.** The debate shaped World Bank policy, Japan’s aid philosophy ({{japan-development-cooperation}}), and today’s arguments about industrial policy and China’s model."
+      "**Opportunity cost** decides comparative advantage. In Selu one worker-day makes 4 sacks of rice or 2 bicycles, so a bicycle costs 2 sacks. In Varn a day makes 1 sack or 1 bicycle, so a bicycle costs 1 sack. Varn should make bicycles and Selu rice. Lesson 3 of Unit 14 works through output before and after.",
+      {table:[
+        ["Theory","Explains","Names"],
+        ["Ricardian","Trade from differences in productivity","Ricardo, 1817"],
+        ["Heckscher–Ohlin","Trade from differences in factor endowments","Heckscher, 1919; Ohlin, 1933"],
+        ["New trade theory","Trade between similar countries in similar goods","Krugman (Nobel 2008)"]
+      ]},
+      "**Winners and losers.** Opening to imports raises consumer surplus by more than it lowers producer surplus, so the country gains. Stolper–Samuelson predicts losses for the scarce factor; the “China shock” studies found long-lasting regional job losses."
      ],
      pro:[
-      "**Conditions.** Critics of copying point to unusual conditions: Cold War aid and market access, land reform, weak landed elites, external threats, and authoritarian control of labor. Doner, Ritchie and Slater’s “systemic vulnerability” explains why even within Asia the model was strong in Korea, Taiwan and Singapore and weaker in Southeast Asia.",
-      "**Politics of the Miracle report.** Robert Wade (1996) read *The East Asian Miracle* as “paradigm maintenance”: in his account, a study that Japan had pressed for and funded acknowledged industrial policy only within a market-friendly frame.",
-      "**Beyond Asia.** Thandika Mkandawire (2001) argued against dismissing African developmental states; Botswana and Mauritius are long-running successes, and Ethiopia and Rwanda were debated in the 2000s–2010s. Today’s debate also covers green industrial policy and semiconductor subsidies in rich countries ({{green-industrial-policy}}).",
-      {warn:"Avoid cultural explanations (“Confucian values”) unless you can measure the trait and show the mechanism; the same culture was once blamed for stagnation."}
+      "**Compensation.** The compensation principle says winners could compensate losers and still gain. Whether they do is political. Trade adjustment assistance, regional policy and social insurance vary widely between countries. Many scholars link weak compensation to the backlash against globalization.",
+      "**Dynamic gains and costs.** Trade can spread technology and raise productivity, but also lock countries into low-value activities. These dynamic effects are harder to measure and are where the schools of thought disagree most (see the trade schools entry).",
+      "**Seminar use.** Separate the efficiency claim (total income rises) from the distribution claim (who gains) and the policy claim (what governments should do). Most real disagreement is about the last two."
      ]
     },
-    related:["japan-economic-miracle","chalmers-johnson","washington-consensus-debate","institutions-and-development","green-industrial-policy","third-world-project"],
-    read:[{book:"osecon", where:"Chapter 32, section 32.2 “Improving Countries’ Standards of Living”"}],
-    sources:[{t:"Princeton University Press: Evans, Embedded Autonomy (1995)", url:"https://press.princeton.edu/books/paperback/9780691037363/embedded-autonomy"},{t:"Princeton University Press: Wade, Governing the Market", url:"https://press.princeton.edu/books/paperback/9780691117294/governing-the-market"},{t:"World Bank Documents: The East Asian Miracle (1993)", url:"https://documents.banquemondiale.org/en/publication/documents-reports/documentdetail/975081468244550798"}],
+    related:["global-trade","tariffs-and-quotas","trade-schools-of-thought","supply-and-demand"],
+    read:[{book:"osecon", where:"Chapter 33 “International Trade”, sections 33.1–33.4"}],
+    sources:[{t:"OpenStax, Principles of Economics 3e (2022)", url:"https://openstax.org/details/books/principles-economics-3e"}],
     checked:"2026-11"},
-
-   {id:"washington-consensus-debate", title:"The Washington Consensus and after", aka:["Washington Consensus","post-Washington Consensus","Beijing Consensus","one economics, many recipes"], tags:["development","political economy","policy"],
-    summary:"Williamson’s 1989 list of market reforms, how it became a byword for neoliberalism, and the corrections and rivals that followed.",
+   {id:"tariffs-and-quotas", title:"Tariffs, quotas and other trade barriers", aka:["tariff","import quota","quota rent","non-tariff measures","export restrictions","optimal tariff","trade in value added"], tags:["economics","trade","policy"],
+    summary:"What tariffs, quotas, subsidies, standards and export bans do to prices, trade, revenue and efficiency.",
     levels:{
      starter:[
-      "In 1989 the economist John Williamson listed ten reforms that, he said, the Washington institutions (the IMF, the World Bank and the US Treasury) broadly agreed Latin America needed: control budgets, stabilize prices, open trade, privatize, deregulate and protect property rights.",
-      "He called it the **Washington Consensus**. The name stuck, and came to stand for the whole market-reform package of the 1980s and 1990s, often attached to IMF and World Bank loans.",
-      "After crises in the 1990s, many economists argued that markets need strong institutions, regulation and social protection too.",
-      {key:"The Washington Consensus was a list of policies; “the Washington Consensus” in debate often means a whole worldview."}
+      "A **tariff** is a tax on imports, paid at the border by the importer. A **quota** limits how much can be imported. Both raise the price inside the country.",
+      "Who wins? Domestic producers who compete with imports, and the government (from tariff revenue). Who loses? Buyers, and firms that use imported inputs. Some trades simply stop happening, which is a loss to everyone.",
+      {key:"A tariff helps the protected producers, costs buyers more than it helps anyone, and loses some value altogether."}
      ],
      builder:[
-      "**The ten items** (Williamson, “What Washington Means by Policy Reform”, 1990): fiscal discipline; reordering public spending priorities toward health, education and infrastructure; tax reform; market-determined interest rates; competitive exchange rates; trade liberalization; openness to FDI; privatization; deregulation; property rights.",
-      "**What came after.** Stiglitz’s post-Washington Consensus (1998): institutions, regulation, competition, more goals than growth. Rodrik (2006, 2007): “one economics, many recipes”; diagnose binding constraints. The Growth Commission (2008): 13 economies with 7%+ growth for 25 years, pragmatic and varied. Chang (2002): rich countries “kicked away the ladder” of protection. Ramo (2004): a “Beijing Consensus”.",
-      "**Unit links.** Structural adjustment and IMF conditionality are in the primer ({{bretton-woods-institutions}}) and Unit 9 ({{bretton-woods-governance}}); financial crises in Unit 16."
+      "**Worked numbers (Unit 14, Lesson 3).** A 20 tariff on bicycles in a small country raised the price from 100 to 120. Buyers lost 9,000; home producers gained 2,600; revenue was 4,800; the deadweight loss was 1,600.",
+      "**Quotas** create the same price rise without revenue unless licenses are auctioned; the price gap becomes a **quota rent** for license holders or foreign exporters.",
+      "**Other measures.** Production subsidies cost the budget instead of raising prices. Non-tariff measures (standards, licensing, procedures) may protect health or hide protection. Export restrictions lower prices at home and raise them abroad. An example is India’s ban on non-basmati white rice exports, from July 2023 until late 2024.",
+      "**Large countries** can push down world prices, shifting part of a tariff onto foreign sellers (the optimal-tariff argument), but invite retaliation."
      ],
      pro:[
-      "**Assessment.** Supporters credit the reforms with ending hyperinflation and debt crises in parts of Latin America; critics cite slow growth, rising inequality and financial crises in the 1990s. Rodrik’s 2006 review of the World Bank’s own retrospective noted a shift toward humility and country diagnosis.",
-      "**Capital accounts.** Williamson’s list included FDI but not full capital-account liberalization; much criticism after the 1997–98 Asian crisis targeted capital-account opening, which he had not proposed.",
-      "**As of November 2026.** Industrial policy, export controls and subsidies are widespread among rich and poor countries alike (see {{geoeconomics}}), and the World Bank’s *World Development Report 2024* frames development as escaping a middle-income trap through investment, then technology infusion, then innovation. Whether this is a new consensus or the absence of one is debated.",
-      {tip:"Cite Williamson’s list when you mean the list, and name the specific policies when you mean “neoliberalism”."}
+      "**Value chains.** Where trade is in parts, a tariff on inputs taxes domestic exporters. Gross trade figures can mislead; trade in value added (OECD–WTO TiVA) traces where value is created. The World Bank’s *World Development Report 2020* estimates that global value chains account for almost half of world trade.",
+      "**Evidence on incidence.** Studies of the US tariffs of 2018–19 found that most of the cost was passed on to US buyers. Unit 15 covers these studies and the tariff shifts of 2025–2026.",
+      "**Political economy.** Benefits are concentrated and visible, costs spread and hidden, which helps explain why protection persists. Unit 15 treats the WTO rules and the politics."
      ]
     },
-    related:["developmental-state-debate","bretton-woods-institutions","bretton-woods-governance","geoeconomics","financial-crises-ipe"],
-    sources:[{t:"Peterson Institute: Williamson, What Washington Means by Policy Reform", url:"https://www.piie.com/commentary/speeches-papers/what-washington-means-policy-reform"},{t:"World Bank: World Development Report 2024, The Middle-Income Trap", url:"https://www.worldbank.org/en/publication/wdr2024"}],
+    related:["gains-from-trade","price-interventions","tariff-politics-2025-2026","global-value-chains"],
+    read:[{book:"osecon", where:"Chapter 34 “Globalization and Protectionism”, section 34.1"}],
+    sources:[{t:"World Bank: World Development Report 2020, Trading for Development in the Age of Global Value Chains", url:"https://www.worldbank.org/en/publication/wdr2020"},{t:"OpenStax, Principles of Economics 3e (2022)", url:"https://openstax.org/details/books/principles-economics-3e"},{t:"IFPRI blog: India lifts export restrictions on rice (2024)", url:"https://www.ifpri.org/blog/india-lifts-export-restrictions-on-rice/"}],
     checked:"2026-11"},
-
-   {id:"aid-effectiveness-debate", title:"Aid effectiveness", aka:["does aid work?","Sachs–Easterly debate","Paris Declaration","Busan Partnership","ODA cuts 2025"], tags:["development","aid","policy"],
-    summary:"The long argument over whether, when and how official aid helps development, from grand plans to the Paris and Busan principles and the cuts of 2025.",
+   {id:"trade-schools-of-thought", title:"Schools of thought on trade", aka:["free trade debate","infant-industry argument","developmentalism","structuralism","hyperglobalization","Kicking Away the Ladder"], tags:["economics","trade","theory"],
+    summary:"The mainstream case for trade and the developmentalist, structuralist and critical replies, with the works to cite.",
     levels:{
      starter:[
-      "Rich countries’ governments give **official development assistance** (ODA): grants and cheap loans meant to help poorer countries develop. Whether it works is one of development’s oldest arguments.",
-      "Optimists say aid has paid for vaccines, schools and roads and can lift people out of poverty traps. Skeptics say large aid flows can weaken governments’ accountability to their own citizens.",
-      "Most researchers now say the question is too big: some aid works very well, some doesn’t, and how it is delivered matters.",
-      "In 2025 aid from the OECD’s donor club fell by 23.1%, the largest annual drop on record, mainly because of US cuts.",
-      {key:"Ask which aid, for what, delivered how, and compared with what."}
+      "Most economists agree that trade raises total income. They disagree about how fast to open, whether to protect new industries, and how to treat those who lose.",
+      "Think of a young athlete. Some coaches say: compete against the best from the start. Others say: train sheltered first, then compete. Trade debates often have the same shape.",
+      {key:"Agree on the efficiency case; argue about timing, sequencing and compensation."}
      ],
      builder:[
-      {table:[["Position","Key work","Core claim"],["Big push","Sachs, *The End of Poverty* (2005)","Coordinated aid can break poverty traps"],["Searchers","Easterly, *The White Man’s Burden* (2006)","Small, accountable, feedback-driven aid beats grand plans"],["Phase out","Moyo, *Dead Aid* (2009)","Open-ended aid to African governments breeds dependency"],["Test it","Banerjee & Duflo, *Poor Economics* (2011)","Evaluate specific interventions rigorously"]]},
-      "**Cross-country evidence.** Burnside and Dollar (2000) found aid helped growth where policies were good; Easterly, Levine and Roodman (2004) found the result fragile. Later work disagrees on whether the average effect on growth is small and positive or near zero.",
-      "**Delivery.** The Paris Declaration (2005): ownership, alignment, harmonization, managing for results, mutual accountability. Accra (2008). Busan (2011): ownership, results, inclusive partnerships, transparency and mutual accountability, with South–South providers joining on a voluntary basis."
+      {table:[
+        ["School","Claim","Works"],
+        ["Mainstream","Trade raises income; help losers directly","Ricardo 1817; Krugman"],
+        ["Developmentalist","Temporary protection helps new industries catch up","Hamilton 1791; List 1841; Chang 2002"],
+        ["Structuralist","Commodity exporters face falling terms of trade","Prebisch and Singer, 1950"],
+        ["Critics of hyperglobalization","Deep integration can clash with democracy","Rodrik 2011"]
+      ]},
+      "Alexander Hamilton’s *Report on Manufactures* (1791) and Friedrich List’s *The National System of Political Economy* (1841) argued for protecting young industries. Ha-Joon Chang’s *Kicking Away the Ladder* (2002) argued that today’s rich countries protected their industries while developing. Dani Rodrik’s *The Globalization Paradox* (2011) argued that countries cannot have deep economic integration, full national sovereignty and democracy all at once."
      ],
      pro:[
-      "**The 2025 contraction.** OECD preliminary data (April 2026): US$174.3 billion from DAC members, down 23.1%; the United States drove about three-quarters of the fall after USAID stopped implementing foreign assistance on July 1, 2025; Germany became the largest DAC provider (US$29.1 billion). Only eight of the 34 DAC members kept their ODA level or increased it.",
-      "**Measurement issues.** ODA figures include in-donor refugee costs, debt relief and loan grant-equivalents under rules that took effect with 2018 data; compare like with like. Non-DAC providers report differently or not at all.",
-      "**Political economy.** Aid allocation follows donors’ strategic interests as well as need (for example votes at the UN, former colonies). Recipients’ ownership is limited by donor earmarking. Localization and humanitarian reform are covered in Unit 18 ({{participation-localisation}}).",
-      "**Arguments in 2026.** Supporters of the cuts stress national interest, fiscal pressure and self-reliance; critics stress lost health and humanitarian programs and reputational costs. Present both, with evidence on specific sectors."
+      "**Where they meet.** Many mainstream economists accept the infant-industry argument in principle; the dispute is about whether governments can pick industries well and withdraw support on time. East Asia’s record is read both ways: as proof of industrial policy, and as proof of export discipline (Unit 16’s developmental state debate).",
+      "**Marxist and dependency views** see trade as structured by unequal power between core and periphery (Unit 16 and Unit 2). Feminist economists ask how trade reshapes paid and unpaid work.",
+      "**Seminar use.** Attribute each claim to its school, cite evidence for the specific case, and avoid presenting any school’s policy view as “what economics says”."
      ]
     },
-    related:["development-rcts","development-ir","japan-development-cooperation","china-overseas-lending","participation-localisation","financing-for-development"],
-    sources:[{t:"OECD: A historic decline in foreign aid – preliminary 2025 ODA data (9 April 2026)", url:"https://www.oecd.org/en/data/insights/data-explainers/2026/04/a-historic-decline-in-foreign-aid-preliminary-2025-oda-data.html"},{t:"Busan Partnership for Effective Development Co-operation (2011), outcome document (ICNL library copy)", url:"https://www.icnl.org/resources/library/busan-partnership"},{t:"US Department of State bulletin, 3 July 2025 (USAID ceases to implement foreign assistance)", url:"https://content.govdelivery.com/accounts/USSTATEBPA/bulletins/3e7dfe0"}],
+    related:["gains-from-trade","ipe-schools","developmental-state-debate","dependency-debates"],
+    sources:[{t:"OpenStax, Principles of Economics 3e (2022), Chapter 34", url:"https://openstax.org/details/books/principles-economics-3e"}],
     checked:"2026-11"},
-
-   {id:"development-rcts", title:"Randomized trials in development", aka:["RCTs","randomistas","field experiments","J-PAL","2019 Nobel prize"], tags:["development","methods","evidence"],
-    summary:"How randomized controlled trials came to dominate development economics, what they can show, and the critiques of Deaton, Cartwright and others.",
+   {id:"balance-of-payments", title:"The balance of payments", aka:["BoP","current account","financial account","capital account","BPM6","BPM7","saving–investment identity","remittances"], tags:["economics","international finance"],
+    summary:"A country’s accounts with the rest of the world, why they sum to zero, and how to read deficits and surpluses.",
     levels:{
      starter:[
-      "Does giving schools free textbooks raise test scores? One way to find out is to choose schools by lottery: some get the textbooks, others don’t yet, and you compare. Because chance decided who got them, any big difference is probably caused by the textbooks.",
-      "That is a **randomized controlled trial** (RCT). Since the 1990s, development economists have run thousands of them, on schooling, health, cash transfers, credit and more.",
-      "In 2019 Abhijit Banerjee, Esther Duflo and Michael Kremer won the economics Nobel prize “for their experimental approach to alleviating global poverty”.",
-      {key:"An RCT answers “did this program work here?” very well, and “will it work there?” much less well."}
+      "The balance of payments records everything a country sells, buys, earns, gives and borrows across borders. Its **current account** covers trade in goods and services, income (interest, profits, wages) and transfers such as remittances. Its **financial account** covers buying and selling assets: factories, shares, bonds, loans and reserves.",
+      "Think of a household. If it spends more than it earns, it must borrow or sell something. A country with a current account deficit does the same, through its financial account.",
+      {key:"Current account + capital account = financial account (net lending), plus errors and omissions."}
      ],
      builder:[
-      "**History.** Kremer and colleagues’ school experiments in western Kenya (mid-1990s); Mexico’s Progresa cash transfer evaluation (late 1990s); J-PAL founded at MIT in 2003; *Poor Economics* (2011).",
-      "**Findings that changed policy.** Free distribution of bed nets; remedial teaching matched to children’s level (the Nobel committee cited more than five million Indian children reached by such programs); conditional and unconditional cash transfers.",
-      "**Findings that tempered hopes.** Six microcredit trials published in 2015 found modest average effects on income (see {{microfinance}}).",
-      "**Key concepts.** Internal validity (is the comparison fair?) versus [[external-validity|external validity]] (does it generalize?); average treatment effects; spillovers; general equilibrium effects."
+      "**Parts.** The current account holds the trade balance (goods and services), primary income (wages, interest, dividends, profits) and secondary income (remittances, aid). The capital account is small, for example debt forgiveness. The financial account holds direct, portfolio and other investment, and reserve assets. Direct investment is usually a stake of 10% or more of voting power.",
+      "**Saving and investment.** The current account equals national saving minus domestic investment. Investing 26% of GDP while saving 22% means a deficit of about 4%.",
+      "**Standards.** The IMF’s manual sets the rules. BPM6 dates from 2009; BPM7 was released in March 2025 alongside the 2025 SNA, with implementation recommended for 2029–2030.",
+      "**Reading deficits.** Ask what the borrowing pays for, in which currency, and for how long."
      ],
      pro:[
-      "**Critiques.** Angus Deaton and Nancy Cartwright (2018): randomization guarantees balance only in expectation, average effects can hide harm, and results need theory to travel. Lant Pritchett and others: RCTs study small interventions, while most poverty reduction came from growth. Martin Ravallion: the method should follow the question, not the reverse.",
-      "**Scaling up.** In a Kenyan contract-teacher study, gains under an NGO disappeared when the government ran the same program; scale changes implementers, politics and prices.",
-      "**Ethics and power.** Concerns about consent, withholding benefits from controls, deception, and research agendas set in rich-country universities. Responses include ethics reviews, pre-registration, local co-investigators and more research led from the Global South.",
-      "**Replication disputes.** The 2015 re-analysis of Miguel and Kremer’s Kenyan deworming study (the “worm wars”) shows how results can be contested; long-run follow-ups and meta-analyses now matter as much as single trials.",
-      {tip:"In a research paper, combine an RCT’s result with qualitative evidence on mechanisms and context (see {{regression-causal-inference}} and {{case-study-research}})."}
+      "**Stocks and flows.** The BoP records flows in a period; the international investment position records the stock of foreign assets and liabilities at a date. Large liabilities in short-term foreign currency debt are the classic vulnerability (Unit 15, “original sin”).",
+      "**Global imbalances.** Persistent surpluses (often discussed for China, Germany and Japan) and deficits (often the United States) are debated. Some see them as savings choices; others see distortions or risks to stability. Bilateral balances are a poor guide to either.",
+      "**Data quirks.** World exports and imports should balance but don’t; errors and omissions can be large, and reporting of services and income flows is weaker than for goods."
      ]
     },
-    related:["aid-effectiveness-debate","regression-causal-inference","case-study-research","microfinance","validity-types"],
-    sources:[{t:"Nobel Prize: press release, economic sciences 2019", url:"https://www.nobelprize.org/prizes/economic-sciences/2019/press-release/"}],
+    related:["exchange-rates","asian-financial-crisis","international-monetary-system"],
+    read:[{book:"osecon", where:"Chapter 23 “The International Trade and Capital Flows”, sections 23.1, 23.3–23.5"}],
+    sources:[{t:"IMF Press Release 25/072: new global standards for macroeconomic statistics (BPM7 and 2025 SNA), 20 March 2025", url:"https://www.imf.org/en/News/Articles/2025/03/20/pr25072-imf-and-statistical-community-release-new-global-standards-for-macroeconomic-stats"},{t:"OpenStax, Principles of Economics 3e (2022)", url:"https://openstax.org/details/books/principles-economics-3e"}],
     checked:"2026-11"},
-
-   {id:"institutions-and-development", title:"Institutions, geography and culture", aka:["fundamental causes of prosperity","Why Nations Fail","colonial origins","inclusive and extractive institutions","2024 Nobel prize"], tags:["development","political economy","history"],
-    summary:"The debate over the deep causes of prosperity: Acemoglu, Johnson and Robinson’s institutions argument, its geographic, human-capital and cultural rivals, and its critics.",
+   {id:"exchange-rates", title:"Exchange rates and what moves them", aka:["appreciation","depreciation","devaluation","real exchange rate","foreign-exchange market"], tags:["economics","international finance"],
+    summary:"What an exchange rate is, how to quote changes correctly, what moves currencies, and who gains and loses from a move.",
     levels:{
      starter:[
-      "Why are some countries rich and others poor? Three big families of answers compete.",
-      "**Institutions:** the rules of the game, such as secure property, fair courts and limits on rulers. **Geography:** climate, disease, soils and distance from the sea. **Culture:** shared values and norms, such as trust.",
-      "Daron Acemoglu, Simon Johnson and James Robinson argued that institutions matter most, using the history of colonization as evidence. They shared the 2024 economics Nobel prize “for studies of how institutions are formed and affect prosperity”.",
-      {key:"Most scholars combine explanations; the debate is about which comes first and how they interact."}
+      "An exchange rate is the price of one currency in another. Most are quoted as local currency per US dollar. If a rate moves from 25 to 50 per dollar, the local currency has **depreciated** (it buys fewer dollars) and the dollar has **appreciated**.",
+      "A falling currency is like a sale on everything the country exports and a price rise on everything it imports.",
+      {key:"Always say which currency you are describing: a 50% fall in one is a 100% rise in the other."}
      ],
      builder:[
-      "**Colonial origins (2001).** Where European settlers faced high death rates, colonizers built extractive institutions; where they could settle, they built protective ones. Early institutions persisted and explain much of income today.",
-      "**Reversal of fortune (2002).** Colonized areas that were prosperous around 1500 are relatively poorer today, which the authors read as institutions, not geography, at work.",
-      "**Why Nations Fail (2012).** Inclusive versus extractive economic and political institutions; critical junctures; the Korean peninsula as a natural experiment.",
-      {table:[["Rival","Key work","Claim"],["Geography","Gallup, Sachs & Mellinger (1999); Diamond (1997)","Disease, soils and location directly shape income"],["Human capital","Glaeser et al. (2004)","Settlers brought skills; institutions often follow growth"],["Culture","Weber (1904–05); Landes (1998); Nunn & Wantchekon (2011)","Values and trust shape cooperation and investment"]]}
+      "**What moves floating rates.** Supply and demand in the foreign-exchange market: foreigners buy a currency to pay for exports and assets; residents sell it to buy imports and foreign assets. Higher interest rates and lower risk attract inflows (appreciation); higher inflation, falling export prices and political risk push the other way.",
+      "**Long run and short run.** Over long periods currencies tend toward what relative inflation implies (relative PPP); in the short run capital flows and expectations dominate, and rates can overshoot.",
+      "**Real exchange rate.** The nominal rate adjusted for price levels; it measures competitiveness.",
+      "**Effects.** Depreciation helps exporters and import-competing firms, raises import prices and inflation, and swells debts in foreign currency."
      ],
      pro:[
-      "**Data critique.** Albouy (2012) questioned how settler-mortality data were assembled; the authors defended them. The debate is a good example of how one data series can carry a large literature.",
-      "**China and the developmental state.** Fast growth under a single-party state challenges the framework; Acemoglu and Robinson predict limits to “extractive growth”, while Yuen Yuen Ang (2016) stresses adaptive institutions. Compare with the developmental state debate ({{developmental-state-debate}}).",
-      "**Colonialism.** Postcolonial critics argue that the framework turns colonial violence into an institutional variable and treats settler societies as models. Work by Nunn (2008) on the slave trades and Dell (2010) on Peru’s *mita* traces colonial extraction’s lasting harm directly.",
-      "**Culture with care.** Measure specific, changeable traits rather than national characters; Weber blamed Confucianism for stagnation in 1915, and others later credited it for East Asia’s boom.",
-      {tip:"For a seminar, draw the causal chain and mark which arrow each piece of evidence tests."}
+      "**Pass-through.** How much of a depreciation reaches consumer prices depends on invoicing (much trade is priced in dollars), market structure and credibility of monetary policy.",
+      "**Balance-sheet effects.** Where firms and governments owe in foreign currency, depreciation can be contractionary despite helping exports, which is why many countries “fear floating” (Calvo and Reinhart, 2002).",
+      "**Devaluation and revaluation** refer to deliberate changes in a fixed rate; depreciation and appreciation to market moves. Seminar writing should keep them apart."
      ]
     },
-    related:["developmental-state-debate","global-inequality-debates","regression-causal-inference","counterfactuals","postcolonialism-ir"],
-    read:[{book:"osecon", where:"Chapter 20 “Economic Growth”"}],
-    sources:[{t:"Nobel Prize: economic sciences 2024, summary", url:"https://www.nobelprize.org/prizes/economic-sciences/2024/summary/"}],
+    related:["exchange-rate-regimes","balance-of-payments","ppp-vs-market-rates"],
+    read:[{book:"osecon", where:"Chapter 29 “Exchange Rates and International Capital Flows”, sections 29.1–29.3"}],
+    sources:[{t:"OpenStax, Principles of Economics 3e (2022)", url:"https://openstax.org/details/books/principles-economics-3e"}],
     checked:"2026-11"},
-
-   {id:"global-inequality-debates", title:"Global inequality", aka:["elephant curve","between- and within-country inequality","Milanovic","Piketty","r > g","convergence"], tags:["development","inequality","globalization"],
-    summary:"How global inequality is measured, who gained from globalization (the elephant curve and its critics) and Piketty’s argument about wealth.",
+   {id:"exchange-rate-regimes", title:"Exchange-rate regimes and reserves", aka:["fixed exchange rate","peg","currency board","managed float","dollarization","monetary union","foreign-exchange reserves","intervention","speculative attack","AREAER"], tags:["economics","international finance"],
+    summary:"The spectrum from free floats to shared currencies, the trade-offs of each, and how reserves and attacks work.",
     levels:{
      starter:[
-      "“Global inequality” can mean three things: the gap between rich and poor **countries**, inequality **within** each country, or inequality among all the world’s **people** treated as one population.",
-      "From about 1800 to the late twentieth century, the gap between countries widened. Since about 2000, fast growth in China, India and elsewhere has narrowed some of the gaps between countries, while inequality inside many countries has grown.",
-      "The famous **elephant curve** shows who gained most from 1988 to 2008: the global middle, much of it in Asia, and the very richest, while many in rich countries’ lower middle class gained little.",
-      {key:"Say which inequality you mean: between countries, within them, or among all people."}
+      "Countries choose how their currency is managed. At one end the market sets the rate (a **float**). Near the other end, the rate is fixed by law: a **currency board**, as in Hong Kong since 1983. At the very end, a country has no currency of its own. Ecuador uses the US dollar, and euro area members share one currency.",
+      "A fixed rate is like a promise. It reassures traders, but if people stop believing it, they all try to cash out at once.",
+      {key:"Fixing a rate buys certainty and costs flexibility; floating does the reverse."}
      ],
      builder:[
-      "**Key works.** Lant Pritchett, “Divergence, Big Time” (1997); Christoph Lakner and Branko Milanovic (*World Bank Economic Review*, 2016); Milanovic, *Global Inequality* (2016); Thomas Piketty, *Capital in the Twenty-First Century* (2013/2014); François Bourguignon, *The Globalization of Inequality* (2015).",
-      "**Elephant critics.** Adam Corlett (Resolution Foundation, 2016) argued the chart is easily over-read: points mix countries, and the dip reflects composition and weak performers as well as globalization; lower-middle incomes in most rich Western countries did not generally stagnate. In absolute terms, the top 1% gained far more than the middle.",
-      "**Piketty in brief.** When r (the return on capital) exceeds g (growth), wealth concentrates; he proposes progressive wealth taxes. Critics argue institutions and politics, not a general law, drive inequality."
+      "**The spectrum.** Free float; managed float; soft peg or crawl; hard peg (currency board); no national currency (dollarization or monetary union). The IMF classifies every member each year in its *Annual Report on Exchange Arrangements and Exchange Restrictions* (AREAER).",
+      "**Defending a peg.** The central bank buys its own currency with reserves and may raise interest rates. If markets expect reserves to run out, a **speculative attack** can become self-fulfilling.",
+      "**The trilemma.** With free capital flows, a fixed rate means giving up independent monetary policy (Unit 15, the impossible trinity).",
+      "**Arguments.** Friedman’s “The Case for Flexible Exchange Rates” (1953) is the classic case for floating; Calvo and Reinhart’s “Fear of Floating” (2002) showed many floaters intervene heavily."
      ],
      pro:[
-      "**Measurement choices.** Household surveys under-record top incomes; tax data and national accounts (used by the World Inequality Lab) give higher inequality. Consumption versus income surveys, PPP rounds and population weighting all change results.",
-      "**Convergence.** Unconditional convergence between countries was absent for most of history but has appeared since about 2000 in some studies; whether it lasts is debated. The middle-income trap literature (*World Development Report 2024*) asks why so few economies reach high income.",
-      "**Normative debate.** Philosophers disagree about whether global inequality, as opposed to poverty, is unjust; the capability approach focuses on thresholds of freedom, while cosmopolitan egalitarians object to inequality as such."
+      "**Why hold reserves?** As insurance against sudden stops, to smooth volatility and, for some, to keep a currency competitive. After 1997–98 many Asian economies built large reserves; critics note the cost of holding low-yield assets and the global imbalances this can feed.",
+      "**De jure versus de facto.** Declared regimes often differ from behavior, which is why researchers built de facto classifications; the IMF now classifies on observed behavior.",
+      "**Monetary unions.** Sharing a currency removes exchange-rate risk among members, but it also removes a shock absorber. The euro area crisis of 2010–12 (Unit 15) showed the need for common crisis tools."
      ]
     },
-    related:["institutions-and-development","measuring-inequality","poverty-measurement","global-stratification","capability-approach"],
-    read:[{book:"osecon", where:"Chapter 20, section 20.4 “Economic Convergence”"}],
-    sources:[{t:"Resolution Foundation: Corlett, Examining an elephant (2016)", url:"https://www.resolutionfoundation.org/publications/examining-an-elephant-globalisation-and-the-lower-middle-class-of-the-rich-world/"},{t:"OpenStax Principles of Economics 3e, 20.4 Economic Convergence", url:"https://openstax.org/books/principles-economics-3e/pages/20-4-economic-convergence"}],
+    related:["exchange-rates","international-monetary-system","asian-financial-crisis"],
+    read:[{book:"osecon", where:"Chapter 29, section 29.4 “Exchange Rate Policies”"}],
+    sources:[{t:"OpenStax, Principles of Economics 3e (2022), section 29.4", url:"https://openstax.org/details/books/principles-economics-3e"},{t:"IMF: Recovery from the Asian Crisis and the Role of the IMF (Issues Brief, June 2000)", url:"https://www.imf.org/external/np/exr/ib/2000/062300.HTM"}],
     checked:"2026-11"},
-
-   {id:"amartya-sen", title:"Amartya Sen", aka:["Sen","Development as Freedom"], tags:["thinker","development","economics","philosophy"],
-    summary:"Indian economist and philosopher (born 1933), Nobel laureate 1998, whose capability approach redefined development as the expansion of human freedoms.",
+   {id:"asian-financial-crisis", title:"The Asian financial crisis, 1997–98: the economics", aka:["Asian crisis","baht crisis","IMF crisis (Korea)","1997 crisis"], tags:["economics","international finance","Asia","history"],
+    summary:"The economic mechanics of the 1997–98 crisis in Thailand, Indonesia and Korea, the IMF programs, and the debates about them.",
     levels:{
      starter:[
-      "Amartya Sen was born in 1933 in Santiniketan, in Bengal, then part of British India. As a child he saw the Bengal famine of 1943, in which millions died, an experience that shaped his life’s work.",
-      "He became one of the most influential economists and philosophers of his time, teaching in India, Britain and the United States. In 1998 he received the economics Nobel prize for his contributions to welfare economics.",
-      "His big idea for development: judge it by people’s **real freedoms** to live lives they value, their **capabilities**, not just by income.",
-      {key:"For Sen, freedom is both the goal of development and its most important means."}
+      "In 1997 fast-growing economies in East and Southeast Asia were hit by a sudden flight of money. It began in Thailand, which let its currency, the baht, float on July 2, 1997, after its reserves ran low. The baht fell sharply, and panic spread to Indonesia, Malaysia, the Philippines and South Korea.",
+      "Picture a bank run on whole countries: lenders who had lent short-term in dollars all asked for their money back at once.",
+      {key:"Pegged currencies plus short-term dollar debt turned a currency fall into a banking and economic collapse."}
      ],
      builder:[
-      {table:[["Work","Year","Contribution"],["*Collective Choice and Social Welfare*","1970","Social choice theory"],["*Poverty and Famines*","1981","Famines as failures of entitlements, not just food supply"],["*Commodities and Capabilities*","1985","Functionings and capabilities"],["*Development as Freedom*","1999","Development as expanding freedoms"],["*The Idea of Justice*","2009","Comparative, practical approach to justice"]]},
-      "**Famines.** His entitlement approach showed that famines can occur without a fall in food supply, when people lose the means to obtain food; he also argued that no major famine has occurred in a functioning democracy with a free press (Unit 18 develops this: {{famine-entitlements}}).",
-      "**Human development.** With his friend Mahbub ul Haq he shaped the Human Development Report (1990) and the HDI, though he was initially skeptical of compressing development into one number."
+      "**Vulnerabilities.** Currencies were pegged or tightly managed against the dollar. Banks and firms had borrowed heavily in foreign currency, short-term and unhedged. Financial supervision was weak. Thailand also had a large current account deficit.",
+      {table:[
+        ["Country","IMF-supported package","1998 output"],
+        ["Thailand","Approved August 20, 1997; total about 17.2 billion dollars","Sharp fall"],
+        ["Indonesia","Stand-by arrangement signed November 5, 1997","About −13% to −14%"],
+        ["Korea","Approved December 4, 1997; total about 58 billion dollars","About −5% to −7% (estimates differ)"]
+      ]},
+      "As currencies fell, dollar debts ballooned in local currency, firms and banks failed, and imports collapsed, so current accounts swung into surplus. The rupiah had lost about 30% of its value by early October 1997."
      ],
      pro:[
-      "**Influence.** The capability approach underlies the HDI, the MPI, debates on gender and disability, and the “beyond GDP” movement; Sen co-chaired the Commission on Human Security (with Ogata Sadako, report 2003) and was part of the Stiglitz–Sen–Fitoussi Commission (2009).",
-      "**Critiques.** Philosophers ask whether his refusal to list capabilities leaves the approach too open; some Marxist and feminist scholars argue it underplays power and structure; empirical critics of his democracy–famine claim debate how to define “functioning democracy” and “major famine”.",
-      "**Legacy in seminars.** Quote his question “equality of what?” and his distinction between means and ends; use *Development as Freedom* as a starting point, not a final authority."
+      "**The IMF’s own verdict** (June 2000) made three points. In hindsight, the first fiscal targets were too tight. The depth of the recessions was not foreseen. And after 16 Indonesian banks closed in November 1997, uncertainty about deposit guarantees helped speed up bank runs.",
+      "**Critics and defenders.** Stiglitz (*Globalization and Its Discontents*, 2002) blamed high interest rates, austerity and opening capital accounts too early. Radelet and Sachs (1998) called it a financial panic. Others stressed moral hazard among lenders. Defenders argued that higher rates were needed to stop currencies collapsing further. Malaysia’s capital controls (September 1998) remain contested.",
+      "**Legacy.** The crisis led to reserve building, the Chiang Mai Initiative (2000; Unit 13) and a lasting regional suspicion of IMF conditions. Unit 2 reads it through rival theories, and Unit 15 compares it with other crises."
      ]
     },
-    related:["capability-approach","human-development-paradigm","mahbub-ul-haq","famine-entitlements","beyond-gdp"],
-    read:[{book:"robeyns", where:"Chapter 1 “Introduction” and Chapter 2 “Core Ideas and the Framework”"}],
-    sources:[{t:"Nobel Prize: press release, economic sciences 1998", url:"https://www.nobelprize.org/prizes/economic-sciences/1998/press-release/"}],
+    related:["financial-crises-ipe","exchange-rate-regimes","balance-of-payments"],
+    sources:[{t:"IMF: Recovery from the Asian Crisis and the Role of the IMF (Issues Brief, June 2000)", url:"https://www.imf.org/external/np/exr/ib/2000/062300.HTM"}],
     checked:"2026-11"},
-
-   {id:"mahbub-ul-haq", title:"Mahbub ul Haq", aka:["Haq","father of the Human Development Report"], tags:["thinker","development","economics","South Asia"],
-    summary:"Pakistani economist (1934–1998) who created the Human Development Report and the Human Development Index at UNDP.",
+   {id:"imf-world-bank-data", title:"IMF and World Bank data: WEO, WDI and Article IV", aka:["World Economic Outlook","WEO database","World Development Indicators","WDI","Article IV","DataBank","data vintage","rebasing","fiscal year"], tags:["data","economics","methods"],
+    summary:"Where to find international economic figures, how the main databases differ, and the traps of vintages, fiscal years and rebasing.",
     levels:{
      starter:[
-      "Mahbub ul Haq was a Pakistani economist who believed that development should be measured by what happens to people, not only by what happens to the economy.",
-      "Working for the UN Development Programme, he led the team that published the first **Human Development Report** in 1990 and created the **Human Development Index (HDI)**.",
-      "He wanted one simple number that could compete with GDP for the attention of governments and newspapers.",
-      {key:"Haq turned Sen’s philosophy into a tool that politicians could use."}
+      "Most economic numbers start with national statistics offices and central banks. The IMF and World Bank collect them into databases that let you compare countries.",
+      "The IMF’s **World Economic Outlook** (WEO) database is updated in April and October and includes projections. The World Bank’s **World Development Indicators** (WDI) cover about 1,600 indicators for 217 economies, mostly past values.",
+      {key:"Note the source, the edition and the date of every figure you use."}
      ],
      builder:[
-      "**Career.** In the 1960s Haq was chief economist of Pakistan’s Planning Commission; in the 1970s he directed the World Bank’s policy planning department; in the 1980s he held cabinet posts in Pakistan; he then became special adviser to UNDP, where he launched the Human Development Reports. He died in New York in 1998.",
-      "**Ideas.** His book *The Poverty Curtain* (1976) criticized growth that left the poor behind; *Reflections on Human Development* (1995) explained the human development paradigm and its four pillars as often summarized: equity, sustainability, productivity and empowerment.",
-      "**The HDR’s message.** The 1990 report defines human development as “a process of enlarging people’s choices”."
+      {table:[
+        ["Source","Best for","Note"],
+        ["IMF WEO","GDP, inflation, current account, debt; projections","Twice a year; October 2026 edition published October 13, 2026"],
+        ["World Bank WDI","Long series on economy, society, environment","Free, CC BY 4.0; DataBank and API"],
+        ["IMF Article IV reports","One country in depth, with staff views","Usually yearly"]
+      ]},
+      "**Why sources differ.** Different vintages, exchange-rate conversions, fiscal-year conventions (the IMF notes that Bangladesh’s national accounts run July–June and India’s April–March) and treatment of rebased series.",
+      "**Rebasing** updates the base year and coverage and can change GDP levels sharply. Nigeria’s 2014 rebasing (base year 1990 to 2010) raised measured GDP for 2013 by about 89%, according to the UN Economic Commission for Africa."
      ],
      pro:[
-      "**Political entrepreneur.** Haq is a case of an idea moving from philosophy into global governance: the HDR created a recurring, independent-minded UN publication, national and regional human development reports (including South Asian reports he championed), and a vocabulary that later fed into the MDGs and SDGs.",
-      "**Critiques.** Critics of the HDI (see {{human-development-paradigm}}) question its arbitrary weights and limited dimensions; Haq’s defenders reply that he always presented it as a crude but useful complement to GDP.",
-      "**Seminar use.** Pair Haq with Sen to show the difference between a theory (capabilities) and an indicator (the HDI), and why the gap between them matters."
+      "**Data quality.** Morten Jerven’s *Poor Numbers* (2013) argues that statistics in many African countries rest on thin foundations, and that users should treat growth rankings with care. Similar concerns apply wherever informal activity is large or surveys are rare.",
+      "**Projections.** WEO projections are revised in every edition and have known biases; cite them as “the IMF projected in [month year]”.",
+      "**Worked case.** News reports of the October 2026 WEO said it projected Bangladesh’s 2026 GDP per person slightly above India’s at market rates. The figures were about 2,890 against 2,750 dollars. At PPP it was well below: about 10,900 against 13,000. WDI’s July 2026 update shows the two level at about 2,590 dollars in 2024, with India ahead in 2025."
      ]
     },
-    related:["human-development-paradigm","amartya-sen","capability-approach","beyond-gdp"],
-    sources:[{t:"UNDP: Human Development Report 1990", url:"https://hdr.undp.org/content/human-development-report-1990"},{t:"Santa Clara University, Architects of Peace: Dr. Mahbub ul-Haq", url:"https://scu.edu/mcae/architects-of-peace/ul-Haq/homepage.html"}],
+    related:["political-economic-datasets","growth-arithmetic","ppp-vs-market-rates"],
+    sources:[{t:"IMF Data: World Economic Outlook database (October 2026 edition)", url:"https://data.imf.org/datasets/WEO"},{t:"IMF: World Economic Outlook, October 2026, Statistical Appendix", url:"https://www.imf.org/-/media/files/publications/weo/2026/october/english/statsappendix.pdf"},{t:"Al Jazeera: Bangladesh per capita GDP forecast to outstrip India’s (25 October 2026)", url:"https://www.aljazeera.com/news/2026/10/25/bangladesh-per-capita-gdp-forecast-to-outstrip-indias-what-does-it-mean"},{t:"UN Economic Commission for Africa: Nigeria’s new GDP a sign of progress (17 April 2014)", url:"https://archive.uneca.org/node/59"}],
     checked:"2026-11"},
-
-   {id:"raul-prebisch", title:"Raúl Prebisch", aka:["Prebisch","ECLA","Prebisch–Singer"], tags:["thinker","development","economics","Latin America"],
-    summary:"Argentine economist (1901–1986) who led ECLA and UNCTAD and founded Latin American structuralism with the center–periphery argument.",
+   {id:"growth-arithmetic", title:"Growth arithmetic for analysts", aka:["compound annual growth rate","CAGR","rule of 70","percentage points","index numbers","current and constant prices","international dollars"], tags:["data","economics","methods"],
+    summary:"The small set of calculations behind most economic comparisons: growth rates, compounding, doubling times and the right kind of dollars.",
     levels:{
      starter:[
-      "Raúl Prebisch was born in Tucumán, Argentina, in 1901 and died in Santiago, Chile, in 1986. He was the first director-general of Argentina’s central bank, founded in 1935.",
-      "As head of the UN Economic Commission for Latin America (ECLA) from 1950 to 1963, he argued that the world economy is divided into a **center** that exports manufactures and a **periphery** that exports raw materials, and that the terms of trade tend to move against the periphery.",
-      "He then became the first Secretary-General of UNCTAD (1964–1969), giving developing countries a voice on trade.",
-      {key:"Prebisch made “center and periphery” part of the vocabulary of world politics."}
+      "A growth rate is the change divided by the starting value. Growth **compounds**: each year’s growth builds on a bigger base, like interest on savings.",
+      "The **rule of 70** gives a quick doubling time: 70 divided by the growth rate. At 2% a year income doubles in about 35 years; at 7% in about 10.",
+      "The gap between two rates is in **percentage points**: inflation rising from 4% to 6% is up 2 points, a 50% rise in the rate.",
+      {key:"Compound, don’t divide; say “points” for differences between rates."}
      ],
      builder:[
-      "**The “manifesto”.** His 1949 report for ECLA, published in English in 1950 as *The Economic Development of Latin America and its Principal Problems*, set out the center–periphery analysis; Hans Singer reached a similar conclusion in 1950, hence the Prebisch–Singer hypothesis.",
-      "**Policies.** Industrialization through import substitution, regional integration, commodity agreements and preferential access for developing countries’ exports, ideas that fed UNCTAD, the Group of 77 and the New International Economic Order ({{third-world-project}}).",
-      "**Later views.** He became critical of excessive protection and inefficient industries, and late in life wrote about “peripheral capitalism”."
+      "**Compound annual growth rate (CAGR).** The steady yearly rate linking two values: (end ÷ start) to the power 1/years, minus 1. Bangladesh’s real GDP per person rose 26.9% from 2019 to 2025 (WDI). That is a CAGR of about 4.0%, not 26.9 ÷ 6 = 4.5%.",
+      {table:[
+        ["Measure","Use"],
+        ["Current US dollars","Size in world markets, debts"],
+        ["Constant prices","Real growth over time"],
+        ["Current PPP dollars","Living standards in one year"],
+        ["Constant PPP dollars (2021)","Living standards across countries and years"]
+      ]},
+      "**Index numbers** rescale a series so the base year equals 100, making growth paths easy to compare."
      ],
      pro:[
-      "**Legacy.** ECLA’s structuralism was the seedbed of dependency theory, though Prebisch himself was a reformist, not a revolutionary. Debates on commodity dependence, terms of trade and industrial policy today still cite him.",
-      "**Critiques.** Liberal economists blamed import substitution for inefficiency and debt; empirical work finds the terms-of-trade trend real for many commodities but uneven. Historians stress how his central-bank experience in the 1930s Depression shaped his skepticism of free trade for the periphery.",
-      "**Seminar use.** Prebisch shows that influential development theory came from the Global South and from inside UN institutions, not only from Western universities."
+      "**Real per person.** Combine adjustments by dividing. Take nominal growth of 12%, inflation of 8% and population growth of 2%. Real growth per person is 1.12 ÷ 1.08 ÷ 1.02 − 1 ≈ 1.7%.",
+      "**Logarithmic charts** show equal growth rates as equal slopes and are standard for long-run GDP.",
+      "**Traps.** Watch for base effects: a rebound after a slump looks large. Watch the end points: start a series in a crisis year and growth looks fast. And never mix nominal and real figures, or different vintages."
      ]
     },
-    related:["dependency-debates","third-world-project","bretton-woods-institutions","ipe-schools"],
-    sources:[{t:"UNCTAD: Raúl Prebisch, former Secretary-General", url:"https://unctad.org/osg/former-secretaries-general-and-officers-charge/raul-prebisch"}],
+    related:["imf-world-bank-data","national-accounts-gdp","percentages-rates"],
+    read:[{book:"osecon", where:"Chapter 19, sections 19.2–19.3; Chapter 20, section 20.2"}],
+    sources:[{t:"World Bank WDI: GDP per capita (constant 2015 US$), indicator NY.GDP.PCAP.KD", url:"https://data.worldbank.org/indicator/NY.GDP.PCAP.KD"},{t:"FRED copy of the WDI constant-price series for Bangladesh (July 2026 update)", url:"https://fred.stlouisfed.org/data/NYGDPPCAPKDBGD"},{t:"FRED copy of the WDI constant-price series for India (July 2026 update)", url:"https://fred.stlouisfed.org/data/NYGDPPCAPKDIND"},{t:"FRED copy of the WDI current-dollar series for Bangladesh (July 2026 update)", url:"https://fred.stlouisfed.org/data/PCAGDPBDA646NWDB"},{t:"FRED copy of the WDI current-dollar series for India (July 2026 update)", url:"https://fred.stlouisfed.org/data/PCAGDPINA646NWDB"}],
     checked:"2026-11"}
   ],
   terms:[
-   {id:"economic-growth", term:"Economic growth", def:"A rise in the output of goods and services in an economy, usually measured as the annual percentage change in real GDP or GDP per person.", codex:"beyond-gdp"},
-   {id:"gdp", term:"Gross domestic product (GDP)", def:"The market value of all final goods and services produced within a country in a year; it measures output, not well-being or how output is shared.", codex:"beyond-gdp"},
-   {id:"gni", term:"Gross national income (GNI)", def:"GDP plus income residents earn from abroad, minus income sent to non-residents; the World Bank’s income groups use GNI per person.", codex:"beyond-gdp"},
-   {id:"capability", term:"Capability (Sen)", def:"A person’s real freedom to achieve valuable beings and doings, such as being healthy or taking part in community life; the central idea of Sen’s capability approach.", codex:"capability-approach"},
-   {id:"functioning", term:"Functioning", def:"Something a person actually is or does, such as being nourished, reading or voting; capabilities are the sets of functionings a person could achieve.", codex:"capability-approach"},
-   {id:"conversion-factor", term:"Conversion factor", def:"A personal, social or environmental condition (health, norms, laws, infrastructure) that affects how far resources turn into capabilities.", codex:"capability-approach"},
-   {id:"human-development", term:"Human development", def:"UNDP’s definition of development as “a process of enlarging people’s choices”, focused on health, knowledge, living standards and freedoms rather than income alone.", codex:"human-development-paradigm"},
-   {id:"human-development-report", term:"Human Development Report (HDR)", def:"UNDP’s flagship report, first published in 1990 under Mahbub ul Haq, which introduced the HDI; the 2026 edition (December 2026) is the latest.", codex:"human-development-paradigm"},
-   {id:"multidimensional-poverty-index", term:"Multidimensional Poverty Index (MPI)", def:"An index from UNDP and Oxford’s OPHI that counts overlapping deprivations in health, education and living standards; MPI = incidence × intensity.", codex:"poverty-measurement"},
-   {id:"poverty-headcount", term:"Poverty headcount", def:"The number or share of people below a poverty line; it says nothing about how far below the line they are.", codex:"poverty-measurement"},
-   {id:"societal-poverty-line", term:"Societal poverty line", def:"A World Bank poverty line that rises with a country’s median income, combining absolute and relative ideas of poverty.", codex:"poverty-measurement"},
-   {id:"gross-national-happiness", term:"Gross National Happiness", def:"Bhutan’s development philosophy, credited to its fourth king in the 1970s and written into its 2008 constitution, which values well-being over output.", codex:"beyond-gdp"},
-   {id:"stiglitz-sen-fitoussi-commission", term:"Stiglitz–Sen–Fitoussi Commission", def:"The Commission on the Measurement of Economic Performance and Social Progress, whose 2009 report recommended measuring well-being and sustainability alongside GDP.", codex:"beyond-gdp"},
-   {id:"point-four", term:"Point Four", def:"The fourth point of US President Truman’s inaugural address (January 20, 1949), promising technical aid to “underdeveloped areas”; often taken as the start of the development era.", codex:"post-development"},
-   {id:"big-push", term:"Big push", def:"The argument (Rosenstein-Rodan, 1943; later Sachs) that coordinated investment across many sectors at once is needed to escape low-income traps.", codex:"aid-effectiveness-debate"},
-   {id:"dual-sector-model", term:"Dual-sector (Lewis) model", def:"W. Arthur Lewis’s 1954 model of growth as workers move from a low-productivity traditional sector into a modern capitalist sector.", codex:"dependency-debates"},
-   {id:"stages-of-growth", term:"Stages of growth", def:"Rostow’s 1960 model in which societies pass through five stages, from traditional society to high mass consumption.", codex:"theories-global-inequality"},
-   {id:"take-off", term:"Take-off", def:"In Rostow’s model, the decisive stage in which investment rises sharply and new leading industries drive self-sustaining growth.", codex:"theories-global-inequality"},
-   {id:"prebisch-singer-thesis", term:"Prebisch–Singer hypothesis", def:"The argument (1949–50) that prices of primary commodities tend to fall over time relative to manufactures, so exporters of raw materials lose out.", codex:"dependency-debates"},
-   {id:"terms-of-trade", term:"Terms of trade", def:"The price of a country’s exports relative to the price of its imports: how many imports one unit of exports can buy.", codex:"dependency-debates"},
-   {id:"development-of-underdevelopment", term:"Development of underdevelopment", def:"Andre Gunder Frank’s phrase (1966) for the claim that underdevelopment is produced by the same world capitalism that developed the core.", codex:"dependency-debates"},
-   {id:"dependent-development", term:"Dependent development", def:"Cardoso and Faletto’s idea (1969) that industrial growth can occur in dependent countries, shaped by alliances of state, local and foreign capital.", codex:"dependency-debates"},
-   {id:"development-discourse", term:"Development discourse", def:"In post-development thought, the system of ideas, experts and institutions that defines some societies as lacking and in need of outside intervention (Escobar, 1995).", codex:"post-development"},
-   {id:"anti-politics-machine", term:"Anti-politics machine", def:"Ferguson’s term (1990) for development projects that present political questions as technical ones while expanding state bureaucratic power.", codex:"post-development"},
-   {id:"buen-vivir", term:"Buen vivir", def:"“Living well”: an Andean-inspired idea of well-being in harmony with community and nature, written into Ecuador’s (2008) and Bolivia’s (2009) constitutions.", codex:"post-development"},
-   {id:"late-development", term:"Late development", def:"Gerschenkron’s idea (1962) that countries industrializing later rely more on banks or the state to mobilize capital and catch up.", codex:"developmental-state-debate"},
-   {id:"industrial-policy", term:"Industrial policy", def:"Government measures (subsidies, credit, protection, public investment) that deliberately promote particular industries or activities.", codex:"developmental-state-debate"},
-   {id:"getting-prices-wrong", term:"Getting prices wrong", def:"Alice Amsden’s phrase for South Korea’s deliberate distortion of prices (cheap credit, protection) to build industries, in return for performance standards.", codex:"developmental-state-debate"},
-   {id:"governed-market", term:"Governed market", def:"Robert Wade’s description (1990) of Taiwan, where the state sometimes led and sometimes followed the market in allocating investment.", codex:"developmental-state-debate"},
-   {id:"embedded-autonomy", term:"Embedded autonomy", def:"Peter Evans’s term (1995) for a state that combines a coherent, merit-based bureaucracy with close ties to business.", codex:"developmental-state-debate"},
-   {id:"predatory-state", term:"Predatory state", def:"In Evans’s typology, a state that extracts resources from society without providing development in return; his example was Mobutu’s Zaire.", codex:"developmental-state-debate"},
-   {id:"systemic-vulnerability", term:"Systemic vulnerability", def:"Doner, Ritchie and Slater’s explanation (2005): leaders build developmental states when they face mass pressures, external threats and scarce resources at once.", codex:"developmental-state-debate"},
-   {id:"east-asian-miracle", term:"The East Asian Miracle (1993)", def:"A World Bank report on eight high-performing Asian economies (1965–90) that credited mainly sound fundamentals, with some selective interventions.", codex:"developmental-state-debate"},
-   {id:"high-performing-asian-economies", term:"High-performing Asian economies (HPAEs)", def:"The World Bank’s 1993 term for Japan, Hong Kong, South Korea, Singapore, Taiwan, Indonesia, Malaysia and Thailand.", codex:"developmental-state-debate"},
-   {id:"post-washington-consensus", term:"Post-Washington Consensus", def:"Ideas associated with Joseph Stiglitz from 1998: markets need institutions, regulation and social protection, and development has broader goals than growth.", codex:"washington-consensus-debate"},
-   {id:"beijing-consensus", term:"Beijing Consensus", def:"Joshua Cooper Ramo’s 2004 label for China’s gradual, experimental, state-heavy development path, presented as an alternative model; its existence and copyability are debated.", codex:"washington-consensus-debate"},
-   {id:"middle-income-trap", term:"Middle-income trap", def:"The pattern in which economies grow to middle income but fail to reach high income; the theme of the World Bank’s World Development Report 2024.", codex:"washington-consensus-debate"},
-   {id:"development-assistance-committee", term:"Development Assistance Committee (DAC)", def:"The OECD committee of mainly rich donor governments that sets the rules for counting official development assistance.", codex:"aid-effectiveness-debate"},
-   {id:"poverty-trap", term:"Poverty trap", def:"A self-reinforcing situation in which people or countries are too poor to make the investments that would lift them out of poverty.", codex:"aid-effectiveness-debate"},
-   {id:"planners-and-searchers", term:"Planners and searchers", def:"Easterly’s contrast (2006) between aid officials who set grand goals and those who find what works through feedback and accountability.", codex:"aid-effectiveness-debate"},
-   {id:"aid-dependency", term:"Aid dependency", def:"A situation in which a government relies on aid for a large share of its budget, which critics such as Moyo argue weakens accountability to citizens.", codex:"aid-effectiveness-debate"},
-   {id:"tied-aid", term:"Tied aid", def:"Aid that must be spent on goods and services from the donor country, which usually raises costs for the recipient.", codex:"aid-effectiveness-debate"},
-   {id:"paris-declaration", term:"Paris Declaration on Aid Effectiveness", def:"The 2005 agreement setting five principles for aid: ownership, alignment, harmonization, managing for results and mutual accountability.", codex:"aid-effectiveness-debate"},
-   {id:"country-ownership", term:"Country ownership", def:"The principle that recipient governments, accountable to their citizens, should set their own development strategies, with donors supporting them.", codex:"aid-effectiveness-debate"},
-   {id:"busan-partnership", term:"Busan Partnership", def:"The outcome of the 2011 forum in Busan, South Korea, with four principles for effective development co-operation and voluntary participation by South–South providers.", codex:"aid-effectiveness-debate"},
-   {id:"randomised-controlled-trial", term:"Randomized controlled trial (RCT)", def:"An evaluation that assigns a program by lottery to some units and not others, so that differences in outcomes estimate the program’s effect.", codex:"development-rcts"},
-   {id:"non-dac-donors", term:"Non-DAC providers", def:"Governments that give development finance outside the OECD DAC, such as China, India and several Gulf states, often framed as South–South cooperation.", codex:"aid-effectiveness-debate"},
-   {id:"inclusive-institutions", term:"Inclusive institutions", def:"In Acemoglu and Robinson’s terms, rules that spread political power and economic opportunity widely and protect property and contracts for most people.", codex:"institutions-and-development"},
-   {id:"extractive-institutions", term:"Extractive institutions", def:"Rules that concentrate power and wealth in a narrow elite, extracting resources from the rest of society.", codex:"institutions-and-development"},
-   {id:"critical-juncture", term:"Critical juncture", def:"A moment of upheaval, such as a plague or colonization, when small institutional differences can send societies down diverging paths.", codex:"institutions-and-development"},
-   {id:"geography-hypothesis", term:"Geography hypothesis", def:"The view that climate, disease, soils and location directly shape prosperity, associated in development economics with Jeffrey Sachs.", codex:"institutions-and-development"},
-   {id:"culture-hypothesis", term:"Culture hypothesis", def:"The view that shared values and norms, such as trust or attitudes to work, explain differences in prosperity; it needs careful measurement to avoid stereotypes.", codex:"institutions-and-development"},
-   {id:"global-inequality", term:"Global inequality", def:"Inequality between countries, within countries, or among all the world’s people treated as one population; each gives a different picture.", codex:"global-inequality-debates"},
-   {id:"convergence", term:"Convergence (economic)", def:"The tendency of poorer economies to grow faster than richer ones and so catch up; it was rare historically and has appeared more often since about 2000.", codex:"global-inequality-debates"},
-   {id:"elephant-curve", term:"Elephant curve", def:"Lakner and Milanovic’s chart of real income growth by global income percentile, 1988–2008, whose shape resembles an elephant.", codex:"global-inequality-debates"},
-   {id:"r-greater-than-g", term:"r > g", def:"Piketty’s shorthand: when the return on capital exceeds economic growth, wealth tends to concentrate unless policy intervenes.", codex:"global-inequality-debates"}
+   {id:"market-economics", term:"Market", def:"Any arrangement in which buyers and sellers trade a good or service, from a village fish market to the world oil market.", codex:"supply-and-demand"},
+   {id:"demand-economics", term:"Demand", def:"How much buyers want to buy at each possible price, other things equal. By the law of demand, people buy less when the price rises.", codex:"supply-and-demand"},
+   {id:"supply-economics", term:"Supply", def:"How much sellers want to sell at each possible price, other things equal. Higher prices usually bring out more supply.", codex:"supply-and-demand"},
+   {id:"ceteris-paribus", term:"Ceteris paribus", def:"Latin for “other things being equal”: the assumption that only the factor being studied changes.", codex:"supply-and-demand"},
+   {id:"market-equilibrium", term:"Market equilibrium", def:"The price and quantity at which the amount buyers want equals the amount sellers offer, so there is no pressure for the price to change.", codex:"supply-and-demand"},
+   {id:"shortage", term:"Shortage (excess demand)", def:"A situation in which buyers want more than sellers offer at the current price, usually because the price is below equilibrium.", codex:"supply-and-demand"},
+   {id:"market-surplus", term:"Surplus (excess supply)", def:"A situation in which sellers offer more than buyers want at the current price, usually because the price is above equilibrium. Not to be confused with a trade or budget surplus.", codex:"supply-and-demand"},
+   {id:"price-elasticity-of-demand", term:"Price elasticity of demand", def:"The percentage change in quantity demanded divided by the percentage change in price. Below 1 is inelastic; above 1 is elastic.", codex:"elasticity"},
+   {id:"tax-incidence", term:"Tax incidence", def:"Who actually bears the burden of a tax. It depends on how easily buyers and sellers can respond, not on who pays the money to the government.", codex:"price-interventions"},
+   {id:"deadweight-loss", term:"Deadweight loss", def:"The value of trades that no longer happen because of a tax, tariff or price control: a loss to the economy that nobody collects.", codex:"price-interventions"},
+   {id:"subsidy-economics", term:"Subsidy", def:"A payment by the government that lowers the price buyers pay or raises what sellers receive; a tax in reverse.", codex:"price-interventions"},
+   {id:"price-ceiling", term:"Price ceiling", def:"A legal maximum price, such as a rent cap. Set below equilibrium, it creates a shortage.", codex:"price-interventions"},
+   {id:"price-floor", term:"Price floor", def:"A legal minimum price, such as a guaranteed crop price or a minimum wage. Set above equilibrium, it creates a surplus in the simple model.", codex:"price-interventions"},
+   {id:"market-failure", term:"Market failure", def:"A situation in which a market left to itself does not use resources efficiently, for example because of pollution, public goods, market power or missing information.", codex:"price-interventions"},
+   {id:"public-good", term:"Public good", def:"A good that people cannot easily be stopped from using and that one person’s use does not use up, such as street lighting or national defense. Markets tend to under-supply it.", codex:"price-interventions"},
+   {id:"national-accounts", term:"National accounts", def:"The system of statistics that measures a country’s production, income and spending, including GDP.", codex:"national-accounts-gdp"},
+   {id:"system-of-national-accounts", term:"System of National Accounts (SNA)", def:"The UN’s international manual for national accounts. The 2025 SNA was adopted by the UN Statistical Commission on March 5, 2025.", codex:"national-accounts-gdp"},
+   {id:"value-added", term:"Value added", def:"What a producer sells minus what it bought from other producers; GDP is the sum of value added across the economy.", codex:"national-accounts-gdp"},
+   {id:"net-exports", term:"Net exports", def:"Exports minus imports: the part of the expenditure approach to GDP that reflects trade with the rest of the world.", codex:"national-accounts-gdp"},
+   {id:"nominal-gdp", term:"Nominal GDP", def:"GDP measured at the prices of the time, so it rises with inflation as well as with output.", codex:"national-accounts-gdp"},
+   {id:"real-gdp", term:"Real GDP", def:"GDP measured at the prices of a fixed base year, so it changes only when the quantity of goods and services changes.", codex:"national-accounts-gdp"},
+   {id:"gdp-deflator", term:"GDP deflator", def:"Nominal GDP divided by real GDP: a broad index of the prices of everything produced in the economy.", codex:"national-accounts-gdp"},
+   {id:"consumer-price-index", term:"Consumer price index (CPI)", def:"An index of the cost of a fixed basket of goods and services bought by typical households; its percentage change is the usual measure of inflation.", codex:"inflation-and-unemployment"},
+   {id:"deflation", term:"Deflation", def:"A general fall in prices, which can lead people to delay spending and make debts harder to repay.", codex:"inflation-and-unemployment"},
+   {id:"hyperinflation", term:"Hyperinflation", def:"Extremely rapid inflation, often defined (after Cagan, 1956) as prices rising more than 50% a month.", codex:"inflation-and-unemployment"},
+   {id:"inflation-targeting", term:"Inflation targeting", def:"A monetary policy framework in which the central bank announces a numerical inflation target and sets interest rates to meet it; New Zealand pioneered it in 1990.", codex:"inflation-and-unemployment"},
+   {id:"labour-force", term:"Labor force", def:"All working-age people who are employed or unemployed (without work, available and looking). People neither working nor looking are outside it.", codex:"inflation-and-unemployment"},
+   {id:"unemployment-rate", term:"Unemployment rate", def:"The unemployed as a percentage of the labor force, using the ILO definition: without work, available and actively looking.", codex:"inflation-and-unemployment"},
+   {id:"labour-force-participation-rate", term:"Labor force participation rate", def:"The labor force as a percentage of the working-age population.", codex:"inflation-and-unemployment"},
+   {id:"market-exchange-rate", term:"Market exchange rate", def:"The rate at which one currency trades for another in currency markets; used to convert GDP for anything paid across borders.", codex:"ppp-vs-market-rates"},
+   {id:"international-comparison-program", term:"International Comparison Program (ICP)", def:"The World Bank-led program that compares prices across countries to estimate purchasing power parities; its 2021 round covered 176 economies.", codex:"ppp-vs-market-rates"},
+   {id:"production-possibilities-frontier", term:"Production possibilities frontier", def:"The combinations of goods an economy could make with all its resources; moving along it shows the opportunity cost of one good in terms of another.", codex:"gains-from-trade"},
+   {id:"consumer-surplus", term:"Consumer surplus", def:"The difference between what buyers would have been willing to pay and what they actually pay, added up over all buyers.", codex:"gains-from-trade"},
+   {id:"producer-surplus", term:"Producer surplus", def:"The difference between the price sellers receive and the lowest price they would have accepted, added up over all sellers.", codex:"gains-from-trade"},
+   {id:"world-price", term:"World price", def:"The price of a good on world markets. A small country can buy or sell as much as it likes at this price without changing it.", codex:"tariffs-and-quotas"},
+   {id:"trade-adjustment-assistance", term:"Trade adjustment assistance", def:"Government help, such as retraining, wage support or regional aid, for workers and firms hurt by import competition.", codex:"gains-from-trade"},
+   {id:"optimal-tariff", term:"Optimal tariff", def:"The tariff that best exploits a large country’s power to push down the world price of its imports; it invites retaliation.", codex:"tariffs-and-quotas"},
+   {id:"import-quota", term:"Import quota", def:"A limit on the quantity of a good that may be imported.", codex:"tariffs-and-quotas"},
+   {id:"quota-rent", term:"Quota rent", def:"The gain to whoever holds the right to import under a quota: the gap between the higher domestic price and the world price, times the quantity imported.", codex:"tariffs-and-quotas"},
+   {id:"non-tariff-measure", term:"Non-tariff measure", def:"A rule other than a tariff that affects trade, such as a product standard, food-safety rule, license or customs procedure.", codex:"tariffs-and-quotas"},
+   {id:"export-restriction", term:"Export restriction", def:"A ban, quota or tax on exports, often used to hold domestic prices down; it can raise prices abroad.", codex:"tariffs-and-quotas"},
+   {id:"trade-in-value-added", term:"Trade in value added", def:"Trade measured by where value is actually created along a value chain, rather than by the full value of goods each time they cross a border.", codex:"tariffs-and-quotas"},
+   {id:"infant-industry-argument", term:"Infant-industry argument", def:"The case, made by Hamilton (1791) and List (1841), for temporary protection of new industries until they can compete.", codex:"trade-schools-of-thought"},
+   {id:"balance-of-payments", term:"Balance of payments", def:"A country’s accounts with the rest of the world for a period: the current, capital and financial accounts, which in principle sum to zero.", codex:"balance-of-payments"},
+   {id:"current-account", term:"Current account", def:"The part of the balance of payments that records trade in goods and services, primary income and secondary income such as remittances.", codex:"balance-of-payments"},
+   {id:"trade-balance", term:"Trade balance", def:"Exports minus imports of goods and services. A negative balance is a trade deficit.", codex:"balance-of-payments"},
+   {id:"primary-income", term:"Primary income", def:"Cross-border income from work and investment: wages, interest, dividends and profits. Part of the current account.", codex:"balance-of-payments"},
+   {id:"financial-account", term:"Financial account", def:"The part of the balance of payments that records purchases and sales of financial assets: direct and portfolio investment, loans and deposits, and reserves.", codex:"balance-of-payments"},
+   {id:"foreign-direct-investment", term:"Foreign direct investment (FDI)", def:"Investment that gives a lasting interest in a firm abroad, usually defined as 10% or more of its voting power.", codex:"balance-of-payments"},
+   {id:"saving-investment-identity", term:"Saving–investment identity", def:"The accounting rule that a country’s current account balance equals its national saving minus its domestic investment.", codex:"balance-of-payments"},
+   {id:"exchange-rate", term:"Exchange rate", def:"The price of one currency in terms of another, usually quoted as units of local currency per US dollar.", codex:"exchange-rates"},
+   {id:"currency-depreciation", term:"Depreciation (of a currency)", def:"A fall in a currency’s value against another in the market, so it buys fewer units of foreign currency. A deliberate cut in a fixed rate is called devaluation.", codex:"exchange-rates"},
+   {id:"currency-appreciation", term:"Appreciation (of a currency)", def:"A rise in a currency’s value against another in the market, so it buys more units of foreign currency.", codex:"exchange-rates"},
+   {id:"real-exchange-rate", term:"Real exchange rate", def:"The exchange rate adjusted for differences in price levels; a measure of a country’s price competitiveness.", codex:"exchange-rates"},
+   {id:"fixed-exchange-rate", term:"Fixed exchange rate", def:"A regime in which the government or central bank holds its currency at a set rate against another currency or a basket.", codex:"exchange-rate-regimes"},
+   {id:"foreign-exchange-reserves", term:"Foreign-exchange reserves", def:"Foreign currencies and other liquid assets held by a central bank, used to intervene in currency markets and as insurance in a crisis.", codex:"exchange-rate-regimes"},
+   {id:"foreign-exchange-intervention", term:"Foreign-exchange intervention", def:"A central bank buying or selling currencies to influence its exchange rate, for example selling dollars from its reserves to support its own currency.", codex:"exchange-rate-regimes"},
+   {id:"speculative-attack", term:"Speculative attack", def:"Heavy selling of a pegged currency by investors who expect a devaluation; it can drain reserves and force the devaluation it expects.", codex:"exchange-rate-regimes"},
+   {id:"world-economic-outlook", term:"World Economic Outlook (WEO)", def:"The IMF’s twice-yearly report and database (April and October) of macroeconomic data and projections for its members.", codex:"imf-world-bank-data"},
+   {id:"world-development-indicators", term:"World Development Indicators (WDI)", def:"The World Bank’s free database of about 1,600 indicators for 217 economies, covering the economy, society and the environment.", codex:"imf-world-bank-data"},
+   {id:"article-iv-consultation", term:"Article IV consultation", def:"The IMF’s regular, usually yearly, review of a member’s economy and policies, published as a country report.", codex:"imf-world-bank-data"},
+   {id:"data-vintage", term:"Data vintage", def:"A particular release of a dataset. Figures are revised between vintages, so the edition or update date should always be cited.", codex:"imf-world-bank-data"},
+   {id:"gdp-rebasing", term:"Rebasing (of GDP)", def:"Updating the base year and coverage of the national accounts; it can change the measured level of GDP sharply without any change in output.", codex:"imf-world-bank-data"},
+   {id:"fiscal-year", term:"Fiscal year", def:"A twelve-month accounting period that may differ from the calendar year, such as April–March in India or July–June in Bangladesh.", codex:"imf-world-bank-data"},
+   {id:"economic-projection", term:"Projection", def:"An estimate for a current or future period based on assumptions, such as the IMF’s WEO figures for coming years; it is revised in later editions.", codex:"imf-world-bank-data"},
+   {id:"compound-annual-growth-rate", term:"Compound annual growth rate (CAGR)", def:"The steady yearly growth rate that would take a value from its start to its end over a period, allowing for compounding.", codex:"growth-arithmetic"},
+   {id:"rule-of-70", term:"Rule of 70", def:"A quick way to estimate doubling time: divide 70 by the annual growth rate in percent.", codex:"growth-arithmetic"},
+   {id:"current-prices", term:"Current prices", def:"Values measured at the prices of each year, without adjusting for inflation (nominal values).", codex:"growth-arithmetic"},
+   {id:"constant-prices", term:"Constant prices", def:"Values measured at the prices of a fixed base year, so that changes reflect quantities rather than prices (real values).", codex:"growth-arithmetic"},
+   {id:"international-dollar", term:"International dollar", def:"The unit of PPP figures: an amount that buys in a given country what one US dollar buys in the United States.", codex:"ppp-vs-market-rates"}
   ],
   bank:[
    /* ---- Lesson 1 ---- */
-   {id:"e4u14-q01", lesson:"e4u14-l1", level:1, q:"In Sen’s capability approach, what is a “capability”?", options:[
-     {t:"A real freedom to achieve valuable beings and doings", ok:true, why:"Right, such as being healthy or taking part in community life. Capabilities are effective opportunities; functionings are what is actually achieved."},
-     {t:"A person’s income, wealth and other resources", why:"Those are resources, the means that may or may not turn into capabilities."},
-     {t:"A skill learned at school", why:"Skills can be conversion factors, but a capability is a real freedom to be or do something."},
-     {t:"A government’s capacity to deliver services to its people", why:"That is state capacity, a different idea."}]},
-   {id:"e4u14-q02", lesson:"e4u14-l1", level:2, q:"Kenji and Amara receive the same monthly income. Amara uses a wheelchair and her town has no accessible transport, so she can’t reach work or the clinic. What does the capability approach call the factors that make the difference?", options:[
-     {t:"Conversion factors", ok:true, why:"Right. Personal (disability), social and environmental (transport) conditions affect how far the same resources become real freedoms."},
-     {t:"Functionings", why:"Functionings are what people actually achieve; the question asks what shapes the gap."},
-     {t:"Terms of trade", why:"That is a concept from trade economics."},
-     {t:"Instrumental freedoms", why:"Sen’s instrumental freedoms are broad social arrangements, such as political freedoms and protective security. The specific barriers here are conversion factors."}]},
-   {id:"e4u14-q03", lesson:"e4u14-l1", level:1, q:"Which three dimensions does the Human Development Index combine?", options:[
-     {t:"A long and healthy life, knowledge, and a decent standard of living", ok:true, why:"Right: life expectancy, schooling and GNI per person."},
-     {t:"Income, inequality and the environment", why:"Inequality and environmental pressures are handled by companion indices."},
-     {t:"Health, democracy and happiness", why:"The HDI does not measure democracy or happiness."},
-     {t:"GDP growth, inflation and unemployment", why:"Those are macroeconomic indicators, not the HDI."}]},
-   {id:"e4u14-q04", lesson:"e4u14-l1", level:1, q:"As of November 2026, what is the World Bank’s international (extreme) poverty line?", options:[
-     {t:"$3.00 a day per person in 2021 PPP dollars", ok:true, why:"Right, since the June 2025 update; it replaced $2.15 in 2017 PPP dollars."},
-     {t:"$1.90 a day in 2011 PPP dollars", why:"That line was used from 2015 to 2022."},
-     {t:"$2.15 a day at market exchange rates", why:"$2.15 was the previous line, and it was in PPP dollars, not exchange rates."},
-     {t:"$8.30 a day", why:"That is the higher line used for upper-middle-income countries."}]},
-   {id:"e4u14-q05", lesson:"e4u14-l1", level:2, q:"A survey finds that 40% of people in a region are MPI-poor, and they are deprived on average in 45% of weighted indicators. What is the MPI?", options:[
-     {t:"0.18", ok:true, why:"Right: MPI = H × A = 0.40 × 0.45 = 0.18."},
-     {t:"0.85", why:"That adds the two numbers; the MPI multiplies them."},
-     {t:"0.40", why:"That is only the incidence (H); the MPI adjusts it for intensity."},
-     {t:"1.8", why:"Check the decimals: 0.40 × 0.45 = 0.18."}]},
-   {id:"e4u14-q06", lesson:"e4u14-l1", level:3, q:"A newspaper says: “The World Bank admits extreme poverty rose by 125 million in 2025.” What is the best correction?", options:[
-     {t:"The revision raised the estimate for the same year (2022), using new prices and a $3.00 line", ok:true, why:"Right. It reflects new price data and a higher $3.00 line, and does not show that poverty rose in 2025: the revision changed the measuring stick, not people’s lives."},
-     {t:"The figure is correct: a global recession pushed 125 million people into poverty", why:"The jump came from revising the line and price data for the same year."},
-     {t:"Poverty can’t be measured, so the figure means nothing", why:"Measures have limits, but the issue here is a specific misreading of a revision."},
-     {t:"The World Bank measures poverty at market exchange rates, so currency changes in 2025 caused it", why:"The line is in PPP dollars."}]},
-   {id:"e4u14-q07", lesson:"e4u14-l1", level:1, q:"Who led the team that produced the first Human Development Report in 1990?", options:[
-     {t:"Mahbub ul Haq", ok:true, why:"Right, the Pakistani economist working at UNDP, with Amartya Sen among his collaborators."},
-     {t:"Raúl Prebisch", why:"Prebisch led ECLA and UNCTAD decades earlier."},
-     {t:"Jeffrey Sachs", why:"Sachs is known for *The End of Poverty* (2005) and the Millennium Villages."},
-     {t:"Esther Duflo", why:"Duflo is known for randomized trials in development."}]},
-   {id:"e4u14-q08", lesson:"e4u14-l1", level:2, q:"What did the UN’s High-Level Expert Group on Beyond GDP propose in its report presented on May 7, 2026?", options:[
-     {t:"A dashboard of 31 indicators of well-being", ok:true, why:"Right: 31 indicators of equitable, inclusive and sustainable well-being, about half drawn from the SDGs. Governments then began consultations and remain divided on whether to add a headline number."},
-     {t:"Abolishing GDP statistics", why:"The aim is to complement GDP, not abolish it."},
-     {t:"Replacing the HDI with Gross National Happiness", why:"No such proposal was made."},
-     {t:"A single global happiness score for every country", why:"The report proposed a dashboard; whether to add a headline number is still debated."}]},
-   {id:"e4u14-q09", lesson:"e4u14-l1", level:3, q:"Lucía’s country ranks much higher on GNI per person than on the HDI. Which conclusion is best supported?", options:[
-     {t:"Its income converts weakly into health and schooling", ok:true, why:"Right. A gap between the GNI and HDI ranks points to unusually weak conversion of income into health and education. So she should look at how income is distributed and how services work."},
-     {t:"The HDI must be wrong, because income alone determines development", why:"That assumes the conclusion; the HDI exists to show such gaps."},
-     {t:"The country is in extreme poverty", why:"Neither ranking measures the extreme poverty headcount."},
-     {t:"The country has high multidimensional poverty", why:"Possibly, but the ranking gap alone doesn’t show it; she would need MPI data."}]},
+   {id:"e4u14-q01", lesson:"e4u14-l1", level:1, q:"What is a market **equilibrium**?", options:[
+     {t:"The price at which the government says goods must be sold", why:"That would be a price control. Equilibrium comes from buyers and sellers, not a decree."},
+     {t:"The price at which the quantity buyers want equals the quantity sellers offer", ok:true, why:"Right. At that price there is neither a shortage nor a surplus, so there is no pressure for the price to change."},
+     {t:"The highest price any buyer is willing to pay", why:"Many buyers would pay more than the equilibrium price; the gap is their consumer surplus."},
+     {t:"The price at which sellers make the largest profit", why:"Equilibrium is where quantities match, not where profit is largest."}]},
+   {id:"e4u14-q02", lesson:"e4u14-l1", level:2, q:"A disease kills many pigs in a large pork-producing country. Using the four-step method, what happens in the pork market?", options:[
+     {t:"Demand shifts left; price falls and quantity falls", why:"The disease affects producers, not how much buyers want at each price."},
+     {t:"Supply shifts right; price falls and quantity rises", why:"Fewer pigs means less supply, a shift to the left."},
+     {t:"Nothing shifts; only the price changes", why:"A change in conditions of production shifts the supply curve."},
+     {t:"Supply shifts left; price rises and quantity falls", ok:true, why:"Right. Sellers can offer less at every price, so the new equilibrium has a higher price and a lower quantity."}]},
+   {id:"e4u14-q03", lesson:"e4u14-l1", level:1, q:"Demand for a good is **inelastic** when…", options:[
+     {t:"the quantity bought changes by a smaller percentage than the price", ok:true, why:"Right. An elasticity below 1 means buyers respond only weakly to price, as with staple food or fuel in the short run."},
+     {t:"the quantity bought does not change at all, whatever the price", why:"That is the extreme case of perfectly inelastic demand; inelastic demand usually still responds a little."},
+     {t:"the good has many close substitutes", why:"Many substitutes make demand elastic, not inelastic."},
+     {t:"the price cannot change because the government fixes it", why:"Elasticity is about how buyers respond to price changes, not whether prices are fixed."}]},
+   {id:"e4u14-q04", lesson:"e4u14-l1", level:2, q:"World oil output falls by 2% and the oil price rises by about 20%. What best explains such a large price rise?", options:[
+     {t:"Oil companies always raise prices by ten times any cut in output", why:"There is no such rule; the size of the rise depends on elasticities."},
+     {t:"Demand for oil is elastic, so buyers switch quickly", why:"If buyers switched quickly, the price would rise only a little."},
+     {t:"Demand and supply are both inelastic in the short run", ok:true, why:"Right. When buyers can’t easily cut back and new output can’t appear fast, a small shortfall needs a big price change to balance the market."},
+     {t:"Price controls held the price down before the cut", why:"Nothing in the scenario mentions controls; the swing follows from low elasticities."}]},
+   {id:"e4u14-q05", lesson:"e4u14-l1", level:2, q:"A government puts a tax on cigarettes. Smokers keep buying almost as much as before. Who bears most of the tax?", options:[
+     {t:"Cigarette sellers, because they pay the tax to the government", why:"Who pays the government does not decide the burden; elasticity does."},
+     {t:"Smokers, because their demand is inelastic", ok:true, why:"Right. Buyers who can’t or won’t cut back absorb most of the tax as a higher price."},
+     {t:"Nobody, because the tax money comes back as public spending", why:"Spending the revenue doesn’t change who bears the tax in the market."},
+     {t:"Tobacco farmers in other countries, always", why:"Foreign growers may bear some of the burden if they can’t sell elsewhere, but with inelastic demand most falls on smokers."}]},
+   {id:"e4u14-q06", lesson:"e4u14-l1", level:3, q:"Ana reads that a country capped the price of cooking oil below the market price. Within weeks stores ran out and an informal market appeared. What is the best analysis?", options:[
+     {t:"The cap created a shortage, which showed up as lines and informal sales", ok:true, why:"Right. At the low price buyers wanted more and sellers offered less. A binding ceiling below equilibrium creates a shortage, and the scarcity shows up as lines and black-market prices."},
+     {t:"Sellers were simply greedy; the cap had no effect on how much they could offer", why:"The cap lowered the reward for supplying, so sellers offered less; this is the model’s prediction, not just a matter of character."},
+     {t:"The cap must have been set above the market price", why:"A ceiling above the market price would not bind and would cause no shortage."},
+     {t:"Demand for cooking oil must have collapsed", why:"Stores running out points to more demand than supply at the capped price, not less."}]},
+   {id:"e4u14-q07", lesson:"e4u14-l1", level:1, q:"What is a **deadweight loss**?", options:[
+     {t:"The revenue a government collects from a tax on a good", why:"Revenue is a transfer to the government; the deadweight loss is what nobody collects."},
+     {t:"The fall in a firm’s profits when its costs rise after a tax", why:"That is a loss to one firm, not the economy-wide loss from trades that no longer happen."},
+     {t:"The value of trades lost because of a tax or price control", ok:true, why:"Right: trades that no longer happen are lost to everyone. Buyers would have valued those units above their cost, but the wedge stopped them being traded."},
+     {t:"The cost of storing unsold goods", why:"Storage costs can follow a price floor, but the deadweight loss is a broader idea."}]},
+   {id:"e4u14-q08", lesson:"e4u14-l1", level:3, q:"Oluwaseun argues that a minimum-wage rise must always cut jobs, “because the supply-and-demand diagram says so”. What is the strongest reply from this lesson?", options:[
+     {t:"The diagram says the opposite: price floors always raise employment for everyone", why:"In the simple model a floor above equilibrium reduces the quantity of labor hired."},
+     {t:"Card and Krueger found no job losses after one rise, so the model can fail", ok:true, why:"Right. Card and Krueger (1994) found no fall in fast-food jobs after a rise. Evidence tests the model; where employers have power over wages, the textbook prediction can fail. Other studies, such as Neumark and Wascher (2000), found job losses, so the effect is an empirical question."},
+     {t:"Minimum wages are not price floors, so the model doesn’t apply", why:"A minimum wage is a price floor in the labor market; the question is whether the model’s assumptions fit."},
+     {t:"Economists agree that minimum wages never affect jobs", why:"They don’t agree; effects depend on the size of the rise and the labor market."}]},
+   {id:"e4u14-q09", lesson:"e4u14-l1", level:2, q:"Which statement would Karl Polanyi most likely make?", options:[
+     {t:"Prices carry information no planner could gather", why:"That is Hayek’s argument."},
+     {t:"People often choose in ways the standard model doesn’t predict", why:"That is the behavioral economists’ argument."},
+     {t:"Whole economies can get stuck with idle workers unless demand is supported", why:"That is Keynes’s argument."},
+     {t:"Markets are embedded in society and provoke counter-movements", ok:true, why:"Right: markets are created and embedded in society, and their spread provokes protective counter-movements. This is the double movement, in *The Great Transformation* (1944)."}]},
    /* ---- Lesson 2 ---- */
-   {id:"e4u14-q10", lesson:"e4u14-l2", level:1, q:"What was the subtitle of Rostow’s *The Stages of Economic Growth* (1960)?", options:[
-     {t:"A Non-Communist Manifesto", ok:true, why:"Right, signaling its Cold War purpose as an alternative to Marxism."},
-     {t:"The Development of Underdevelopment", why:"That was Frank’s 1966 essay title."},
-     {t:"Dependency and Development", why:"That is close to Cardoso and Faletto’s title."},
-     {t:"The Making and Unmaking of the Third World", why:"That is the subtitle of Escobar’s *Encountering Development* (1995)."}]},
-   {id:"e4u14-q11", lesson:"e4u14-l2", level:1, q:"What does the Prebisch–Singer hypothesis claim?", options:[
-     {t:"Primary commodity prices tend to fall relative to manufactures", ok:true, why:"Right: over time, so the terms of trade tend to move against exporters of raw materials."},
-     {t:"Free trade always benefits all countries equally, rich and poor", why:"Prebisch and Singer challenged that view."},
-     {t:"Aid should be doubled to create a big push", why:"That is closer to Sachs or Rosenstein-Rodan."},
-     {t:"Institutions are the main cause of prosperity", why:"That is Acemoglu, Johnson and Robinson."}]},
-   {id:"e4u14-q12", lesson:"e4u14-l2", level:2, q:"A country exports copper. Over ten years copper prices fall by a third while the price of imported machinery rises. What has happened to its terms of trade, and which theory predicted this kind of trend?", options:[
-     {t:"They have worsened; structuralism (the Prebisch–Singer hypothesis)", ok:true, why:"Right. Each tonne of copper now buys less machinery."},
-     {t:"They have improved; modernization theory", why:"Falling export prices and rising import prices worsen the terms of trade."},
-     {t:"They are unchanged; world-systems theory", why:"Both price movements change the ratio."},
-     {t:"They have worsened; post-development", why:"The terms are worse, but the prediction comes from structuralism, not post-development."}]},
-   {id:"e4u14-q13", lesson:"e4u14-l2", level:1, q:"Which book studied a development project in Lesotho and called development an “anti-politics machine”?", options:[
-     {t:"James Ferguson, *The Anti-Politics Machine* (1990)", ok:true, why:"Right. The project failed in its aims but expanded state bureaucratic power."},
-     {t:"Arturo Escobar, *Encountering Development* (1995)", why:"Escobar’s main case was Colombia."},
-     {t:"Walter Rodney, *How Europe Underdeveloped Africa* (1972)", why:"Rodney wrote a dependency history of Africa."},
-     {t:"Dambisa Moyo, *Dead Aid* (2009)", why:"Moyo criticized aid to African governments, but not with this concept."}]},
-   {id:"e4u14-q14", lesson:"e4u14-l2", level:2, q:"How does Cardoso and Faletto’s “dependent development” differ from Frank’s “development of underdevelopment”?", options:[
-     {t:"It allows industrial growth in dependent countries", ok:true, why:"Right: growth shaped by local class alliances and foreign capital. Frank stressed blocked development; Cardoso and Faletto stressed growth on dependent terms."},
-     {t:"It denies that colonialism mattered", why:"They kept the historical-structural view."},
-     {t:"It argues that poor countries should copy Rostow’s stages", why:"That is modernization theory."},
-     {t:"It was based on studies of East Asia", why:"Their work was on Latin America."}]},
-   {id:"e4u14-q15", lesson:"e4u14-l2", level:3, q:"Mei is writing about a hydropower project. It was meant to supply villages with electricity. Mainly it expanded the national power agency’s control of a region. Officials described local protests as “technical delays”. Which concept fits best?", options:[
-     {t:"The anti-politics machine (Ferguson)", ok:true, why:"Right. A project that recasts political conflict as technical problems and extends state power is Ferguson’s anti-politics machine."},
-     {t:"Take-off (Rostow)", why:"Take-off describes rapid investment-led growth, not this political effect."},
-     {t:"The Prebisch–Singer hypothesis", why:"That is about commodity prices."},
-     {t:"Embedded autonomy", why:"That describes effective developmental states, not depoliticization."}]},
-   {id:"e4u14-q16", lesson:"e4u14-l2", level:2, q:"Which is a standard criticism of post-development?", options:[
-     {t:"It romanticizes the local", ok:true, why:"Right. It also offers little to people who want health care, schooling and electricity. This is the critique of Kiely (1999) and Nederveen Pieterse (2000)."},
-     {t:"It relies too heavily on randomized trials", why:"Post-development is critical and qualitative; it doesn’t use RCTs."},
-     {t:"It ignores discourse and power", why:"Discourse and power are its central themes."},
-     {t:"It treats GDP growth as the only goal", why:"It rejects that view."}]},
-   {id:"e4u14-q17", lesson:"e4u14-l2", level:1, q:"Which concept did W. Arthur Lewis contribute to development economics in 1954?", options:[
-     {t:"The dual economy", ok:true, why:"Right: a dual economy in which workers move from a traditional sector into a modern one. Lewis shared the 1979 economics Nobel prize."},
-     {t:"Embedded autonomy", why:"That is Peter Evans (1995)."},
-     {t:"The capability approach", why:"That is Amartya Sen."},
-     {t:"The elephant curve", why:"That is Lakner and Milanovic (2016)."}]},
-   {id:"e4u14-q18", lesson:"e4u14-l2", level:3, q:"Tomás argues: “South Korea’s rise disproves every version of dependency theory.” What is the most accurate response?", options:[
-     {t:"It challenges the strong version, but other versions allow growth on dependent terms", ok:true, why:"Right. It fits badly with the strong claim that ties to the core block development. But Cardoso and Faletto’s version allowed growth on dependent terms, and world-systems theory allows mobility. Distinguish versions of a theory before declaring it refuted."},
-     {t:"He is right: every scholar has abandoned dependency theory because of Korea and Taiwan", why:"Dependency ideas still inform debates on value chains, commodities and debt."},
-     {t:"Korea is not relevant because it was never a colony", why:"Korea was a Japanese colony from 1910 to 1945."},
-     {t:"Korea grew by delinking from world markets", why:"It grew through exports to world markets."}]},
+   {id:"e4u14-q10", lesson:"e4u14-l2", level:1, q:"Why does GDP count only **final** goods and services?", options:[
+     {t:"So that inputs are not counted twice", ok:true, why:"Right: inputs such as flour would otherwise be counted again inside the bread. Counting every sale would count the same value several times; value added avoids this."},
+     {t:"Because intermediate goods are always imported", why:"Many inputs are made at home; the rule is about double counting, not origin."},
+     {t:"Because only consumers’ purchases matter", why:"Investment, government purchases and exports are final uses too."},
+     {t:"Because intermediate goods are not sold for money", why:"They are sold, between firms; that is exactly why counting them would double-count."}]},
+   {id:"e4u14-q11", lesson:"e4u14-l2", level:2, q:"Invented figures: consumption 500, investment 150, government purchases 120, exports 200, imports 230. What is GDP?", options:[
+     {t:"970", why:"970 adds exports but forgets to subtract imports."},
+     {t:"1,200", why:"1,200 adds imports instead of subtracting them."},
+     {t:"740", ok:true, why:"Right. 500 + 150 + 120 + (200 − 230) = 740."},
+     {t:"770", why:"770 leaves out net exports entirely; here they are −30."}]},
+   {id:"e4u14-q12", lesson:"e4u14-l2", level:2, q:"Country M’s nominal GDP grew by 30% last year while prices rose by 25%. What happened to real GDP?", options:[
+     {t:"It grew by about 30%", why:"That is nominal growth; most of it was inflation."},
+     {t:"It grew by about 4%", ok:true, why:"Right. 1.30 ÷ 1.25 − 1 = 0.04. With high inflation the subtraction shortcut (5%) overstates it."},
+     {t:"It grew by about 55%", why:"You added inflation instead of removing it."},
+     {t:"It fell by about 5%", why:"Nominal growth exceeded inflation, so real GDP rose."}]},
+   {id:"e4u14-q13", lesson:"e4u14-l2", level:1, q:"How is the **unemployment rate** calculated under the ILO definition?", options:[
+     {t:"People without a job as a share of the whole population", why:"Children, retirees and people not looking are not counted as unemployed."},
+     {t:"People receiving unemployment benefits as a share of all workers", why:"Benefit rules vary by country; the ILO measure comes from surveys of who is looking and available."},
+     {t:"People without a job as a share of all working-age adults", why:"The denominator is the labor force, not all working-age adults."},
+     {t:"Jobless people looking for work, as a share of the labor force", ok:true, why:"Right: people without work who are available and looking. The labor force is the employed plus the unemployed."}]},
+   {id:"e4u14-q14", lesson:"e4u14-l2", level:2, q:"Invented figures: a basket of goods cost 400 last year and 430 this year. What is the inflation rate?", options:[
+     {t:"7.5%", ok:true, why:"Right. 30 ÷ 400 = 0.075."},
+     {t:"30%", why:"30 is the change in cost, not a percentage."},
+     {t:"7.0%", why:"7.0% is 30 ÷ 430, using the new cost as the base."},
+     {t:"107.5%", why:"107.5 is this year’s index if last year is 100; inflation is the change, 7.5%."}]},
+   {id:"e4u14-q15", lesson:"e4u14-l2", level:3, q:"Priya compares two countries. At market exchange rates A’s GDP per person is three times B’s; at PPP it is only 1.5 times. What does this tell her?", options:[
+     {t:"The PPP figures must contain an error, because the two measures should agree", why:"A narrowing gap at PPP is normal when price levels differ."},
+     {t:"B’s currency is overvalued at market rates", why:"The pattern suggests B’s money buys more at home than its market rate implies, the opposite."},
+     {t:"Prices in B are much lower than in A", ok:true, why:"Right. A dollar converted at market rates buys more in B. PPP corrects for B’s lower price level, so the gap in purchasing power is smaller than the gap at market rates."},
+     {t:"A grew faster than B last year, which changed the gap", why:"These are levels in one year; they say nothing about growth."}]},
+   {id:"e4u14-q16", lesson:"e4u14-l2", level:1, q:"According to the World Bank’s International Comparison Program, which economy was the largest in 2021 at PPP?", options:[
+     {t:"The United States, with 15.5% of world GDP", why:"The United States was second at PPP, though larger at market exchange rates."},
+     {t:"China, with 18.9% of world GDP", ok:true, why:"Right: about 28.8 trillion dollars in PPP terms."},
+     {t:"India, with 7.2% of world GDP", why:"India was third at PPP."},
+     {t:"The European Union as a single country", why:"The ICP ranks economies, and the EU is not one country; China ranked first."}]},
+   {id:"e4u14-q17", lesson:"e4u14-l2", level:3, q:"A minister says: “Our unemployment rate is only 3%, lower than in many rich countries. So our labor market is healthier.” Hana, a policy adviser, is unsure. What is the best question to ask next?", options:[
+     {t:"What is the GDP deflator, and how fast did it rise?", why:"The deflator measures prices, not labor-market health."},
+     {t:"How many work informally, and what is the participation rate?", ok:true, why:"Right. In many economies low measured unemployment hides informal work and underemployment, and people who stop looking drop out of the count."},
+     {t:"Is the rate measured in PPP dollars or at market rates?", why:"Unemployment rates are percentages of the labor force, not money."},
+     {t:"How large is the current account deficit, as a share of GDP?", why:"That concerns external accounts, not whether the labor market is healthy."}]},
+   {id:"e4u14-q18", lesson:"e4u14-l2", level:2, q:"Which of these is **not** counted in GDP?", options:[
+     {t:"A hospital’s paid nursing services", why:"Paid services are counted."},
+     {t:"New houses built this year", why:"New construction is investment, counted in GDP."},
+     {t:"Unpaid care of a parent by a family member at home", ok:true, why:"Right. Most unpaid household work is outside GDP, the gap Waring’s *If Women Counted* (1988) highlighted."},
+     {t:"Exports of software to foreign firms", why:"Exports are part of GDP (net of imports)."}]},
    /* ---- Lesson 3 ---- */
-   {id:"e4u14-q19", lesson:"e4u14-l3", level:1, q:"Who argued that late developers need bigger roles for banks or the state, in *Economic Backwardness in Historical Perspective* (1962)?", options:[
-     {t:"Alexander Gerschenkron", ok:true, why:"Right: the idea of late development."},
-     {t:"Walt Rostow", why:"Rostow proposed universal stages of growth."},
-     {t:"John Williamson", why:"Williamson named the Washington Consensus in 1989."},
-     {t:"Chalmers Johnson", why:"Johnson coined “developmental state” for Japan in 1982."}]},
-   {id:"e4u14-q20", lesson:"e4u14-l3", level:2, q:"In South Korea, a business group received cheap loans to build a shipyard but lost them when it failed to meet export targets. Which idea does this illustrate?", options:[
-     {t:"Amsden’s reciprocity", ok:true, why:"Right: subsidies in exchange for performance standards. Discipline tied to support is the core of Amsden’s account of Korea."},
-     {t:"Tied aid", why:"Tied aid is donor aid that must be spent in the donor country."},
-     {t:"The Washington Consensus", why:"Williamson’s list did not include targeted subsidies."},
-     {t:"The anti-politics machine", why:"That is Ferguson’s concept about development projects."}]},
-   {id:"e4u14-q21", lesson:"e4u14-l3", level:1, q:"Which economies did the World Bank’s *East Asian Miracle* (1993) study?", options:[
-     {t:"Japan, the four tigers, Indonesia, Malaysia and Thailand", ok:true, why:"Right: eight high-performing Asian economies, 1965–1990. They were Japan, Hong Kong, South Korea, Singapore, Taiwan, Indonesia, Malaysia and Thailand."},
-     {t:"China, India, Japan, South Korea, Taiwan, Vietnam and the Philippines", why:"China and India were not among the eight HPAEs."},
-     {t:"Only the four tigers", why:"It also included Japan and three Southeast Asian economies."},
-     {t:"All members of ASEAN", why:"It covered eight economies, three of them in Southeast Asia."}]},
-   {id:"e4u14-q22", lesson:"e4u14-l3", level:2, q:"Peter Evans’s idea of “embedded autonomy” describes a state that…", options:[
-     {t:"has a coherent, merit-based bureaucracy and also close ties to business", ok:true, why:"Right. Autonomy without ties is aloof; ties without autonomy invite capture."},
-     {t:"is cut off from all social groups", why:"That would be autonomy without embeddedness, which Evans argued is ineffective."},
-     {t:"is captured by business groups", why:"That is embeddedness without autonomy."},
-     {t:"extracts resources without developing the economy", why:"That is his predatory state."}]},
-   {id:"e4u14-q23", lesson:"e4u14-l3", level:3, q:"Fatima compares two Southeast Asian countries with large natural resources and few external threats, and finds weaker developmental institutions than in Taiwan. Which explanation fits best?", options:[
-     {t:"Doner, Ritchie and Slater’s systemic vulnerability", ok:true, why:"Right. Without mass pressure, security threats and scarce resources together, elites had less reason to build capable institutions. Their 2005 article explains exactly this Northeast–Southeast Asian contrast."},
-     {t:"Rostow’s stages: they had not reached take-off", why:"Stages don’t explain institutional quality."},
-     {t:"Dependency: ties to the core blocked them", why:"Taiwan was at least as tied to the core."},
-     {t:"Cultural differences in work ethic between the regions", why:"The lesson warns against untested cultural claims. The systemic vulnerability argument is about political conditions."}]},
-   {id:"e4u14-q24", lesson:"e4u14-l3", level:1, q:"In Williamson’s original Washington Consensus, which reform was NOT on the list?", options:[
-     {t:"Freeing short-term capital flows", ok:true, why:"Right: full liberalization of short-term capital flows was not on it. He listed openness to foreign direct investment only."},
-     {t:"Fiscal discipline", why:"Item 1 on the list."},
-     {t:"Privatization of state enterprises", why:"Item 8 on the list."},
-     {t:"Trade liberalization", why:"Item 6 on the list."}]},
-   {id:"e4u14-q25", lesson:"e4u14-l3", level:2, q:"What is Rodrik’s “one economics, many recipes” argument?", options:[
-     {t:"Common principles, but different policies for each country", ok:true, why:"Right. Sound economic principles can be met through very different policies, so countries should diagnose their own binding constraints. It rejects a single blueprint while keeping common principles."},
-     {t:"All countries should follow the same ten reforms in the same order", why:"That is closer to how the Washington Consensus was often applied."},
-     {t:"Economics is irrelevant to development", why:"Rodrik says the opposite: the principles matter, the policies vary."},
-     {t:"China’s model should be copied everywhere", why:"Rodrik is skeptical of any universal model."}]},
-   {id:"e4u14-q26", lesson:"e4u14-l3", level:2, q:"How did Robert Wade read *The East Asian Miracle* in 1996?", options:[
-     {t:"As “paradigm maintenance” by the World Bank", ok:true, why:"Right. The report acknowledged industrial policy, under Japanese pressure, but kept the market-friendly framework. Wade analyzed the politics behind it."},
-     {t:"As proof that free markets alone explain East Asia", why:"Wade argued for a governed market, not free markets alone."},
-     {t:"As a study of China’s reforms", why:"China was not among the eight economies studied."},
-     {t:"As a critique of Japan’s aid", why:"His argument was about the World Bank’s framework."}]},
-   {id:"e4u14-q27", lesson:"e4u14-l3", level:3, q:"Oluwaseun’s government plans subsidies for a new electronics industry. Drawing on the developmental state literature, which design is most likely to win scholars’ approval?", options:[
-     {t:"Support tied to performance targets, run by a capable agency", ok:true, why:"Right: targets such as exports or productivity, and an agency that can withdraw support. Amsden and Evans stress discipline and bureaucratic capacity, not subsidies alone."},
-     {t:"Open-ended subsidies to whichever firms are politically connected", why:"That risks the capture Evans and others warn against."},
-     {t:"Permanent protection from all imports", why:"East Asian states pushed firms to compete in export markets."},
-     {t:"No conditions, because markets will discipline firms automatically", why:"The debate is about how states create discipline when protection removes market pressure."}]},
+   {id:"e4u14-q19", lesson:"e4u14-l3", level:1, q:"A country has a **comparative advantage** in a good when…", options:[
+     {t:"it can make more of the good than any other country", why:"That is absolute advantage."},
+     {t:"its opportunity cost is lower than its partner’s", ok:true, why:"Right: its opportunity cost of making the good is lower than its trading partner’s. Trade based on comparative advantage can benefit both partners."},
+     {t:"it exports more of the good than it imports", why:"Trade flows can reflect comparative advantage, but the definition is about opportunity cost."},
+     {t:"its government subsidizes the good", why:"Subsidies can make a good cheap, but comparative advantage is about real costs of production."}]},
+   {id:"e4u14-q20", lesson:"e4u14-l3", level:2, q:"Mei says: “Country X is better than Country Y at making both cloth and computers. So X can’t gain from trading with Y.” What is the correction?", options:[
+     {t:"She is right; trade only helps when each country is better at one good", why:"Ricardo showed the opposite: what matters is relative cost, not absolute ability."},
+     {t:"X should stop making both goods", why:"Specializing means making more of one good, not stopping production altogether."},
+     {t:"Y will refuse to trade, because it is worse at both", why:"Y also gains by specializing where its opportunity cost is lower."},
+     {t:"X can still gain by specializing where its advantage is greatest", ok:true, why:"Right. X should make the good where its advantage is greatest and import the other. Opportunity costs differ, so both can gain at a price between them."}]},
+   {id:"e4u14-q21", lesson:"e4u14-l3", level:1, q:"The Heckscher–Ohlin model predicts that a labor-abundant country will export…", options:[
+     {t:"goods that use a lot of labor, such as garments", ok:true, why:"Right. Countries export goods that use their abundant factors intensively."},
+     {t:"goods that use a lot of capital, such as aircraft", why:"That is what a capital-abundant country would export."},
+     {t:"only raw materials", why:"The model is about factor intensity, not raw versus processed goods."},
+     {t:"the same goods it imports", why:"Intra-industry trade is explained by Krugman’s new trade theory, not Heckscher–Ohlin."}]},
+   {id:"e4u14-q22", lesson:"e4u14-l3", level:2, q:"In the standard model of a small country, what happens when it **removes** a tariff on shoes?", options:[
+     {t:"Domestic shoemakers gain and buyers lose", why:"The reverse: the price falls, so buyers gain and shoemakers lose."},
+     {t:"Buyers gain more than producers and the treasury lose", ok:true, why:"Right, so the country gains overall. The deadweight loss of the tariff disappears; the losers are concentrated among shoemakers."},
+     {t:"Nobody gains, because the money just moves abroad to foreign firms", why:"Buyers pay less for shoes; the national gain is the deadweight loss recovered."},
+     {t:"The world price of shoes rises", why:"A small country can’t move the world price."}]},
+   {id:"e4u14-q23", lesson:"e4u14-l3", level:3, q:"Tomás compares a 25% tariff on imported cars with a quota that produces the same rise in car prices. Licenses for the quota are given free to a few importers. What is the main difference?", options:[
+     {t:"The quota raises car prices more than the tariff does", why:"By assumption both raise prices by the same amount."},
+     {t:"The tariff protects domestic carmakers; the quota does not", why:"Both raise the domestic price, so both protect domestic carmakers."},
+     {t:"The tariff earns revenue for the state; the quota gives that gap to license holders", ok:true, why:"Right. With free licenses the treasury gives the money away as a quota rent."},
+     {t:"The quota has no deadweight loss, because no tax is collected", why:"Both create deadweight losses, because both raise the price and cut trade."}]},
+   {id:"e4u14-q24", lesson:"e4u14-l3", level:2, q:"A large rice exporter bans exports. What is the most likely effect on importing countries?", options:[
+     {t:"Lower world rice prices, because more rice stays in the market", why:"Rice that stays at home is removed from the world market, so world supply falls."},
+     {t:"No effect, because demand for rice is elastic", why:"Demand for staple food is inelastic, which makes the price effect larger, not smaller."},
+     {t:"Higher world rice prices, sharply so because demand for staples is inelastic", ok:true, why:"Right. Less supply on the world market and inelastic demand mean a big price rise for importers."},
+     {t:"Higher prices only inside the exporting country", why:"An export ban usually lowers prices at home and raises them abroad."}]},
+   {id:"e4u14-q25", lesson:"e4u14-l3", level:3, q:"A government plans tariffs on imported steel to protect its steel mills. Its car and machinery makers buy much of that steel. What should an analyst point out?", options:[
+     {t:"The tariff helps everyone in the steel value chain", why:"It helps steel mills but raises costs for firms that use steel."},
+     {t:"Steel-using industries face higher costs and may lose more", ok:true, why:"Right: higher costs for steel users may cost more jobs and exports than the mills gain. In value chains a tariff on an input is a tax on the industries that use it; studies weigh both effects."},
+     {t:"The tariff will be paid entirely by foreign steelmakers, not buyers", why:"Importers pay the tariff, and much of the cost usually reaches domestic buyers."},
+     {t:"Tariffs on inputs have no effect on exports", why:"Higher input costs make exports less competitive."}]},
+   {id:"e4u14-q26", lesson:"e4u14-l3", level:1, q:"Which work argues that rich countries protected their own industries while developing, then urged free trade on others?", options:[
+     {t:"Rodrik, *The Globalization Paradox* (2011)", why:"Rodrik argues that hyperglobalization clashes with democracy and national sovereignty."},
+     {t:"Ricardo, *On the Principles of Political Economy and Taxation* (1817)", why:"Ricardo set out comparative advantage, the core of the case for trade."},
+     {t:"Waring, *If Women Counted* (1988)", why:"Waring wrote about unpaid work left out of national accounts."},
+     {t:"Chang, *Kicking Away the Ladder* (2002)", ok:true, why:"Right. Chang’s title names the argument."}]},
+   {id:"e4u14-q27", lesson:"e4u14-l3", level:2, q:"Opening to trade raises a country’s total income but closes factories in two regions. What is the **compensation principle**?", options:[
+     {t:"Winners gain enough that they could compensate the losers", ok:true, why:"Right: the winners could compensate the losers and still be better off. Whether governments actually compensate losers, for example through retraining or regional aid, is a political choice."},
+     {t:"A WTO rule that exporters must pay importers’ losses", why:"No such WTO rule exists."},
+     {t:"The rule that tariffs must be removed when losers are compensated", why:"The principle is about whether gains exceed losses, not a rule about tariffs."},
+     {t:"The claim that nobody loses from trade", why:"The principle starts from the fact that some do lose."}]},
    /* ---- Lesson 4 ---- */
-   {id:"e4u14-q28", lesson:"e4u14-l4", level:1, q:"The OECD published preliminary data. How much official development assistance did DAC members provide in 2025?", options:[
-     {t:"US$174.3 billion, 23.1% less than in 2024", ok:true, why:"Right: the largest annual contraction on record."},
-     {t:"US$174.3 billion, 23.1% more than in 2024", why:"It was a fall, not a rise."},
-     {t:"US$2.3 trillion", why:"That is far above any ODA total."},
-     {t:"US$29.1 billion", why:"That is Germany’s ODA, the largest single DAC provider in 2025."}]},
-   {id:"e4u14-q29", lesson:"e4u14-l4", level:1, q:"Which author contrasted aid “planners” with “searchers”?", options:[
-     {t:"William Easterly", ok:true, why:"Right, in *The White Man’s Burden* (2006)."},
-     {t:"Jeffrey Sachs", why:"Sachs argued for a planned big push."},
-     {t:"Dambisa Moyo", why:"Moyo argued for phasing out aid to African governments."},
-     {t:"Esther Duflo", why:"Duflo is known for randomized trials."}]},
-   {id:"e4u14-q30", lesson:"e4u14-l4", level:1, q:"Which of these is one of the five principles of the Paris Declaration (2005)?", options:[
-     {t:"Harmonization", ok:true, why:"Right. The five are ownership, alignment, harmonization, managing for results and mutual accountability."},
-     {t:"Tied procurement", why:"The aid effectiveness agenda sought to reduce tied aid."},
-     {t:"Structural adjustment", why:"That was 1980s–90s lending conditionality, not a Paris principle."},
-     {t:"Non-interference", why:"That is a principle of South–South cooperation, not of the Paris Declaration."}]},
-   {id:"e4u14-q31", lesson:"e4u14-l4", level:2, q:"A ministry of health in a low-income country hosts 40 donor missions a year, each with its own reporting rules. Which Paris principle are the donors failing most clearly?", options:[
-     {t:"Harmonization", ok:true, why:"Right. Donors coordinating and simplifying their procedures is harmonization."},
-     {t:"Managing for results", why:"Possibly too, but the problem described is duplication among donors."},
-     {t:"Ownership", why:"Ownership is about who sets the strategy."},
-     {t:"Mutual accountability", why:"That is about donors and recipients holding each other to commitments."}]},
-   {id:"e4u14-q32", lesson:"e4u14-l4", level:1, q:"For what did Banerjee, Duflo and Kremer receive the 2019 economics Nobel prize?", options:[
-     {t:"Their experimental approach to alleviating global poverty", ok:true, why:"Right: the prize motivation."},
-     {t:"Studies of how institutions are formed and affect prosperity", why:"That was the 2024 prize, to Acemoglu, Johnson and Robinson."},
-     {t:"Contributions to welfare economics", why:"That was Amartya Sen’s 1998 prize."},
-     {t:"Analysis of consumption, poverty and welfare", why:"That was Angus Deaton’s 2015 prize."}]},
-   {id:"e4u14-q33", lesson:"e4u14-l4", level:2, q:"In a trial, 60% of households in randomly chosen treatment villages used clean cookstoves, against 45% in control villages. What is the estimated effect?", options:[
-     {t:"15 percentage points", ok:true, why:"Right: 60 − 45 = 15 percentage points, attributable to the program in this setting because of random assignment."},
-     {t:"60%", why:"That is the treatment group’s rate, not the effect."},
-     {t:"33%", why:"That is the relative increase (15 ÷ 45), which should be labeled as such."},
-     {t:"105 percentage points", why:"That adds the two groups; the effect is the difference."}]},
-   {id:"e4u14-q34", lesson:"e4u14-l4", level:3, q:"A minister wants to copy a program that worked in a well-run NGO trial in another country. Which question, raised by critics such as Deaton and Cartwright, should come first?", options:[
-     {t:"Do the conditions that made it work exist here, at scale?", ok:true, why:"Right: why did it work there, and would it work here, at scale and run by government? That is the external-validity problem: the trial shows an effect in one setting, not everywhere."},
-     {t:"Was the original trial randomized?", why:"It was; the question is whether the result travels."},
-     {t:"Can we skip evaluation because the trial proved it works?", why:"Critics argue for local testing, especially at scale."},
-     {t:"Did the trial use enough decimal places?", why:"Precision isn’t the main problem; context is."}]},
-   {id:"e4u14-q35", lesson:"e4u14-l4", level:2, q:"What did the Busan Partnership (2011) say about South–South providers such as China, India and Brazil?", options:[
-     {t:"Its principles were a reference for them on a voluntary basis", ok:true, why:"Right. This brought them into the framework without binding them to DAC-style commitments."},
-     {t:"They were required to join the DAC", why:"No such requirement exists."},
-     {t:"They were excluded from the forum", why:"They took part; the outcome document addressed them."},
-     {t:"Their aid would be counted as ODA from 2012", why:"Busan did not change ODA rules."}]},
-   {id:"e4u14-q36", lesson:"e4u14-l4", level:3, q:"Ana must present the debate on China’s development finance neutrally in a seminar. Which framing does that best?", options:[
-     {t:"Recipients value its speed; critics cite poor transparency; researchers compare it with DAC donors", ok:true, why:"Right. Recipients often value its speed, infrastructure and fewer policy conditions. Critics point to limited transparency and loans tied to Chinese firms. Researchers stress comparing it with DAC donors on the same measures. These are attributed positions plus a methodological point, with no side taken."},
-     {t:"China’s finance is a debt trap designed to seize assets, as critics and many Western governments have shown", why:"That is one contested claim; Unit 16 shows the evidence is disputed. Presenting it as fact is not neutral."},
-     {t:"China’s finance is purely generous and serves no strategic goals of any kind", why:"That is also one-sided; all providers pursue interests."},
-     {t:"There is no information about China’s finance at all", why:"Researchers such as AidData estimate it from project records."}]},
+   {id:"e4u14-q28", lesson:"e4u14-l4", level:1, q:"Where are remittances from workers abroad recorded in the balance of payments?", options:[
+     {t:"In the financial account, as direct investment", why:"Direct investment is a lasting stake in a firm; remittances are transfers."},
+     {t:"In the current account, as secondary income", ok:true, why:"Right. Transfers such as remittances and aid are secondary income."},
+     {t:"In the capital account, as debt forgiveness", why:"The capital account covers items such as debt forgiveness; remittances are current transfers."},
+     {t:"They are not recorded, because they are private", why:"Private transactions across borders are exactly what the BoP records."}]},
+   {id:"e4u14-q29", lesson:"e4u14-l4", level:2, q:"Country T has a current account deficit of 6% of GDP. What must be true, apart from errors and omissions?", options:[
+     {t:"Its exports must have fallen since last year", why:"A deficit can arise from strong imports, high investment or income payments, not only falling exports."},
+     {t:"Its central bank must be printing money to pay for imports", why:"Nothing in the BoP identity requires that."},
+     {t:"It is borrowing abroad or selling assets, net, worth about 6% of GDP", ok:true, why:"Right. The financial account mirrors the current account: the country borrows from foreigners or sells them assets."},
+     {t:"It must have a trade surplus with every partner", why:"The overall deficit means the opposite on balance; bilateral balances can vary."}]},
+   {id:"e4u14-q30", lesson:"e4u14-l4", level:2, q:"The rupiah moves from 15,000 to 16,500 per US dollar. Which statement is correct?", options:[
+     {t:"The rupiah appreciated by 10%", why:"More rupiah per dollar means the rupiah buys fewer dollars: it depreciated."},
+     {t:"The dollar depreciated against the rupiah", why:"The dollar now buys more rupiah, so it appreciated."},
+     {t:"Nothing changed in value, only the way the rate is quoted", why:"The rate itself moved; the currencies’ values changed relative to each other."},
+     {t:"The dollar rose 10%; the rupiah fell about 9%", ok:true, why:"Right: the dollar appreciated by 10% and the rupiah depreciated by about 9%. 1,500 ÷ 15,000 = 10% for the dollar; the rupiah’s dollar value fell from 1/15,000 to 1/16,500, about 9.1%."}]},
+   {id:"e4u14-q31", lesson:"e4u14-l4", level:1, q:"Which force would usually make a floating currency **appreciate**?", options:[
+     {t:"Higher inflation than in partner countries", why:"Higher inflation erodes purchasing power and tends to weaken a currency."},
+     {t:"A sharp fall in the price of the country’s main export", why:"Less foreign demand for the currency tends to weaken it."},
+     {t:"A rise in interest rates at home relative to abroad", ok:true, why:"Right. Higher returns attract investors, who must buy the currency."},
+     {t:"Investors’ fear of a political crisis", why:"Fear usually makes investors sell the currency."}]},
+   {id:"e4u14-q32", lesson:"e4u14-l4", level:2, q:"Kenji says: “Our currency fell 20%. That is bad for everyone.” Which reply is most accurate?", options:[
+     {t:"It helps exporters, hurts importers and raises foreign-currency debts", ok:true, why:"Right: it also raises the burden of any debts owed in foreign currency. Who gains and who loses depends on what people sell, buy and owe."},
+     {t:"It helps everyone in the country, because exports become cheaper for foreign buyers", why:"Importers and foreign-currency borrowers lose."},
+     {t:"It affects only foreign tourists", why:"It affects import prices, inflation, exporters and debtors at home."},
+     {t:"It has no effect on prices at home", why:"Imported goods become more expensive in local currency, which pushes up inflation."}]},
+   {id:"e4u14-q33", lesson:"e4u14-l4", level:1, q:"How does a central bank defend a pegged exchange rate when people are selling its currency?", options:[
+     {t:"It sells its own currency and buys dollars", why:"That would push its currency down further."},
+     {t:"It buys its own currency with reserves", ok:true, why:"Right: it buys its own currency with foreign-exchange reserves, and may raise interest rates. Higher rates make holding the currency more attractive."},
+     {t:"It cuts interest rates to encourage borrowing", why:"Lower rates would make the currency less attractive."},
+     {t:"It asks the IMF to set a new rate", why:"The IMF lends and advises, but it does not set members’ exchange rates."}]},
+   {id:"e4u14-q34", lesson:"e4u14-l4", level:3, q:"Fatima studies a country in the mid-1990s. It has a fixed exchange rate and a current account deficit of 8% of GDP. Its banks borrow short-term in dollars to lend for property. Which risk should she highlight?", options:[
+     {t:"Deflation caused by households saving too much", why:"The country is saving too little relative to investment, not too much."},
+     {t:"A trade war with its neighbors over its exports", why:"Nothing in the profile points to trade disputes."},
+     {t:"A speculative attack, then dollar debts swelling as the currency falls", ok:true, why:"Right. This is close to Thailand’s position before July 1997: short-term foreign-currency debt plus a peg and a large deficit."},
+     {t:"A lasting rise in the currency’s value as capital flows in", why:"Large deficits funded by short-term debt usually lead to pressure for a fall, not a rise."}]},
+   {id:"e4u14-q35", lesson:"e4u14-l4", level:2, q:"Which statement about the 1997–98 Asian crisis is supported by the IMF’s own later review?", options:[
+     {t:"The crisis was caused only by speculators, not by any weakness in the countries", why:"The IMF pointed to domestic weaknesses such as unhedged short-term foreign borrowing."},
+     {t:"The IMF’s programs were flawless", why:"The IMF said its advice “was not flawless”."},
+     {t:"Capital controls were the IMF’s main recommendation", why:"Malaysia imposed controls outside an IMF program."},
+     {t:"The programs’ initial fiscal targets were, in hindsight, too tight", ok:true, why:"Right. The IMF accepted that fiscal easing should have come earlier."}]},
+   {id:"e4u14-q36", lesson:"e4u14-l4", level:3, q:"Dmitri argues: “Country S’s large current account surplus proves it is economically stronger than Country D, which runs a deficit.” What is the best critique?", options:[
+     {t:"A surplus shows S saves more than it invests, not that it is stronger", ok:true, why:"Right: D may be borrowing to finance productive investment. By the saving–investment identity, balances reflect saving and investment choices, not strength as such."},
+     {t:"Surpluses are always a sign of weakness", why:"Neither surpluses nor deficits are good or bad in themselves."},
+     {t:"Current accounts can’t be compared between countries of different sizes", why:"They can, usually as a share of GDP."},
+     {t:"D’s deficit must mean S is cheating in trade", why:"Overall balances reflect saving and investment, not any partner’s conduct."}]},
    /* ---- Lesson 5 ---- */
-   {id:"e4u14-q37", lesson:"e4u14-l5", level:1, q:"What did Acemoglu, Johnson and Robinson use to separate the effect of institutions from the effect of income in their 2001 article?", options:[
-     {t:"Historical death rates of European settlers", ok:true, why:"Right: in the colonies. Settler mortality shaped the type of colony and its institutions, but should not affect income today directly, they argued."},
-     {t:"Randomized trials in former colonies", why:"Institutions can’t be randomized; they used history."},
-     {t:"Surveys of business confidence in former colonies", why:"They used historical data on settler mortality."},
-     {t:"The HDI", why:"The outcome was income per person, and the HDI didn’t exist for the colonial period."}]},
-   {id:"e4u14-q38", lesson:"e4u14-l5", level:1, q:"For what did Acemoglu, Johnson and Robinson receive the 2024 economics Nobel prize?", options:[
-     {t:"Studies of how institutions are formed and affect prosperity", ok:true, why:"Right: the prize motivation."},
-     {t:"Their experimental approach to alleviating poverty", why:"That was the 2019 prize."},
-     {t:"Measuring global poverty", why:"Not the prize motivation."},
-     {t:"Theories of international trade", why:"Not the prize motivation."}]},
-   {id:"e4u14-q39", lesson:"e4u14-l5", level:2, q:"Which critique argues that settlers brought skills and schooling as well as institutions, so settler mortality can’t isolate the effect of institutions?", options:[
-     {t:"The human capital critique (Glaeser and others)", ok:true, why:"Right: Glaeser and co-authors (2004). If settlers carried human capital, the same historical variable affects both."},
-     {t:"Albouy’s 2012 critique of the settler mortality data", why:"Albouy questioned how the mortality data were assembled."},
-     {t:"Sachs’s geography critique", why:"Sachs stressed disease, soils and location."},
-     {t:"Piketty’s r > g", why:"That is about wealth concentration within countries."}]},
-   {id:"e4u14-q40", lesson:"e4u14-l5", level:2, q:"On the elephant curve for 1988–2008, which group is at the dip near the 80th global percentile?", options:[
-     {t:"Many in rich countries’ lower middle class", ok:true, why:"Right, together with some weak performers, though Corlett (2016) warns that the point mixes different countries."},
-     {t:"The global top 1%", why:"They are at the rising trunk on the far right."},
-     {t:"The rising middle classes of China and other Asian economies", why:"They are at the high point in the middle."},
-     {t:"The world’s poorest", why:"They are at the far left."}]},
-   {id:"e4u14-q41", lesson:"e4u14-l5", level:1, q:"In Piketty’s shorthand r > g, what are r and g?", options:[
-     {t:"The return on capital and the growth rate of the economy", ok:true, why:"Right. When r exceeds g, inherited wealth tends to grow faster than incomes from work."},
-     {t:"The rate of inflation and government spending", why:"Neither is what the symbols stand for."},
-     {t:"Remittances and grants", why:"No; r is the return on capital."},
-     {t:"The poverty rate and the Gini coefficient", why:"Those are inequality and poverty measures, not Piketty’s r and g."}]},
-   {id:"e4u14-q42", lesson:"e4u14-l5", level:3, q:"Dmitri writes: “Confucian culture explains East Asia’s growth.” Which reply best reflects the lesson?", options:[
-     {t:"Test it: name a measured trait and a mechanism, and compare other explanations", ok:true, why:"Right. Weber once used Confucianism to explain stagnation; when the same culture explains opposite outcomes, it may be explaining neither. A cultural claim needs a measured, changeable trait and a mechanism, tested against institutional and policy explanations."},
-     {t:"Culture can never matter for development, so the claim should be dropped from the paper", why:"Some cultural traits, such as trust, have been measured and linked to outcomes; the issue is how to study them."},
-     {t:"He is right because the region grew fast", why:"Correlation with growth doesn’t establish a cultural cause."},
-     {t:"Culture is fixed by geography", why:"That conflates two different explanations."}]},
-   {id:"e4u14-q43", lesson:"e4u14-l5", level:2, q:"Using the rule of 70, about how long does it take income per person to double at 7% growth a year?", options:[
-     {t:"About 10 years", ok:true, why:"Right: 70 ÷ 7 = 10."},
-     {t:"About 7 years", why:"That divides 70 by 10, not by 7."},
-     {t:"About 14 years", why:"That is 100 ÷ 7, which ignores compounding."},
-     {t:"About 49 years", why:"That multiplies 7 by 7."}]},
-   {id:"e4u14-q44", lesson:"e4u14-l5", level:3, q:"Priya argues in a seminar that Botswana proves institutions matter more than geography. What would make her argument strongest?", options:[
-     {t:"A mechanism, a comparison with a similar neighbor, and replies to counter-arguments", ok:true, why:"Right: it names the mechanism (how its institutions shaped decisions about diamond revenue), makes a comparison, and answers the resource and inequality counter-arguments, following the lesson’s steps."},
-     {t:"Noting that Botswana is landlocked and stopping there", why:"That only rules out one simple geographic story."},
-     {t:"Citing the 2024 Nobel prize as proof", why:"A prize recognizes research; it doesn’t settle a specific case."},
-     {t:"Arguing that Botswana’s people are naturally more honest than people in neighboring states", why:"An untestable national-character claim, which the lesson warns against."}]},
-   {id:"e4u14-q45", lesson:"e4u14-l5", level:1, q:"Which statement about global inequality is most accurate?", options:[
-     {t:"Gaps between countries mostly widened until about 2000, then began to narrow", ok:true, why:"Right: for most of the last two centuries the gap widened (Pritchett’s “divergence, big time”), but since about 2000 many poorer countries have grown faster than rich ones."},
-     {t:"Inequality between countries has fallen steadily since 1800", why:"Between-country gaps grew for most of that period."},
-     {t:"Global inequality means only inequality within countries", why:"It can mean between countries, within them, or among all the world’s people."},
-     {t:"The elephant curve shows that everyone gained equally from globalization since 1988", why:"It shows very unequal gains across the distribution."}]}
+   {id:"e4u14-q37", lesson:"e4u14-l5", level:1, q:"How often is the IMF’s World Economic Outlook database updated?", options:[
+     {t:"Every month", why:"The WEO is a twice-yearly product; other IMF data are monthly."},
+     {t:"Twice a year, in April and October", ok:true, why:"Right, with the report of the same name."},
+     {t:"Once every five years", why:"That is closer to the cycle of ICP price rounds."},
+     {t:"Only when a country asks for a loan", why:"The WEO covers all members on a fixed schedule."}]},
+   {id:"e4u14-q38", lesson:"e4u14-l5", level:2, q:"Real GDP per person grows from 2,000 to 2,600 over 6 years. Which is the best statement of its average annual growth?", options:[
+     {t:"5% a year (30% ÷ 6)", why:"Simple division ignores compounding and overstates the rate."},
+     {t:"30% a year", why:"30% is the total rise over six years."},
+     {t:"About 4.5% a year", ok:true, why:"Right, compounded: 1.3 to the power 1/6 is about 1.045."},
+     {t:"About 1.3% a year", why:"1.3 is the ratio of the two values, not a growth rate."}]},
+   {id:"e4u14-q39", lesson:"e4u14-l5", level:2, q:"Sione wants to show how much real output per person grew in one country between 2015 and 2025. Which series should he use?", options:[
+     {t:"GDP per person in current US dollars", why:"Current dollars mix real growth with inflation and exchange-rate moves."},
+     {t:"GDP per person at constant prices (real)", ok:true, why:"Right. Constant-price series remove price changes."},
+     {t:"The consumer price index", why:"The CPI tracks prices, not output."},
+     {t:"Total GDP in current local currency", why:"Nominal totals include inflation and population growth."}]},
+   {id:"e4u14-q40", lesson:"e4u14-l5", level:1, q:"What is a **data vintage**?", options:[
+     {t:"A dataset covering years that are more than a decade old", why:"Vintage refers to the release, not the age of the years covered."},
+     {t:"A projection for future years", why:"Projections are part of a release, but vintage means the release itself."},
+     {t:"One release of a dataset, which may later be revised", ok:true, why:"Right. Always note the edition or update date."},
+     {t:"Data from before the Second World War", why:"Vintage in statistics means a release, not a historical period."}]},
+   {id:"e4u14-q41", lesson:"e4u14-l5", level:3, q:"Lucía’s table takes a country’s 2025 GDP from the April 2026 WEO and its 2026 GDP from the October 2026 WEO. It calls the difference “growth in 2026”. What is wrong?", options:[
+     {t:"Nothing is wrong, because both figures come from the IMF", why:"Same institution, different vintages; the gap may be partly a revision."},
+     {t:"She mixed vintages; part of the “growth” may be a revision", ok:true, why:"Right. The 2025 figure may have been revised between April and October. Take both years from the same edition."},
+     {t:"The WEO reports only growth rates, not GDP levels", why:"It reports both; GDP levels are a core WEO series."},
+     {t:"She should have used PPP instead of market rates", why:"The unit matters, but the main error is mixing editions."}]},
+   {id:"e4u14-q42", lesson:"e4u14-l5", level:2, q:"In 2023 Bangladesh’s GDP per person in current dollars fell, while real GDP per person rose. Which conclusion is correct?", options:[
+     {t:"Bangladesh’s economy shrank in 2023", why:"Real output per person rose; only its dollar value fell."},
+     {t:"The fall was caused by unusually fast population growth in 2023", why:"Both series are per person, so population can’t explain the gap between them."},
+     {t:"The taka strengthened against the dollar", why:"A stronger taka would have raised the dollar value."},
+     {t:"The taka depreciated, so output was worth fewer dollars", ok:true, why:"Right: the fall in dollar terms mostly reflects the taka’s depreciation, not lower output. Converting the same output at a weaker exchange rate gives fewer dollars."}]},
+   {id:"e4u14-q43", lesson:"e4u14-l5", level:3, q:"A headline says: “Bangladesh is now richer than India.” Using the lesson’s figures, what is the most careful judgment?", options:[
+     {t:"True for one measure and edition; India leads at PPP", ok:true, why:"Right: true only for one measure, one edition and a projected year. It holds for IMF market-rate projections for 2026, but India is about a fifth ahead at PPP. Name the measure, the source, the vintage and the year, and note that averages say nothing about typical households."},
+     {t:"True by every measure and in every source", why:"At PPP India is ahead; at market rates the two have swapped places more than once."},
+     {t:"False by every measure and in every source", why:"At market rates, in the IMF’s October 2026 projections, Bangladesh edges ahead in 2026."},
+     {t:"Impossible to judge, because the two countries use different currencies", why:"Market rates and PPP exist precisely to make such comparisons."}]},
+   {id:"e4u14-q44", lesson:"e4u14-l5", level:1, q:"Using the rule of 70, how long does it take an income growing at 5% a year to double?", options:[
+     {t:"About 7 years", why:"That would need 10% a year."},
+     {t:"About 14 years", ok:true, why:"Right. 70 ÷ 5 = 14."},
+     {t:"About 20 years", why:"That is the doubling time at 3.5%."},
+     {t:"About 35 years", why:"That is the doubling time at 2%."}]},
+   {id:"e4u14-q45", lesson:"e4u14-l5", level:2, q:"A country rebases its national accounts and its measured GDP jumps by 40% overnight. What should an analyst conclude?", options:[
+     {t:"The economy grew by 40% that year", why:"Rebasing changes the measurement, not what was produced."},
+     {t:"The old figures were invented", why:"Rebasing updates the base year and coverage; the old figures were based on older information."},
+     {t:"The statistics were updated; compare growth only within the new series", ok:true, why:"Right: the measured size of the economy changed because the statistics were updated. Ratios to GDP (debt, tax, aid) also change, so use the rebased series consistently."},
+     {t:"The country’s currency appreciated by 40% against the US dollar overnight", why:"Rebasing is about national accounts, not the exchange rate."}]}
   ]
 });

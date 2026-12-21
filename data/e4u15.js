@@ -1,6 +1,6 @@
-/* International Studies · Unit 16 · International political economy: trade, money and finance */
+/* International Studies · Unit 15 · International political economy: trade, money and finance */
 ICA.addUnit({
-  id:"e4u15", track:"e4", n:16, title:"International political economy: trade, money and finance", icon:"💱",
+  id:"e4u15", track:"e4", n:15, title:"International political economy: trade, money and finance", icon:"💱",
   blurb:"This unit covers international political economy at seminar level. It shows how scholars study power in the world economy, from Susan Strange’s structural power to hegemonic stability and the Open Economy Politics debate. It covers the trade regime from GATT to a WTO without an appeals court, mega-regional agreements and the tariff shifts of 2025–2026. It covers the dollar, exchange rates, the IMF and financial crises. It covers global value chains and geoeconomics. It ends with sovereign debt, development banks, China’s lending and the 2025 Seville conference. All of it is told neutrally and dated.",
   goals:[
     "Explain how IPE studies power in the world economy. Use Strange’s structural power, the three traditions and the hegemonic stability debate",
@@ -675,7 +675,7 @@ ICA.addUnit({
         ["Hambantota port: in 2017 Sri Lanka leased it to a Chinese firm for 99 years","Sri Lanka’s government had proposed the port; the lease raised money that helped pay other debts (Brautigam and Rithmire, 2021)"],
         ["Opaque contracts and collateral give leverage","Lee Jones and Shahar Hameiri (Chatham House, 2020): recipient governments drive many projects"]
       ]},
-      "A careful position separates questions. Was lending opaque and sometimes costly? Much evidence says yes. Was it designed to seize strategic assets? The evidence for that is weak. China’s government rejects the label and points to its part in the G20 debt initiatives. Unit 15 discusses China among [[non-dac-donors|non-DAC donors]]."
+      "A careful position separates questions. Was lending opaque and sometimes costly? Much evidence says yes. Was it designed to seize strategic assets? The evidence for that is weak. China’s government rejects the label and points to its part in the G20 debt initiatives. Unit 16 discusses China among [[non-dac-donors|non-DAC donors]]."
     ]},
     {h:"Financing for development: from Monterrey to Seville", body:[
       "The UN’s [[financing-for-development|Financing for Development]] process brings all the money questions together. They are aid, tax, trade, debt and the international financial system. Its conferences produced the Monterrey Consensus (2002), the Doha Declaration (2008) and the Addis Ababa Action Agenda (2015).",

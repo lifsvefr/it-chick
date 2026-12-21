@@ -1,2280 +1,2252 @@
-/* International Studies · Migration Studies Unit 3 (e2u11; moved from the Social Science Primers, Dec 2026) · Borders, rights and governance (redone Dec 2026: 12 lessons, one idea each) */
+/* Social Science Primers · History · Unit 11 (e2u11) · The modern world: revolutions, industry and global trade (Dec 2026: 12 lessons, one idea each) */
 ICA.addUnit({
-  id:"e2u11", track:"e4", n:26, title:"Borders, rights and governance", icon:"🛂",
-  blurb:"The rules that decide who may move, stay and belong. What borders do, and how passports and visas work. How citizenship is passed on at birth or gained later. Who counts as a refugee, the rule against sending people back to danger, and how an asylum claim is decided. What happens after protection, and the debates about border security. Then migrant workers’ rights, free movement between countries and the money migrants send home. The debates on each are told fairly. Practice calculations use the Formula Lab practice sheet.",
+  id:"e2u11", track:"e2", n:11, title:"The modern world: revolutions, industry and global trade", icon:"⚙️",
+  blurb:"Twelve lessons on how the world became connected between about 1400 and 1914. Follow the voyages that linked the oceans, the Columbian Exchange and its terrible death toll, and the great empires of the time. Learn the scale and human cost of the Atlantic slave trade. See how enslaved people resisted and how slavery ended. Then meet new ideas in science and politics, the age of revolutions, and the factories of the Industrial Revolution. Last come nationalism, the new empires and the first globalization.",
   goals:[
-    "Explain what borders do, the right to leave and the power to admit, and where border control happens",
-    "Explain how passports and visas work, and read a passport index and a citizenship rule with care",
-    "Tell jus soli, jus sanguinis, naturalization, dual citizenship and denizenship apart, with examples from several regions",
-    "Apply the 1951 refugee definition and the wider regional definitions, explain non-refoulement, and follow an asylum claim to a decision",
-    "Describe the durable solutions for refugees, and give the main arguments about externalization and detention fairly",
-    "Describe migrant workers’ rights and sponsorship systems, compare free-movement areas, and work out what sending money home costs"
+    "Describe the voyages that connected the world after 1400 and the Columbian Exchange. Give the population collapse in the Americas as a range with its sources, and name who was responsible",
+    "Compare the main empires of the period in Asia, the Middle East, Africa and the Americas. Explain how American silver linked them",
+    "Give the scale of the Atlantic slave trade from the SlaveVoyages data. Describe the lives and resistance of enslaved people, and how slavery ended, including in Haiti",
+    "Explain the Scientific Revolution, the Enlightenment and the Atlantic revolutions. Ask who gained rights and who did not",
+    "Explain the debate about why industry began in Britain and how it spread. Describe how workers, reformers and socialists responded",
+    "Describe nationalism, the new empires of 1870–1914 and the fight against them. Explain the first globalization of trade and migration"
   ],
   read:[
-    {book:"imis", where:"Chapter 9 “Humanitarian Migration”, Chapter 20 “Migration Governance” and Chapter 22 “Citizenship & Migration”", note:"Open-access chapters by migration researchers. Read each after the matching lesson: the lessons build the background the chapters take for granted."},
-    {book:"wmr", where:"Part I (key data and information on migration and migrants)", note:"IOM’s 2026 report, launched in May 2026. Use it to check current figures on remittances, migrant workers and displacement."}
+    {book:"owh2", where:"Chapter 2 “Exchange in East Asia and the Indian Ocean”, Chapter 4 “The Islamic World”, Chapter 5 “Foundations of the Atlantic World”, Chapter 6 “Colonization and Economic Expansion”, Chapter 7 “Revolutions in Europe and North America”, Chapter 8 “Revolutions in Latin America”, Chapter 9 “Expansion in the Industrial Age” and Chapter 10 “Life and Labor in the Industrial World”", note:"The free OpenStax textbook, *World History Volume 2, from 1400*. Read each section after the matching lesson. The lessons add the scholarly debates and the latest estimates."}
   ],
   lessons:[
-  /* ===================== LESSON 1 · What borders do ===================== */
-  {id:"e2u11-l1", title:"What borders do: leaving, returning and entering", minutes:70,
-   hook:{q:"Under human rights law, which of these rights does every person have?", options:["To leave any country, including their own","To enter and live in any country they choose","To get a visa from any country they apply to","To live in a neighboring country without permission"], answer:0, reveal:"**The right to leave.** The Universal Declaration of Human Rights says everyone may leave any country and return to their own. But no treaty gives a general right to **enter** someone else’s country. Whether you may go there is, in most cases, up to that country. This lesson explains that puzzle, why states control entry, and where the checks happen."},
+  /* ===================== LESSON 1 · A world connecting ===================== */
+  {id:"e2u11-l1", title:"A world connecting: voyages and contact after 1400", minutes:80,
+   hook:{q:"In 1405, a fleet left the coast of China for the Indian Ocean. Roughly how many ships were in that first fleet, led by Admiral Zheng He?", options:["3 ships","17 ships","About 300 ships","About 3,000 ships"], answer:2, reveal:"**About 300 ships.** OpenStax *World History* gives 317 ships and about 27,000 people on the first voyage, in 1405. Columbus crossed the Atlantic 87 years later with three ships and about 90 sailors. Long-distance sea travel was not a European invention. This lesson looks at the many voyages that connected the world after 1400, and at the words we use to describe them."},
    goals:[
-     "Explain what a border is and why controlling entry is tied to sovereignty",
-     "Explain the right to leave and to return, and why there is no general right to enter",
-     "Describe the main arguments for more control and for more open borders",
-     "Say where border control happens: before travel, at the line and inside a country"
+     "Say what this unit covers and what historians mean by the “early modern” period",
+     "Describe the Indian Ocean trading world and Zheng He’s voyages (1405–1433)",
+     "Explain why Portugal and Spain sent ships into the Atlantic, with the main voyages in order",
+     "Explain why historians prefer “contact” to “discovery”, and rewrite a biased sentence"
    ],
    learn:[
-    {h:"A line, a filter and an institution", body:[
-      {lead:"Think of a large building with a reception desk. The walls mark where the building ends. The desk decides who comes in. Inside, there are rules about where each visitor may go and for how long. A state’s border does all three jobs."},
-      "A [[border]] is the place where one state’s territory ends and another’s begins. It is a **line** on a map. It is also a **filter**: it lets some people and goods through and stops others. And it is an **institution**: officers, laws, databases, fences and offices.",
-      "Borders are tied to [[sovereignty]]: a state’s final authority over its own territory ({{sovereignty}}). Deciding who may enter and stay is one of the oldest uses of that authority. Courts in many countries call it a basic power of the state.",
-      "That power has limits. States have signed treaties that restrict what they may do at their borders. They must let their own citizens come home. They may not send refugees back to persecution (Lesson 6 explains this rule). And [[human-rights|human rights]] law, such as the ban on torture and the rights of children, applies at the border too ({{human-rights-regime}}).",
-      {key:"A border is a line, a filter and an institution. Controlling it is a power of the state, and international law sets limits on that power."},
+    {h:"A giraffe at the Ming court", body:[
+      {lead:"In 1414, a gift arrived at the Ming court that no one in China had seen before: a giraffe."},
+      "The animal had probably come from East Africa. Envoys from Bengal presented it to the Yongle emperor in September 1414, according to the *Ming Veritable Records*. It reached China on ships linked to the fleets of Admiral Zheng He, whom you will meet in this lesson.",
+      "At court, many officials said the giraffe was a *qilin*, a gentle animal from Chinese legend that appears in times of good rule, and courtiers wrote many poems about it. The Yongle emperor himself refused the officials’ formal messages of congratulation, according to the historian Sally Church.",
+      "The giraffe was not native to Bengal. Church concludes that it came from Malindi, a port on the coast of today’s Kenya. In 1415, envoys from Malindi brought another giraffe, and later ones came from Aden (1419) and Mecca (1433).",
+      "So in the early 1400s, an African animal crossed the Indian Ocean to China as a diplomatic gift, decades before any European ship sailed around Africa. This lesson asks how the world’s oceans became connected, and who connected them."
+    ]},
+    {h:"From the old world of trade to one connected world", body:[
+      {lead:"In 1400, no one could sail around the world. By 1600, ships did it, and goods from every continent met in a few busy ports."},
+      "Unit 10 of the Social Science Primers showed how farming, cities, empires and trade routes grew over thousands of years. This unit, Unit 11, follows the next five centuries, from about 1400 to 1914. In those years the world’s regions became tightly connected for the first time. People, plants, diseases, silver and ideas crossed oceans. Huge empires rose. Millions of Africans were enslaved and shipped across the Atlantic. Revolutions spread new ideas about rights. Factories and steam engines changed how people worked. By 1914, a few powers ruled much of the world.",
+      "Historians often call the years from about 1450 to 1750 the [[early-modern-period|early modern period]]. The name comes from European history, and like every [[periodization|period label]] (Unit 9), it is only a convenience. The dates are not fixed, and the label fits some regions better than others. After about 1750, many historians speak of the **modern** period.",
+      {table:[["Lessons","Topic"],["1–3","Voyages, the Columbian Exchange and early modern empires"],["4–5","The Atlantic slave trade, resistance and abolition"],["6–7","New ideas and the age of revolutions"],["8–9","The Industrial Revolution and the movements it produced"],["10–12","Nationalism, the new imperialism and the first globalization"]]},
+      "Unit 12 then covers the 20th century. As in Unit 9, keep asking three questions about every account you read: who made it, what evidence it uses, and whose voices are missing.",
       {h:"Your turn 1"},
-      "Open your notes app. For each invented action by Country B, write **allowed** (B may decide this) or **not allowed** (international law forbids it), with one reason. The answers are at the start of the next part.",
-      {ol:[
-        "B decides to issue 5,000 work visas next year.",
-        "B stops one of its own citizens from flying home.",
-        "B asks tourists to show a return ticket on arrival.",
-        "B sends a woman who says she fears persecution straight back to the country she fled, without hearing her."
-      ]}
+      "Write one sentence in your notes: what do you think connected the world more, ships or ideas? Keep the sentence. You will come back to it in lesson 12."
     ]},
-    {h:"A right to leave, but no right to enter", body:[
-      "**Answer to Your turn 1.** (1) Allowed: setting numbers of visas is part of the power to admit. (2) Not allowed: everyone has the right to return to their own country. (3) Allowed: states may set conditions for visitors. (4) Not allowed: states may not send a person back to persecution, and her claim has not even been heard.",
-      "Here is a puzzle at the center of migration law. The [[universal-declaration-human-rights|Universal Declaration of Human Rights]] (1948) says in Article 13: “Everyone has the right to leave any country, including his own, and to return to his country.” The International Covenant on Civil and Political Rights (1966) is a binding treaty, and its Article 12 protects both rights.",
-      "But no treaty gives a general right to **enter** another country. You may leave home, and you may always go back. Whether you may go anywhere else is, in most cases, up to the other state.",
-      "Article 14 of the Declaration adds one important point: “Everyone has the right to seek and to enjoy in other countries asylum from persecution.” This is a right to **seek** protection. It is not a right to be admitted wherever you choose. Lessons 5 to 7 explain what it means in practice.",
-      {ex:"Rahel is a citizen of one country and wants to work in another.\nHer own state may not stop her leaving without a good legal reason, and it must let her return.\nThe other state may require a visa, set conditions or say no.\nIf Rahel were fleeing persecution, that state could still decide whether to admit her for work. But it would not be allowed to send her back to danger.", label:"Example: the right to leave meets the power to admit"},
+    {h:"The Indian Ocean: a busy world before 1500", body:[
+      "Long before European ships arrived, the Indian Ocean was the busiest sea trading area on Earth. Merchants from Gujarat in India, from Arabia and Persia, from the Swahili cities of East Africa, from China and from the Malay world all traded there. Together with the overland [[silk-roads|Silk Roads]] (Unit 10), these sea routes had linked Asia, Africa and Europe for centuries.",
+      "The key was the **monsoon**, a pattern of winds that changes direction with the seasons. Ships sailed east with one monsoon and returned west with the other. Cotton cloth from India, spices from the islands of Southeast Asia, porcelain and silk from China, and gold and ivory from East Africa moved along these routes.",
+      "Port cities grew rich by hosting traders from many places. The Malacca Sultanate, on the strait between the Malay Peninsula and Sumatra, controlled one of the most important sea passages. Kilwa and Mombasa on the Swahili coast linked inland Africa to the ocean.",
+      {key:"European sailors did not create the Indian Ocean trade. They arrived in a busy system that Asian and African merchants had run for centuries."}
+    ]},
+    {h:"Zheng He’s treasure fleets (1405–1433)", body:[
+      "The Ming dynasty ruled China from 1368. Its third emperor, Yongle, sent his admiral **Zheng He** on a series of voyages across the Indian Ocean. Zheng He was a Muslim from Yunnan who served at the imperial court.",
+      "OpenStax *World History* describes the first fleet, which left in 1405, as 317 ships carrying about 27,000 people. There were sailors, soldiers, doctors, translators and officials. Over seven voyages, until 1433, the fleets reached Southeast Asia, India, the Persian Gulf, Arabia and the coast of East Africa.",
+      "The voyages were not mainly about conquest or settlement. Their aim was to show the power and wealth of the Ming and to draw rulers into China’s **tribute system**. In that system, foreign rulers sent gifts to the emperor and received gifts and trade rights in return. The fleets did use force at times, for example in a conflict in Sri Lanka. Historians disagree about how much force mattered. Geoff Wade argues that the fleets used force to control ports and sea routes, a kind of early “maritime colonialism”, and he points to battles in Sumatra and Sri Lanka. Other historians stress diplomacy, gifts and tribute, the purposes that the Ming records themselves give.",
+      "The giraffes from East Africa (see the start of this lesson) arrived within this system. Foreign rulers sent rare gifts, and the court treated them as signs of the emperor’s good rule.",
+      "After Zheng He died, the court stopped the voyages. Officials argued about their cost, and the empire faced threats on its northern land border. Historians debate how much this mattered. Private Chinese trade with Southeast Asia continued, often against the law, and the Ming reopened legal foreign trade in 1567.",
+      {ex:"A textbook says: “After 1433, China closed itself to the world.”\n\n1. Check the claim against the evidence. The state voyages ended, but Chinese merchants kept sailing to Southeast Asia.\n2. Check later events. The Ming legalized private overseas trade in 1567, and Chinese demand for silver later drew in goods from across the world (lesson 3).\n3. A fairer sentence: “After 1433, the Ming government stopped its great state voyages, but private trade continued.”\n\nCommon mistake: treating one government decision as the behavior of a whole country.", label:"Example: checking a big claim"}
+    ]},
+    {h:"Portugal and Spain sail into the Atlantic", body:[
+      "At the other end of Eurasia, two small kingdoms on the Iberian Peninsula began to send ships south and west. Their rulers wanted direct access to the spices and gold that reached Europe only through Muslim and Venetian middlemen. They also wanted to spread Christianity and to win advantage over their rivals.",
+      "They used tools that came from many places. The magnetic compass came from China. The astrolabe, used to find a ship’s position from the stars, was developed further by scholars in the Islamic world. The **caravel**, a small, fast Portuguese ship, could sail closer to the wind.",
+      {ol:[
+        "**1415**: Portugal captures Ceuta, a port in North Africa.",
+        "**1488**: Bartolomeu Dias sails around the southern tip of Africa.",
+        "**1492**: Christopher Columbus, sailing for the Spanish crown, reaches an island in the Bahamas. Its Taíno people called it Guanahani.",
+        "**1494**: In the [[treaty-of-tordesillas|Treaty of Tordesillas]], Spain and Portugal divide the lands they might claim outside Europe along a line in the Atlantic. No one who lived in those lands was asked.",
+        "**1498**: Vasco da Gama reaches Calicut in India. A pilot hired in Malindi, on the East African coast, guides his ships across the ocean.",
+        "**1519–1522**: An expedition led by Ferdinand Magellan, and after his death by Juan Sebastián Elcano, sails around the world. Magellan dies in 1521 at the Battle of Mactan, in the Philippines, fighting the forces of the ruler Lapulapu."
+      ]},
+      "Malindi, where da Gama hired his pilot, was the same port that had sent its own giraffe to China in 1415, 83 years earlier.",
+      {fig:'<svg viewBox="0 0 340 330"><line class="d-ink" x1="60" y1="20" x2="60" y2="315" stroke-width="2"/><circle class="d-gold" cx="60" cy="34" r="7" stroke-width="2"/><text x="78" y="30">1405–1433</text><text class="s" x="78" y="46">Zheng He’s seven voyages</text><circle class="d-soft" cx="60" cy="84" r="7" stroke-width="2"/><text x="78" y="80">1488</text><text class="s" x="78" y="96">Dias rounds southern Africa</text><circle class="d-rose" cx="60" cy="134" r="7" stroke-width="2"/><text x="78" y="130">1492</text><text class="s" x="78" y="146">Columbus reaches the Caribbean</text><circle class="d-soft" cx="60" cy="184" r="7" stroke-width="2"/><text x="78" y="180">1494</text><text class="s" x="78" y="196">Treaty of Tordesillas</text><circle class="d-sage" cx="60" cy="234" r="7" stroke-width="2"/><text x="78" y="230">1498</text><text class="s" x="78" y="246">Da Gama reaches Calicut</text><circle class="d-lup" cx="60" cy="284" r="7" stroke-width="2"/><text x="78" y="280">1519–1522</text><text class="s" x="78" y="296">Magellan–Elcano voyage</text></svg>', alt:"A timeline running down the page. From 1405 to 1433, Zheng He made seven voyages. In 1488, Dias sailed around southern Africa. In 1492, Columbus reached the Caribbean. In 1494, Spain and Portugal signed the Treaty of Tordesillas. In 1498, da Gama reached Calicut. From 1519 to 1522, the Magellan and Elcano voyage went around the world.", cap:"Voyages that connected the oceans, 1405–1522. The Ming fleets came first."},
+      {h:"One voyage in detail: Magellan and Elcano"},
+      {table:[["Stage","When","What happened"],["Departure","September 1519","Five ships and about 270 men leave Spain. They sail for the Spanish crown, to reach the spice islands of the Moluccas by going west."],["The strait","November 1520","The ships pass through a narrow strait near the southern tip of South America, now called the Strait of Magellan."],["The Pacific","November 1520 – March 1521","A crossing of more than three months. Many sailors die of hunger and scurvy."],["Mactan","April 1521","Magellan is killed fighting the forces of Lapulapu."],["Return","September 1522","One ship, the *Victoria*, under Elcano, reaches Spain with 18 of the men who had set out."]]},
+      "One of the 18 survivors, the Italian Antonio Pigafetta, kept a journal. Much of what we know about the voyage, including the battle at Mactan, comes from his account. Lapulapu’s people left no written record of it, so historians read Pigafetta with care: he was a member of the expedition, not a neutral observer.",
       {h:"Your turn 2"},
-      "In your notes, write which right each case is about: **leaving**, **returning**, **entering** or **seeking asylum**. Then write whether the state involved may say no. The answers are at the start of the next part.",
-      {ol:[
-        "Hana has lived abroad for 20 years and wants to move back to the country of her citizenship.",
-        "Officials take Tomás’s passport, with no legal reason, so that he can’t leave to study abroad.",
-        "Lucía wants to move to Country Q for a job, and Q refuses her a work visa.",
-        "Fatima has received death threats at home. She reaches Country R and asks for protection."
-      ]}
+      "In your notes, list the motives in this section under three headings: **wealth**, **religion** and **power**. Which motive appears most often? The answer is at the start of the next part."
     ]},
-    {h:"Why states control entry, and the debate", body:[
-      "**Answer to Your turn 2.** (1) Returning: her country may not refuse her. (2) Leaving: officials need a lawful reason, such as a court order, to stop him leaving. (3) Entering: Q may refuse, because there is no general right to enter. (4) Seeking asylum: R must not send her back to danger while it decides on her claim.",
-      "Why should states decide who comes in at all? People disagree. Here are the main arguments on each side, as their supporters make them.",
-      {table:[["Arguments for state control of entry","Arguments for more open borders"],["Screening helps find people who pose a real danger","Where you are born is luck, and it shapes your life chances too much"],["Planning schools, housing and jobs needs predictable numbers","People should be free to move between countries, as they may move inside one"],["Voters should be able to decide who joins their community","Some economists estimate that freer movement would raise world income"],["Public trust in the system depends on rules being kept","Strict controls push people toward dangerous, irregular routes"]]},
-      "Political philosophers have argued both sides. Michael Walzer, in *Spheres of Justice* (1983), argued that political communities may decide their own membership, with duties to people in great need. Joseph Carens, in a 1987 article, argued for open borders: in his view, citizenship in a rich country works like an inherited privilege.",
-      "Most governments take positions between these two. They control entry, but they also sign treaties that limit that control. As a student, your task is to describe each position and its reasons fairly before you judge."
+    {h:"“Contact”, not “discovery”", body:[
+      "**Answer to Your turn 2.** Wealth appears most often: spices, gold and trade without middlemen. Religion (spreading Christianity) and power (rivalry with other kingdoms) also appear. Historians usually say all three worked together.",
+      "Older textbooks said that Columbus “discovered America”. Most historians now avoid this phrase. Millions of people already lived in the Americas, in towns, cities and farming villages. Their ancestors had arrived many thousands of years earlier. Norse sailors had also reached North America around the year 1000.",
+      "So historians prefer words such as **contact**, **encounter** or **arrival**. These words describe a meeting between peoples, not a finding of empty land. The word choice is about more than politeness. “Discovery” puts one group at the center of the story and treats everyone else as scenery. This habit has a name: [[eurocentrism]].",
+      "Contact also had a cost that the old word hides. Columbus and the Spanish crown claimed the Taíno people’s land. From 1495, Columbus sent captured Taíno people to Spain to be sold, and Spanish settlers forced Taíno people to work in mines and on farms. Lesson 2 describes what followed.",
+      {ex:"Original: “In 1498 Vasco da Gama discovered the sea route to India.”\n\n1. Ask who already knew the route. Arab, Gujarati and Swahili sailors had used it for centuries.\n2. Ask what was new. It was new for Portuguese ships to sail from Europe around Africa to India.\n3. Rewrite: “In 1498 Vasco da Gama became the first European known to sail from Europe to India around Africa. A local pilot guided his ships across the Indian Ocean.”\n\nCommon mistake: replacing “discovered” with another word that still erases local knowledge, such as “opened up”.", label:"Example: rewriting a biased sentence"},
+      {tip:"When you read about this period, notice whose names appear. Lapulapu, the Taíno and the pilot who guided da Gama are part of the same events as Magellan, Columbus and da Gama."}
     ]},
-    {h:"Where border control happens", body:[
-      "We picture a border as a booth at the edge of a country. Today, much of the control happens far from that line. Border researchers describe three zones.",
-      {fig:'<svg viewBox="0 0 340 408"><defs><marker id="e2u11-l1-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="8" y="8" width="324" height="112" rx="10" stroke-width="2"/><text x="170" y="32" text-anchor="middle">1. Before you travel (abroad)</text><text class="s" x="170" y="56" text-anchor="middle">Visa applications at consulates or online</text><text class="s" x="170" y="76" text-anchor="middle">Online travel permission</text><text class="s" x="170" y="96" text-anchor="middle">Airlines check documents before boarding</text><path class="d-ink" d="M170 122 L170 142" stroke-width="2" marker-end="url(#e2u11-l1-a)"/><rect class="d-gold" x="8" y="146" width="324" height="112" rx="10" stroke-width="2"/><text x="170" y="170" text-anchor="middle">2. At the line (ports of entry)</text><text class="s" x="170" y="194" text-anchor="middle">Passport control and entry decision</text><text class="s" x="170" y="214" text-anchor="middle">Fingerprints or photos in many places</text><text class="s" x="170" y="234" text-anchor="middle">Patrols, fences and sea surveillance</text><path class="d-ink" d="M170 260 L170 280" stroke-width="2" marker-end="url(#e2u11-l1-a)"/><rect class="d-sage" x="8" y="284" width="324" height="112" rx="10" stroke-width="2"/><text x="170" y="308" text-anchor="middle">3. Inside the country</text><text class="s" x="170" y="332" text-anchor="middle">Residence permits and their renewal</text><text class="s" x="170" y="352" text-anchor="middle">Right-to-work and housing checks</text><text class="s" x="170" y="372" text-anchor="middle">Status checks for services, exit records</text></svg>', alt:"Three stacked boxes joined by downward arrows. Box 1, before you travel (abroad): visa applications at consulates or online. Online travel permission. Airlines checking documents before boarding. Box 2, at the line (ports of entry): passport control and the entry decision. Fingerprints or photos in many places. Patrols, fences and sea surveillance. Box 3, inside the country: residence permits and their renewal. Right-to-work and housing checks. Status checks for services, and exit records.", cap:"Border control in three zones. Much of it happens before a traveler reaches the line, and some of it long after."},
-      "**Before travel.** Many states make airlines and shipping companies check passengers’ documents. They fine companies that carry people without the right papers. These fines are called [[carrier-sanctions|carrier sanctions]]. Because of them, a check-in desk thousands of kilometers away works as part of the border.",
-      "**At the line.** Officers at airports, seaports and land crossings decide whether to admit each person. Many countries also take fingerprints or face images and store them in databases. The Sociology unit on platforms, surveillance and borders looks at these systems and the debate about them.",
-      "**Inside the country.** Permission to stay often has conditions: a time limit, a type of work, a date to renew. In some countries, employers, landlords or banks must check a person’s status. That is why some scholars say the border now follows people inside the country.",
-      {h:"Your turn 3"},
-      "Read Amara’s story. In your notes, list each check (a to e) and write its zone: **before travel**, **at the line** or **inside**. The answers are at the start of the next part.",
-      {ex:"Amara moves from her home country to Country K for a two-year job.\n(a) She applies online for a work visa.\n(b) At check-in, the airline agent scans her visa.\n(c) On arrival, an officer takes her fingerprints and stamps her passport.\n(d) A month later, her landlord asks to see her residence card.\n(e) After two years, she renews her permit at an immigration office.", label:"Your turn 3: Amara’s trip"}
+    {h:"Where you’ll see this: maps on your screen", body:[
+      "The voyages of this lesson still shape the maps you use.",
+      {table:[["What you see","Where it comes from"],["A flat world map in a map app","Many online maps use a version of the projection that the Flemish mapmaker Gerardus Mercator published in 1569 for sailors. It keeps compass directions correct, which helped navigation."],["Greenland looking as big as Africa","The same projection stretches regions far from the equator. In fact, Africa is about 14 times larger than Greenland."],["Old world maps, free online","Many libraries put maps from this period online, and you can zoom into them."]]},
+      "Next time you open a map app, zoom out to the whole world, and notice which regions look larger than they really are."
     ]},
-    {h:"Who does the checking?", body:[
-      "**Answer to Your turn 3.** (a) Before travel. (b) Before travel: the airline checks because of carrier sanctions. (c) At the line. (d) Inside the country. (e) Inside the country. Three of the five checks happen away from the line itself.",
-      "Amara’s story shows a change that researchers have studied since the 1990s. The state still makes the rules, but many people now carry them out for it: airline staff, private security firms, employers, landlords and university offices.",
-      "Supporters say this spreads the work and catches problems early, before a long and costly journey. Critics point to risks. Staff without legal training may refuse people who have every right to travel or rent. And some studies of landlord checks have found that people who look or sound foreign can face [[discrimination]], even when they hold the right papers.",
-      {ex:"Two airline passengers in Lagos are flying to the same country.\nOne holds a valid visa, so the agent lets her board.\nThe other’s visa expired yesterday, so the agent refuses him. The airline would be fined if it carried him.\nNo border officer was involved, yet a border decision was made.", label:"Example: a border decision at a check-in desk"},
-      {tip:"When you read a migration debate, ask which right or which zone is involved: leaving, returning, entering, seeking asylum, or checks inside the country. People often argue past each other because they mean different things."}
-    ]},
-    {h:"Common mistakes", body:[
-      {table:[["Common mistake","Closer to the truth"],["Everyone has a right to migrate anywhere.","There is a right to leave and to return home, but no general right to enter another state."],["A state may do anything it likes at its border.","Controlling entry is a power of the state, but international law limits it."],["Border control only happens at the border.","Much of it happens before travel (visas, airlines) and inside the country (permits, checks)."],["Only governments carry out border checks.","Airlines, employers and landlords may be required to check papers too."]]}
+    {h:"Common misconceptions", body:[
+      {table:[["Misconception","Closer to the truth"],["Columbus proved that the Earth is round.","Educated Europeans had known this since ancient times. The real debate was about the Earth’s size. Columbus thought it was much smaller than it is."],["Europeans had the biggest ships of the 1400s.","Zheng He’s largest ships were much larger than Columbus’s. European advantages came later and in particular areas, such as ship-mounted guns."],["The oceans were empty of trade before Europeans.","The Indian Ocean had busy trade run by Asian and African merchants for centuries."],["“Discovery” is a neutral word.","It treats one group as the only actors. “Contact” or “encounter” describes what happened more accurately."],["After 1433, China cut itself off from the world.","State voyages stopped, but private trade continued, and legal trade reopened in 1567."]]}
     ]},
     {h:"Key terms", body:[
-      {terms:["border","carrier-sanctions"]}
+      {terms:["early-modern-period","caravel","treaty-of-tordesillas","tribute-system"]}
     ]}
    ],
    try:[
-    {id:"e2u11-l1-x9", after:0, type:"mcq", q:"Which of these is a **limit** that international law puts on a state’s control of its border?", options:[
-      {t:"It must let its own citizens come home.", ok:true, why:"Right. Everyone has the right to return to their own country, so a state can’t keep its own citizens out."},
-      {t:"It must admit anyone who has a job offer there.", why:"No. Deciding who may enter to work is part of the state’s power to admit. A job offer doesn’t create a right to enter."},
-      {t:"It must give a visa to every tourist who applies.", why:"No. States may refuse visas and set conditions for visitors."},
-      {t:"It must remove all fences on its borders.", why:"International law doesn’t forbid fences. It limits what states may do to people, such as returning refugees to persecution."}
+    {id:"e2u11-l1-x1", after:3, type:"mcq", q:"What was the main purpose of Zheng He’s voyages, according to this lesson?", options:[
+      {t:"To show Ming power and win tribute", ok:true, why:"Right. The fleets carried gifts and envoys. They aimed to show the emperor’s wealth and to draw rulers into tribute relations with China."},
+      {t:"To find new land in the Americas for Chinese settlers", why:"The fleets sailed the Indian Ocean, not the Pacific to the Americas, and they did not found settler colonies."},
+      {t:"To carry enslaved people from East Africa to China", why:"Nothing in the record shows this as a purpose. The fleets carried gifts, goods and envoys."},
+      {t:"To prove that the Earth was round", why:"This was not a question of the time. Educated people in China and elsewhere did not need a voyage to settle it."}
     ]},
-    {id:"e2u11-l1-x1", after:1, type:"mcq", q:"Dmitri says: “Human rights law says everyone may live in any country they like.” Which reply is accurate?", options:[
-      {t:"There is a right to leave and to return home, but no general right to enter.", ok:true, why:"Right. There is no general right to enter another country; the main exception is protection from being returned to persecution. UDHR Article 13 and ICCPR Article 12 cover leaving and returning; entry is mostly up to the receiving state, limited by rules such as the ban on returning refugees to danger."},
-      {t:"He is right: the Universal Declaration gives everyone a right to enter any country.", why:"The Declaration gives a right to *leave* any country and to *return* to one’s own, not to enter others."},
-      {t:"Human rights law says nothing at all about movement between countries.", why:"It does. Article 13 (leaving and returning) and Article 14 (seeking asylum) of the Universal Declaration are about exactly that."},
-      {t:"Only citizens of rich countries have a right to leave their country.", why:"The right to leave applies to everyone, whatever their nationality."}
+    {id:"e2u11-l1-x2", after:4, type:"order", q:"Put these voyages and agreements in time order, earliest first.", items:[
+      {t:"Zheng He’s first fleet leaves China", why:"1405: the earliest event here."},
+      {t:"Bartolomeu Dias sails around the southern tip of Africa", why:"1488."},
+      {t:"Columbus reaches the Bahamas", why:"1492."},
+      {t:"The Treaty of Tordesillas divides possible claims between Spain and Portugal", why:"1494, two years after Columbus’s first voyage."},
+      {t:"Vasco da Gama reaches Calicut", why:"1498."},
+      {t:"Magellan dies at the Battle of Mactan", why:"1521, during the voyage that Elcano completed in 1522."}
     ]},
-    {id:"e2u11-l1-x8", after:2, type:"explain", q:"Kofi wants to leave his country to work abroad. Explain the ‘right to leave, but no right to enter’ puzzle in international law using his case, and the main exception to it.", size:"4–5 sentences", model:"Article 13 of the Universal Declaration says everyone has the right to leave any country, including their own, and to return to their own country. So Kofi’s state may not stop him leaving without good legal reason, and it must let him come back. But no treaty gives a general right to enter someone else’s country. Deciding who may enter and stay is part of a state’s sovereignty, so whether another country admits Kofi is mostly up to it. The key exception concerns people fleeing persecution: there is a right to seek asylum, and states may not send refugees back to persecution.", points:["States the right to leave and to return", "Applies it to Kofi’s own state", "Explains there is no general right to enter, linked to sovereignty", "Names the asylum exception: no return to persecution"]},
-    {id:"e2u11-l1-x11", after:2, type:"sort", q:"Which side of the debate is each argument from, as its supporters make it?", buckets:["For state control of entry","For more open borders"], items:[
-      {t:"Screening at the border helps find people who pose a real danger.", b:0, why:"A security argument for control: checks let a state stop specific threats."},
-      {t:"Where you are born is luck, so it shouldn’t decide your life chances so much.", b:1, why:"This is the core of Joseph Carens’s case for open borders: birthplace works like an inherited privilege."},
-      {t:"Voters should be able to decide who joins their community.", b:0, why:"A democratic argument for control, close to Michael Walzer’s view that communities may decide their membership."},
-      {t:"Some economists estimate that freer movement would raise world income.", b:1, why:"An economic argument for openness: workers could move to where their work is most valued."},
-      {t:"Planning schools and housing needs predictable numbers.", b:0, why:"A planning argument for control: public services need to know how many people to expect."},
-      {t:"Strict controls push people toward dangerous, irregular routes.", b:1, why:"An argument made by critics of strict control: closing safe routes doesn’t stop people moving, it moves them to riskier ones."}
+    {id:"e2u11-l1-x3", after:4, type:"sort", q:"Sort each motive for the Iberian voyages into the best category.", buckets:["Wealth","Religion","Power and rivalry"], items:[
+      {t:"Buying pepper and cloves without Venetian middlemen", b:0, why:"Cutting out middlemen meant bigger profits: a motive of wealth."},
+      {t:"Searching for gold in West Africa", b:0, why:"Gold was wealth, and the crowns took a share of it."},
+      {t:"Spreading Christianity to new peoples", b:1, why:"This is a religious motive. Priests sailed on many voyages."},
+      {t:"Getting ahead of a rival kingdom’s claims", b:2, why:"Spain and Portugal competed for claims, which is why they made the Treaty of Tordesillas."},
+      {t:"Capturing a port such as Ceuta to gain a base", b:2, why:"Taking a fortified port was about military power and position."}
     ]},
-    {id:"e2u11-l1-x2", after:3, type:"sort", q:"Where does each check happen: before travel, at the line, or inside the country?", buckets:["Before travel","At the line","Inside the country"], items:[
-      {t:"An airline agent refuses to board a passenger whose visa has expired.", b:0, why:"Carrier checks happen at departure, often far away. Airlines can be fined for carrying passengers without valid papers."},
-      {t:"An officer at an airport arrival hall stamps a passport and admits the traveler.", b:1, why:"The entry decision at a port of entry is control at the line."},
-      {t:"A landlord asks a new tenant to show a residence permit before signing a lease.", b:2, why:"Some countries require landlords to check status: control inside the country."},
-      {t:"A student applies online for a visa from her home country.", b:0, why:"Visa applications are made before travel, at a consulate or online."},
-      {t:"Fingerprints are taken at a land crossing.", b:1, why:"Biometric checks at the crossing point are part of control at the line."},
-      {t:"A worker renews a work permit at an immigration office after two years.", b:2, why:"Permits and their renewal are how control continues inside the country."}
+    {id:"e2u11-l1-x4", after:5, type:"spot", q:"A museum label says this. Tap the parts that repeat the old, biased way of telling the story.", ask:"repeats the old bias", parts:[
+      {t:"In 1492 Columbus discovered the New World,", flag:true, why:"“Discovered” ignores the millions of people who already lived there."},
+      " ",
+      {t:"sailing for the Spanish crown with three ships.", flag:false, why:"This is accurate and neutral."},
+      " ",
+      {t:"He landed on an island the Taíno called Guanahani.", flag:false, why:"This sentence names the local people and their name for the place. It is good practice."},
+      " ",
+      {t:"The empty lands were waiting for settlers.", flag:true, why:"The lands were not empty. This sentence repeats the idea that only Europeans count as actors."},
+      " ",
+      {t:"Spanish settlers later forced Taíno people to work in mines.", flag:false, why:"This sentence is accurate and names who did what."}
     ]},
-    {id:"e2u11-l1-x10", after:4, type:"mcq", q:"An airline in Manila refuses to board a passenger whose visa for Country X has expired. Why does the airline check this at all?", options:[
-      {t:"Country X fines airlines that carry people without the right papers.", ok:true, why:"Right. These carrier sanctions make airlines check documents, so the check-in desk works as part of Country X’s border."},
-      {t:"Airlines decide who may enter Country X.", why:"Airlines decide only whom they carry. Country X’s officers still decide who may enter."},
-      {t:"The UN requires every airline to check visas.", why:"The rules come from the destination state, not from the UN."},
-      {t:"The passenger has asked for asylum.", why:"Nothing in the case is about asylum. This is a routine document check before boarding."}
-    ]}
+    {id:"e2u11-l1-x5", after:5, type:"mcq", q:"Why do most historians avoid saying that Columbus “discovered America”?", options:[
+      {t:"Because Columbus did not reach any land in the Americas", why:"He did reach the Caribbean islands, and later the coasts of Central and South America."},
+      {t:"Because millions of people already lived there", ok:true, why:"Right. “Contact” or “encounter” describes a meeting of peoples, not the finding of empty land."},
+      {t:"Because the word is too hard for students", why:"The issue is accuracy, not difficulty. The word gives a false picture of the event."},
+      {t:"Because historians think the voyages had no lasting effects on the Americas, Europe or anywhere else", why:"The voyages had huge effects, as lesson 2 shows. The problem is the word, not the importance of the event."}
+    ]},
+    {id:"e2u11-l1-x6", after:7, type:"explain", q:"A friend says: “Before Columbus and da Gama, the world’s oceans were empty and unknown.” Explain, using two examples from this lesson, why this is not accurate.", size:"3–4 sentences", model:"The oceans were not empty. The Indian Ocean already had busy trade between India, Arabia, East Africa, Southeast Asia and China, run by Asian and African merchants who used the monsoon winds. Zheng He’s Ming fleets crossed it with hundreds of ships between 1405 and 1433, decades before da Gama. Da Gama even needed a local pilot to cross it. What was new after 1492 was that the Atlantic and the Americas became linked to these older networks.", points:["Mentions Indian Ocean trade run by Asian and African merchants","Uses Zheng He’s voyages as evidence","Notes local knowledge, such as da Gama’s pilot","Says what was actually new (linking the Atlantic and the Americas)"]}
    ],
    apply:{
-    intro:"Look at borders and their rules in real sources. Everything here is free and needs no account. Never ask anyone about their own legal status.",
+    intro:"These tasks use free, public sources. Keep your notes for yourself.",
     tasks:[
-     {t:"Read the right to leave in the original text", how:[
-       "Search for “Universal Declaration of Human Rights” on the United Nations website (un.org) and open the full text.",
-       "Read Article 13 and Article 14.",
-       "Write each article in your own words in one sentence. Then write one thing neither article promises."
-     ], write:"Article 13 in my words… Article 14 in my words… What neither article promises…"},
-     {t:"Find one check inside a country", how:[
-       "Choose a country: your own or one you are interested in.",
-       "On an official government website, find one place where a person’s immigration status is checked inside the country. Examples are hiring a worker, renting a home or opening a bank account.",
-       "Note who must do the check, which document they look at, and the date of the page."
-     ], write:"Country… Who checks… Which document… Page and date…"}
+     {t:"Read an old map closely", how:[
+       "Search a national library or a university map collection online for a world map made between 1500 and 1600. Many libraries show such maps for free, for example the Library of Congress or the National Library of Australia.",
+       "Write down who made it, when, and for whom, if the library page says.",
+       "Look at which regions are drawn in detail and which are blank or guessed.",
+       "Ask what the mapmaker knew, and whose knowledge the map leaves out."
+     ], write:"Map title… maker… year… detailed regions… blank regions… what this tells me about the mapmaker’s sources…"},
+     {t:"Compare two descriptions of one voyage", how:[
+       "Find two encyclopedia entries or textbook pages about Columbus’s voyage of 1492, or about Vasco da Gama’s voyage of 1498.",
+       "Note the verbs each one uses: “discovered”, “reached”, “arrived”, “encountered” or others.",
+       "Note whether each one names the people who already lived there."
+     ], write:"Source 1… verbs… names local people? … Source 2… verbs… names local people? … Which is more accurate, and why…"}
     ],
-    proof:"Articles 13 and 14 in your own words, and one real example of a check inside a country, with its source and date."
+    proof:"Notes on one old map (maker, date, what it shows and leaves out) and a comparison of the words two sources use for the same voyage."
    },
    read:[
-    {book:"imis", where:"Chapter 20 “Migration Governance”", note:"Save it for when you finish this lesson: it shows how states, regions and international bodies share the work of governing migration, and why control is never complete."}
-   ]
+    {book:"owh2", where:"Chapter 2 “Exchange in East Asia and the Indian Ocean”, sections 2.2 “The Malacca Sultanate” and 2.3 “Exchange in East Asia”, and Chapter 5, section 5.2 “Crossing the Atlantic”", note:"Read it after this lesson. Section 2.3 describes Zheng He’s fleets; section 5.2 covers the Iberian voyages."}
+   ],
+   sources:[{t:"Church, S. K. (2004), The Giraffe of Bengal: A Medieval Encounter in Ming China, The Medieval History Journal 7(1): 1–37", url:"https://doi.org/10.1177/097194580400700101"},{t:"Wade, G., trans. (2005), Southeast Asia in the Ming Shi-lu, NUS Press: Yongle year 12, month 9, day 7 (September 20, 1414)", url:"https://epress.nus.edu.sg/msl/reign/yong-le/year-12-month-9-day-7"},{t:"Wade, G. (2005), The Zheng He Voyages: A Reassessment, Journal of the Malaysian Branch of the Royal Asiatic Society 78(1): 37–58 (working-paper version, Asia Research Institute, NUS)", url:"https://ari.nus.edu.sg/wp-content/uploads/2018/10/wps04_031.pdf"},{t:"Sen, T. (2016), The Impact of Zheng He’s Expeditions on Indian Ocean Interactions, Bulletin of SOAS 79(3): 609–636", url:"https://doi.org/10.1017/S0041977X16001038"},{t:"Beaujard, P. (2019), The Portuguese in the Indian Ocean, in The Worlds of the Indian Ocean: A Global History, vol. 2, Cambridge University Press", url:"https://doi.org/10.1017/9781108341219.024"},{t:"Dickason, O. P. (1992), review of J. B. Russell, Inventing the Flat Earth: Columbus and Modern Historians (Praeger, 1991), Canadian Historical Review 73(4): 610–611", url:"https://muse.jhu.edu/article/574366/summary"},{t:"Monmonier, M. (2004), Rhumb Lines and Map Wars: A Social History of the Mercator Projection, University of Chicago Press", url:"https://www.press.uchicago.edu/ucp/books/book/chicago/R/bo3634012.html"},{t:"OpenStax (2022), World History Volume 2, 5.2 Crossing the Atlantic", url:"https://openstax.org/books/world-history-volume-2/pages/5-2-crossing-the-atlantic"}]
   },
-  /* ===================== LESSON 2 · Passports, visas and unequal mobility ===================== */
-  {id:"e2u11-l6", title:"Passports, visas and unequal mobility", minutes:70,
-   hook:{q:"Before the First World War began in 1914, did travelers crossing most borders in western and central Europe need to show a passport?", options:["Yes: passports had been checked at every European border since the Middle Ages","Mostly no: they were rarely asked for","No: passports had not been invented yet","Only people traveling by ship needed one"], answer:1, reveal:"**Mostly no.** In the decades before 1914 many European states rarely asked travelers for passports. Some, such as the Russian Empire, kept strict controls. And countries like the United States already restricted particular groups (the Chinese Exclusion Act of 1882). The war changed this: governments made passports compulsory as a wartime measure, and the controls stayed. This lesson looks at how passports and visas work, and why where you were born shapes how easily you can travel."},
+  /* ===================== LESSON 2 · The Columbian Exchange ===================== */
+  {id:"e2u11-l2", title:"The Columbian Exchange and the catastrophe in the Americas", minutes:85,
+   hook:{q:"Chili peppers are central to cooking in India, Thailand, Korea, Ethiopia and many other places. Where did chili peppers first grow?", options:["South Asia","The Americas","East Africa","China"], answer:1, reveal:"**The Americas.** Chili peppers, like potatoes, tomatoes, maize and cacao, were first grown by farmers in the Americas. They spread around the world only after 1492. This movement of plants, animals and diseases between the hemispheres is called the Columbian Exchange. This lesson follows what moved each way, and the terrible human cost that came with it."},
    goals:[
-     "Tell a short history of the passport, from wartime controls to documents that machines can read",
-     "Explain what a visa, a visa waiver, an online travel permission and a residence permit each do",
-     "Explain what passport indexes measure and how to read them with care",
-     "Calculate a share of destinations as a percentage, and compare two passports in percentage points"
+     "Explain the Columbian Exchange and give examples of plants, animals and diseases that moved in each direction",
+     "Describe the collapse of Indigenous populations in the Americas. Give the estimates as ranges, with their sources",
+     "Name who was responsible for conquest, enslavement and forced labor, and explain how these made disease deaths worse",
+     "Explain the debates about causes and about words, such as “genocide”. Report where historians disagree without taking sides"
    ],
    learn:[
-    {h:"A short history of the passport", body:[
-      {lead:"Documents for travelers are old. Rulers in many civilizations gave letters asking others to let the bearer pass. But the modern passport, a standard booklet that proves who you are and which state you belong to, is quite recent."},
-      {ol:[
-        "**Before 1914.** In much of Europe, passports were rarely checked. Some states kept tight controls, and some groups were singled out.",
-        "**1914–1918.** During the First World War, countries such as France and Germany made passports compulsory as a security measure. The controls stayed after the war.",
-        "**1920.** A League of Nations conference in Paris agreed a common format: a booklet of 32 pages, 15.5 by 10.5 centimeters.",
-        "**1922.** The League created the **Nansen passport**, named after Fridtjof Nansen, its first High Commissioner for Refugees. It was an identity paper for refugees who had no valid passport. About 450,000 people used it, and more than 50 countries accepted it.",
-        "**From the 1980s.** The International Civil Aviation Organization (ICAO), a UN agency, set standards for **machine-readable passports**. The photo page has two lines of letters, numbers and `<` signs that a scanner can read. Many passports now also hold a chip."
-      ]},
-      "A [[passport]] is a document a state gives to its nationals. It proves their identity and nationality and asks other states to let them pass. It belongs to the state that issued it, not to the holder. That is why taking away someone else’s passport is a serious matter (Lesson 10 returns to this).",
+    {h:"A sickness in Tenochtitlan", body:[
+      {lead:"In late 1520, a disease that no one in Mexico had seen before spread through Tenochtitlan, the island capital of the Mexica (Aztec) state."},
+      "It was smallpox. A few months earlier, the city’s people had driven out Hernán Cortés and his soldiers.",
+      "Decades later, Nahua elders who had lived through the epidemic described it to scholars working with the Spanish friar Bernardino de Sahagún. According to their account, the sick could not get up to look for food, and everyone else was too sick to care for them. Many died of hunger.",
+      "Among the dead was Cuitláhuac, the new Mexica ruler. Cortés and his Indigenous allies came back and took the weakened city in 1521.",
+      "Their words survive because Nahua scholars wrote them down in their own language. This lesson follows what crossed the ocean after 1492, and what it cost the people of the Americas."
+    ]},
+    {h:"Two halves of the world meet", body:[
+      {lead:"For thousands of years, the Americas and Afro-Eurasia developed separately. After 1492, their plants, animals and germs met."},
+      "The historian Alfred Crosby called this meeting the [[columbian-exchange|Columbian Exchange]], in a book of that name published in 1972. The term covers everything living that crossed the Atlantic after Columbus: crops, animals, weeds and diseases. People moved too, many of them by force, and lessons 4 and 5 look at that.",
+      "Why were the two halves so different? People had reached the Americas many thousands of years earlier, but after that the two regions had almost no contact. Each developed its own crops and animals. Farmers in the Americas grew maize, potatoes and beans. Farmers in Afro-Eurasia grew wheat, rice and barley and kept cattle, horses, pigs and sheep.",
       {h:"Your turn 1"},
-      "Here are the two machine-readable lines from ICAO’s own sample passport. It was issued by **Utopia** (code UTO), a made-up country ICAO uses for examples. Dates are written as year, month, day (YYMMDD). In your notes, find: (1) the country code, (2) the surname, (3) the date of birth, (4) the expiry date. The answers are at the start of the next part.",
-      {ex:"P<UTOERIKSSON<<ANNA<MARIA<<<<<<<<<<<<<<<<<<<\nL898902C36UTO7408122F1204159ZE184226B<<<<<10", label:"Your turn 1: ICAO’s sample passport lines", mono:true},
-      {tip:"Line 1 starts with the document type (`P` for passport) and a `<`. Then come the issuing country (3 letters), the surname, two `<<` signs, and the given names, with one `<` between them. Line 2 starts with the passport number (9 characters) and a check digit. Then come the nationality (3 letters), the date of birth (6 digits) and its check digit, the sex (F or M), and the expiry date (6 digits)."}
+      "Before you read on, list five foods that you ate this week. For each one, guess whether it first grew in the Americas or in Afro-Eurasia. You will check your list in the next part."
     ]},
-    {h:"Visas and other permissions", body:[
-      "**Answer to Your turn 1.** (1) UTO, at the start of line 1 (after `P<`, which means passport). (2) ERIKSSON: the surname comes first, followed by `<<` and the given names, ANNA MARIA. (3) 740812, which is August 12, 1974. (4) 120415, which is April 15, 2012. The `<` signs fill empty spaces.",
-      "A [[visa]] is permission, usually given before travel, to travel to a country. It lets you ask to be admitted for a certain purpose and time. It is a bit like a ticket that lets you wait in line at the door. In most countries, the officer at the border still makes the final decision.",
-      {table:[["Kind","What it is for","Example"],["Short-stay visit","Tourism, business meetings, family visits","A Schengen visa: up to 90 days in any 180"],["Study","A course at a school or university","A student visa tied to a place on a course"],["Work","A job, often with a named employer","A temporary skilled-worker visa"],["Family","Joining a spouse, parent or child","A family reunion visa"]]},
-      "Many people never need a visa for short trips, because their country has a **visa waiver** with the destination. Some destinations ask visa-free travelers to get **online travel permission** before they fly. Examples are the United States’ ESTA, Canada’s eTA and the United Kingdom’s ETA. It is quicker than a visa, but it is still a check before travel.",
-      "For longer stays, a visa is often only the first step. Once inside, people usually need a [[residence-permit|residence permit]]. It sets out how long they may stay and what they may do: work, study or live with family.",
-      {ex:"Mei, Javier and Nour land at the same airport.\nMei has a student visa. She must collect a residence card within a few weeks.\nJavier’s passport lets him visit for up to 90 days without a visa, but he may not take a job.\nNour has a work visa sponsored by a hospital. Her permission to stay is linked to that job.\nSame flight, same line, three different sets of rules.", label:"Example: one plane, three statuses"},
-      {h:"Your turn 2"},
-      "Invented Country K has these rules for visitors from three countries:",
-      {table:[["Traveler’s passport","Short visit (up to 90 days)","Work"],["Country A","No visa, but online travel permission first","Work visa needed"],["Country B","Visa needed before travel","Work visa needed"],["Country C","No visa and no permission needed","Work visa needed"]]},
-      "In your notes, write what each person needs before travel: (1) Hana, with a passport from A, visiting for two weeks. (2) Oluwaseun, with a passport from B, visiting for a family wedding. (3) Ana, with a passport from C, taking a one-year job. The answers are at the start of the next part."
+    {h:"What moved, in both directions", body:[
+      {table:[["From the Americas","From Afro-Eurasia"],["Maize (corn), potatoes, sweet potatoes, cassava","Wheat, rice, barley, sugarcane"],["Tomatoes, chili peppers, beans, peanuts","Coffee, bananas, citrus fruits"],["Cacao (chocolate), vanilla, tobacco","Horses, cattle, pigs, sheep, chickens"],["Turkeys","Smallpox, measles, influenza, malaria, yellow fever"]]},
+      {fig:'<svg viewBox="0 0 340 300"><defs><marker id="e2u11-l2-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><rect class="d-sage" x="10" y="10" width="320" height="60" rx="10" stroke-width="2"/><text x="170" y="36" text-anchor="middle">The Americas</text><text class="s" x="170" y="56" text-anchor="middle">maize, potatoes, cassava, cacao</text><rect class="d-gold" x="10" y="230" width="320" height="60" rx="10" stroke-width="2"/><text x="170" y="256" text-anchor="middle">Afro-Eurasia</text><text class="s" x="170" y="276" text-anchor="middle">wheat, sugarcane, horses, cattle</text><path class="d-ink" d="M100 74 L100 224" stroke-width="2" marker-end="url(#e2u11-l2-ar)"/><path class="d-ink" d="M240 226 L240 76" stroke-width="2" marker-end="url(#e2u11-l2-ar)"/><text x="20" y="130">crops,</text><text x="20" y="148">turkeys,</text><text x="20" y="166">tobacco</text><text x="252" y="120">crops,</text><text x="252" y="138">animals,</text><text x="252" y="156">diseases,</text><text x="252" y="174">enslaved</text><text x="252" y="192">people</text></svg>', alt:"Two boxes. At the top, the Americas: maize, potatoes, cassava, cacao. At the bottom, Afro-Eurasia: wheat, sugarcane, horses, cattle. An arrow down from the Americas carries crops, turkeys and tobacco. An arrow up from Afro-Eurasia carries crops, animals, diseases and enslaved people.", cap:"The Columbian Exchange went both ways, but the harms were not equal."},
+      "**Answer to Your turn 1.** If you listed potatoes, tomatoes, chili peppers, maize or chocolate, those came from the Americas. Rice, wheat, sugar, coffee and beef came from Afro-Eurasia. Many national dishes mix both: a curry with chili and potatoes, or a tomato sauce on wheat pasta.",
+      "The new crops changed diets and populations far from the Americas. Maize and cassava became staple foods in many parts of Africa. Sweet potatoes and maize could grow on hillsides in China where rice could not. Potatoes fed growing populations in northern Europe. Many historians link these crops to population growth in China and Europe from the 1600s, though they debate how large the effect was.",
+      "Animals changed the Americas. Horses transformed life on the Great Plains of North America and the pampas of South America, where many Indigenous nations became expert riders. Cattle and sheep also spread, often onto land taken from Indigenous farmers."
     ]},
-    {h:"What a visa promises, and what it doesn’t", body:[
-      "**Answer to Your turn 2.** (1) Hana needs online travel permission, but no visa. (2) Oluwaseun needs a visitor visa before he travels. (3) Ana needs a work visa: visa-free entry is for short visits, and it doesn’t allow work.",
-      "A visa, a visa waiver or online permission each let you **ask** to enter. They don’t guarantee entry. An officer can still refuse someone whose purpose seems different from the one on the visa. A tourist carrying work tools and a job contract is an example.",
-      "Every permission also has **conditions**: how long you may stay, and what you may do. A visitor who takes a paid job is usually breaking the conditions of the stay, even if the entry was lawful. Researchers call this kind of case irregular stay or work, which is different from crossing a border without permission ([[irregular-migration|irregular migration]], Unit 24).",
-      {key:"A visa or a visa waiver lets you travel and ask to enter, for a set purpose and time. The officer at the border still decides, and the conditions still apply after entry."}
+    {h:"The catastrophe: how many people died?", body:[
+      "The most important part of the exchange was the one with the highest cost. Diseases such as smallpox, measles and influenza had circulated in Afro-Eurasia for centuries, and Afro-Eurasians had already suffered great epidemics such as the [[black-death|Black Death]] (Unit 10). People in the Americas had never met them, so they had no built-up immunity. Epidemics spread, often ahead of the Europeans themselves.",
+      "How many people lived in the Americas in 1492? No one counted, so historians estimate from records, [[archaeology]] and later counts. Over the last century, published estimates have ranged from very low figures, such as one by the anthropologist Alfred Kroeber in 1939, to as high as 112 million, proposed by the anthropologist Henry Dobyns. A 2019 study by Alexander Koch and colleagues at University College London combined more than a hundred published regional estimates. Its central figure was about **60 million**, with a middle range of about 45 to 78 million. OpenStax *World History* gives about 75 million.",
+      "The same study estimated that the population fell by about **90 percent** in the following century. UCL’s summary put the deaths at about 55 million people. It was one of the largest population collapses in human history.",
+      {ex:"Task: what does a 90 percent fall mean for a population of 60 million?\n\n1. Find 90 percent of 60 million: 0.90 × 60 million = 54 million.\n2. Subtract from the starting figure: 60 million − 54 million = 6 million left.\n3. Say it in words: for every 10 people alive in 1492, about 1 person’s descendants were alive a century later.\n\nCommon mistake: using a single number without its range. The starting estimate itself has a range of about 45 to 78 million, so the deaths have a range too.", label:"Example: reading a population estimate"},
+      {warn:"Treat any single figure for 1492 with care. Ask who made it, from what evidence, and what range they give. Unit 9 explains how historians judge such estimates."}
     ]},
-    {h:"Passport “power” and the mobility divide", body:[
-      "Several private companies publish **passport indexes**. They rank passports by how many destinations their holders can enter without getting a visa first. This course doesn’t copy the rankings, because they change several times a year. The pattern behind them changes more slowly.",
-      "A 2015 study by Steffen Mau and colleagues looked at visa rules over several decades. It found that travel became easier mainly for citizens of richer countries. Many people from poorer countries still faced as many visa requirements as before. The authors called this the **global mobility divide**.",
-      "To compare passports fairly, turn the counts into percentages. A **percentage** is the part divided by the whole, times 100.",
-      {ex:"An invented index counts 198 destinations.\nPassport A can enter 150 of them without a visa first.\nShare: 150 ÷ 198 × 100 = 75.75…, so about 75.8%.", label:"Example: a share of destinations", mono:true},
-      {h:"Your turn 3"},
-      "Passport B, in the same invented index, can enter **41** of the 198 destinations without a visa first. Work out its share, and the gap between Passport A and Passport B. Round to one decimal place. The answer is at the start of the next part.",
-      "Use a calculator or the practice sheet. If the sheet isn’t empty, tap **Clear the sheet** twice. Tap A1, type `150` and tap **Enter**. In A2 type `41` and tap **Enter**. In A3 type `198` and tap **Enter**. In A4 type `=A1/A3*100` and tap **Enter**. In A5 type `=A2/A3*100` and tap **Enter**. When you’re done, tap **‹ Back to the lesson** to come back to this card.",
-      {lab:"practice", t:"Your turn 3: two passports compared (practice sheet)"}
+    {h:"Not only germs: who did what", body:[
+      "Older accounts often said that the population collapse was caused “by disease”, as if it were an accident of nature. Most historians now reject that picture. Disease killed most of the victims, but people and policies made the epidemics far deadlier.",
+      "The record names those responsible. On Hispaniola, Columbus and the Spanish settlers forced Taíno people to pay tribute in gold and to work for them. Under the [[encomienda]] system, the Spanish crown gave colonists the labor of Indigenous communities. In return, colonists were supposed to protect them and teach them Christianity. In practice it often meant forced labor. In Mexico, Hernán Cortés led a war against the Mexica (Aztec) state. His soldiers and tens of thousands of Indigenous allies, such as the Tlaxcalans, took its capital Tenochtitlan in 1521. A smallpox epidemic had struck the city in 1520. In the Andes, Francisco Pizarro’s forces captured the Inca ruler Atahualpa in 1532 and later killed him.",
+      "The Nahua account in the opening scene shows how the two worked together: the epidemic struck a city already at war, and hunger followed sickness.",
+      "From the 1570s, Spanish colonial officials used the [[mita]] to force Indigenous men to work in the silver mines of Potosí. The mita was an older Andean system of labor duty. UNESCO notes that in the 1600s about 13,500 Indigenous people were forced to work there under it.",
+      "Wars, forced labor, enslavement and the destruction of farms caused hunger and moved people from their homes. Hungry, overworked and displaced people die more easily from disease, and they have fewer children. So conquest and disease worked together.",
+      "Some Europeans protested at the time. The Spanish priest Bartolomé de las Casas, who had himself held an encomienda, wrote *A Short Account of the Destruction of the Indies* (1552). The Spanish crown’s New Laws of 1542 banned enslaving Indigenous people, but colonists resisted them, and forced labor continued in other forms.",
+      {h:"A source by survivors: the Florentine Codex"},
+      {table:[["Question","Answer"],["Who made it?","Nahua scholars and artists, many trained at the College of Santa Cruz in Tlatelolco, working with the Franciscan friar Bernardino de Sahagún"],["When?","It was finished in the second half of the 1500s."],["In what languages?","Nahuatl and Spanish, side by side in two columns, with nearly 2,500 hand-painted pictures"],["What does it cover?","Twelve books on Nahua religion, society, medicine, plants and animals. Book 12 tells the Spanish conquest from the Mexica side."],["Where is it now?","In the Laurentian Library in Florence, Italy, which is why it is called the Florentine Codex"]]},
+      "Unit 9 asked who made a source, and why. Here the answer is mixed. The Nahua authors kept their community’s memory. But a Spanish friar led the project, and his aim was to help missionaries understand, and change, Nahua beliefs. So historians read the Nahuatl and Spanish columns together and notice where they differ."
     ]},
-    {h:"Reading a passport index with care", body:[
-      "**Answer to Your turn 3.** Passport B: 41 ÷ 198 × 100 = 20.70…, so about **20.7%**. The gap is 75.8 − 20.7 = **55.1 percentage points**. When you subtract one percentage from another, the result is in **percentage points**. It is not “55.1% more”.",
-      "Indexes don’t all count the same things. Some count a visa given on arrival, or online travel permission, as “visa-free”. Others don’t. So the same passport can have different scores in different indexes.",
-      "Some indexes are also made by firms that sell advice on buying residence or citizenship through investment. That doesn’t make their counts wrong. But keep it in mind when you read their press releases.",
-      "A passport is a travel document. It is also a kind of inherited advantage or disadvantage. The same trip that is a quick online form for one person can mean months of forms, fees, bank statements and interviews for another.",
-      {warn:"If you quote a passport index, give the company, the edition and the date, and say what it counts as visa-free. “Country X has the world’s strongest passport” without those details is not a fact you can check."}
+    {h:"Words and debates", body:[
+      "Historians agree on the scale of the collapse and on the facts of conquest and forced labor. They still disagree on two questions.",
+      {list:[
+        "**How much was disease, and how much was violence?** Some historians stress that immunity differences made huge death tolls likely once contact began. The historical demographer Robert McCaa, for example, concluded that in Mexico killing in war was “clearly a secondary factor” next to epidemics, forced labor and the loss of food supplies. Others, such as the medical historian David Jones, argue that the idea of “virgin soil” peoples doomed by biology hides the role of war, slavery and hunger.",
+        "**Is “genocide” the right word?** [[genocide|Genocide]] in law means acts committed with intent to destroy a group. Some scholars argue that the word fits the whole process of conquest. Others say it fits particular campaigns of killing and removal, but not deaths from disease that no one intended. The historian Benjamin Madley, for example, argues for detailed case studies that look for evidence of intent, massacres and deaths in government custody. Still others use different terms, such as “the Great Dying”."
+      ]},
+      "You don’t need to settle these debates to describe the events accurately. You can say who did what, give the numbers as ranges, and say where historians disagree.",
+      {ex:"Vague: “Millions of Native Americans died after Europeans arrived.”\n\n1. Name the actors where the record shows them: the Spanish crown, conquistadors such as Cortés and Pizarro, colonists who held encomiendas.\n2. Name the causes: epidemics, made worse by war, forced labor and famine.\n3. Give the scale as a range with a source.\n\nRewrite: “Between 1492 and about 1600, the Indigenous population of the Americas fell by about 90 percent, from an estimated 45–78 million (Koch et al., 2019). Epidemics caused most deaths, made worse by the wars, forced labor and enslavement imposed by Spanish and other European conquerors and colonists.”", label:"Example: writing with accountability"},
+      "The collapse even left a mark on the planet. The Koch study argued that forests grew back on abandoned farmland, taking in carbon dioxide and helping to cool the climate around 1600. Other scientists debate the size of this effect."
     ]},
-    {h:"Common mistakes", body:[
-      {table:[["Common mistake","Closer to the truth"],["A visa guarantees entry.","In most countries the border officer still decides; a visa lets you travel and ask."],["Visa-free means no rules.","Visa-free visits still have limits on time and purpose, and usually don’t allow work."],["Passports are ancient.","Travel letters are old, but compulsory standard passports date mainly from the First World War and the 1920 Paris conference."],["Passport rankings are official.","Private firms make them, with different methods, and they change often."]]}
+    {h:"Where you’ll see this: food, and a codex online", body:[
+      {table:[["Where","What connects it to this lesson"],["Your plate","The potato, first farmed in the Andes, is now one of the world’s most important food crops. Chili peppers, tomatoes and maize are everywhere too."],["Korean kimchi","Chili peppers came from the Americas, so they reached Korea only after 1492. The bright red kimchi that most people know today developed later."],["Your browser","The Getty Research Institute’s Digital Florentine Codex, launched in 2023, lets anyone read the whole codex online, in Nahuatl and Spanish with English translations, and see its pictures."]]},
+      "When a food is called “traditional”, it is worth asking: since when? Many traditional dishes are only a few centuries old."
+    ]},
+    {h:"Common misconceptions", body:[
+      {table:[["Misconception","Closer to the truth"],["The Columbian Exchange was mostly about food.","Food mattered, but the deadliest part was disease, and enslaved people were moved by force."],["Disease alone explains the population collapse.","Disease killed most victims, but conquest, forced labor, enslavement and famine made it far worse."],["We know exactly how many people lived in the Americas in 1492.","Estimates range widely. A 2019 study gives about 60 million, with a middle range of about 45–78 million."],["Chili peppers and tomatoes are “traditional” only in the Americas.","They became central to cuisines across Asia, Africa and Europe after 1492."],["Nobody objected at the time.","Las Casas and others protested, and the Spanish crown passed the New Laws of 1542, though colonists resisted them."]]}
     ]},
     {h:"Key terms", body:[
-      {terms:["passport","visa","residence-permit"]}
+      {terms:["columbian-exchange","encomienda","mita","virgin-soil-epidemic"]}
     ]}
    ],
    try:[
-    {id:"e2u11-l1-x3", after:0, type:"order", q:"Put these moments in the history of the passport in time order, earliest first.", items:[
-      {t:"Passports are rarely checked at many European borders", why:"The decades before 1914, though some states kept strict controls."},
-      {t:"Countries make passports compulsory as a wartime measure", why:"During the First World War (1914–1918)."},
-      {t:"A League of Nations conference in Paris agrees a standard passport booklet", why:"1920: 32 pages, 15.5 by 10.5 centimeters."},
-      {t:"The Nansen passport is created for refugees without valid passports", why:"1922, under Fridtjof Nansen, the League’s High Commissioner for Refugees."},
-      {t:"ICAO standards for machine-readable passports spread worldwide", why:"From the 1980s onwards; chips came later."}
+    {id:"e2u11-l2-x1", after:2, type:"sort", q:"Where did each of these first come from, before 1492?", buckets:["The Americas","Afro-Eurasia"], items:[
+      {t:"Potatoes", b:0, why:"Potatoes were first grown in the Andes of South America."},
+      {t:"Cassava", b:0, why:"Cassava came from South America and later became a staple food in Africa."},
+      {t:"Cacao", b:0, why:"Cacao, the source of chocolate, was grown in Mesoamerica."},
+      {t:"Sugarcane", b:1, why:"Sugarcane came from Asia and was brought to the Americas, where it was grown by enslaved people."},
+      {t:"Horses", b:1, why:"Horses had died out in the Americas thousands of years earlier. Europeans brought them back."},
+      {t:"Smallpox", b:1, why:"Smallpox had spread in Afro-Eurasia for centuries. It was unknown in the Americas."}
     ]},
-    {id:"e2u11-l1-x4", after:1, type:"match", q:"Match each document or permission to what it does.", pairs:[
-      ["Passport","Proves the holder’s identity and nationality, issued by their own state","A passport comes from your state of nationality."],
-      ["Visa","Lets a person travel and ask to be admitted for a set purpose and time","Issued by the destination, usually before travel; the border still decides."],
-      ["Online travel permission","A quick online check for travelers who don’t need a visa","Examples include ESTA (US), eTA (Canada) and ETA (UK)."],
-      ["Residence permit","Sets out how long a person may stay and what they may do once inside","Long stays usually need a permit after arrival."],
-      ["Nansen passport","An identity paper for refugees without valid passports, from 1922","An early tool for protecting refugees."]
+    {id:"e2u11-l2-x2", after:3, type:"number", q:"Suppose a region had 2.5 million people in 1520 and lost 90 percent of them by 1600. How many people were left? Give your answer in millions.", answer:0.25, tol:0.01, unit:"million", why:"90% of 2.5 million is 0.9 × 2.5 = 2.25 million. Subtract: 2.5 − 2.25 = 0.25 million, or 250,000 people.", wrongs:[{v:2.25, tol:0.01, why:"2.25 million is the number who died (90%), not the number left. Subtract it from 2.5 million."},{v:2.4, tol:0.01, why:"It looks as if you took away 0.1 million. A 90% fall removes 0.9 × 2.5 = 2.25 million."},{v:0.9, tol:0.01, why:"0.9 is the share lost, not a number of people. Multiply 2.5 by 0.1 to find the 10% that remained."}]},
+    {id:"e2u11-l2-x3", after:4, type:"mcq", q:"Which statement about the fall in population in the Americas fits this lesson best?", options:[
+      {t:"It happened only because of disease, so no person or government was responsible.", why:"Disease killed most victims, but conquest, forced labor and enslavement by named actors made it far worse."},
+      {t:"Epidemics caused most deaths, and conquest made them far worse.", ok:true, why:"Right. Historians now stress that disease and human actions worked together."},
+      {t:"Historians agree on an exact figure of 75 million deaths.", why:"There is no agreed exact figure. Estimates of the population in 1492 alone range widely."},
+      {t:"The population grew after 1492 because new animals arrived.", why:"New animals did arrive, but the population fell by about 90% in the following century."}
     ]},
-    {id:"e2u11-l6-x1", after:1, type:"mcq", q:"Mei arrives with a student visa for a two-year course. What does she usually need soon after she arrives?", options:[
-      {t:"A residence permit that sets how long she may stay and what she may do", ok:true, why:"Right. For longer stays the visa is often only the first step. A residence permit or card sets the length of stay and the conditions, such as study."},
-      {t:"Nothing more: the visa covers everything for as long as she likes", why:"Visas have conditions and time limits. Long stays usually need a residence permit too."},
-      {t:"Citizenship of the new country", why:"Citizenship is a different status. Students don’t need it to study."},
-      {t:"Online travel permission", why:"That is a quick check before travel for visa-free visitors on short trips. Mei already has a visa and is staying for two years."}
+    {id:"e2u11-l2-x4", after:4, type:"match", q:"Match each person or institution with what the record shows they did.", pairs:[
+      ["Hernán Cortés","Led the Spanish conquest of Tenochtitlan, with Indigenous allies, in 1521","Cortés’s forces, including tens of thousands of Tlaxcalan and other allies, took the Mexica capital."],
+      ["Francisco Pizarro","Captured the Inca ruler Atahualpa in 1532","Pizarro’s forces seized Atahualpa and later killed him."],
+      ["The encomienda","Gave colonists the labor of Indigenous communities","In law it came with duties of protection; in practice it often meant forced labor."],
+      ["Bartolomé de las Casas","Wrote a book in 1552 condemning Spanish cruelty","He had held an encomienda himself before he became a critic."],
+      ["Spanish colonial officials in Peru","Forced Indigenous men to work in the Potosí mines under the mita","They adapted an older Andean labor system to supply the silver mines."]
     ]},
-    {id:"e2u11-l6-x2", after:3, type:"number", q:"In an invented index of 198 destinations, Passport C can enter 112 without a visa first. What percentage of the destinations is that? Round to one decimal place.", answer:56.6, tol:0.1, unit:"%", why:"112 ÷ 198 = 0.5656…, and 0.5656 × 100 = 56.56…, so about **56.6%**.", wrongs:[
-      {v:176.8, tol:0.2, why:"That divides the wrong way round (198 ÷ 112 × 100). Put the part on top: 112 ÷ 198."},
-      {v:0.57, tol:0.01, why:"You divided correctly but stopped one step early. Multiply by 100 to get a percentage."},
-      {v:86, tol:0.1, why:"That is 198 − 112, the number of destinations that need a visa. The question asks for a share of the whole."}
-    ], hint2:"Percentage = part ÷ whole × 100."},
-    {id:"e2u11-l1-x5", after:4, type:"mcq", q:"Hana reads: “Country X has the most powerful passport in the world.” What is the most useful first question to ask?", options:[
-      {t:"Which index made the ranking, and when?", ok:true, why:"Right. Check the edition and what the index counts as visa-free. Indexes are made by private firms with different methods, and rankings change several times a year."},
-      {t:"Is the passport printed on stronger paper?", why:"“Power” here means how many places holders can enter without getting a visa first. It does not mean the physical document."},
-      {t:"Did the United Nations approve the ranking?", why:"No UN body publishes these rankings; private companies do."},
-      {t:"How many pages does the passport have?", why:"Page count has nothing to do with visa-free access."}
-    ]}
+    {id:"e2u11-l2-x5", after:5, type:"mcq", q:"Why do some historians, such as David Jones, criticize the idea of “virgin soil epidemics”?", options:[
+      {t:"Because they think European diseases never reached the Americas", why:"No historian argues this. The disagreement is about what else made the epidemics so deadly."},
+      {t:"Because it can hide the role of war, slavery and hunger", ok:true, why:"Right. They argue that social conditions created by conquest made people far more likely to die."},
+      {t:"Because they think the population of the Americas was very small", why:"The critique is about causes, not about the size of the population."},
+      {t:"Because smallpox was first found in the Americas", why:"Smallpox came from Afro-Eurasia. The critique is about how its effects are explained."}
+    ]},
+    {id:"e2u11-l2-x6", after:7, type:"explain", q:"Rewrite this sentence so that it is accurate and names who was responsible: “After 1492, many Indigenous people died of disease.” Then explain in one or two sentences why your version is better.", size:"3–4 sentences", model:"After 1492, the Indigenous population of the Americas fell by about 90 percent within a century. It had been an estimated 45 to 78 million people. Epidemics caused most deaths. But war, forced labor and enslavement by Spanish conquerors, colonists and crown officials made them far deadlier. This version is better because it gives the scale as a range with a source. It also names the actors and policies, instead of treating the deaths as a natural accident.", points:["Gives the scale as a range, not one exact number","Names actors (for example the Spanish crown, conquistadors or colonists)","Names policies such as forced labor or enslavement","Explains that the vague sentence hides responsibility"]}
    ],
    apply:{
-    intro:"Look at travel documents and entry rules from official sources. You don’t need to share anything about your own or anyone else’s status.",
+    intro:"These tasks use public sources and your own kitchen. Nothing needs to be bought.",
     tasks:[
-     {t:"Look closely at a travel document", how:[
-       "If you have a passport, open the photo page. If not, look at a sample image on your government’s website or ICAO’s.",
-       "Find the two machine-readable lines at the bottom. Find the country code, the date of birth and the expiry date, as in Your turn 1.",
-       "Read the printed request inside the cover, if there is one, asking other states to let the bearer pass. Copy one phrase."
-     ], write:"Country code… Date of birth found?… Expiry date found?… The request phrase…"},
-     {t:"Check one country’s entry rules from an official source", how:[
-       "Choose a country you might like to visit.",
-       "Find its official government page on visas or entry rules. Don’t use private visa agencies.",
-       "Note whether people from your country need a visa, online travel permission or nothing for a short visit. Note the date the page was updated."
-     ], write:"Country… Official page… What it requires… Date updated…"}
+     {t:"Trace the Columbian Exchange in one meal", how:[
+       "Choose one meal you know well, from any cuisine.",
+       "List each main ingredient.",
+       "Look up where each one was first grown. Use an encyclopedia or the website of a botanical garden.",
+       "Mark each one as from the Americas, from Afro-Eurasia, or unsure."
+     ], write:"Meal… ingredient: first grown in… Americas or Afro-Eurasia… What surprised me…"},
+     {t:"Check how one source explains the population collapse", how:[
+       "Find one museum, encyclopedia or textbook page about the conquest of Mexico or Peru. A page about Hispaniola after 1492 also works.",
+       "Note any population figure it gives. Does it give a range and a source?",
+       "Note whether it explains the deaths only by disease, or also names conquest, forced labor and enslavement.",
+       "Note whether it names the people and institutions responsible."
+     ], write:"Source… figure given… range? source? … causes named… actors named… How I would improve one sentence…"}
     ],
-    proof:"Notes on a passport’s photo page, and one country’s official entry rules with a date."
+    proof:"A meal traced to where its foods first grew. Notes on how one source explains the fall in population, with one sentence you improved."
    },
    read:[
-    {book:"imis", where:"Chapter 12 “Irregular Migration”", note:"How visa and permit rules themselves create the category of irregular migration."}
-   ]
+    {book:"owh2", where:"Chapter 5 “Foundations of the Atlantic World”, section 5.2 “Crossing the Atlantic”, and Chapter 6, section 6.1 “European Colonization in the Americas”", note:"Read it after this lesson. It describes the Columbian Exchange and Spanish rule in the Americas, with primary sources such as Las Casas."}
+   ],
+   sources:[{t:"Koch, A., Brierley, C., Maslin, M. M. and Lewis, S. L. (2019), Earth System Impacts of the European Arrival and Great Dying in the Americas after 1492, Quaternary Science Reviews 207: 13–36", url:"https://doi.org/10.1016/j.quascirev.2018.12.004"},{t:"Jones, D. S. (2003), Virgin Soils Revisited, William and Mary Quarterly 60(4): 703–742 (reprint)", url:"https://historycooperative.org/?p=47766"},{t:"McCaa, R. (1995), Spanish and Nahuatl Views on Smallpox and Demographic Catastrophe in Mexico, Journal of Interdisciplinary History 25(3): 397–431 (author’s version)", url:"https://users.pop.umn.edu/~rmccaa/vircatas/"},{t:"Crosby, A. W. (2003), The Columbian Exchange: Biological and Cultural Consequences of 1492, 30th anniversary ed., Praeger (first published 1972), ch. 5", url:"https://warwick.ac.uk/fac/arts/history/research/centres/foodhistory/the_columbian_exchange_biological_and_cultural_con..._----_5_new_world_foods_and_old_world_demography_.pdf"},{t:"Dell, M. (2010), The Persistent Effects of Peru’s Mining Mita, Econometrica 78(6): 1863–1903", url:"https://doi.org/10.3982/ECTA8121"},{t:"Madley, B. (2015), Reexamining the American Genocide Debate: Meaning, Historiography, and New Methods, American Historical Review 120(1): 98–139", url:"https://doi.org/10.1093/ahr/120.1.98"},{t:"Getty (2023), A Rare 500-Year-Old Manuscript Gets a Second Life Online (Digital Florentine Codex)", url:"https://www.getty.edu/news/a-rare-500-year-old-manuscript-gets-a-second-life-online"},{t:"UNESCO World Heritage Centre, City of Potosí", url:"https://whc.unesco.org/en/list/420/"},{t:"OpenStax (2022), World History Volume 2, 6.1 European Colonization in the Americas", url:"https://openstax.org/books/world-history-volume-2/pages/6-1-european-colonization-in-the-americas"}]
   },
-  /* ===================== LESSON 3 · Citizenship at birth ===================== */
-  {id:"e2u11-l2", title:"Citizenship at birth: soil and blood", minutes:70,
-   hook:{q:"A baby is born in Brazil to two parents who are citizens of another country and are only visiting. Under Brazil’s constitution, is the baby Brazilian?", options:["No: only children of Brazilian citizens are Brazilian","Yes: Brazil gives citizenship to almost any child born on its territory","Only after living in Brazil for ten years","Only if the parents give up their own citizenship"], answer:1, reveal:"**Yes.** Like most countries in the Americas, Brazil follows **jus soli**, “right of the soil”. Being born on the territory is enough, with narrow exceptions such as the children of foreign diplomats. Most countries elsewhere work mainly by **jus sanguinis**, “right of blood”: citizenship passes from parents. This lesson explains both, and how they can give a child two citizenships or none."},
+  /* ===================== LESSON 3 · Early modern empires ===================== */
+  {id:"e2u11-l3", title:"Empires of the early modern world, and the silver that linked them", minutes:85,
+   hook:{q:"In the late 1500s, much of the silver mined in Spanish-ruled Peru and Mexico ended up in one country far away. Which one?", options:["England","China","Egypt","Russia"], answer:1, reveal:"**China.** The Ming government collected taxes in silver, and China’s huge economy needed more of it than it produced. Silver from the Americas reached China across the Pacific through Manila, and also through Europe and India. Japan’s mines sent silver to China too. This lesson compares the great empires of the period and follows the silver that connected them."},
    goals:[
-     "Explain what citizenship (nationality) is and what it gives a person",
-     "Tell jus soli from jus sanguinis, and describe how countries mix them",
-     "Apply simple birth rules to a child’s case",
-     "Explain how gaps between laws can leave a child stateless"
+     "Compare the Ottoman, Safavid, Mughal, Ming and Qing, Tokugawa, Spanish and Portuguese states. Say how they rose and how they kept power",
+     "Explain the term “gunpowder empires” and why historians debate it",
+     "Describe how trading companies such as the Dutch and English East India Companies combined trade and force, with examples of who did what",
+     "Explain how silver from the Americas and Japan tied the world’s trade together after 1571"
    ],
    learn:[
-    {h:"What citizenship is", body:[
-      {lead:"Imagine a club with members and guests. Guests may come in, use the rooms and even stay a long time. But only members can vote on the rules, and members can never be asked to leave. Citizenship is membership of a state."},
-      "[[citizenship|Citizenship]] is the legal bond between a person and a state, with the rights and duties that come with it. In international law the bond is usually called **nationality**. This course treats the two words as the same.",
-      "Citizenship usually brings rights that other residents may not have. A citizen may live in the country without conditions and always come back to it. A citizen may vote and stand for national office, hold the country’s passport and get help from its embassies abroad. Citizenship can also bring duties, such as jury service or, in some countries, military service.",
-      "Who gets it is mostly up to each state. The 1930 Hague Convention on nationality put it plainly: “It is for each State to determine under its own law who are its nationals.” International law adds limits. The Universal Declaration says everyone has the right to a nationality, and no one may be arbitrarily deprived of it (Article 15).",
-      {key:"Citizenship is membership of a state. Each state writes its own rules, within limits set by international law."},
+    {h:"An English envoy at the Mughal court", body:[
+      {lead:"In 1616, an English diplomat, Sir Thomas Roe, stood before the Mughal emperor Jahangir in northern India."},
+      "King James I of England had sent him for the English East India Company. The company wanted a treaty to protect its traders in Mughal ports such as Surat.",
+      "Roe spent about three years with the emperor’s court.",
+      "Roe never got the treaty he wanted. Jahangir gave the company no major trading privileges, though the visit began a lasting relationship.",
+      "In 1616 the English came to ask favors of one of the richest states on Earth. About 140 years later, the same company conquered Bengal. This lesson looks at the empires of the time, and at the trade and silver that linked them."
+    ]},
+    {h:"A world of empires", body:[
+      {lead:"Around 1600, most of the world’s people lived under large empires. Most of the biggest and richest were in Asia."},
+      "Unit 10 showed how early [[empire|empires]] held together through roads, taxes, armies, religion and law. The empires of 1450–1750 used the same tools, plus two new ones: gunpowder weapons and long-distance sea trade.",
+      {table:[["Empire","Main years","Center"],["Ottoman","about 1300–1922","Istanbul (from 1453)"],["Safavid","1501–1736","Iran (Isfahan from 1598)"],["Mughal","1526–1857","Northern India"],["Ming, then Qing","1368–1644, 1644–1912","China"],["Tokugawa shogunate","1603–1868","Japan (Edo)"],["Spanish and Portuguese","1400s–1800s","Iberia, with colonies overseas"]]},
+      "In 1974 the historian Marshall Hodgson grouped the Ottoman, Safavid and Mughal states as **[[gunpowder-empires]]**. He meant that cannons and handguns helped them build large, centralized states. Many historians now think the label explains too little. Gunpowder spread to many states, including Ming China, the Saadian rulers of Morocco and the European monarchies. Taxes, religion, marriage alliances and skilled officials mattered at least as much.",
       {h:"Your turn 1"},
-      "In many countries, a foreigner with long-term permission to stay shares some of these rights with citizens. In your notes, mark each right **often shared** or **usually citizens only**. The answers are at the start of the next part.",
-      {ol:[
-        "Working in the country",
-        "Sending your children to public school",
-        "Voting in national elections",
-        "Living in the country with no conditions, and always being let back in"
-      ]}
+      "As you read the next three parts, note one way each empire kept control: by force, by religion, by officials and taxes, or by bargaining with local leaders. You will compare your notes in the misconceptions part."
     ]},
-    {h:"Two rules: soil and blood", body:[
-      "**Answer to Your turn 1.** (1) and (2) are often shared with long-term residents. (3) and (4) usually belong to citizens only. Lesson 4 looks at the people in between: long-term residents who are not citizens.",
-      "Countries use two basic rules to give citizenship at birth. Most countries mix them.",
-      "[[jus-soli|Jus soli]] is Latin for “right of the soil”. It gives citizenship to children born on the state’s territory. [[jus-sanguinis|Jus sanguinis]] means “right of blood”. It passes citizenship from parent to child, wherever the child is born.",
-      {table:[["Approach","How it works","Examples (check current law)"],["Unconditional jus soli","Almost any child born on the territory is a citizen","Most of the Americas, including Argentina, Brazil, Canada and Mexico"],["Conditional jus soli","Birth there counts if a parent is a citizen or a settled resident","Australia, Germany, Ireland and the United Kingdom"],["Mainly jus sanguinis","Citizenship comes from a parent","Japan, China, India (with conditions), and many countries in Asia, Africa and Europe"]]},
-      "Countries with jus soli usually also pass citizenship by descent, at least to children born abroad to citizens. So “mainly jus sanguinis” means that birth in the country is not enough on its own.",
-      "Even unconditional jus soli has a few narrow exceptions. The best known is the children of foreign diplomats: they usually don’t become citizens of the country where they are born."
+    {h:"The Ottoman, Safavid and Mughal empires", body:[
+      "The **Ottoman Empire** grew from a small Turkic-speaking state in Anatolia. In 1453 Sultan Mehmed II captured Constantinople, the Byzantine capital, which became Istanbul. Under Suleiman I (ruled 1520–1566) the empire stretched from Hungary to Iraq and along North Africa. Ottoman armies besieged Vienna in 1529.",
+      "The Ottomans found elite soldiers and officials through the [[devshirme]]. Under this system, officials took boys from Christian families in the Balkans. They converted them to Islam and trained them for the army, such as the Janissary foot soldiers, or for government. Families had no choice. Some recruits rose to the highest offices. Christian and Jewish communities ran many of their own affairs under their own leaders. This was later called the [[millet-system|millet system]].",
+      "The **Safavid** dynasty took power in Iran in 1501 under Shah Ismail I. Ismail made Twelver Shi’a Islam the state religion, and Safavid rulers pressed people to convert, sometimes by force. This made Iran’s religious identity different from its Sunni neighbors, the Ottomans and the Uzbeks. Shah Abbas I (ruled 1588–1629) moved the capital to Isfahan and rebuilt it with famous mosques and squares.",
+      "The **Mughal** Empire began when Babur, a ruler from Central Asia, won the Battle of Panipat in 1526. His grandson Akbar (ruled 1556–1605) built a strong state of salaried officials ranked by grade. Akbar married into Hindu ruling families and in 1564 abolished the jizya, a tax on non-Muslims. Textbooks give different years for this step, from 1564 to 1579, because the sources from Akbar’s reign describe it differently. A later emperor, Aurangzeb, brought the tax back in 1679. Mughal India was one of the richest places on Earth, and its cotton cloth was sold across Asia, Africa and Europe."
     ]},
-    {h:"Three babies, three rules", body:[
-      "Here is how the rules play out for real countries. Laws change, so always check the current version.",
-      {ex:"Three babies are born on the same day.\nLina is born in Canada to visiting parents from Japan. Canada’s jus soli makes her Canadian. Japan’s jus sanguinis passes on her parents’ Japanese nationality too, if they register her within three months.\nKenji is born in Japan to Brazilian parents who work there. Japan has no jus soli, so he isn’t Japanese at birth. Brazil passes citizenship to children of Brazilians born abroad, with registration.\nAmara is born in Ireland. Whether she is Irish depends on her parents: a parent must be Irish or have lived there legally for long enough.", label:"Example: three babies, three rules"}
+    {h:"China and Japan", body:[
+      "The Ming dynasty, which sent Zheng He’s fleets (lesson 1), ruled China until 1644. That year, rebels took Beijing, and the Manchus, a people from the northeast, seized power and founded the **Qing** dynasty. The Qing roughly doubled the territory ruled from Beijing through wars in Inner Asia. In the 1750s, the Qianlong emperor ordered his armies to destroy the Dzungar state and its people in the west. Qing troops killed a large share of the Dzungars, and disease and famine killed many of the rest. Many historians call this a genocide. In *The Cambridge World History of Genocide* (2023), the historian David Brophy describes how the Qianlong emperor ordered his commanders to exterminate the Dzungars who had fled or still resisted. China’s population more than doubled between 1650 and 1800, reaching about 300 million.",
+      "In Japan, a century of civil war ended when Tokugawa Ieyasu won the Battle of Sekigahara in 1600. In 1603 he became shogun, the military ruler who governed in the emperor’s name. The [[tokugawa-shogunate|Tokugawa shogunate]] ruled until 1868.",
+      "The Tokugawa government banned Christianity. Under the third shogun, Iemitsu, it expelled Portuguese traders in 1639. Dutch traders had to stay on the small island of Dejima in Nagasaki harbor. Later writers called this policy *sakoku*, “closed country”. Many historians now question that phrase. Japan kept trading with Chinese and Dutch merchants at Nagasaki. It traded with Korea through the island of Tsushima, and with the Ryukyu Kingdom through the Satsuma domain. It also traded with the Ainu people in the north. Trade was controlled, not ended."
     ]},
-    {h:"Rules change over time", body:[
-      "Birth rules are political choices, and they change. The United Kingdom ended automatic citizenship for children born there in **1983**. Australia followed in **1986**, and New Zealand in **2006**. India narrowed its rule in two steps, in **1987** and **2004**. In Ireland, a 2004 referendum ended automatic citizenship for children born from **2005** to parents without enough residence.",
-      "Germany moved the other way. From **2000**, children born there to long-settled foreign parents could become German. A **2024** reform shortened the residence a parent needs to five years.",
-      "In the United States, citizenship by birth comes from the Fourteenth Amendment to the Constitution (**1868**). A January 2025 executive order tried to deny it to children whose parents were in the country unlawfully or only temporarily. Supporters of the order said the amendment had never meant to cover those children. On June 30, 2026, in *Trump v. Barbara*, the Supreme Court decided 6–3 that such children are citizens at birth, so the order can’t be applied. Debate about the rule continues in politics.",
-      {h:"Your turn 2"},
-      "Here are three invented countries:",
-      {list:[
-        "**Country A** gives citizenship to every child born on its territory. It does **not** pass citizenship to children born abroad.",
-        "**Country B** passes citizenship from parent to child, wherever the child is born. Birth in B alone isn’t enough.",
-        "**Country C** gives citizenship to a child born there if a parent has lived there legally for at least 5 years. It also passes citizenship to children of its citizens born abroad."
-      ]},
-      "In your notes, write which citizenship(s) each child has at birth. The answers are at the start of the next part.",
-      {ol:[
-        "Lina is born in A. Her parents are citizens of B.",
-        "Omar is born in C. His parents are citizens of B and have lived in C legally for 7 years.",
-        "Yuki is born in B. Her parents are citizens of A.",
-        "Sami is born in B. His mother is a citizen of C."
-      ]}
+    {h:"Iberian empires and trading companies", body:[
+      "Spain built a land empire in the Americas (lesson 2) and in 1571 founded Manila as the capital of its rule in the Philippines. Portugal built a chain of fortified trading posts: Goa in India (1510), Malacca (1511) and Macau in China (from 1557). In the 1500s Portugal also began to colonize Brazil, where its sugar plantations came to depend on enslaved Africans (lesson 4).",
+      "Around 1600, Dutch and English merchants formed new kinds of business: the English East India Company (1600) and the Dutch East India Company, or VOC (1602). Each was a [[joint-stock-company|joint-stock company]], owned by many investors who shared profits and risks. Their governments gave them powers that we usually think belong to states: to build forts, keep armies, make treaties and wage war.",
+      "These companies used those powers. In 1621 the VOC’s governor-general, Jan Pieterszoon Coen, led the conquest of the Banda Islands in present-day Indonesia, the world’s only source of nutmeg at the time. VOC forces killed, enslaved or drove out most of the islands’ people. The company then ran nutmeg plantations with enslaved workers. Historians writing in *The Cambridge World History of Genocide* describe these events as genocide. The English company later conquered much of India, starting with Bengal after the Battle of Plassey in 1757. Lesson 11 returns to company rule.",
+      "Compare this with the opening scene. In 1616 the company’s envoy had to ask the Mughal emperor for permission to trade. By 1757 it had an army strong enough to defeat the ruler of Bengal.",
+      {key:"A trading company with its own army could be both a business and a conquering power. Its shareholders received the profits."}
     ]},
-    {h:"When the rules overlap, or leave a gap", body:[
-      "**Answer to Your turn 2.** (1) Lina has two: A’s by birth there and B’s from her parents. (2) Omar has two: C’s, because his parents have lived there more than 5 years, and B’s from his parents. (3) Yuki has **none**: B needs a B parent, and A doesn’t pass citizenship to children born abroad. (4) Sami has C’s, from his mother.",
-      {fig:'<svg viewBox="0 0 340 352"><text x="170" y="20" text-anchor="middle">A child is born abroad, to foreign parents</text><text class="s" x="203" y="44" text-anchor="middle">Parents’ country passes</text><text class="s" x="203" y="60" text-anchor="middle">citizenship by descent?</text><text class="s" x="137" y="84" text-anchor="middle">Yes</text><text class="s" x="269" y="84" text-anchor="middle">No</text><text class="s" x="36" y="132" text-anchor="middle">Birth</text><text class="s" x="36" y="148" text-anchor="middle">country</text><text class="s" x="36" y="164" text-anchor="middle">has</text><text class="s" x="36" y="180" text-anchor="middle">jus soli</text><text class="s" x="36" y="246" text-anchor="middle">Birth</text><text class="s" x="36" y="262" text-anchor="middle">country</text><text class="s" x="36" y="278" text-anchor="middle">has no</text><text class="s" x="36" y="294" text-anchor="middle">jus soli</text><rect class="d-sage" x="74" y="94" width="126" height="108" rx="8" stroke-width="2"/><text x="137" y="138" text-anchor="middle">Two</text><text x="137" y="156" text-anchor="middle">citizenships</text><text class="s" x="137" y="178" text-anchor="middle">if both allow it</text><rect class="d-lup" x="206" y="94" width="126" height="108" rx="8" stroke-width="2"/><text x="269" y="138" text-anchor="middle">Birth</text><text x="269" y="156" text-anchor="middle">country’s only</text><rect class="d-gold" x="74" y="208" width="126" height="108" rx="8" stroke-width="2"/><text x="137" y="252" text-anchor="middle">Parents’</text><text x="137" y="270" text-anchor="middle">country’s only</text><rect class="d-rose" x="206" y="208" width="126" height="108" rx="8" stroke-width="2"/><text x="269" y="252" text-anchor="middle">Risk of</text><text x="269" y="270" text-anchor="middle">statelessness</text><text class="s" x="170" y="342" text-anchor="middle">Simplified: real laws add many conditions.</text></svg>', alt:"A two-by-two grid. Columns ask whether the parents’ country passes citizenship by descent: yes or no. Rows ask whether the birth country uses jus soli. Jus soli and descent: two citizenships, if both countries allow it. Jus soli but no descent: the birth country’s citizenship only. No jus soli but descent: the parents’ citizenship only. Neither: risk of statelessness.", cap:"What a child born abroad to foreign parents may receive, depending on how the two countries’ laws fit together. Real laws add many conditions."},
-      "The grid shows why the two rules matter together. Where they overlap, a child may hold two citizenships. Where both are missing, as for Yuki, a child can be left with none. A person whom no state treats as its national is a [[stateless-person|stateless person]] ({{statelessness}}).",
-      "Gaps also open when a law treats mothers and fathers differently. In some countries a mother can’t pass on her nationality on equal terms with a father. If the father is stateless or unknown, the child may be left with none. UNHCR has counted about two dozen countries whose laws still treat mothers and fathers unequally in this way.",
-      "A 1961 UN treaty on reducing statelessness asks states to close these gaps. For example, it asks them to give nationality to a child born on their territory who would otherwise be stateless. Many countries have such a safeguard, but not all.",
-      {h:"Your turn 3"},
-      "Write 3–5 sentences in your notes. Explain to a friend how a child like Yuki can be born with no citizenship, and one rule that would prevent it. Check your text against this list:",
-      {list:[
-        "It says what jus soli and jus sanguinis mean, in plain words.",
-        "It explains why neither country’s rule reaches the child.",
-        "It names one safeguard, such as giving nationality to a child born on the territory who would otherwise be stateless."
-      ]},
-      "A model answer is at the start of the next part."
+    {h:"Silver: the metal that linked the world", body:[
+      "In 1545, Spanish colonists began mining silver at Potosí, in the Andes of present-day Bolivia. With mines in Mexico, it made Spain’s colonies the world’s largest source of silver. Lesson 2 described the forced Indigenous labor behind it.",
+      "Why did so much of it go to China? In the 1500s the Ming government began collecting more and more taxes in silver instead of in grain or labor. China’s economy was huge, and its demand for silver raised the metal’s value there. Merchants could buy silver cheaply in the Americas and exchange it for Chinese silk and porcelain, which sold for high prices in Europe and the Americas.",
+      "In 1571, Spain founded Manila. From then until 1815, Spanish ships called [[manila-galleon|Manila galleons]] crossed the Pacific between Acapulco in Mexico and Manila. Chinese merchants met them in Manila. In 1995 the historians Dennis Flynn and Arturo Giráldez argued that world trade began in 1571. For the first time, all the continents where people lived were linked by steady, direct trade.",
+      {fig:'<svg viewBox="0 0 340 320"><defs><marker id="e2u11-l3-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><rect class="d-sage" x="10" y="10" width="150" height="56" rx="8" stroke-width="2"/><text x="85" y="34" text-anchor="middle">Potosí and Mexico</text><text class="s" x="85" y="54" text-anchor="middle">silver mined</text><rect class="d-soft" x="180" y="10" width="150" height="56" rx="8" stroke-width="2"/><text x="255" y="34" text-anchor="middle">Seville, Europe</text><text class="s" x="255" y="54" text-anchor="middle">silver arrives</text><rect class="d-lup" x="10" y="132" width="150" height="56" rx="8" stroke-width="2"/><text x="85" y="156" text-anchor="middle">Manila</text><text class="s" x="85" y="176" text-anchor="middle">from 1571</text><rect class="d-soft" x="180" y="132" width="150" height="56" rx="8" stroke-width="2"/><text x="255" y="156" text-anchor="middle">India, Middle East</text><text class="s" x="255" y="176" text-anchor="middle">trade routes</text><rect class="d-gold" x="70" y="250" width="200" height="60" rx="10" stroke-width="2"/><text x="170" y="276" text-anchor="middle">China</text><text class="s" x="170" y="296" text-anchor="middle">taxes paid in silver</text><path class="d-ink" d="M162 38 L176 38" stroke-width="2" marker-end="url(#e2u11-l3-ar)"/><path class="d-ink" d="M85 68 L85 128" stroke-width="2" marker-end="url(#e2u11-l3-ar)"/><path class="d-ink" d="M255 68 L255 128" stroke-width="2" marker-end="url(#e2u11-l3-ar)"/><path class="d-ink" d="M100 190 L140 246" stroke-width="2" marker-end="url(#e2u11-l3-ar)"/><path class="d-ink" d="M240 190 L200 246" stroke-width="2" marker-end="url(#e2u11-l3-ar)"/><text class="s" x="96" y="104">galleons</text><text class="s" x="96" y="118">via Acapulco</text></svg>', alt:"A flow diagram of silver. Silver mined at Potosí and in Mexico goes two ways. One arrow goes to Seville in Europe, then on through India and the Middle East. Another goes by galleon via Acapulco to Manila, from 1571. Both routes end in China, where taxes were paid in silver.", cap:"Two main routes carried American silver to China. Japanese silver also flowed there."},
+      {ex:"Question: why would a merchant carry silver halfway around the world?\n\n1. Compare prices. Silver was cheap where it was mined and valuable in China, where demand was high.\n2. Compare goods. Chinese silk and porcelain were expensive in Europe and the Americas.\n3. Put it together. A merchant who bought silver in the Americas, traded it for silk in Manila and sold the silk in Mexico or Europe made a profit at each step.\n\nCommon mistake: explaining the flow only from the European side. Chinese demand and Chinese tax policy drove much of it.", label:"Example: following the silver"},
+      {h:"A galleon’s year"},
+      {table:[["Route","Time at sea","What it carried"],["Acapulco → Manila (west)","A shorter crossing, with the trade winds","Silver from the Americas, plus soldiers, missionaries and other passengers"],["Manila → Acapulco (east)","At least four months, far to the north across the Pacific","Chinese silk and porcelain, spices and other Asian goods"]]},
+      "The return route was found in 1565 by the navigator Andrés de Urdaneta, who sailed north to catch westerly winds. Usually only one or two galleons sailed each year, so each one carried a huge cargo, and the loss of a ship was a disaster for Manila’s merchants."
     ]},
-    {h:"Check Your turn 3", body:[
-      "**Answer to Your turn 3 (a model).** Jus soli gives citizenship to children born in a country, and jus sanguinis passes it from parents. Yuki was born in B, which gives citizenship only through parents, and her parents are citizens of A. A gives citizenship only to children born on its own territory, so it doesn’t reach her either. Neither rule covers her, so she may be stateless. A safeguard would prevent this: B could give its nationality to any child born there who would otherwise have none."
+    {h:"Where you’ll see this: money and shares", body:[
+      {table:[["What you see","Where it comes from"],["The names *yuan*, *yen* and *won*","All three currencies were first based on the Spanish silver dollar and similar coins, which circulated in East Asia because of the silver trade."],["The word *dollar*","It comes from *thaler*, a large silver coin from central Europe. English speakers also used it for the Spanish silver coin, which was the model for the first US dollar."],["Share prices on a stock app","Joint-stock companies such as the VOC sold shares to investors. VOC shares were bought and sold in Amsterdam, and it was one of the first joint-stock companies in the world."]]}
     ]},
-    {h:"Common mistakes", body:[
-      {table:[["Common mistake","Closer to the truth"],["Being born in a country always makes you its citizen.","Only some countries, mostly in the Americas, give citizenship to almost every child born there."],["Citizenship rules never change.","Many countries changed their birth rules in the last 40 years, in both directions."],["Everyone has a citizenship.","Gaps between laws, unequal rules for mothers and the breakup of states leave millions of people stateless."],["Holding two citizenships means someone broke a rule.","It often happens at birth, when two countries’ rules overlap."]]}
+    {h:"Common misconceptions", body:[
+      "**Your turn 1, compared.** The Ottomans used officials recruited by force (devshirme) and also let religious communities run their own affairs. The Safavids used religion. The Mughals used salaried officials and marriage alliances. The Tokugawa used tight control of lords and trade. Every empire mixed several methods.",
+      {table:[["Misconception","Closer to the truth"],["In 1600 Europe was the richest and most powerful part of the world.","China, Mughal India and the Ottoman Empire were among the largest and richest states."],["“Gunpowder empires” fully explains the Ottomans, Safavids and Mughals.","Guns mattered, but so did taxes, religion, officials and alliances. Many other states used guns too."],["Tokugawa Japan was completely closed to the world.","Trade was controlled and limited to certain ports and partners, not ended."],["Trading companies only traded.","The VOC and the English East India Company kept armies, fought wars and ruled territory."],["Silver flowed only to Europe.","Much American and Japanese silver ended up in China, drawn by Ming tax policy and demand."]]}
     ]},
     {h:"Key terms", body:[
-      {terms:["citizenship","jus-soli","jus-sanguinis"]}
+      {terms:["gunpowder-empires","devshirme","millet-system","tokugawa-shogunate","joint-stock-company","manila-galleon"]}
     ]}
    ],
    try:[
-    {id:"e2u11-l2-x9", after:1, type:"mcq", q:"Invented Country Q gives citizenship to a child born there only if a parent has lived there legally for at least five years. Which approach is this?", options:[
-      {t:"Conditional jus soli", ok:true, why:"Right. Birth in the country counts, but only when a condition about the parents is met."},
-      {t:"Unconditional jus soli", why:"Unconditional jus soli gives citizenship to almost every child born there, whatever the parents’ status."},
-      {t:"Pure jus sanguinis", why:"Under pure jus sanguinis, birth in the country doesn’t count at all; only the parents’ citizenship does."},
-      {t:"Naturalization", why:"Naturalization is gaining citizenship later in life by applying. This rule works at birth."}
+    {id:"e2u11-l3-x1", after:2, type:"match", q:"Match each empire with one fact from this lesson.", pairs:[
+      ["Ottoman","Captured Constantinople in 1453","Mehmed II’s army took the city, which became Istanbul."],
+      ["Safavid","Made Twelver Shi’a Islam the state religion","Shah Ismail I did this after taking power in 1501."],
+      ["Mughal","Ruled by Akbar, who abolished the jizya in 1564","Akbar ruled from 1556 to 1605."],
+      ["Qing","Founded by the Manchus in 1644","The Manchus took Beijing after rebels toppled the Ming."],
+      ["Tokugawa","Confined Dutch traders to Dejima","Trade with the Dutch continued, but only on that small island in Nagasaki."]
     ]},
-    {id:"e2u11-l2-x11", after:3, type:"match", q:"Match each change to what it did.", pairs:[
-      ["United States, 1868","The Fourteenth Amendment made citizenship by birth part of the Constitution","It is the basis that the Supreme Court applied again in 2026."],
-      ["United Kingdom, 1983","Birth there now counts only if a parent is British or settled there","The UK ended automatic citizenship by birth there."],
-      ["Germany, 2000","Children born there to long-settled foreign parents could become German","Germany added a form of jus soli; a 2024 reform shortened the residence needed."],
-      ["Ireland, 2005","Ended automatic citizenship for children whose parents lacked enough residence","After a referendum in 2004."]
+    {id:"e2u11-l3-x2", after:2, type:"mcq", q:"Why do many historians now find the label “gunpowder empires” too narrow?", options:[
+      {t:"Because these empires never used guns", why:"They did use guns, often very effectively. The question is whether guns explain enough."},
+      {t:"Because many states used guns, and taxes and religion mattered too", ok:true, why:"Right. Guns alone cannot explain why these three states grew strong while others did not."},
+      {t:"Because the term was invented by the Ottomans to praise themselves", why:"The term comes from 20th-century historians, not from the Ottomans."},
+      {t:"Because gunpowder was invented in Europe", why:"Gunpowder was invented in China and spread west."}
     ]},
-    {id:"e2u11-l2-x10", after:3, type:"mcq", q:"What did the US Supreme Court decide on June 30, 2026, in *Trump v. Barbara*?", options:[
-      {t:"Children born in the US to parents there unlawfully or temporarily are citizens at birth.", ok:true, why:"Right. So the 2025 order can’t be applied. The Court, by 6 votes to 3, read the Fourteenth Amendment as covering these children."},
-      {t:"It upheld the 2025 order, ending citizenship by birth for all those children from then on.", why:"The Court decided the opposite: the order can’t be applied."},
-      {t:"It declined to decide the question.", why:"The Court did decide it, on June 30, 2026."},
-      {t:"It removed the Fourteenth Amendment from the Constitution.", why:"Courts can’t remove parts of the Constitution. The Court applied the amendment."}
+    {id:"e2u11-l3-x3", after:3, type:"spot", q:"A travel guide says this about Tokugawa Japan. Tap the parts that are inaccurate.", ask:"inaccurate", parts:[
+      {t:"In 1603 Tokugawa Ieyasu became shogun.", flag:false, why:"This is correct."},
+      " ",
+      {t:"For more than 200 years, Japan had no contact at all with other countries.", flag:true, why:"Japan traded with Chinese and Dutch merchants at Nagasaki, with Korea and with the Ryukyu Kingdom."},
+      " ",
+      {t:"Dutch traders were allowed to stay on the island of Dejima.", flag:false, why:"This is correct."},
+      " ",
+      {t:"Christianity was banned.", flag:false, why:"This is correct."},
+      " ",
+      {t:"No foreign goods entered the country until 1868.", flag:true, why:"Foreign goods, including Chinese silk and books, entered through the controlled ports."}
     ]},
-    {id:"e2u11-l2-x2", after:4, type:"mcq", q:"In an invented case, a child is born in Country A, which grants citizenship only by descent. The parents are citizens of Country B, which grants citizenship only to children born on its own territory. What is the risk?", options:[
-      {t:"The child may be left stateless.", ok:true, why:"Right. Neither country’s rule covers the child: A has no jus soli and B has no jus sanguinis, so neither law reaches the child. Many countries have safeguards (the 1961 Statelessness Convention asks for them), but gaps like this are a real cause of statelessness."},
-      {t:"The child automatically gets both citizenships.", why:"That would happen if both rules applied. Here neither does."},
-      {t:"The child gets Country A’s citizenship because they were born there.", why:"Country A grants citizenship only by descent, and the parents are not A’s citizens."},
-      {t:"The child gets Country B’s citizenship through the parents.", why:"Country B grants citizenship only by birth on its territory, and the child was born in A."}
+    {id:"e2u11-l3-x4", after:4, type:"mcq", q:"What made the VOC and the English East India Company different from an ordinary trading business?", options:[
+      {t:"They sold only goods made in their home countries, such as English wool and Dutch cheese.", why:"They mostly bought Asian goods, such as spices, tea and cloth, and sold them in Europe."},
+      {t:"They were owned by a single family.", why:"They were joint-stock companies with many investors."},
+      {t:"They could keep armies and wage war.", ok:true, why:"Right. They acted like states, as the VOC’s conquest of the Banda Islands in 1621 shows."},
+      {t:"They refused to trade with China.", why:"Both companies traded with China, especially for tea, silk and porcelain."}
     ]},
-    {id:"e2u11-l2-x8", after:4, type:"explain", q:"Explain how jus soli and jus sanguinis can combine to give one child two citizenships and leave another child with none.", size:"4–5 sentences", model:"Jus soli, the ‘right of the soil’, gives citizenship to children born on a state’s territory. Jus sanguinis, the ‘right of blood’, passes citizenship from parent to child wherever the child is born. Most countries mix the two. Where the rules overlap, a child may hold two citizenships. For example, a child is born in a jus soli country to parents whose country passes citizenship by descent. Where both are missing, a child can be left with none. For example, a child is born in a country that gives nationality only by descent, to parents whose own country gives it only by birth there. That child may be stateless.", points:["Defines jus soli", "Defines jus sanguinis", "Gives a case where the rules overlap to create dual citizenship", "Gives a case where a gap between the rules leaves a child stateless"]}
+    {id:"e2u11-l3-x5", after:5, type:"order", q:"Put the steps in the silver trade via Manila in order.", items:[
+      {t:"Silver is mined at Potosí or in Mexico, much of it by forced Indigenous labor", why:"The chain starts at the mines."},
+      {t:"A Manila galleon carries the silver from Acapulco across the Pacific", why:"From 1571 these ships linked Mexico and the Philippines."},
+      {t:"Chinese merchants in Manila exchange silk and porcelain for the silver", why:"Manila was the meeting point."},
+      {t:"The silver enters China, where taxes are paid in silver", why:"Chinese demand drew the silver in."},
+      {t:"The galleon returns to Mexico with Chinese silk to sell in the Americas and Europe", why:"The return trip carried Asian goods east across the Pacific."}
+    ]},
+    {id:"e2u11-l3-x6", after:7, type:"explain", q:"Flynn and Giráldez argued that world trade began in 1571. Explain what happened in that year and why it could count as a starting point.", size:"3–4 sentences", model:"In 1571 Spain founded Manila in the Philippines. From then on, galleons carried American silver across the Pacific from Acapulco to Manila, where Chinese merchants traded silk and porcelain for it. Together with the Atlantic and Indian Ocean routes, this meant that all the inhabited continents were linked by continuous, direct trade for the first time. Chinese demand for silver, driven by Ming taxes paid in silver, kept the whole system running.", points:["Names the founding of Manila in 1571","Describes the Pacific galleon trade between Acapulco and Manila","Explains that all inhabited continents were now linked","Mentions Chinese demand for silver"]}
    ],
    apply:{
-    intro:"Explore real birth rules from official sources. Never ask anyone about their own legal status; use public information, or your own family only if you choose.",
+    intro:"These tasks use free museum and library websites.",
     tasks:[
-     {t:"Find how one country grants citizenship at birth", how:[
-       "Choose any country, or two from different regions.",
-       "Find its government’s official page on citizenship. Or find its country page on the GLOBALCIT website (globalcit.eu).",
-       "Note whether it uses jus soli, jus sanguinis or a mix, any conditions, and the date of the page or law."
-     ], write:"Country… Birth rule… Conditions… Source and date…"},
-     {t:"Map the citizenships in a family (optional)", how:[
-       "Choose your own family, if you are comfortable, or a family from a novel, film or memoir.",
-       "Draw a simple tree and note each person’s birthplace and citizenship(s), as far as you know or the story says.",
-       "Mark where jus soli or jus sanguinis explains each citizenship. Keep it private."
-     ], write:"Who… born where… citizenship(s)… which rule explains it…"}
+     {t:"Study one object from an early modern empire", how:[
+       "Search a large museum’s online collection for an object made between 1500 and 1750 in the Ottoman, Safavid, Mughal, Qing or Tokugawa states. Examples: a ceramic tile, a painting, a coin or a textile.",
+       "Note what the museum says about who made it, when, where and for whom.",
+       "Note how the object reached the museum, if the page says. Was it bought, given or taken?",
+       "Write one question the museum page does not answer."
+     ], write:"Object… made by… when… where… for whom… how it reached the museum… my question…"},
+     {t:"Find a trace of the silver trade", how:[
+       "Search an online coin collection or a museum page for a Spanish silver “piece of eight” (peso de ocho reales).",
+       "Note where it was minted and when.",
+       "Look for any sign that it traveled to Asia, such as Chinese merchants’ marks, called chop marks."
+     ], write:"Coin… minted at… year… evidence of travel… what this shows about the silver trade…"}
     ],
-    proof:"Notes on one country’s birth rule, with a source and date. If you like, a family or fictional citizenship map."
+    proof:"Notes on one object from an early empire, including how it reached the museum. Notes on one Spanish silver coin and its journey."
    },
    read:[
-    {book:"imis", where:"Chapter 22 “Citizenship & Migration”", note:"Save it for when you finish Lesson 4: it adds the research debates about how citizenship rules shape migrants’ inclusion."}
-   ]
+    {book:"owh2", where:"Chapter 2 “Exchange in East Asia and the Indian Ocean”, sections 2.1 “India and International Connections” and 2.3 “Exchange in East Asia”, and Chapter 4 “The Islamic World”, sections 4.2 “The Ottoman Empire” and 4.3 “The Safavid Empire”", note:"Read it after this lesson. One correction: section 2.3 says Ieyasu banned the Portuguese in 1639. The ban came under the third shogun, Iemitsu; Ieyasu died in 1616."},
+    {book:"owh2", where:"Chapter 6, section 6.2 “The Rise of a Global Economy”", note:"The trading companies and the silver trade."}
+   ],
+   sources:[{t:"Flynn, D. O. and Giráldez, A. (1995), Born with a “Silver Spoon”: The Origin of World Trade in 1571, Journal of World History 6(2): 201–221 (reprinted in Metals and Monies in an Emerging Global Economy, Routledge)", url:"https://www.taylorfrancis.com/chapters/edit/10.4324/9781315249094-13/born-silver-spoon-origin-world-trade-1571-dennis-flynn-arturo-gir%C3%A1ldez"},{t:"Dhont, F. (2023), Genocide in the Spice Islands: The Dutch East India Company and the Destruction of the Banda Archipelago Civilisation in 1621, in The Cambridge World History of Genocide, vol. 2, Cambridge University Press", url:"https://doi.org/10.1017/9781108765480.009"},{t:"Brophy, D. (2023), The Qing Extermination of the Zünghars: An Early Modern Genocide?, in The Cambridge World History of Genocide, vol. 2, Cambridge University Press", url:"https://doi.org/10.1017/9781108765480.013"},{t:"Gelderblom, O., de Jong, A. and Jonker, J. (2013), The Formative Years of the Modern Corporation: The Dutch East India Company VOC, 1602–1623, Journal of Economic History 73(4): 1050–1076", url:"https://doi.org/10.1017/S0022050713000879"},{t:"Mishra, R. (2014), Diplomacy at the Edge: Split Interests in the Roe Embassy to the Mughal Court, Journal of British Studies 53(1): 5–28", url:"https://doi.org/10.1017/jbr.2013.208"},{t:"Buchanan, B. J. (2012), review of D. Streusand, Islamic Gunpowder Empires: Ottomans, Safavids, and Mughals, Technology and Culture 53(4): 923–925", url:"https://doi.org/10.1353/tech.2012.0147"},{t:"Association for Asian Studies, Education About Asia: Japan and the World, 1450–1770: Was Japan a Closed Country?", url:"https://www.asianstudies.org/eaa/japan-and-the-world-1450-1770-was-japan-a-closed-country/"},{t:"NOAA Physical Sciences Laboratory: Manila galleon logbooks and Pacific climate", url:"https://psl.noaa.gov/spotlight/12012001/"},{t:"OpenStax (2022), World History Volume 2, 4.2 The Ottoman Empire, 4.3 The Safavid Empire and 2.1 India and International Connections", url:"https://openstax.org/books/world-history-volume-2/pages/4-2-the-ottoman-empire"}]
   },
-  /* ===================== LESSON 4 · Becoming a citizen later ===================== */
-  {id:"e2u11-l7", title:"Becoming a citizen later: naturalization, dual citizenship and denizens", minutes:70,
-   hook:{q:"Ana and Ravi have both lived legally in the same country for six years, with good jobs and the local language. Ana becomes a citizen; Ravi decides not to apply. What is the most likely reason?", options:["Ravi’s first country would take away his citizenship if he naturalized","Ravi has lived there too long to apply","Only people born in the country can apply","Citizenship is given by lottery"], answer:0, reveal:"**Probably his first country’s rules.** Some countries take away citizenship from people who become citizens elsewhere, and some new countries ask applicants to give up their first citizenship. Ravi may prefer to keep the citizenship he was born with and stay a permanent resident. This lesson explains how adults become citizens, why some hold two citizenships, and the position of long-term residents who never become citizens."},
+  /* ===================== LESSON 4 · The Atlantic slave trade ===================== */
+  {id:"e2u11-l4", title:"The Atlantic slave trade: scale, systems and human cost", minutes:90,
+   hook:{q:"From 1501 to 1866, about 10.7 million enslaved Africans arrived alive in the Americas. Which region received the most?", options:["The United States","Brazil","Mexico","Canada"], answer:1, reveal:"**Brazil**, with about 4.8 million people, nearly half of all those who arrived. The mainland of North America, later the United States, received about 388,000, under 4 percent. The figures come from the Trans-Atlantic Slave Trade Database (SlaveVoyages). This lesson explains who ran the trade, how large it was, and what it meant for the people forced into it."},
    goals:[
-     "Describe typical naturalization requirements, and check a simple residence rule with numbers",
-     "Explain dual citizenship and why countries accept or restrict it",
-     "Explain denizenship and the debate about voting rights for long-term residents"
+     "Explain how the Atlantic slave trade differed from earlier forms of slavery and slave trading",
+     "Give the scale of the trade from the SlaveVoyages database, with dates, destinations and the range for deaths at sea",
+     "Name the states, companies and merchants that ran the trade. Describe the role of African rulers and merchants accurately",
+     "Describe what enslaved people lived through, from capture to plantation, with facts and no graphic detail"
    ],
    learn:[
-    {h:"Naturalization: becoming a citizen later", body:[
-      {lead:"Citizenship isn’t only given at birth. Adults can apply for it, like a long-term guest asking to become a member of the club."},
-      "[[naturalisation|Naturalization]] is the process by which a person who was not a citizen at birth becomes one. Each country sets its own conditions. Typical ones are:",
+    {h:"Taken from home: Olaudah Equiano’s account", body:[
+      {lead:"In his autobiography, published in London in 1789, Olaudah Equiano described the day his childhood ended."},
+      "He wrote that he was born in Essaka, an Igbo village in today’s southeastern Nigeria. When he was about eleven, kidnappers seized him and his sister while the two children were alone in the family compound.",
+      "The kidnappers soon separated the two children. Equiano was sold several times on a journey of months to the coast. There he was put on a European slave ship.",
+      "He survived the crossing to Barbados and was later sold to a British naval officer. He bought his own freedom in 1766 and became a leading campaigner against the trade (lesson 5).",
+      "The historian Vincent Carretta found a baptism record and a navy record that give Equiano’s birthplace as Carolina, so some scholars question whether he was born in Africa. Others argue that his account fits what is known of Igbo life. Either way, his book gave British readers an account of the trade from the side of the people it was done to.",
+      "This lesson gives the numbers of the Atlantic slave trade. Behind each number was a person like Equiano."
+    ]},
+    {h:"Slavery before the Atlantic trade", body:[
+      {lead:"Slavery existed in many societies long before 1500. The Atlantic system was different in scale, in law and in its link to race."},
+      "Ancient Rome, China, the Islamic world, many African states and many societies in the Americas all held enslaved people. Two large slave trades were already old when Portuguese ships reached West Africa. One crossed the Sahara to North Africa and the Middle East. Another crossed the Indian Ocean from East Africa. Historians’ estimates for these trades vary widely, partly because records are scarce.",
+      "The [[transatlantic-slave-trade|transatlantic slave trade]] grew out of this world but changed it in three ways:",
       {list:[
-        "**Lawful residence** for a set time. For example: three of the last five years in Canada, usually five years in Germany and Japan, and ten years in Switzerland.",
-        "**Language** ability, often tested.",
-        "**Knowledge** of the country’s history, laws or civic life, sometimes through a test.",
-        "**Good character**, often meaning no serious criminal record.",
-        "**Means of support**, in some countries.",
-        "**Giving up another citizenship**, in countries that don’t accept dual citizenship."
+        "**Scale.** Over about 350 years, more than 12 million people were forced onto ships.",
+        "**[[chattel-slavery|Chattel slavery]].** In the colonies of the Americas, the law treated enslaved people as property that could be bought, sold and inherited. Their children were born enslaved.",
+        "**Race.** Colonial laws tied slavery to African descent. Over time, ideas of white and Black as fixed races were used to justify the system. These ideas outlived slavery itself."
       ]},
-      "Requirements change with politics. Germany’s 2024 reform cut the usual residence period from eight years to five. It also added a fast route after three years for people with exceptional integration. The German parliament abolished that fast route in October 2025, and the five-year rule stayed.",
-      "Many rules count **days of presence**, not only years. Time spent abroad may not count.",
       {h:"Your turn 1"},
-      "An invented country requires **1,095 days** of presence during the last **1,825 days** (five years). Lucía arrived **1,460** days ago. Since then she has made three trips abroad, of **40**, **25** and **60** days. How many days of presence does she have, and does she qualify? The answer is at the start of the next part.",
-      "Use a calculator or the practice sheet. If the sheet isn’t empty, tap **Clear the sheet** twice. Tap A1, type `1460` and tap **Enter**. In A2 type `=40+25+60` and tap **Enter**. In A3 type `=A1-A2` and tap **Enter**. In A4 type `=A3-1095` and tap **Enter**. When you’re done, tap **‹ Back to the lesson** to come back to this card.",
-      {lab:"practice", t:"Your turn 1: counting days of presence (practice sheet)"}
+      "Before you read the numbers, guess: what share of the people forced onto slave ships went to North America? Write your guess as a percentage. You will check it in the third part."
     ]},
-    {h:"Two paths after six years", body:[
-      "**Answer to Your turn 1.** Days abroad: 40 + 25 + 60 = 125. Days of presence: 1,460 − 125 = **1,335**. She needs 1,095, so she **qualifies**, with 1,335 − 1,095 = **240** days to spare.",
-      "Many countries also have easier routes for some groups: spouses of citizens, people with family roots in the country, and refugees. The 1951 Refugee Convention asks states to make naturalization easier for refugees (Article 34). Lesson 5 explains that Convention.",
-      {ex:"Ana has lived lawfully in her new country for six years and works as a nurse.\nShe gathers proof of residence, passes a language test and a civics test, and pays a fee.\nA year later, she attends a citizenship ceremony.\nHer friend Ravi has lived there just as long. But his first country takes away citizenship from anyone who naturalizes elsewhere. He decides to stay a permanent resident instead.\nSame years, different choices, because of different laws.", label:"Example: two paths after six years"}
-    ]},
-    {h:"Dual citizenship", body:[
-      "[[dual-citizenship|Dual citizenship]] (or dual nationality) means being a citizen of two countries at the same time. People get it at birth, when two countries’ rules overlap (Lesson 3). Or they get it later, when they naturalize without losing their first citizenship.",
-      "For much of the 20th century, many states disliked it. They took citizenship away from people who naturalized elsewhere. Since then, the trend has turned. Data from the GLOBALCIT observatory, a research network, show that most countries now accept dual citizenship in at least some cases. Mexico has protected its citizens by birth from losing their nationality since 1998. The Philippines changed its law in 2003, Kenya in its 2010 constitution, and Germany in June 2024.",
-      "Others restrict it. China’s nationality law doesn’t recognize dual nationality. Japan expects people who hold two nationalities from childhood to choose one by a set age. India doesn’t allow dual citizenship. Instead it offers many people of Indian origin an Overseas Citizenship of India status, which gives long-term visa rights but no vote.",
-      {h:"Your turn 2"},
-      "Read what two people say. In your notes, write the reason each one gives, and whether a government with that view would **accept** or **restrict** dual citizenship. The answer is at the start of the next part.",
-      {ex:"Kofi: “My country lets me keep my first citizenship when I naturalize abroad. It keeps me close to my family, and I can invest back home.”\nMei: “My country asks me to choose. In its view, a citizen should have one loyalty, and there should be no doubt about who calls you for military service.”", label:"Your turn 2: two views"}
-    ]},
-    {h:"Why accept it, why restrict it", body:[
-      "**Answer to Your turn 2.** Kofi’s country **accepts** dual citizenship. Its reason is to keep ties with emigrants and their money, skills and families. Mei’s country **restricts** it. Its reasons are a single loyalty and clear duties, such as military service.",
-      "These are the two main families of reasons. **Countries of origin** often want to keep ties with their emigrants and [[diaspora|diasporas]]. **Destination countries** may want long-term residents to naturalize without losing their family ties. Governments that **restrict** it often see citizenship as one loyalty. They may also worry about conflicting duties, or about which state protects a person who is a citizen of both.",
-      {tip:"“Overseas citizenship” statuses and long-term residence cards can sound like citizenship but usually aren’t. Check whether a status gives an unconditional right to live in the country and to vote."}
-    ]},
-    {h:"Between guest and citizen: denizenship", body:[
-      "Many migrants live for decades in a country without becoming citizens. The Swedish political scientist Tomas Hammar, in *Democracy and the Nation State* (1990), called such long-term residents **denizens**. They are neither short-term guests nor full citizens. [[denizenship|Denizenship]] is that in-between status.",
-      "Denizens usually have secure residence and many social rights: to work, to use public health care and schools, and to bring family. What they often lack is the vote in national elections and full protection from removal.",
-      "Some countries give them the vote. Citizens of one EU country can vote in local elections in another EU country where they live. New Zealand lets permanent residents vote in national elections. Chile lets foreign residents vote after five years of residence.",
-      "Political theorists still debate the question. Some argue that people who live, work and pay taxes in a place for many years should have a say in how it is governed. Others argue that the vote should come with citizenship, and that the better answer is to make naturalization easier.",
-      {h:"Your turn 3"},
-      "Write 3–5 sentences in your notes: should long-term residents who are not citizens vote in national elections? Check your text against this list:",
+    {h:"Who ran the trade", body:[
+      "The trade was organized by states and businesses, and the record names them.",
       {list:[
-        "It uses the word **denizen** or **denizenship** correctly.",
-        "It gives one argument for and one argument against, each with its reason.",
-        "It gives one real example of non-citizens voting.",
-        "If you give your own view, it is clearly marked as your view."
+        "**Portugal**, its crown and merchants, began shipping African captives to Europe in the 1440s, and later carried the most people across the Atlantic. Ships under the flag of Portugal and, after independence, Brazil carried about 5.8 million people, almost half the total.",
+        "**Spain** bought enslaved people for its colonies through the **[[asiento]]**, a contract that gave a company or a foreign state the right to supply them.",
+        "**Britain** was the largest carrier in the 1700s. The Royal African Company got its charter in 1672. The king’s brother, the Duke of York, led it at first. For its first decades it held a monopoly on English trade with West Africa. Later, merchants in Liverpool, Bristol and London ran most voyages.",
+        "**France**, the **Netherlands** and **Denmark** also ran many voyages. So did merchants in the **United States** and in Spanish **Cuba**. In the Netherlands, the Dutch West India Company and private merchants took part."
       ]},
-      "A model answer is at the start of the next part."
+      "Europeans rarely captured people inland themselves. They bought captives at the coast from African rulers and merchants, who took them in wars and raids or through courts and debts. Some states, such as Dahomey and the Asante kingdom, grew powerful partly from this trade. Others objected. In 1526, King Afonso I of Kongo wrote to the king of Portugal to complain that Portuguese traders, helped by some of his own people, were seizing his free subjects. He asked that his officials check every captive, to make sure that no free Kongolese person was sold.",
+      {key:"Responsibility lay with the people who ran and profited from the system: European and American states, companies, merchants and planters, and the African rulers and merchants who sold captives. It does not lie with whole peoples."},
+      "European and American demand for labor drove the system. Planters in the Americas wanted workers for sugar, tobacco, rice, coffee and later cotton. Colonial laws, navies and courts protected the trade for centuries."
     ]},
-    {h:"Check Your turn 3", body:[
-      "**Answer to Your turn 3 (a model).** Denizens are long-term residents with many rights but not full citizenship, a term from Tomas Hammar. Some argue they should vote, because they live, work and pay taxes in the country and are affected by its laws. Others argue the vote should come with citizenship, so the better path is easier naturalization. Some countries already let residents vote: New Zealand lets permanent residents vote in national elections. In my view, … (your own view, if you give one)."
+    {h:"How large was it? The SlaveVoyages database", body:[
+      "The [Trans-Atlantic Slave Trade Database](https://www.slavevoyages.org/) brings together records of more than 36,000 voyages, built by historians over decades. From these records, its estimates for 1501 to 1866 are:",
+      {table:[["Measure","Estimate"],["People forced onto ships in Africa","About 12.5 million"],["People who arrived alive in the Americas","About 10.7 million"],["Arrived in Brazil","About 4.8 million (nearly half)"],["Arrived in mainland North America","About 388,000 (under 4%)"]]},
+      "Most of the rest went to the Caribbean, where British, French, Dutch, Danish and Spanish colonies grew sugar. Others went to Spanish South and Central America.",
+      "**Answer to Your turn 1.** Many people guess a large share, because the United States is often at the center of popular stories. In fact, under 4 percent of those who arrived went there.",
+      {ex:"Task: what share of the people forced onto ships did not arrive alive?\n\n1. Find the difference: 12.5 million − 10.7 million = 1.8 million.\n2. Divide by the number who embarked: 1.8 ÷ 12.5 = 0.144.\n3. Convert to a percentage: about 14 percent, or about 1 person in 7.\n\nCaution: published estimates of deaths during the crossing range from about 1.5 million (the US National Endowment for the Humanities, summarizing the database) to about 2 million (OpenStax). Give the figure as a range, with its source. Many more people died before the ships left, during capture and in coastal prisons. Those deaths are not in these numbers.", label:"Example: reading the database"},
+      {warn:"These figures are estimates. They count only the Atlantic crossing. Deaths during capture, marches to the coast and the first years on plantations were also very high, and records for them are poor."}
     ]},
-    {h:"Common mistakes", body:[
-      {table:[["Common mistake","Closer to the truth"],["Citizenship rules are the same everywhere.","Each state writes its own. Residence periods, tests and dual-citizenship rules vary widely."],["A permanent resident is the same as a citizen.","Residents often lack the national vote and full protection from removal."],["Dual citizenship is illegal everywhere.","Most countries now accept it in some cases, though some still restrict it."],["Only citizens can ever vote.","Some countries let residents vote in local or even national elections."]]}
+    {h:"The routes: triangles and direct lines", body:[
+      "Textbooks often describe a [[triangular-trade|triangular trade]]. Ships left Europe with cloth, guns, metal goods and alcohol. On the African coast, traders exchanged these goods for captives. Ships then crossed the Atlantic, a voyage called the [[middle-passage|Middle Passage]]. In the Americas, captains sold the survivors and loaded sugar, tobacco or cotton for the voyage back to Europe.",
+      {fig:'<svg viewBox="0 0 340 320"><defs><marker id="e2u11-l4-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><rect class="d-soft" x="110" y="10" width="120" height="50" rx="8" stroke-width="2"/><text x="170" y="40" text-anchor="middle">Europe</text><rect class="d-sage" x="10" y="196" width="130" height="50" rx="8" stroke-width="2"/><text x="75" y="226" text-anchor="middle">The Americas</text><rect class="d-gold" x="200" y="196" width="130" height="50" rx="8" stroke-width="2"/><text x="265" y="226" text-anchor="middle">West Africa</text><path class="d-ink" d="M210 62 L258 190" stroke-width="2" marker-end="url(#e2u11-l4-ar)"/><path class="d-rose" d="M198 221 L146 221" stroke-width="3" marker-end="url(#e2u11-l4-ar)"/><path class="d-ink" d="M80 192 L128 66" stroke-width="2" marker-end="url(#e2u11-l4-ar)"/><text class="s" x="246" y="112">cloth, guns,</text><text class="s" x="246" y="128">metal goods</text><text class="s" x="12" y="112">sugar, tobacco,</text><text class="s" x="12" y="128">cotton</text><text class="s" x="170" y="270" text-anchor="middle">Middle Passage: enslaved people</text><text class="s" x="170" y="300" text-anchor="middle">Also direct routes: Brazil ↔ Angola</text></svg>', alt:"A triangle of arrows. Europe to West Africa: cloth, guns, metal goods. West Africa to the Americas, a thick arrow marked Middle Passage: enslaved people. The Americas to Europe: sugar, tobacco, cotton. A note says there were also direct routes between Brazil and Angola.", cap:"The “triangular trade” model. Many voyages, especially to Brazil, went directly between the Americas and Africa."},
+      "The triangle is a simplification. Much of the trade to Brazil ran directly between Brazilian ports, such as Rio de Janeiro and Salvador, and Angola or the Bight of Benin. Ships carried Brazilian tobacco and rum to Africa and returned with captives. Historians call this the South Atlantic system.",
+      "Profits flowed to many places. They went to shipowners, merchants, insurers and bankers in European cities, to planters in the Americas, and to the governments that taxed sugar and tobacco. Historians still debate how much these profits contributed to Europe’s later industrial growth (lesson 8)."
+    ]},
+    {h:"What enslaved people lived through", body:[
+      "Behind every number is a person with a name, a family and a home. Most names are lost, because traders recorded people as cargo. The voyage records that survive rarely give a name at all.",
+      {ol:[
+        "**Capture.** People were seized in wars, raids or kidnappings, or sentenced by courts. Many were marched for weeks to the coast.",
+        "**Coastal prisons.** Captives waited, sometimes for months, in forts such as Elmina and Cape Coast in present-day Ghana. Both are now UNESCO World Heritage sites.",
+        "**The Middle Passage.** Crossings took from several weeks to a few months. Ships were crowded, and disease spread fast. Olaudah Equiano, who wrote about his own capture as a child, described a ship “so crowded that each had scarcely room to turn himself” (*The Interesting Narrative*, 1789).",
+        "**Sale and labor.** In the Americas, enslaved people were sold, often separated from family members. Most were forced to work on plantations, above all sugar plantations, where the work was hard and death rates were very high. Others worked in mines, in towns, at sea and in homes."
+      ]},
+      "Equiano’s story, from the opening scene, follows these same stages: capture, a long journey to the coast, the crossing and sale.",
+      {h:"A voice from Brazil: Mahommah Gardo Baquaqua"},
+      "Almost half of all captives went to Brazil, yet very few of them were ever able to write their own stories. One who did was Mahommah Gardo Baquaqua.",
+      {table:[["When","What happened"],["1820s or about 1830","Born in Djougou, a trading town in today’s Benin, to a Muslim family. The exact year is unknown."],["About 1845","Captured, taken to the coast and shipped to Pernambuco, in northeast Brazil"],["1845–1847","Enslaved by a baker, then put to work on a trading ship from Rio de Janeiro"],["1847","His ship sails to New York. With help from local abolitionists, he escapes."],["1854","His life story is published in Detroit, written and edited from his words by the abolitionist Samuel Moore"]]},
+      "Historians describe his book as the only known life story written by a person who had been enslaved in Brazil.",
+      "Enslaved people were not only victims. They built families and communities under extreme limits. They kept and reshaped languages, religions, music and foods from West and Central Africa. Religions such as Candomblé in Brazil and Vodou in Haiti, and many foods and musical forms across the Americas, grew from these traditions. Lesson 5 looks at how they resisted.",
+      {tip:"The SlaveVoyages site also has an African Names Database, built from records of people freed from slave ships in the 1800s. It gives some of the people back their names."}
+    ]},
+    {h:"Where you’ll see this: memory and data", body:[
+      {table:[["Where","What it is"],["SlaveVoyages.org","The free database used in this lesson. You can search voyages, see maps and timelines, and use the African Names Database."],["Enslaved.org","A site that links records about individual enslaved people from many archives"],["March 25","The UN’s International Day of Remembrance of the Victims of Slavery and the Transatlantic Slave Trade"],["The Ark of Return","A permanent memorial at UN headquarters in New York, unveiled in 2015 and designed by the architect Rodney Leon"]]},
+      "Online, numbers about the slave trade are often misquoted, for example in the claim that most captives went to the United States. You can check such claims yourself in the database."
+    ]},
+    {h:"Common misconceptions", body:[
+      {table:[["Misconception","Closer to the truth"],["Most enslaved Africans were taken to the United States.","About 388,000 of about 10.7 million arrived in mainland North America. Brazil and the Caribbean received far more."],["Europeans captured most people themselves.","Most captives were sold at the coast by African rulers and merchants. European and American demand, money and laws drove the system."],["The trade was a simple triangle.","Many voyages, above all to Brazil, went straight between the Americas and Africa."],["Africa as a whole sold Africans.","Particular rulers and merchants did. Others resisted. Blaming whole peoples is inaccurate."],["We know the exact death toll.","Estimates of deaths at sea range from about 1.5 to 2 million, and deaths before embarkation are poorly recorded."]]}
     ]},
     {h:"Key terms", body:[
-      {terms:["naturalisation","dual-citizenship","denizenship"]}
+      {terms:["chattel-slavery","asiento","triangular-trade","middle-passage"]}
     ]}
    ],
    try:[
-    {id:"e2u11-l2-x3", after:1, type:"number", q:"An invented country requires 1,825 days of lawful residence for naturalization, but days spent on a student permit count as half. Priya spent 730 days on a student permit, then 1,095 days on a work permit. How many **more** days of lawful residence does she need?", answer:365, tol:0, unit:"days", why:"Student days count half: 730 ÷ 2 = 365. Work days count in full: 1,095. Total counted = 365 + 1,095 = 1,460. Needed: 1,825 − 1,460 = **365 more days**.", wrongs:[
-      {v:0, why:"That counts the student days in full (730 + 1,095 = 1,825). The rule says student days count as half."},
-      {v:730, why:"That ignores the student days altogether (1,825 − 1,095). They count, but only at half value."},
-      {v:1460, why:"That is the number of days that count so far, not the number still needed."}
-    ], hint2:"First halve the student days, then add the work days, then subtract from 1,825."},
-    {id:"e2u11-l2-x1", after:1, type:"sort", q:"Which rule gives each child (or adult) citizenship in these invented cases?", buckets:["Jus soli","Jus sanguinis","Naturalization"], items:[
-      {t:"Lucía is born to visiting parents in a country that makes every child born there a citizen.", b:0, why:"Birth on the territory alone is the test: right of the soil."},
-      {t:"Kenji is born abroad. His mother’s country passes citizenship to her children wherever they are born.", b:1, why:"Citizenship comes from a parent, whatever the birthplace: right of blood."},
-      {t:"Aigerim becomes a citizen after eight years of lawful residence and a language test.", b:2, why:"Gaining citizenship as an adult through an application is naturalization."},
-      {t:"Tomás is born abroad and registered as a citizen through his father.", b:1, why:"Descent from a citizen parent: jus sanguinis (some countries limit how many generations this can pass)."},
-      {t:"Ana is a citizen from birth because she was born there. Her parents are not citizens.", b:0, why:"Birthplace is the deciding fact: jus soli."},
-      {t:"Fatima, a refugee, applies for citizenship by a shorter route after some years there.", b:2, why:"An application route for adults, even an easier one, is naturalization."}
+    {id:"e2u11-l4-x1", after:1, type:"mcq", q:"What made chattel slavery in the Americas different from many older kinds of slavery?", options:[
+      {t:"Enslaved people were paid wages.", why:"Enslaved people were not paid. This is not what made the system different."},
+      {t:"People were property, and their children were born enslaved.", ok:true, why:"Right. Hereditary, legal ownership linked to race was the core of the system."},
+      {t:"It lasted only a few years.", why:"It lasted more than three centuries."},
+      {t:"Only prisoners of war could be enslaved.", why:"People were enslaved through raids, kidnappings, courts and birth, not only war."}
     ]},
-    {id:"e2u11-l2-x5", after:3, type:"mcq", q:"Which statement about dual citizenship is accurate?", options:[
-      {t:"Most countries accept it in some cases, but some, like China, don’t.", ok:true, why:"Right. The long-term trend has been toward acceptance, with important exceptions."},
-      {t:"It is banned by international law.", why:"No treaty bans it. Each state decides whether to accept it."},
-      {t:"Every country has always allowed it.", why:"For much of the 20th century, many states took citizenship away from people who naturalized in another country."},
-      {t:"India’s Overseas Citizenship is full dual citizenship with the right to vote.", why:"It gives long-term visa rights, not citizenship or the vote. India does not allow dual citizenship."}
+    {id:"e2u11-l4-x2", after:3, type:"number", q:"The SlaveVoyages estimates are 12.5 million people embarked and 10.7 million arrived. What percentage did not arrive alive? Round to the nearest whole number.", answer:14, tol:0.6, unit:"%", why:"12.5 − 10.7 = 1.8 million. 1.8 ÷ 12.5 = 0.144, which is about 14%.", wrongs:[{v:86, tol:1, why:"86% is the share who arrived (10.7 ÷ 12.5). The question asks for the share who did not."},{v:17, tol:0.6, why:"It looks as if you divided 1.8 by 10.7. Divide by the number who embarked, 12.5 million."},{v:18, tol:0.6, why:"1.8 is in millions. Divide it by 12.5 million, not by 10."}]},
+    {id:"e2u11-l4-x3", after:3, type:"sort", q:"Sort each statement by whether it is supported by the SlaveVoyages estimates in this lesson.", buckets:["Supported","Not supported"], items:[
+      {t:"Nearly half of those who arrived went to Brazil.", b:0, why:"About 4.8 million of about 10.7 million: nearly half."},
+      {t:"Ships under the Portuguese or Brazilian flag carried the most people.", b:0, why:"About 5.8 million, almost half of all people embarked."},
+      {t:"Most enslaved Africans went to the United States.", b:1, why:"Under 4 percent went to mainland North America."},
+      {t:"The numbers include deaths during capture in Africa.", b:1, why:"The estimates count people embarked and landed. Deaths before embarkation are not included."},
+      {t:"The estimates cover the years 1501 to 1866.", b:0, why:"This is the period the database estimates cover."}
     ]},
-    {id:"e2u11-l2-x4", after:4, type:"match", q:"Match each term to the situation that shows it.", pairs:[
-      ["Dual citizenship","Javier holds the passports of two countries and may live in both without conditions","Citizenship of two states at once."],
-      ["Denizenship","Mei has lived in her country for 20 years with permanent residence but cannot vote in national elections","A long-term resident with many rights but not full citizenship (Hammar’s term)."],
-      ["Statelessness","Ravi is not considered a national by any state under its law","The definition of a stateless person used in UN law."],
-      ["Naturalization","Thandiwe passes a language test and becomes a citizen of her new country","Gaining citizenship after birth through an application."]
+    {id:"e2u11-l4-x4", after:4, type:"spot", q:"A student wrote this summary. Tap the parts that are inaccurate or hide who was responsible.", ask:"inaccurate or hides responsibility", parts:[
+      {t:"Millions of Africans ended up in the Americas.", flag:true, why:"“Ended up” hides that people were captured, sold and shipped by named actors."},
+      " ",
+      {t:"Portuguese, British, French, Dutch and other merchants carried them across the Atlantic.", flag:false, why:"This names the carriers accurately."},
+      " ",
+      {t:"African rulers and merchants sold many captives at the coast.", flag:false, why:"This is accurate and names particular actors, not whole peoples."},
+      " ",
+      {t:"Every voyage followed the same triangle through Europe.", flag:true, why:"Many voyages went directly between Brazil and Africa."},
+      " ",
+      {t:"Planters in the Americas bought them to grow sugar and tobacco.", flag:false, why:"This is accurate and names who created the demand."}
     ]},
-    {id:"e2u11-l2-x6", after:4, type:"spot", q:"Sione wrote these notes on Lessons 3 and 4. Tap each claim that is **inaccurate**.", ask:"inaccurate", parts:[
-      {t:"Jus soli means citizenship by birthplace.", flag:false, why:"Accurate: “right of the soil”."},
-      " ",
-      {t:"Most countries in the Americas use it with few conditions.", flag:false, why:"Accurate, with narrow exceptions such as diplomats’ children."},
-      " ",
-      {t:"The United Kingdom still gives citizenship to every child born there.", flag:true, why:"Inaccurate. Since 1983 a child born in the UK is British only if a parent is British or settled there."},
-      " ",
-      {t:"Each state decides who its nationals are, within limits of international law.", flag:false, why:"Accurate. This is a principle of the 1930 Hague Convention, limited by rules such as the right to a nationality."},
-      " ",
-      {t:"Permanent residents always have the same rights as citizens.", flag:true, why:"Inaccurate. Residents usually can’t vote in national elections and can, in some cases, be removed."}
+    {id:"e2u11-l4-x5", after:5, type:"order", q:"Put the stages of an enslaved person’s journey in order.", items:[
+      {t:"Captured in a war, raid or kidnapping, or sentenced by a court", why:"Enslavement began inland."},
+      {t:"Marched to the coast", why:"Many walked for weeks to reach the trading ports."},
+      {t:"Held in a coastal fort such as Elmina or Cape Coast", why:"Captives often waited weeks or months for a ship."},
+      {t:"Forced across the Atlantic on the Middle Passage", why:"The crossing took weeks or months."},
+      {t:"Sold in the Americas and forced to work, often on a plantation", why:"Sale often separated families."}
     ]},
-    {id:"e2u11-l2-x7", after:4, type:"mcq", q:"Nour has lived and paid taxes in a country for 25 years as a permanent resident but cannot vote there. A friend says this is unfair; another says voting should come with citizenship. What concept frames this debate?", options:[
-      {t:"Denizenship: the in-between status of long-term residents", ok:true, why:"Right. The debate is about what rights this status should carry. Hammar’s idea names exactly this gap. Both positions are argued by political theorists; the concept helps you describe the debate without settling it."},
-      {t:"Jus sanguinis", why:"That is how citizenship passes from parents, not the status of long-term residents."},
-      {t:"Dual citizenship, the status of people who hold two passports", why:"That is holding two citizenships at once. Nour holds none in this country; the debate is about her rights as a resident."},
-      {t:"Naturalization", why:"That is the route to becoming a citizen. The debate is about the rights of residents who haven’t become citizens."}
-    ]}
+    {id:"e2u11-l4-x6", after:7, type:"explain", q:"Someone says: “Africans sold Africans, so Europeans were not responsible.” Using this lesson, explain why this is inaccurate.", size:"3–5 sentences", model:"Some African rulers and merchants did sell captives, and historians record that. But the system existed because European and American states, companies, merchants and planters created the demand. They paid for captives, built the ships and forts, and wrote laws that made enslaved people and their children property. Portugal, Britain, France, the Netherlands and others ran the voyages and made money from them. Responsibility belongs to all who ran the trade and made money from it. Blaming “Africans” as a whole is wrong, since many African rulers and peoples resisted it.", points:["Accepts that particular African rulers and merchants sold captives","Explains that European and American demand, money and laws drove the system","Names at least one state or company that ran the voyages","Rejects blaming whole peoples"]}
    ],
    apply:{
-    intro:"Compare real citizenship rules from official sources. You can stop after either task and come back later.",
+    intro:"These tasks use the free SlaveVoyages website and museum pages. The topic is painful; take breaks when you need them.",
     tasks:[
-     {t:"Compare two naturalization routes", how:[
-       "Pick two countries from different regions.",
-       "Open each government’s official citizenship page, or GLOBALCIT (globalcit.eu). Note the years of residence needed, any language or civics test, and whether dual citizenship is allowed.",
-       "Write one sentence on the difference that surprised you most, with the date of each page."
-     ], write:"Country 1: residence… tests… dual citizenship… Country 2: … What surprised me… Dates…"},
-     {t:"Find who may vote", how:[
-       "Choose one country.",
-       "On its election authority’s official website, find who may vote in national elections and in local elections.",
-       "Note whether any non-citizens may vote, and which ones."
-     ], write:"Country… National elections: who votes… Local elections: who votes… Non-citizens included?…"}
+     {t:"Explore the SlaveVoyages estimates", how:[
+       "Open slavevoyages.org and find the Trans-Atlantic “Estimates” page.",
+       "Choose one region of arrival, such as Brazil, Jamaica, Cuba or the Río de la Plata.",
+       "Write down how many people the database estimates arrived there, and in which period most arrived.",
+       "Write one question the numbers cannot answer."
+     ], write:"Region… estimated arrivals… peak period… source page… a question the numbers cannot answer…"},
+     {t:"Read a museum page about a slave fort", how:[
+       "Find the UNESCO page for the forts and castles of Ghana, or a museum page about Elmina or Cape Coast Castle.",
+       "Note who built the fort, when, and which countries controlled it over time.",
+       "Note whose voices the page includes: traders, officials, enslaved people, or descendants."
+     ], write:"Fort… built by… when… later controlled by… whose voices are included… whose are missing…"}
     ],
-    proof:"A dated comparison of two naturalization routes, and one country’s voting rules for citizens and residents."
+    proof:"Notes on one region’s arrivals from SlaveVoyages, with a question the data cannot answer. Notes on one fort’s history and whose voices its page includes."
    },
    read:[
-    {book:"imis", where:"Chapter 22 “Citizenship & Migration”", note:"Save it for when you finish this lesson: it adds the research debates about how citizenship rules shape migrants’ inclusion."},
-    {book:"imis", where:"Chapter 13 “Migration and the Nation”", note:"Optional: why ideas of the nation shape who is counted as belonging."}
-   ]
+    {book:"owh2", where:"Chapter 5 “Foundations of the Atlantic World”, sections 5.3 “The Mercantilist Economy” and 5.4 “The Atlantic Slave Trade”, and Chapter 3, section 3.4 “The Trans-Saharan Slave Trade”", note:"Read it after this lesson. Section 5.4 has primary sources from the trade."}
+   ],
+   sources:[{t:"SlaveVoyages, Trans-Atlantic Slave Trade Database: Estimates", url:"https://legacy.slavevoyages.org/assessment/estimates"},{t:"Eltis, D. (2007, reposted 2024), A Brief Overview of the Trans-Atlantic Slave Trade, SlaveVoyages", url:"https://legacy.slavevoyages.org/blog/brief-overview-trans-atlantic-slave-trade"},{t:"Pettigrew, W. A. (2013), Freedom’s Debt: The Royal African Company and the Politics of the Atlantic Slave Trade, 1672–1752, University of North Carolina Press for the Omohundro Institute", url:"https://oieahc.wm.edu/publications/books/available-titles/freedoms-debt-2/"},{t:"Shillington, K. (2019), History of Africa, 4th ed., Red Globe Press: debate on Gustavus Vassa (Olaudah Equiano), with Carretta’s and Lovejoy’s evidence", url:"https://res.cloudinary.com/bloomsbury-online-resources/raw/upload/RGP/S/shillington-history-of-africa-4e/student-zone/debates/Gustavus%20Vassa%20(Ch11).pdf?v=211118"},{t:"Horn, P. E., Summary of Biography of Mahommah G. Baquaqua (1854), Documenting the American South, University of North Carolina Library", url:"https://docsouth.unc.edu/neh/baquaqua/summary.html"},{t:"Williford, J. (2010), Gross Injustice, Humanities 31(5), National Endowment for the Humanities", url:"https://www.neh.gov/humanities/2010/septemberoctober/feature/gross-injustice"},{t:"UNESCO World Heritage Centre, Forts and Castles, Volta, Greater Accra, Central and Western Regions (Ghana)", url:"https://whc.unesco.org/en/list/34/"},{t:"OpenStax (2022), World History Volume 2, 5.4 The Atlantic Slave Trade", url:"https://openstax.org/books/world-history-volume-2/pages/5-4-the-atlantic-slave-trade"}]
   },
-  /* ===================== LESSON 5 · Who is a refugee ===================== */
-  {id:"e2u11-l3", title:"Who is a refugee: the 1951 Convention and wider definitions", minutes:70,
-   hook:{q:"When the Refugee Convention was adopted in 1951, which refugees could it cover?", options:["Anyone in the world fleeing persecution, at any time","Only people uprooted by events before 1951","Only refugees living in UN camps","Only people fleeing one named country"], answer:1, reveal:"**Only people displaced by events before 1951, and states could choose to limit it to Europe.** The Convention was written for the millions uprooted by the Second World War. As new refugee situations arose in Africa, Asia and elsewhere, those limits made less and less sense, and the 1967 Protocol removed them. This lesson applies the refugee definition to cases and shows how Africa, Latin America and Europe built their own rules on top."},
+  /* ===================== LESSON 5 · Resistance and abolition ===================== */
+  {id:"e2u11-l5", title:"Resistance and abolition: how slavery was ended", minutes:85,
+   hook:{q:"In 1833 Britain ended slavery in most of its colonies. Who received £20 million in compensation from British taxpayers?", options:["The formerly enslaved people","The people who had owned them","Abolitionist societies","The colonies’ churches"], answer:1, reveal:"**The people who had owned them.** University College London’s Legacies of British Slavery project describes how the money went to slave owners for their “property”. The freed people received nothing and had to work years more as unpaid “apprentices”. Abolition was a huge achievement, but its terms were set by those in power. This lesson follows the people who fought slavery, and how it ended."},
    goals:[
-     "Explain why the refugee regime was created and how the 1967 Protocol changed the 1951 Convention",
-     "Apply the five parts of the refugee definition to cases",
-     "Compare the wider definitions of the OAU Convention (1969) and the Cartagena Declaration (1984)",
-     "Describe in outline the EU’s shared asylum rules, including the Pact that applies from June 2026"
+     "Describe the many forms of resistance by enslaved people, from daily acts to maroon communities and revolts",
+     "Explain the role of movements against slavery, including those led by people who were or had been enslaved",
+     "Put the main dates of abolition of the slave trade and of slavery in order, for several countries",
+     "Explain the debate about why abolition happened, and who gained and lost from its terms"
    ],
    learn:[
-    {h:"Why a refugee regime?", body:[
-      {lead:"Imagine a fire in one house on a street. The family runs out with nothing. Their own house can’t shelter them, so someone else has to. The questions are who, on what terms, and for how long. The refugee regime is the world’s set of answers."},
-      "After the First World War, revolutions and collapsing empires left millions of people outside their countries without protection. The League of Nations appointed Fridtjof Nansen as High Commissioner for Refugees in 1921 (his passport for refugees is in Lesson 2). After the Second World War, tens of millions more were displaced in Europe and Asia.",
-      "In December 1950 the UN General Assembly created the **UN High Commissioner for Refugees** (UNHCR), which began work on January 1, 1951. On July 28, 1951, a conference in Geneva adopted the **Convention relating to the Status of Refugees**, usually called the 1951 [[refugee-convention|Refugee Convention]]. It came into force in 1954.",
-      "The Convention had two limits. It covered only people who became refugees because of events before January 1, 1951. And each state could choose to apply it only to events in Europe. The **1967 Protocol** removed both limits for the states that joined it. Today the two treaties are read together.",
-      "As of November 2026, the UN Treaty Collection lists 146 states parties to the Convention and 147 to the Protocol. In all, 149 states are party to one or both. Several countries that host many refugees are not parties, including Bangladesh, India, Jordan, Lebanon, Malaysia, Pakistan and Thailand. They work with UNHCR through other arrangements. Türkiye is a party, but it keeps the old limit to events in Europe. So most refugees there are protected under its national law instead."
+    {h:"Samuel Sharpe’s last words", body:[
+      {lead:"On May 23, 1832, Samuel Sharpe was hanged in Jamaica."},
+      "Sharpe was enslaved, a Baptist deacon and a respected preacher. He could read, and he followed the news from Britain about the debate over slavery.",
+      "In late 1831 he organized a peaceful strike during the sugar harvest, to protest the conditions of enslaved workers. On December 27, 1831, the strike became a revolt across western Jamaica. Colonial forces crushed it, and colonial courts sentenced hundreds of people to death.",
+      "In prison, Sharpe spoke with Henry Bleby, a missionary. According to Bleby, who later published their talks, Sharpe said: “I would rather die upon yonder gallows than live my life in slavery.”",
+      "In 1833 the British Parliament passed the act that ended slavery in its colonies. Jamaica now honors Sharpe as a national hero. This lesson follows the people who fought slavery, on ships, on plantations and in courts, and how it ended."
     ]},
-    {h:"The definition in five parts", body:[
-      "Here is the legal definition again in full (you may have met it in Unit 24). Article 1A(2) defines a [[refugee]] as a person who, “owing to well-founded fear of being persecuted for reasons of race, religion, nationality, membership of a particular social group or political opinion, is outside the country of his nationality and is unable or, owing to such fear, is unwilling to avail himself of the protection of that country.” It reads as one long sentence, but it has five tests. A person must meet **all** of them.",
-      {fig:'<svg viewBox="0 0 340 440"><rect class="d-lup" x="8" y="8" width="324" height="60" rx="8" stroke-width="2"/><text x="170" y="32" text-anchor="middle">1. Outside their country</text><text class="s" x="170" y="52" text-anchor="middle">of nationality (or former home, if stateless)</text><text class="s" x="170" y="84" text-anchor="middle">and</text><rect class="d-lup" x="8" y="92" width="324" height="60" rx="8" stroke-width="2"/><text x="170" y="116" text-anchor="middle">2. A well-founded fear</text><text class="s" x="170" y="136" text-anchor="middle">real fear, supported by the facts</text><text class="s" x="170" y="168" text-anchor="middle">and</text><rect class="d-lup" x="8" y="176" width="324" height="60" rx="8" stroke-width="2"/><text x="170" y="200" text-anchor="middle">3. Of being persecuted</text><text class="s" x="170" y="220" text-anchor="middle">serious harm, by the state or others</text><text class="s" x="170" y="252" text-anchor="middle">and</text><rect class="d-gold" x="8" y="260" width="324" height="76" rx="8" stroke-width="2"/><text x="170" y="284" text-anchor="middle">4. For one of five reasons</text><text class="s" x="170" y="304" text-anchor="middle">race · religion · nationality ·</text><text class="s" x="170" y="322" text-anchor="middle">particular social group · political opinion</text><text class="s" x="170" y="352" text-anchor="middle">and</text><rect class="d-sage" x="8" y="360" width="324" height="72" rx="8" stroke-width="2"/><text x="170" y="384" text-anchor="middle">5. No protection at home</text><text class="s" x="170" y="404" text-anchor="middle">unable or, because of the fear,</text><text class="s" x="170" y="422" text-anchor="middle">unwilling to use it</text></svg>', alt:"Five boxes stacked down the page, joined by the word and. 1: outside their country of nationality, or former home if stateless. 2: a well-founded fear, meaning real fear supported by the facts. 3: of being persecuted, meaning serious harm, by the state or others. 4: for one of five reasons: race, religion, nationality, particular social group and political opinion. 5: no protection at home: the person is unable to use it or, because of the fear, unwilling.", cap:"The 1951 refugee definition as five tests. All five must be met."},
-      "Persecution is not defined in the Convention. It is usually read as serious harm, such as threats to life or freedom. It can come from the state, or from others such as armed groups when the state can’t or won’t protect. “Particular social group” has been read in many countries to include, for example, groups defined by sexual orientation.",
-      "Refugee status is **declaratory**. A person is a refugee as soon as they meet the definition. When a state recognizes them, it confirms this fact; it doesn’t create it. This matters for the Convention’s most important rule, **non-refoulement**: no sending a refugee back to danger. Lesson 6 is about that rule.",
-      {ex:"Sara, a journalist, writes about corruption. Police threaten to jail her. She crosses into a neighboring state.\n1. Outside her country? Yes.\n2. Well-founded fear? Yes: the threats are real and match reports on her country.\n3. Persecution? Yes: jail for her work is serious harm.\n4. A Convention reason? Yes: political opinion.\n5. Protection at home? No: the police are the threat.\nAll five tests are met.", label:"Example: the five tests, one by one"},
+    {h:"Resistance from the start", body:[
+      {lead:"Enslaved people resisted slavery wherever it existed, from the first voyages to the last."},
+      "Resistance took many forms. Most were small and daily, because open revolt was very dangerous. People worked slowly, broke tools, pretended not to understand orders, or kept their own languages, names, religions and songs. These acts protected their dignity and their communities.",
+      "Others escaped. Groups of people who escaped slavery formed free settlements called [[maroon-community|maroon communities]], often in mountains, forests or swamps. The largest, **Palmares** in northeast Brazil, lasted for most of the 1600s and held thousands of people. Portuguese colonial forces destroyed it in 1694, and colonial troops killed its leader Zumbi in 1695. Today Brazil marks November 20, the date of his death, as a national Black Consciousness Day.",
+      "In Jamaica, Maroon communities fought British forces for years. In 1739 the British colonial government signed treaties with them that recognized their freedom and land. Nanny of the Maroons, a leader of the Windward Maroons, is now one of Jamaica’s national heroes. In Suriname, the Saamaka and other Maroon peoples won treaties with the Dutch colony in the 1760s.",
       {h:"Your turn 1"},
-      "Apply the five tests to these two invented cases in your notes. For each, say whether all five are met, and if not, which test fails. The answers are at the start of the next part.",
-      {ol:[
-        "Daniel leaves his country because a drought destroyed his farm. Nobody threatens him.",
-        "Leila belongs to a religious minority. Armed men attack her community and the police refuse to help. She crosses into a neighboring state."
-      ]}
+      "List the forms of resistance in this part, from the least to the most dangerous for the people involved. You will add to the list in the next part."
     ]},
-    {h:"What the 1951 definition leaves out", body:[
-      "**Answer to Your turn 1.** (1) Daniel: test 3 fails, because nobody persecutes him, and test 4 fails, because there is no Convention reason. He may need help, but he is not a refugee under the 1951 definition. (2) Leila: all five tests are met. Persecution comes from non-state actors, and the state won’t protect her. The reason is religion.",
-      "The 1951 definition is narrow on purpose. Several groups of people in danger fall outside it:",
+    {h:"Revolts at sea and on land", body:[
+      "Captives fought back even on the ships. The historian David Richardson estimated that as many as 1 in 10 slave voyages in the 1700s experienced a revolt. Records are incomplete, so the true share is uncertain. Captains spent heavily on guards, nets and weapons to prevent revolts. Richardson argued that this extra cost raised prices and so reduced the number of people taken.",
+      "On land, there were hundreds of revolts and plots. Some of the largest were:",
       {list:[
-        "**People still inside their own country.** People forced from their homes who haven’t crossed a border are [[internally-displaced-person|internally displaced persons]] ({{refugees-and-displacement}}). They need protection, but they aren’t refugees in law.",
-        "**People fleeing general violence.** Someone fleeing a war that hits everyone may not be targeted for one of the five reasons.",
-        "**People fleeing disasters or climate change.** No refugee treaty lists these as reasons.",
-        "**People moving for work.** If nobody threatens them, they are migrants, not refugees."
+        "**Tacky’s Revolt**, Jamaica, 1760, led by people from the Gold Coast.",
+        "**The Demerara rebellion**, 1823, in the British colony of Demerara (now part of Guyana).",
+        "**The Christmas Rebellion**, Jamaica, 1831–1832. Samuel Sharpe, an enslaved Baptist deacon, planned a strike that became a revolt of tens of thousands. Colonial forces crushed it, and colonial courts executed hundreds of people, including Sharpe.",
+        "**Nat Turner’s rebellion**, Virginia, 1831.",
+        "**The Malê revolt**, Salvador, Brazil, 1835, led by enslaved and free Muslim Africans."
       ]},
-      "Some of these people are protected in other ways, as Lesson 7 shows. And two regions chose a wider definition."
+      "Samuel Sharpe, from the opening scene, was among those executed after the Christmas Rebellion. His plan began as a strike, a form of protest that workers would use again in the industrial world (lesson 9).",
+      "The greatest revolt of all, in the French colony of Saint-Domingue from 1791, destroyed slavery there and created the independent state of Haiti in 1804. Lesson 7 tells that story. For enslavers everywhere, Haiti became a warning. For enslaved people, it became a hope.",
+      {key:"Abolition was not a gift from above. Enslaved people’s resistance made slavery costly and dangerous, and it pushed governments to act."}
     ]},
-    {h:"Wider definitions: Africa and Latin America", body:[
-      "The **OAU Convention Governing the Specific Aspects of Refugee Problems in Africa** was adopted in Addis Ababa on September 10, 1969, and came into force in 1974 ([[oau-refugee-convention|OAU Refugee Convention]]). It keeps the 1951 definition. In Article I(2), it adds people who flee because of “external aggression, occupation, foreign domination or events seriously disturbing public order”. It also bans rejection at the frontier, and it says return home must be voluntary.",
-      "The **Cartagena Declaration on Refugees** (November 22, 1984) came from a meeting of government officials and experts on Central America ([[cartagena-declaration|Cartagena Declaration]]). It recommends also treating as refugees people whose lives, safety or freedom are threatened by “generalized violence, foreign aggression, internal conflicts, massive violation of human rights or other circumstances which have seriously disturbed public order.” It is a declaration, not a treaty. But many Latin American countries have written its definition into their national laws.",
-      "Asia and the Middle East have no regional refugee treaty in force. Cooperation there runs through other channels, such as the Bali Process on people smuggling and trafficking (founded 2002), and national arrangements with UNHCR.",
-      {h:"Your turn 2"},
-      "Here are the two lists of extra grounds again, side by side:",
+    {h:"Abolitionist movements", body:[
+      "Organized campaigns against slavery grew in the late 1700s. They drew on religious beliefs, Enlightenment ideas of natural rights (lesson 6) and the testimony of people who had been enslaved.",
       {list:[
-        "**OAU (1969):** “external aggression, occupation, foreign domination or events seriously disturbing public order”",
-        "**Cartagena (1984):** “generalized violence, foreign aggression, internal conflicts, massive violation of human rights or other circumstances which have seriously disturbed public order”"
+        "**Early religious protest.** In 1688, Quakers in Germantown, Pennsylvania, wrote one of the first known protests against slavery in the English colonies.",
+        "**Black writers and organizers.** In London, Ottobah Cugoano published *Thoughts and Sentiments on the Evil of Slavery* (1787). Olaudah Equiano’s autobiography (1789) became a bestseller. They and others worked together as the Sons of Africa.",
+        "**Mass campaigns.** In 1787, Thomas Clarkson, Granville Sharp and others founded the Society for Effecting the Abolition of the Slave Trade in London. Campaigners collected petitions with hundreds of thousands of names. In the 1790s, many families refused to buy sugar grown by enslaved people. Women formed many of the anti-slavery societies.",
+        "**In the Americas.** Frederick Douglass, who escaped slavery in Maryland, became a leading speaker and writer in the United States. Harriet Tubman guided people out of slavery. In Brazil, Luiz Gama, who had been illegally enslaved as a child, became a lawyer who freed hundreds of people in court. André Rebouças and Joaquim Nabuco led the Brazilian campaign of the 1880s."
       ]},
-      "Compare the two lists. In your notes, make two columns: **OAU** and **Cartagena**. Write one ground that appears in the OAU text but not in Cartagena, and two that appear in Cartagena but not in the OAU text. Then write one ground they share. The answer is at the start of the next part."
+      "[[abolitionism|Abolitionism]] is the name for these movements. Some aimed first at ending the trade; others demanded immediate freedom for all enslaved people.",
+      {h:"A campaign emblem"},
+      "In the late 1780s, the potter Josiah Wedgwood, a well-known abolitionist, made a small medallion for the campaign, using a design from the London abolition society. It showed an enslaved African man and the words “Am I not a man and a brother?” Women wore it in bracelets and as hairpins. Its words asked for sympathy. They did not show enslaved people as people who were already fighting for their own freedom, as the first part of this lesson showed.",
+      {h:"In court: Luiz Gama"},
+      {table:[["When","What happened"],["1830","Born in Salvador, Brazil. By his own account he was born free, to a free Black mother."],["1840","At about ten, he is sold illegally into slavery by his father, and taken to São Paulo."],["1847–1848","Learns to read. By 1848 he has left slavery. The historian James Woodard writes that he proved he had been enslaved illegally and so won back his freedom."],["1860s–1882","Works as a self-taught lawyer in São Paulo, winning freedom in court for enslaved people"],["2015","The Brazilian Bar Association recognizes him as a lawyer, 133 years after his death."]]},
+      "Gama used the empire’s own laws, such as the law of 1831 that had banned the slave trade to Brazil, to argue that many people held as slaves had been brought in illegally. Estimates of how many people he helped free vary; his own estimate was more than 500."
     ]},
-    {h:"Europe: shared rules for asylum", body:[
-      "**Answer to Your turn 2.** Only in the OAU text: **occupation** and **foreign domination**. Only in Cartagena: **generalized violence**, **internal conflicts** and **massive violation of human rights**. Both: aggression from outside (“external aggression”, “foreign aggression”) and serious disturbance of public order.",
-      "EU countries apply the 1951 Convention through a shared body of law, the **Common European Asylum System**. It sets common standards for who qualifies, how claims are examined and how applicants are received. It also decides which EU country is responsible for each claim. For years this was done under the **Dublin** rules. In practice, these often made the country of first entry responsible.",
-      "In May 2024 the EU adopted the **Pact on Migration and Asylum**, a package of new laws. It started to apply on **June 12, 2026**. In outline, it adds checks (screening) of people who arrive irregularly and faster border procedures for some applicants. It adds a larger fingerprint and face database (Eurodac) and new rules on which state is responsible, replacing Dublin. And it adds a permanent “solidarity” system: other member states help a country under pressure by taking people, paying or giving support.",
-      "**Supporters** argue the Pact makes the system faster, fairer between member states and better able to manage arrivals. **Critics**, including many refugee-rights groups, argue that fast border procedures risk weaker safeguards and more detention. How it works in practice is still becoming clear. Check the European Commission and the EU Agency for Asylum for current information.",
-      {h:"Your turn 3"},
-      "The UN has 193 member states. As of November 2026, 149 states are party to the Convention, the Protocol or both. One of them, the Holy See, is not a UN member, so 148 UN members are parties. What percentage of UN members is that? Round to one decimal place. The answer is at the start of the next part.",
-      "Use a calculator or the practice sheet. If the sheet isn’t empty, tap **Clear the sheet** twice. Tap A1, type `148` and tap **Enter**. In A2 type `193` and tap **Enter**. In A3 type `=A1/A2*100` and tap **Enter**. When you’re done, tap **‹ Back to the lesson** to come back to this card.",
-      {lab:"practice", t:"Your turn 3: share of UN members that are parties (practice sheet)"}
+    {h:"When did slavery end? A timeline", body:[
+      "Abolition came in two steps in most places: first the trade was banned, then slavery itself. Dates differ by country.",
+      {fig:'<svg viewBox="0 0 340 400"><line class="d-ink" x1="70" y1="16" x2="70" y2="388" stroke-width="2"/><circle class="d-gold" cx="70" cy="30" r="6" stroke-width="2"/><text x="86" y="26">1794</text><text class="s" x="86" y="42">France abolishes (restored 1802)</text><circle class="d-rose" cx="70" cy="80" r="6" stroke-width="2"/><text x="86" y="76">1804</text><text class="s" x="86" y="92">Haiti: independence, no slavery</text><circle class="d-soft" cx="70" cy="130" r="6" stroke-width="2"/><text x="86" y="126">1807–1808</text><text class="s" x="86" y="142">Britain and US ban the trade</text><circle class="d-sage" cx="70" cy="180" r="6" stroke-width="2"/><text x="86" y="176">1833–1838</text><text class="s" x="86" y="192">British colonies: Act, then apprenticeship</text><circle class="d-sage" cx="70" cy="230" r="6" stroke-width="2"/><text x="86" y="226">1848</text><text class="s" x="86" y="242">France abolishes again</text><circle class="d-sage" cx="70" cy="280" r="6" stroke-width="2"/><text x="86" y="276">1863, 1865</text><text class="s" x="86" y="292">Dutch colonies; United States</text><circle class="d-sage" cx="70" cy="330" r="6" stroke-width="2"/><text x="86" y="326">1886</text><text class="s" x="86" y="342">Cuba (Spanish colony)</text><circle class="d-lup" cx="70" cy="376" r="6" stroke-width="2"/><text x="86" y="372">1888</text><text class="s" x="86" y="388">Brazil, the last in the Americas</text></svg>', alt:"A timeline of abolition running down the page. In 1794, France ended slavery; Napoleon brought it back in 1802. In 1804, Haiti became independent without slavery. In 1807 and 1808, Britain and the United States banned the slave trade. In British colonies, the Act came in 1833 and apprenticeship lasted to 1838. In 1848, France ended slavery again. The Dutch colonies followed in 1863 and the United States in 1865. Cuba, a Spanish colony, ended it in 1886. Brazil, the last in the Americas, ended it in 1888.", cap:"Ending slavery in the Americas took almost a century, from Haiti to Brazil."},
+      "Brazil ended its slave trade in 1850 under British pressure. Its law of 1871 freed children born to enslaved mothers, and the Golden Law of May 13, 1888 ended slavery.",
+      "In Britain’s case, the Slavery Abolition Act of 1833 took effect on August 1, 1834. Formerly enslaved people over six were made unpaid “apprentices” tied to the estates, until full freedom in 1838. Parliament voted £20 million to compensate the owners, as the UK National Archives and UCL’s Legacies of British Slavery project record. This is called [[compensated-emancipation|compensated emancipation]]. Haiti, too, was made to pay its former colonizer, as lesson 7 explains.",
+      {ex:"Question: who gained and who lost from the British Act of 1833?\n\n1. List the groups: enslaved people, slave owners, British taxpayers, abolitionists.\n2. For each, ask what the law gave and what it took. Enslaved people gained legal freedom, but only after unpaid apprenticeship and with no land or money. Owners received £20 million. Taxpayers paid. Abolitionists won their main goal but criticized the apprenticeship.\n3. Conclude: the Act ended slavery in law, and its terms protected owners’ wealth.\n\nCommon mistake: judging a law only by its title, without reading its terms.", label:"Example: reading the terms of abolition"}
     ]},
-    {h:"Check Your turn 3", body:[
-      "**Answer to Your turn 3.** 148 ÷ 193 × 100 = 76.68…, so about **76.7%**. More than three in four UN members are parties. But the other 45 include several of the countries that host the most refugees."
+    {h:"Why did abolition happen? A debate", body:[
+      "Historians agree on the dates. They disagree about the main causes.",
+      {table:[["Explanation","Main argument","Main criticism"],["Humanitarian","Religious and moral campaigners changed public opinion and Parliament.","Leaves out enslaved people and economic interests."],["Economic decline (Eric Williams, *Capitalism and Slavery*, 1944)","Slavery became less profitable, so British elites abandoned it.","Seymour Drescher (*Econocide*, 1977) showed that British slavery still made money when it ended."],["Resistance","Revolts such as Haiti and the Christmas Rebellion of 1831–32 made slavery dangerous and costly.","Revolts were often crushed; the link to each law is debated."]]},
+      "Most historians now combine these explanations. Resistance, mass campaigns, changing ideas and economic interests all played a part, in different mixes in different countries.",
+      "Freedom in law did not bring equality. Many freed people stayed tied to plantations as poorly paid workers or sharecroppers. Planters and colonial governments brought in [[indentured-labour|indentured laborers]], mostly from India and China, to replace them (lesson 12). Racist laws and ideas continued for generations."
     ]},
-    {h:"Common mistakes", body:[
-      {table:[["Common mistake","Closer to the truth"],["Anyone fleeing hardship is a refugee in law.","The 1951 definition needs persecution for one of five reasons. Regional definitions are wider."],["You only become a refugee when a government recognizes you.","Recognition is declaratory: it confirms refugee status that already exists."],["Every country has joined the Convention.","149 states are party to the Convention, the Protocol or both (November 2026); several large host countries are not."],["The Cartagena Declaration is a binding treaty.","It is a declaration, but many states wrote its definition into national law."]]}
+    {h:"Where you’ll see this: petitions, boycotts and records", body:[
+      {table:[["Then","Now"],["Petitions with hundreds of thousands of names, sent to Parliament","Online petitions. On the UK Parliament’s petitions website, petitions with enough signatures get a response from the government and can be debated in Parliament."],["Refusing to buy sugar grown by enslaved people","Consumer boycotts, and campaigns that ask buyers to check where products come from"],["Compensation records kept by the British state","UCL’s Legacies of British Slavery project, which records who received compensation in the 1830s"],["The news of freedom reaching enslaved people in Texas on June 19, 1865","Juneteenth, a US federal holiday since 2021"]]}
+    ]},
+    {h:"Common misconceptions", body:[
+      "**Your turn 1, completed.** From least to most dangerous: keeping culture and working slowly; breaking tools; escaping; joining a maroon community; revolting on a ship or plantation.",
+      {table:[["Misconception","Closer to the truth"],["Enslaved people accepted their condition.","They resisted in many ways, from daily acts to large revolts and free maroon communities."],["A few British politicians ended slavery.","Many things mattered. Enslaved people resisted, Black writers spoke out, and people signed petitions and joined boycotts. Interests changed too."],["Abolition of the trade ended slavery.","Slavery continued for decades after the trade was banned, until 1888 in Brazil."],["Freed people were compensated.","In the British Empire, the owners were compensated with £20 million; freed people received nothing."],["Slavery ended because it stopped making money.","Drescher and others showed it was still profitable. Economic interests were only one factor."]]}
     ]},
     {h:"Key terms", body:[
-      {terms:["refugee-convention","oau-refugee-convention","cartagena-declaration"]}
+      {terms:["maroon-community","abolitionism","compensated-emancipation"]}
     ]}
    ],
    try:[
-    {id:"e2u11-l3-x10", after:0, type:"mcq", q:"Türkiye is party to the 1951 Convention but keeps its old limit to events in Europe. A refugee from outside Europe arrives there. What follows?", options:[
-      {t:"She is usually protected under Türkiye’s national law, not under the Convention.", ok:true, why:"Right. Because of the geographic limit, most non-European refugees in Türkiye receive protection under its national law, such as temporary protection."},
-      {t:"She has no protection of any kind.", why:"Türkiye protects most non-European refugees under its national law."},
-      {t:"The limit was removed for every state in 1951.", why:"The 1967 Protocol removed the limits, but a state that already used the Europe-only option could keep it, as Türkiye did."},
-      {t:"She must go back to the country she fled.", why:"Nothing in the case says this, and returning a refugee to persecution is forbidden."}
+    {id:"e2u11-l5-x1", after:2, type:"sort", q:"Sort each act of resistance into the best category.", buckets:["Daily resistance","Escape","Open revolt"], items:[
+      {t:"Keeping a West African language alive in secret", b:0, why:"Keeping culture was a daily form of resistance."},
+      {t:"Working slowly and breaking tools", b:0, why:"These acts reduced the owners’ profits without open confrontation."},
+      {t:"Founding Palmares in the forests of Brazil", b:1, why:"Palmares was a maroon community formed by people who escaped."},
+      {t:"Joining the Jamaican Maroons in the mountains", b:1, why:"Maroon communities were made of people who had escaped."},
+      {t:"The Christmas Rebellion in Jamaica, 1831–32", b:2, why:"Tens of thousands rose against slavery."},
+      {t:"A revolt by captives on a slave ship", b:2, why:"Revolts at sea were open, armed resistance."}
     ]},
-    {id:"e2u11-l3-x9", after:1, type:"mcq", q:"Tomás meets all five tests of the refugee definition, but no state has examined his claim yet. Is he a refugee?", options:[
-      {t:"Yes: status is declaratory, so recognition will confirm what is already true.", ok:true, why:"Right. A person is a refugee as soon as they meet the definition. Recognition declares that fact; it doesn’t create it."},
-      {t:"No: only recognition by a government makes someone a refugee.", why:"That is the common mistake the lesson warns about. Recognition confirms status; it doesn’t create it."},
-      {t:"Only after UNHCR gives him a card.", why:"A card is a document that records status. It is not what makes someone a refugee."},
-      {t:"Only if he entered with a visa.", why:"A visa is not one of the five tests. Many refugees can’t get one before they flee."}
+    {id:"e2u11-l5-x2", after:3, type:"match", q:"Match each person with their role in the fight against slavery.", pairs:[
+      ["Samuel Sharpe","Led the Christmas Rebellion in Jamaica","He planned a strike that became a revolt, and he was executed in 1832."],
+      ["Ottobah Cugoano","Published an attack on slavery in London in 1787","He was one of the Sons of Africa."],
+      ["Luiz Gama","Freed hundreds of people through the courts in Brazil","He had been illegally enslaved as a child."],
+      ["Nanny of the Maroons","Led Maroon resistance in Jamaica","She is now a national hero of Jamaica."],
+      ["Thomas Clarkson","Co-founded the London society against the slave trade in 1787","He collected evidence and organized petitions."]
     ]},
-    {id:"e2u11-l3-x3", after:1, type:"spot", q:"Tap each part of this paraphrase that is **not** part of the 1951 refugee definition.", ask:"not part of the definition", parts:[
-      "A refugee is a person who ",
-      {t:"is outside their country of nationality,", flag:false, why:"This is test 1 of the definition."},
-      " ",
-      {t:"has a well-founded fear of being persecuted", flag:false, why:"Tests 2 and 3: a real, well-founded fear of persecution."},
-      " ",
-      {t:"for one of the five reasons in the Convention,", flag:false, why:"Test 4: race, religion, nationality, particular social group or political opinion."},
-      " ",
-      {t:"has arrived with a valid visa,", flag:true, why:"Not in the definition. Many refugees can’t get visas before they flee."},
-      " ",
-      {t:"and cannot or, because of that fear, will not use their own country’s protection,", flag:false, why:"Test 5: no protection at home."},
-      " ",
-      {t:"and has been officially recognized by a government.", flag:true, why:"Not part of the definition. Recognition is declaratory: it confirms status the person already has."}
+    {id:"e2u11-l5-x3", after:4, type:"order", q:"Put these steps toward abolition in time order.", items:[
+      {t:"France abolishes slavery for the first time", why:"1794. Napoleon restored it in 1802."},
+      {t:"Haiti declares independence", why:"January 1, 1804."},
+      {t:"Britain bans the slave trade", why:"1807."},
+      {t:"Britain’s Slavery Abolition Act takes effect", why:"August 1, 1834, followed by apprenticeship until 1838."},
+      {t:"The United States abolishes slavery", why:"1865, with the Thirteenth Amendment."},
+      {t:"Brazil’s Golden Law ends slavery", why:"May 13, 1888."}
     ]},
-    {id:"e2u11-l3-x2", after:3, type:"sort", q:"Use only what each case says. Does the person meet the 1951 definition, a wider regional one, or neither?", buckets:["Meets the 1951 definition","Wider regional definition","Neither (as described)"], items:[
-      {t:"A journalist flees abroad after police threaten to jail her for her reporting.", b:0, why:"Outside her country, with a well-founded fear of persecution for political opinion, and her own state is the persecutor. All five tests are met."},
-      {t:"A family flees across a border from fighting in their town. Nobody targets them for any of the five reasons.", b:1, why:"Generalized violence with no Convention reason fits the OAU or Cartagena wording (“events seriously disturbing public order”, “generalized violence”). It does not fit the 1951 test as described."},
-      {t:"A man flees his village to the capital of his own country because of armed attacks.", b:2, why:"He hasn’t crossed a border, so he is an internally displaced person. He needs protection, but refugee definitions require being outside the country."},
-      {t:"A woman flees abroad after attacks on her religious minority. The police refuse to help.", b:0, why:"Persecution for religion by non-state actors, where the state won’t protect: the 1951 definition covers this."},
-      {t:"A worker moves abroad for a better-paid job; nobody threatens him at home.", b:2, why:"No fear of persecution or of serious danger: he is a labor migrant, not a refugee."},
-      {t:"A gay man flees abroad after being threatened with prison because of his sexuality.", b:0, why:"Many countries treat sexual orientation as a “particular social group”. Prison for who he is counts as persecution."}
+    {id:"e2u11-l5-x4", after:4, type:"mcq", q:"Under Britain’s 1833 Act, what happened to most formerly enslaved people right away?", options:[
+      {t:"They received land and money.", why:"They received neither. The owners received the compensation."},
+      {t:"They became unpaid “apprentices” until 1838.", ok:true, why:"Right. Full freedom came only in 1838."},
+      {t:"They were sent back to Africa.", why:"The Act did not do this."},
+      {t:"They were given the right to vote.", why:"The Act did not give voting rights."}
     ]},
-    {id:"e2u11-l3-x5", after:4, type:"match", q:"Match each instrument to its distinctive feature.", pairs:[
-      ["1951 Convention","The core refugee definition and the non-refoulement rule","The foundation of the regime."],
-      ["1967 Protocol","Removed the 1951 date limit and the option to cover only Europe","It made the Convention worldwide in scope."],
-      ["OAU Convention (1969)","Added people who flee external aggression, occupation or serious public disorder. Banned rejection at the frontier","A binding regional treaty with a wider definition."],
-      ["Cartagena Declaration (1984)","A non-binding text that many Latin American states wrote into national law","It recommends adding generalized violence and massive human rights violations."],
-      ["EU Pact on Migration and Asylum","Screening and border procedures, applying from June 2026","The EU’s 2024 reform of its asylum system."]
+    {id:"e2u11-l5-x5", after:5, type:"mcq", q:"What did Seymour Drescher’s book *Econocide* (1977) argue against Eric Williams?", options:[
+      {t:"That slavery never existed in British colonies", why:"No historian argues this."},
+      {t:"That British slavery was still profitable when it was abolished", ok:true, why:"Right. Abolition destroyed a profitable system, which is why he called it “econocide”."},
+      {t:"That enslaved people played no role in abolition", why:"Drescher’s argument was about profits, not about resistance."},
+      {t:"That abolition happened first in Brazil", why:"Brazil was the last country in the Americas to abolish slavery."}
     ]},
-    {id:"e2u11-l3-x1", after:4, type:"order", q:"Put these steps in the building of the refugee regime in time order, earliest first.", items:[
-      {t:"The League of Nations creates the Nansen passport", why:"1922, a year after Nansen became High Commissioner for Refugees."},
-      {t:"The 1951 Refugee Convention is adopted in Geneva", why:"July 28, 1951, months after UNHCR began work."},
-      {t:"The Protocol removes the Convention’s date and geographic limits", why:"1967."},
-      {t:"The OAU adopts its regional refugee convention", why:"September 10, 1969, in force 1974."},
-      {t:"The Cartagena Declaration recommends a wider definition in Latin America", why:"November 22, 1984."},
-      {t:"The EU Pact on Migration and Asylum starts to apply", why:"June 12, 2026, after adoption in May 2024."}
-    ]}
+    {id:"e2u11-l5-x6", after:7, type:"explain", q:"Why do many historians say that abolition was not simply a gift from European governments? Use two kinds of evidence from this lesson.", size:"3–5 sentences", model:"Enslaved people resisted all the time. They used daily acts, escape to maroon communities and revolts such as the Haitian Revolution and the Christmas Rebellion of 1831–32. These made slavery dangerous and costly and pushed governments to act. Black writers and organizers such as Equiano and Cugoano shaped public opinion. Governments did pass the laws, but they set terms that protected owners. Examples are Britain’s £20 million payment to owners and unpaid apprenticeship.", points:["Gives resistance by enslaved people as evidence","Mentions Black writers or organizers","Notes that the terms of abolition protected owners","Uses at least one specific example (Haiti, 1831 Jamaica, Equiano, compensation)"]}
    ],
    apply:{
-    intro:"Read the primary texts. All are free online from UN, UNHCR or African Union sources. You can stop after either task and come back later.",
+    intro:"These tasks use free public sources. They include UCL’s database on British slavery, Project Gutenberg and museum websites.",
     tasks:[
-     {t:"Read Article 1 of the 1951 Convention", how:[
-       "Find the Convention text in UNHCR’s booklet “Convention and Protocol relating to the Status of Refugees”, or in the UN Digital Library.",
-       "Read Article 1A(2) and mark the five tests.",
-       "Write each test in your own words."
-     ], write:"Test 1… Test 2… Test 3… Test 4… Test 5…"},
-     {t:"Check the status list", how:[
-       "Search the UN Treaty Collection for “Convention relating to the Status of Refugees” and open its status page.",
-       "Find whether a country you know is a party, and the date it joined.",
-       "Note the date of your visit, because the list can change."
-     ], write:"Country… Party or not… Date joined… Date I checked…"}
+     {t:"Read a short passage by a formerly enslaved writer", how:[
+       "Open the free text of Olaudah Equiano’s book (1789) on Project Gutenberg. You can also use Frederick Douglass’s book (1845).",
+       "Read the first chapter.",
+       "Answer: who wrote it, when, for whom, and why? What did the writer want readers to do?",
+       "Note one detail that numbers in a database could never show."
+     ], write:"Author… year… intended readers… purpose… one detail numbers cannot show…"},
+     {t:"Look at a compensation record", how:[
+       "Open UCL’s Legacies of British Slavery database (ucl.ac.uk/lbs).",
+       "Search for one colony, such as Jamaica, Barbados, Mauritius or British Guiana. Open one claim for money.",
+       "Note who claimed money, for how many enslaved people, and how much was paid.",
+       "Note whether the enslaved people are named."
+     ], write:"Colony… claimant… number of enslaved people… amount… are the people named? … my reaction…"}
     ],
-    proof:"The five tests in your own words, and one country’s status, with dates."
+    proof:"Notes on one chapter by a writer who had been enslaved (who, when, why, one detail only they could give). Notes on one claim for money from the British records."
    },
    read:[
-    {book:"imis", where:"Chapter 9 “Humanitarian Migration”", note:"Save it for when you finish this lesson: it covers refugee and humanitarian migration from a research view, including debates about categories."}
-   ]
+    {book:"owh2", where:"Chapter 10 “Life and Labor in the Industrial World”, section 10.3 “Coerced and Semicoerced Labor”, and Chapter 7, section 7.3 “Revolutions: America, France, and Haiti”", note:"Read it after this lesson. Section 10.3 covers the end of slavery and the labor systems that replaced it."}
+   ],
+   sources:[{t:"UCL Centre for the Study of the Legacies of British Slavery: Context", url:"https://www.ucl.ac.uk/lbs/project/context/"},{t:"Drescher, S. (2010), Econocide: British Slavery in the Era of Abolition, 2nd ed., University of North Carolina Press (first published 1977)", url:"https://muse.jhu.edu/book/44031"},{t:"Drescher, S. (2011), Antislavery Debates: Tides of Historiography in Slavery and Antislavery, European Review 19(1): 131–148", url:"https://doi.org/10.1017/S1062798710000396"},{t:"Richardson, D. (2004), Shipboard Revolts, African Authority, and the Transatlantic Slave Trade, in S. A. Diouf (ed.), Fighting the Slave Trade: West African Strategies, Ohio University Press / James Currey", url:"https://cambridge.org/core/books/fighting-the-slave-trade/shipboard-revolts-african-authority-and-the-transatlantic-slave-trade/83A1B52F9EE783D3A00233B04509CBB0"},{t:"Anderson, R. N. (1996), The Quilombo of Palmares: A New Overview of a Maroon State in Seventeenth-Century Brazil, Journal of Latin American Studies 28(3): 545–566", url:"https://doi.org/10.1017/S0022216X00023889"},{t:"Brazil, Lei nº 14.759, de 21 de dezembro de 2023 (Dia Nacional de Zumbi e da Consciência Negra)", url:"https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14759.htm"},{t:"Woodard, J. (2025), Black Jacobin, Black Girondin? Reconsidering Luiz Gama in History and Posterity, Almanack 39: e16619", url:"https://doi.org/10.1590/2236-463339ea16619"},{t:"Brown University Library, Brazil: Five Centuries of Change, ch. 3: Slavery and Abolition in the 19th Century", url:"https://library.brown.edu/create/fivecenturiesofchange/chapters/chapter-3/slavery-and-aboliton/"},{t:"The Gazette (The National Archives, UK) (2020), This month in history: Samuel Sharpe and the Christmas Rebellion", url:"https://thegazette.co.uk/all-notices/content/103864"}]
   },
-  /* ===================== LESSON 6 · Non-refoulement ===================== */
-  {id:"e2u11-l8", title:"Non-refoulement: no return to danger", minutes:70,
-   hook:{q:"A woman reaches a border and says she fears persecution at home. Before anyone has heard her claim, may the state send her straight back?", options:["Yes: protection only starts once she is recognized as a refugee","No: she is protected from being returned while her claim is decided","Yes, if she has no visa","Only the UN can decide"], answer:1, reveal:"**No.** The rule called **non-refoulement** forbids sending a refugee back to danger “in any manner whatsoever”. Because refugee status is declaratory, the rule protects people whose claims haven’t been decided yet. It applies at the border, not only inside the country. This lesson explains the rule, its exceptions, and how human rights law makes it stronger."},
+  /* ===================== LESSON 6 · Science and Enlightenment ===================== */
+  {id:"e2u11-l6", title:"The Scientific Revolution and the Enlightenment, and their limits", minutes:85,
+   hook:{q:"In 1774, a group of doctors published a translation of an anatomy book written in Dutch, after checking its drawings against a real human body. Where did they publish it?", options:["Paris","Edo (Tokyo)","Boston","Istanbul"], answer:1, reveal:"**Edo, today’s Tokyo.** Sugita Genpaku and his colleagues published the *Kaitai Shinsho* (“New Book of Anatomy”) after comparing a Dutch textbook with a dissection. Japanese scholars called this field **rangaku**, “Dutch learning”. New ways of studying nature spread far beyond Europe, and they also built on older work from many places. This lesson looks at the Scientific Revolution and the Enlightenment, and at who was left out of their promises."},
    goals:[
-     "State what Article 33 of the 1951 Convention forbids",
-     "Explain four features of the rule: before recognition, any manner, wherever a state has control, and no penalty for irregular entry",
-     "Explain the exceptions, and how human rights law adds protection with no exceptions",
-     "Apply three questions to hard cases such as sending people to a third country"
+     "Describe what changed in the study of nature between about 1540 and 1700, with key people and works",
+     "Explain how this work built on earlier knowledge from the Islamic world, India and China. Say why some historians question the word “revolution”",
+     "Explain the main Enlightenment ideas and how they spread. They include reason, natural rights, toleration and separation of powers",
+     "Describe the limits of the Enlightenment. Most of its thinkers left out women and enslaved people, and some used “science” to justify racism"
    ],
    learn:[
-    {h:"The rule in Article 33", body:[
-      {lead:"Think of a lifeguard who pulls a swimmer from a strong current. The lifeguard doesn’t have to take the swimmer home. But the lifeguard must not throw the swimmer back into the current. Non-refoulement works in a similar way."},
-      "Article 33(1) of the 1951 Convention says: “No Contracting State shall expel or return (‘refouler’) a refugee in any manner whatsoever to the frontiers of territories where his life or freedom would be threatened” for one of the five reasons. This is [[non-refoulement]]. The word comes from the French *refouler*, to push back.",
-      "The rule doesn’t force a state to give asylum or citizenship. It forbids one thing: sending a person into danger. In practice, though, a person who can’t be sent back must be allowed to stay safely while their case is decided.",
-      "UNHCR and many lawyers call non-refoulement the **cornerstone** of refugee protection. A cornerstone is the stone a building rests on. Without this rule, the other rights in the Convention would mean little, because a refugee could simply be sent back to danger.",
-      {key:"Whatever a state decides about admitting someone, it must not send them back to persecution."},
-      {ex:"Country R refuses Amir a work visa: allowed. R may decide who works there.\nAmir then asks for asylum, saying he fears prison and torture at home. R puts him on the next flight home without hearing him: not allowed. R must first look at his claim.", label:"Example: refusing a visa is not the same as returning someone to danger"}
+    {h:"Four new lights near Jupiter", body:[
+      {lead:"On the night of January 7, 1610, Galileo Galilei pointed a telescope he had built himself at the planet Jupiter."},
+      "Next to it he saw three small, bright points in a line, which he first took for stars. Night after night he drew their positions, and they moved. Within a few nights he had counted four.",
+      "He concluded that they were moons going around Jupiter. That was strong evidence that not everything in the sky goes around the Earth.",
+      "In March 1610 he published his observations in a short book, *Sidereus Nuncius* (“The Starry Messenger”). He named the moons after the Medici family, the rulers of Florence, whose support he wanted.",
+      "His method was simple and new: look carefully, write down what you see, and let others check it with their own telescopes. This lesson follows that method, where it came from, and the ideas about society that grew from it."
     ]},
-    {h:"Four features of the rule", body:[
-      "Four features make the rule strong:",
-      {ol:[
-        "**It applies before recognition.** A refugee is a refugee before being recognized (Lesson 5), so people waiting for a decision are protected.",
-        "**It covers return “in any manner whatsoever”.** That includes rejection at the border, and handing someone to a third country that would send them on to danger. This second case is called **chain refoulement**.",
-        "**It applies wherever a state has control**, including at sea. In *Hirsi Jamaa v. Italy* (2012), the European Court of Human Rights found that Italy broke human rights law by returning people it intercepted at sea to Libya.",
-        "**No penalty for irregular entry.** Article 31 says refugees who come directly from danger and report to the authorities without delay should not be punished for entering without permission. Many refugees can’t get a visa before they flee."
-      ]},
-      {h:"Your turn 1"},
-      "In your notes, write **refoulement** (forbidden) or **not refoulement** for each invented action, with the feature that decides it. The answers are at the start of the next part.",
-      {ol:[
-        "A coastguard tows a boat of people who say they fear persecution back to the country they fled.",
-        "A state hands an asylum seeker to a neighbor that is known to send such people straight home to danger.",
-        "A state refuses a tourist visa to a businessman who faces no danger at home.",
-        "A man at a land crossing says he fears persecution at home. A border guard turns him away, saying “You can only ask for asylum once you’re inside.”"
-      ]}
-    ]},
-    {h:"Exceptions, and stricter rules in human rights law", body:[
-      "**Answer to Your turn 1.** (1) Refoulement: the rule applies at sea, wherever a state has control. (2) Refoulement: this is chain refoulement. (3) Not refoulement: refusing a visa doesn’t send anyone into danger. (4) Refoulement: rejection at the border is covered by “in any manner whatsoever”.",
-      "Article 33(2) allows a narrow exception. It covers a refugee who is a danger to the security of the country. It also covers a refugee who has been convicted of a particularly serious crime and is a danger to the community. Courts read these exceptions narrowly.",
-      "Human rights law adds protection with **no exceptions**. Article 3 of the UN Convention against Torture bans returning anyone to a real risk of torture. The UN Human Rights Committee reads the International Covenant on Civil and Political Rights in a similar way. The European Court of Human Rights does the same with the European Convention (*Soering v. UK*, 1989; *Chahal v. UK*, 1996).",
-      "So human rights law protects **everyone**, including people who are not refugees, from return to torture. That is why a refusal of refugee status doesn’t, on its own, make a return lawful.",
-      {h:"Your turn 2"},
-      "In your notes, say which rule protects each invented person, and whether any exception could allow return. The answer is at the start of the next part.",
-      {ol:[
-        "Mina is a recognized refugee. She was convicted of a very serious crime and is judged a danger to the community. At home she faces a real risk of torture.",
-        "Paolo’s asylum claim was refused because his danger isn’t linked to a Convention reason. At home he faces a real risk of torture."
-      ]}
-    ]},
-    {h:"Customary law: does the rule bind everyone?", body:[
-      "**Answer to Your turn 2.** (1) Article 33(2) might allow Mina’s return under refugee law. But the Convention against Torture bans return to a real risk of torture with no exceptions, so she can’t be sent back to torture. (2) Paolo isn’t a refugee, but the same ban on return to torture protects him.",
-      "What about the states that haven’t joined the 1951 Convention? UNHCR and many legal scholars say non-refoulement is part of [[customary-international-law|customary international law]]. Customary law is made by the general practice of states that they accept as law. It binds all states, whether or not they signed a treaty.",
-      "Some writers go further. They argue that the ban on return to torture is a [[jus-cogens|peremptory norm]], a rule no state may set aside. Others are more cautious. Either way, most of the 45 UN members outside the Convention have joined human rights treaties that ban return to torture.",
-      {tip:"When you read “this country isn’t bound because it never signed”, check two things: whether it signed a human rights treaty such as the Convention against Torture, and what experts say about customary law."}
-    ]},
-    {h:"Hard cases: third countries and the sea", body:[
-      "Many current debates are about **safe third country** rules: sending asylum seekers to another country said to be safe for them, which then handles their claim. The legal test is whether that person faces a real risk of serious harm, or of being sent on to danger. The test is applied to each person, and the person should be able to challenge the decision.",
-      "Courts have set limits. In November 2023 the UK Supreme Court held that the UK’s plan to send asylum seekers to Rwanda was unlawful **on the evidence then before it**. It found a real risk that Rwanda would send some people on to danger. Supporters of such plans argued that safeguards could fix this. Assessments like this change as facts change, so decisions are tied to the evidence at a given time.",
-      "Three questions help you keep a hard case clear:",
-      {ol:[
-        "Does the person face a real risk of serious harm if returned?",
-        "Is the third country safe for them, including from being sent on?",
-        "Does the state have control over them at that moment: on a ship, at a fence, at an airport?"
-      ]},
-      {h:"Your turn 3"},
-      "Write 3–5 sentences in your notes about this invented case. Country P intercepts a boat at sea and plans to send everyone on board to Country T, which has agreed to take them. Reports say T sometimes deports people to their home countries without hearing their claims. Check your text against this list:",
+    {h:"A new way of studying nature", body:[
+      {lead:"Between about 1540 and 1700, a group of scholars in Europe changed how people studied the natural world."},
+      "Historians call this change the [[scientific-revolution|Scientific Revolution]]. Its main idea was that knowledge about nature should come from careful observation, tests and math. It should not come only from old authorities.",
       {list:[
-        "It applies all three questions.",
-        "It names the risk of chain refoulement.",
-        "It says what P would need to check before acting.",
-        "It describes, rather than accuses: no words like “evil” or “obviously”."
+        "**1543**: Nicolaus Copernicus, a Polish scholar, argued that the Earth goes around the Sun. This idea is called [[heliocentrism]]. In the same year, Andreas Vesalius published a new, detailed study of the human body.",
+        "**1609–1610**: Galileo Galilei, in Italy, used a telescope to see moons around Jupiter and the phases of Venus. In 1633 the Catholic Church’s Inquisition tried him and forced him to take back his support for heliocentrism.",
+        "**1609 and 1619**: Johannes Kepler showed that the planets move in ellipses, not perfect circles.",
+        "**1687**: Isaac Newton’s *Principia* explained the motion of planets and falling objects with the same laws of motion and gravity."
       ]},
-      "A model answer is at the start of the next part."
+      "Galileo’s notes on Jupiter’s moons, from the opening scene, show the new method at work: repeated observation, careful records and results that others could test.",
+      "Scholars also built new institutions: scientific societies such as London’s Royal Society (1660) and the French Academy of Sciences (1666), journals, and networks of letters across countries. They shared results so that others could test them.",
+      {h:"Your turn 1"},
+      "Think of one belief you hold about nature, such as why the seasons change. Write down how you know it: from a teacher, a book, your own observation, or an experiment. Keep the note for the next part."
     ]},
-    {h:"Check Your turn 3", body:[
-      "**Answer to Your turn 3 (a model).** The first question is whether the people on board face a real risk of serious harm at home; some may. The second is whether T is safe for them, and the reports suggest a risk of chain refoulement, because T may send people home without hearing them. The third is control: P intercepted the boat, so P has control and the rule applies at sea. Before acting, P would need to check each person’s situation and whether T will examine their claims fairly."
+    {h:"Built on many traditions", body:[
+      "The Scientific Revolution did not start from nothing. European scholars used knowledge from many earlier traditions, often through translations.",
+      {list:[
+        "**Ibn al-Haytham** (about 965–1040), who worked in Cairo, wrote a *Book of Optics* that tested ideas about light and vision by experiment. It was translated into Latin and read for centuries.",
+        "Astronomers in Iran at the **Maragha observatory**, founded in 1259, built new models of how the planets move. Nasir al-Din al-Tusi was one of them. Later, **Ibn al-Shatir** did the same in Damascus. Some of Copernicus’s math tools look very similar to theirs. Historians debate whether he knew their work.",
+        "Mathematicians in **India** developed the place-value numbers with zero that we use today. These reached Europe through Arab scholars. In the 1300s and 1400s, scholars of the Kerala school, such as Madhava, worked with infinite series.",
+        "**China** gave the world paper, printing, the compass and gunpowder, which made the spread of knowledge and the voyages of lesson 1 possible."
+      ]},
+      "Some historians question the word “revolution”. The historian Steven Shapin opened his 1996 book with the line: “There was no such thing as the Scientific Revolution, and this is a book about it.” He meant that the change was slower, more varied and more connected to older ideas than the word suggests.",
+      "**Your turn 1, continued.** Most of what we know about nature comes from trusted sources, not from our own experiments. That was also true in 1700. The new science depended on trust in other people’s reports, which is why societies and journals mattered."
     ]},
-    {h:"Common mistakes", body:[
-      {table:[["Common mistake","Closer to the truth"],["Non-refoulement only applies once you are inside the country.","It applies at the border and wherever a state has control, including at sea."],["Non-refoulement means a state must give asylum.","It forbids return to danger; it doesn’t require a particular status."],["Entering without a visa removes protection.","Article 31 protects many refugees from punishment for irregular entry."],["A refused asylum seeker can always be sent home.","Human rights law still bans return to a real risk of torture."]]}
+    {h:"The Enlightenment: reason and rights", body:[
+      "In the 1700s, writers applied the confidence of the new science to society, government and religion. This movement is called the [[enlightenment|Enlightenment]]. In 1784, the German philosopher Immanuel Kant summed it up with the motto “Dare to know”: people should use their own reason instead of simply obeying authority.",
+      {table:[["Idea","Example thinker and work"],["Government rests on consent and protects natural rights","John Locke, *Two Treatises of Government* (published 1689, with 1690 printed on the title page)"],["Power should be divided so that no one holds all of it","Montesquieu, *The Spirit of the Laws* (1748)"],["The people should make the laws they live under","Jean-Jacques Rousseau, *The Social Contract* (1762)"],["Religious toleration and free speech","Voltaire, many works; Locke’s *Letter Concerning Toleration* (1689)"],["Free markets and the division of labor","Adam Smith, *The Wealth of Nations* (1776)"]]},
+      "Political Science, Unit 17, explains the {{social-contract-theories|social contract}} and [[natural-rights|natural rights]] in more depth. The idea of [[separation-of-powers|separation of powers]] later shaped many constitutions. Economics, Unit 13, introduces {{adam-smith|Adam Smith}}.",
+      "Ideas spread through print and talk. Denis Diderot and Jean le Rond d’Alembert edited the *Encyclopédie* (1751–1772), which tried to collect all useful knowledge. People discussed new ideas in coffeehouses, salons and reading clubs and through newspapers. Historians call this space for public debate the [[public-sphere|public sphere]].",
+      {key:"Enlightenment thinkers did not agree with each other on everything. What they shared was the belief that reason and evidence should guide public life."}
+    ]},
+    {h:"An Enlightenment in many places?", body:[
+      "The Enlightenment is usually told as a European story. Historians such as Sebastian Conrad (2012) argue that it was shaped by global connections and was taken up, changed and argued over in many places.",
+      {list:[
+        "In Istanbul, İbrahim Müteferrika received permission from the Ottoman sultan in 1727 to print books in Ottoman Turkish. His press printed works on history, geography and science from 1729.",
+        "In Japan, rangaku scholars studied Dutch books on medicine, the stars and maps, as the warm-up question described.",
+        "In the Americas, rebels used Enlightenment ideas against European rulers (lesson 7). In Saint-Domingue, Black rebels took the idea of rights for all more seriously than the French government did."
+      ]},
+      {ex:"Claim: “The Enlightenment was a purely European event that others later copied.”\n\n1. Find evidence against it: Müteferrika’s press in Istanbul; rangaku in Japan; revolutionaries in Haiti and Latin America who changed the ideas.\n2. Find what is true in the claim: many core texts were written in Europe.\n3. Write a balanced sentence: “Many key Enlightenment texts were written in Europe. But its ideas were debated, changed and extended in many places. Sometimes people took them further than their authors meant.”\n\nCommon mistake: jumping to the opposite claim, that Europe played no special role.", label:"Example: testing a big claim"},
+      {h:"Istanbul’s first Ottoman Turkish press"},
+      "İbrahim Müteferrika was born in Transylvania, in today’s Romania, and served the Ottoman state as an official and diplomat. In 1726 he wrote a report on what a printing press could do.",
+      {table:[["Question","Answer"],["Who allowed it?","Sultan Ahmed III, after the empire’s chief religious official and others had seen the report"],["What could he print?","Books on history, geography, language and science, but not religious texts"],["First book","An Arabic–Turkish dictionary, printed in 1729"],["How many?","About 17 titles in his lifetime"]]}
+    ]},
+    {h:"The limits of the Enlightenment", body:[
+      "Enlightenment writers spoke of universal rights, but most did not apply them to everyone.",
+      {list:[
+        "**Women.** Rousseau argued that women should be educated mainly to please and serve men. Mary Wollstonecraft answered him in *A Vindication of the Rights of Woman* (1792). In France, Olympe de Gouges wrote a *Declaration of the Rights of Woman and of the Female Citizen* (1791). The revolutionary government executed her in 1793.",
+        "**Slavery.** Locke owned shares in the Royal African Company, which traded enslaved Africans (lesson 4). A 2025 study argues that the shares came to him from other people, probably as payment for his work, not as a direct investment, and that he later sold them all. Many thinkers condemned slavery in principle but did little against it. Some, such as Diderot and the authors of Raynal’s *History of the Two Indies*, attacked it strongly.",
+        "**Race.** Some leading thinkers wrote racist ideas. David Hume, in a footnote to his essay “Of National Characters” (1753 edition), claimed that non-white people were naturally inferior. Kant also wrote about a hierarchy of races. Later writers built on such claims to create [[scientific-racism|scientific racism]], which used the language of science to justify slavery and colonial rule."
+      ]},
+      "Historians do not agree on how to judge this. Some argue that the Enlightenment’s ideas of equal rights gave later movements, from abolitionists to anti-colonial leaders, their strongest arguments. Others argue that its ideas of reason and progress were also used to rank peoples and justify empire. Both can be true at once.",
+      {fig:'<svg viewBox="0 0 340 250"><rect class="d-sage" x="10" y="10" width="155" height="230" rx="10" stroke-width="2"/><text x="87" y="36" text-anchor="middle">Promised</text><text class="s" x="22" y="66">reason over authority</text><text class="s" x="22" y="90">natural rights</text><text class="s" x="22" y="114">consent of the people</text><text class="s" x="22" y="138">toleration</text><text class="s" x="22" y="162">free inquiry</text><rect class="d-rose" x="175" y="10" width="155" height="230" rx="10" stroke-width="2"/><text x="252" y="36" text-anchor="middle">Often denied</text><text class="s" x="187" y="66">rights for women</text><text class="s" x="187" y="90">freedom for the</text><text class="s" x="187" y="106">enslaved</text><text class="s" x="187" y="130">equality of peoples</text><text class="s" x="187" y="154">(race hierarchies)</text><text class="s" x="187" y="178">self-rule for</text><text class="s" x="187" y="194">colonized peoples</text></svg>', alt:"Two columns. Promised: reason over authority, natural rights, consent of the people, toleration and free inquiry. Often denied: rights for women, freedom for the enslaved, equal treatment of peoples, and self-rule for colonized peoples.", cap:"The Enlightenment’s promises and the people to whom they were often denied."}
+    ]},
+    {h:"Where you’ll see this: science you can check", body:[
+      {table:[["What you see","How it links to this lesson"],["“A study published in a peer-reviewed journal”","Scientific journals began in this period. The Royal Society’s *Philosophical Transactions*, first published in 1665, is still published today."],["Online encyclopedias","The *Encyclopédie* tried to collect all useful knowledge. Today it can be read online, in French."],["Jupiter in the night sky","Jupiter’s four largest moons are the ones Galileo saw, and they are still called the Galilean moons."]]},
+      "When a post online says “science proves…”, ask Galileo’s questions: who observed this, how, and can others check it?"
+    ]},
+    {h:"Common misconceptions", body:[
+      {table:[["Misconception","Closer to the truth"],["Before 1500, no one did science.","Scholars in the Islamic world, India, China and medieval Europe made key discoveries that later work built on."],["The Scientific Revolution happened suddenly.","It took about 150 years and grew from older ideas. Some historians question the word “revolution”."],["Enlightenment thinkers were all against religion.","Many were religious believers. Most opposed forced belief and the power of churches, not faith itself."],["The Enlightenment gave rights to everyone.","Most of its thinkers excluded women, enslaved people and colonized peoples. Some wrote racist ideas."],["Enlightenment ideas stayed in Europe.","They were debated and adapted in Istanbul, Japan, the Americas and Haiti."]]}
     ]},
     {h:"Key terms", body:[
-      {terms:["non-refoulement"]}
+      {terms:["scientific-revolution","heliocentrism","enlightenment","rangaku"]}
     ]}
    ],
    try:[
-    {id:"e2u11-l3-x4", after:1, type:"mcq", q:"A coastguard intercepts a boat in international waters and plans to hand everyone on board to a country where some say they face persecution, without examining their claims. Which rule is most directly at stake?", options:[
-      {t:"Non-refoulement, which applies wherever a state has control, even at sea", ok:true, why:"Right. Return “in any manner whatsoever” is banned, and the European Court of Human Rights applied this to interceptions at sea in Hirsi Jamaa v. Italy (2012)."},
-      {t:"Jus soli", why:"That is a citizenship rule about birthplace."},
-      {t:"The ban on punishing refugees for irregular entry (Article 31)", why:"Article 31 is about penalties for entering without permission. This case is about sending people back to danger."},
-      {t:"There is no rule, because the boat is outside the state’s territory and waters.", why:"Non-refoulement follows state control, not only territory."}
+    {id:"e2u11-l6-x1", after:1, type:"order", q:"Put these works and events of the Scientific Revolution in time order.", items:[
+      {t:"Copernicus publishes his argument that the Earth goes around the Sun", why:"1543."},
+      {t:"Galileo sees moons around Jupiter through a telescope", why:"1609–1610."},
+      {t:"The Inquisition tries Galileo", why:"1633."},
+      {t:"The Royal Society is founded in London", why:"1660."},
+      {t:"Newton publishes the *Principia*", why:"1687."}
     ]},
-    {id:"e2u11-l8-x1", after:1, type:"mcq", q:"Leila fled persecution, crossed a border without a visa and went straight to the police to ask for asylum. Under Article 31, what follows?", options:[
-      {t:"She shouldn’t be punished for entering without permission.", ok:true, why:"Right. Article 31 protects refugees who come directly from danger and report to the authorities without delay."},
-      {t:"She must be jailed first, then her claim is heard.", why:"Article 31 is there to stop penalties for irregular entry in cases like hers."},
-      {t:"She loses the right to ask for asylum.", why:"Entering without a visa doesn’t remove the right to seek asylum."},
-      {t:"She automatically becomes a citizen.", why:"Article 31 is about penalties, not citizenship."}
+    {id:"e2u11-l6-x2", after:2, type:"match", q:"Match each scholar with their contribution.", pairs:[
+      ["Ibn al-Haytham","Tested ideas about light and vision by experiment","His *Book of Optics* was translated into Latin and read for centuries."],
+      ["Ibn al-Shatir","Built planetary models similar to some of Copernicus’s tools","Historians debate whether Copernicus knew his work."],
+      ["Madhava","Worked with infinite series in Kerala","He led the Kerala school of mathematics around 1400."],
+      ["Steven Shapin","Questioned whether the change was a “revolution”","His 1996 book begins by saying there was no such thing as the Scientific Revolution."]
     ]},
-    {id:"e2u11-l3-x8", after:2, type:"explain", q:"Explain why non-refoulement is called the cornerstone of refugee protection. Explain why it protects people even before their claim is decided.", size:"3–5 sentences", model:"Non-refoulement, in Article 33(1) of the 1951 Convention, says a state must not expel or return a refugee ‘in any manner whatsoever’ to territories where their life or freedom would be threatened. Without it, the other rights would mean little, because a person could be sent back to danger. It protects people while their claim is being decided. This is because refugee status is declaratory. A person is a refugee as soon as they meet the definition, and recognition only confirms it. It also covers rejection at the border. It applies wherever a state exercises control, including at sea.", points:["States what non-refoulement forbids", "Explains why other protections depend on it", "Explains that status is declaratory, so it applies before recognition", "Mentions its reach, such as rejection at the border or control at sea"]},
-    {id:"e2u11-l3-x7", after:3, type:"mcq", q:"A country is not party to the 1951 Convention. Can it lawfully send a person back to a place where they face a real risk of torture?", options:[
-      {t:"No: human rights law and customary law also ban such returns.", ok:true, why:"Right. The Convention against Torture bans such returns without exception for its parties, and many experts treat non-refoulement as customary international law binding all states. Protection from return to torture comes from human rights law as well as refugee law, and customary law binds states that haven’t signed a treaty."},
-      {t:"Yes, because the 1951 Refugee Convention doesn’t apply to that country.", why:"Refugee law is not the only source. Human rights treaties and customary law also forbid such returns."},
-      {t:"Yes, if the person entered without a visa.", why:"The ban on returning people to torture has no exceptions for irregular entry."},
-      {t:"Only if the UN Security Council approves.", why:"No Security Council approval is involved; the rule binds states directly."}
+    {id:"e2u11-l6-x3", after:3, type:"sort", q:"Which Enlightenment idea does each sentence express?", buckets:["Separation of powers","Consent and natural rights","Toleration"], items:[
+      {t:"Judges should be independent of the ruler who makes the laws.", b:0, why:"Dividing powers between branches is Montesquieu’s idea."},
+      {t:"No single person or body should hold all power.", b:0, why:"This is the core of separation of powers."},
+      {t:"A government that abuses people’s rights to life and liberty may be replaced.", b:1, why:"This is Locke’s idea of government based on consent."},
+      {t:"Rulers get their authority from the people they govern.", b:1, why:"Consent of the governed is the basis of legitimacy here."},
+      {t:"The state should not force anyone to follow a religion.", b:2, why:"This is religious toleration."}
     ]},
-    {id:"e2u11-l8-x2", after:4, type:"spot", q:"A student wrote this summary. Tap each claim that is **inaccurate**.", ask:"inaccurate", parts:[
-      {t:"Non-refoulement forbids sending a refugee back to persecution.", flag:false, why:"Accurate: that is Article 33(1)."},
-      " ",
-      {t:"It only protects people who have already been recognized as refugees.", flag:true, why:"Inaccurate. Status is declaratory, so people waiting for a decision are protected too."},
-      " ",
-      {t:"Handing someone to a third country that will send them on to danger can also break the rule.", flag:false, why:"Accurate: this is chain refoulement."},
-      " ",
-      {t:"The Convention against Torture allows return to torture for people convicted of serious crimes.", flag:true, why:"Inaccurate. The ban on return to torture has no exceptions. Only refugee law’s Article 33(2) has exceptions."},
-      " ",
-      {t:"Courts decide safe third country cases on the evidence at the time.", flag:false, why:"Accurate. The UK Supreme Court’s 2023 Rwanda judgment was based on the evidence then before it."}
-    ]}
+    {id:"e2u11-l6-x4", after:5, type:"mcq", q:"Why did Olympe de Gouges write a *Declaration of the Rights of Woman and of the Female Citizen* in 1791?", options:[
+      {t:"To support the idea that only men should have political rights", why:"She argued the opposite."},
+      {t:"Because the revolution’s rights left women out", ok:true, why:"Right. She showed that “universal” rights left women out. The revolutionary government executed her in 1793."},
+      {t:"To end the slave trade in Brazil", why:"Her declaration was about women’s rights in France."},
+      {t:"To praise Rousseau’s views on women", why:"Rousseau argued that women should be educated mainly to serve men. Writers such as Wollstonecraft answered him."}
+    ]},
+    {id:"e2u11-l6-x5", after:5, type:"mcq", q:"Which statement about the Enlightenment and race is best supported by this lesson?", options:[
+      {t:"No Enlightenment thinker wrote anything racist.", why:"Hume and Kant, among others, wrote racist ideas."},
+      {t:"All Enlightenment thinkers supported slavery.", why:"Some, such as Diderot and the authors of Raynal’s *History*, attacked slavery strongly."},
+      {t:"Some wrote racist ideas, while others attacked slavery.", ok:true, why:"Right. The record shows both, and historians debate how to weigh them."},
+      {t:"Race was not discussed until the 20th century.", why:"Writers discussed and ranked races in the 1700s, as Hume’s footnote shows."}
+    ]},
+    {id:"e2u11-l6-x6", after:7, type:"explain", q:"Explain how Enlightenment ideas could be used both to support slavery and empire and to fight against them. Give one example of each.", size:"3–5 sentences", model:"Some Enlightenment writers, such as Hume and Kant, ranked human races. Later writers turned such claims into “scientific racism” that was used to justify slavery and colonial rule. Ideas of reason and progress were also used to claim that some peoples should be ruled by others. At the same time, the idea of natural rights for all gave opponents a strong argument: if all people have rights, slavery is wrong. The revolutionaries of Saint-Domingue and the campaigners against slavery used this language.", points:["Gives an example of racist or imperial use (for example Hume, Kant or scientific racism)","Gives an example of use against slavery, such as Haiti or the campaigners against slavery","Explains that universal rights could be turned against exclusion","Avoids saying the Enlightenment was only good or only bad"]}
    ],
    apply:{
-    intro:"Read the rule in the original texts and follow one real case. All sources are free online. You can stop after either task and come back later.",
+    intro:"These tasks use free digitized books and museum pages.",
     tasks:[
-     {t:"Read Articles 31 and 33", how:[
-       "Open the 1951 Convention text (UNHCR’s booklet or the UN Digital Library).",
-       "Read Article 31 and Article 33.",
-       "Write each in one sentence of your own, and note the two exceptions in Article 33(2)."
-     ], write:"Article 31 in my words… Article 33(1) in my words… Exceptions…"},
-     {t:"Follow one court decision", how:[
-       "Search for a short summary of *Hirsi Jamaa v. Italy* (2012) or the UK Supreme Court’s Rwanda judgment (November 2023), from a court, UNHCR or a university.",
-       "Note what happened, what the court decided and why.",
-       "Write which of the three questions in this lesson the court focused on."
-     ], write:"Case… What happened… Decision… Reason… Which question…"}
+     {t:"Look inside a digitized science book", how:[
+       "Search a library’s online collection for a scanned copy of one of these books. Choose Vesalius’s anatomy (1543), Newton’s *Principia* (1687), the *Kaitai Shinsho* (1774) or a page of the *Encyclopédie*.",
+       "Look at the title page and one illustration.",
+       "Answer: who made it, when and for whom? What kind of evidence does it show: a drawing from life, a calculation, or ideas copied from an older book?"
+     ], write:"Book… author… year… intended readers… one illustration described… what kind of evidence it uses…"},
+     {t:"Compare two accounts of “the Enlightenment”", how:[
+       "Read the first paragraphs of two encyclopedia entries on the Enlightenment. They can come from two encyclopedias, or from the same one in two languages.",
+       "Note which countries and thinkers each one names.",
+       "Note whether each mentions women, slavery or places outside Europe."
+     ], write:"Entry 1… places and thinkers named… mentions women, slavery, outside Europe? … Entry 2… … What each leaves out…"}
     ],
-    proof:"Articles 31 and 33 in your own words, and a short note on one court decision with its date and source."
+    proof:"Notes on one scanned science book (maker, date, purpose, kind of evidence). A comparison of how two encyclopedias describe the Enlightenment."
    },
    read:[
-    {book:"imis", where:"Chapter 9 “Humanitarian Migration”", note:"Save the parts on protection for when you finish this lesson."}
-   ]
+    {book:"owh2", where:"Chapter 7 “Revolutions in Europe and North America”, sections 7.1 “The Enlightenment” and 7.2 “The Exchange of Ideas in the Public Sphere”", note:"Read it after this lesson. It covers the main thinkers and how ideas spread through print and public debate."},
+    {book:"ospol", where:"Chapter 3, section 3.2 “The Laws of Nature and the Social Contract”", note:"Political Science, Unit 17 uses this section for Locke, Hobbes and Rousseau."}
+   ],
+   sources:[{t:"Bristow, W. (2017), Enlightenment, Stanford Encyclopedia of Philosophy (peer-reviewed reference work)", url:"https://plato.stanford.edu/entries/enlightenment/"},{t:"Ragep, F. J. (2007), Copernicus and His Islamic Predecessors: Some Historical Remarks, Filozofski Vestnik 25(2)", url:"https://ojs.zrc-sazu.si/filozofski-vestnik/article/view/3204"},{t:"Palter, R. (1995), Hume and Prejudice, Hume Studies 21(1): 3–23", url:"https://doi.org/10.1353/hms.2011.0095"},{t:"John Locke’s Royal African Company and Bahamas Adventurer Slave Stock (2025), History of Political Thought 46(2): 259–284", url:"https://research.nu.edu.kz/en/publications/john-lockes-royal-african-company-and-bahamas-adventurer-slave-st/"},{t:"Conrad, S. (2012), Enlightenment in Global History: A Historiographical Critique, American Historical Review 117(4): 999–1027", url:"https://doi.org/10.1093/ahr/117.4.999"},{t:"Princeton University Library: İbrahim Müteferrika and the first Ottoman Turkish press", url:"https://blogs.princeton.edu/wp-content/uploads/sites/19/mt/Mut-NESnewsletter2009.9.22.09b.pdf"},{t:"National Diet Library (Japan), Japan–Netherlands Exchange: Kaitai Shinsho (1774)", url:"https://ndl.go.jp/nichiran/e/data/R/042/042-001r.html"},{t:"Galileo, G. (1610), Sidereus Nuncius, title page (University of Oxford, Cabinet)", url:"https://www.cabinet.ox.ac.uk/node/6002"},{t:"OpenStax (2022), World History Volume 2, 7.1 The Enlightenment", url:"https://openstax.org/books/world-history-volume-2/pages/7-1-the-enlightenment"}]
   },
-  /* ===================== LESSON 7 · Deciding an asylum claim ===================== */
-  {id:"e2u11-l4", title:"Deciding an asylum claim", minutes:70,
-   hook:{q:"Who decides most asylum claims in the world?", options:["UNHCR, the UN Refugee Agency","National governments, through their own asylum offices and courts","The UN Security Council","The International Court of Justice"], answer:1, reveal:"**National governments.** States decide who is a refugee on their territory, through asylum offices, tribunals and courts. UNHCR decides claims itself only in some countries without a working national system, and it advises and monitors elsewhere. This lesson follows a claim from arrival to decision, and explains the protection people can get if they aren’t refugees."},
+  /* ===================== LESSON 7 · The age of revolutions ===================== */
+  {id:"e2u11-l7", title:"The age of revolutions: America, France, Haiti and Latin America", minutes:90,
+   hook:{q:"Which was the first independent state in the Americas to end slavery completely?", options:["The United States (1776)","Haiti (1804)","Mexico (1821)","Brazil (1822)"], answer:1, reveal:"**Haiti, in 1804.** It was founded by people who had freed themselves from slavery in the French colony of Saint-Domingue. The United States kept slavery until 1865, and Brazil until 1888. Revolutions in this period spoke of liberty and rights, but they gave those rights to very different groups. This lesson compares four of them and asks, for each: who gained, and who did not?"},
    goals:[
-     "Follow the steps of refugee status determination",
-     "Explain why evidence is hard to find in asylum cases, and what the benefit of the doubt means",
-     "Calculate and read a recognition rate",
-     "Explain exclusion and cessation, and tell refugee status from complementary and temporary protection"
+     "Explain the long-term and short-term causes of the Atlantic revolutions",
+     "Describe the American and French Revolutions, their key documents and their limits",
+     "Explain the Haitian Revolution as a fight against slavery and colonial rule. Describe its costs, including the payment France demanded",
+     "Describe how Latin America won independence. Compare who gained rights in each revolution"
    ],
    learn:[
-    {h:"Asking for protection", body:[
-      {lead:"Think of a hospital emergency room. You don’t need an appointment, but you do have to be assessed. Someone listens to your story, checks what they can, and decides what care you need. Asylum works in a similar way."},
-      "An [[asylum-seeker|asylum seeker]] is a person who has asked for international protection and is waiting for a decision. The process of deciding whether they are a refugee is called [[refugee-status-determination|refugee status determination]] (RSD).",
-      "Most RSD is done by **states**: an asylum office makes the first decision, and tribunals or courts hear appeals. In some countries without a national system, **UNHCR** does it. In large, sudden movements, especially in Africa, states often recognize whole groups at once, on a **prima facie** basis (“at first sight”). They do this when the reasons for flight are obvious and individual interviews for everyone would be impossible.",
-      "In the EU, the 2024 Pact (Lesson 5) adds screening at the border and faster border procedures for some applicants. Other countries have their own rules, but most follow the same main steps.",
-      {fig:'<svg viewBox="0 0 340 452"><defs><marker id="e2u11-l4-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="60" y="8" width="220" height="46" rx="8" stroke-width="2"/><text x="170" y="36" text-anchor="middle">Asks for protection</text><path class="d-ink" d="M170 56 L170 76" stroke-width="2" marker-end="url(#e2u11-l4-a)"/><rect class="d-lup" x="60" y="80" width="220" height="56" rx="8" stroke-width="2"/><text x="170" y="104" text-anchor="middle">Registration</text><text class="s" x="170" y="124" text-anchor="middle">identity, which state is responsible</text><path class="d-ink" d="M170 138 L170 158" stroke-width="2" marker-end="url(#e2u11-l4-a)"/><rect class="d-gold" x="60" y="162" width="220" height="56" rx="8" stroke-width="2"/><text x="170" y="186" text-anchor="middle">Interview and evidence</text><text class="s" x="170" y="206" text-anchor="middle">testimony, country information</text><path class="d-ink" d="M170 220 L170 240" stroke-width="2" marker-end="url(#e2u11-l4-a)"/><rect class="d-gold" x="60" y="244" width="220" height="46" rx="8" stroke-width="2"/><text x="170" y="272" text-anchor="middle">First decision</text><path class="d-ink" d="M110 292 L56 324" stroke-width="2" marker-end="url(#e2u11-l4-a)"/><path class="d-ink" d="M170 292 L170 324" stroke-width="2" marker-end="url(#e2u11-l4-a)"/><path class="d-ink" d="M230 292 L284 324" stroke-width="2" marker-end="url(#e2u11-l4-a)"/><rect class="d-sage" x="6" y="328" width="104" height="66" rx="8" stroke-width="2"/><text x="58" y="356" text-anchor="middle">Refugee</text><text x="58" y="374" text-anchor="middle">status</text><rect class="d-sage" x="118" y="328" width="104" height="66" rx="8" stroke-width="2"/><text x="170" y="356" text-anchor="middle">Other</text><text x="170" y="374" text-anchor="middle">protection</text><rect class="d-rose" x="230" y="328" width="104" height="66" rx="8" stroke-width="2"/><text x="282" y="356" text-anchor="middle">Refused</text><text class="s" x="282" y="376" text-anchor="middle">may appeal</text><text class="s" x="170" y="422" text-anchor="middle">After a final refusal: return, which must</text><text class="s" x="170" y="440" text-anchor="middle">still respect non-refoulement</text></svg>', alt:"A flow chart. Asks for protection, then registration (identity, which state is responsible), then interview and evidence (testimony, country information), then a first decision. Three arrows lead to refugee status, other protection, or refused (may appeal). A note says that after a final refusal, return must still respect non-refoulement.", cap:"The main steps of an individual asylum claim. Details, time limits and names vary by country."}
+    {h:"“The tree of liberty”", body:[
+      {lead:"In June 1802, French officers in Saint-Domingue invited Toussaint Louverture to a meeting, then arrested him."},
+      "Toussaint had been born enslaved in the colony. He had become the leading general of the revolution against slavery, and in 1801 he issued a constitution for the colony that banned slavery forever.",
+      "Napoleon’s government saw him as an obstacle to restoring French control. As he was put on a ship to France, according to accounts of the time, Toussaint warned his captors that by overthrowing him they had cut down only the trunk of the tree of liberty in Saint-Domingue. It would grow again from the roots, he said, because they were many and deep.",
+      "He died in a cold prison cell at the Fort de Joux, in eastern France, in April 1803. Within a year, the army of formerly enslaved people that he had led defeated the French and founded Haiti.",
+      "This lesson compares four revolutions of this age, and asks of each: who gained freedom, and who did not?"
     ]},
-    {h:"Evidence and credibility", body:[
-      "Asylum claims are unusual legal cases. The key events usually happened in another country, often with no witnesses or documents. Decision-makers rely on two main kinds of evidence. One is the applicant’s own **testimony**. The other is **country of origin information**: reports on human rights and conditions in the country.",
-      "So **credibility** is central: is the account detailed, consistent and believable? But trauma can affect memory. Interpreters can make mistakes. People may find it hard to talk about sexual violence or sexuality to a stranger. UNHCR’s guidance asks decision-makers to give applicants the **benefit of the doubt** when their account is generally credible. It also asks for trained interviewers and interpreters, and interviewers of the same gender when the applicant asks.",
+    {h:"An age of revolutions", body:[
+      {lead:"Between the 1770s and the 1820s, revolutions changed the governments of most of the Atlantic world."},
+      "Historians call these the [[atlantic-revolutions|Atlantic revolutions]], or the age of revolutions. They included the American Revolution (1775–1783) and the French Revolution (from 1789). They also included the Haitian Revolution (1791–1804) and the wars of independence in Spanish America (1808–1826). Brazil split from Portugal in 1822.",
+      "Unit 9 explained the difference between long-term and short-term causes. Both mattered here.",
+      {fig:'<svg viewBox="0 0 340 300"><defs><marker id="e2u11-l7-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><text x="170" y="22" text-anchor="middle">Long-term causes</text><rect class="d-soft" x="10" y="32" width="100" height="56" rx="8" stroke-width="2"/><text class="s" x="60" y="56" text-anchor="middle">Enlightenment</text><text class="s" x="60" y="72" text-anchor="middle">ideas of rights</text><rect class="d-soft" x="120" y="32" width="100" height="56" rx="8" stroke-width="2"/><text class="s" x="170" y="56" text-anchor="middle">war debts and</text><text class="s" x="170" y="72" text-anchor="middle">new taxes</text><rect class="d-soft" x="230" y="32" width="100" height="56" rx="8" stroke-width="2"/><text class="s" x="280" y="56" text-anchor="middle">unequal rights</text><text class="s" x="280" y="72" text-anchor="middle">and slavery</text><text x="170" y="124" text-anchor="middle">Short-term triggers</text><rect class="d-gold" x="80" y="134" width="180" height="72" rx="8" stroke-width="2"/><text class="s" x="170" y="156" text-anchor="middle">a tax law, a debt crisis,</text><text class="s" x="170" y="174" text-anchor="middle">news from abroad,</text><text class="s" x="170" y="192" text-anchor="middle">a king overthrown</text><rect class="d-rose" x="70" y="240" width="200" height="50" rx="10" stroke-width="2"/><text x="170" y="270" text-anchor="middle">Revolution</text><path class="d-ink" d="M50 90 L88 236" stroke-width="2" marker-end="url(#e2u11-l7-ar)"/><path class="d-ink" d="M170 90 L170 108" stroke-width="2"/><path class="d-ink" d="M290 90 L252 236" stroke-width="2" marker-end="url(#e2u11-l7-ar)"/><path class="d-ink" d="M170 208 L170 236" stroke-width="2" marker-end="url(#e2u11-l7-ar)"/></svg>', alt:"A causes diagram. Three long-term causes at the top: Enlightenment ideas of rights, war debts and new taxes, and unequal rights and slavery. A short-term trigger box in the middle: a tax law, a debt crisis, news from abroad, a king overthrown. Arrows lead from all of them to a box marked Revolution.", cap:"Long-term causes made revolution possible; short-term triggers set it off."},
+      "One long-term cause linked them all: war debt. The Seven Years’ War (1756–1763) was fought in Europe, North America, the Caribbean, West Africa and India. It left Britain, France and Spain with huge debts. Each tried to raise taxes from its subjects or colonies, and each met resistance.",
       {h:"Your turn 1"},
-      "Read this invented interview summary. In your notes, list two things that support Ravi’s credibility and one thing that needs care. The answer is at the start of the next part.",
-      {ex:"Ravi says he was arrested twice after a protest in 2024, and describes the police station in detail.\nHis account of the protest matches a human rights report on his country.\nHe gives the date of the second arrest as March in his first interview and April in his second.\nHe says he was beaten, and he becomes very upset when asked about it.", label:"Your turn 1: Ravi’s interview"}
+      "Make a table with four rows: American, French, Haitian, Latin American. Add three columns: **who led**, **who gained rights**, **who did not**. Fill it in as you read."
     ]},
-    {h:"Reading a recognition rate", body:[
-      "**Answer to Your turn 1.** Support: the detailed description of the police station, and the match with the human rights report. Needs care: the date changed from March to April. Under UNHCR guidance, a small slip like this, from a person describing traumatic events, shouldn’t sink an account that is otherwise detailed and consistent with country information.",
-      "News stories often report a **recognition rate**: the share of decisions that gave protection. The same system can produce very different rates, depending on what is counted.",
-      {ex:"An invented asylum office makes 4,000 first decisions in one year.\nRefugee status: 1,300. Other protection: 500. Refused: 2,200.\nRefugee rate: 1,300 ÷ 4,000 × 100 = 32.5%\nTotal protection rate: (1,300 + 500) ÷ 4,000 × 100 = 45%", label:"Example: two rates from the same decisions", mono:true},
-      {h:"Your turn 2"},
-      "Another invented office makes **2,500** first decisions: **600** refugee status, **400** other protection and **1,500** refusals. Work out the refugee rate and the total protection rate. The answer is at the start of the next part.",
-      "Use a calculator or the practice sheet. If the sheet isn’t empty, tap **Clear the sheet** twice. Tap A1, type `600` and tap **Enter**. In A2 type `400` and tap **Enter**. In A3 type `2500` and tap **Enter**. In A4 type `=A1/A3*100` and tap **Enter**. In A5 type `=(A1+A2)/A3*100` and tap **Enter**. When you’re done, tap **‹ Back to the lesson** to come back to this card.",
-      {lab:"practice", t:"Your turn 2: two recognition rates (practice sheet)"}
+    {h:"The American Revolution (1775–1783)", body:[
+      "After 1763, the British Parliament taxed its North American colonies, for example with the Stamp Act of 1765. Many colonists protested that they had no representatives in Parliament. Fighting began in 1775. On July 4, 1776, the Continental Congress approved the Declaration of Independence. It said that “all men are created equal” and have rights to “Life, Liberty and the pursuit of Happiness”. With French and Spanish help, the colonists won. Britain recognized the United States in the Treaty of Paris (1783). The Constitution of 1787 created a federal republic.",
+      "**Who gained?** Mostly white men with property, who could now vote and hold office in many states.",
+      "**Who did not?** About one in five people in the new country was enslaved. The Constitution protected slavery, for example by counting each enslaved person as three-fifths of a person when dividing seats in Congress, and by allowing the slave trade until 1808. Some enslaved people escaped to the British side, which had promised freedom to those who joined it. Indigenous nations lost the protection of British limits on settlement, and the new government took much of their land. Women could not vote, except for a short time in New Jersey."
     ]},
-    {h:"When status is refused or ends: exclusion and cessation", body:[
-      "**Answer to Your turn 2.** Refugee rate: 600 ÷ 2,500 × 100 = **24%**. Total protection rate: 1,000 ÷ 2,500 × 100 = **40%**. When you read a rate, check what it counts: first decisions or appeals, people or applications, which year, and which kinds of protection.",
-      "Some people meet the definition but are still **excluded** (Article 1F). These are people for whom there are serious reasons to believe they committed certain acts: a crime against peace, a [[war-crimes|war crime]] or a [[crimes-against-humanity|crime against humanity]]. Exclusion also covers a serious non-political crime before arriving, and acts against the purposes of the United Nations. The aim is to stop the system protecting people who committed such crimes.",
-      "Refugee status can also **end**. These **cessation** clauses (Article 1C) apply when protection is no longer needed. Examples: a person freely goes back to live in their country, takes a new nationality, or the danger at home has changed in a basic and lasting way.",
-      {warn:"Exclusion and cessation are decided case by case, with legal safeguards. They are never a list of nationalities. And a person excluded from refugee status is still protected from return to torture by human rights law (Lesson 6)."}
+    {h:"The French Revolution (from 1789)", body:[
+      "France was nearly bankrupt, partly from paying for the American war. In May 1789, King Louis XVI called the Estates-General, an old assembly, to approve new taxes. The representatives of the common people declared themselves a National Assembly. On July 14, crowds in Paris stormed the Bastille, a royal fortress and prison. In August the Assembly ended many privileges of the nobles. It adopted the [[rights-of-man-declaration|Declaration of the Rights of Man and of the Citizen]], which said that “men are born and remain free and equal in rights”.",
+      "The revolution grew more radical. France became a republic in 1792, and the king was executed in January 1793. During the Terror (1793–1794), the Committee of Public Safety, with Maximilien Robespierre as a leading member, had about 17,000 people officially executed. Many more died in prisons and in the civil war in the Vendée region, where historians debate the number of deaths. In 1799, the general Napoleon Bonaparte took power in a coup, and in 1804 he made himself emperor.",
+      "**Who gained?** Peasants were freed from feudal dues. Protestants and Jews gained equal citizenship. The law treated all male citizens as equal.",
+      "**Who did not?** Women did not gain political rights; French women won the vote only in 1944. In the colonies, the government abolished slavery only in 1794, under pressure from the revolt in Saint-Domingue. Napoleon restored it in 1802."
     ]},
-    {h:"Protection beyond refugee status", body:[
-      "Some people need protection but don’t meet the 1951 definition, for example people fleeing violence that hits everyone. Many legal systems give them [[complementary-protection|complementary protection]], based on human rights duties not to send people back to serious harm.",
+    {h:"The Haitian Revolution (1791–1804)", body:[
+      "Saint-Domingue was France’s richest colony. According to OpenStax, it produced about 40 percent of the sugar and nearly half the coffee that Europe imported. Around 1789 it held about 500,000 enslaved people, about 40,000 white people and about 30,000 free people of color.",
+      "In August 1791, enslaved people in the north planned a rising at a meeting at Bois Caïman, and the revolt spread fast. François-Dominique Toussaint Louverture, who had been enslaved, became its leading general. France abolished slavery in 1794. Toussaint defeated British and Spanish invasions and governed the colony. In 1802, Napoleon sent a large army to restore French control and slavery. French forces seized Toussaint, who died in a French prison in April 1803. His successor, Jean-Jacques Dessalines, defeated the French, and on January 1, 1804 declared the independent state of [[haitian-revolution|Haiti]], taking a Taíno name for the island.",
+      "The arrest in the opening scene was part of Napoleon’s plan to restore French control and slavery. Toussaint’s words proved right: the fight went on without him.",
+      "Haiti was the first state in the Americas created by people who had freed themselves from slavery. The cost was high. Many countries refused to recognize it; the United States waited until 1862. In 1825, King Charles X of France demanded 150 million francs to compensate former colonists, backed by warships. France later reduced the sum to 90 million. Haiti finished paying this debt in 1878, according to the National Library of France, and paid off the loans it took to pay it in the 20th century. Historians and economists debate how much this debt held back Haiti’s development, but they agree it took a large share of its revenue for decades.",
+      {ex:"Task: compare the French demand with Haiti’s means.\n\n1. Find the sum: 150 million francs in 1825, cut to 90 million in 1838.\n2. Find a comparison: the National Library of France notes that 150 million francs was equal to about 15 percent of France’s yearly revenue, and at least ten times Haiti’s.\n3. Conclude: a new state was asked to pay its former colonizer more than ten years of its own revenue for its freedom.\n\nCommon mistake: describing the payment as a normal debt. It was imposed under threat of force as a condition of recognition.", label:"Example: the price of recognition"},
+      {h:"A lost document found"},
+      "Haiti’s Act of Independence was read aloud on January 1, 1804, and printed soon after. But for two centuries, historians knew of no original printed copy in any archive.",
+      {table:[["Year","What happened"],["1804","Dessalines’s government prints the declaration as a short pamphlet and sends copies abroad."],["2010","Julia Gaffield, a graduate student at Duke University, finds a printed copy in the UK National Archives."],["Today","The copy is kept at the National Archives in Kew, near London."]]}
+    ]},
+    {h:"Independence in Latin America (1808–1826)", body:[
+      "In 1808, Napoleon invaded Spain and removed its king. In Spanish America, local councils took power in the king’s name, and many soon declared independence. Most leaders were [[criollo|criollos]] (creoles): people of Spanish descent born in the Americas, who resented that top posts went to people born in Spain.",
       {list:[
-        "**EU subsidiary protection**: for people who face a real risk of the death penalty, torture, or inhuman or degrading treatment. It also covers a serious threat from indiscriminate violence in armed conflict.",
-        "**National forms elsewhere**: Canada protects a “person in need of protection”. Australia added complementary protection to its law in 2012."
+        "In Mexico, the priest Miguel Hidalgo called for revolt on September 16, 1810. Thousands of Indigenous and mestizo people followed him. Royalist forces defeated and executed him. Independence came in 1821, under a plan agreed by conservative and rebel leaders.",
+        "In South America, Simón Bolívar led campaigns in the north, and José de San Martín in the south. In 1816 Haiti’s president, Alexandre Pétion, gave Bolívar weapons, ammunition and soldiers on condition that he free enslaved people. The Battle of Ayacucho (1824) ended Spanish rule in South America.",
+        "Brazil took a different path. The Portuguese royal family had fled there in 1808. In 1822, the king’s son declared Brazil independent and became Emperor Pedro I. Brazil stayed a monarchy, with slavery, until 1889 and 1888."
       ]},
-      "[[temporary-protection|Temporary protection]] is a different tool for mass arrivals. It is quick, group-based protection for a limited time, given without examining each claim first. The EU used its Temporary Protection Directive for the first time in March 2022, for people fleeing the war in Ukraine. In 2026 EU governments extended it until March 4, 2028. It gives rights quickly but can leave people unsure of their future.",
-      {h:"Your turn 3"},
-      "Write 3–5 sentences in your notes comparing temporary protection with refugee status. Check your text against this list:",
-      {list:[
-        "It says how each is decided: one person at a time, or for a whole group.",
-        "It says how long each lasts.",
-        "It gives one advantage and one drawback of temporary protection.",
-        "It names a real example of temporary protection, with its year."
-      ]},
-      "A model answer is at the start of the next part."
+      "**Who gained?** Criollo elites gained power. Several new states ended slavery gradually, from the 1820s to the 1850s, and some ended the special tribute paid by Indigenous people.",
+      "**Who did not?** Many Indigenous communities lost land under new laws, and most people of African and Indigenous descent remained poor and without political power.",
+      {table:[["Revolution","Who gained most","Who was left out"],["American","White men with property","Enslaved people, Indigenous nations, women"],["French","Male citizens, peasants, religious minorities","Women; slavery restored in colonies in 1802"],["Haitian","Formerly enslaved people","Paid a heavy price; isolated for decades"],["Latin American","Criollo elites","Many Indigenous and Afro-descended people"]]}
     ]},
-    {h:"Check Your turn 3", body:[
-      "**Answer to Your turn 3 (a model).** Refugee status is usually decided one person at a time, after an interview and a look at the evidence, and it lasts as long as protection is needed. Temporary protection is given to a whole group at once, without examining each claim, and it lasts for a set period. Its advantage is speed: many people get rights such as work and housing within days. Its drawback is uncertainty, because people don’t know what will happen when it ends. The EU first used it in March 2022 for people fleeing the war in Ukraine."
+    {h:"Where you’ll see this: holidays and documents", body:[
+      {table:[["Date","What people mark"],["January 1","Haiti’s Independence Day. Many Haitian families eat *soup joumou*, a pumpkin soup that, according to tradition, enslaved people had not been allowed to eat. UNESCO added it to its list of intangible cultural heritage in 2021."],["July 4","Independence Day in the United States, the date of the 1776 Declaration"],["July 14","France’s national day, which recalls the storming of the Bastille"],["September 15–16","In Mexico, the president repeats Hidalgo’s call, *el Grito*, on the night of September 15. The 16th is Independence Day."]]},
+      "Many documents in this lesson, such as the Declaration of Independence and the Declaration of the Rights of Man, can be read online."
     ]},
-    {h:"Common mistakes", body:[
-      {table:[["Common mistake","Closer to the truth"],["UNHCR decides all asylum claims.","States decide most; UNHCR does so in some countries and advises elsewhere."],["Any inconsistency means the applicant lied.","Trauma and interpreting can cause small slips; credibility is judged on the whole account."],["If you aren’t a refugee, you have no protection.","Complementary protection and human rights law protect many others from return to serious harm."],["A recognition rate is one fixed number.","It depends on what is counted: refugee status only, or all protection, first decisions or appeals."]]}
+    {h:"Common misconceptions", body:[
+      {table:[["Misconception","Closer to the truth"],["The American Revolution gave equal rights to everyone.","It protected slavery and excluded women and Indigenous nations."],["The French Revolution ended slavery for good.","France ended slavery in 1794, under pressure from Saint-Domingue. Napoleon brought it back in 1802, until 1848."],["The Haitian Revolution was a copy of the French one.","Enslaved people led it against slavery itself, and it went further than France on equality."],["Latin American independence freed everyone.","Mainly criollo elites gained power. Slavery ended slowly, and many Native communities lost land."],["Revolutions happen because of one cause.","Long-term causes (ideas, debts, inequality) and short-term triggers worked together."]]}
     ]},
     {h:"Key terms", body:[
-      {terms:["refugee-status-determination","complementary-protection","temporary-protection"]}
+      {terms:["atlantic-revolutions","rights-of-man-declaration","haitian-revolution","criollo"]}
     ]}
    ],
    try:[
-    {id:"e2u11-l4-x1", after:0, type:"order", q:"Put the main steps of an individual asylum claim in order.", items:[
-      {t:"The person asks for international protection", why:"A claim begins when someone asks for asylum, at the border or inside the country."},
-      {t:"The claim is registered and the responsible state is identified", why:"Identity and responsibility (for example under EU rules) are checked before the details of the claim."},
-      {t:"An interview takes place and evidence is gathered", why:"Testimony and country of origin information are the core evidence."},
-      {t:"The authority makes a first decision", why:"Refugee status, another form of protection, or refusal."},
-      {t:"An appeal or review can follow a refusal", why:"Most systems allow an appeal before a decision is final."}
+    {id:"e2u11-l7-x1", after:1, type:"sort", q:"Is each one a long-term cause or a short-term trigger of the Atlantic revolutions?", buckets:["Long-term cause","Short-term trigger"], items:[
+      {t:"Enlightenment ideas about natural rights", b:0, why:"These ideas developed over decades."},
+      {t:"Debts from the Seven Years’ War", b:0, why:"The debts built up over years and shaped tax policy for decades."},
+      {t:"Laws that excluded people of color and enslaved people", b:0, why:"These inequalities were long-standing."},
+      {t:"Napoleon’s invasion of Spain in 1808", b:1, why:"This sudden event set off the crisis in Spanish America."},
+      {t:"The king calling the Estates-General in 1789", b:1, why:"This meeting opened the way to the French Revolution."}
     ]},
-    {id:"e2u11-l4-x2", after:2, type:"mcq", q:"Fatima’s asylum interview contains small inconsistencies about dates, but her account is detailed and matches reports on her country. What does UNHCR guidance suggest?", options:[
-      {t:"Weigh the whole account and give her the benefit of the doubt.", ok:true, why:"Right. Trauma can affect memory. UNHCR asks decision-makers to assess credibility overall and give the benefit of the doubt to generally credible accounts."},
-      {t:"Reject the claim automatically because of any inconsistency at all.", why:"Small gaps in a story are common, especially after trauma. Guidance warns against rejecting a claim automatically for them."},
-      {t:"Accept the claim without considering any evidence.", why:"Evidence still matters: the benefit of the doubt applies to accounts that are generally credible."},
-      {t:"Ask the police of the country she fled to confirm her story.", why:"Contacting the alleged persecutor could put her and her family in danger. It also breaks confidentiality."}
+    {id:"e2u11-l7-x2", after:3, type:"mcq", q:"How did the US Constitution of 1787 treat slavery?", options:[
+      {t:"It abolished slavery in every state.", why:"Slavery was abolished in the US only in 1865."},
+      {t:"It protected slavery, for example with the three-fifths clause.", ok:true, why:"Right. It also allowed the slave trade until 1808."},
+      {t:"It did not apply to any state with slavery.", why:"It applied to all states, and it contained clauses that protected slavery."},
+      {t:"It gave enslaved people the right to vote.", why:"Enslaved people had no political rights."}
     ]},
-    {id:"e2u11-l4-x9", after:3, type:"number", q:"An invented asylum office makes 800 first decisions: 180 refugee status, 100 other protection, and the rest refused. What is the **total protection rate** (refugee status plus other protection)?", answer:35, tol:0.1, unit:"%", why:"Protection decisions: 180 + 100 = 280. Rate: 280 ÷ 800 × 100 = **35%**.", wrongs:[
-      {v:22.5, tol:0.1, why:"That is the refugee rate only (180 ÷ 800 × 100). The question asks for both kinds of protection."},
-      {v:12.5, tol:0.1, why:"That is other protection only (100 ÷ 800 × 100). Add the refugee decisions."},
-      {v:65, tol:0.1, why:"That is the refusal rate (520 ÷ 800 × 100). The question asks for the share that got protection."}
-    ], hint2:"Add the two kinds of protection, divide by all decisions, then multiply by 100."},
-    {id:"e2u11-l3-x6", after:3, type:"mcq", q:"Which person would most clearly be **excluded** from refugee status under Article 1F, even if they fear persecution?", options:[
-      {t:"Someone for whom there are serious reasons to believe they committed war crimes", ok:true, why:"Right. Article 1F excludes people for whom there are serious reasons to believe they committed crimes against peace, war crimes or crimes against humanity, among others."},
-      {t:"Someone who crossed the border without a visa", why:"Irregular entry is not a ground for exclusion. Article 31 protects many refugees from punishment for it."},
-      {t:"Someone who belongs to a religious minority", why:"Religion is one of the five reasons for protection, not a reason to exclude."},
-      {t:"Someone who has no passport", why:"Lacking documents is common for refugees and is no reason for exclusion."}
+    {id:"e2u11-l7-x3", after:4, type:"order", q:"Put these events of the Haitian Revolution in order.", items:[
+      {t:"Enslaved people plan a rising at Bois Caïman", why:"August 1791."},
+      {t:"France abolishes slavery in its colonies", why:"1794, under pressure from the revolt."},
+      {t:"Napoleon sends an army to restore French control and slavery", why:"1802."},
+      {t:"Toussaint Louverture dies in a French prison", why:"April 1803."},
+      {t:"Dessalines declares Haiti independent", why:"January 1, 1804."},
+      {t:"France demands 150 million francs from Haiti", why:"1825, under King Charles X."}
     ]},
-    {id:"e2u11-l4-x3", after:4, type:"sort", q:"Which kind of protection fits each invented case best?", buckets:["Refugee status","Complementary protection","Temporary protection"], items:[
-      {t:"An opposition activist faces prison and torture for her political views.", b:0, why:"Persecution for political opinion: the 1951 definition applies."},
-      {t:"A man would face a real risk of indiscriminate violence from armed conflict at home, with no sign he is targeted for a Convention reason.", b:1, why:"This matches EU subsidiary protection: a serious threat from indiscriminate violence in armed conflict."},
-      {t:"Hundreds of thousands arrive within weeks from a war. A region gives all of them a fixed-term status without individual interviews.", b:2, why:"Fast, group-based, time-limited protection for mass arrivals: temporary protection."},
-      {t:"A woman would face a real risk of inhuman and degrading treatment if returned. Nothing suggests the risk is linked to any of the five Convention reasons.", b:1, why:"Serious harm without a Convention reason. This fits complementary protection, such as EU subsidiary protection, which covers torture and inhuman or degrading treatment."},
-      {t:"A journalist is threatened with death by the state for reporting on corruption.", b:0, why:"Persecution linked to political opinion (actual or imputed): refugee status."}
-    ]}
+    {id:"e2u11-l7-x4", after:4, type:"number", q:"France demanded 150 million francs in 1825 and reduced it to 90 million in 1838. By what percentage was the demand reduced?", answer:40, tol:0.5, unit:"%", why:"150 − 90 = 60 million. 60 ÷ 150 = 0.4, which is 40%.", wrongs:[{v:60, tol:0.5, why:"60 is the reduction in millions of francs, not the percentage. Divide 60 by 150."},{v:67, tol:1, why:"It looks as if you divided 60 by 90. Divide by the original sum, 150."},{v:166.7, tol:1, why:"It looks as if you divided 150 by 90. The reduction is 60 out of 150."}]},
+    {id:"e2u11-l7-x5", after:5, type:"match", q:"Match each leader with their revolution and role.", pairs:[
+      ["Toussaint Louverture","Formerly enslaved general who led the Saint-Domingue revolution","He died in a French prison in 1803."],
+      ["Jean-Jacques Dessalines","Declared Haiti’s independence in 1804","He defeated Napoleon’s army."],
+      ["Miguel Hidalgo","Priest who called for revolt in Mexico in 1810","He was captured and executed; independence came in 1821."],
+      ["Simón Bolívar","Led independence campaigns in northern South America","Haiti’s president Pétion helped him on condition that he free enslaved people."],
+      ["Maximilien Robespierre","Leading member of the Committee of Public Safety during the Terror","About 17,000 people were officially executed in 1793–1794."]
+    ]},
+    {id:"e2u11-l7-x6", after:7, type:"explain", q:"Compare the American and Haitian Revolutions: who led each one, and who gained freedom or rights?", size:"3–5 sentences", model:"White colonists led the American Revolution. Many of them owned property, and some owned enslaved people. It gave white men with property new political rights. But it kept slavery and left out women and Indigenous nations. People who were or had been enslaved, such as Toussaint Louverture and Dessalines, led the Haitian Revolution. It ended slavery and created the first state in the Americas founded by people who had freed themselves. Haiti then paid a heavy price, including the payment France demanded in 1825.", points:["Names who led each revolution","Says the American Revolution kept slavery","Says the Haitian Revolution ended slavery","Mentions a cost or limit of each"]}
    ],
    apply:{
-    intro:"Look at how protection works, using public sources. Don’t ask anyone about their own claim or status. You can stop after either task and come back later.",
+    intro:"These tasks compare primary sources, all free online.",
     tasks:[
-     {t:"Find one country’s asylum process", how:[
-       "Choose a country. Find the page of its official asylum or immigration authority on applying for asylum, or UNHCR’s help page for that country.",
-       "List the steps it describes, from applying to a decision and appeal.",
-       "Compare them with the flow chart in this lesson and note one difference."
-     ], write:"Country… Steps listed… One difference from the flow chart…"},
-     {t:"Read one real recognition rate", how:[
-       "Find one published recognition rate. Good places to look are UNHCR’s Refugee Data Finder, the EU Agency for Asylum or a national statistics office.",
-       "Note what it counts: first decisions or appeals, refugee status only or all protection, and which year.",
-       "Write one sentence a news story could use that reports it accurately."
-     ], write:"Source… Rate… What it counts… Year… My sentence…"}
+     {t:"Compare two declarations", how:[
+       "Find the opening of the US Declaration of Independence (1776) on the US National Archives website. Then find the French Declaration of the Rights of Man and of the Citizen (1789) on a government or university website.",
+       "Copy one sentence from each that talks about equality or rights.",
+       "For each, ask: who wrote it, for whom, and who was not included in practice?"
+     ], write:"1776 sentence… who was left out in practice… 1789 sentence… who was left out in practice… What surprised me…"},
+     {t:"Read the Haitian Declaration of Independence", how:[
+       "Find the text of Haiti’s Declaration of Independence (January 1, 1804) in an English translation from a university or archive website. The UK National Archives holds a printed copy.",
+       "Note who signed it and what the authors say about France and about freedom.",
+       "Compare one idea with the 1776 or 1789 declaration."
+     ], write:"Who issued it… main points… one idea compared with 1776 or 1789…"}
     ],
-    proof:"One country’s asylum steps compared with the flow chart, and one real recognition rate reported with what it counts."
+    proof:"A comparison of sentences from two declarations, with who was left out. Notes on Haiti’s Declaration of Independence."
    },
    read:[
-    {book:"imis", where:"Chapter 9 “Humanitarian Migration”", note:"Save the parts on protection and procedures for when you finish this lesson."}
-   ]
+    {book:"owh2", where:"Chapter 7 “Revolutions in Europe and North America”, section 7.3 “Revolutions: America, France, and Haiti”, and Chapter 8 “Revolutions in Latin America”, sections 8.1 “Revolution for Whom?” to 8.4 “Portuguese South America”", note:"Read it after this lesson. Section 8.1 asks the same question as this lesson."}
+   ],
+   sources:[{t:"Ott, T. O. (2024), The Haitian Revolution, 1789–1804, University of Tennessee Press", url:"https://muse.jhu.edu/book/134517"},{t:"Oosterlinck, K., Panizza, U., Weidemaier, M. and Gulati, M. (2022), The Odious Haitian Independence Debt, Journal of Globalization and Development 13(2): 339–378", url:"https://doi.org/10.1515/jgd-2021-0057"},{t:"Bibliothèque nationale de France (2023), Haiti’s independence debt, France–Amériques heritage portal", url:"https://heritage.bnf.fr/france-ameriques/en/haiti-independence-debt-article"},{t:"Duke University (2010), Julia Gaffield’s discovery of the printed Haitian Declaration of Independence", url:"https://today.duke.edu/showcase/haitideclaration/juliasdiscovery.html"},{t:"Stieber, C., Pétion and Bolívar, Island Luminous: Fifty Years of Haitian History, Florida International University", url:"https://islandluminous.fiu.edu/part03-slide03.html"},{t:"US Department of State, Office of the Historian: A Guide to the United States’ History of Recognition, Haiti", url:"https://history.state.gov/countries/haiti"},{t:"OpenStax (2022), World History Volume 2, 7.3 Revolutions: America, France, and Haiti", url:"https://openstax.org/books/world-history-volume-2/pages/7-3-revolutions-america-france-and-haiti"}]
   },
-  /* ===================== LESSON 8 · After protection ===================== */
-  {id:"e2u11-l9", title:"After protection: durable solutions and the Global Compact on Refugees", minutes:70,
-   hook:{q:"UNHCR said that more than 2.9 million refugees needed resettlement to a third country in 2025. About how many left for resettlement with UNHCR’s help that year?", options:["About 37,000","About 1 million","About 2.9 million","None at all"], answer:0, reveal:"**About 37,000.** UNHCR reported that resettlement departures fell from more than 116,000 in 2024 to about 37,000 in 2025, because some destination countries paused admissions. Resettlement reaches only a small share of the people who need it. This lesson looks at all three long-term solutions for refugees, and at the 2018 agreement meant to share the work more fairly."},
+  /* ===================== LESSON 8 · The Industrial Revolution ===================== */
+  {id:"e2u11-l8", title:"The Industrial Revolution: why Britain first, and how it spread", minutes:90,
+   hook:{q:"Around 1700, which region was the world’s largest exporter of cotton cloth?", options:["Britain","India","France","The United States"], answer:1, reveal:"**India.** Indian weavers made fine, colorful cotton cloth that sold across Asia, Africa and Europe. British manufacturers could not compete, and Parliament passed laws in 1700 and 1721 to keep Indian cloth out of the British market. A century later, British factories using machines and coal were exporting cotton cloth to the world, including India. This lesson asks how that happened, and why it began in Britain."},
    goals:[
-     "Describe the three durable solutions and the complementary pathways",
-     "Calculate a share and a percentage change with real resettlement figures",
-     "Apply UNHCR’s definition of a protracted refugee situation",
-     "Describe the Global Compact on Refugees (2018) and its four objectives"
+     "Describe what changed in energy, work and production during the Industrial Revolution. Give key inventions and dates",
+     "Explain how the cotton trade tied British mills to Indian weavers and to enslaved workers in the Americas",
+     "Compare the main explanations for why industrialization began in Britain, and say what each one’s critics argue",
+     "Describe how industry spread to other regions, including Meiji Japan, and what it did to the environment"
    ],
    learn:[
-    {h:"A bridge, not a waiting room", body:[
-      {lead:"Protection is meant to be a bridge to a normal life, not a permanent waiting room. The question is where the bridge leads."},
-      "UNHCR and states speak of three [[durable-solutions|durable solutions]]: ways for refugees to rebuild a normal life with full rights.",
-      {fig:'<svg viewBox="0 0 340 388"><defs><marker id="e2u11-l4-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-gold" x="70" y="8" width="200" height="56" rx="10" stroke-width="2"/><text x="170" y="32" text-anchor="middle">A refugee in a first</text><text x="170" y="50" text-anchor="middle">country of asylum</text><path class="d-ink" d="M110 66 L56 106" stroke-width="2" marker-end="url(#e2u11-l4-b)"/><path class="d-ink" d="M170 66 L170 106" stroke-width="2" marker-end="url(#e2u11-l4-b)"/><path class="d-ink" d="M230 66 L284 106" stroke-width="2" marker-end="url(#e2u11-l4-b)"/><rect class="d-lup" x="6" y="110" width="104" height="120" rx="8" stroke-width="2"/><text x="58" y="136" text-anchor="middle">Voluntary</text><text x="58" y="154" text-anchor="middle">return</text><text class="s" x="58" y="180" text-anchor="middle">home, in</text><text class="s" x="58" y="196" text-anchor="middle">safety and</text><text class="s" x="58" y="212" text-anchor="middle">dignity</text><rect class="d-sage" x="118" y="110" width="104" height="120" rx="8" stroke-width="2"/><text x="170" y="136" text-anchor="middle">Local</text><text x="170" y="154" text-anchor="middle">integration</text><text class="s" x="170" y="180" text-anchor="middle">rights and</text><text class="s" x="170" y="196" text-anchor="middle">residence in</text><text class="s" x="170" y="212" text-anchor="middle">the host country</text><rect class="d-rose" x="230" y="110" width="104" height="120" rx="8" stroke-width="2"/><text x="282" y="136" text-anchor="middle">Resettle-</text><text x="282" y="154" text-anchor="middle">ment</text><text class="s" x="282" y="180" text-anchor="middle">a selected</text><text class="s" x="282" y="196" text-anchor="middle">move to a</text><text class="s" x="282" y="212" text-anchor="middle">third country</text><rect class="d-soft" x="6" y="250" width="328" height="74" rx="8" stroke-width="1.5" stroke-dasharray="5 4"/><text x="170" y="276" text-anchor="middle">Complementary pathways</text><text class="s" x="170" y="296" text-anchor="middle">family reunion · work · study ·</text><text class="s" x="170" y="312" text-anchor="middle">community sponsorship</text><text class="s" x="170" y="350" text-anchor="middle">Each leads, in the end, to a secure status</text><text class="s" x="170" y="368" text-anchor="middle">and often to citizenship</text></svg>', alt:"A box labeled a refugee in a first country of asylum, with three arrows down to three boxes. One: voluntary return home, in safety and dignity. Two: local integration, with rights and residence in the host country. Three: resettlement, a selected move to a third country. Below, a dashed box: complementary pathways such as family reunion, work, study and community sponsorship. A note says each leads, in the end, to a secure status and often to citizenship.", cap:"The three durable solutions, with complementary pathways as extra routes to a third country."},
-      "[[voluntary-repatriation|Voluntary repatriation]] is going home once it is safe, by free choice. It often comes with agreements between the home country, the host country and UNHCR.",
-      "[[local-integration|Local integration]] means gaining secure legal status, work and a place in the host society, sometimes ending in citizenship. For example, in the 2000s and 2010s Tanzania gave citizenship to a large group of Burundian refugees who had arrived in 1972.",
-      "[[resettlement|Resettlement]] is the selected, planned move of refugees from the first country of asylum to a third country that agrees to admit them permanently. UNHCR usually identifies the people most at risk, and the receiving state decides."
+    {h:"A young woman at the Tomioka mill", body:[
+      {lead:"In the 1870s, a young woman named Wada Ei went to work at the new Tomioka Silk Mill in Japan."},
+      "The Meiji government had opened the mill the year before, with French machines and French experts. It needed young women to learn the new methods and then teach them in other parts of Japan.",
+      "Finding them was hard. Many families feared a rumor that the foreigners drank the blood of Japanese workers. The rumor probably began because the French staff drank red wine. To calm families, the official who ran the mill, Odaka, brought in his own daughter.",
+      "Wada later wrote a diary about the workers’ life at the mill.",
+      "Her story shows that the Industrial Revolution was not only about British inventors. It was also about workers, many of them young women, in many countries. This lesson asks how industry began in Britain and how it spread."
     ]},
-    {h:"Resettlement in numbers", body:[
-      "Each year UNHCR estimates how many refugees need resettlement. For 2025 it said **more than 2.9 million**. In June 2026 it reported that departures with its help fell from **more than 116,000** in 2024 to **about 37,000** in 2025. It said the fall came from pauses in admissions, stricter criteria and backlogs in destination countries. For 2027 it estimates **2.4 million** people in need.",
-      "To compare two years, use the **percentage change**: the new number minus the old one, divided by the old one, times 100.",
-      {ex:"An invented program resettles 500 refugees one year and 400 the next.\nChange: 400 − 500 = −100.\nPercentage change: −100 ÷ 500 × 100 = −20%.\nThe minus sign shows a fall: departures fell by 20%.", label:"Example: percentage change", mono:true},
-      {h:"Your turn 1"},
-      "Use the rounded figures: 2.9 million in need in 2025, 37,000 departures in 2025 and 116,000 in 2024. Work out (1) what percentage of the 2025 need was met, and (2) the percentage change in departures from 2024 to 2025. Round both to one decimal place. The answers are at the start of the next part.",
-      "Use a calculator or the practice sheet. If the sheet isn’t empty, tap **Clear the sheet** twice. Tap A1, type `37000` and tap **Enter**. In A2 type `2900000` and tap **Enter**. In A3 type `116000` and tap **Enter**. In A4 type `=A1/A2*100` and tap **Enter**. In A5 type `=(A1-A3)/A3*100` and tap **Enter**. When you’re done, tap **‹ Back to the lesson** to come back to this card.",
-      {lab:"practice", t:"Your turn 1: resettlement share and change (practice sheet)"}
-    ]},
-    {h:"More routes: complementary pathways", body:[
-      "**Answer to Your turn 1.** (1) 37,000 ÷ 2,900,000 × 100 = 1.27…, so about **1.3%** of the need was met. (2) (37,000 − 116,000) ÷ 116,000 × 100 = −68.10…, so a fall of about **68.1%**. The minus sign shows a fall. Because the figures are rounded, treat these as close estimates.",
-      "Because resettlement places are so few, states and UNHCR try to add **complementary pathways**: other legal routes to a third country. They include family reunion visas, and work and study schemes open to refugees.",
-      "One pathway is **community sponsorship**. A group of residents agrees to support a refugee family’s arrival, with housing, schooling and help finding work. Canada has used this model since the late 1970s, and several other countries have copied it.",
-      {ex:"A group of neighbors in a small town raises money and finds an apartment.\nThey meet a refugee family at the airport, help register the children at school and help the parents find jobs.\nThe state still decides who may come, but the community shares the work of settling in.", label:"Example: community sponsorship"}
-    ]},
-    {h:"When no solution comes: protracted situations", body:[
-      "When none of the solutions happens, refugees can spend many years, even decades, in exile. UNHCR calls a situation [[protracted-refugee-situation|protracted]] when **25,000 or more** refugees from the same country have been in exile in one **low- or middle-income** host country for at least **five years in a row**. All three conditions must be met.",
-      "Many refugee situations meet that test. Danger continues at home, local integration is limited, and resettlement places are scarce.",
-      {h:"Your turn 2"},
-      "In your notes, decide which of these invented situations UNHCR would call protracted, and why:",
-      {table:[["Situation","Refugees from one country","Years in exile","Host country income"],["1","60,000","9","Middle"],["2","15,000","12","Low"],["3","200,000","2","Low"],["4","30,000","6","High"]]},
-      "The answer is at the start of the next part."
-    ]},
-    {h:"The Global Compact on Refugees (2018)", body:[
-      "**Answer to Your turn 2.** Only **situation 1** is protracted: it meets all three conditions. Situation 2 has fewer than 25,000 people. Situation 3 has lasted less than five years. Situation 4 is in a high-income country, which UNHCR’s definition leaves out.",
-      "Most refugees live in low- and middle-income countries near the place they fled, so the costs of hosting fall unevenly. In 2016 the UN General Assembly adopted the New York Declaration for Refugees and Migrants, which led to two agreements. The General Assembly affirmed the [[global-compact-refugees|Global Compact on Refugees]] on December 17, 2018: 181 states voted in favor, the United States and Hungary voted against, and three abstained. Its partner, the Global Compact for Migration, is in Lesson 10.",
-      "It is not legally binding. It has four objectives:",
-      {ol:[
-        "Ease the pressures on host countries.",
-        "Help refugees become more self-reliant.",
-        "Expand access to solutions in third countries.",
-        "Support conditions in home countries for return in safety and dignity."
-      ]},
-      "Its main idea is more predictable **responsibility-sharing**. States, businesses, cities and others make pledges at a **Global Refugee Forum**, held every four years (2019 and 2023 so far).",
-      {h:"Your turn 3"},
-      "In your notes, match each invented action to one of the four objectives (1 to 4). The answer is at the start of the next part.",
+    {h:"What changed", body:[
+      {lead:"For most of history, almost all energy came from human and animal muscle, wind, water and wood. The Industrial Revolution added coal."},
+      "The [[industrial-revolution|Industrial Revolution]] was a shift in how goods were made. It started in Britain around the 1760s. Before it, people made goods by hand at home or in small workshops. After it, machines in factories made them, using new sources of power. It spread to other regions in the 1800s and is still spreading today.",
+      {fig:'<svg viewBox="0 0 340 300"><rect class="d-soft" x="10" y="10" width="155" height="280" rx="10" stroke-width="2"/><text x="87" y="36" text-anchor="middle">Before</text><text class="s" x="22" y="66">Power: muscle, water,</text><text class="s" x="22" y="82">wind, wood</text><text class="s" x="22" y="110">Work: at home or in</text><text class="s" x="22" y="126">small workshops</text><text class="s" x="22" y="154">Pace: set by seasons</text><text class="s" x="22" y="170">and daylight</text><text class="s" x="22" y="198">Transport: horse,</text><text class="s" x="22" y="214">sail, river boat</text><text class="s" x="22" y="242">Most people: farmers</text><rect class="d-gold" x="175" y="10" width="155" height="280" rx="10" stroke-width="2"/><text x="252" y="36" text-anchor="middle">After</text><text class="s" x="187" y="66">Power: coal and</text><text class="s" x="187" y="82">steam engines</text><text class="s" x="187" y="110">Work: in factories,</text><text class="s" x="187" y="126">mines and mills</text><text class="s" x="187" y="154">Pace: set by clocks</text><text class="s" x="187" y="170">and machines</text><text class="s" x="187" y="198">Transport: railway,</text><text class="s" x="187" y="214">steamship</text><text class="s" x="187" y="242">More people: in cities</text><text class="s" x="187" y="258">and wage work</text></svg>', alt:"Two columns compare life before and after industry. Before: power came from muscle, water, wind and wood. Work was done at home or in small workshops. The pace was set by seasons and daylight. People traveled by horse, sail and river boat. Most people were farmers. After: power came from coal and steam engines. Work moved to factories, mines and mills. Clocks and machines set the pace. People traveled by railway and steamship. More people lived in cities and worked for wages.", cap:"Industrial change, before and after. The shift took generations and happened at different times in different places."},
       {list:[
-        "(a) A development bank helps a host country build schools for refugee and local children.",
-        "(b) A host country lets refugees work and open businesses.",
-        "(c) A country offers 2,000 new resettlement places.",
-        "(d) Donors rebuild clinics in a refugee’s home region so that return can be safe."
-      ]}
+        "**1712**: Thomas Newcomen’s steam engine pumps water out of mines.",
+        "**1760s**: James Hargreaves’s spinning jenny lets one worker spin many threads at once.",
+        "**1769**: James Watt patents a more efficient steam engine. Richard Arkwright patents the water frame, a spinning machine driven by water power.",
+        "**1771**: Arkwright opens a cotton mill at Cromford, an early example of the [[factory-system|factory system]]. The Derwent Valley mills are now a UNESCO World Heritage site.",
+        "**1825 and 1830**: The Stockton and Darlington Railway, then the Liverpool and Manchester Railway, run steam trains."
+      ]},
+      "The [[steam-engine|steam engine]] mattered because it turned coal into motion anywhere, not only beside a fast river. It drove pumps, mills, trains and ships.",
+      {h:"Your turn 1"},
+      "Look around the room you are in. Choose three objects. For each, guess whether it was made mainly by hand or by machine, and where its energy came from. Keep the note."
     ]},
-    {h:"Check Your turn 3", body:[
-      "**Answer to Your turn 3.** (a) 1, easing pressures on host countries. (b) 2, self-reliance. (c) 3, solutions in third countries. (d) 4, conditions for safe return."
+    {h:"Cotton: a global industry", body:[
+      "Cotton was the leading industry in Britain’s early factories. It tied together three continents.",
+      {list:[
+        "**India.** Indian weavers had dominated the world cloth trade. The British Parliament banned many imports of Indian printed cotton cloth with the Calico Acts of 1700 and 1721, protecting British producers while they learned to compete.",
+        "**The Americas.** British mills needed raw cotton. From the early 1800s, most of it came from the southern United States, where enslaved people grew and picked it. The historian Sven Beckert calls this system “war capitalism”: industry built on land taken from Indigenous peoples and on enslaved labor.",
+        "**Britain.** Mills in Lancashire spun and wove the cotton with machines, and sold the cloth around the world, including in India."
+      ]},
+      "So the new factories were not separate from slavery and empire. They were connected to them through the raw material they used and the markets they sold to. Lesson 11 returns to what this meant for Indian weavers.",
+      {h:"When the cotton stopped: Lancashire, 1861–1865"},
+      "During the US Civil War (1861–1865), the Union navy blockaded the ports of the Southern states, and little raw cotton reached Britain. In 1861 many Southern planters and officials had also held back cotton on purpose, hoping to pressure Britain to support the Confederacy. Many Lancashire mills closed or cut hours, and many thousands of workers lost all or part of their pay. Historians call this the Lancashire Cotton Famine.",
+      {table:[["Date","Event"],["December 31, 1862","At a meeting in Manchester’s Free Trade Hall, workers vote to support the Union and the end of slavery, though the blockade had cost many of them their work."],["January 19, 1863","President Abraham Lincoln writes to the “working-men of Manchester”, praising their stand."],["Today","A monument in Manchester shows words from both the workers’ message and Lincoln’s letter."]]},
+      "Not everyone shared this view, and Confederate flags flew in many cotton towns. But the Manchester letter shows how closely cotton tied British workers to enslaved people in the Americas."
     ]},
-    {h:"Common mistakes", body:[
-      {table:[["Common mistake","Closer to the truth"],["Resettlement is the main solution.","It reaches only a small share of refugees: about 37,000 departures in 2025 against more than 2.9 million in need."],["Repatriation means sending refugees home.","Repatriation as a solution must be voluntary and safe; forced return is a different thing."],["The Global Compact on Refugees is a binding treaty.","It is a political commitment, not legally binding."],["Refugees mostly go to rich countries.","Most live in low- and middle-income countries near the place they fled."]]}
+    {h:"Why Britain first? The main explanations", body:[
+      "Historians and economists have debated this question for a long time. They agree on what happened. They disagree on which causes mattered most.",
+      {table:[["Explanation","Main argument","Critics say"],["High wages, cheap coal (Robert Allen, 2009)","Wages were high and coal was cheap in Britain, so it paid to invent machines that saved labor and used coal.","Market size and other factors matter too; coal did not drive early cotton inventions."],["Useful knowledge (Joel Mokyr, 2009)","An “industrial Enlightenment” spread practical science among skilled workers and engineers.","Hard to measure; similar ideas existed elsewhere."],["Institutions (Douglass North and Barry Weingast, 1989)","After 1688, Parliament limited the crown, which made property and loans more secure.","Many states had secure property without industrializing."],["Coal and colonies (Kenneth Pomeranz, 2000)","Britain was not unusual before 1750. Easy coal and American land, worked by enslaved people, freed it from limits on land and energy.","Some argue Britain was already richer than China’s richest regions earlier."],["Slavery’s profits (Eric Williams, 1944)","Profits from slavery and the slave trade helped finance industry.","Some estimates show these profits were a small share of investment; others stress the cotton and markets slavery supplied."]]},
+      "Pomeranz’s book made a term famous: the [[great-divergence|Great Divergence]], the moment when western Europe’s economies pulled ahead of the richest regions of Asia. Pomeranz placed it after about 1750. Others place it earlier.",
+      "In 2010 the economic historian Nicholas Crafts argued that Allen’s and Mokyr’s ideas are “complementary rather than competing”. In other words, each can explain part of the story. Many historians now combine several of these causes.",
+      {ex:"Question: “Was the Industrial Revolution caused by coal?”\n\n1. List the evidence for: Britain had coal near the surface and near water transport; steam engines ran on coal.\n2. List the evidence against: the first cotton machines ran on water power; China also had coal, though far from its main economic centers.\n3. Answer carefully: “Cheap, accessible coal was one important cause, which most historians combine with high wages, useful knowledge, institutions and access to colonial resources.”\n\nCommon mistake: choosing one cause and treating the others as wrong.", label:"Example: weighing one explanation"}
+    ]},
+    {h:"Industry spreads", body:[
+      "Other countries built industries in the 1800s. Often the state helped, and they borrowed British machines and engineers.",
+      {list:[
+        "**Belgium, France and the German states** built coal mines, ironworks and railways from the 1820s to the 1860s.",
+        "**The United States** built textile mills in New England from the 1810s and 1820s, and later huge steel and oil industries.",
+        "**Egypt**, under its ruler Muhammad Ali, built state-owned textile factories in the 1820s and 1830s.",
+        "**India**: the first cotton mill in Bombay (now Mumbai) opened in 1854, owned by Indian entrepreneurs.",
+        "**Russia** freed its serfs in 1861 and built heavy industry and railways, especially in the 1890s."
+      ]},
+      "**Japan** is a striking case. After the [[meiji-restoration|Meiji Restoration]] of 1868, the new government set out to build industry quickly. One aim was to make Japan strong enough to resist Western powers, which had forced unequal treaties on it in the 1850s. It sent officials abroad to study, hired foreign experts and built model factories. In 1872 it opened the Tomioka Silk Mill with French machinery and expertise. UNESCO notes that Tomioka helped make Japan the world’s leading exporter of raw silk. Japan’s first railway also opened in 1872. Many state factories were later sold to private companies.",
+      "Wada Ei, from the opening scene, was one of the women trained at Tomioka.",
+      "From about 1870, a [[second-industrial-revolution|Second Industrial Revolution]] brought steel, new chemicals, electric power, the telephone and the oil engine. Germany and the United States led it."
+    ]},
+    {h:"The costs to the environment", body:[
+      "Coal smoke filled industrial cities. Factories and mines poured waste into rivers. In Japan, waste from the Ashio copper mine poisoned rivers and farmland in the 1880s and 1890s. A member of parliament, Tanaka Shōzō, campaigned for the farmers for years. Such conflicts were early versions of today’s debates about pollution and who pays for it.",
+      "Burning coal also began the long rise in carbon dioxide in the atmosphere that drives climate change today."
+    ]},
+    {h:"Where you’ll see this: watts and carbon", body:[
+      {table:[["What you see","How it links to this lesson"],["“W” on a charger or a light bulb","The watt, the unit of power, is named after James Watt."],["“Horsepower” for cars and engines","Watt developed the idea of horsepower as a unit of power."],["News about carbon dioxide","The scientist Charles David Keeling began measuring carbon dioxide in the air at Mauna Loa, Hawaiʻi, in 1958. Levels rose from 313 parts per million then to more than 400 by 2013. Before the Industrial Revolution, they were about 280."],["World Heritage lists","Both the Tomioka Silk Mill and the Derwent Valley Mills of Cromford are UNESCO World Heritage sites."]]}
+    ]},
+    {h:"Common misconceptions", body:[
+      "**Your turn 1, checked.** Almost every object in a modern room was made by machine, and most of the energy came from fossil fuels or electricity. In 1700 the answer would have been the opposite.",
+      {table:[["Misconception","Closer to the truth"],["The Industrial Revolution happened suddenly.","It took generations, and the fastest growth came after 1820."],["Britain industrialized alone, through its own genius.","It depended on Indian cloth as a model, American cotton grown by enslaved people, and world markets."],["There is one agreed reason why Britain was first.","Historians debate several explanations and often combine them."],["Only Western countries industrialized before 1900.","Japan industrialized fast after 1868; India, Egypt and Russia also built factories."],["Industry was only about machines.","It also changed where people lived, how they worked, and the environment."]]}
     ]},
     {h:"Key terms", body:[
-      {terms:["durable-solutions","voluntary-repatriation","local-integration","resettlement","protracted-refugee-situation","global-compact-refugees"]}
+      {terms:["industrial-revolution","factory-system","steam-engine","great-divergence","second-industrial-revolution"]}
     ]}
    ],
    try:[
-    {id:"e2u11-l9-x1", after:2, type:"number", q:"In an invented year, 400,000 refugees in one region need resettlement and 18,000 are resettled. What percentage of the need was met?", answer:4.5, tol:0.05, unit:"%", why:"18,000 ÷ 400,000 = 0.045, and 0.045 × 100 = **4.5%**.", wrongs:[
-      {v:0.045, tol:0.001, why:"You divided correctly but stopped one step early. Multiply by 100 to get a percentage."},
-      {v:2222, tol:5, why:"That divides the wrong way round (400,000 ÷ 18,000 × 100). Put the part on top."},
-      {v:95.5, tol:0.05, why:"That is the share **not** resettled (100 − 4.5)."}
-    ], hint2:"Percentage = part ÷ whole × 100."},
-    {id:"e2u11-l4-x4", after:2, type:"match", q:"Match each solution or pathway to its description.", pairs:[
-      ["Voluntary repatriation","Going home by free choice once it is safe, often under agreements involving UNHCR","Voluntariness is essential (the OAU Convention says so in Article V)."],
-      ["Local integration","Gaining secure status, work and a place in the host country, sometimes citizenship","For example, Tanzania naturalized many long-staying Burundian refugees."],
-      ["Resettlement","A selected, planned move from the first country of asylum to a third country","UNHCR identifies people; the receiving state decides."],
-      ["Community sponsorship","Groups of residents support a refugee family’s arrival and settling in","A complementary pathway Canada has used since the late 1970s."]
+    {id:"e2u11-l8-x1", after:1, type:"order", q:"Put these steps of early industrialization in Britain in order.", items:[
+      {t:"Newcomen’s steam engine pumps water from mines", why:"1712."},
+      {t:"Hargreaves’s spinning jenny appears", why:"The 1760s."},
+      {t:"Watt patents his more efficient steam engine", why:"1769."},
+      {t:"Arkwright opens his mill at Cromford", why:"1771."},
+      {t:"The Liverpool and Manchester Railway opens", why:"1830."}
     ]},
-    {id:"e2u11-l4-x7", after:4, type:"mcq", q:"A refugee group has lived in one middle-income host country for nine years, and there are about 60,000 of them. What would UNHCR call this?", options:[
-      {t:"A protracted refugee situation", ok:true, why:"Right. UNHCR’s test is 25,000 or more refugees of the same nationality in exile for at least five consecutive years in a given low- or middle-income host country."},
-      {t:"A resettlement program", why:"Resettlement is one possible solution, not a description of the situation."},
-      {t:"Temporary protection", why:"That is a legal status for mass arrivals, not the name for long exile."},
-      {t:"Cessation", why:"Cessation is when refugee status ends because protection is no longer needed."}
+    {id:"e2u11-l8-x2", after:2, type:"mcq", q:"How was British cotton manufacturing linked to slavery?", options:[
+      {t:"British mills used no imported raw cotton.", why:"Cotton does not grow in Britain’s climate; it was all imported."},
+      {t:"Their raw cotton was grown by enslaved people in the US South.", ok:true, why:"Right. Factories in Britain depended on enslaved labor in the Americas."},
+      {t:"Enslaved people worked in the British mills themselves.", why:"Mill workers in Britain were waged, often children. The link was through raw cotton."},
+      {t:"Cotton was grown only in India.", why:"India grew cotton, but most of Britain’s raw cotton came from the US South."}
     ]},
-    {id:"e2u11-l4-x5", after:4, type:"mcq", q:"Which statement about the Global Compact on Refugees is accurate?", options:[
-      {t:"It isn’t binding; it aims at predictable responsibility-sharing.", ok:true, why:"Right. The UN General Assembly affirmed it in December 2018. Its aim is more predictable responsibility-sharing. 181 states voted in favor. The United States and Hungary voted against. Three abstained."},
-      {t:"It is a binding treaty that replaced the 1951 Refugee Convention.", why:"It is a political commitment that builds on the 1951 Convention; it doesn’t replace it."},
-      {t:"Every UN member voted for it.", why:"The United States and Hungary voted against, and three states abstained."},
-      {t:"It only covers migrant workers.", why:"It is about refugees. Migrant workers are covered by other agreements (Lesson 10)."}
+    {id:"e2u11-l8-x3", after:3, type:"match", q:"Match each historian with their main explanation for why Britain industrialized first.", pairs:[
+      ["Robert Allen","High wages and cheap coal made labor-saving machines profitable","His 2009 book argues it “paid to invent it there”."],
+      ["Joel Mokyr","An “industrial Enlightenment” spread useful knowledge","His 2009 book is *The Enlightened Economy*."],
+      ["Kenneth Pomeranz","Coal and colonies released Britain from limits on land and energy","His 2000 book made the term “Great Divergence” widely used."],
+      ["Eric Williams","Profits from slavery helped finance industry","His 1944 book is *Capitalism and Slavery*."]
     ]},
-    {id:"e2u11-l4-x8", after:4, type:"explain", q:"Explain the three durable solutions for refugees. Explain why many refugees still end up in protracted situations.", size:"4–5 sentences", model:"Durable solutions let refugees rebuild a normal life with full rights. Voluntary repatriation is going home by free choice once it is safe. Local integration means gaining secure legal status, work and a place in the host society, sometimes ending in citizenship. Resettlement is a planned move to a third country that agrees to admit refugees permanently. When none of these happens, for example because danger continues at home, local integration is limited and resettlement places are scarce, refugees can spend decades in exile. UNHCR calls it protracted when 25,000 or more refugees from one country have spent at least five consecutive years in one low- or middle-income host country.", points:["Explains voluntary repatriation", "Explains local integration", "Explains resettlement", "Explains why refugees can end up in protracted exile when none is available"]}
+    {id:"e2u11-l8-x4", after:3, type:"spot", q:"A student wrote this summary of the debate. Tap the parts that misrepresent it.", ask:"misrepresents the debate", parts:[
+      {t:"Historians agree on what happened in Britain after 1760.", flag:false, why:"This is fair; the debate is about causes."},
+      " ",
+      {t:"Allen has proved that coal was the only cause.", flag:true, why:"Allen stresses high wages and cheap energy together, and others add more causes."},
+      " ",
+      {t:"Pomeranz compared Britain with China’s richest regions.", flag:false, why:"This is accurate."},
+      " ",
+      {t:"Crafts argued that Allen and Mokyr can both be partly right.", flag:false, why:"He called them “complementary rather than competing”."},
+      " ",
+      {t:"Slavery had nothing to do with industry, as everyone now agrees.", flag:true, why:"Historians still debate how much slavery’s profits mattered. Many stress the cotton that enslaved people grew."}
+    ]},
+    {id:"e2u11-l8-x5", after:4, type:"sort", q:"Sort these examples of industrial growth by region.", buckets:["Asia","Africa or the Middle East","Europe or the Americas"], items:[
+      {t:"The Tomioka Silk Mill opens with French machinery (1872)", b:0, why:"Tomioka is in Japan."},
+      {t:"Bombay’s first cotton mill opens (1854)", b:0, why:"Bombay (Mumbai) is in India."},
+      {t:"Muhammad Ali’s state textile factories (1820s–1830s)", b:1, why:"These were in Egypt."},
+      {t:"New England textile mills (1810s–1820s)", b:2, why:"New England is in the United States."},
+      {t:"Belgium’s first railways and ironworks (1830s)", b:2, why:"Belgium is in Europe. It was one of the first countries to industrialize after Britain."}
+    ]},
+    {id:"e2u11-l8-x6", after:7, type:"explain", q:"Explain why many historians say the Industrial Revolution in Britain was a world event, not only a British one.", size:"3–5 sentences", model:"British factories depended on other parts of the world. The cotton industry copied Indian cloth, which Parliament had kept out of Britain with the Calico Acts. Its raw cotton came mostly from the southern United States, grown by enslaved people on land taken from Indigenous peoples. British cloth was then sold in markets around the world, including India. Some historians, such as Pomeranz, also argue that colonial resources were a key reason Britain could grow beyond its own limits of land and energy.", points:["Mentions India (Indian cloth or the Calico Acts)","Mentions raw cotton grown by enslaved people","Mentions world markets","Refers to at least one historian’s argument"]}
    ],
    apply:{
-    intro:"Look at real solutions and pledges using public sources. You can stop after either task and come back later.",
+    intro:"These tasks use free public sources and your own surroundings.",
     tasks:[
-     {t:"Read about one durable solution in practice", how:[
-       "Find a UNHCR news story or report about voluntary return, local integration or resettlement. Any region is fine.",
-       "Note where and when it happened, how many people (if a figure is given, with its source and year) and what made it possible.",
-       "Note one difficulty the story mentions."
-     ], write:"Solution… Where and when… Figure, source and year… What made it possible… Difficulty…"},
-     {t:"Find one pledge from the Global Refugee Forum", how:[
-       "Search for “Global Refugee Forum pledges” on UNHCR’s website.",
-       "Choose one pledge by a state, a city, a business or a university.",
-       "Write which of the four objectives it supports, and whether you can find any report on progress."
-     ], write:"Who pledged… What… Which objective… Progress found?…"}
+     {t:"Visit an industrial heritage site online", how:[
+       "Find the UNESCO World Heritage page for one industrial site. Examples are the Derwent Valley Mills (UK), the Tomioka Silk Mill (Japan), the Ironbridge Gorge (UK), the Völklingen Ironworks (Germany) and the Sewell Mining Town (Chile).",
+       "Note when it was built, by whom, and what it produced.",
+       "Note whose work the page describes: owners, engineers or workers."
+     ], write:"Site… built by… when… product… whose work is described… whose is missing…"},
+     {t:"Trace one object’s energy", how:[
+       "Choose one object you use every day, such as a cotton shirt.",
+       "List the steps from raw material to your hands: growing, spinning, weaving, sewing, shipping.",
+       "For each step, write whether it is mostly done by hand or by machine today, and what powers it."
+     ], write:"Object… steps… by hand or machine… energy source… What would change if it were 1700…"}
     ],
-    proof:"Notes on one durable solution with its source and date, and one Global Refugee Forum pledge linked to an objective."
+    proof:"Notes on one industrial heritage site (who built it, when, whose work is described) and a traced object showing each step and its energy source."
    },
    read:[
-    {book:"imis", where:"Chapter 9 “Humanitarian Migration”", note:"Save the parts on solutions for when you finish this lesson."}
-   ]
+    {book:"owh2", where:"Chapter 6 “Colonization and Economic Expansion”, section 6.3 “Capitalism and the First Industrial Revolution”, and Chapter 9, section 9.1 “The Second Industrial Revolution”", note:"Read it after this lesson. Section 9.1 includes Meiji Japan."},
+    {book:"owh2", where:"Chapter 10, section 10.1 “Inventions, Innovations, and Mechanization”", note:"More on the machines and how they spread."}
+   ],
+   sources:[{t:"Crafts, N. (2010), Explaining the First Industrial Revolution: Two Views, CAGE Working Paper 10, University of Warwick (published in European Review of Economic History, 2011)", url:"https://warwick.ac.uk/fac/soc/economics/research/centres/cage/manage/publications/10.2010_craftsindustrial.pdf"},{t:"Pomeranz, K. (2021), The Great Divergence: China, Europe, and the Making of the Modern World Economy, new ed., Princeton University Press (first published 2000), preface", url:"https://doi.org/10.1515/9780691217192-001"},{t:"North, D. C. and Weingast, B. R. (1989), Constitutions and Commitment: The Evolution of Institutions Governing Public Choice in Seventeenth-Century England, Journal of Economic History 49(4): 803–832", url:"https://www.cambridge.org/core/journals/journal-of-economic-history/article/constitutions-and-commitment-the-evolution-of-institutions-governing-public-choice-in-seventeenthcentury-england/2E0D2B2D3490BE5C556D836ACB096362"},{t:"UNESCO World Heritage Centre, Tomioka Silk Mill and Related Sites", url:"https://whc.unesco.org/en/list/1449/"},{t:"UNESCO World Heritage Centre, Derwent Valley Mills", url:"https://whc.unesco.org/en/list/1030/"},{t:"NOAA Global Monitoring Laboratory, Trends in Atmospheric Carbon Dioxide (Mauna Loa)", url:"https://gml.noaa.gov/ccgg/trends/"}]
   },
-  /* ===================== LESSON 9 · Borders as security ===================== */
-  {id:"e2u11-l10", title:"Borders as security: externalization and detention", minutes:70,
-   hook:{q:"A government pays a neighboring country to stop boats leaving its coast. What do migration researchers call this kind of policy?", options:["Externalization","Naturalization","Resettlement","Free movement"], answer:0, reveal:"**Externalization**: a state acting beyond its own borders to prevent or manage arrivals. It is one of the most debated policies in migration today, together with immigration detention. This lesson shows how borders came to be talked about as a security issue, what these two policies are, and the main arguments and evidence on each side."},
+  /* ===================== LESSON 9 · Industrial society and its movements ===================== */
+  {id:"e2u11-l9", title:"Work in the industrial world: labor movements, capitalism and socialism", minutes:90,
+   hook:{q:"Britain’s Factory Act of 1833 set rules for children in textile mills. What was the youngest age at which a child could work there under the Act?", options:["5","9","14","18"], answer:1, reveal:"**Nine.** The UK National Archives sums up the Act. No workers under nine. No more than nine hours a day for children aged 9 to 13. Two hours of school a day. Four inspectors for the whole country. It was weak by today’s standards, but it was one of the first laws to limit factory work. This lesson looks at industrial work and at the movements that tried to change it."},
    goals:[
-     "Explain border securitization, and spot security framing in a text",
-     "Describe externalization with dated examples",
-     "Explain immigration detention, the international standards on it and the alternatives",
-     "Give the arguments and the evidence on each side fairly, without taking a side"
+     "Describe life and work in early factory cities, including child labor. Explain the debate about living standards",
+     "Explain how labor movements grew, with examples from several countries",
+     "Describe industrial capitalism and the main socialist and reform responses fairly. Show how their supporters saw them, and how their critics did",
+     "Explain how governments began to regulate work and provide social insurance"
    ],
    learn:[
-    {h:"Talking about borders as security", body:[
-      {lead:"The same event can be told as a story about danger or a story about people in need. The words chosen shape what seems like the right response."},
-      "Since the 1990s, many governments have talked about migration control as a security matter, using words like threat, defense and emergency. Researchers call this [[securitization]]: presenting an issue as a threat to survival, so that extraordinary measures seem justified ({{security-studies}}). Applied to borders, it is called [[border-securitisation|border securitization]].",
-      "The political scientist Jef Huysmans wrote a 2000 article on the European Union. He described how migration came to be linked with crime, terrorism and threats to welfare and identity. Measures that often follow security framing include walls, military patrols at sea or on land, large biometric databases and detention.",
-      "To study this, look at the [[framing]]: which words are used, who is speaking, and what action the words seem to call for.",
+    {h:"Six farm workers from Tolpuddle", body:[
+      {lead:"In 1834, six farm workers from the village of Tolpuddle, in Dorset, England, stood in court for swearing a secret oath."},
+      "They had formed a society of farm workers, a kind of early union. Their leader, George Loveless, was a Methodist preacher.",
+      "Unions were no longer banned, so the prosecutors used an old law against secret oaths. The judge sentenced all six to seven years’ transportation to the penal colonies in Australia.",
+      "After the sentence, Loveless wrote lines from a union hymn on a scrap of paper. They were a promise that the workers would one day be free.",
+      "Supporters marched in London, and petitions gathered hundreds of thousands of signatures. In 1836 the government pardoned them, and over the next few years they came home.",
+      "Today they are remembered as the Tolpuddle Martyrs. This lesson looks at industrial work and at the movements, like theirs, that tried to change it."
+    ]},
+    {h:"Industrial cities", body:[
+      {lead:"Industry pulled people from the countryside into fast-growing towns."},
+      "By the British census of 1851, more than half of the people of England and Wales lived in towns, a first for any large country. Manchester grew from a market town into a city of hundreds of thousands. The same pattern followed in Belgium, Germany, the United States and Japan.",
+      "Cities grew faster than housing, water supply and sewers. Many workers lived in crowded, damp housing. Cholera, which spread from Asia in a series of [[pandemic|pandemics]] in the 1800s, struck British cities in 1832 and 1848–49. In 1845, Friedrich Engels, the son of a factory owner, described working-class Manchester in *The Condition of the Working Class in England*. Governments slowly responded: Britain’s Public Health Act of 1848 allowed towns to set up boards of health to improve water and drains.",
+      "Were workers better or worse off? Historians have argued about this for more than a century, in what is called the **standard of living debate**. Most now think that average real wages in Britain rose only slowly until about the middle of the 1800s and faster after that. The economic historian Charles Feinstein estimated that the living standard of the average working-class family rose by less than 15 percent between the 1780s and the 1850s, a “long plateau”. Health in cities was often worse than in the countryside. The answer also depends on which workers you study: skilled machine builders did much better than handloom weavers whose trade machines destroyed.",
       {h:"Your turn 1"},
-      "Two invented headlines describe the same event. In your notes, list the security words in A, and write what action each headline seems to call for. The answer is at the start of the next part.",
-      {ex:"A: “Border under siege: thousands storm the frontier as army rushes in”\nB: “Thousands of families wait at border crossing as aid groups ask for faster processing”", label:"Your turn 1: two headlines, one event"}
+      "Write down the number of hours you think a mill worker in 1830 worked in a typical day. You will compare it with the evidence in the next part."
     ]},
-    {h:"Two sides of the security debate", body:[
-      "**Answer to Your turn 1.** Security words in A: “under siege”, “storm”, “army”. A frames the people as attackers and calls for force. B frames them as families and calls for help and faster procedures. Neither headline tells you the facts on its own: you would need to check numbers, causes and sources.",
-      "**Some argue** that strong border security is needed to screen for real dangers, such as people smuggling or terrorism. They say it also keeps public trust in the migration system and lets states decide who enters.",
-      "**Others argue** that framing migrants as threats breeds fear and [[discrimination]], treats refugees as suspects and pushes people toward more dangerous routes. IOM’s Missing Migrants Project has recorded tens of thousands of deaths and disappearances on migration routes since it began counting in 2014. It says its figures are the minimum.",
-      "Spotting a securitizing move doesn’t settle whether a policy is right or wrong. It tells you to look at the evidence behind the words."
-    ]},
-    {h:"Externalization: control beyond the border", body:[
-      "[[externalisation|Externalization]] means a state or group of states acting beyond its own borders to prevent or manage arrivals. It can mean paying for or training other countries’ border forces. It can mean agreements for those countries to stop departures or take people back. It can also mean handling asylum claims in another country, often called **offshore processing**.",
+    {h:"Work and child labor", body:[
+      "Factory work followed the clock. Workers often worked twelve or more hours a day, six days a week, with fines for lateness. Machines were dangerous, and accidents were common.",
+      "[[child-labor|Child labor]] was not new: children had always worked on farms and in family workshops. What was new was children working long hours under factory discipline, away from their families. Mill owners hired children because they were cheap and their small hands could reach into machines.",
       {list:[
-        "**The EU–Turkey Statement** (March 18, 2016): Türkiye agreed to take back people arriving irregularly in the Greek islands, with EU funding for refugees in Türkiye.",
-        "**Italy and Libya** (from 2017): Italy has supported Libya’s coastguard to stop departures.",
-        "**Australia’s offshore processing** of people arriving by boat, at various times since 2001, in Nauru (renamed Naoero in 2026) and Papua New Guinea.",
-        "**The UK–Rwanda plan** (agreed 2022). The UK Supreme Court found it unlawful in November 2023, on the evidence then before it. A new UK government dropped it in July 2024, before anyone was removed by force.",
-        "**Italy’s protocol with Albania** (2023): centers in Albania, run by Italy, to handle some people intercepted at sea."
+        "Britain’s **Factory Act of 1833** banned children under nine from work in textile mills. It limited children aged 9 to 13 to nine hours a day, and young people aged 13 to 18 to twelve. It banned night work for children and required two hours of school a day. It also appointed four inspectors (UK National Archives).",
+        "The **Mines Act of 1842** banned women and girls, and boys under ten, from working underground.",
+        "Other countries followed, at different times. Japan’s Factory Act was passed in 1911 and took effect in 1916. In Japan’s silk mills, most workers were young women from farming families."
       ]},
-      {h:"Your turn 2"},
-      "For each of the five examples, write in your notes: (1) which state is acting, and (2) where the action takes place. Then write what the five have in common. The answer is at the start of the next part."
+      {ex:"Task: before the 1833 Act, suppose a 10-year-old worked 14 hours a day, six days a week. Under the Act, the limit for that age was nine hours a day. How many fewer hours a week is that?\n\n1. Find the daily difference: 14 − 9 = 5 hours.\n2. Multiply by six working days: 5 × 6 = 30 hours.\n3. Answer: 30 fewer hours a week.\n\nCaution: laws were often broken. With four inspectors for the whole country, enforcement was weak at first.", label:"Example: what a limit changes"},
+      "**Your turn 1, checked.** Twelve to fourteen hours was common in British mills before the reforms. If you guessed eight, that limit came much later, after long campaigns by labor movements."
     ]},
-    {h:"Immigration detention", body:[
-      "**Answer to Your turn 2.** EU states act in Türkiye; Italy acts off Libya’s coast and in Libya; Australia acts in Nauru (Naoero) and Papua New Guinea; the UK planned to act through Rwanda; Italy acts in Albania. In all five, a destination state acts outside its own territory, to stop or handle arrivals before they reach it.",
-      "[[immigration-detention|Immigration detention]] means holding people for migration reasons, such as checking identity, deciding claims or carrying out a removal. It is not punishment for a crime. People in detention may never have been charged with any offense.",
-      "UNHCR’s 2012 Detention Guidelines say that seeking asylum is not unlawful. Detention of asylum seekers should be a last resort, and it must be lawful, necessary and proportionate in each case. UNHCR’s position is that children should not be detained for immigration reasons. The Global Compact for Migration (Lesson 10) also commits states to use detention only as a last resort.",
-      "**Alternatives to detention** range from registration and regular reporting to **case management**, in which a caseworker helps people understand and follow the procedure. Governments and UN agencies have tried such programs in several regions.",
-      {ex:"Two invented ways to handle the same person, whose claim was refused:\nDetention: she is held in a center for months while the authorities arrange her removal.\nAn alternative: she lives in the community, reports to an office every week and meets a caseworker who explains her options, including return.\nBoth aim to keep track of her. They differ in cost and in the harm they may cause.", label:"Example: detention and an alternative"}
+    {h:"Industrial capitalism", body:[
+      "[[capitalism|Capitalism]] means that people own businesses privately, make goods for profit, and let markets set most prices. Sociology, Unit 4, compares it with other economic systems. Industrial capitalism added two features. Factories needed large sums of money to build. And a large class of people owned no tools or land, so they lived by selling their labor for wages.",
+      "Supporters followed {{adam-smith|Adam Smith}}’s *Wealth of Nations* (1776). They argued that competition, the division of labor and free trade let workers make more and make goods cheaper for everyone. Over the long run, output per person in industrial countries rose far above anything in earlier history.",
+      "Critics pointed to the conditions in early factories and cities. They pointed to the gap between owners and workers. And they pointed to the power that owners held over people with nothing to sell but their labor. Karl Marx called the owning class the [[bourgeoisie]] and the working class the [[proletariat]]."
     ]},
-    {h:"Weighing the evidence", body:[
-      {table:[["Policy","Arguments made in favor","Arguments made against"],["Externalization","Deters dangerous journeys and smuggling; shares work with transit countries; keeps orderly control","Shifts responsibility to poorer states; risks return to danger and abuse; hard to monitor"],["Detention","Confirms identity; stops people disappearing before removal; protects public safety in some cases","Harms mental health, especially children’s; costly; alternatives often work"]]},
-      "What does the evidence say? On **deterrence**, studies disagree. Some find that arrivals on one route fell for a time after a policy began. Others find that people moved to other routes, often riskier ones. It is hard to know what would have happened without the policy.",
-      "Supporters cite figures too. Frontex, the EU border agency, recorded about 181,000 irregular crossings on the central Mediterranean route in 2016 and about 23,500 in 2018, after Italy began supporting Libya’s coastguard. They see this fall as evidence that cooperation with Libya works. Critics reply that it came at a cost, and point to UN reports of serious abuse of people returned to detention in Libya.",
-      "On **detention**, research and UN bodies have documented harm to children’s health and development. Governments point out that removal decisions often fail when people can’t be found. On externalization, courts have set limits in some cases, such as *Hirsi Jamaa v. Italy* (Lesson 6) and the UK Supreme Court’s Rwanda judgment.",
-      "Words matter too. “Pushback” (forcing people back across a border without hearing their claims) is a term used by NGOs, UN bodies and courts for practices they find unlawful. Governments sometimes describe the same events as preventing unauthorized entry. A fair account names the practice, says who described it, and reports any court findings.",
-      {h:"Your turn 3"},
-      "Choose one policy from this lesson. Write a balanced paragraph of 3–5 sentences about it in your notes. Check your text against this list:",
+    {h:"Labor movements", body:[
+      "Workers organized to change their conditions. A [[labor-union|labor union]] (or trade union) is an organization of workers that bargains with employers over wages and conditions and can call a strike. The [[labor-movement|labor movement]] is the wider effort of unions, parties and campaigns to improve workers’ lives.",
       {list:[
-        "It says what the policy is and when it started.",
-        "It gives one argument made in favor and one made against, and says who makes each.",
-        "It mentions one piece of evidence or one court decision.",
-        "It doesn’t present a contested claim as a fact (no “obviously”, no attacks on motives)."
+        "**Britain.** Laws called the Combination Acts banned unions until 1824. In 1834, six farm workers in Tolpuddle were sentenced to transportation to Australia for swearing an oath to join a union; after mass protests, they were pardoned. From 1838, the [[chartism|Chartist]] movement demanded the vote for all men and a secret ballot, collecting millions of signatures. In 1888, women and girls at a London match factory went on strike over pay, fines and dangerous chemicals, and won.",
+        "**Cooperatives.** In 1844, a group of workers in Rochdale, England, opened a shop owned by its members, which shared its profits among them. The cooperative movement spread worldwide.",
+        "**United States.** After a deadly clash at a labor rally in Haymarket Square, Chicago, in 1886, an international socialist congress in 1889 called for workers’ demonstrations on May 1. May Day became International Workers’ Day in many countries.",
+        "**Japan.** In 1886, women workers at silk mills in Kōfu stopped work over longer hours and lower pay, one of Japan’s first recorded strikes. Unions formed in the late 1890s, and the government restricted them with a police law in 1900."
       ]},
-      "A model answer is at the start of the next part."
+      "The Tolpuddle case in the opening scene shows a pattern. Unions were legal on paper, but courts and employers could still punish workers who organized.",
+      {fig:'<svg viewBox="0 0 340 330"><defs><marker id="e2u11-l9-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><rect class="d-rose" x="20" y="10" width="300" height="54" rx="10" stroke-width="2"/><text x="170" y="34" text-anchor="middle">A problem</text><text class="s" x="170" y="52" text-anchor="middle">long hours, child labor, accidents</text><rect class="d-gold" x="20" y="92" width="300" height="54" rx="10" stroke-width="2"/><text x="170" y="116" text-anchor="middle">Pressure</text><text class="s" x="170" y="134" text-anchor="middle">unions, strikes, petitions, reports</text><rect class="d-soft" x="20" y="174" width="300" height="54" rx="10" stroke-width="2"/><text x="170" y="198" text-anchor="middle">A law</text><text class="s" x="170" y="216" text-anchor="middle">for example, the Factory Act of 1833</text><rect class="d-sage" x="20" y="256" width="300" height="64" rx="10" stroke-width="2"/><text x="170" y="280" text-anchor="middle">Enforcement</text><text class="s" x="170" y="298" text-anchor="middle">inspectors; weak at first, so</text><text class="s" x="170" y="314" text-anchor="middle">pressure starts again</text><path class="d-ink" d="M170 66 L170 88" stroke-width="2" marker-end="url(#e2u11-l9-ar)"/><path class="d-ink" d="M170 148 L170 170" stroke-width="2" marker-end="url(#e2u11-l9-ar)"/><path class="d-ink" d="M170 230 L170 252" stroke-width="2" marker-end="url(#e2u11-l9-ar)"/></svg>', alt:"Four boxes joined by arrows going down. A problem: long hours, child labor and accidents. Pressure: unions, strikes, petitions and reports. A law, for example the Factory Act of 1833. Enforcement: inspectors, weak at first, so pressure starts again.", cap:"How many labor reforms came about. The cycle often repeated for decades."},
+      "Employers and governments often opposed unions with dismissals, police, courts and soldiers. Strikes could end in violence on both sides. Over time, most industrial countries legalized unions.",
+      {h:"The matchwomen’s strike, 1888"},
+      {table:[["Question","Answer"],["Where?","The Bryant & May match factory in Bow, East London"],["Who?","About 1,400 women and girls"],["Why?","Low pay, heavy fines for small faults, and white phosphorus, which caused a disfiguring bone disease of the jaw called “phossy jaw”"],["What set it off?","In June 1888 the writer Annie Besant published an article, “White Slavery in London”, about the factory. According to accounts of the strike, the company then pressed workers to deny her story, and they refused."],["Result","After about two weeks, the company agreed to end the fines and improve conditions, and the workers formed a union."]]},
+      "A British law of 1908 banned white phosphorus in matches from the start of 1911."
     ]},
-    {h:"Check Your turn 3", body:[
-      "**Answer to Your turn 3 (a model).** The UK–Rwanda plan, agreed in 2022, was meant to send some asylum seekers to Rwanda, which would decide their claims. The government argued it would deter dangerous Channel crossings and break smugglers’ business. Critics, including UNHCR, argued it shifted responsibility and risked people being sent on to danger. In November 2023 the UK Supreme Court found it unlawful on the evidence then available, because of that risk. A new government dropped the plan in July 2024."
+    {h:"Socialism and other responses", body:[
+      "People offered very different answers to the problems of industrial life. Political Science, Unit 17, compares these ideas in detail. Here is their history.",
+      {table:[["Response","Main idea","Example"],["[[utopian-socialism|Utopian socialism]]","Build model communities based on cooperation","Robert Owen’s mill village at New Lanark, Scotland (from 1800)"],["Marxist socialism","History is driven by conflict between classes. Workers will replace capitalism with shared ownership","Marx and Engels, *The Communist Manifesto* (1848); Marx, *Capital*, volume 1 (1867)"],["Anarchism","Abolish the state as well as capitalism","Pierre-Joseph Proudhon; Mikhail Bakunin"],["[[social-democracy|Social democracy]]","Reform capitalism through elections, unions and laws","Germany’s Social Democratic Party, which became a mass party by the 1890s"],["Christian social teaching","Owners and workers have duties to each other; workers may form unions","Pope Leo XIII, *Rerum Novarum* (1891)"],["Liberal and conservative reform","Keep capitalism but regulate it and insure workers","Factory Acts; Bismarck’s health (1883), accident (1884) and old-age (1889) insurance in Germany"]]},
+      "Supporters of [[socialism]] saw it as a way to end exploitation and share the wealth that industry created. Critics argued that shared ownership would weaken the reasons to work hard and give too much power to the state. To many people, the [[communism|communist]] states of the 20th century later seemed to confirm this (Unit 12). Supporters of social democracy argued that reform could combine markets with security for workers.",
+      "Otto von Bismarck, Germany’s chancellor, was openly opposed to the socialists. He introduced [[social-insurance|social insurance]] partly to win workers away from them. His programs became a model for welfare systems in many countries.",
+      {key:"Many rights that workers in many countries take for granted, such as limits on hours, bans on child labor and accident insurance, were won through long struggles in this period."}
     ]},
-    {h:"Common mistakes", body:[
-      {table:[["Common mistake","Closer to the truth"],["Immigration detention is a criminal sentence.","It is an administrative measure; international guidance says it should be a last resort."],["Externalization obviously stops dangerous journeys.","Studies disagree: some find falls on one route, others find people move to riskier routes."],["Naming a securitizing move proves the policy is wrong.","It shows the framing; you still need to check the evidence."],["Only Europe and Australia use these policies.","Externalization and detention are found in many regions."]]}
+    {h:"Where you’ll see this: at work today", body:[
+      {table:[["What you see","Where it comes from"],["May Day or Labor Day holidays","The campaigns for an eight-hour day in the 1880s, and the call of 1889"],["Limits on working hours, paid leave and weekends","Rights won step by step through laws and union bargaining, as in this lesson"],["Social insurance on a pay slip","Health, accident and pension contributions, a model that began with Bismarck’s laws in the 1880s"],["News about child labor","The ILO and UNICEF estimated that 160 million children were in child labor at the start of 2020."]]},
+      "When you see a very cheap product, it is fair to ask the question that factory inspectors asked in 1833: who made it, and under what conditions?"
+    ]},
+    {h:"Common misconceptions", body:[
+      {table:[["Misconception","Closer to the truth"],["Child labor began with factories.","Children always worked, but factories made their work longer, more dangerous and separate from their families."],["The first labor laws ended child labor.","The 1833 Act still allowed nine-year-olds to work nine hours, and enforcement was weak."],["All socialists wanted the same thing.","Socialists of different kinds, and anarchists, disagreed sharply about goals and methods."],["Only socialists supported social insurance.","Bismarck, a conservative opponent of socialism, created Germany’s system."],["Historians agree that workers were worse off.","The standard of living debate continues; the answer depends on the period and the group."]]}
     ]},
     {h:"Key terms", body:[
-      {terms:["border-securitisation","externalisation","immigration-detention"]}
+      {terms:["child-labor","labor-union","labor-movement","chartism","utopian-socialism"]}
     ]}
    ],
    try:[
-    {id:"e2u11-l1-x7", after:1, type:"mcq", q:"A newspaper column calls arriving asylum seekers “an invasion” and demands an emergency military response. Using the idea of securitization, what is happening?", options:[
-      {t:"The writer is framing migration as a threat to survival.", ok:true, why:"Right. The aim is to justify extraordinary measures. That is the core move of securitization: emergency language that makes unusual measures seem necessary. Spotting it doesn’t settle whether any policy is right or wrong."},
-      {t:"The writer is giving a neutral statistical description of arrivals.", why:"Words like “invasion” and calls for emergency action frame the issue; they are not neutral statistics."},
-      {t:"The writer is applying the 1951 Refugee Convention.", why:"The Convention defines refugees and their rights; it says nothing about invasions."},
-      {t:"The writer is describing a visa waiver.", why:"Visa waivers are about travel without visas, unrelated to this framing."}
+    {id:"e2u11-l9-x1", after:2, type:"number", q:"A 12-year-old mill worker in 1830 works 13 hours a day, six days a week. The 1833 Act limits children of this age to nine hours a day. How many fewer hours per week would the child work under the Act?", answer:24, tol:0.1, unit:"hours", why:"Daily difference: 13 − 9 = 4 hours. Weekly: 4 × 6 = 24 hours.", wrongs:[{v:4, tol:0.1, why:"4 is the daily difference. Multiply by six working days."},{v:54, tol:0.1, why:"54 is the weekly total under the Act (9 × 6), not the difference."},{v:28, tol:0.1, why:"It looks as if you multiplied by seven. The example uses six working days."}]},
+    {id:"e2u11-l9-x2", after:2, type:"mcq", q:"What did the UK Factory Act of 1833 require, according to the National Archives?", options:[
+      {t:"No child under 16 could work in a factory.", why:"The minimum age in textile mills was nine."},
+      {t:"No child under nine, and nine hours a day for ages 9 to 13.", ok:true, why:"Right. It also required two hours of school a day and created four inspectors."},
+      {t:"An eight-hour day for all workers.", why:"The eight-hour day was a later demand of labor movements."},
+      {t:"A ban on women working underground.", why:"That was the Mines Act of 1842."}
     ]},
-    {id:"e2u11-l1-x6", after:1, type:"spot", q:"Oluwaseun wrote this summary of the unit so far. Tap each claim that is **inaccurate or misleading**.", ask:"inaccurate or misleading", parts:[
-      {t:"Controlling entry is closely tied to a state’s sovereignty,", flag:false, why:"Accurate: deciding who enters is a classic sovereign power."},
-      " but ",
-      {t:"international law sets some limits, such as the ban on returning refugees to persecution.", flag:false, why:"Accurate: non-refoulement is a key limit on border control."},
-      " ",
-      {t:"Once you hold a visa, the border officer must let you in.", flag:true, why:"Misleading. In most countries a visa lets you travel and ask; the officer at the border still decides."},
-      " ",
-      {t:"Today much control happens before travel, for example when airlines check documents.", flag:false, why:"Accurate: carrier checks extend the border far beyond the line."},
-      " ",
-      {t:"Passport rankings are official figures published by the UN every year.", flag:true, why:"Inaccurate. Private companies publish them, with differing methods."},
-      " ",
-      {t:"Describing migration mainly as a security threat is called securitization.", flag:false, why:"Accurate: that is the term from international relations, applied to borders as border securitization."}
+    {id:"e2u11-l9-x3", after:4, type:"match", q:"Match each event with its place in labor history.", pairs:[
+      ["Tolpuddle, 1834","Farm workers sentenced to transportation for joining a union","Mass protests won them a pardon."],
+      ["Rochdale, 1844","A shop owned by its members, which shared its profits","The start of the modern cooperative movement."],
+      ["Haymarket, Chicago, 1886","A deadly clash at a labor rally, later remembered on May Day","An international socialist congress in 1889 called for May 1 demonstrations."],
+      ["Kōfu, 1886","Women silk workers stopped work over hours and pay","One of Japan’s first recorded strikes."],
+      ["London, 1888","Women and girls at a match factory struck and won","They protested pay, fines and dangerous chemicals."]
     ]},
-    {id:"e2u11-l10-x1", after:3, type:"sort", q:"Sort each invented policy: externalization, detention, or neither?", buckets:["Externalization","Immigration detention","Neither"], items:[
-      {t:"A country pays a neighbor’s coastguard to stop boats from leaving.", b:0, why:"Acting beyond its own border to prevent departures: externalization."},
-      {t:"People whose claims were refused are held in a closed center until their flights home.", b:1, why:"Holding people for a migration reason, here removal: immigration detention."},
-      {t:"Asylum claims are handled in centers in another country, run by the destination state.", b:0, why:"Offshore processing is a form of externalization."},
-      {t:"New arrivals are kept in a guarded center while their identity is checked.", b:1, why:"Holding people to check identity is immigration detention, even if it is short."},
-      {t:"A country offers 2,000 resettlement places to refugees in a neighboring region.", b:2, why:"Resettlement opens a legal route; it doesn’t stop arrivals or hold anyone."}
+    {id:"e2u11-l9-x4", after:5, type:"sort", q:"Which response to industrial society does each statement fit best?", buckets:["Marxist socialism","Social democracy","Conservative or liberal reform"], items:[
+      {t:"Class conflict will lead workers to replace capitalism with common ownership.", b:0, why:"This is the core of Marx and Engels’s argument."},
+      {t:"History is the history of class struggles.", b:0, why:"This idea opens *The Communist Manifesto*."},
+      {t:"Win elections and pass laws to reform capitalism step by step.", b:1, why:"Social democrats chose reform through elections and unions."},
+      {t:"Use unions and a workers’ party in parliament to win better conditions.", b:1, why:"This was the strategy of parties like Germany’s SPD."},
+      {t:"Introduce state accident insurance to win workers away from socialism.", b:2, why:"This was Bismarck’s aim in the 1880s."}
     ]},
-    {id:"e2u11-l10-x2", after:3, type:"mcq", q:"What does “alternatives to detention” mean?", options:[
-      {t:"Ways to track people in a migration procedure without locking them up", ok:true, why:"Right. Examples are reporting and case management. Alternatives range from registration and regular reporting to case management with a caseworker."},
-      {t:"Moving people to a prison instead of a migration center", why:"That is still detention, in a different building."},
-      {t:"Letting everyone stay permanently without any procedure", why:"Alternatives keep the procedure going; they change how people are kept in touch with it."},
-      {t:"Sending people to another country so that they can be detained there instead", why:"That would be a form of externalization combined with detention, not an alternative to it."}
+    {id:"e2u11-l9-x5", after:5, type:"mcq", q:"Why did Otto von Bismarck introduce social insurance in Germany in the 1880s?", options:[
+      {t:"Because he was the leader of Germany’s socialist party and wanted to put its program into law", why:"He was a conservative and an opponent of the socialists."},
+      {t:"Partly to win workers’ loyalty away from the socialists", ok:true, why:"Right. He combined laws against socialists with insurance for workers."},
+      {t:"Because the Communist Manifesto required it", why:"The Manifesto was a political pamphlet, not a law, and Bismarck opposed its ideas."},
+      {t:"Because Britain forced Germany to do it", why:"Germany acted first; its system became a model for others."}
     ]},
-    {id:"e2u11-l4-x6", after:4, type:"spot", q:"Fatima wrote this paragraph for a debate club. Tap each sentence that **takes a side or states a contested claim as fact**, rather than describing.", ask:"takes a side or overstates", parts:[
-      {t:"Externalization means acting outside a state’s own borders to prevent or manage arrivals.", flag:false, why:"A neutral definition."},
-      " ",
-      {t:"Examples include the EU–Turkey Statement of 2016 and Australia’s offshore processing.", flag:false, why:"Accurate, dated examples."},
-      " ",
-      {t:"It obviously stops all dangerous journeys.", flag:true, why:"Overstated and one-sided. Researchers disagree about how much such policies stop journeys."},
-      " ",
-      {t:"Critics argue it shifts responsibility to poorer countries.", flag:false, why:"Neutral reporting of a position, attributed to “critics”."},
-      " ",
-      {t:"Anyone who supports it simply doesn’t care about refugees.", flag:true, why:"Takes a side and attacks motives. Supporters give reasons (deterring smuggling, orderly control) that a fair account should state."},
-      " ",
-      {t:"UNHCR says detention of asylum seekers should be a last resort.", flag:false, why:"Accurate and attributed (UNHCR Detention Guidelines, 2012)."}
-    ]}
+    {id:"e2u11-l9-x6", after:7, type:"explain", q:"Choose two responses to industrial society from this lesson. Explain fairly how each saw the problem and what it proposed, and give one criticism of each.", size:"4–6 sentences", model:"Marxist socialists saw the problem as class exploitation: owners of capital profited from workers who had only their labor to sell. They proposed replacing capitalism with common ownership. Critics argued this would weaken incentives and concentrate power in the state. Social democrats agreed that workers needed protection but wanted to reform capitalism through elections, unions and laws. Critics on the left said this left the system of ownership unchanged, while critics on the right said regulation and taxes would slow growth.", points:["Describes each response as its supporters saw it","States what each proposed","Gives a fair criticism of each","Avoids saying one response was simply right"]}
    ],
    apply:{
-    intro:"Look at one real policy from both sides. You can stop after either task and come back later.",
+    intro:"These tasks use free archives and your own surroundings.",
     tasks:[
-     {t:"Map the arguments on one policy", how:[
-       "Pick one policy named in this lesson.",
-       "Find one source that supports it, such as a government statement, and one that criticizes it, such as a statement by UNHCR or an NGO.",
-       "Write each side’s main argument and the evidence it gives, without choosing a winner."
-     ], write:"Policy… Supporting source and argument… Critical source and argument… What each one shows…"},
-     {t:"Spot the framing in one border story", how:[
-       "Find one recent news story about a border anywhere in the world.",
-       "List the words used to describe the people crossing and the border itself.",
-       "Note whether the story uses security words (threat, invasion, defense) or other frames (rights, work, family), and whose voices are quoted."
-     ], write:"The story… Words used… Frame… Voices quoted… Voices missing…"}
+     {t:"Read a primary source about factory work", how:[
+       "Find the UK National Archives page on the 1833 Factory Act. A scanned report on factory children from the 1830s also works.",
+       "Read one short extract, such as a witness statement.",
+       "Answer: who is speaking, to whom, when and why? What might they have left out?"
+     ], write:"Source… speaker… audience… date… purpose… what might be missing…"},
+     {t:"Find a trace of labor history near you", how:[
+       "Look for one public trace of labor history, near you or online. It could be a May Day event, a union’s history page, a monument, a street name or a museum display.",
+       "Note when it was created and what event or person it remembers.",
+       "Note whose story it tells, and whose it leaves out."
+     ], write:"Trace… created when… what it remembers… whose story it tells… whose it leaves out…"}
     ],
-    proof:"A two-sided summary of one policy with its sources, and one border story with its framing and voices listed."
+    proof:"Notes on one primary source about factory work (speaker, audience, purpose, gaps) and on one public trace of labor history."
    },
    read:[
-    {book:"imis", where:"Chapter 20 “Migration Governance”", note:"Optional: how states cooperate, and compete, over who manages migration and refugee movements."},
-    {book:"imis", where:"Chapter 12 “Irregular Migration”", note:"Optional: how control policies and irregular migration shape each other."}
-   ]
+    {book:"owh2", where:"Chapter 10 “Life and Labor in the Industrial World”, sections 10.2 “Life in the Industrial City” and 10.5 “Regulation, Reform, and Revolutionary Ideologies”", note:"Read it after this lesson. Section 10.5 covers unions, socialism and reform."},
+    {book:"soc", where:"Chapter 18 “Work and the Economy”, section 18.1 “Economic Systems”", note:"Sociology’s view of capitalism and socialism, used in Unit 4."}
+   ],
+   sources:[{t:"UK National Archives, 1833 Factory Act (education resource with the Act)", url:"https://www.nationalarchives.gov.uk/education/resources/1833-factory-act/"},{t:"Feinstein, C. H. (1998), Pessimism Perpetuated: Real Wages and the Standard of Living in Britain during and after the Industrial Revolution, Journal of Economic History 58(3): 625–658", url:"https://ideas.repec.org/a/cup/jechis/v58y1998i03p625-658_02.html"},{t:"The Gazette (The National Archives, UK), The Tolpuddle Martyrs: the origins of trade unionism", url:"https://thegazette.co.uk/all-notices/content/100553"},{t:"US Social Security Administration, Historian’s Office: Otto von Bismarck", url:"https://ssa.gov/history/ottob.html"},{t:"ILO and UNICEF (2021), Child Labour: Global Estimates 2020, Trends and the Road Forward", url:"https://www.ilo.org/publications/major-publications/child-labour-global-estimates-2020-trends-and-road-forward"},{t:"OpenStax (2022), World History Volume 2, 10.5 Regulation, Reform, and Revolutionary Ideologies", url:"https://openstax.org/books/world-history-volume-2/pages/10-5-regulation-reform-and-revolutionary-ideologies"}]
   },
-  /* ===================== LESSON 10 · Migrant workers ===================== */
-  {id:"e2u11-l5", title:"Migrant workers: rights on paper and in practice", minutes:70,
-   hook:{q:"The UN Migrant Workers Convention (1990) has 60 states parties. Which kind of country are most of them?", options:["Countries that people mainly leave (countries of origin)","The main destination countries in Western Europe and North America","The Gulf states","Every member of the European Union"], answer:0, reveal:"**Mostly countries of origin**, such as Mexico, the Philippines and Ghana. None of the main destination countries in Western Europe, North America or the Gulf has ratified it. This lesson looks at the agreements that cover migrant workers, why so few destination countries join, and how sponsorship systems tie workers to employers."},
+  /* ===================== LESSON 10 · Nationalism and new nation-states ===================== */
+  {id:"e2u11-l10", title:"Nationalism and the making of nation-states", minutes:85,
+   hook:{q:"The Kingdom of Italy was proclaimed in 1861. By linguists’ estimates, about what share of its people spoke standard Italian in daily life?", options:["Almost everyone","About three quarters","About half","Only a small minority"], answer:3, reveal:"**Only a small minority.** The linguist Tullio De Mauro estimated about 2.5 percent; others estimate up to about 10 percent. Most people spoke regional languages and dialects. Nations are often imagined as ancient and natural, but many were built in the 1800s, through schools, armies, newspapers and wars. This lesson looks at how that happened in Europe, Asia, Africa and the Americas."},
    goals:[
-     "Describe the Global Compact for Migration (2018): what it is, how it was adopted and what it is not",
-     "Name the main ILO conventions and the 1990 UN Migrant Workers Convention, and explain why few destination states ratify it",
-     "Explain how employer sponsorship systems such as kafala work, and describe dated reforms",
-     "Work out how long a recruitment debt takes to repay"
+     "Define nation, nationalism and nation-state, and describe the main debate about how old nations are",
+     "Explain how Italy and Germany each became one state. Explain how nationalism weakened empires that ruled many peoples",
+     "Describe how nations were built, and how movements for them grew, outside Europe. Use Japan, the Philippines, India and Egypt",
+     "Explain how nationalism could both free peoples and exclude minorities"
    ],
    learn:[
-    {h:"Most migrants move for work", body:[
-      {lead:"Behind most migration statistics are workers: nurses, builders, farm workers, cooks, carers and engineers."},
-      "The International Labour Organization (ILO), a UN agency, estimated that **167.7 million** international migrants were in the labor force in 2022. That is about 4.7 percent of all workers in the world. About two-thirds of them (68.4 percent) worked in high-income countries (ILO, December 2024). Migrant workers are especially common in care work, construction, farming, domestic work and hotels and restaurants.",
-      "A **share of the labor force** tells you how important migrant workers are in one country. Divide the number of migrant workers by the number of all workers, and multiply by 100.",
+    {h:"A poem in a lamp", body:[
+      {lead:"In late December 1896, while he was held in Fort Santiago, Manila, José Rizal wrote a farewell poem."},
+      "A Spanish colonial court had found him guilty of rebellion, sedition and conspiracy. He was to be shot within days.",
+      "Rizal was a doctor and a writer. His novels criticized Spanish rule and the power of the friars in the Philippines. He had called for reform, not armed revolt, but the colonial government blamed him for the revolution that began that year.",
+      "He hid the poem inside a small alcohol stove, which was given to his family. On December 30, a firing squad of the Spanish colonial army executed him at Bagumbayan, the field now called Rizal Park.",
+      "The untitled poem became known as *Mi último adiós* (“My Last Farewell”). In it, he says goodbye to his homeland.",
+      "His death made him a national symbol. This lesson asks how nations were imagined and built in the 1800s, in Europe and beyond."
+    ]},
+    {h:"Nations, nationalism and a debate", body:[
+      {lead:"A nation is a large group of people who see themselves as one community. Nationalism is the belief that such a nation should govern itself."},
+      "International Relations, Unit 21, defined a [[nation]], [[nationalism]] and the [[nation-state]]: a state whose borders match one nation. In practice, few states fit that ideal exactly.",
+      "How old are nations? Scholars disagree. **Modernists**, such as Ernest Gellner and Benedict Anderson (both writing in 1983), argue that nations are modern. They grew with industry, mass schooling and printed newspapers in shared languages. Anderson called nations [[imagined-community|imagined communities]]: members will never meet most of their fellow members, yet they feel connected. Others, such as Anthony D. Smith, argue that many modern nations grew from older ethnic communities, myths and memories. International Studies, Unit 6, explains this debate in {{theories-of-nationalism|more depth}}.",
       {h:"Your turn 1"},
-      "An invented country has **2,400,000** workers, of whom **360,000** are international migrants. What share of its workers are migrants? The answer is at the start of the next part.",
-      "Use a calculator or the practice sheet. If the sheet isn’t empty, tap **Clear the sheet** twice. Tap A1, type `360000` and tap **Enter**. In A2 type `2400000` and tap **Enter**. In A3 type `=A1/A2*100` and tap **Enter**. When you’re done, tap **‹ Back to the lesson** to come back to this card.",
-      {lab:"practice", t:"Your turn 1: migrant share of workers (practice sheet)"}
+      "List three things that make people feel part of a nation today, such as a flag or a national sports team. For each, guess when it was created. Keep the list for the next parts."
     ]},
-    {h:"The Global Compact for Migration", body:[
-      "**Answer to Your turn 1.** 360,000 ÷ 2,400,000 × 100 = **15%**. About one worker in seven is a migrant.",
-      "Think of neighbors who agree on a shared plan for their street. No one is forced to sign, and nobody enforces it. But everyone knows what was promised and can be reminded of it. That is roughly what a global compact is.",
-      "The [[global-compact-migration|Global Compact for Safe, Orderly and Regular Migration]] (GCM) was the first agreement negotiated by UN member states on international migration in all its forms. It was adopted at a conference in Marrakech, Morocco, on December 10, 2018. The UN [[general-assembly|General Assembly]] endorsed it on December 19, 2018: 152 votes in favor, 5 against and 12 abstentions. The five against were the Czech Republic, Hungary, Israel, Poland and the United States.",
-      "It sets out **23 objectives**. They range from better data and fair recruitment to saving lives, fighting [[migrant-smuggling|smuggling]] and [[human-trafficking|trafficking]], and cheaper remittances. It says plainly that it is **not legally binding**, and it confirms each state’s right to set its own migration policy. States review progress at the **International Migration Review Forum**, every four years (2022, and May 2026).",
-      "**Supporters** say it gives a shared language and framework for an issue no state can manage alone. **Critics** in some countries argued it could limit national control; its text says it doesn’t. Others argue the opposite: that a non-binding text is too weak to protect migrants."
-    ]},
-    {h:"Treaties that protect migrant workers", body:[
-      {table:[["Instrument","Year","What it does"],["ILO Convention 97, Migration for Employment","1949","Equal treatment with nationals on pay and conditions for lawfully resident migrant workers"],["ILO Convention 143, Migrant Workers","1975","Action against abusive migration conditions; equal opportunity"],["ILO Convention 189, Domestic Workers","2011","Labor rights for domestic workers, many of them migrants"],["UN Migrant Workers Convention","Adopted 1990, in force 2003","Human rights of all migrant workers and families, including those in an irregular situation"]]},
-      "The UN’s [[migrant-workers-convention|Migrant Workers Convention]] was adopted on December 18, 1990, a date now marked as International Migrants Day. It came into force on July 1, 2003. Part III lists rights for **all** migrant workers, whatever their status. Examples are protection from forced labor, and the rule that only authorized officials may take away identity documents. Part IV adds rights for those with regular status.",
-    ]},
-    {h:"Why few destination states ratify it", body:[
-      "Its [[ratification]] pattern is striking. As of November 2026 the UN Treaty Collection lists **60** states parties; the most recent were Côte d’Ivoire (2023) and Zimbabwe (2024). Almost all are mainly countries of origin, such as Mexico, the Philippines, Sri Lanka, Morocco, Ghana and Indonesia. Few of the main destination countries in Europe, North America, the Gulf or East Asia have joined.",
-      "Researchers who asked governments why have heard the same reasons again and again. Supporters of the Convention have answers to each. Here they are side by side, as each side puts them.",
-      {table:[["Reason given for not ratifying","Reply by supporters"],["It would limit the state’s control over who enters and stays.","Article 79 says each state still sets its own rules on admitting migrant workers."],["It gives rights to people in an irregular situation, which could reward irregular entry.","Article 35 says it doesn’t require any state to give those people legal status. It protects basic rights, such as freedom from forced labor."],["Other human rights treaties already protect migrants, so it isn’t needed.","It mostly spells out how those existing rights apply to migrants, which makes them clearer."],["It is long and complex, and would cost a lot to put into practice.","Many of its duties are ones states already have under other treaties."]]},
-      {key:"Most states parties are countries of origin. Destination states mostly give reasons of control, cost and the rights of people in an irregular situation; supporters reply that the treaty adds little that is new."},
-      {h:"Your turn 2"},
-      "Here are four statements in different words from the table. In your notes, sort them into **reasons given for not ratifying** and **replies by supporters**. Then write which reason each reply answers. The answer is at the start of the next part.",
-      {ol:[
-        "“If we join, we lose the final say on which workers we let in.”",
-        "“Nothing in it forces a country to give legal status to someone who entered without permission.”",
-        "“Granting rights to undocumented workers would encourage more people to come without permission.”",
-        "“The treaty keeps each country’s power to decide whom it admits.”"
-      ]}
-    ]},
-    {h:"Tied to one employer: kafala", body:[
-      "**Answer to Your turn 2.** Reasons given for not ratifying: (1) and (3). Replies by supporters: (2) and (4). Reply (4) answers reason (1): states keep control of admission. Reply (2) answers reason (3): the treaty doesn’t give legal status to people in an irregular situation.",
-      "In many countries, temporary work visas tie a worker to one employer. The worker can’t easily change jobs, and losing the job can mean losing the right to stay. Researchers study these **employer-tied visas** in many regions, from seasonal farm work schemes to skilled-worker visas.",
-      "The best-known example is [[kafala]], Arabic for sponsorship. It has been used in the Gulf states and in Jordan and Lebanon. A worker’s legal residence depends on a sponsor, usually the employer. In its classic form, the worker needed the employer’s permission to change jobs or even to leave the country. Domestic workers were often outside labor law altogether.",
-      "Human rights groups and the ILO have linked the system to risks such as unpaid wages, passports being taken away and forced labor. Governments and employers have pointed to its role in organizing a very large temporary workforce."
-    ]},
-    {h:"Reforms, and the cost of recruitment", body:[
-      "Several states have reformed kafala:",
+    {h:"After the French Revolution", body:[
+      "The French Revolution claimed that sovereignty belonged to “the nation”, not to a king. Napoleon’s armies then conquered much of Europe. Resistance to French rule, in Spain, the German states and Russia, strengthened national feeling.",
+      "Writers such as Johann Gottfried Herder argued that each people had its own language, songs and character, which deserved to be preserved. Scholars collected folk tales and wrote national histories.",
       {list:[
-        "**Qatar** removed exit permits for most workers in stages. On August 30, 2020, it adopted laws letting workers change jobs without a “no objection certificate” from their employer. The laws also set a minimum wage of 1,000 riyals a month plus food and housing allowances, which took effect in 2021. The ILO said this in effect dismantled kafala. Rights groups have continued to report problems with enforcement.",
-        "**Saudi Arabia** began a Labour Reform Initiative in March 2021. It let many private-sector workers change jobs and travel without their employer’s permission, but not domestic workers at first. Further changes, described in the media as ending kafala, were announced in October 2025. Rights groups said implementation would be the test."
+        "**Greece** fought for independence from the Ottoman Empire from 1821. Britain, France and Russia intervened, and they recognized an independent Greek state in 1830.",
+        "**Serbia** won self-rule within the Ottoman Empire in stages from 1815, and full independence in 1878.",
+        "In **1848**, revolutions broke out in France, the German states, the Austrian Empire and the Italian states. Many demanded constitutions and national rights. Most were defeated within a year, but they spread national ideas widely. Historians call them the [[revolutions-of-1848|revolutions of 1848]]."
       ]},
-      {warn:"Before you repeat a claim that a country has “abolished kafala”, check three things: the date, the official source, and which workers are covered, including domestic workers."},
-      "Many workers pay large fees to recruitment agents before they leave home, and start work in debt. The ILO’s **fair recruitment** principles say workers should not be charged recruitment fees: the employer should pay.",
-      {ex:"Kenji pays a recruitment agent a fee of $1,500.\nAfter food and rent, he can save $150 a month from his wage.\nMonths to repay: 1,500 ÷ 150 = 10 months of saving before he earns anything for his family.", label:"Example: a recruitment debt", mono:true},
-      {h:"Your turn 3"},
-      "Sione pays a fee of **$2,000** and can save **$160** a month. How many months will it take him to repay the fee? The answer is at the start of the next part.",
-      "Use a calculator or the practice sheet. If the sheet isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=2000/160` and tap **Enter**. When you’re done, tap **‹ Back to the lesson** to come back to this card.",
-      {lab:"practice", t:"Your turn 3: months to repay a recruitment fee (practice sheet)"}
+      {h:"Collecting a nation’s stories: the Brothers Grimm"},
+      {table:[["Question","Answer"],["Who?","Jacob and Wilhelm Grimm, scholars of language in the German states"],["What?","*Children’s and Household Tales*, a collection of folk tales, first published in 1812"],["Why?","They wanted to preserve old German stories and to study the history of German poetry."],["How did it grow?","The first volume had 86 tales. The last edition in their lifetime (1857) had more than 200."]]},
+      "Many of the tales were also told in other versions across Europe. So even a “national” collection had international roots."
     ]},
-    {h:"Check Your turn 3", body:[
-      "**Answer to Your turn 3.** 2,000 ÷ 160 = **12.5** months: more than a year of savings before he can send anything home."
+    {h:"Making Italy and Germany", body:[
+      "In 1815, the Italian peninsula and the German-speaking lands were divided into many states. By 1871, each was one state. Both were unified mainly by one strong kingdom, through diplomacy and war.",
+      {table:[["","Italy","Germany"],["Leading state","Kingdom of Piedmont-Sardinia","Kingdom of Prussia"],["Key leaders","Giuseppe Mazzini (ideas), Count Cavour (diplomacy), Giuseppe Garibaldi (volunteer army)","Otto von Bismarck, Prussia’s chief minister"],["Wars","With Austria (1859, 1866); Garibaldi’s campaign in the south (1860)","With Denmark (1864), Austria (1866), France (1870–71)"],["New state","Kingdom of Italy, proclaimed March 17, 1861; Rome added in 1870","German Empire, proclaimed January 18, 1871 at Versailles"]]},
+      "Unification was the beginning, not the end. The new states then worked at [[nation-building]]: creating a shared national identity through schools, a national language, army service, railways, flags, anthems and holidays. An Italian politician is often quoted as saying, “We have made Italy; now we must make Italians.” Historians note that the exact wording is uncertain, but the idea describes what governments set out to do.",
+      {ex:"Claim: “Germany is an ancient nation that finally won its own state in 1871.”\n\n1. Look for what is old: German-speaking peoples, shared literature and some shared history go back centuries.\n2. Look for what is new: before 1871 there were dozens of German states. Many Germans lived in Austria, which was left out. Many people inside the new empire, such as Poles and Danes, did not see themselves as German.\n3. Write a careful sentence: “The German Empire of 1871 united many German-speaking states under Prussia. It drew on older cultural ties, but its borders and its national identity were shaped by Bismarck’s wars and by later nation-building.”\n\nCommon mistake: treating today’s borders as natural or ancient.", label:"Example: how old is a nation?"}
     ]},
-    {h:"Common mistakes", body:[
-      {table:[["Common mistake","Closer to the truth"],["The Global Compact for Migration forces countries to accept migrants.","It is non-binding and confirms each state’s right to set its own policy."],["Most destination countries have ratified the UN Migrant Workers Convention.","Its 60 parties (November 2026) are mostly countries of origin."],["Employer-tied visas exist only in the Gulf.","Many countries in many regions tie some work visas to one employer."],["A reform on paper means the problem is solved.","Check enforcement, and which workers the reform covers."]]}
-    ]},
-    {h:"Key terms", body:[
-      {terms:["global-compact-migration","migrant-workers-convention","kafala"]}
-    ]}
-   ],
-   try:[
-    {id:"e2u11-l5-x1", after:1, type:"mcq", q:"Which statement about the Global Compact for Migration is accurate?", options:[
-      {t:"It has 23 objectives and is not legally binding.", ok:true, why:"Right. It was adopted in Marrakech in December 2018 and confirms states’ right to set their own migration policy. The General Assembly endorsed it on December 19, 2018, by 152 votes to 5, with 12 abstentions."},
-      {t:"It is a binding treaty that obliges states to admit a quota of migrants.", why:"It is non-binding and sets no admission quotas."},
-      {t:"It was adopted unanimously by every UN member.", why:"Five states voted against and twelve abstained."},
-      {t:"It only covers refugees.", why:"Refugees have their own compact; the GCM covers migration in all its forms."}
-    ]},
-    {id:"e2u11-l5-x2", after:2, type:"match", q:"Match each instrument to what it is best known for.", pairs:[
-      ["ILO Convention 189 (2011)","Labor rights for domestic workers","Many domestic workers are migrants, and many were outside labor law."],
-      ["UN Migrant Workers Convention (1990)","Rights for all migrant workers and families, including those in an irregular situation","60 states parties as of November 2026, mostly countries of origin."],
-      ["ILO Convention 97 (1949)","Equal treatment with nationals for lawfully resident migrant workers","One of the oldest migrant worker treaties."],
-      ["Global Compact for Migration (2018)","23 non-binding objectives, reviewed every four years","Its review forum met in 2022 and 2026."]
-    ]},
-    {id:"e2u11-l5-x3", after:5, type:"spot", q:"Kenji wrote these notes on sponsorship systems. Tap each claim that is **inaccurate or not supported**.", ask:"inaccurate or unsupported", parts:[
-      {t:"Under kafala, a worker’s legal residence is tied to a sponsor, usually the employer.", flag:false, why:"Accurate: that is how the system works."},
-      " ",
-      {t:"Employer-tied work visas exist only in the Gulf.", flag:true, why:"Inaccurate. Many countries in many regions have work visas that tie a worker to one employer for a time."},
-      " ",
-      {t:"In 2020 Qatar adopted laws letting workers change jobs without a no objection certificate.", flag:false, why:"Accurate: Law No. 19 of 2020, adopted on August 30, 2020."},
-      " ",
-      {t:"Since then, no rights group has reported any problems in Qatar.", flag:true, why:"Not supported. Rights groups have continued to report problems with enforcement."},
-      " ",
-      {t:"Saudi Arabia’s 2021 Labour Reform Initiative did not cover domestic workers at first.", flag:false, why:"Accurate: domestic workers were left out of the 2021 changes."}
-    ]},
-    {id:"e2u11-l5-x9", after:5, type:"number", q:"Ana pays a recruitment fee of $1,200 and can save $150 a month from her wage. How many months of saving does it take to repay the fee?", answer:8, tol:0, unit:"months", why:"1,200 ÷ 150 = **8** months.", wrongs:[
-      {v:0.125, tol:0.001, why:"That divides the wrong way round (150 ÷ 1,200). Divide the fee by the monthly saving."},
-      {v:1050, tol:0, why:"That subtracts (1,200 − 150). Divide to find how many months of $150 fit into $1,200."},
-      {v:12, tol:0, why:"That is the number of months in a year. Work it out from the fee and the saving: 1,200 ÷ 150."}
-    ], hint2:"Months = fee ÷ monthly saving."},
-    {id:"e2u11-l5-x8", after:5, type:"explain", q:"Under kafala, a worker’s legal residence is tied to one employer. Explain why this can put migrant workers at risk. Also explain how recent reforms have tried to reduce that risk.", size:"4–5 sentences", model:"Under kafala, a sponsorship system in Gulf states, Jordan and Lebanon, a worker’s residence depends on a sponsor, usually the employer. The worker can’t easily change jobs, and losing the job can mean losing the right to stay. So the employer holds great power and the worker has little bargaining power. Human rights groups and the ILO have linked the system to risks such as unpaid wages, passport confiscation and forced labor. Governments and employers point to its role in organizing a large temporary workforce. Reforms target the tie itself. Qatar’s 2020 laws let workers change jobs without their employer’s permission, though rights groups still report problems with enforcement.", points:["Explains that residence depends on the employer", "Explains why that creates a power imbalance", "Attributes the risks to human rights groups and the ILO, and notes the other view", "Gives a dated reform with a caveat about enforcement"]}
-   ],
-   apply:{
-    intro:"Use free official tools to look at migrant workers’ rights. You can stop after either task and come back later.",
-    tasks:[
-     {t:"Check a ratification", how:[
-       "Search the UN Treaty Collection for the International Convention on the Protection of the Rights of All Migrant Workers. Or search the ILO’s NORMLEX database for Convention 189.",
-       "Find whether one country you know has ratified it, and when.",
-       "Write one reason a country might ratify, and one reason it might not, from what you have learned."
-     ], write:"Instrument… Country… Ratified? When?… A reason to ratify… A reason not to…"},
-     {t:"Look up one migration statistic properly", how:[
-       "Find one figure about migrant workers in a news story.",
-       "Trace it back to the original source (ILO, IOM or a national statistics office).",
-       "Note the exact figure, the year it refers to and the year it was published. Did the news story report it correctly?"
-     ], write:"Figure in the news… Original source… Year it refers to… Year published… Reported correctly?…"}
-    ],
-    proof:"One ratification, checked, with a reason for and against, and one statistic traced to its original source."
-   },
-   read:[
-    {book:"imis", where:"Chapter 7 “Labour Migration”", note:"Save it for when you finish this lesson: it explains the research on labor migration systems, including temporary and employer-tied schemes."}
-   ]
-  },
-  /* ===================== LESSON 11 · Free movement ===================== */
-  {id:"e2u11-l11", title:"Free movement between countries", minutes:70,
-   hook:{q:"Ireland is a member of the European Union. Is it part of the Schengen area, where there are no routine passport checks between members?", options:["Yes: every EU member is in Schengen","No: Ireland is in the EU but keeps its own border checks","Only for flights, not for ferries","Ireland left the EU in 2020"], answer:1, reveal:"**No.** Ireland is in the EU but outside Schengen. EU free movement (the right to live and work in other member states) and Schengen (travel without routine border checks) are two different arrangements. This lesson separates them, and compares free movement in Europe, West Africa, South America and the African Union."},
-   goals:[
-     "Explain what regional free movement is, using four questions",
-     "Tell EU free movement from the Schengen area",
-     "Describe the ECOWAS protocol, the Mercosur Residence Agreement and the AU Free Movement Protocol, with dates",
-     "Calculate how far a treaty is from entering into force"
-   ],
-   learn:[
-    {h:"What free movement means", body:[
-      {lead:"Imagine a group of neighboring schools that agree: a student from any of them may join classes at the others. Students from other towns still need permission. Free movement between countries works in a similar way."},
-      "[[free-movement|Free movement]] arrangements let citizens of member states enter, live and often work in each other’s countries with few conditions. They are usually part of wider [[regionalism|regional integration]], such as trade agreements ({{regional-organizations}}).",
-      "Free movement usually covers **citizens of member states** only. People from outside the group, called **third-country nationals**, usually still need national visas and permits.",
-      "Four questions help you describe any arrangement:",
-      {ol:[
-        "**Who** is covered: all citizens, or only some workers?",
-        "**Which rights**: entry, living there, working, setting up a business?",
-        "Is it **in force**?",
-        "Is it **actually applied** at the border and in offices?"
-      ]}
-    ]},
-    {h:"The European Union", body:[
-      "The most developed example is the **European Union**. EU citizens may live, work and study in other member states. The rights have been built up since the Treaty of Rome (1957). A key law is a 2004 directive. For stays of more than three months, a person must work, study or have enough money and health insurance.",
-      "The same rights extend to Iceland, Liechtenstein and Norway (through the European Economic Area) and to Switzerland (through its own agreements). The United Kingdom’s free movement with the EU ended on December 31, 2020, after it left the EU.",
-      {ex:"Piotr, a Polish citizen, takes a job in Spain. He doesn’t need a work permit.\nAmina, a Moroccan citizen who lives legally in France, wants a job in Belgium. EU free movement doesn’t cover her as a non-EU citizen; she must follow Belgium’s rules for third-country nationals.", label:"Example: who is covered"},
-      {h:"Your turn 1"},
-      "In your notes, write whether each person has EU free movement rights in 2026, and why. The answers are at the start of the next part.",
-      {ol:[
-        "Erik, a Norwegian citizen, moves to Portugal to work.",
-        "Sarah, a UK citizen, wants to move to Italy to work.",
-        "Lucía, a Spanish citizen, moves to Germany to study.",
-        "Kofi, a Ghanaian citizen with a residence permit in Italy, wants to take a job in Austria."
-      ]}
-    ]},
-    {h:"Schengen: travel without border checks", body:[
-      "**Answer to Your turn 1.** (1) Yes: Norway takes part through the European Economic Area. (2) No: UK free movement with the EU ended on December 31, 2020. (3) Yes: she is an EU citizen. (4) No: as a non-EU citizen he must follow Austria’s national rules, even though he lives legally in Italy.",
-      "Free movement is about the **right to live and work**. The **[[schengen-area|Schengen area]]** is about **border checks**. Its members have removed routine passport checks at the borders between them.",
-      {fig:'<svg viewBox="0 0 340 300"><rect class="d-lup" x="56" y="10" width="276" height="80" rx="8" stroke-width="2"/><text x="194" y="40" text-anchor="middle">In the EU, not in Schengen</text><text class="s" x="194" y="64" text-anchor="middle">Ireland, Cyprus</text><rect class="d-sage" x="56" y="110" width="276" height="80" rx="8" stroke-width="2"/><text x="194" y="140" text-anchor="middle">In both</text><text class="s" x="194" y="164" text-anchor="middle">25 EU countries</text><rect class="d-gold" x="56" y="210" width="276" height="80" rx="8" stroke-width="2"/><text x="194" y="240" text-anchor="middle">In Schengen, not in the EU</text><text class="s" x="194" y="262" text-anchor="middle">Iceland, Liechtenstein,</text><text class="s" x="194" y="280" text-anchor="middle">Norway, Switzerland</text><path class="d-ink" d="M18 14 L10 14 L10 186 L18 186" stroke-width="2" fill="none"/><text x="30" y="104" text-anchor="middle">EU</text><path class="d-ink" d="M44 114 L36 114 L36 286 L44 286" stroke-width="2" fill="none"/><text class="s" x="26" y="232" text-anchor="middle">Sch.</text></svg>', alt:"Three stacked boxes. Top: in the EU, not in Schengen: Ireland and Cyprus. Middle: in both: 25 EU countries. Bottom: in Schengen, not in the EU: Iceland, Liechtenstein, Norway and Switzerland. A bracket on the left marks the top two boxes as the EU; a second bracket marks the bottom two boxes as Schengen.", cap:"The EU and the Schengen area overlap but are not the same (December 2026). Schengen has 29 members."},
-      "Bulgaria and Romania became full Schengen members in January 2025. In December 2026 the European Commission said Cyprus was ready to join, but member states had not yet decided. Schengen members may bring back checks at internal borders for a limited time, and several have done so in recent years.",
-      {h:"Your turn 2"},
-      "Use the diagram. For each trip, write whether a routine passport check is normally expected at the border. The answers are at the start of the next part.",
-      {ol:[
-        "A train from Paris (France) to Berlin (Germany).",
-        "A flight from Madrid (Spain) to Dublin (Ireland).",
-        "A drive from Oslo (Norway) to Stockholm (Sweden).",
-        "A flight from Athens (Greece) to Nicosia (Cyprus)."
-      ]}
-    ]},
-    {h:"Africa and South America", body:[
-      "**Answer to Your turn 2.** (1) No routine check: both in Schengen. (2) Yes: Ireland is outside Schengen. (3) No routine check: Norway and Sweden are both in Schengen, though Norway isn’t in the EU. (4) Yes: Cyprus is not yet in Schengen. Remember that temporary checks can apply.",
-      {table:[["Arrangement","Key dates","Main rights"],["ECOWAS (West Africa)","Protocol of 1979","Visa-free entry for up to 90 days; rights to live and set up a business only partly in place"],["Mercosur Residence Agreement (South America)","Signed 2002, in force 2009","A two-year residence and work permit, which can become permanent, based mainly on nationality and a clean record"],["African Union Free Movement Protocol","Adopted January 2018","Entry, residence and setting up a business across Africa; needs 15 ratifications to enter into force"]]},
-      "In January 2025 Burkina Faso, Mali and Niger formally left ECOWAS. This raised questions about how free movement with the remaining members will work.",
-      "The AU protocol shows the gap between signing and ratifying. Many states have signed it, but by mid-2026 only **4** had ratified it: Mali, Niger, Rwanda, and São Tomé and Príncipe. It needs **15** to enter into force. The AU has **55** member states.",
-      {h:"Your turn 3"},
-      "Work out (1) the ratifications as a percentage of the 15 needed, and (2) as a percentage of all 55 AU members. Round to one decimal place. The answer is at the start of the next part.",
-      "Use a calculator or the practice sheet. If the sheet isn’t empty, tap **Clear the sheet** twice. Tap A1, type `4` and tap **Enter**. In A2 type `=A1/15*100` and tap **Enter**. In A3 type `=A1/55*100` and tap **Enter**. When you’re done, tap **‹ Back to the lesson** to come back to this card.",
-      {lab:"practice", t:"Your turn 3: how far from entering into force (practice sheet)"}
-    ]},
-    {h:"Why states agree, and why they hesitate", body:[
-      "**Answer to Your turn 3.** (1) 4 ÷ 15 × 100 = 26.66…, so about **26.7%** of the ratifications needed. (2) 4 ÷ 55 × 100 = 7.27…, so about **7.3%** of AU members.",
-      "**Why do states agree?** Common reasons are labor-market needs, regional trade, historical ties and the wish to make cross-border life legal and simpler for traders, families and students. **Why do they hesitate?** Concerns include security, pressure on public services, competition for jobs, and the cost of the identity and border systems that make the rules work.",
-      "Research also shows that the law on paper differs from practice. In Mercosur, countries apply the agreement with different fees and conditions. In ECOWAS, researchers have documented informal payments demanded at borders alongside the formal right of entry.",
-      "There are other arrangements too. Citizens of the Gulf Cooperation Council states may live and work in each other’s countries. Australia and New Zealand have the Trans-Tasman Travel Arrangement (1973). The East African Community has a common market, and CARICOM lets skilled workers move within the Caribbean.",
-      {tip:"Membership of regional bodies and ratification counts change. Check the organization’s own list, with its date, before you cite a number."}
-    ]},
-    {h:"Common mistakes", body:[
-      {table:[["Common mistake","Closer to the truth"],["Free movement means no passport checks.","Free movement is about rights to live and work; border-free travel (like Schengen) is a separate arrangement."],["Every EU country is in Schengen.","Ireland and Cyprus are in the EU but not (yet) in Schengen."],["Free movement covers everyone living in the area.","It usually covers citizens of member states, not third-country nationals."],["Signing a protocol puts it into force.","Most treaties need a set number of ratifications first."]]}
-    ]},
-    {h:"Key terms", body:[
-      {terms:["free-movement","schengen-area"]}
-    ]}
-   ],
-   try:[
-    {id:"e2u11-l11-x1", after:1, type:"mcq", q:"Tomás is a UK citizen. In 2026 he wants to take a job in the Netherlands. Does EU free movement give him the right to do so?", options:[
-      {t:"No: UK free movement with the EU ended on December 31, 2020.", ok:true, why:"Right. Since the end of 2020 UK citizens moving to an EU country follow that country’s rules for non-EU citizens."},
-      {t:"Yes: the UK is still in the European Economic Area.", why:"The UK left the EU and is not in the European Economic Area."},
-      {t:"Yes, because the Netherlands is in Schengen.", why:"Schengen is about border checks, not the right to work."},
-      {t:"Only if he first becomes a Dutch citizen.", why:"He can apply for a work permit under Dutch rules; he doesn’t need citizenship to work."}
-    ]},
-    {id:"e2u11-l5-x4", after:2, type:"sort", q:"Is each statement about the **European Union** or about the **Schengen area**?", buckets:["EU free movement","Schengen border-free travel"], items:[
-      {t:"An Irish citizen moves to Spain to take a job.", b:0, why:"A right to live and work in another member state: EU free movement. (Ireland is in the EU but not in Schengen.)"},
-      {t:"A traveler drives from one Schengen country into a neighboring one with no routine passport check at the border.", b:1, why:"No routine checks at internal borders is what Schengen does (members can temporarily reintroduce them)."},
-      {t:"A Polish student enrolls at a university in Portugal on the same terms as local students.", b:0, why:"Rights to study and equal treatment come from EU free movement and non-discrimination rules."},
-      {t:"Norway, which is not in the EU, has no routine passport checks with Sweden.", b:1, why:"Norway is in Schengen but outside the EU."},
-      {t:"An Italian citizen who has worked in Germany for years claims the same social rights as German workers.", b:0, why:"Equal treatment of EU workers is part of free movement law."}
-    ]},
-    {id:"e2u11-l11-x3", after:3, type:"match", q:"Match each arrangement to its main feature.", pairs:[
-      ["ECOWAS protocol (1979)","Visa-free entry for up to 90 days in West Africa","Rights to live and set up a business are only partly in place."],
-      ["Mercosur Residence Agreement","A two-year residence and work permit that can become permanent","Signed 2002, in force 2009."],
-      ["AU Free Movement Protocol (2018)","Not yet in force: 4 of the 15 ratifications it needs by mid-2026","Many states have signed it but few have ratified."],
-      ["EU free movement","Stays over three months need work, study or enough money and health insurance","Set out in a 2004 directive."]
-    ]},
-    {id:"e2u11-l5-x6", after:3, type:"mcq", q:"A government report says: “Country X has joined a free movement protocol, so its citizens can now live anywhere in the region.” What should you check first?", options:[
-      {t:"Whether the protocol is in force and implemented, and which rights it covers", ok:true, why:"Right. The AU Free Movement Protocol, for example, has been adopted and signed by many states but is not in force. By mid-2026 it had 4 of the 15 ratifications it needs."},
-      {t:"Nothing: joining a protocol always gives full rights at once", why:"Treaties often need a set number of ratifications to enter into force, and then must be implemented."},
-      {t:"Whether the protocol is part of the Schengen area", why:"Schengen is a European border-free area; it has nothing to do with protocols elsewhere."},
-      {t:"Whether the UN Security Council has approved it", why:"Regional free-movement protocols don’t need Security Council approval."}
-    ]},
-    {id:"e2u11-l11-x2", after:4, type:"number", q:"An invented regional protocol needs 15 ratifications to enter into force and has 6. What percentage of the needed ratifications does it have?", answer:40, tol:0.1, unit:"%", why:"6 ÷ 15 = 0.4, and 0.4 × 100 = **40%**.", wrongs:[
-      {v:250, tol:0.5, why:"That divides the wrong way round (15 ÷ 6 × 100). Put the part on top."},
-      {v:0.4, tol:0.01, why:"You divided correctly but stopped one step early. Multiply by 100."},
-      {v:60, tol:0.1, why:"That is the share still missing (9 of 15). The question asks for the share it has."}
-    ], hint2:"Percentage = part ÷ whole × 100."}
-   ],
-   apply:{
-    intro:"Check real free-movement rules on official sites. You can stop after either task and come back later.",
-    tasks:[
-     {t:"Check one free-movement arrangement with the four questions", how:[
-       "Choose one: the EU, ECOWAS, Mercosur, the AU protocol, or another you know.",
-       "Find its official page (for example au.int for the AU protocol).",
-       "Answer the four questions: who is covered, which rights, is it in force, and is there any report on how it works in practice? Note the date of each page."
-     ], write:"Arrangement… Who… Which rights… In force?… In practice… Dates…"},
-     {t:"Find the current Schengen list", how:[
-       "Search the European Commission’s website for “Schengen area” and find the list of members.",
-       "Count the members, and note any change since this lesson was written (December 2026), for example Cyprus.",
-       "Note whether any member has brought back temporary internal checks, and why."
-     ], write:"Number of members… Changes… Temporary checks… Date checked…"}
-    ],
-    proof:"One arrangement described with the four questions and dated sources, and the current Schengen list with its date."
-   },
-   read:[
-    {book:"imis", where:"Chapter 20 “Migration Governance”", note:"Save the parts on regional governance for when you finish this lesson."}
-   ]
-  },
-  /* ===================== LESSON 12 · Remittances ===================== */
-  {id:"e2u11-l12", title:"Remittances: money sent home, and what it costs", minutes:70,
-   hook:{q:"The World Bank estimated how much migrants sent home to low- and middle-income countries in 2024. How did that compare with foreign direct investment and official development aid to those countries?", options:["It was a tiny fraction of aid","It was about the same as aid alone","It was larger than foreign direct investment and official aid combined","Nobody measures it"], answer:2, reveal:"**Larger than both combined.** The World Bank estimated about $685 billion in recorded remittances to low- and middle-income countries in 2024, more than foreign direct investment and official aid put together. The true total is higher, because some money travels through informal channels. This lesson explains these flows, why the totals are uncertain, and how to work out what sending money really costs."},
-   goals:[
-     "Explain what remittances are and report the latest figures with their source and year",
-     "Explain why recorded totals understate the true flow",
-     "Calculate the true cost of a transfer (fee plus exchange-rate margin) and compare it with the SDG target",
-     "Describe the main debates about the effects of remittances"
-   ],
-   learn:[
-    {h:"What remittances are", body:[
-      {lead:"Every month, millions of workers abroad send part of their wages home. One transfer is small. Added together, they are among the largest money flows in the world."},
-      "[[remittances|Remittances]] are money, and sometimes goods, that migrants send to family or communities, usually in another country. They are private money, earned by workers and spent as families choose: on food, school fees, medicine, housing or a small business. They are not aid, and they don’t pass through governments.",
-      "The [[world-bank|World Bank]] estimated about **$685 billion** in recorded remittances to low- and middle-income countries in **2024**, up 5.8 percent from 2023. That was more than foreign direct investment and [[official-development-assistance|official development aid]] combined. The largest receivers by amount were India (about $129 billion), Mexico ($68 billion), China ($48 billion), the Philippines ($40 billion) and Pakistan ($33 billion).",
-      "In September 2026, IFAD, a UN agency, reported **$728.6 billion** sent to low- and middle-income countries in **2025**. It estimated that about 220 million migrants support about 1.1 billion family members.",
-      "Some countries depend on remittances much more than others. One way to see this is remittances as a **share of GDP**, the total value of what an economy produces in a year. In 2024 the share was about 45 percent in Tajikistan and 38 percent in Tonga.",
-      {h:"Your turn 1"},
-      "An invented country has a GDP of **$12 billion** and receives **$3 billion** in remittances. What share of GDP are remittances? The answer is at the start of the next part.",
-      "Use a calculator or the practice sheet. If the sheet isn’t empty, tap **Clear the sheet** twice. Tap A1, type `3` and tap **Enter**. In A2 type `12` and tap **Enter**. In A3 type `=A1/A2*100` and tap **Enter**. When you’re done, tap **‹ Back to the lesson** to come back to this card.",
-      {lab:"practice", t:"Your turn 1: remittances as a share of GDP (practice sheet)"}
-    ]},
-    {h:"Why the totals are uncertain", body:[
-      "**Answer to Your turn 1.** 3 ÷ 12 × 100 = **25%**. A quarter of the value of everything this economy produces arrives as money sent home. You can type the values in billions, because both numbers use the same unit.",
-      "Every remittance figure has three limits:",
+    {h:"Nationalism and the old empires", body:[
+      "Nationalism threatened [[empire|empires]] where many peoples lived under one ruler.",
       {list:[
-        "**Recorded transfers only.** Money carried by hand, or sent through informal networks such as hawala, is not fully counted. So the true total is higher.",
-        "**The latest year is an estimate.** It is revised later, sometimes by a lot.",
-        "**Different producers, different methods.** The World Bank and IFAD publish different totals for different years. Always note who made a figure and which year it covers."
+        "The **Ottoman Empire** introduced reforms called the [[tanzimat|Tanzimat]] (1839–1876). They promised equal treatment of Muslim and non-Muslim subjects and modernized law, schools and the army. Reformers hoped a shared Ottoman identity would hold the empire together. The empire still lost much of its Balkan territory to national movements and to war with Russia. It also met national movements with force. In 1894–1896, under Sultan Abdülhamid II, state forces and irregular troops massacred Armenians. Estimates of the dead range from tens of thousands to more than 200,000. The historian Bedross Der Matossian, writing in *The Cambridge World History of Genocide* (2023), gives more than 200,000 and describes the massacres as premeditated, with a role for the central government.",
+        "The **Austrian Empire** became Austria-Hungary in 1867, a compromise that gave Hungary self-government. Other peoples, such as Czechs and Croats, demanded the same.",
+        "The **Russian Empire** pushed the Russian language and the Orthodox Church on many other peoples. This policy is called Russification. Earlier, in the 1860s, Russian armies completed the conquest of the northwest Caucasus. They killed or drove out most of the Circassian people. Hundreds of thousands died, and many historians call it a genocide. The historian Walter Richmond estimates that at least 600,000 people died from massacre, hunger and exposure."
       ]},
-      {warn:"Don’t subtract the World Bank’s 2024 figure from IFAD’s 2025 figure to get “growth”. They come from different producers and may be built differently. Compare figures from the same source and edition."}
+      "Unit 12 explains how these tensions helped bring about World War I in 1914."
     ]},
-    {h:"What sending money costs", body:[
-      "Sending money abroad has two costs: a **fee** and an [[exchange-rate-margin|exchange-rate margin]]. The margin is the gap between the market exchange rate and the less favorable rate the provider gives. Both are usually measured as a percentage of a standard $200 transfer. The route between two countries is called a **corridor**.",
-      {fig:'<svg viewBox="0 0 340 360"><defs><marker id="e2u11-l5-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="70" y="8" width="200" height="50" rx="8" stroke-width="2"/><text x="170" y="38" text-anchor="middle">Sender pays $200</text><path class="d-ink" d="M170 60 L170 80" stroke-width="2" marker-end="url(#e2u11-l5-a)"/><rect class="d-rose" x="8" y="84" width="156" height="66" rx="8" stroke-width="2"/><text x="86" y="110" text-anchor="middle">Fee</text><text class="s" x="86" y="132" text-anchor="middle">$8 (4%)</text><rect class="d-rose" x="176" y="84" width="156" height="66" rx="8" stroke-width="2"/><text x="254" y="110" text-anchor="middle">Exchange margin</text><text class="s" x="254" y="132" text-anchor="middle">$4 (2%)</text><path class="d-ink" d="M170 152 L170 172" stroke-width="2" marker-end="url(#e2u11-l5-a)"/><rect class="d-sage" x="40" y="176" width="260" height="58" rx="8" stroke-width="2"/><text x="170" y="202" text-anchor="middle">Family receives the value</text><text x="170" y="222" text-anchor="middle">of $188</text><rect class="d-panel" x="8" y="252" width="324" height="98" rx="8" stroke-width="1.5"/><text x="170" y="276" text-anchor="middle">Total cost: $12 = 6% of $200</text><text class="s" x="170" y="300" text-anchor="middle">World average (World Bank): 6.36%</text><text class="s" x="170" y="320" text-anchor="middle">SDG target by 2030: under 3%,</text><text class="s" x="170" y="338" text-anchor="middle">and no corridor above 5%</text></svg>', alt:"A flow from top to bottom. The sender pays $200. Two cost boxes: a fee of $8 (4 percent) and an exchange-rate margin of $4 (2 percent). The family receives the value of $188. A panel at the bottom shows the total cost: $12, which is 6 percent of $200. The World Bank’s world average is 6.36 percent. The SDG target by 2030 is under 3 percent, with no corridor above 5 percent.", cap:"An invented $200 transfer. Fee plus exchange-rate margin is the true cost."},
-      "The UN Sustainable Development Goals include a target ([[sustainable-development-goals|SDG]] 10.c): by 2030, cut remittance costs to **less than 3 percent** and remove corridors costing more than 5 percent. The World Bank’s Remittance Prices Worldwide database put the world average at **6.36 percent** in its latest published report (September 2025). So the world is still far from the target. IFAD’s 2026 report found digital services cheaper on average (about 4.6 percent) than non-digital ones (about 7.3 percent)."
+    {h:"Beyond Europe", body:[
+      "Nationalism spread far beyond Europe. Elsewhere it took two main forms. Some states built a nation from above. And colonized peoples organized against foreign rule. International Studies, Unit 6, calls the second [[anti-colonial-nationalism|anti-colonial nationalism]].",
+      {list:[
+        "**Japan.** After 1868, the Meiji government built a nation-state quickly. It created national schools, a national army with conscription from 1873, and the emperor as a symbol of unity. It also took over the Ryukyu Kingdom in 1879, making it Okinawa Prefecture. And it took over the lands of the Ainu in the north. It pressed both peoples to give up their languages and customs.",
+        "**The Philippines.** José Rizal’s novel *Noli Me Tángere* (1887) criticized Spanish colonial rule. Spanish authorities executed him in 1896. A revolution began that year, and its leaders declared independence on June 12, 1898. The United States then took control of the islands after a war with Spain and a war against Filipino forces.",
+        "**India.** Educated Indians founded the Indian National Congress in 1885. At first it asked for a larger role in government; later it demanded self-rule.",
+        "**Egypt.** In 1879–1882, an army officer, Ahmed Urabi, led a movement against foreign control of Egypt’s finances. Britain invaded and occupied Egypt in 1882.",
+        "**China.** Sun Yat-sen founded the Revive China Society in 1894, calling for an end to Qing rule and resistance to foreign powers."
+      ]},
+      "Rizal’s farewell poem, from the opening scene, was soon copied and shared, and it helped make him a symbol of the new nation.",
+      {fig:'<svg viewBox="0 0 340 280"><rect class="d-sage" x="10" y="10" width="155" height="260" rx="10" stroke-width="2"/><text x="87" y="36" text-anchor="middle">Nationalism can…</text><text class="s" x="22" y="68">unite people across</text><text class="s" x="22" y="84">regions and classes</text><text class="s" x="22" y="112">demand self-rule</text><text class="s" x="22" y="128">from empires</text><text class="s" x="22" y="156">build schools,</text><text class="s" x="22" y="172">railways, rights</text><text class="s" x="22" y="200">resist colonial rule</text><rect class="d-rose" x="175" y="10" width="155" height="260" rx="10" stroke-width="2"/><text x="252" y="36" text-anchor="middle">…and can</text><text class="s" x="187" y="68">exclude minorities</text><text class="s" x="187" y="96">force one language</text><text class="s" x="187" y="112">on everyone</text><text class="s" x="187" y="140">justify wars and</text><text class="s" x="187" y="156">expansion</text><text class="s" x="187" y="184">rank peoples by</text><text class="s" x="187" y="200">“race” or nation</text></svg>', alt:"Two columns. Nationalism can unite people across regions and classes, demand self-rule from empires, build schools, railways and rights, and resist colonial rule. It can also exclude minorities, force one language on everyone, justify wars and expansion, and rank peoples by race or nation.", cap:"Nationalism has two faces. The same movement can do both."}
     ]},
-    {h:"Working out the margin in dollars", body:[
-      "The fee is easy to see. The margin is hidden in the exchange rate, so you have to work it out. Compare what the family **should** get at the market rate with what they **do** get, then turn the gap back into dollars.",
-      {ex:"Market rate: 100 rupees per dollar. The provider gives 98.\nAt the market rate, $200 is 200 × 100 = 20,000 rupees.\nAt the provider’s rate, the family gets 200 × 98 = 19,600 rupees.\nGap: 20,000 − 19,600 = 400 rupees. In dollars: 400 ÷ 100 = $4.\nAs a share of $200: 4 ÷ 200 × 100 = 2%. (This is the $4 margin in the diagram.)\nShortcut: 200 × (100 − 98) ÷ 100 = $4.", label:"Example: turning a rate gap into dollars", mono:true},
-      {h:"Your turn 2"},
-      "Amara sends **$200**. The provider charges a **$6** fee. The market rate is **50** pesos per dollar, but the provider gives **48.5**. Work out the margin in dollars, the total cost, and the total as a percentage of $200. The answer is at the start of the next part.",
-      "Use a calculator or the practice sheet. If the sheet isn’t empty, tap **Clear the sheet** twice. Tap A1, type `200` and tap **Enter**. In A2 type `6`, in A3 type `50` and in A4 type `48.5`, tapping **Enter** after each. In A5 type `=A1*(A3-A4)/A3` and tap **Enter**: this is the shortcut from the example, and it gives the margin in dollars. In A6 type `=(A2+A5)/A1*100` and tap **Enter**. When you’re done, tap **‹ Back to the lesson** to come back to this card.",
-      {lab:"practice", t:"Your turn 2: the true cost of a transfer (practice sheet)"}
+    {h:"Where you’ll see this: nations around you", body:[
+      {table:[["What you see","How it links to this lesson"],["Animated films of fairy tales","Many are based on stories from the Grimm collection."],["National anthems at sports events","Anthems, like flags and national holidays, were mostly created or made official in the last two centuries."],["December 30 in the Philippines","It is Rizal Day, which has marked his death since 1898."]]}
     ]},
-    {h:"Comparing providers", body:[
-      "**Answer to Your turn 2.** The family gets 200 × 48.5 = 9,700 pesos instead of 10,000: 300 pesos less, which is 300 ÷ 50 = **$6**. Total cost: $6 + $6 = **$12**. As a percentage: 12 ÷ 200 × 100 = **6%**, twice the SDG target.",
-      {ex:"Sione sends $200 a month to his parents.\nProvider A: a $5 fee, and a rate 3% worse than the market. Cost: $5 + $6 = $11 (5.5%).\nProvider B: a $9 fee, at the market rate. Cost: $9 (4.5%).\nThe provider with the lower fee is not the cheaper one. Over a year, B saves him 12 × $2 = $24.", label:"Example: the lowest fee isn’t always the cheapest"},
-      {h:"Your turn 3"},
-      "Mei sends **$300** a month. Provider X charges a **$3** fee and a margin of **4%**. Provider Y charges a **$10** fee and a margin of **1%**. Which is cheaper, and by how much over a year? Work it out in your notes or on a calculator. The answer is at the start of the next part."
-    ]},
-    {h:"What remittances do, and the debates", body:[
-      "**Answer to Your turn 3.** X: $3 + 4% of $300 ($12) = **$15** a month. Y: $10 + 1% of $300 ($3) = **$13** a month. Y is cheaper by $2 a month, so **$24** a year.",
-      "Researchers find that remittances help families pay for food, schooling, health care and housing. They often hold steady or rise when a disaster hits the home country, when other money dries up.",
-      "Debates continue about their wider effects. Some economists argue that large inflows can raise a country’s exchange rate and hurt its exports, or reduce pressure on governments to reform. Others stress that remittances are families’ own money, spent as families choose. Most researchers say the effects depend on the context ({{migration-and-development-hump}}).",
-      "Money isn’t the only thing that travels. The sociologist Peggy Levitt used the term **social remittances** for the ideas, practices and skills that move between migrants and their home communities, such as ideas about schooling or women’s work ({{transnationalism}})."
-    ]},
-    {h:"Common mistakes", body:[
-      {table:[["Common mistake","Closer to the truth"],["Remittances are a small side issue.","Recorded remittances to low- and middle-income countries were about $685 billion in 2024 (World Bank)."],["Remittances are a kind of foreign aid.","They are private money earned by workers and spent as families choose."],["The cheapest provider is the one with the lowest fee.","Add the exchange-rate margin to find the true cost."],["Remittance figures are exact.","Informal transfers are missed, and the latest year is an estimate that is revised later."]]}
+    {h:"Common misconceptions", body:[
+      "**Your turn 1, checked.** Most national flags, anthems and holidays in use today were created in the 1800s or 1900s. Even very old symbols were often given new meanings then.",
+      {table:[["Misconception","Closer to the truth"],["Nations are ancient and natural.","Scholars debate this; many national identities were shaped or built in the 1800s."],["Italy and Germany were unified by popular votes.","Both were united mainly by one kingdom, through diplomacy and wars, with some votes and popular movements."],["Nationalism was only a European idea.","People built nations, and fought for them, in Asia, Africa and the Americas too."],["Nationalism always means freedom.","It drove independence movements. It also shut out minorities and justified wars."],["One nation, one state is normal.","Few states fit this ideal; most contain several peoples."]]}
     ]},
     {h:"Key terms", body:[
-      {terms:["remittances","exchange-rate-margin"]}
+      {terms:["nation-building","revolutions-of-1848","tanzimat"]}
     ]}
    ],
    try:[
-    {id:"e2u11-l12-x3", after:0, type:"mcq", q:"Which of these is a remittance?", options:[
-      {t:"A nurse working abroad sends $150 a month to her parents.", ok:true, why:"Right. Money a migrant sends to family in another country is a remittance."},
-      {t:"A government gives money to another country to build roads.", why:"That is official aid, from a government, not a private transfer from a migrant."},
-      {t:"A company builds a factory in another country.", why:"That is foreign direct investment, not a remittance."},
-      {t:"A tourist spends money in hotels abroad.", why:"That is spending by a visitor, not money a migrant sends home."}
+    {id:"e2u11-l10-x1", after:1, type:"mcq", q:"What did Benedict Anderson mean by calling nations “imagined communities”?", options:[
+      {t:"That nations are fake and do not matter", why:"Anderson did not say nations are unimportant. Imagined communities can be very strong."},
+      {t:"That members feel connected to people they never meet", ok:true, why:"Right. Shared newspapers, books and schools help people imagine this community."},
+      {t:"That only writers of fiction belong to nations, because nations exist only in novels", why:"The term is about how all members imagine their community."},
+      {t:"That nations existed only in the Middle Ages", why:"Anderson was a modernist: he linked nations to modern print culture."}
     ]},
-    {id:"e2u11-l5-x7", after:1, type:"mcq", q:"Which statement about remittances is best supported by the World Bank’s figures?", options:[
-      {t:"Recorded remittances exceeded foreign investment and aid combined.", ok:true, why:"Right. Recorded remittances to low- and middle-income countries were about $685 billion in 2024, more than foreign direct investment and aid combined, and the true total is higher. That is the estimate of the World Bank and KNOMAD (December 2024); informal transfers aren’t fully recorded."},
-      {t:"Remittances mostly go from poor countries to rich ones.", why:"The large recorded flows go to low- and middle-income countries."},
-      {t:"The global average cost of sending money has already reached the 3 percent SDG target.", why:"The World Bank’s latest world average was 6.36 percent, more than double the target."},
-      {t:"Remittances are counted exactly, so the figures never change.", why:"Figures for recent years are estimates that are revised later. Informal transfers are missed."}
+    {id:"e2u11-l10-x2", after:3, type:"sort", q:"Was each step part of Italian or German unification?", buckets:["Italy","Germany"], items:[
+      {t:"Garibaldi’s volunteer campaign in the south (1860)", b:0, why:"Garibaldi’s “Thousand” took Sicily and Naples."},
+      {t:"The leadership of Count Cavour of Piedmont-Sardinia", b:0, why:"Cavour led Piedmont’s diplomacy toward unification."},
+      {t:"Rome added to the kingdom (1870)", b:0, why:"Rome became part of Italy in 1870."},
+      {t:"War with Denmark (1864)", b:1, why:"Prussia and Austria fought Denmark over Schleswig and Holstein."},
+      {t:"The new empire proclaimed at Versailles (1871)", b:1, why:"The German Empire was proclaimed there on January 18, 1871."},
+      {t:"Bismarck’s leadership as Prussia’s chief minister", b:1, why:"Bismarck directed Prussia’s path to unification."}
     ]},
-    {id:"e2u11-l5-x5", after:4, type:"number", q:"Amara sends $200. The provider charges a $7 fee. The market rate is 100 pesos per dollar, but the provider gives 97 pesos per dollar. What is the total cost of the transfer as a **percentage** of $200?", answer:6.5, tol:0.05, unit:"%", why:"Fee: $7. Exchange margin: the family gets 200 × 97 = 19,400 pesos instead of 20,000, a loss of 600 pesos = $6. Total cost: $7 + $6 = $13. As a share: 13 ÷ 200 = 0.065 = **6.5 percent**, more than double the SDG target of 3 percent.", wrongs:[
-      {v:3.5, tol:0.05, why:"That counts only the fee ($7 ÷ 200). The worse exchange rate is a hidden cost too."},
-      {v:3, tol:0.05, why:"That is only the exchange-rate margin (3 percent). Add the $7 fee."},
-      {v:13, tol:0.05, why:"$13 is the cost in dollars. The question asks for a percentage of $200."}
-    ], hint2:"Work out the margin in dollars: how many pesos are lost, divided by 100 pesos per dollar. Then add the fee and divide by 200."},
-    {id:"e2u11-l12-x1", after:5, type:"number", q:"Kenji sends $400 a month. Provider P charges a $4 fee and a 3% margin. Provider Q charges a $9 fee and a 1% margin. How many dollars a **year** does he save by using the cheaper one?", answer:36, tol:0, unit:"$", why:"P: $4 + 3% of $400 ($12) = $16 a month. Q: $9 + 1% of $400 ($4) = $13 a month. Q saves $3 a month, so 12 × $3 = **$36** a year.", wrongs:[
-      {v:3, tol:0, why:"That is the saving for one month. Multiply by 12 for a year."},
-      {v:60, tol:0, why:"That compares only the fees ($9 − $4 = $5, × 12), and picks the wrong provider. Add the margins: P costs $16 and Q costs $13."},
-      {v:96, tol:0, why:"That compares only the margins ($12 − $4 = $8, × 12). Add the fees too."}
-    ], hint2:"For each provider: fee + margin % of $400. Compare the monthly totals, then multiply by 12."},
-    {id:"e2u11-l12-x2", after:5, type:"spot", q:"A news paragraph about remittances. Tap each claim that is **inaccurate**.", ask:"inaccurate", parts:[
-      {t:"IFAD reported that migrants sent $728.6 billion to low- and middle-income countries in 2025.", flag:false, why:"Accurate: IFAD’s September 2026 report."},
+    {id:"e2u11-l10-x3", after:3, type:"order", q:"Put these events in time order.", items:[
+      {t:"Greek war of independence begins", why:"1821."},
+      {t:"Revolutions break out across Europe", why:"1848."},
+      {t:"Kingdom of Italy proclaimed", why:"March 17, 1861."},
+      {t:"Austria-Hungary created by compromise", why:"1867."},
+      {t:"German Empire proclaimed at Versailles", why:"January 18, 1871."}
+    ]},
+    {id:"e2u11-l10-x4", after:5, type:"match", q:"Match each movement or policy outside Europe with what it did.", pairs:[
+      ["Meiji government, Japan","Built national schools and conscription, and absorbed the Ryukyu Kingdom in 1879","It built a nation-state from above, including peoples who had not been part of it."],
+      ["José Rizal, Philippines","Criticized Spanish rule in a novel and was executed in 1896","His work inspired the revolution that began that year."],
+      ["Indian National Congress","Founded in 1885, later demanded self-rule","It began by asking for a larger role in government."],
+      ["Ahmed Urabi, Egypt","Led a movement against foreign financial control, 1879–1882","Britain invaded and occupied Egypt in 1882."]
+    ]},
+    {id:"e2u11-l10-x5", after:5, type:"spot", q:"A school poster says this. Tap the parts that are inaccurate or one-sided.", ask:"inaccurate or one-sided", parts:[
+      {t:"Our nation has existed unchanged for thousands of years.", flag:true, why:"Scholars debate how old nations are, and national identities change over time."},
       " ",
-      {t:"This total counts every dollar sent, including cash carried by hand.", flag:true, why:"Inaccurate. Recorded totals miss much informal money, such as cash carried by hand."},
+      {t:"The national language was standardized and taught in schools in the 1800s.", flag:false, why:"This is the kind of nation-building described in the lesson."},
       " ",
-      {t:"The world average cost has already fallen below the 3% target.", flag:true, why:"Inaccurate. The World Bank’s latest world average was 6.36%, more than twice the target."},
+      {t:"Everyone inside our borders has always felt part of the nation.", flag:true, why:"Minorities and regions often did not, and many were pressed to change languages and customs."},
       " ",
-      {t:"Digital transfers are often cheaper than sending cash through an agent.", flag:false, why:"Accurate: IFAD found about 4.6% for digital and 7.3% for non-digital services on average."},
-      " ",
-      {t:"Remittances are a form of foreign aid paid by governments.", flag:true, why:"Inaccurate. They are private money earned by migrant workers."}
-    ]}
+      {t:"The flag was adopted in the 19th century.", flag:false, why:"Many flags were adopted in this period; this statement is the kind of fact you can check."}
+    ]},
+    {id:"e2u11-l10-x6", after:7, type:"explain", q:"Explain the “two faces” of nationalism in the 1800s, with one example of each from this lesson.", size:"3–5 sentences", model:"Nationalism could free peoples and unite them. For example, Filipino nationalists such as José Rizal challenged Spanish rule. Greek nationalists won independence from the Ottoman Empire. But nationalism could also shut out or pressure minorities. The Meiji government took over the Ryukyu Kingdom and pressed Ryukyuan and Ainu people to give up their languages. The Russian Empire pushed Russification on other peoples. The same idea, that a nation should have its own state, could support both freedom and rule over others.", points:["Gives an example of liberation or unity","Gives an example of exclusion or forced assimilation","Uses specific cases from the lesson","Explains that one idea can have both effects"]}
    ],
    apply:{
-    intro:"Use free official tools to look at real remittance costs. You don’t need to send any money or create any account. You can stop after either task and come back later.",
+    intro:"These tasks use public sources about national symbols. Describe what you find; there is no need to share your own views.",
     tasks:[
-     {t:"Trace a remittance corridor’s cost", how:[
-       "Open the World Bank’s Remittance Prices Worldwide website (remittanceprices.worldbank.org).",
-       "Choose a sending and a receiving country (a corridor) that interests you.",
-       "Note the average total cost for sending $200, the cheapest and the most expensive options listed, and the date of the data. Compare them with the SDG target of 3 percent."
-     ], write:"Corridor… Average cost and date… Cheapest… Most expensive… Compared with 3%…"},
-     {t:"Check one remittance figure in the news", how:[
-       "Find one news story that gives a remittance figure.",
-       "Trace it to the original source (World Bank, IFAD, IOM or a central bank).",
-       "Note the figure, the year it covers, the producer, and whether the story reported it correctly."
-     ], write:"Figure in the news… Source… Year covered… Reported correctly?…"}
+     {t:"Date a national symbol", how:[
+       "Choose any country’s flag, anthem or national holiday.",
+       "Find when it was officially adopted. Use a government website or an encyclopedia.",
+       "Find what event or idea it was meant to represent, and who chose it."
+     ], write:"Country… symbol… adopted when… by whom… meant to represent… older meanings, if any…"},
+     {t:"Compare two accounts of one unification or independence", how:[
+       "Choose one event from this lesson. It could be the making of Italy or Germany, Greek independence or the Philippine Revolution.",
+       "Read two short accounts from different sources, for example encyclopedias in two languages or from two countries.",
+       "Note which leaders and which groups each one names, and whose experience each leaves out."
+     ], write:"Event… source 1: leaders and groups named… source 2: … what each leaves out…"}
     ],
-    proof:"One corridor’s costs, with a date and a comparison with the SDG target, and one remittance figure traced to its source."
+    proof:"Notes on the origin of one national symbol. A comparison of two accounts of one movement for unity or independence."
    },
    read:[
-    {book:"imis", where:"Chapter 19 “Migration and Development”", note:"For the debates about remittances and development."},
-    {book:"wmr", where:"Part I (key data and information on migration and migrants)", note:"For current figures on remittances, with their sources."}
-   ]
+    {book:"owh2", where:"Chapter 7, section 7.4 “Nationalism, Liberalism, Conservatism, and the Political Order”", note:"Read it after this lesson. It covers the unification of Italy and Germany and the political ideas of the period."},
+    {book:"owh2", where:"Chapter 9, section 9.4 “Exploitation and Resistance”", note:"Nationalist movements in colonized regions, including India."}
+   ],
+   sources:[{t:"Miller, D. (2025), Nationalism, Stanford Encyclopedia of Philosophy (peer-reviewed reference work)", url:"https://plato.stanford.edu/entries/nationalism/"},{t:"Der Matossian, B. (2023), The Ottoman Massacres of Armenians, 1894–1896 and 1909, in The Cambridge World History of Genocide, vol. 2, Cambridge University Press", url:"https://doi.org/10.1017/9781108765480.026"},{t:"Richmond, W. (2013), The Circassian Genocide, Rutgers University Press", url:"https://muse.jhu.edu/books/9780813560694/"},{t:"Biblioteca Nacional de España, exhibition on José Rizal, section 6: the trial, the farewell poem and the execution", url:"https://www.bne.es/es/Micrositios/Exposiciones/Rizal/resources/documentos/rizal_seccion_6.pdf"}]
+  },
+  /* ===================== LESSON 11 · The new imperialism ===================== */
+  {id:"e2u11-l11", title:"The new imperialism: colonial rule and resistance, 1870–1914", minutes:95,
+   hook:{q:"At the Berlin Conference of 1884–1885, European powers set rules for claiming land in Africa. How many African rulers or representatives took part?", options:["None","2","14","About 50"], answer:0, reveal:"**None.** Fourteen states sent delegates: European powers, the United States and the Ottoman Empire. According to the German Foreign Office’s Political Archive, the conference did not draw specific borders, but it set rules for claiming African territory. By 1914, only Ethiopia and Liberia were not under European rule. This lesson looks at who carried out this new imperialism, how they ruled, and how people resisted."},
+   goals:[
+     "Explain the motives and the means of the new imperialism of about 1870–1914",
+     "Describe what the Berlin Conference did and did not do, and how most of Africa came under European rule",
+     "Name the governments, rulers and companies that caused major colonial killings and famines. Give dated figures as ranges, with sources",
+     "Describe resistance to colonial rule in Africa, Asia and the Pacific. Explain how historians debate the effects of colonial rule"
+   ],
+   learn:[
+    {h:"One word in a treaty", body:[
+      {lead:"In 1889, Emperor Menelik II of Ethiopia and the Italian government signed the Treaty of Wuchale."},
+      "It had two official versions, one in Amharic and one in Italian. In Article 17, the Amharic text said that Ethiopia *could* use Italy to deal with other foreign powers. The Italian text said that Ethiopia *agreed to* do so.",
+      "On the strength of its own wording, the Italian government told the European powers that Ethiopia was an Italian protectorate. Menelik rejected this reading and refused to accept a protectorate. In 1894 he denounced the treaty.",
+      "Italy’s government answered with war. On March 1, 1896, at Adwa, Menelik’s army defeated the Italian invasion force under General Oreste Baratieri. Empress Taytu Betul led her own troops in the battle.",
+      "Ethiopia kept its independence. This lesson looks at how most other states in Africa, Asia and the Pacific lost theirs, and how people resisted."
+    ]},
+    {h:"What was new about the new imperialism?", body:[
+      {lead:"Empires were old. What changed after about 1870 was the speed and scale of conquest."},
+      "[[imperialism|Imperialism]] means extending a state’s power over other peoples. Historians use the term [[new-imperialism|new imperialism]] for the rapid expansion of European powers, the United States and Japan from about 1870 to 1914. In those years they took control of most of Africa, Southeast Asia and the Pacific islands. Some ruled directly as [[colonialism|colonies]]; others controlled weaker states through loans and treaties, a form called [[informal-empire|informal empire]].",
+      {table:[["Motives (as leaders stated them or as historians identify them)","Means"],["Raw materials: rubber, cotton, palm oil, copper, gold","Steamships and railways"],["Markets and places to invest","The telegraph, for fast orders from capitals"],["Strategic bases and rivalry between powers","Quinine, a drug that reduced deaths from malaria among European troops"],["National prestige","Machine guns, such as the Maxim gun (1884)"],["Missionary work and the claim of a “civilizing mission”, based on racist ideas","Local soldiers recruited into colonial armies"]]},
+      "The claim of a “civilizing mission” was how many colonizers described their aims. Historians quote it to explain their thinking, not to accept it. It rested on the false belief that colonized peoples were inferior, the [[scientific-racism|scientific racism]] that lesson 6 described.",
+      {h:"Your turn 1"},
+      "As you read, note for each case who made the decisions: a government, a ruler, a company or an army officer. You will use your notes in the last part."
+    ]},
+    {h:"Africa: the Berlin Conference and conquest", body:[
+      "In 1880, most of Africa was ruled by Africans. By 1914, almost all of it was ruled by European powers. Historians call this the [[scramble-for-africa|Scramble for Africa]].",
+      "The German chancellor Otto von Bismarck hosted the [[berlin-conference|Berlin Conference]] from November 15, 1884 to February 26, 1885. Fourteen states took part; no African ruler was invited. During the conference, the powers recognized King Leopold II of Belgium’s claim to most of the Congo basin, which became his personal state. It declared free trade on the Congo and Niger rivers. And it set the rule of [[effective-occupation|effective occupation]]: a power could claim land only if it really controlled it. The archive of the German Foreign Office notes that the conference drew no specific borders. Most borders came from later treaties between the colonial powers.",
+      "The rule of effective occupation pushed powers to send armies to make their claims real. Wars of conquest followed across the continent. The British fought the Asante and the Zulu. The French fought in West Africa and Madagascar, and the Germans in East and Southwest Africa. The Belgians fought in the Congo, and the Italians in Libya and the Horn of Africa. Some campaigns were notorious even at the time. In 1899, a French column led by Captains Paul Voulet and Julien Chanoine burned villages and massacred civilians as it marched across today’s Niger.",
+      {warn:"A common myth says the Berlin Conference “drew Africa’s borders”. It set rules for claiming land. The borders were drawn later, mostly in agreements between European governments, still without African consent."}
+    ]},
+    {h:"Who did what: atrocities and famines", body:[
+      "Colonial rule rested on violence. Some colonial governments carried out mass killings. Historians name those responsible.",
+      {list:[
+        "**The Congo Free State (1885–1908).** King Leopold II ruled it as his personal property. His administration and its army, the Force Publique, together with concession companies such as ABIR and the Anversoise, forced people to collect wild rubber under quotas. They enforced the quotas with hostage-taking, burning of villages, killings and maimings. A report by the British consul Roger Casement (1904) and the campaigns of the Congo Reform Association led Belgium to take over the colony in 1908. How many people died is debated, because there was no census until 1924. Estimates of the population loss range from about 1 million to about 10 million. Historians also debate whether to call these killings genocide. Adam Hochschild (1998) wrote that they were of genocidal proportions but not, strictly speaking, genocide. Dean Pavlakis, in *The Cambridge World History of Genocide* (2023), argues that they were at once genocidal, exterminationist and the result of very deadly economic exploitation.",
+        "**German Southwest Africa (now Namibia), 1904–1908.** The Herero and Nama rose against Germans who were seizing their land and cattle. In October 1904, General Lothar von Trotha, the German commander, ordered his troops to shoot any Herero found inside the colony. German troops drove the Herero into the desert. Survivors were held in prison camps with forced labor. By one widely cited estimate, up to 80 percent of the Herero and about half of the Nama died. In 2021 the German government officially recognized these events as genocide and pledged €1.1 billion for development projects. Some Herero and Nama groups said they were not properly consulted and called the offer too small.",
+        "**British India, famine of 1876–1878.** A drought caused crops to fail. The colonial government under Viceroy Lord Lytton let grain exports continue and kept collecting taxes. On the advice of Sir Richard Temple, it cut the food given to people working in relief camps. Estimates of deaths range from about 6 to 10 million. Historians such as Mike Davis argue that colonial policy turned a drought into a mass famine. Historians debate how much each factor mattered, but the policy choices are on record.","**The Philippines, 1899–1902.** The United States took the Philippines from Spain in 1898 and then fought Filipino forces who wanted independence. In some provinces, US commanders ordered villages burned and forced rural people into guarded camps, and US troops tortured prisoners. As many as 200,000 Filipino civilians died from violence, famine and disease, according to the US State Department’s Office of the Historian. Some historians give higher figures."
+      ]},
+      {ex:"Vague: “Millions died in the Congo in the rubber era.”\n\n1. Name the ruler: King Leopold II, who owned the Congo Free State.\n2. Name the institutions: the Force Publique and concession companies such as ABIR.\n3. Name the policy: forced rubber quotas enforced by violence.\n4. Give the scale as a range, with the reason for uncertainty: estimates of the population loss range from about 1 to 10 million, partly because there was no census until 1924.\n\nRewrite: “In the Congo Free State (1885–1908), King Leopold II’s administration, its Force Publique and concession companies such as ABIR enforced rubber quotas with violence. Estimates of the population loss range from about 1 to 10 million.”", label:"Example: writing with accountability"}
+    ]},
+    {h:"Asia and the Pacific", body:[
+      "In Asia, the new imperialism built on older empires.",
+      {list:[
+        "**India.** In 1857, soldiers of the East India Company’s army rose in revolt, joined by rulers and peasants across northern India. Rebels killed British soldiers and civilians, for example at Kanpur. British forces crushed the revolt with mass executions and killed many Indian civilians. In 1858 the British government replaced company rule with direct rule by the Crown.",
+        "**China.** Britain fought the First Opium War (1839–1842) to force China to allow the opium trade, which British merchants ran from India. The treaties that followed, and those after the Second Opium War (1856–1860), opened ports and gave foreigners special legal rights. They are known as [[unequal-treaty|unequal treaties]].",
+        "**Southeast Asia.** France took Vietnam, Cambodia and Laos. The Netherlands fought a long war in Aceh, Sumatra (1873–1904). Britain took Burma. Siam (Thailand) stayed independent by playing rivals against each other and giving up territory.",
+        "**The Pacific.** In 1893, American businessmen, backed by US Marines, overthrew Queen Liliʻuokalani of Hawaiʻi. The United States took over the islands in 1898. Britain, France, Germany and the United States divided most other Pacific islands.",
+        "**Central Asia.** The Russian Empire conquered the region’s Muslim states. Its armies took Tashkent in 1865, and by 1873 the emirate of Bukhara and the khanate of Khiva had become Russian protectorates. In 1881, Russian forces under General Mikhail Skobelev stormed the Turkmen fortress of Geok Tepe. They killed thousands of its defenders and of the people who fled.","**Japan** also became an imperial power. It took Taiwan from Qing China in 1895, after a war, and its army fought Taiwanese resistance for years. It took control of Korea after its war with Russia in 1905 and annexed Korea in 1910. International Studies, Unit 1, follows this story."
+      ]},
+      {h:"“Kūʻē”: Hawaiians petition against annexation"},
+      "After the overthrow of 1893, Queen Liliʻuokalani gave up her authority under protest, “to avoid any collision of armed forces, and perhaps the loss of life”, and asked the US government to undo what its representatives had done.",
+      {table:[["When","What happened"],["1897","A treaty to annex Hawaiʻi goes to the US Senate."],["1897","Hawaiian groups gather more than 21,000 signatures against annexation. The petitions are headed *Kūʻē*, “to oppose”."],["1897–1898","The petitions are presented in Washington, and the treaty does not win enough votes."],["1898","Congress annexes Hawaiʻi by the Newlands Resolution instead."]]}
+    ]},
+    {h:"Resistance", body:[
+      "Colonized peoples resisted in many ways. They used war, talks, religion, strikes and writing.",
+      {list:[
+        "**Ethiopia.** On March 1, 1896, Emperor Menelik II’s army defeated an Italian invasion at the [[battle-of-adwa|Battle of Adwa]]. Ethiopia stayed independent, and Adwa became a symbol of African resistance worldwide. Menelik’s own armies had also conquered lands to the south and west in the 1880s and 1890s, among the Oromo and other peoples, with great violence, plunder and displacement. Ethiopians still debate how to remember those conquests.",
+        "**West Africa.** Samori Touré built a state and an army that fought French forces until his capture in 1898. In 1900, Yaa Asantewaa, queen mother of Ejisu, led the Asante war against British rule.",
+        "**East Africa.** The Maji Maji rising (1905–1907) united many peoples against German forced cotton growing. German troops destroyed crops and villages, and most of the deaths, estimated at between 75,000 and 300,000, came from the famine that followed.",
+        "**Asia and the Pacific.** Filipino forces fought the United States from 1899. In China, the Boxer movement (1899–1901) attacked foreigners and Chinese Christians; an eight-nation foreign army crushed it. Māori communities fought British and colonial forces in the New Zealand Wars (1845–1872)."
+      ]},
+      "As the opening scene showed, Adwa began with a fight over words. Menelik’s government read the treaty in Amharic and refused the meaning that Italy gave it.",
+      "Many people also used colonial tools to resist: newspapers, courts, schools, churches and political parties. These efforts grew into the independence movements of the 20th century (Unit 12)."
+    ]},
+    {h:"How do historians judge colonialism’s effects?", body:[
+      "Historians agree on the documented facts: conquest, forced labor, land seizure and mass atrocities. They debate how colonial rule shaped later development.",
+      {list:[
+        "Some economists argue that colonies set up to take resources harmed growth long after independence. Daron Acemoglu, Simon Johnson and James Robinson made this case in 2001.",
+        "Nathan Nunn (2008) found that African regions that lost more people to the slave trades were poorer in later decades.",
+        "Others stress that colonial rule was very different from place to place and over time. Colonized peoples also shaped what happened through their own choices.",
+        "Walter Rodney argued in a 1972 book that colonial economies were set up to serve Europe."
+      ]},
+      "Some popular writers present colonialism as a “balance sheet”, adding up railways and schools against killings and famines. Most historians reject this. The railways and schools mainly served colonial purposes, colonized people did not choose them, and atrocities cannot be cancelled out by building projects. A better question is: who decided, who benefited, and who paid?",
+      {fig:'<svg viewBox="0 0 340 250"><rect class="d-gold" x="10" y="10" width="320" height="56" rx="10" stroke-width="2"/><text x="170" y="34" text-anchor="middle">Who decided?</text><text class="s" x="170" y="54" text-anchor="middle">governments, rulers, companies, officers</text><rect class="d-sage" x="10" y="96" width="320" height="56" rx="10" stroke-width="2"/><text x="170" y="120" text-anchor="middle">Who benefited?</text><text class="s" x="170" y="140" text-anchor="middle">shareholders, settlers, states, some local elites</text><rect class="d-rose" x="10" y="182" width="320" height="56" rx="10" stroke-width="2"/><text x="170" y="206" text-anchor="middle">Who paid?</text><text class="s" x="170" y="226" text-anchor="middle">forced laborers, taxpayers, famine victims</text></svg>', alt:"Three stacked boxes with questions. Who decided? Governments, rulers, companies, officers. Who benefited? Shareholders, settlers, states, some local elites. Who paid? Forced laborers, taxpayers, famine victims.", cap:"Three questions to ask about any colonial policy, instead of a “balance sheet”."}
+    ]},
+    {h:"Where you’ll see this: museums and memory", body:[
+      {table:[["What you see","How it links to this lesson"],["News about museums returning objects","In 1897, British forces attacked Benin City, in today’s Nigeria, and took many bronze and ivory works. Since 2022, Germany and other countries have transferred ownership of many of them to Nigeria."],["Digital Benin","A free website, launched in 2022, that brings together records of more than 5,000 objects from Benin held in museums around the world"],["Adwa Victory Day","A public holiday across Ethiopia that marks the battle"],["Straight-line borders on a map of Africa","Many were drawn in agreements between colonial powers after the Berlin Conference, as this lesson explained."]]}
+    ]},
+    {h:"Common misconceptions", body:[
+      {table:[["Misconception","Closer to the truth"],["The Berlin Conference drew Africa’s borders.","It set rules for claiming land; borders came from later treaties between colonial powers."],["Africans did not resist.","Resistance was widespread, from Adwa and Samori Touré to Maji Maji and Yaa Asantewaa."],["Famines in colonial India were purely natural disasters.","Droughts set them off, but colonial policies on exports, taxes and relief made them far deadlier. These policies are on record."],["Colonialism can be judged as a balance sheet.","Most historians reject this; they ask who decided, who benefited and who paid."],["Only European states built empires.","The United States and Japan also took colonies in this period."]]}
+    ]},
+    {h:"Key terms", body:[
+      {terms:["new-imperialism","berlin-conference","effective-occupation","congo-free-state","battle-of-adwa"]}
+    ]}
+   ],
+   try:[
+    {id:"e2u11-l11-x1", after:1, type:"sort", q:"Is each item a motive for the new imperialism or a means that made it possible?", buckets:["Motive","Means"], items:[
+      {t:"Demand for rubber and copper", b:0, why:"Raw materials were a reason to seek colonies."},
+      {t:"Rivalry for strategic bases", b:0, why:"Strategic competition was a reason to expand."},
+      {t:"National prestige", b:0, why:"Many leaders and newspapers treated colonies as a sign of national greatness."},
+      {t:"Quinine against malaria", b:1, why:"It reduced deaths among European troops, making conquest easier."},
+      {t:"The Maxim gun", b:1, why:"Machine guns gave colonial armies great firepower."},
+      {t:"The telegraph", b:1, why:"Fast communication let capitals direct colonial wars."}
+    ]},
+    {id:"e2u11-l11-x2", after:2, type:"mcq", q:"What did the Berlin Conference of 1884–1885 actually do?", options:[
+      {t:"It drew the borders of every African colony on one map.", why:"The German Foreign Office archive notes that it drew no specific borders."},
+      {t:"It set rules for claiming African land.", ok:true, why:"Right. Borders were drawn later in treaties between colonial powers."},
+      {t:"It gave African rulers a vote on their future.", why:"No African ruler was invited."},
+      {t:"It ended the slave trade within Africa for good.", why:"The Act promised to suppress the slave trade, but this was not achieved, and that was not its main effect."}
+    ]},
+    {id:"e2u11-l11-x3", after:3, type:"match", q:"Match each atrocity or famine with those the record shows were responsible.", pairs:[
+      ["Rubber quotas in the Congo Free State, 1885–1908","King Leopold II’s administration, the Force Publique and concession companies such as ABIR","Leopold owned the state personally until Belgium took it over in 1908."],
+      ["Killings and camps in Southwest Africa, 1904–1908","German colonial troops under General Lothar von Trotha","Germany officially recognized these events as genocide in 2021."],
+      ["Famine in British India, 1876–1878","The colonial government under Viceroy Lytton, which kept exports going and cut relief","A drought triggered the famine; policy made it far deadlier."],
+      ["The destruction after the Maji Maji rising, 1905–1907","German forces who destroyed crops and villages","Most deaths came from the famine that followed."]
+    ]},
+    {id:"e2u11-l11-x4", after:3, type:"number", q:"Estimates of the population loss in the Congo Free State range from about 1 million to about 10 million. How many times larger is the highest estimate than the lowest?", answer:10, tol:0.1, unit:"times", why:"10 million ÷ 1 million = 10. The highest estimate is ten times the lowest, which shows how uncertain the figures are without a census.", wrongs:[{v:9, tol:0.1, why:"9 million is the difference (10 − 1), not the ratio. Divide 10 by 1."},{v:0.1, tol:0.01, why:"You divided the lowest by the highest. Divide the highest by the lowest."}]},
+    {id:"e2u11-l11-x5", after:5, type:"spot", q:"A website on colonial Africa says this. Tap the parts that are inaccurate.", ask:"inaccurate", parts:[
+      {t:"By 1914 only Ethiopia and Liberia were independent.", flag:false, why:"This is accurate."},
+      " ",
+      {t:"African peoples accepted colonial rule without resistance.", flag:true, why:"Resistance was widespread. Adwa, Samori Touré, Yaa Asantewaa and Maji Maji are examples."},
+      " ",
+      {t:"Ethiopia defeated Italy at Adwa in 1896.", flag:false, why:"This is accurate."},
+      " ",
+      {t:"The railways built under colonial rule cancel out the deaths it caused.", flag:true, why:"Most historians reject this “balance sheet” thinking. Building projects cannot cancel out atrocities."}
+    ]},
+    {id:"e2u11-l11-x6", after:6, type:"explain", q:"Why do most historians reject a “balance sheet” approach to colonialism, and what questions do they ask instead?", size:"3–5 sentences", model:"A balance sheet adds up gains such as railways and schools against harms such as killings and famines. It treats them as if they could cancel each other out. Historians reject this. Building projects cannot cancel atrocities. The projects mostly served colonial goals, and colonized people had no say in them. Instead, historians ask who decided each policy, who gained from it and who paid for it. They also debate long-term effects using evidence, such as studies of colonial institutions or of the slave trades.", points:["Describes what the balance-sheet approach does","Gives at least one reason historians reject it","States the alternative questions (who decided, benefited, paid)","Mentions evidence-based debate about long-term effects"]}
+   ],
+   apply:{
+    intro:"These tasks use museum, archive and government pages. The subject includes atrocities; the sources you choose need not include graphic images.",
+    tasks:[
+     {t:"Read a museum or archive page critically", how:[
+       "Find a museum or archive page about one event in this lesson. Examples: the Battle of Adwa, the Congo Free State, the Herero and Nama genocide, or the Indian famine of 1876–78.",
+       "Note who made the page and when.",
+       "Check whether it names who was responsible and gives figures as ranges with sources. Check whether it includes the voices of colonized people."
+     ], write:"Page… made by… date… names who was responsible? … figures and sources… voices included… what I would add…"},
+     {t:"Compare two maps of Africa", how:[
+       "Find a map of Africa around 1880 and one around 1914 in an online atlas or encyclopedia.",
+       "List three states or peoples that were independent in 1880 and under colonial rule in 1914.",
+       "Note which colonial power ruled each in 1914."
+     ], write:"1880… 1914… three examples and the colonial power for each… What the maps do not show…"}
+    ],
+    proof:"Notes judging one museum or archive page on whether it names who was responsible. A comparison of Africa in 1880 and in 1914."
+   },
+   read:[
+    {book:"owh2", where:"Chapter 9 “Expansion in the Industrial Age”, sections 9.2 “Motives and Means of Imperialism”, 9.3 “Colonial Empires” and 9.4 “Exploitation and Resistance”", note:"Read it after this lesson. Section 9.4 has a feature on the Congo Free State. Note that section 9.3 says the Berlin Conference “allotted” parts of Africa; the conference set rules, and most borders came from later treaties."}
+   ],
+   sources:[{t:"German Federal Foreign Office, Political Archive: The General Act of the Berlin Conference", url:"https://archiv.diplo.de/arc-en/the-political-archive/general-act-2684414"},{t:"Pavlakis, D. (2023), The Crime of the Congo: A Question of Genocide in the Congo Free State, 1885–1908, in The Cambridge World History of Genocide, vol. 2, Cambridge University Press", url:"https://doi.org/10.1017/9781108765480.025"},{t:"Faber-Jonker, L. (2023), Rivers of Blood and Rivers of Money: The Herero and Nama Genocides in German Southwest Africa, 1904–1908, in The Cambridge World History of Genocide, vol. 2, Cambridge University Press", url:"https://doi.org/10.1017/9781108765480.027"},{t:"Sarkin, J. (2011), Germany’s Genocide of the Herero: Kaiser Wilhelm II, His General, His Settlers, His Soldiers, James Currey / Boydell & Brewer", url:"https://cambridge.org/core/books/germanys-genocide-of-the-herero/C2B5EF0168D4AC6E7CA6255952DF463E"},{t:"Hall-Matthews, D. (2008), Inaccurate Conceptions: Disputed Measures of Nutritional Needs and Famine Deaths in Colonial India, Modern Asian Studies 42(6): 1189–1212", url:"https://doi.org/10.1017/S0026749X07002892"},{t:"US Department of State, Office of the Historian: The Philippine-American War, 1899–1902", url:"https://history.state.gov/milestones/1899-1913/war"},{t:"US National Archives, Educator Resources: Petition Against the Annexation of Hawaii (1897)", url:"https://www.archives.gov/education/lessons/hawaii-petition"},{t:"Acemoglu, D., Johnson, S. and Robinson, J. A. (2001), The Colonial Origins of Comparative Development: An Empirical Investigation, American Economic Review 91(5): 1369–1401", url:"https://doi.org/10.1257/aer.91.5.1369"}]
+  },
+  /* ===================== LESSON 12 · The first globalization ===================== */
+  {id:"e2u11-l12", title:"The first globalization (1870–1914), and looking back", minutes:85,
+   hook:{q:"Between 1846 and 1940, tens of millions of people moved long distances. Which statement fits the historian Adam McKeown’s estimates?", options:["Almost all of them were Europeans going to the Americas","Europeans were about one third; large flows also went from India and southern China, and from northeast Asia and Russia","Most moved from the Americas to Europe","Very few people moved before air travel"], answer:1, reveal:"**About one third were Europeans going to the Americas.** McKeown (2004) estimated 55–58 million in that flow. He estimated 48–52 million from India and southern China to Southeast Asia and the lands around the Indian Ocean. And he estimated 46–51 million from northeast Asia and Russia to Manchuria, Siberia and Central Asia. Migration in this age was global, far beyond the Atlantic. This lesson looks at the first globalization and then back over the whole unit."},
+   goals:[
+     "Explain what historians mean by the first globalization of about 1870–1914, and what made it possible",
+     "Describe the three great migrations of the period with McKeown’s estimates. Include indentured labor and the laws that kept Asian migrants out",
+     "Explain who gained and who lost from global markets, and how the first globalization ended",
+     "Connect the unit’s themes, from 1400 to 1914, and say how they lead into the 20th century"
+   ],
+   learn:[
+    {h:"Twenty-one years in Fiji", body:[
+      {lead:"In 1893, a young man from northern India named Totaram Sanadhya met a recruiter who promised him easy, well-paid work."},
+      "According to his own account, he did not understand that he was signing a contract to work for five years in Fiji, a British colony in the South Pacific, thousands of kilometers away.",
+      "He was taken to a sugar plantation. There, he wrote, the work was hard and the overseers were harsh.",
+      "Totaram finished his contract and stayed on in Fiji for many years, as a small farmer and a priest. He returned to India in 1914.",
+      "That year he published a book in Hindi about his 21 years in Fiji. It became a main source for the campaign in India to end the indenture system.",
+      "His journey was one of millions in the first globalization. This lesson follows those journeys, the technology that made them possible, and the laws that tried to stop some of them."
+    ]},
+    {h:"A shrinking world", body:[
+      {lead:"By 1900, world markets set prices for a farmer in Argentina, a factory worker in Germany and a tea picker in Sri Lanka."},
+      "Historians and economists use the term [[first-globalization|first globalization]] for the years from about 1870 to 1914. In those years, trade, investment and migration between continents grew faster than ever before. In *Globalization and History* (1999), Kevin O’Rourke and Jeffrey Williamson studied prices. They showed that prices for goods such as wheat moved closer together across oceans, as transport became cheaper. Sociology, Unit 2, defined [[globalization]] in general. This lesson shows its first modern wave.",
+      {list:[
+        "**Steamships** became faster and cheaper, and refrigerated ships could carry meat and fruit. In 1882 a ship carried frozen meat from Dunedin, New Zealand, to Britain.",
+        "**The Suez Canal** opened in 1869, cutting the sea route between Europe and Asia by thousands of kilometers.",
+        "**The telegraph**: a lasting cable crossed the Atlantic in 1866, and by the 1870s cables linked Europe with India, China and Australia. News and prices moved in hours instead of weeks.",
+        "**Railways** opened up whole continents. Lines crossed Canada (1885), India and Argentina. Work on the Trans-Siberian line began in 1891.",
+        "**The gold standard**: by about 1900 most major economies tied their currencies to gold, which made exchange rates stable for trade and investment."
+      ]},
+      {h:"Your turn 1"},
+      "Find the note you wrote in lesson 1: did ships or ideas connect the world more? Add one example from this lesson to your answer."
+    ]},
+    {h:"Three great migrations", body:[
+      "Cheap steamships and railways made long-distance migration possible for millions. Migration Studies (International Studies, Units 19–22) looks at {{migration-in-history|migration in history}} in depth. The historian Adam McKeown (2004) estimated three great systems between 1846 and 1940:",
+      {fig:'<svg viewBox="0 0 340 300"><rect class="d-soft" x="10" y="10" width="320" height="84" rx="10" stroke-width="2"/><text x="22" y="34">Europe → the Americas</text><text class="s" x="22" y="56">55–58 million</text><text class="s" x="22" y="76">mostly to the US, Argentina, Canada, Brazil</text><rect class="d-gold" x="10" y="106" width="320" height="84" rx="10" stroke-width="2"/><text x="22" y="130">India, southern China →</text><text class="s" x="22" y="152">Southeast Asia, Indian Ocean rim,</text><text class="s" x="22" y="170">South Pacific: 48–52 million</text><rect class="d-sage" x="10" y="202" width="320" height="84" rx="10" stroke-width="2"/><text x="22" y="226">Northeast Asia, Russia →</text><text class="s" x="22" y="248">Manchuria, Siberia, Central Asia,</text><text class="s" x="22" y="266">Japan: 46–51 million</text></svg>', alt:"Three boxes. Europe to the Americas: 55 to 58 million, mostly to the United States, Argentina, Canada and Brazil. India and southern China to Southeast Asia, the Indian Ocean rim and the South Pacific: 48 to 52 million. Northeast Asia and Russia to Manchuria, Siberia, Central Asia and Japan: 46 to 51 million.", cap:"Long-distance migration, 1846–1940, by Adam McKeown’s estimates (2004). Many migrants later returned home."},
+      "According to OpenStax, about 28 million Europeans and Canadians moved to the United States in this period. About 4.5 million went to Argentina, where at one point they made up 30 percent of the people. Many migrants returned home, and some crossed back and forth several times.",
+      {ex:"Task: what share of McKeown’s three flows was the Europe-to-Americas flow?\n\n1. Take the middle of each range: (55 + 58) ÷ 2 = 56.5; (48 + 52) ÷ 2 = 50; (46 + 51) ÷ 2 = 48.5 (all in millions).\n2. Add them: 56.5 + 50 + 48.5 = 155 million.\n3. Divide: 56.5 ÷ 155 = 0.36, or about 36 percent.\n\nCommon mistake: treating midpoints as exact. They are a rough guide; the point is that the Atlantic flow was about a third of the total, not almost all of it.", label:"Example: putting migration in proportion"}
+    ]},
+    {h:"Indentured labor and closed doors", body:[
+      "After slavery was abolished, planters and colonial governments looked for new workers. They recruited [[indentured-labour|indentured laborers]]. These workers signed contracts that bound them to one employer for several years, usually five, in return for the journey and wages. From the 1830s to 1917, British colonial governments organized the hiring of Indian workers for Mauritius, Trinidad, British Guiana, Fiji and Natal. Chinese workers went under contract to Cuba, Peru and Southeast Asia. Recruiters often used pressure or lies to get signatures, and employers could treat workers harshly. But the system was legally different from slavery, and many workers chose to stay on as free residents.",
+      "Totaram Sanadhya, from the opening scene, was one of the Indian workers sent to Fiji under this system.",
+      "As Asian migration grew, several governments passed laws to stop it. The United States passed the **Chinese Exclusion Act** in 1882. Australia’s new federal parliament passed the **Immigration Restriction Act** in 1901, the basis of the “White Australia” policy. Canada and New Zealand imposed special taxes on Chinese arrivals. These laws were based on race. Historians have called the dividing line they drew a [[global-colour-line|global color line]]: open doors for Europeans, closed ones for Asians.",
+      {warn:"Be careful with the word “free” migration. Many Europeans also traveled on borrowed money, and many Asian migrants moved freely without contracts. Indenture was one important system among several."},
+      {h:"Poems on the walls: Angel Island"},
+      "From 1910, US officials held many arriving Chinese migrants at an immigration station on Angel Island, in San Francisco Bay, while they questioned them under the Chinese Exclusion Act. Some waited for weeks or months.",
+      {table:[["Question","Answer"],["What did they leave?","Poems in Chinese, carved or written on the wooden walls of the barracks"],["What do the poems say?","They speak of homesickness, anger at being held, and hope for a better life."],["When were they found again?","In 1970, a park ranger noticed the carvings in the old building, which was about to be torn down."],["Today","The station is a museum, and the poems have been collected in books."]]}
+    ]},
+    {h:"Who gained, who lost, and how it ended", body:[
+      "Global markets raised incomes in many places and created new inequalities.",
+      {list:[
+        "**Exporters of food and raw materials** grew rich, such as Argentina, Australia and Canada. They sold wheat, beef and wool to Europe, often from land taken from Indigenous peoples.",
+        "**Workers in Europe** gained from cheap imported food. But farmers in Europe faced falling prices, and many emigrated.",
+        "**Colonies** were often made to produce one or two export crops, such as cotton, rubber or cocoa, which left them exposed when world prices fell.",
+        "**Industrial and non-industrial regions** moved further apart. The [[great-divergence|Great Divergence]] of lesson 8 grew wider."
+      ]},
+      "Governments disagreed about trade. Britain followed [[free-trade|free trade]] after repealing its tariffs on grain, the Corn Laws, in 1846. Germany raised tariffs in 1879, and the United States kept high tariffs to protect its new industries. International Relations, Unit 23, and Economics, Units 13–16, explain the arguments on each side.",
+      "The first globalization ended with World War I in 1914. War closed borders and cut trade, and most countries suspended the gold standard. World trade then took decades to recover: in 1950 its share of world output was still below the 1913 level, and only by 1973 was it well above it. Unit 12 tells that story."
+    ]},
+    {h:"Where you’ll see this: cables and clocks", body:[
+      {table:[["What you see","How it links to this lesson"],["Messages and videos from another continent","Most data between continents still travels through cables on the sea floor, the successors of the telegraph cables first laid in the 1850s."],["The time on your phone","In 1884, at a conference in Washington, D.C., to which 26 countries were invited, delegates chose Greenwich, in London, as the prime meridian. World time zones are still counted from it."],["Fruit and meat from far away","Refrigerated ships, which carried frozen meat from New Zealand to Britain by 1882, began the long-distance food trade you see in supermarkets."]]}
+    ]},
+    {h:"Looking back: Unit 11 in one view", body:[
+      "This unit followed five centuries in which the world became one connected system.",
+      {table:[["Theme","What you learned"],["Connection","Voyages, the Columbian Exchange and silver linked every inhabited continent by 1571."],["Coercion","Conquest, the encomienda and mita, the Atlantic slave trade and colonial rule forced millions to work and move."],["Resistance","Enslaved people, maroons, rebels and colonized peoples fought back and changed the story."],["Ideas","Science, the Enlightenment and the Atlantic revolutions spread ideas of rights, and also exclusions."],["Industry","Machines and coal transformed work, cities and the environment, and gave rise to labor movements."],["Nations and empires","Nationalism built new states and challenged old empires, while a few powers took over much of the world."]]},
+      "Through all of it, the same historical questions helped. Who made this source, and why? Whose voices are missing? Who decided, who benefited and who paid? Which numbers are estimates, and what range do they have? Where do historians disagree, and on what evidence?",
+      "**Your turn 1, revisited.** There is no single answer. Ships, railways and cables carried people and goods. Ideas about rights, nations and race traveled with them, and changed what people did with those connections.",
+      {key:"Next, Unit 12 follows the 20th century: two world wars, revolutions, decolonization, the Cold War and the world they made. Many of its stories begin in this unit."}
+    ]},
+    {h:"Common misconceptions", body:[
+      {table:[["Misconception","Closer to the truth"],["Globalization began in the 1990s.","Trade, investment and migration grew very fast from about 1870 to 1914; some historians trace world trade back to 1571."],["Migration in this period was mostly Europeans going to the Americas.","By McKeown’s estimates, that flow was about a third; large flows came from India, China, northeast Asia and Russia."],["Indenture was the same as slavery.","It was a contract system with a fixed term, often abusive, but legally different from slavery."],["Global markets benefited everyone equally.","Gains were very uneven, and many colonies were tied to one or two exports."],["Globalization only grows.","The first globalization collapsed after 1914."]]}
+    ]},
+    {h:"Key terms", body:[
+      {terms:["first-globalization","gold-standard","suez-canal","chinese-exclusion-act"]}
+    ]}
+   ],
+   try:[
+    {id:"e2u11-l12-x1", after:1, type:"match", q:"Match each technology or institution with what it did for the first globalization.", pairs:[
+      ["Suez Canal (1869)","Shortened the sea route between Europe and Asia","Ships no longer had to sail around Africa."],
+      ["Transatlantic telegraph cable (1866)","Sent news and prices across the ocean in hours","Markets on both sides could react almost at once."],
+      ["Refrigerated ships","Carried meat and fruit across oceans","In 1882 frozen meat traveled from New Zealand to Britain."],
+      ["The gold standard","Kept exchange rates stable","Most major economies tied their currencies to gold by about 1900."]
+    ]},
+    {id:"e2u11-l12-x2", after:2, type:"number", q:"Use the midpoints of McKeown’s estimates: 56.5 million (Europe to the Americas), 50 million (India and southern China) and 48.5 million (northeast Asia and Russia). What percentage of the total was the India and southern China flow? Round to the nearest whole number.", answer:32, tol:0.6, unit:"%", why:"Total: 56.5 + 50 + 48.5 = 155 million. Share: 50 ÷ 155 = 0.32, about 32%.", wrongs:[{v:50, tol:0.6, why:"50 is the number in millions, not the percentage. Divide 50 by the total, 155."},{v:47, tol:1, why:"It looks as if you divided 50 by 106.5, leaving out one flow. Use all three: 155 million."},{v:36, tol:0.6, why:"36% is the share of the Europe-to-Americas flow. The question asks about India and southern China."}]},
+    {id:"e2u11-l12-x3", after:3, type:"mcq", q:"What did the Chinese Exclusion Act (1882) and Australia’s Immigration Restriction Act (1901) have in common?", options:[
+      {t:"Both encouraged Asian migration.", why:"Both restricted it."},
+      {t:"Both used race to keep Asian migrants out.", ok:true, why:"Right. Historians call this dividing line a global color line."},
+      {t:"Both ended indentured labor in the Caribbean.", why:"They were about entry to the United States and Australia."},
+      {t:"Both were passed by the British Parliament.", why:"One was passed by the US Congress, the other by Australia’s federal parliament."}
+    ]},
+    {id:"e2u11-l12-x4", after:4, type:"sort", q:"In the first globalization, did each group mostly gain or face losses from global markets?", buckets:["Mostly gained","Faced losses"], items:[
+      {t:"Landowners exporting wheat and beef in Argentina", b:0, why:"New markets in Europe raised their incomes."},
+      {t:"Factory workers in Britain buying cheaper imported bread", b:0, why:"Cheap imported food raised the value of their wages."},
+      {t:"Farmers in Europe competing with cheap imported grain", b:1, why:"Falling prices hurt them, and many emigrated."},
+      {t:"Indigenous peoples whose land was taken for export farming", b:1, why:"Export booms in Argentina, Canada and Australia used land taken from them."},
+      {t:"Colonies tied to one export crop when its price fell", b:1, why:"Depending on one crop left them exposed to price falls."}
+    ]},
+    {id:"e2u11-l12-x5", after:6, type:"mcq", q:"Which question from this unit best helps you judge any account of the period 1400–1914?", options:[
+      {t:"“Which empire was the greatest?”", why:"Ranking empires does not help you judge evidence or responsibility."},
+      {t:"“Who decided, who benefited and who paid?”", ok:true, why:"Right. These questions apply to voyages, slavery, industry and empire alike."},
+      {t:"“Which date is the most important?”", why:"Dates matter, but they do not tell you whether an account is fair or accurate."},
+      {t:"“Which country is to blame for everything?”", why:"The unit names specific actors and avoids blaming whole peoples."}
+    ]},
+    {id:"e2u11-l12-x6", after:7, type:"explain", q:"Explain how events from at least two earlier lessons of this unit prepared the way for the first globalization of 1870–1914.", size:"4–5 sentences", model:"The voyages and the silver trade of lessons 1 to 3 had already linked every inhabited continent by 1571. The Industrial Revolution of lesson 8 produced steamships, railways and telegraphs. These made trade and migration much cheaper and faster after 1870. The end of slavery (lesson 5) led planters and colonial governments to hire indentured workers from India and China. The new empires of lesson 11 gave a few powers control of large regions, which they organized around exports. Together these made a world economy with very uneven gains.", points:["Links at least two earlier lessons to the first globalization","Mentions technology from industrialization","Mentions labor or migration systems (for example indenture after abolition)","Notes that gains were uneven"]}
+   ],
+   apply:{
+    intro:"These tasks close the unit by using what you learned on real sources.",
+    tasks:[
+     {t:"Trace a migration in public records", how:[
+       "Choose one port of the period: for example Ellis Island in New York, Buenos Aires, Singapore, Durban or Port Louis in Mauritius.",
+       "Find a museum or archive page about migrants who arrived there between 1870 and 1914.",
+       "Note where most arrivals came from, under what conditions (free, indentured, assisted) and what laws applied to them."
+     ], write:"Port… main origins… conditions… laws that applied… source… whose voices are in the source…"},
+     {t:"Build a timeline of this unit", how:[
+       "Choose ten events from Unit 11 that you think matter most, from different regions.",
+       "Put them in order with their dates.",
+       "Next to each, write one line: who decided, and who paid."
+     ], write:"1… 2… 3… (event, date, who decided, who paid)… The region I knew least about before…"}
+    ],
+    proof:"Notes on migration through one port, and a ten-event timeline of the unit with who decided and who paid for each."
+   },
+   read:[
+    {book:"owh2", where:"Chapter 10, section 10.4 “Communities in Diaspora”, and Chapter 6, section 6.2 “The Rise of a Global Economy”", note:"Read it after this lesson. Section 10.4 compares European and Asian migrants and the laws that restricted Asian migration."}
+   ],
+   sources:[{t:"McKeown, A. (2010), Chinese Emigration in Global Context, 1850–1940, Journal of Global History 5(1): 95–124", url:"https://doi.org/10.1017/S174002281000001X"},{t:"Lake, M. and Reynolds, H. (2008), Drawing the Global Colour Line: White Men’s Countries and the International Challenge of Racial Equality, Cambridge University Press", url:"https://doi.org/10.1017/CBO9780511805363"},{t:"US National Archives, Milestone Documents: Chinese Exclusion Act (1882)", url:"https://www.archives.gov/milestone-documents/chinese-exclusion-act"},{t:"US National Park Service, U.S. Immigration Station, Angel Island", url:"https://nps.gov/places/u-s-immigration-station-angel-island.htm"},{t:"Withers, C. W. J. (2017), Zero Degrees: Geographies of the Prime Meridian, Harvard University Press", url:"https://doi.org/10.4159/9780674978935"},{t:"OpenStax (2022), World History Volume 2, 10.4 Communities in Diaspora", url:"https://openstax.org/books/world-history-volume-2/pages/10-4-communities-in-diaspora"}]
   }
   ],
-  checkpoint:["e2u11-q05","e2u11-q02","e2u11-q11","e2u11-q17","e2u11-q20","e2u11-q22","e2u11-q30","e2u11-q33","e2u11-q35","e2u11-q38","e2u11-q41","e2u11-q44"],
+  checkpoint:["e2u11-q02","e2u11-q09","e2u11-q15","e2u11-q20","e2u11-q28","e2u11-q33","e2u11-q39","e2u11-q45","e2u11-q51","e2u11-q57","e2u11-q63","e2u11-q69"],
   cpBank:[
-   {id:"e2u11-cp01", lesson:"e2u11-l1", level:1, q:"Ana, a citizen of Country P, has lived abroad for 20 years. She now wants to move back to P. Under human rights law, can P refuse to let her return?", options:[
-     {t:"Yes: after 20 years away, P may treat her like a foreigner", why:"Ana is not a foreigner in P. Human rights law protects every person’s right to return to their own country."},
-     {t:"No: she has a right to return to her own country", ok:true, why:"Correct. UDHR Article 13 and ICCPR Article 12 protect everyone’s right to leave any country and to return to their own, however long they have been away."},
-     {t:"Only if she first gets a visa from P", why:"A citizen doesn’t need a visa to enter her own country. Visas are permissions states give to non-nationals."},
-     {t:"Only if she was also born in P", why:"The right to return depends on it being her own country, through her citizenship, not on where she was born."}]},
-   {id:"e2u11-cp02", lesson:"e2u11-l2", level:1, q:"Kai is born in Country Z, which gives citizenship only by descent. Both his parents are citizens of Country W, which passes citizenship from parent to child wherever the child is born. Which citizenship does Kai most likely have?", options:[
-     {t:"Z’s, because he was born there", why:"Z gives citizenship only by descent (jus sanguinis), so birth on its territory isn’t enough."},
-     {t:"Both, because birth and descent always add up", why:"Kai would hold both only if Z gave citizenship by birth. It doesn’t."},
-     {t:"None: he is stateless", why:"Kai isn’t left in a gap. W’s rule of descent covers him, because his parents are W’s citizens."},
-     {t:"W’s, through his parents (jus sanguinis)", ok:true, why:"Right. W passes citizenship from parent to child wherever the child is born, so Kai is a citizen of W by descent."}]},
-   {id:"e2u11-cp03", lesson:"e2u11-l9", level:1, q:"A group of residents in a small town raises money and agrees to help a refugee family with housing, schooling and jobs for their first year after arrival. What is this an example of?", options:[
-     {t:"Community sponsorship", ok:true, why:"Yes. In community sponsorship, groups of residents support a refugee family’s arrival. It is a complementary pathway. It adds routes beyond the limited resettlement places."},
-     {t:"Voluntary repatriation", why:"Voluntary repatriation is refugees returning home by free choice once it is safe. This family is arriving in a new country."},
-     {t:"Temporary protection", why:"Temporary protection is quick, group-based protection for a limited time during mass arrivals. It is not organized by local residents."},
-     {t:"Externalization", why:"Externalization is a state acting beyond its borders to prevent or manage arrivals. This is local support for a family that has arrived."}]},
-   {id:"e2u11-cp04", lesson:"e2u11-l6", level:2, q:"Lior’s passport lets him visit Country K without a visa for short trips. But before he flies, K requires him to fill in an online form and receive approval. What is this?", options:[
-     {t:"A residence permit", why:"A residence permit sets out how long someone may stay and what they may do on a longer stay. Lior is making a short visit."},
-     {t:"A visa on arrival at the airport", why:"A visa on arrival is given at the border. Lior’s approval comes online before he travels."},
-     {t:"Online travel permission (such as the ESTA, eTA or ETA)", ok:true, why:"Correct. Some destinations ask visa-free travelers to get online travel permission before flying. It is quicker than a visa but still a check before travel."},
-     {t:"The visa waiver arrangement itself", why:"The visa waiver is what lets Lior visit without a visa. The extra online approval that visa-free travelers must get before flying is a separate check."}]},
-   {id:"e2u11-cp05", lesson:"e2u11-l7", level:2, q:"Meera holds an “Overseas Citizen” card from her parents’ country of origin. It gives her long-term visa rights there, but not the right to vote. Is she a citizen of that country?", options:[
-     {t:"Yes, because the word “citizen” is on the card", why:"The name can mislead. What matters is whether the status gives an unconditional right to live in the country and to vote."},
-     {t:"Yes, because her family’s ancestry in that country makes her a citizen", why:"Ancestry may open an easier route, but each state decides who its nationals are. Ancestry alone doesn’t make someone a citizen."},
-     {t:"No: a visa status without the vote falls short of citizenship", ok:true, why:"Right. “Overseas citizenship” statuses can sound like citizenship but usually aren’t. Check for the vote and an unconditional right to live there; this card gives neither."},
-     {t:"No, because nobody may hold rights in two countries", why:"Many countries accept dual citizenship, and statuses like this give rights in a second country. The question is whether this card is citizenship."}]},
-   {id:"e2u11-cp06", lesson:"e2u11-l3", level:2, q:"Joseph flees across a border from a region where a foreign army’s invasion has caused widespread disorder. Nobody targeted him personally. He reaches an African country that is party to the OAU Refugee Convention. Which statement fits best?", options:[
-     {t:"He cannot be a refugee anywhere, because no one targeted him", why:"The 1951 definition may not cover him. But the OAU Convention adds people who flee external aggression or events that seriously disturb public order."},
-     {t:"He can qualify under the OAU Convention’s wider definition", ok:true, why:"Correct. Article I(2) adds people who flee external aggression, occupation, foreign domination or events that seriously disturb public order."},
-     {t:"He qualifies under the 1951 Convention, so the OAU text isn’t needed", why:"The 1951 definition needs a well-founded fear of persecution for one of five reasons. Fleeing general disorder may not meet that test."},
-     {t:"He is an internally displaced person", why:"IDPs haven’t crossed an international border. Joseph has left his country."}]},
-   {id:"e2u11-cp07", lesson:"e2u11-l4", level:2, q:"A sudden war sends a million people into neighboring countries within weeks. A regional bloc gives them group protection for a limited period, without examining each claim first. What tool is this?", options:[
-     {t:"Resettlement", why:"Resettlement is the selected transfer of refugees to a third country that admits them permanently. This is quick protection in the countries they reached."},
-     {t:"Subsidiary protection", why:"Subsidiary protection is decided case by case for individuals who don’t meet the 1951 definition. Here no individual claims are examined first."},
-     {t:"Local integration", why:"Local integration is a durable solution with secure long-term status. This protection is for a limited time."},
-     {t:"Temporary protection", ok:true, why:"Yes. Temporary protection gives quick, group-based protection for a limited time during mass arrivals, as the EU did in March 2022."}]},
-   {id:"e2u11-cp08", lesson:"e2u11-l12", level:2, q:"Sending $200 costs a $4 fee plus an exchange-rate margin of 2%. What is the total cost as a percentage of $200, and how does it compare with SDG target 10.c?", options:[
-     {t:"2%; already below the 3% target, so the goal is met", why:"This counts only the margin. Add the $4 fee: $4 + $4 = $8, which is 4% of $200."},
-     {t:"4%; above the 3% target, below the 5% level", ok:true, why:"Correct. The margin is 2% of $200 = $4; with the $4 fee the total is $8, or 4%. SDG 10.c aims for under 3% and no corridors above 5%."},
-     {t:"6%; above both the 3% target and the 5% level", why:"Check the sum: $4 fee + $4 margin = $8, which is 4% of $200, not 6%."},
-     {t:"$4; the fee is the only real cost", why:"The exchange-rate margin is also a cost. The true cost is the fee plus the margin."}]},
-   {id:"e2u11-cp09", lesson:"e2u11-l8", level:3, q:"Country R says: “There is no right to enter our country, so we may turn back any boat at sea, even if people on board say they fear persecution.” What is the best answer?", options:[
-     {t:"R is right: a state’s power over its borders has no limits", why:"Border control is a sovereign power, but international law limits it. Non-refoulement is one of the clearest limits."},
-     {t:"R is wrong: everyone has a right to enter any country they choose", why:"There is no general right to enter another country. The problem with R’s claim lies elsewhere."},
-     {t:"There is no general right to enter. But non-refoulement bars returning refugees to persecution in any way, including at sea", ok:true, why:"Right. Article 33 covers return “in any manner whatsoever”, and it applies wherever a state exercises control, as in *Hirsi Jamaa v. Italy*."},
-     {t:"Non-refoulement applies only once people are inside the country’s territory", why:"It applies at the border and wherever a state exercises control, including at sea."}]},
-   {id:"e2u11-cp10", lesson:"e2u11-l3", level:3, q:"Nadia was born stateless in Country S and has always lived there. She faces persecution in S because of her religion, and flees to Country T. Can she be a refugee under the 1951 Convention?", options:[
-     {t:"No: only people who hold a nationality can be refugees under the Convention", why:"The definition clearly covers people who have no nationality and are outside the country where they used to live."},
-     {t:"Yes: the definition also covers stateless people who fear persecution", ok:true, why:"Correct. It covers stateless people who are outside the country where they used to live and who fear persecution for a Convention reason. Religion is one of the five reasons, and for a stateless person the test looks at the country where she habitually lived."},
-     {t:"She is an internally displaced person", why:"Nadia has crossed into Country T, so she isn’t internally displaced."},
-     {t:"She automatically becomes a citizen of T on arrival", why:"Citizenship rules are set by each state. Arriving in T doesn’t make her a citizen, though T may make naturalization easier for refugees later."}]},
-   {id:"e2u11-cp11", lesson:"e2u11-l4", level:3, q:"There are serious reasons to believe an asylum applicant committed war crimes. He would face a real risk of torture if sent home. What follows?", options:[
-     {t:"He must be recognized as a refugee, because he fears serious harm", why:"Article 1F excludes people when there are serious reasons to believe they committed war crimes. This is true even if they fear persecution."},
-     {t:"Once excluded, he can be sent anywhere, including home", why:"Exclusion from refugee status doesn’t remove all protection. The ban on return to torture has no exceptions."},
-     {t:"He is excluded because of his nationality", why:"Exclusion is decided case by case on serious reasons about a person’s own acts. It is never a list of nationalities."},
-     {t:"He is excluded from refugee status, but the Convention against Torture still bars returning him to torture", ok:true, why:"Right. Article 1F stops the regime protecting perpetrators, but human rights law, such as the Convention against Torture, bans return to a real risk of torture without exception."}]},
-   {id:"e2u11-cp12", lesson:"e2u11-l11", level:3, q:"Lukas, a Norwegian citizen, moves to Portugal for a job. Later he drives from Spain into France with no passport check. Then he flies to Ireland, where his passport is checked. Which explanation is correct?", options:[
-     {t:"Norway is a full member of the EU, so all three trips are covered by exactly the same EU rules", why:"Norway is outside the EU. It takes part in EU free movement and is in the Schengen area."},
-     {t:"Free movement covers his job and Schengen covers his drive, but Ireland is outside Schengen", ok:true, why:"Correct. Schengen removes routine checks between Spain and France, and Ireland checks his passport because it is not in Schengen. EU free movement extends to Norway, so he may work in Portugal. Border-free travel is the separate Schengen arrangement, which Ireland is not part of."},
-     {t:"Ireland checks his passport because it isn’t in the EU", why:"Ireland is in the EU. It checks passports because it is outside the Schengen area."},
-     {t:"Free movement means no passport checks anywhere in Europe", why:"Free movement is about rights to live and work. Removing passport checks is a separate arrangement, Schengen, which not every country joins."}]}
+    {id:"e2u11-cp01", lesson:"e2u11-l1", level:1, q:"A tour guide says a European captain “discovered” a harbor in East Africa in 1500, where Swahili merchants were already trading. Which word fits the history better?", options:[
+      {t:"Invented", why:"Nobody invents a harbor. The issue is that people were already there."},
+      {t:"Reached, as the first European known to arrive", ok:true, why:"Right. It describes what was new without erasing the people already trading there."},
+      {t:"Created", why:"The harbor and its trade existed before he arrived."},
+      {t:"Conquered, as the first European captain to take it by force", why:"This changes the claim to one the guide did not make, and it may not be true."}
+    ]},
+    {id:"e2u11-cp02", lesson:"e2u11-l2", level:2, q:"A food blog says tomatoes are “ancient Italian food”. Using this unit, what is the best correction?", options:[
+      {t:"Tomatoes first grew in Africa and reached Italy by land.", why:"Tomatoes came from the Americas, not Africa."},
+      {t:"Tomatoes came from the Americas and reached Europe after 1492.", ok:true, why:"Right. Italian tomato dishes are a few centuries old, not ancient."},
+      {t:"Tomatoes were brought to Italy by Zheng He’s fleets.", why:"Zheng He sailed the Indian Ocean and never reached Italy."},
+      {t:"The blog is right; Roman cooks used tomatoes.", why:"Roman cooks could not have used tomatoes, which were unknown in Europe before 1492."}
+    ]},
+    {id:"e2u11-cp03", lesson:"e2u11-l3", level:2, q:"Oluwaseun finds a Spanish silver coin from the 1600s with Chinese merchants’ marks on it in a museum. What does it best show?", options:[
+      {t:"That Spain ruled China", why:"Spain never ruled China. Trade, not rule, moved the coin."},
+      {t:"That American silver reached China through trade", ok:true, why:"Right. Chinese demand drew silver from the Americas across the Pacific."},
+      {t:"That China produced most of the world’s silver in its own mines and sold it to Spain", why:"China imported silver; most came from Spanish America and Japan."},
+      {t:"That coins were rarely used in the 1600s", why:"The coin itself shows silver money traveled widely."}
+    ]},
+    {id:"e2u11-cp04", lesson:"e2u11-l4", level:2, q:"A student’s essay says: “Europe took Africa’s people.” Her teacher asks her to follow the rule of naming who did what. Which revision is best?", options:[
+      {t:"“Africans sold themselves.”", why:"This is false and blames victims."},
+      {t:"“Mistakes were made in the Atlantic.”", why:"This hides every actor."},
+      {t:"“Everyone who lived in Europe and Africa at the time was equally guilty of the trade, whatever they did.”", why:"This blames whole peoples instead of the actors the record names."},
+      {t:"“Merchants from Portugal, Britain and other states bought captives from some African rulers.”", ok:true, why:"Right. It names the carriers, the states and the sellers without blaming whole peoples."}
+    ]},
+    {id:"e2u11-cp05", lesson:"e2u11-l5", level:3, q:"Two museum labels describe Britain’s 1833 Act. Label A: “Parliament freed 800,000 slaves.” Label B: “After revolts and campaigns, Parliament ended slavery, paying owners £20 million and keeping freed people as unpaid apprentices until 1838.” Which is more complete, and why?", options:[
+      {t:"A, because shorter labels are always clearer and more accurate for museum visitors", why:"Clarity matters, but A leaves out resistance and the terms of abolition."},
+      {t:"A, because Parliament was the only actor involved", why:"Enslaved people’s revolts and mass campaigns pushed Parliament to act."},
+      {t:"B, because it includes resistance and who gained from the terms", ok:true, why:"Right. It shows who pushed for change and who was compensated."},
+      {t:"A, because the number of people freed is what visitors most need to know", why:"The number matters, but A leaves out who pushed for change and the terms that favored owners."}
+    ]},
+    {id:"e2u11-cp06", lesson:"e2u11-l6", level:1, q:"Priya’s notes say the Enlightenment “was invented in Paris and never left Europe”. Which example from the unit corrects her best?", options:[
+      {t:"Newton’s *Principia* of 1687", why:"This is a European work, so it does not show ideas leaving Europe."},
+      {t:"Rangaku scholars in Japan", ok:true, why:"Right. It shows new knowledge being studied and adapted far from Europe."},
+      {t:"The Royal Society in London", why:"This is in Europe, so it supports her claim."},
+      {t:"Montesquieu’s *The Spirit of the Laws*", why:"This is a French work, so it does not correct her claim."}
+    ]},
+    {id:"e2u11-cp07", lesson:"e2u11-l7", level:3, q:"A podcast says the French Revolution “ended slavery because of its ideals”. Which account combines lessons 5 and 7 best?", options:[
+      {t:"France abolished it in 1794 under pressure from revolt, restored it in 1802 and ended it in 1848.", ok:true, why:"Right. It shows the role of enslaved people’s revolt and the reversal."},
+      {t:"France never abolished slavery at any point.", why:"France abolished it twice, in 1794 and 1848."},
+      {t:"The rebels ended slavery in all French colonies in 1789, with no pressure from the colonies or the people held there.", why:"The 1789 Declaration did not end slavery in the colonies. France ended it in 1794, under pressure."},
+      {t:"Slavery ended in France’s colonies because Britain asked it to in 1807.", why:"Britain banned its own trade in 1807; French abolition followed different events."}
+    ]},
+    {id:"e2u11-cp08", lesson:"e2u11-l8", level:2, q:"Kenji says British cotton mills prove that industry grew from “British genius alone”. Which fact from lessons 4 and 8 together challenges this most?", options:[
+      {t:"Watt patented his engine in 1769.", why:"This is a British invention, so it does not challenge his claim."},
+      {t:"Steam railways opened in 1825 and 1830 and carried the mills’ cloth to the ports.", why:"This is another British development; it does not show outside links."},
+      {t:"Their cotton was grown by enslaved people in the US South.", ok:true, why:"Right. British factories depended on enslaved labor in the Americas."},
+      {t:"Arkwright opened a mill at Cromford.", why:"This supports the British story rather than challenging it."}
+    ]},
+    {id:"e2u11-cp09", lesson:"e2u11-l9", level:2, q:"A factory in 1880 offers workers accident insurance paid by the state. In which country, and from which political direction, did such a program first come on a large scale?", options:[
+      {t:"Britain, from the Chartists in 1838", why:"The Chartists demanded political reforms, such as the vote, not state accident insurance."},
+      {t:"France, from the revolutionaries of 1789", why:"The 1789 revolutionaries did not create social insurance."},
+      {t:"The United States, from the Haymarket protesters in Chicago in 1886", why:"Haymarket was a labor rally; it did not create state insurance."},
+      {t:"Germany, from the conservative Bismarck in the 1880s", ok:true, why:"Right. Bismarck introduced health, accident and old-age insurance partly to weaken the socialists."}
+    ]},
+    {id:"e2u11-cp10", lesson:"e2u11-l10", level:3, q:"Fatima reads that the Meiji government “unified an ancient nation” and also “absorbed the Ryukyu Kingdom in 1879”. Using lessons 8 and 10, what is the best interpretation?", options:[
+      {t:"The two statements cannot both be true.", why:"They can: Japan had older shared traditions and also expanded and built its nation after 1868."},
+      {t:"It drew on old traditions, but built the nation and its borders after 1868.", ok:true, why:"Right. Nation-building and industrialization went together, and the borders were not fixed."},
+      {t:"Japan had no national government before 1945.", why:"The Meiji state was a strong national government from 1868."},
+      {t:"The Ryukyu Kingdom joined Japan in 1603.", why:"It was absorbed in 1879, as Okinawa Prefecture."}
+    ]},
+    {id:"e2u11-cp11", lesson:"e2u11-l11", level:3, q:"A history textbook says: “The famine of 1876–78 in India was caused by drought; nothing could have been done.” Using lessons 11 and 12, which response is most accurate?", options:[
+      {t:"Agree: drought is a natural event, so no policy mattered.", why:"The record documents policy choices that made the famine deadlier."},
+      {t:"Disagree: there was no drought at all.", why:"A drought did trigger the crop failures."},
+      {t:"Drought triggered it, but Lytton’s exports and relief cuts made it far deadlier.", ok:true, why:"Right. Global markets and documented policy choices shaped who died."},
+      {t:"Disagree: the famine was caused by the Suez Canal closing.", why:"The canal stayed open; this is not a cause named by historians."}
+    ]},
+    {id:"e2u11-cp12", lesson:"e2u11-l12", level:1, q:"In 1900, a sugar plantation in Fiji has workers who signed five-year contracts in India. What were they?", options:[
+      {t:"Indentured laborers", ok:true, why:"Right. British colonial governments sent Indian indentured workers to colonies such as Fiji until 1917."},
+      {t:"Enslaved people under the Atlantic trade", why:"The Atlantic slave trade had ended, and these workers had contracts."},
+      {t:"Maroons", why:"Maroons were people who had escaped slavery and founded free communities."},
+      {t:"Criollos", why:"Criollos were people of Spanish descent born in the Americas."}
+    ]}
   ],
   codex:[
-   {id:"borders-and-sovereignty", title:"Borders, passports and visas", aka:["border control","passport","visa","right to leave","carrier sanctions","border securitization","mobility divide"], tags:["migration studies","borders","governance"],
-    summary:"What borders do, why controlling entry is tied to sovereignty and limited by law, and how passports, visas and border securitization work.",
-    levels:{
-     starter:[
-      "A **border** is where one state’s territory ends and another’s begins, together with the rules, people and technology that control movement across it. It works like the walls and reception desk of a large building: it marks the edge, decides who comes in and sets rules for visitors.",
-      "Deciding who may enter is part of a state’s **sovereignty** ({{sovereignty}}). But it has limits: states may not send refugees back to persecution, must let their own citizens return, and must respect human rights at the border.",
-      "A **passport** proves your identity and nationality; your own state issues it. A **visa** is permission from the destination to travel and ask to be admitted for a purpose and time; in most countries the officer at the border still decides.",
-      {key:"You have a right to leave any country and to return to your own, but no general right to enter someone else’s."}
-     ],
-     builder:[
-      "The Universal Declaration of Human Rights (Article 13) and the International Covenant on Civil and Political Rights (Article 12) protect the right to leave any country and to enter one’s own. Article 14 of the Declaration adds the right to seek asylum. There is no general right to enter other states.",
-      "Border control happens in three zones: **before travel** (visas, online travel permission, airline document checks backed by carrier sanctions), **at the line** (passport control, biometrics, patrols) and **inside the country** (residence permits, work and housing checks).",
-      "**History.** Passports were rarely checked in much of Europe before 1914, though some states kept controls and some groups were targeted. The First World War made them compulsory. A League of Nations conference in Paris in 1920 set a standard booklet (32 pages, 15.5 × 10.5 cm). The Nansen passport (1922) gave refugees without valid passports an identity certificate, used by about 450,000 people. ICAO standards later made passports machine-readable, and many now carry chips.",
-      "**Passport indexes** rank passports by how many destinations their holders can enter without a visa in advance. They are made by private firms, use different methods and change often. Research describes a **global mobility divide**: visa-free travel has grown mostly for citizens of richer countries."
-     ],
-     pro:[
-      "**Border securitization** applies the Copenhagen School’s securitization framework ({{security-studies}}) to migration. Jef Huysmans’s 2000 article on the European Union traced how migration was linked to crime, terrorism and threats to welfare and identity. Critical border studies also stress that borders are increasingly **delocalized**: carried out by consulates, airlines, databases and private actors, and inside states through checks on work, housing and services.",
-      "Arguments in public debate run in both directions. Some stress that screening and enforcement are needed to detect genuine threats, counter smuggling networks and keep public confidence in a managed system. Others argue that security framing stigmatizes migrants and refugees, encourages riskier routes and diverts attention from legal pathways. IOM’s Missing Migrants Project, which began counting in 2014, records deaths and disappearances on migration routes, while noting that its figures are minimum estimates.",
-      "Legal limits on border control include non-refoulement ({{non-refoulement}}), the right of nationals to enter their own country, the best interests of the child, the prohibition of collective expulsion in some regional systems, and duties to rescue people in distress at sea under the law of the sea.",
-      "On data: when using a passport index, record the company, edition, date and method (for example, whether visas on arrival and electronic authorizations count as visa-free). For academic work on visa policy, researchers use datasets such as the DEMIG VISA database, and the 2015 study by Steffen Mau and colleagues on the mobility divide."
-     ]
-    },
-    related:["citizenship","refugee-law","externalisation-and-detention","free-movement-regimes","sovereignty","security-studies"],
-    read:[{book:"imis", where:"Chapter 20 “Migration Governance”"},{book:"imis", where:"Chapter 12 “Irregular Migration”"}],
-    sources:[{t:"UN Today: The world’s most traveled document (history of the passport and the Nansen passport)", url:"https://untoday.org/the-worlds-most-travelled-document/"},{t:"ICAO: Doc 9303, Machine Readable Travel Documents", url:"https://www.icao.int/publications/pages/publication.aspx?docnum=9303"}],
-    checked:"2026-11"},
-
-   {id:"citizenship", title:"Citizenship and nationality", aka:["nationality","jus soli","jus sanguinis","naturalization","dual citizenship","denizenship","birthright citizenship"], tags:["migration studies","citizenship","governance"],
-    summary:"The legal bond between a person and a state: how it is given at birth (soil or descent), gained later (naturalization), held twice (dual citizenship) or approached by long-term residents (denizenship).",
-    levels:{
-     starter:[
-      "**Citizenship** (in international law usually called **nationality**) is membership of a state. It usually brings the right to live in the country without conditions, to vote and to hold its passport.",
-      "Countries give it at birth in two main ways. **Jus soli** (“right of the soil”) gives it to children born on the territory. **Jus sanguinis** (“right of blood”) passes it from parents. Most of the Americas use jus soli; most other countries rely mainly on descent, often with some birthplace rules added.",
-      "Adults can become citizens later through **naturalization**, usually after years of lawful residence, often with language and civics tests.",
-      "Some people hold two citizenships (**dual citizenship**). Some hold none: they are stateless ({{statelessness}}).",
-      {key:"Each state decides who its citizens are, within limits set by international law."}
-     ],
-     builder:[
-      "The principle that each state determines its own nationals appears in Article 1 of the 1930 Hague Convention on nationality. Article 15 of the Universal Declaration adds that everyone has a right to a nationality and no one may be arbitrarily deprived of it.",
-      {table:[["Rule","Examples (check current law)"],["Unconditional jus soli","Argentina, Brazil, Canada, Mexico and most of the Americas"],["Conditional jus soli","Australia (since 1986), Germany (since 2000), Ireland (since 2005), the UK (since 1983), New Zealand (since 2006)"],["Mainly jus sanguinis","China, Japan, and many states in Asia, Africa and Europe; India since its 1987 and 2004 changes depends mainly on parents"]]},
-      "**Naturalization** conditions vary: for example three of the last five years in Canada, five years in Germany (after a 2024 reform; a three-year fast route was abolished in October 2025), usually five years in Japan, ten years in Switzerland. Refugees are meant to get easier access (1951 Convention, Article 34).",
-      "**Dual citizenship** is now accepted by most states in at least some cases (examples: Mexico since 1998, the Philippines since 2003, Kenya since 2010, Ghana, Germany since 2024), while China does not recognize it, Japan expects a choice, and India offers Overseas Citizenship of India instead.",
-      "**Denizenship** (Tomas Hammar, 1990) names the status of long-term residents who have many rights but not full citizenship."
-     ],
-     pro:[
-      "Researchers compare nationality laws using the GLOBALCIT observatory’s databases, which code modes of acquisition and loss country by country. Two long-term trends stand out: wider acceptance of dual citizenship since the late 20th century, and, in several former jus soli countries outside the Americas, a move to conditional jus soli (UK 1983, Australia 1986, India 1987 and 2004, Ireland 2005, New Zealand 2006). Germany moved the other way in 2000 and 2024.",
-      "In the United States, a January 2025 executive order sought to limit birthright citizenship under the Fourteenth Amendment (1868) for children of parents present unlawfully or temporarily. On June 30, 2026, the Supreme Court (*Trump v. Barbara*, 6–3) held that such children are citizens at birth, so the order cannot be applied. Political debate about the rule continues.",
-      "Gender discrimination in nationality laws, where mothers cannot pass nationality to children on equal terms with fathers, remains in a minority of countries (UNHCR has counted about two dozen) and is a recognized cause of statelessness. CEDAW Article 9 requires equal rights.",
-      "**Citizenship by investment** schemes, in which states grant citizenship in return for a large investment or payment, raise debates about the meaning of membership. In April 2025 the Court of Justice of the EU ruled (*Commission v Malta*) that Malta’s scheme breached EU law: granting nationality in what amounts to a commercial transaction is incompatible with the special relationship of solidarity and good faith between a member state and its nationals, on which EU citizenship rests.",
-      "Political theorists debate whether long-term residents should gain the vote through easier naturalization or through residence-based voting rights. Some states already extend voting to non-citizens: EU citizens in local elections in other member states, permanent residents in New Zealand’s national elections, and foreign residents after five years in Chile."
-     ]
-    },
-    related:["borders-and-sovereignty","statelessness","refugee-law","free-movement-regimes","the-state"],
-    read:[{book:"imis", where:"Chapter 22 “Citizenship & Migration”"}],
-    sources:[{t:"GLOBALCIT: Global Citizenship Observatory (citizenship law database)", url:"https://globalcit.eu/"},{t:"Convention and Protocol relating to the Status of Refugees (UN Digital Library), for Article 34", url:"https://digitallibrary.un.org/record/556508"}],
-    checked:"2026-11"},
-
-   {id:"refugee-law", title:"Refugee law: the 1951 Convention and regional instruments", aka:["1951 Refugee Convention","1967 Protocol","refugee definition","OAU Refugee Convention","Cartagena Declaration","Common European Asylum System","Pact on Migration and Asylum","cessation","exclusion"], tags:["migration studies","refugees","international law"],
-    summary:"The treaties and declarations that define who is a refugee and what protection they receive, from the 1951 Convention and 1967 Protocol to African, Latin American and European rules.",
-    levels:{
-     starter:[
-      "The **1951 Refugee Convention** defines a refugee as someone outside their country who has a well-founded fear of being persecuted for reasons of race, religion, nationality, membership of a particular social group or political opinion, and who cannot or, because of that fear, will not use their own country’s protection.",
-      "At first it covered only events before 1951, and states could limit it to Europe. The **1967 Protocol** removed those limits. As of November 2026, 149 states are party to one or both (UN Treaty Collection).",
-      "The Convention’s most important rule is **non-refoulement**: refugees must not be sent back to places where their life or freedom would be threatened ({{non-refoulement}}).",
-      "Africa and Latin America added wider definitions that also cover people fleeing war and serious public disorder.",
-      {key:"A refugee is a person already in need of international protection; recognition confirms this status, it doesn’t create it."}
-     ],
-     builder:[
-      "**Timeline.** UNHCR began work on January 1, 1951; the Convention was adopted on July 28, 1951 (in force 1954); the Protocol dates from 1967. UNHCR’s Handbook explains that recognition is **declaratory**.",
-      "**The five tests**: outside the country; well-founded fear; persecution (serious harm, by state or non-state actors where the state fails to protect); one of five Convention grounds; no available protection at home.",
-      "**Rights** (Articles 3–34) include non-discrimination, access to courts, education, public relief, work, identity papers and travel documents, and protection from penalties for irregular entry (Article 31).",
-      "**Cessation** (Article 1C) ends status when protection is no longer needed (for example voluntary re-establishment or fundamental, lasting change in the country). **Exclusion** (Article 1F) denies status where there are serious reasons to believe a person committed crimes against peace, war crimes, crimes against humanity, serious non-political crimes before admission, or acts contrary to UN purposes.",
-      {table:[["Regional instrument","What it adds"],["OAU Convention (1969, in force 1974)","External aggression, occupation, foreign domination, events seriously disturbing public order; ban on rejection at the frontier; voluntary repatriation"],["Cartagena Declaration (1984)","Generalized violence, foreign aggression, internal conflicts, massive human rights violations; non-binding but widely written into national law"],["EU asylum law","Common standards, subsidiary protection and responsibility rules; the 2024 Pact applies from June 12, 2026"]]}
-     ],
-     pro:[
-      "Several major host states are not parties, including Bangladesh, India, Jordan, Lebanon, Malaysia, Pakistan and Thailand; protection there relies on national practice, memoranda with UNHCR and customary law. Türkiye maintains the Convention’s geographic limitation, protecting most non-European refugees under national law (including temporary protection).",
-      "Interpretation of “particular social group” has expanded through national case law and UNHCR guidelines to include, in many jurisdictions, groups defined by sexual orientation, gender identity and some gender-based harms. “Persecution” is not defined in the Convention; it is read through human rights law.",
-      "Article 1D concerns people receiving protection or assistance from other UN agencies (in practice Palestine refugees assisted by UNRWA), and Article 1E people treated as nationals in their country of residence. Exclusion is applied individually with procedural safeguards.",
-      "The EU **Pact on Migration and Asylum**, adopted in May 2024 and applicable from June 12, 2026, includes screening at external borders, a wider use of border procedures, a revised Eurodac database, a regulation replacing the Dublin system and a permanent solidarity mechanism. Supporters stress speed and fairer sharing among member states; critics, including many NGOs, warn about safeguards and detention at borders. Denmark has an opt-out from EU asylum law, though it applies some responsibility and Eurodac rules through separate agreements with the EU.",
-      "Asia-Pacific and the Middle East have no regional refugee treaty in force; the Bali Process (2002) addresses smuggling and trafficking. The AU’s Kampala Convention (2009, in force 2012) is the first binding regional treaty on internally displaced persons."
-     ]
-    },
-    related:["non-refoulement","refugees-and-displacement","global-compacts","externalisation-and-detention","human-rights-regime","international-law"],
-    read:[{book:"imis", where:"Chapter 9 “Humanitarian Migration”"}],
-    sources:[{t:"Convention and Protocol relating to the Status of Refugees (UN Digital Library)", url:"https://digitallibrary.un.org/record/556508"},{t:"OAU Convention Governing the Specific Aspects of Refugee Problems in Africa (AfricanLII text)", url:"https://africanlii.org/en/akn/aa-au/act/convention/1969/specific-aspects-of-refugee-problems-in-africa/eng@1969-09-10/publication"},{t:"European Commission: Pact on Migration and Asylum enters into application on 12 June 2026", url:"https://malta.representation.ec.europa.eu/news/pact-migration-and-asylum-enters-application-12-june-2026-06-11_en"}],
-    checked:"2026-12"},
-
-   {id:"non-refoulement", title:"Non-refoulement", aka:["Article 33","no return to danger","refoulement","chain refoulement"], tags:["migration studies","refugees","international law","human rights"],
-    summary:"The rule that no one may be sent back to a place where they face persecution, torture or other serious harm: the cornerstone of refugee protection.",
-    levels:{
-     starter:[
-      "**Non-refoulement** comes from the French *refouler*, to push back. It means a state must not send a person to a place where their life or freedom would be threatened.",
-      "Article 33 of the 1951 Refugee Convention says no state shall “expel or return (‘refouler’) a refugee in any manner whatsoever” to such a place.",
-      "It protects people who are still waiting for a decision, because refugees are refugees before they are recognized. It applies at the border as well as inside the country.",
-      "Human rights law adds a stricter version: no one may be returned to a real risk of torture, with no exceptions.",
-      "It doesn’t force a state to grant asylum or citizenship. It only forbids sending someone into danger, which in practice means the person must be allowed to stay safely while their case is decided.",
-      {key:"Whatever a state decides about admitting someone, it must not send them back to persecution or torture."}
-     ],
-     builder:[
-      "**Scope.** “In any manner whatsoever” covers expulsion, deportation, rejection at the frontier and indirect return through a third country that would send the person on (**chain refoulement**). It applies wherever a state exercises jurisdiction, including on the high seas: in *Hirsi Jamaa v. Italy* (2012) the European Court of Human Rights found violations when people intercepted at sea were returned to Libya.",
-      "**Exceptions.** Article 33(2) allows return of a refugee who is a danger to the security of the country, or who, after conviction for a particularly serious crime, is a danger to the community. These exceptions are read narrowly.",
-      "**Human rights law.** Article 3 of the Convention against Torture bans return to a real risk of torture absolutely. The UN Human Rights Committee reads the ICCPR (Articles 6 and 7) as banning return to a real risk of irreparable harm, and the European Court applies Article 3 of the European Convention (*Soering v. UK*, 1989; *Chahal v. UK*, 1996).",
-      "**Regional law.** The OAU Convention (Article II(3)) explicitly bans rejection at the frontier.",
-      "**Who is protected.** Article 33 protects refugees, including those not yet recognized. Human rights law protects everyone, including people excluded from refugee status and people who are not refugees at all, from return to torture or comparable serious harm. That is why a refusal of refugee status does not by itself make a return lawful."
-     ],
-     pro:[
-      "UNHCR’s position, shared by many scholars, is that non-refoulement is part of **customary international law**, binding all states whether or not they are party to the Convention. Some writers argue that the prohibition of refoulement to torture has the status of a peremptory norm ([[jus-cogens]]); others are more cautious.",
-      "Practical tensions arise with **safe third country** rules (sending applicants to another state said to be safe), accelerated border procedures, interception at sea and offshore processing. The legal test is whether the person faces a real risk of serious harm or onward refoulement, assessed individually with access to a remedy.",
-      "Non-refoulement does not oblige a state to grant asylum or a particular status; it obliges it not to return. In practice, however, a person who cannot be returned needs some lawful status, which is one reason complementary protection developed.",
-      "Courts have also set limits in politically prominent cases: the UK Supreme Court in November 2023 held that the Rwanda arrangement was unlawful on the evidence then before it, because of a real risk of onward refoulement. Assessments of such risks change as facts change, which is why decisions are tied to the evidence at a given time.",
-      "For research or debate, keep three questions apart: Does the person face a real risk of serious harm on return? Is any third country safe for them, including from onward return? And does the state have jurisdiction over them at the moment of the action, for example on a ship or at a border fence?"
-     ]
-    },
-    related:["refugee-law","externalisation-and-detention","borders-and-sovereignty","human-rights-regime","international-law"],
-    read:[{book:"imis", where:"Chapter 9 “Humanitarian Migration”"}],
-    sources:[{t:"Convention and Protocol relating to the Status of Refugees (UN Digital Library)", url:"https://digitallibrary.un.org/record/556508"},{t:"OAU Convention Governing the Specific Aspects of Refugee Problems in Africa (AfricanLII text)", url:"https://africanlii.org/en/akn/aa-au/act/convention/1969/specific-aspects-of-refugee-problems-in-africa/eng@1969-09-10/publication"}],
-    checked:"2026-11"},
-
-   {id:"global-compacts", title:"The Global Compacts (2018)", aka:["Global Compact for Migration","GCM","Global Compact on Refugees","GCR","New York Declaration","International Migration Review Forum","Global Refugee Forum"], tags:["migration studies","governance","United Nations"],
-    summary:"Two non-binding UN frameworks from 2018: the Global Compact for Safe, Orderly and Regular Migration and the Global Compact on Refugees.",
-    levels:{
-     starter:[
-      "In 2016 the UN General Assembly adopted the New York Declaration for Refugees and Migrants. It led to two **Global Compacts**, agreed in December 2018.",
-      "The **Global Compact for Migration** (GCM) covers migration in all its forms, with 23 objectives, from better data to fair recruitment, saving lives and cheaper remittances.",
-      "The **Global Compact on Refugees** (GCR) aims to share the responsibility for refugees more fairly, especially with the low- and middle-income countries that host most of them.",
-      "Neither is a treaty. They are political commitments that states can be reminded of, not laws a court enforces.",
-      "Think of them as a shared to-do list that almost every government helped write: no one can be fined for skipping an item, but progress is reviewed in public every few years.",
-      {key:"The compacts set shared goals for cooperation; they don’t override national migration policy."}
-     ],
-     builder:[
-      {table:[["","GCM","GCR"],["Adopted","Marrakech, Dec 10, 2018; endorsed by the General Assembly Dec 19, 2018","Affirmed by the General Assembly Dec 17, 2018"],["Vote","152 for, 5 against, 12 abstentions","181 for, 2 against, 3 abstentions"],["Content","23 objectives","4 objectives plus a program of action"],["Follow-up","International Migration Review Forum every four years (2022, 2026)","Global Refugee Forum every four years (2019, 2023)"]]},
-      "The five states voting against the GCM were the Czech Republic, Hungary, Israel, Poland and the United States. The United States and Hungary voted against the GCR; the Dominican Republic, Eritrea and Libya abstained.",
-      "The GCR’s four objectives are to ease pressures on host countries, enhance refugee self-reliance, expand access to third-country solutions, and support conditions in countries of origin for return in safety and dignity.",
-      "The GCM reaffirms “the sovereign right of States to determine their national migration policy”. Its objective 13 commits states to use immigration detention only as a last resort and to work toward alternatives.",
-      "Other GCM objectives include minimizing the drivers that force people to leave (objective 2), saving lives and coordinating efforts on missing migrants (8), countering smuggling (9) and trafficking (10), fair and ethical recruitment (6), and promoting faster, safer and cheaper remittances (20). The GCR’s program of action covers reception, registration, education, jobs, health and solutions, with arrangements to mobilize support when a large refugee movement begins."
-     ],
-     pro:[
-      "Scholars read the compacts as **soft law**: non-binding instruments that can still shape behavior through norms, reporting and peer review. Supporters argue they created the first comprehensive global frameworks and a shared vocabulary; critics from one side argued they could constrain national control or legitimize more migration, while critics from another argued they are too weak to change state practice.",
-      "The GCR built on the Comprehensive Refugee Response Framework annexed to the New York Declaration. Its follow-up includes pledges by states and non-state actors at the Global Refugee Forum, and indicators to measure responsibility-sharing.",
-      "The GCM is supported by the UN Network on Migration, coordinated by IOM, which became a related organization of the UN in 2016. The second International Migration Review Forum met in May 2026, when IOM also launched its World Migration Report 2026.",
-      "When citing the compacts, distinguish adoption at an intergovernmental conference (GCM, Marrakech) from endorsement or affirmation by the General Assembly, and give the vote counts with their date.",
-      "Since 2018 some governments have restated or changed their positions on the GCM in national debates. When you describe a country’s stance, cite a dated official statement rather than relying on the 2018 vote alone, and remember that a vote on a non-binding text does not create or remove legal obligations."
-     ]
-    },
-    related:["refugee-law","migrant-workers-rights","remittances","externalisation-and-detention","united-nations"],
-    read:[{book:"imis", where:"Chapter 20 “Migration Governance”"}],
-    sources:[{t:"UN press release GA/12113: General Assembly endorses the Global Compact for Migration (recorded vote)", url:"https://press.un.org/en/2018/ga12113.doc.htm"},{t:"UN News: UN affirms ‘historic’ global compact to support world’s refugees (17 December 2018)", url:"https://news.un.org/en/story/2018/12/1028791"}],
-    checked:"2026-11"},
-
-   {id:"migrant-workers-rights", title:"Migrant workers’ rights and sponsorship systems", aka:["ILO migrant worker conventions","UN Migrant Workers Convention","ICRMW","kafala","employer-tied visas","fair recruitment","Domestic Workers Convention"], tags:["migration studies","labor","human rights"],
-    summary:"The ILO and UN treaties that protect migrant workers, and why destination countries rarely ratify the 1990 convention. Also how employer sponsorship systems such as kafala work and are changing.",
-    levels:{
-     starter:[
-      "Most international migrants move for work. The ILO estimated 167.7 million international migrants in the labor force in 2022, about 4.7 percent of all workers.",
-      "Treaties protect their rights: ILO conventions on migrant workers (1949, 1975) and domestic workers (2011), and the UN’s 1990 Migrant Workers Convention, which covers all migrant workers, including those in an irregular situation.",
-      "In many places a work visa ties a worker to one employer. The best-known example is **kafala**, a sponsorship system in Gulf states, Jordan and Lebanon, where a worker’s residence depends on a sponsor, usually the employer.",
-      {key:"Rights on paper matter, but so do ratification and enforcement: ask who has signed up and what happens in practice."},
-      "These systems affect millions of people from Asia, Africa and elsewhere who work in construction, domestic work, hospitality and many other jobs."
-     ],
-     builder:[
-      "**ILO instruments**: C97 Migration for Employment (Revised), 1949; C143 Migrant Workers (Supplementary Provisions), 1975; C189 Domestic Workers, 2011; and the ILO’s fair recruitment guidance, including the principle that workers should not be charged recruitment fees.",
-      "**The UN Migrant Workers Convention** was adopted on December 18, 1990, and entered into force on July 1, 2003. Part III covers rights of all migrant workers (for example, Article 21 forbids anyone except authorized officials to confiscate identity documents); Part IV covers additional rights for those in a regular situation. As of November 2026 the UN Treaty Collection listed 60 states parties (the most recent, Zimbabwe, in November 2024), mostly countries of origin (such as Mexico, the Philippines, Sri Lanka, Morocco, Ghana and Indonesia). The main destination states in Western Europe, the United States, Canada and the Gulf have not ratified it.",
-      "**Kafala reforms**: Qatar adopted laws on August 30, 2020, allowing job changes without an employer’s “no objection certificate” and a minimum wage of QAR 1,000 plus allowances (in force 2021), after removing most exit permits; the ILO said this effectively dismantled kafala. Saudi Arabia’s 2021 Labour Reform Initiative let many private-sector workers change jobs and travel without employer permission, initially excluding domestic workers; further changes were announced in October 2025.",
-      "**Recruitment.** Many workers pay large fees to agents before leaving home and start work in debt. The ILO’s fair recruitment principles say workers should not be charged recruitment fees or related costs."
-     ],
-     pro:[
-      "Explanations for low ratification of the 1990 Convention include concerns about cost and loss of control, the view that its rights already exist in other human rights treaties, objections to rights for people in an irregular situation, and the treaty’s length and complexity. Supporters reply that it clarifies how general rights apply to migrants and their families.",
-      "Research on **employer-tied visas** is comparative: temporary labor migration programs in Asia, the Gulf, Europe, North America and the Pacific vary in how easily workers can change employer, bring family or move to permanent status. Martin Ruhs’s work on the “price of rights” argues that destination states trade off the number of temporary workers admitted against the rights they receive; critics contest how general that trade-off is.",
-      "Evaluating reforms requires distinguishing legal change from implementation: whether workers know their rights, whether complaint mechanisms work, whether domestic workers are covered, and whether recruitment debts persist. ILO and rights-group reports should be read with their dates.",
-      "Figures: ILO global estimates (released December 2024) found 68.4 percent of migrant workers in high-income countries and a heavy concentration in services and care; women migrants were especially concentrated in care work.",
-      "International Migrants Day, December 18, marks the anniversary of the 1990 Convention’s adoption and is a common date for new statistics and campaigns."
-     ]
-    },
-    related:["global-compacts","remittances","free-movement-regimes","borders-and-sovereignty","human-rights-regime"],
-    read:[{book:"imis", where:"Chapter 7 “Labour Migration”"}],
-    sources:[{t:"ILO: International migrants are vital force in the global labor market (global estimates, December 2024)", url:"https://www.ilo.org/resource/news/international-migrants-are-vital-force-global-labour-market"},{t:"ILO: Dismantling the kafala system and introducing a minimum wage mark new era for Qatar labor market (2020)", url:"https://www.ilo.org/resource/article/dismantling-kafala-system-and-introducing-minimum-wage-mark-new-era-qatar"},{t:"Report of the Committee on Migrant Workers, A/80/48 (2025), status of ratification", url:"https://digitallibrary.un.org/record/4085486/files/A_80_48-EN.pdf"}, {t:"UN Treaty Collection: status of the Migrant Workers Convention (60 parties)", url:"https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20IV/IV-13.en.pdf"}],
-    checked:"2026-12"},
-
-   {id:"free-movement-regimes", title:"Regional free movement", aka:["EU free movement","Schengen","ECOWAS free movement protocol","Mercosur Residence Agreement","AU Free Movement Protocol","Trans-Tasman Travel Arrangement"], tags:["migration studies","regionalism","governance"],
-    summary:"Arrangements that let citizens of member states enter, live and work in each other’s countries, from the EU to ECOWAS, Mercosur and the African Union.",
-    levels:{
-     starter:[
-      "Some groups of countries let each other’s citizens move, live and work with few conditions. This is called **free movement**.",
-      "The best-known example is the **European Union**, where EU citizens can live and work in other member states. Other examples are **ECOWAS** in West Africa (visa-free entry since a 1979 protocol), the **Mercosur Residence Agreement** in South America, and an **African Union protocol** for the whole continent that is not yet in force.",
-      "Free movement is not the same as having no passport checks. The **Schengen area** removes routine checks at internal borders, but its members are not exactly the same as the EU’s.",
-      {key:"Ask who is covered, which rights, whether it is in force, and whether it works in practice."},
-      "Free movement usually covers citizens of member states only, not everyone living there."
-     ],
-     builder:[
-      {table:[["Regime","Key dates","Main rights"],["EU, EEA and Switzerland","Treaty of Rome 1957; Directive 2004/38","Live, work and study; stays over three months need work, study or sufficient means and health cover"],["ECOWAS","Protocol of May 29, 1979","Visa-free entry up to 90 days; residence and establishment phases partly implemented"],["Mercosur Residence Agreement","Signed 2002, in force 2009","Two-year residence and work permit, convertible to permanent; based on nationality and a clean criminal record"],["AU Free Movement Protocol","Adopted January 29, 2018","Entry, residence, establishment; needs 15 ratifications; 4 by mid-2026 (Mali, Niger, Rwanda, São Tomé and Príncipe)"]]},
-      "**Schengen** is about border checks. It has 29 members. Ireland and Cyprus are in the EU but not Schengen (in December 2026 the Commission said Cyprus was ready to join); Iceland, Liechtenstein, Norway and Switzerland are in Schengen but not the EU. Bulgaria and Romania became full members in January 2025. The UK’s free movement with the EU ended on December 31, 2020.",
-      "Other arrangements: Gulf Cooperation Council citizens’ mobility, the Australia–New Zealand Trans-Tasman Travel Arrangement (1973), the East African Community common market and CARICOM’s free movement of skilled nationals. In January 2025 Burkina Faso, Mali and Niger formally left ECOWAS, which raised questions about future free-movement arrangements with them.",
-      "**Why do states agree?** Common reasons include labor-market needs, regional trade and integration, historical ties and the wish to make cross-border life (traders, families, students) legal and simpler. **Why do they hesitate?** Concerns include security, pressure on public services, competition for jobs and the cost of building identity and border systems that make the rules work."
-     ],
-     pro:[
-      "Comparative research (for example by Leiza Brumat and others on South America) shows that legal design differs from implementation: in Mercosur, countries apply the Residence Agreement with varying fees and restrictions; in ECOWAS, harassment and informal payments at borders have been documented alongside the formal right of entry; in the AU, states have signed the 2018 protocol in larger numbers than they have ratified it, reflecting concerns about security, labor markets and administrative capacity.",
-      "The EU model is the most legally developed, with directly enforceable rights before national courts and the Court of Justice. It links free movement to EU citizenship (created by the Maastricht Treaty, 1992). Debates within the EU concern access to social benefits, posted workers and temporary restrictions or reintroduced internal border checks in the Schengen area.",
-      "Free movement is a form of regionalism ({{regional-organizations}}) and often follows trade integration (free trade areas, customs unions, common markets). Scholars debate whether free movement creates regional identity or depends on it.",
-      "Status changes: membership of regional bodies and ratification counts change; check the organization’s own status list, with its date, before citing.",
-      "Free movement for citizens of member states exists alongside separate, often stricter, rules for third-country nationals, who usually need national visas and permits even inside a free-movement area. Researchers therefore speak of regimes that open internal mobility while tightening external borders."
-     ]
-    },
-    related:["citizenship","borders-and-sovereignty","migrant-workers-rights","regional-organizations"],
-    read:[{book:"imis", where:"Chapter 20 “Migration Governance”"}],
-    sources:[{t:"African Union: Protocol to the Treaty Establishing the African Economic Community Relating to Free Movement of Persons, Right of Residence and Right of Establishment", url:"https://au.int/en/treaties/protocol-treaty-establishing-african-economic-community-relating-free-movement-persons"},{t:"Migration Policy Centre (EUI): Is free movement in Europe an anomaly? The new open borders policy in South America", url:"https://migrationpolicycentre.eu/is-free-movement-in-europe-an-anomaly-the-new-open-borders-policy-in-south-america/"}],
-    checked:"2026-12"},
-
-   {id:"remittances", title:"Remittances", aka:["money sent home","remittance costs","SDG 10.c","Remittance Prices Worldwide","KNOMAD"], tags:["migration studies","development","economics"],
-    summary:"Money migrants send to families and communities, how much it adds up to, what it costs to send, and the debates about its effects.",
-    levels:{
-     starter:[
-      "**Remittances** are money that migrants send home, usually to family in another country, often in small amounts every month.",
-      "Added up, they are huge. The World Bank estimated about $685 billion in recorded remittances to low- and middle-income countries in 2024, more than foreign direct investment and official aid combined.",
-      "Sending money costs a **fee** plus an **exchange-rate margin** (a worse rate than the market one). The UN goal is to cut the cost to under 3 percent by 2030; the World Bank’s latest global average (September 2025) was about 6.4 percent of a $200 transfer.",
-      {key:"The true cost is the fee plus the exchange-rate margin. Always compare both."},
-      "Remittances are private money earned by workers and spent as families choose: on food, school fees, medicine, housing or a small business. They are not aid, and they don’t pass through governments."
-     ],
-     builder:[
-      "**Latest total.** IFAD, a UN agency, reported in September 2026 that migrants sent $728.6 billion to low- and middle-income countries in 2025, and that about 220 million migrants support about 1.1 billion relatives. Its report found average costs of about 4.6 percent for digital services and 7.3 percent for non-digital ones.","**Figures (World Bank and KNOMAD, December 2024)**: about $685 billion to low- and middle-income countries in 2024, up 5.8 percent. Top recipients by amount: India (about $129 billion), Mexico ($68 billion), China ($48 billion), the Philippines ($40 billion), Pakistan ($33 billion). Highest as a share of GDP: Tajikistan (about 45 percent), Tonga (38), Nicaragua (27), Lebanon (27), Samoa (26). Figures for the latest year are estimates and are revised later.",
-      "**Costs.** The World Bank’s Remittance Prices Worldwide database tracks the cost of sending $200 and $500 across hundreds of corridors. Its latest global average (September 2025 report) was 6.36 percent. SDG target 10.c: by 2030, reduce costs to less than 3 percent and eliminate corridors above 5 percent.",
-      "**Effects.** Research links remittances to spending on food, education, health and housing, and finds they often rise after disasters at home. Debates concern dependency, effects on work and inequality, and exchange rates. Researchers also study **social remittances**: ideas and practices that travel with money ({{transnationalism}}).",
-      "**Measurement.** Informal channels (cash carried by hand, or informal transfer networks such as hawala) are not fully counted, so recorded figures understate the total.",
-      "**Data sources.** The World Bank and KNOMAD publish Migration and Development Briefs with the latest estimates; IOM’s World Migration Report and the Migration Data Portal summarize them. Always note the edition and year."
-     ],
-     pro:[
-      "Remittances are recorded in balance-of-payments statistics as personal transfers and compensation of employees, following the IMF’s balance-of-payments manual. Changes in recording (for example when a central bank improves data collection) can make flows appear to jump. Analysts therefore compare trends cautiously.",
-      "Cost drivers include competition in a corridor, regulation (anti-money-laundering rules that lead banks to close accounts of money transfer operators, called de-risking), the payment instrument (digital versus cash), and the exchange-rate margin, which is often less visible to senders than the fee.",
-      "Macroeconomic debates include whether large remittance inflows cause currency appreciation that hurts exports (a “Dutch disease” effect), whether they reduce governments’ incentive to reform, and how they interact with emigration of skilled workers ({{migration-and-development-hump}}). Evidence is context-specific, and most researchers stress that remittances are private income whose use households decide.",
-      "Beyond low- and middle-income countries, global remittance flows (including to high-income countries) were estimated at about $905 billion for 2024, a figure cited in IOM’s World Migration Report 2026.",
-      "Researchers also look at who sends and who receives: women and men tend to remit in different ways, remittances can create obligations and tensions within families, and money flows both ways (parents may support a migrant child during studies abroad). Household surveys, not only national statistics, are used to study these patterns. Treat any single headline figure as a starting point for questions, not as the whole story."
-     ]
-    },
-    related:["migrant-workers-rights","global-compacts","development-ir","transnationalism"],
-    read:[{book:"imis", where:"Chapter 19 “Migration and Development”"},{book:"wmr", where:"Part I (key data and information on migration and migrants)"}],
-    sources:[{t:"World Bank blog (People Move): In 2024, remittance flows to low- and middle-income countries are expected to reach $685 billion, larger than FDI and ODA combined (December 2024)", url:"https://blogs.worldbank.org/en/peoplemove/in-2024--remittance-flows-to-low--and-middle-income-countries-ar"},{t:"World Bank: Remittance Prices Worldwide", url:"https://remittanceprices.worldbank.org/"}, {t:"UN News: Remittances nearly doubled in a decade (IFAD report, September 2026)", url:"https://news.un.org/en/story/2026/09/1168330"}],
-    checked:"2026-12"},
-
-   {id:"externalisation-and-detention", title:"Externalization and immigration detention", aka:["externalization","offshore processing","safe third country","pushbacks","alternatives to detention","EU–Turkey Statement"], tags:["migration studies","borders","governance","human rights"],
-    summary:"Policies that manage migration beyond a state’s borders or by holding people for migration reasons, described with the arguments made for and against them.",
-    levels:{
-     starter:[
-      "**Externalization** means a state acting beyond its own borders to prevent or manage arrivals: paying or training other countries’ border forces, agreements to stop departures or take people back, or handling asylum claims in another country.",
-      "**Immigration detention** means holding people for migration reasons, such as checking identity or carrying out a removal, not as a punishment for a crime.",
-      "Both are debated. Supporters say they keep control, deter dangerous journeys and support removals. Critics say they shift responsibility to poorer countries, risk sending people back to danger and harm people’s health.",
-      {key:"Describe the policy, its date and the evidence, then the arguments on each side, before reaching any view."},
-      "Both are found in many regions, not only in Europe or Australia, and both are often in the news; check the date of any report you read."
-     ],
-     builder:[
-      "**Examples (with dates)**: the EU–Turkey Statement (March 18, 2016); Italy’s cooperation with Libya (from 2017); Australia’s offshore processing in Nauru (renamed Naoero in 2026) and Papua New Guinea at various times since 2001; the UK–Rwanda arrangement (agreed 2022, held unlawful by the UK Supreme Court in November 2023 on the evidence then available, and abandoned in July 2024 before any enforced removals had taken place); Italy’s 2023 protocol with Albania.",
-      "**Legal limits.** Non-refoulement applies wherever a state exercises control ({{non-refoulement}}); *Hirsi Jamaa v. Italy* (2012) applied it to interceptions at sea.",
-      "**Detention standards.** UNHCR’s 2012 Detention Guidelines say seeking asylum is not unlawful, and detention should be lawful, necessary, reasonable and proportionate in each case, and a last resort. GCM objective 13 commits states to use detention only as a last resort and to work toward alternatives such as reporting, case management and community placement.",
-      {table:[["Policy","For (as argued)","Against (as argued)"],["Externalization","Deters dangerous journeys; disrupts smuggling; shares tasks with transit states","Shifts responsibility; risk of refoulement and abuse; weak oversight"],["Detention","Ensures identity checks and removals; prevents absconding","Mental-health harm; costly; alternatives often effective"]]},
-      "**Alternatives to detention** range from registration and regular reporting to case management, in which a caseworker helps people understand and follow the procedure. Governments and UN agencies have piloted such programs in several regions."
-     ],
-     pro:[
-      "Scholars debate the **deterrence** effect of externalization: some studies find short-term falls in arrivals on a route, others find displacement to other routes and greater risk. Evidence depends on the counterfactual chosen, which is hard to establish.",
-      "Externalization also raises questions of **responsibility**: when a state funds or directs another’s border actions, who is accountable for violations? Courts and scholars apply concepts of jurisdiction, effective control and complicity in international law.",
-      "On detention, research and UN bodies have documented harm to children’s health and development; UNHCR’s position is that children should not be detained for immigration purposes. Governments point to the need to enforce removal decisions, which otherwise often fail.",
-      "Terminology matters: “pushbacks” (forcing people back across a border without assessing their claims) is a descriptive term used by NGOs, UN bodies and courts for practices they find unlawful; governments sometimes describe the same events as preventing unauthorized entry. A neutral account names the practice, the source of the description and any court findings.",
-      "For your own analysis, a useful checklist is: what exactly is the policy and since when; which legal rules apply (non-refoulement, the right to seek asylum, the rights of the child); what monitoring exists; what evidence there is on effects, from whom and with what method; and which arguments each side makes. Keep description and judgment separate, and say which one you are doing."
-     ]
-    },
-    related:["non-refoulement","refugee-law","borders-and-sovereignty","global-compacts","security-studies"],
-    read:[{book:"imis", where:"Chapter 20 “Migration Governance”"},{book:"imis", where:"Chapter 12 “Irregular Migration”"}],
-    sources:[{t:"UN press release GA/12113: Global Compact for Migration endorsed (includes objective 13 on detention as a last resort)", url:"https://press.un.org/en/2018/ga12113.doc.htm"},{t:"Convention and Protocol relating to the Status of Refugees (UN Digital Library)", url:"https://digitallibrary.un.org/record/556508"}],
-    checked:"2026-11"}
+    {id:"columbian-exchange", title:"The Columbian Exchange and the population collapse in the Americas", aka:["Great Dying","Columbian Exchange"], tags:["history","early modern","Americas"], summary:"The movement of plants, animals, diseases and people between the Americas and Afro-Eurasia after 1492, and the collapse of Indigenous populations that came with conquest.",
+     levels:{
+      starter:["Before 1492, the Americas and Afro-Eurasia had developed separately for thousands of years. After Columbus’s voyage, plants, animals and germs crossed the Atlantic in both directions. The historian Alfred Crosby called this the **Columbian Exchange** in 1972.","From the Americas came maize, potatoes, cassava, tomatoes, chili peppers, cacao and tobacco. From Afro-Eurasia came wheat, sugarcane, coffee, horses, cattle and pigs, and also diseases such as smallpox, measles and influenza.","For the peoples of the Americas, the exchange was a catastrophe. A 2019 study estimated that about 60 million people lived there in 1492, and that about 90 percent of the population was lost in the following century.",{key:"The exchange changed diets everywhere. Its deadliest part was disease, made worse by conquest, forced labor and enslavement."},"Use this entry with lesson 2 of Unit 11."],
+      builder:["**Estimates.** No one counted the population of the Americas in 1492. Published estimates have ranged from very low figures (Kroeber, 1939) to about 112 million (Dobyns). Koch and colleagues (2019) combined more than a hundred regional estimates and gave a central figure of 60.5 million, with a middle range of about 45 to 78 million. OpenStax *World History* gives about 75 million.","**Responsibility.** Disease killed most victims, but it did not act alone. The Spanish crown granted colonists Indigenous labor through the encomienda. Conquistadors such as Hernán Cortés (Tenochtitlan, 1521) and Francisco Pizarro (the Inca Empire, from 1532) waged wars of conquest. From the 1570s, colonial officials used the mita to force Indigenous men into the silver mines of Potosí; UNESCO records about 13,500 mita workers there in the 1600s. War, hunger, overwork and displacement made people far more likely to die of disease.","**Effects elsewhere.** American crops spread across Africa, Asia and Europe. Maize and cassava became staples in Africa; sweet potatoes and maize spread in China. Historians debate how much these crops added to population growth.","**How to write about it.** Name the actors where the record shows them, give the scale as a range with its source, and list causes together: epidemics, war, forced labor, enslavement and famine. Avoid phrases such as “millions died after contact”, which hide who acted.","**A check for any source.** Does it give a range or a single number? Does it say where the number comes from? Does it explain the deaths only by disease? Does it include Indigenous accounts, such as the Nahuatl-language records of the conquest of Mexico?"],
+      pro:["**Debates.** Historians such as David Jones criticize the idea of “virgin soil epidemics” because it can present the deaths as a biological accident and hide the social conditions created by conquest. Scholars also debate the word **genocide**: some apply it to the whole process, others to particular campaigns of killing and removal, and others prefer terms such as “the Great Dying”.","**Earth-system effects.** Koch and colleagues argued that the regrowth of forests on abandoned farmland took up carbon dioxide and contributed to cooling around 1600. Other scientists debate how large this effect was.","**Contemporary critics.** Bartolomé de las Casas, who had held an encomienda, condemned Spanish cruelty in *A Short Account of the Destruction of the Indies* (1552). The Spanish crown’s New Laws of 1542 banned the enslavement of Indigenous people, but colonists resisted them and forced labor continued in other forms.","**Reading figures.** Always ask for the range, the method and the date of an estimate, and check whether a source names those responsible.","**Regional variety.** The timing and size of the collapse varied by region. The Caribbean islands, the first places of sustained contact, suffered the earliest and most complete losses. Some highland and remote populations recovered sooner. Regional studies often disagree with hemisphere-wide estimates.","**Long-term effects.** Historians link the collapse to the growth of African slavery in the Americas, as colonists sought new workers, and to the spread of European settlement onto lands that had been farmed and managed by Indigenous peoples for thousands of years."]},
+     related:["early-modern-empires","atlantic-slavery-and-abolition"], read:[{book:"owh2", where:"Chapter 5, section 5.2 “Crossing the Atlantic”, and Chapter 6, section 6.1 “European Colonization in the Americas”"}],
+     sources:[{t:"Koch, Brierley, Maslin & Lewis (2019), Earth system impacts of the European arrival and Great Dying in the Americas after 1492, Quaternary Science Reviews (White Rose repository)", url:"https://eprints.whiterose.ac.uk/id/eprint/154711/"},{t:"UCL Geography: The ‘Great Dying’ of 1492 led to lower CO2 and a cooler planet", url:"https://www.ucl.ac.uk/geography/news/2019/feb/great-dying-1492-led-lower-co2-and-cooler-planet"},{t:"UNESCO World Heritage: City of Potosí", url:"https://whc.unesco.org/en/list/420/"}], checked:"2026-12"},
+    {id:"early-modern-empires", title:"Empires of the early modern world (about 1450–1750)", aka:["gunpowder empires","Ottoman, Safavid, Mughal","Ming and Qing","Tokugawa"], tags:["history","early modern","empire"], summary:"The great land and sea empires of about 1450–1750, how they held power, and how silver from the Americas and Japan linked them.",
+     levels:{
+      starter:["Around 1600, most of the world’s people lived in large empires. Many of the biggest and richest were in Asia: the **Ottoman Empire** (centered on Istanbul from 1453), **Safavid Iran** (from 1501), **Mughal India** (from 1526), **Ming and then Qing China** (the Qing from 1644), and **Tokugawa Japan** (from 1603). Spain and Portugal built empires across the oceans.","These states used armies and guns, but also taxes, religion, skilled officials, marriage alliances and bargains with local leaders.","Silver connected them. Silver mined in Spanish America from 1545, and in Japan, flowed in huge amounts to China, where the Ming government collected taxes in silver.",{key:"In 1600 the world economy had several centers, and China’s demand for silver was one of its engines."}],
+      builder:["**Ottomans.** Sultan Mehmed II captured Constantinople in 1453. The devshirme took boys from Christian families in the Balkans, converted them and trained them as soldiers or officials. Religious communities ran many of their own affairs, an arrangement later called the millet system.","**Safavids.** Shah Ismail I made Twelver Shi’a Islam the state religion; Shah Abbas I (1588–1629) rebuilt Isfahan as his capital.","**Mughals.** Babur won at Panipat in 1526. Akbar (1556–1605) built a ranked, salaried service and abolished the jizya in 1564; Aurangzeb restored it in 1679.","**Qing and Tokugawa.** The Manchu Qing expanded far into Inner Asia. In the 1750s the Qianlong emperor’s armies destroyed the Dzungar state; Qing troops killed a large share of the Dzungar people, and disease and famine killed many of the rest. The Tokugawa banned Christianity, expelled Portuguese traders in 1639 and confined the Dutch to Dejima, but trade continued through Nagasaki, Tsushima, Satsuma and with the Ainu.","**Companies.** The English East India Company (1600) and the Dutch VOC (1602) were joint-stock companies with powers to wage war. In 1621 the VOC under Jan Pieterszoon Coen conquered the Banda Islands, killing, enslaving or expelling most of the inhabitants.","**How they held together.** All these states had to raise taxes over huge areas. The Ottomans used land grants to cavalry and, later, tax farming. The Mughals ranked officials as mansabdars and paid them from assigned land revenue. The Ming and Qing used examinations to select officials. The Tokugawa kept regional lords (daimyo) loyal by requiring them to spend every other year in Edo.","**Religion.** Rulers used religion to claim legitimacy, but policies differed: the Safavids pressed conversion to Shi’a Islam; Akbar welcomed debate among faiths; the Tokugawa banned Christianity."],
+      pro:["**“Gunpowder empires.”** Marshall Hodgson’s label for the Ottoman, Safavid and Mughal states stresses military technology. Critics note that guns spread widely and that fiscal systems, religious legitimacy and elite bargaining explain more of these states’ strength and longevity.","**“Sakoku.”** The term “closed country” was applied to Tokugawa policy later. Many historians now describe it as controlled trade through four gateways.","**Silver and world trade.** Dennis Flynn and Arturo Giráldez (1995) argued that world trade began in 1571, when the founding of Manila linked the Americas and Asia directly. Critics debate whether one date can mark such a beginning, but the centrality of Chinese demand is widely accepted.","**Banda.** Historians writing in *The Cambridge World History of Genocide* describe the VOC’s conquest of the Banda Islands as genocide; population estimates for the islands before 1621 vary.","**Comparisons.** Comparing these empires helps test general claims. For example, the claim that Europe was uniquely dynamic in 1600 is hard to sustain when set against the size, wealth and administrative skill of the Ottoman, Mughal and Qing states.","**Sources.** Historians use tax registers, court records, travelers’ accounts, merchant letters and archaeology. Each has its own bias: tax records show what rulers wanted to collect, not what people paid; travelers often misunderstood what they saw."]},
+     related:["columbian-exchange","first-globalization"], read:[{book:"owh2", where:"Chapter 2 “Exchange in East Asia and the Indian Ocean” and Chapter 4 “The Islamic World”"}],
+     sources:[{t:"Flynn & Giráldez, Born with a “Silver Spoon”: The Origin of World Trade in 1571 (Journal of World History, 1995), reprinted chapter", url:"https://www.taylorfrancis.com/chapters/edit/10.4324/9781315249094-13/born-silver-spoon-origin-world-trade-1571-dennis-flynn-arturo-gir%C3%A1ldez"},{t:"UNESCO World Heritage: City of Potosí", url:"https://whc.unesco.org/en/list/420/"}], checked:"2026-12"},
+    {id:"atlantic-slavery-and-abolition", title:"The Atlantic slave trade, resistance and abolition", aka:["transatlantic slave trade","Middle Passage","abolition"], tags:["history","slavery","Atlantic world"], summary:"How the Atlantic slave trade worked, how large it was according to the SlaveVoyages database, how enslaved people resisted, and how slavery was abolished.",
+     levels:{
+      starter:["From the early 1500s to the 1860s, European and American merchants, backed by their governments, carried enslaved Africans across the Atlantic to work in the Americas. The SlaveVoyages database estimates that about **12.5 million** people were forced onto ships and about **10.7 million** arrived alive.","Brazil received about 4.8 million people, nearly half. Mainland North America received about 388,000.","Enslaved people resisted in every way they could: by keeping their cultures, escaping to free **maroon communities**, revolting on ships and plantations, and, in Saint-Domingue, by overthrowing slavery and founding Haiti in 1804.","Slavery in the Americas ended step by step, from Haiti (1804) to Brazil (1888).",{key:"Behind every number is a person. The trade was run by named states, companies and merchants, and resisted by the people it enslaved."}],
+      builder:["**Who ran it.** Ships under the Portuguese or Brazilian flag carried about 5.8 million people; British ships about 3.3 million; French ships about 1.4 million; Spanish and Uruguayan ships about 1.1 million; Dutch ships about 0.55 million; US ships about 0.3 million (SlaveVoyages estimates by flag). The Royal African Company held an English monopoly from 1672. African rulers and merchants sold captives at the coast; some states, such as Dahomey and Asante, grew strong from the trade, while others, such as Afonso I of Kongo in 1526, protested.","**Deaths at sea.** The difference between embarked and landed is about 1.8 million. Published estimates of deaths on the crossing range from about 1.5 million (NEH) to about 2 million (OpenStax). Deaths before embarkation are poorly recorded.","**Resistance.** David Richardson estimated that up to 1 in 10 voyages in the 1700s saw a revolt. Major risings included Tacky’s Revolt (1760), Demerara (1823), the Christmas Rebellion in Jamaica (1831–32) and the Malê revolt in Bahia (1835).","**Using the database.** The SlaveVoyages website lets anyone explore voyage records and estimates by period, flag, region of embarkation and region of arrival. It also has an African Names Database, built from records of people freed from slave ships in the 1800s."],
+      pro:["**Abolition dates.** France 1794 (restored 1802; final 1848); Haiti 1804; British and US trade bans 1807–1808; British Act 1833, in force 1834, with apprenticeship until 1838; Dutch colonies 1863; United States 1865; Cuba 1886; Brazil 1888.","**Terms of abolition.** Britain paid £20 million to slave owners; the freed people received nothing (UCL Legacies of British Slavery). France made Haiti pay 150 million francs in 1825, later reduced to 90 million.","**Why abolition?** Eric Williams (*Capitalism and Slavery*, 1944) argued that slavery was abandoned as it became less profitable. Seymour Drescher (*Econocide*, 1977) showed it was still profitable. Many historians now stress the combination of resistance by enslaved people, mass campaigns including Black abolitionists such as Equiano and Cugoano, religious and Enlightenment ideas, and shifting interests.","**After abolition.** Indentured labor, sharecropping and racist laws continued to restrict freed people and their descendants.","**Accountability.** The record names the states, companies and merchants that ran the trade, the planters who bought enslaved people, and the African rulers and merchants who sold captives. Responsibility belongs to those who ran and profited from the system; blaming whole peoples is inaccurate.","**Legacies.** Debates continue about reparations and about how institutions that benefited, such as banks, universities and churches, should respond. These are current political debates; historians’ role is to document the facts on which they draw."]},
+     related:["columbian-exchange","age-of-revolutions","migration-in-history"], read:[{book:"owh2", where:"Chapter 5, section 5.4 “The Atlantic Slave Trade”, and Chapter 10, section 10.3 “Coerced and Semicoerced Labor”"}],
+     sources:[{t:"SlaveVoyages: Trans-Atlantic Slave Trade Estimates", url:"https://legacy.slavevoyages.org/assessment/estimates"},{t:"NEH, Humanities magazine (2010): Gross Injustice", url:"https://www.neh.gov/humanities/2010/septemberoctober/feature/gross-injustice"},{t:"UCL Legacies of British Slavery: Context", url:"https://www.ucl.ac.uk/lbs/project/context/"}], checked:"2026-12"},
+    {id:"science-and-enlightenment", title:"The Scientific Revolution and the Enlightenment", aka:["Age of Reason","Scientific Revolution"], tags:["history","ideas","early modern"], summary:"New ways of studying nature (about 1540–1700) and the 1700s movement for reason, rights and toleration, with their global roots and their exclusions.",
+     levels:{
+      starter:["Between about 1540 and 1700, scholars in Europe changed how nature was studied. They relied on observation, experiment and mathematics. Copernicus argued that the Earth goes around the Sun (1543); Galileo used a telescope (1609–10); Newton explained motion and gravity (1687).","In the 1700s, the **Enlightenment** applied this confidence in reason to government and society. Thinkers argued for natural rights, government by consent, separation of powers and religious toleration.","These ideas built on older knowledge from the Islamic world, India and China, and they were taken up and changed in many places, from Istanbul to Edo to Port-au-Prince.",{key:"The Enlightenment promised rights to all, but most of its thinkers excluded women, enslaved people and colonized peoples."},"Use this entry with lesson 6 of Unit 11, and with Political Science, Unit 17, for the social contract."],
+      builder:["**Earlier roots.** Ibn al-Haytham’s *Book of Optics* tested ideas by experiment. Astronomers at Maragha and Ibn al-Shatir developed planetary models; some of Copernicus’s tools resemble theirs. Indian mathematicians developed place-value numerals with zero, and the Kerala school worked with infinite series.","**Spread.** Scientific societies (Royal Society 1660; French Academy 1666), journals, letters, the *Encyclopédie* (1751–1772) and a growing public sphere of coffeehouses, salons and newspapers spread new ideas. İbrahim Müteferrika printed books in Istanbul from 1729. Japanese rangaku scholars published the *Kaitai Shinsho* in 1774.","**Key texts.** Locke, *Two Treatises* (1689); Montesquieu, *The Spirit of the Laws* (1748); Rousseau, *The Social Contract* (1762); Smith, *The Wealth of Nations* (1776); Kant, “What Is Enlightenment?” (1784).","**Institutions mattered.** Scientists shared results so others could test them, through letters, journals and societies. This made knowledge public and open to checking, an idea still central to science today.","**Women in science.** Some women took part despite being excluded from universities and societies. Émilie du Châtelet translated Newton’s *Principia* into French with her own commentary (published 1759). Maria Sibylla Merian studied and drew insects in Suriname (1705).","**Religion.** Many scientists, including Newton, were deeply religious. Conflicts such as Galileo’s trial were about authority and interpretation, not a simple war between science and faith."],
+      pro:["**Was it a revolution?** Steven Shapin (1996) argued that the change was gradual, varied and tied to older ideas. Others defend the term because the period changed scientific institutions and methods decisively.","**Exclusions.** Wollstonecraft (1792) and Olympe de Gouges (1791) demanded rights for women; the French revolutionary government executed de Gouges in 1793. Locke held shares in the Royal African Company. Hume added a racist footnote to “Of National Characters” (1753 edition), and Kant wrote about a hierarchy of races; such claims fed later scientific racism.","**Interpretations.** Some historians see Enlightenment universalism as the source of later emancipation movements; others stress its role in justifying empire. Sebastian Conrad (2012) argues for a global history of the Enlightenment, shaped by connections and by people outside Europe who used and changed its ideas.","**Reading primary sources.** When you read an Enlightenment text, ask who the author meant by “men” or “the people”. Many texts that speak of universal rights were written by people who accepted slavery or the exclusion of women. Others, such as Condorcet, argued for extending rights more widely.","**Spread through translation.** Ideas changed as they were translated. Rangaku scholars chose which Dutch books to translate; Ottoman, Persian and Arabic readers met European ideas through their own debates about reform. Historians increasingly study these exchanges in both directions."]},
+     related:["age-of-revolutions","social-contract-theories","adam-smith"], read:[{book:"owh2", where:"Chapter 7, sections 7.1 “The Enlightenment” and 7.2 “The Exchange of Ideas in the Public Sphere”"}],
+     sources:[{t:"OpenStax, World History Volume 2, 7.1 The Enlightenment", url:"https://openstax.org/books/world-history-volume-2/pages/7-1-the-enlightenment"},{t:"Stanford Encyclopedia of Philosophy: Enlightenment", url:"https://plato.stanford.edu/entries/enlightenment/"}], checked:"2026-12"},
+    {id:"age-of-revolutions", title:"The age of revolutions (1770s–1820s)", aka:["Atlantic revolutions","Haitian Revolution","Latin American independence"], tags:["history","revolution","Atlantic world"], summary:"The American, French, Haitian and Latin American revolutions: causes, key documents, and who gained and who did not.",
+     levels:{
+      starter:["Between the 1770s and the 1820s, revolutions changed the governments of most of the Atlantic world. They are called the **Atlantic revolutions**.","The **American Revolution** (1775–1783) created the United States. The **French Revolution** (from 1789) ended absolute monarchy and declared the rights of man. The **Haitian Revolution** (1791–1804) ended slavery in Saint-Domingue and created Haiti. Wars in **Spanish America** (1808–1826) created many new states, and Brazil separated from Portugal in 1822.","All spoke of liberty and rights, but they gave rights to different groups.",{key:"For each revolution, ask: who led it, who gained rights, and who was left out?"},"Use this entry with lesson 7 of Unit 11. The key documents are the US Declaration of Independence (1776), the French Declaration of the Rights of Man and of the Citizen (1789) and Haiti’s Declaration of Independence (1804)."],
+      builder:["**Causes.** Long-term: Enlightenment ideas, war debts after the Seven Years’ War (1756–1763), and unequal rights and slavery. Short-term triggers: tax laws, France’s debt crisis of 1789, Napoleon’s invasion of Spain in 1808.","**Limits.** The US Constitution protected slavery (the three-fifths clause; the slave trade allowed until 1808). French women did not gain the vote until 1944, and Napoleon restored slavery in 1802. In Spanish America, criollo elites gained most; many Indigenous communities lost land.","**Haiti.** About 500,000 enslaved people, 40,000 white people and 30,000 free people of color lived in Saint-Domingue around 1789 (OpenStax). The revolt began in August 1791. Toussaint Louverture led it; Napoleon’s forces seized him in 1802 and he died in prison in 1803. Dessalines declared independence on January 1, 1804.","**France.** The Estates-General met in May 1789; the Bastille fell on July 14; the Declaration of the Rights of Man followed in August. France became a republic in 1792. During the Terror (1793–1794), about 17,000 people were officially executed, and many more died in prisons and in the Vendée war. Napoleon took power in 1799.","**Spanish America.** Napoleon’s invasion of Spain in 1808 broke the link between the colonies and the crown. Criollo-led councils took power. Hidalgo’s call to revolt (1810), Bolívar’s and San Martín’s campaigns, and the Battle of Ayacucho (1824) ended Spanish rule on the mainland. Brazil became an independent empire in 1822.","**Who gained.** Mostly men with property, and in Spanish America mostly criollo elites. In Haiti, formerly enslaved people."],
+      pro:["**The indemnity.** In 1825 Charles X demanded 150 million francs, backed by warships, as the price of recognition. It was reduced to 90 million in 1838 and paid off in 1878; the loans taken to pay it were paid off in the 20th century (National Library of France). Historians and economists debate its long-term effect on Haiti’s development.","**Connections.** The revolutions influenced one another: French aid to the Americans deepened France’s debt; the French Revolution’s language was taken further in Saint-Domingue; Haiti’s president Pétion supplied Bolívar in 1816 on condition that he free enslaved people.","**Interpretations.** Older accounts centered the American and French cases. Historians now place Haiti at the center of the age of revolutions as the one revolution that ended slavery and colonial rule together.","**Contested numbers.** Death tolls for the Terror, the Vendée war, the Haitian Revolution and the Latin American wars are uncertain. Give official figures with their source and say what they leave out.","**Comparative questions.** Why did slavery end in Haiti in 1804 but survive in the United States until 1865 and in Brazil until 1888? Historians point to who led each revolution, how dependent elites were on slavery, and how the wars were fought. Comparing cases this way is one of the main tools of historical explanation."]},
+     related:["science-and-enlightenment","atlantic-slavery-and-abolition","nationalism-and-nation-states"], read:[{book:"owh2", where:"Chapter 7, section 7.3 “Revolutions: America, France, and Haiti”, and Chapter 8 “Revolutions in Latin America”"}],
+     sources:[{t:"National Library of France (BnF): Haiti’s independence debt", url:"https://heritage.bnf.fr/france-ameriques/en/haiti-independence-debt-article"},{t:"OpenStax, World History Volume 2, 7.3 Revolutions: America, France, and Haiti", url:"https://openstax.org/books/world-history-volume-2/pages/7-3-revolutions-america-france-and-haiti"}], checked:"2026-12"},
+    {id:"industrial-revolution", title:"The Industrial Revolution", aka:["industrialization","Great Divergence"], tags:["history","economy","industry"], summary:"The shift to machine production powered by coal and steam, which began in Britain around the 1760s, the debate about why it began there, and how it spread.",
+     levels:{
+      starter:["For most of history, energy came from muscle, wind, water and wood. From about the 1760s, in Britain, machines driven first by water and then by coal-fired steam engines began to make goods in factories. This is the **Industrial Revolution**.","Key steps include Newcomen’s steam engine (1712), Watt’s improved engine (1769), Arkwright’s mill at Cromford (1771) and steam railways (1825, 1830).","Industry spread to Belgium, France, the German states and the United States, and later to Russia, India, Egypt and Japan.",{key:"Industrialization raised output per person far above anything in earlier history, and changed work, cities and the environment."},"Use this entry with lesson 8 of Unit 11. The economic side of these questions is explained in Economics, Units 13–16."],
+      builder:["**A global industry.** Cotton was the leading early industry. Parliament restricted Indian cloth imports with the Calico Acts (1700, 1721). Raw cotton came mainly from the US South, grown by enslaved people; Sven Beckert calls this “war capitalism”.","**Why Britain?** Robert Allen (2009): high wages and cheap coal made labor-saving machines profitable. Joel Mokyr (2009): an “industrial Enlightenment” of useful knowledge. North and Weingast (1989): institutions after 1688. Kenneth Pomeranz (2000): coal and colonies released Britain from land and energy limits; his book made the term “Great Divergence” widely used. Eric Williams (1944): slavery’s profits. Nicholas Crafts (2010) called Allen’s and Mokyr’s accounts “complementary rather than competing”.","**Spread.** Japan’s Meiji government built model factories such as the Tomioka Silk Mill (1872), with French machinery; UNESCO notes it helped make Japan the leading exporter of raw silk.","**Before and after.** Before industrialization, most people farmed and most goods were made by hand at home or in small workshops. After it, more people worked for wages in factories, mines and mills, at a pace set by clocks and machines, and more lived in cities.","**The Second Industrial Revolution.** From about 1870, steel, chemicals, electricity, the telephone and oil-powered engines created new industries. Germany and the United States led it, often through large companies and research laboratories."],
+      pro:["**Timing of divergence.** Pomeranz placed the Great Divergence after about 1750, comparing Britain with China’s Yangzi Delta. Other economic historians, using wage and output data, argue that northwest Europe was already ahead earlier. The debate turns on data quality and on which regions are compared.","**Slavery and industry.** Estimates of slave-trade profits as a share of British investment are often small, which some use against Williams. Others argue that the relevant link is broader: slave-grown cotton, colonial markets and credit networks.","**Environment.** Industrial pollution produced early environmental conflicts, such as the campaign led by Tanaka Shōzō over the Ashio copper mine in Japan, and began the long rise in atmospheric carbon dioxide.","**India’s textile industry.** Historians debate how far British policy, as opposed to machine competition, caused the decline of Indian handloom weaving in the 1800s. Both played a part; the Calico Acts show that protection helped British industry at the start, and colonial rule later shaped India’s trade.","**Measuring growth.** British growth rates in the early Industrial Revolution were slower than older accounts suggested. Economic historians such as Crafts revised them downward in the 1980s. Faster growth came after about 1830, as steam power spread. The revision changed the picture from a sudden “take-off” to a gradual acceleration."]},
+     related:["industrial-society-and-labor","first-globalization"], read:[{book:"owh2", where:"Chapter 6, section 6.3 “Capitalism and the First Industrial Revolution”, and Chapter 9, section 9.1 “The Second Industrial Revolution”"}],
+     sources:[{t:"Crafts (2010), Explaining the First Industrial Revolution: Two Views, CAGE working paper, University of Warwick", url:"https://warwick.ac.uk/fac/soc/economics/research/centres/cage/manage/publications/10.2010_craftsindustrial.pdf"},{t:"UNESCO World Heritage: Tomioka Silk Mill and Related Sites", url:"https://whc.unesco.org/en/list/1449/"}], checked:"2026-12"},
+    {id:"industrial-society-and-labor", title:"Industrial society: work, labor movements and socialism", aka:["labor movement","trade unions","Factory Acts","socialism"], tags:["history","labor","ideologies"], summary:"Living and working conditions in industrial cities, child labor laws, the rise of labor movements, and the main socialist and reform responses.",
+     levels:{
+      starter:["Industry drew people into fast-growing cities, where housing, water and sewers lagged behind. Factory workers often worked twelve or more hours a day, and children worked in mills and mines.","Workers organized **labor unions**, cooperatives and political movements. Governments passed the first labor laws, such as Britain’s Factory Act of 1833 and Mines Act of 1842.","Thinkers and movements offered different answers: utopian socialism, Marxist socialism, anarchism, social democracy, Christian social teaching and liberal or conservative reform.",{key:"Many workers’ rights common today, such as limits on hours and bans on child labor, were won through long struggles in the 1800s."},"Use this entry with lesson 9 of Unit 11. Political Science, Unit 17, compares the ideologies in more depth."],
+      builder:["**The 1833 Act** (UK National Archives): no children under nine in textile mills; at most nine hours a day for ages 9–13 and twelve for ages 13–18; no night work for children; two hours of school a day; four inspectors.","**Labor milestones.** Combination Acts repealed (1824); Tolpuddle (1834); Chartism (from 1838); Rochdale cooperative (1844); Haymarket (1886) and the call for May Day demonstrations (1889); the London match workers’ strike (1888); silk workers’ strikes in Kōfu, Japan (1886).","**Ideas.** Marx and Engels, *The Communist Manifesto* (1848); Marx, *Capital*, vol. 1 (1867); Pope Leo XIII, *Rerum Novarum* (1891). Bismarck’s social insurance: health (1883), accident (1884), old age (1889).","**Beyond Britain.** Labor movements grew in many countries: Germany’s Social Democratic Party became a mass party; American unions formed federations; in Japan, women silk workers in Kōfu struck in 1886, and unions formed in the late 1890s before a police law of 1900 restricted them.","**Women workers.** Women and girls made up much of the textile workforce in Britain, the United States and Japan. They organized strikes such as the London match workers’ strike of 1888, and they were often paid less than men for similar work.","**Cooperatives.** The Rochdale shop of 1844 shared profits among its members; cooperatives spread to farming, banking and housing worldwide."],
+      pro:["**The standard of living debate.** Optimists stress rising real wages and cheaper goods; pessimists stress urban mortality, long hours and the loss of skilled trades. Most recent estimates suggest British real wages rose slowly until about the middle of the 1800s and faster afterward, with large differences between groups. Charles Feinstein (1998) estimated a rise of less than 15 percent in working-class living standards between the 1780s and the 1850s.","**Ideologies compared fairly.** Supporters of socialism saw common ownership as a way to end exploitation; critics argued it would weaken incentives and concentrate power. Social democrats sought reform through elections and unions; critics on each side said it went too far or not far enough. Political Science, Unit 17, compares these ideologies in detail.","**Enforcement.** Early laws were weakly enforced, which is one reason unions and reformers kept campaigning.","**Sources.** Government inquiries, factory inspectors’ reports, workers’ autobiographies, union records and novels all describe industrial work. Each has a purpose: inquiries were often designed to support or block a law, and novels shaped public feeling. Historians compare them.","**Long-term outcomes.** Limits on hours, bans on child labor, accident insurance and legal unions spread across industrial countries between the 1830s and the 1920s. The International Labour Organization, founded in 1919, set international standards. Unit 12 continues this story.","**Debates today.** Historians still argue about how much unions, laws and economic growth each contributed to better conditions."]},
+     related:["industrial-revolution","karl-marx","political-ideologies"], read:[{book:"owh2", where:"Chapter 10, sections 10.2 “Life in the Industrial City” and 10.5 “Regulation, Reform, and Revolutionary Ideologies”"}],
+     sources:[{t:"UK National Archives: 1833 Factory Act", url:"https://www.nationalarchives.gov.uk/education/resources/1833-factory-act/"},{t:"OpenStax, World History Volume 2, 10.5 Regulation, Reform, and Revolutionary Ideologies", url:"https://openstax.org/books/world-history-volume-2/pages/10-5-regulation-reform-and-revolutionary-ideologies"}], checked:"2026-12"},
+    {id:"nationalism-and-nation-states", title:"Nationalism and the making of nation-states in the 1800s", aka:["unification of Italy","unification of Germany","nation-building","Tanzimat"], tags:["history","nationalism","19th century"], summary:"How nationalism spread after the French Revolution, how Italy and Germany were unified, how nationalism challenged empires, and how it took shape outside Europe.",
+     levels:{
+      starter:["After the French Revolution, many people came to believe that sovereignty belonged to the nation and that each nation should have its own state.","Greece won independence from the Ottoman Empire (recognized 1830). Italy was unified as a kingdom in 1861 and Germany as an empire in 1871, mainly by one strong kingdom each, through diplomacy and wars.","New states then worked at **nation-building**: schools, a shared language, army service, flags and holidays.","Nationalism also grew outside Europe: in Meiji Japan, the Philippines, India, Egypt and China.",{key:"Nationalism could free peoples from empires, and it could also exclude minorities and justify wars."},"Use this entry with lesson 10 of Unit 11, and with International Relations, Unit 21, for definitions."],
+      builder:["**Debate on origins.** Modernists such as Ernest Gellner and Benedict Anderson (1983) link nations to industry, mass schooling and print. Anthony D. Smith argues that older ethnic communities and myths shaped many nations. International Studies, Unit 6, explains this debate.","**Empires respond.** The Ottoman Tanzimat (1839–1876) promised equal treatment for all subjects; Austria became Austria-Hungary in 1867; Russia pursued Russification.","**Outside Europe.** The Meiji state built national schools and conscription (1873) and absorbed the Ryukyu Kingdom (1879). José Rizal’s writings inspired the Philippine Revolution of 1896. The Indian National Congress was founded in 1885. Urabi’s movement in Egypt (1879–1882) ended with British occupation.","**Two ways of building nations.** Some nations were built mainly by states from above, through schools, armies and symbols, as in Italy, Germany and Meiji Japan. Others grew from movements against foreign rule, as in Greece, the Philippines and, later, India. Many cases mixed both.","**Symbols.** Many national flags, anthems and holidays were created or given new meaning in the 1800s. Dating a symbol is a simple way to see nation-building at work.","**The 1848 revolutions.** Uprisings in France, the German and Italian states and the Austrian Empire demanded constitutions and national rights. Most failed within a year, but they spread national ideas widely."],
+      pro:["**Language as evidence.** Linguists’ estimates of how many Italians spoke standard Italian in 1861 range from about 2.5 percent (De Mauro) to about 10 percent. The figure is often used to show how much nation-building followed unification.","**Quotations.** “We have made Italy; now we must make Italians” is usually attributed to Massimo d’Azeglio, but historians note that the exact wording is uncertain.","**Two faces.** The same principle of national self-determination supported independence movements and justified forced assimilation and territorial expansion. Historians therefore study nationalism case by case, asking who defined the nation and who was left out.","**Minorities.** National unification often turned regional or minority languages into “dialects” and pressed speakers to adopt the national standard. The Ryukyuan and Ainu peoples in Japan, Poles and Danes in the German Empire, and many groups in the Russian Empire experienced this pressure.","**Avoid hindsight.** Many people in the 1800s identified first with a town, region, religion or ruler, not a nation. Historians try to recover these older loyalties instead of reading today’s national identities back into the past.","**Civic and ethnic ideas.** Some nationalists defined the nation by shared citizenship and laws; others by shared descent, language or religion. International Studies, Unit 6, calls these civic and ethnic nationalism. Most real movements mixed the two."]},
+     related:["age-of-revolutions","new-imperialism","theories-of-nationalism"], read:[{book:"owh2", where:"Chapter 7, section 7.4 “Nationalism, Liberalism, Conservatism, and the Political Order”"}],
+     sources:[{t:"OpenStax, World History Volume 2, 7.4 Nationalism, Liberalism, Conservatism, and the Political Order", url:"https://openstax.org/books/world-history-volume-2/pages/7-4-nationalism-liberalism-conservatism-and-the-political-order"}], checked:"2026-12"},
+    {id:"new-imperialism", title:"The new imperialism and colonial rule (about 1870–1914)", aka:["Scramble for Africa","Berlin Conference","Congo Free State","colonial famines"], tags:["history","empire","colonialism"], summary:"The rapid colonial expansion of about 1870–1914: motives and means, the Berlin Conference, documented atrocities and their perpetrators, resistance, and debates about effects.",
+     levels:{
+      starter:["From about 1870 to 1914, European powers, the United States and Japan took control of most of Africa, Southeast Asia and the Pacific. Historians call this the **new imperialism**.","At the **Berlin Conference** (1884–1885), fourteen states, with no African representatives, set rules for claiming African land. By 1914 only Ethiopia and Liberia were independent.","Colonial rule was enforced by violence, and some colonial governments committed mass atrocities. Colonized peoples resisted, as at the Battle of Adwa (1896), where Ethiopia defeated Italy.",{key:"Name who decided, who benefited and who paid, and give contested figures as ranges."},"Use this entry with lesson 11 of Unit 11. For the 20th-century end of these empires, see Unit 12 and International Relations, Unit 21, on decolonization."],
+      builder:["**Berlin.** The conference ran from November 15, 1884 to February 26, 1885. It recognized Leopold II’s Congo state, declared free navigation on the Congo and Niger, and set the rule of effective occupation. The German Foreign Office’s Political Archive notes that it drew no specific borders.","**Congo Free State (1885–1908).** Leopold II’s administration, the Force Publique and concession companies such as ABIR enforced rubber quotas with violence. Estimates of population loss range from about 1 to 10 million; there was no census until 1924.","**Southwest Africa (1904–1908).** German troops under Lothar von Trotha killed Herero and Nama people and held survivors in camps. Germany recognized the genocide in 2021 and pledged €1.1 billion.","**India, 1876–1878.** The government of Viceroy Lytton kept exports and taxes going and cut relief (the “Temple wage”); estimates of deaths range from about 6 to 10 million.","**Motives and means.** Leaders and writers gave reasons such as raw materials, markets, strategic bases, national prestige and a claimed “civilizing mission”, which rested on racist ideas. Steamships, railways, the telegraph, quinine against malaria and machine guns made conquest faster and cheaper.","**Asia and the Pacific.** Britain imposed opium trade on China through the Opium Wars (1839–1842, 1856–1860) and replaced company rule in India with Crown rule in 1858. France took Indochina; the Netherlands fought the Aceh War; American businessmen backed by US Marines overthrew Hawaiʻi’s queen in 1893. The United States fought a war against Filipino independence forces (1899–1902) in which as many as 200,000 Filipino civilians died. Russia conquered Central Asia (Tashkent 1865; Geok Tepe 1881). Japan took Taiwan (1895) and Korea (1910)."],
+      pro:["**Resistance.** Menelik II at Adwa (1896); Samori Touré (to 1898); Yaa Asantewaa (1900); Maji Maji (1905–1907); the Aceh War (1873–1904); the Philippine–American War (from 1899); the New Zealand Wars (1845–1872).","**Effects debated.** Acemoglu, Johnson and Robinson (2001) link extractive colonial institutions to later poverty; Nunn (2008) links slave-trade losses to later income; Rodney (1972) argued colonial economies served Europe; others stress variation and local agency.","**Against the balance sheet.** Most historians reject weighing infrastructure against atrocities: the projects served colonial ends, colonized people did not choose them, and atrocities are not offset by construction. Historians debate the size and form of long-term effects, not whether documented atrocities happened.","**Sources and silences.** Colonial archives record the views of administrators, who often described resistance as “disorder”. Historians use oral histories, local-language sources, photographs and court records to recover colonized people’s experiences, and they read colonial records against their grain.","**Writing with accountability.** Name the government, ruler, company or officer responsible; give figures as ranges with the reason for uncertainty; say where historians disagree about causes or numbers; avoid passive phrases such as “millions perished” where the record shows who acted.","**Comparisons.** Colonial rule differed between empires and within them. Comparing cases helps explain why some colonies faced settler land seizure, others forced cash-crop growing, and others indirect rule through local leaders."]},
+     related:["nationalism-and-nation-states","first-globalization","decolonization"], read:[{book:"owh2", where:"Chapter 9, sections 9.2 “Motives and Means of Imperialism”, 9.3 “Colonial Empires” and 9.4 “Exploitation and Resistance”"}],
+     sources:[{t:"German Federal Foreign Office, Political Archive: General Act of the Berlin Conference", url:"https://archiv.diplo.de/arc-en/the-political-archive/general-act-2684414"},{t:"NPR (2021): Germany officially recognizes it committed genocide in present-day Namibia", url:"https://www.npr.org/2021/05/28/1001233776/germany-officially-recognizes-it-committed-genocide-in-present-day-namibia"},{t:"Environment & Society Portal: Famines in India, Government response", url:"https://www.environmentandsociety.org/exhibitions/famines-india/government-response"}], checked:"2026-12"},
+    {id:"first-globalization", title:"The first globalization (about 1870–1914)", aka:["first wave of globalization","mass migration 1846–1940"], tags:["history","globalization","migration"], summary:"The fast growth of trade, investment and migration from about 1870 to 1914: its technologies, its three great migration systems, its uneven gains and its end in 1914.",
+     levels:{
+      starter:["From about 1870 to 1914, trade, investment and migration between continents grew faster than ever before. Steamships, the Suez Canal (1869), the telegraph and railways made the world smaller. Most major economies joined the gold standard.","Tens of millions of people migrated: from Europe to the Americas, from India and southern China to Southeast Asia and the Indian Ocean, and from northeast Asia and Russia to Manchuria and Siberia.","The first globalization ended with World War I in 1914.",{key:"Globalization is not new, and it can go backward."},"Use this entry with lesson 12 of Unit 11. Migration Studies (International Studies, Units 19–22) explains migration in more depth.","Its gains were very uneven, and it depended on peace between the great powers."],
+      builder:["**Prices.** Kevin O’Rourke and Jeffrey Williamson (*Globalization and History*, 1999) showed that commodity prices converged across oceans as transport costs fell.","**Migration.** Adam McKeown (2004) estimated, for 1846–1940: 55–58 million from Europe to the Americas; 48–52 million from India and southern China to Southeast Asia, the Indian Ocean rim and the South Pacific; 46–51 million from northeast Asia and Russia to Manchuria, Siberia, Central Asia and Japan.","**Indenture and exclusion.** British colonial governments organized Indian indentured migration from the 1830s to 1917. The United States passed the Chinese Exclusion Act (1882); Australia passed the Immigration Restriction Act (1901). Historians call this race-based line a global color line.","**Technologies.** Steamships and refrigerated ships, the Suez Canal (1869), the transatlantic telegraph cable (1866) and railways across continents cut the cost and time of moving goods, people and information.","**The gold standard.** By about 1900 most major economies fixed their currencies to gold. This made exchange rates stable for trade and investment, but it also limited governments’ ability to respond to downturns.","**Who gained.** Exporters of food and raw materials, such as Argentina, Canada and Australia, grew rich, often on land taken from Indigenous peoples. Workers in Europe gained from cheap food, while European farmers faced falling prices. Many colonies were tied to one or two export crops."],
+      pro:["**Uneven gains.** Settler economies such as Argentina, Canada and Australia grew rich on exports, often on land taken from Indigenous peoples. European farmers faced falling prices; many emigrated. Colonies were often tied to one or two export crops.","**Trade policy.** Britain kept free trade after repealing the Corn Laws (1846); Germany (1879) and the United States used tariffs to protect industry.","**Comparisons.** World trade as a share of output was still below its 1913 level in 1950 and well above it only by 1973 (WTO), which shows that globalization can reverse. Historians also debate whether 1571 or 1870 is the better starting date for a global economy; the answer depends on what is being measured.","**Migration as a two-way process.** Return migration was common: many Italian, Chinese and Indian migrants went home or moved back and forth. Remittances, the money migrants sent home, linked villages to the world economy.","**Ending.** World War I cut trade and migration, and most countries suspended the gold standard. Many returned to gold in the 1920s and left again during the Great Depression of the 1930s. Restrictions on migration tightened in the 1920s. The collapse shows that globalization depends on political choices and on peace.","**Exclusion.** Race-based laws such as the US Chinese Exclusion Act (1882) and Australia’s Immigration Restriction Act (1901) show that the age of open borders was open mainly for Europeans."]},
+     related:["industrial-revolution","new-imperialism","migration-in-history"], read:[{book:"owh2", where:"Chapter 10, section 10.4 “Communities in Diaspora”"}],
+     sources:[{t:"McKeown, Global Migration, 1846–1940, Journal of World History 15:2 (2004)", url:"https://www.doi.org/10.1353/JWH.2004.0026"},{t:"OpenStax, World History Volume 2, 10.4 Communities in Diaspora", url:"https://openstax.org/books/world-history-volume-2/pages/10-4-communities-in-diaspora"}], checked:"2026-12"}
   ],
   terms:[
-   {id:"carrier-sanctions", term:"Carrier sanctions", def:"Fines that a state charges airlines, shipping or bus companies for carrying passengers without the right travel documents. They make the company check papers before travel."},
-   {id:"residence-permit", term:"Residence permit", def:"Permission to live in a country for a set time, with conditions such as work, study or family. People on long stays usually need one after they arrive."},
-   {id:"voluntary-repatriation", term:"Voluntary repatriation", def:"A refugee going home by free choice, once it is safe, often with help from UNHCR. It is one of the three durable solutions.", codex:"refugee-law"},
-   {id:"local-integration", term:"Local integration", def:"A refugee gaining secure legal status, work and a place in the host country, sometimes ending in citizenship. It is one of the three durable solutions.", codex:"refugee-law"},
-   {id:"protracted-refugee-situation", term:"Protracted refugee situation", def:"UNHCR’s term for 25,000 or more refugees from one country who have lived in exile in one low- or middle-income host country for at least five years in a row.", codex:"refugee-law"},
-   {id:"exchange-rate-margin", term:"Exchange-rate margin", def:"The gap between the market exchange rate and the less favorable rate a money transfer provider gives. It is a hidden cost on top of the fee.", codex:"remittances"},
-   {id:"border", term:"Border", def:"The line where one state’s territory ends and another’s begins, together with the rules, officials and technology that control movement across it.", codex:"borders-and-sovereignty"},
-   {id:"passport", term:"Passport", def:"A document a state issues to its nationals that proves their identity and nationality and asks other states to let them pass. It belongs to the issuing state.", codex:"borders-and-sovereignty"},
-   {id:"visa", term:"Visa", def:"Permission, usually given before travel, to travel to a country and ask to be admitted for a set purpose and time. In most countries the border officer still makes the final decision.", codex:"borders-and-sovereignty"},
-   {id:"schengen-area", term:"Schengen area", def:"A group of European countries, most EU members plus Iceland, Liechtenstein, Norway and Switzerland, that have removed routine passport checks at their shared borders. It is separate from EU free movement rights.", codex:"free-movement-regimes"},
-   {id:"border-securitisation", term:"Border securitization", def:"Presenting migration and borders mainly as security threats, so that emergency or extraordinary measures such as militarized patrols or wide detention seem justified.", codex:"borders-and-sovereignty"},
-   {id:"citizenship", term:"Citizenship (nationality)", def:"The legal bond between a person and a state, with the rights and duties it brings, such as living there without conditions and voting. In international law it is usually called nationality.", codex:"citizenship"},
-   {id:"jus-soli", term:"Jus soli", def:"Latin for “right of the soil”: citizenship given to a child because they were born on the state’s territory, with or without conditions.", codex:"citizenship"},
-   {id:"jus-sanguinis", term:"Jus sanguinis", def:"Latin for “right of blood”: citizenship passed from a parent to a child, wherever the child is born.", codex:"citizenship"},
-   {id:"naturalisation", term:"Naturalization", def:"The process by which a person who was not a citizen at birth becomes one. It usually needs years of lawful residence, and often language and civics requirements.", codex:"citizenship"},
-   {id:"dual-citizenship", term:"Dual citizenship", def:"Being a citizen of two states at the same time. Most states now accept it in at least some cases; some still restrict it.", codex:"citizenship"},
-   {id:"denizenship", term:"Denizenship", def:"The status of long-term residents who have secure residence and many rights but not full citizenship, especially not the national vote (Tomas Hammar’s term, 1990).", codex:"citizenship"},
-   {id:"refugee-convention", term:"1951 Refugee Convention", def:"The Convention relating to the Status of Refugees (1951), with its 1967 Protocol: it defines who is a refugee, bans returning refugees to persecution and lists their rights.", codex:"refugee-law"},
-   {id:"non-refoulement", term:"Non-refoulement", def:"The rule that no one may be sent back to a place where they would face persecution, torture or other serious harm. It is the cornerstone of refugee protection.", codex:"non-refoulement"},
-   {id:"refugee-status-determination", term:"Refugee status determination (RSD)", def:"The process of deciding whether a person who has asked for asylum meets the refugee definition. States do most of it; UNHCR does it in some countries.", codex:"refugee-law"},
-   {id:"complementary-protection", term:"Complementary protection", def:"Protection for people who don’t meet the refugee definition but can’t be returned because they face serious harm, such as torture or indiscriminate violence. EU law calls one form subsidiary protection.", codex:"refugee-law"},
-   {id:"temporary-protection", term:"Temporary protection", def:"Quick, group-based, time-limited protection for large numbers of people arriving at once, given without examining each claim first.", codex:"refugee-law"},
-   {id:"durable-solutions", term:"Durable solutions", def:"The three long-term ways for refugees to rebuild a normal life with full rights: voluntary repatriation, local integration and resettlement.", codex:"refugee-law"},
-   {id:"resettlement", term:"Resettlement", def:"The selected, planned transfer of refugees from the country where they first sought protection to a third country that has agreed to admit them with permanent status.", codex:"refugee-law"},
-   {id:"oau-refugee-convention", term:"OAU Refugee Convention (1969)", def:"Africa’s regional refugee treaty, in force since 1974. It adds people fleeing external aggression, occupation, foreign domination or events seriously disturbing public order.", codex:"refugee-law"},
-   {id:"cartagena-declaration", term:"Cartagena Declaration (1984)", def:"A non-binding Latin American declaration recommending that people fleeing generalized violence, foreign aggression, internal conflicts or massive human rights violations also be treated as refugees.", codex:"refugee-law"},
-   {id:"global-compact-migration", term:"Global Compact for Migration (GCM)", def:"The Global Compact for Safe, Orderly and Regular Migration (2018): a non-binding UN framework with 23 objectives covering migration in all its forms.", codex:"global-compacts"},
-   {id:"global-compact-refugees", term:"Global Compact on Refugees (GCR)", def:"A non-binding framework affirmed by the UN General Assembly in December 2018 to share responsibility for refugees more fairly, with four objectives.", codex:"global-compacts"},
-   {id:"migrant-workers-convention", term:"UN Migrant Workers Convention", def:"The International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families (adopted 1990, in force 2003). Most of its parties are countries of origin.", codex:"migrant-workers-rights"},
-   {id:"kafala", term:"Kafala", def:"A sponsorship system, used in Gulf states, Jordan and Lebanon, in which a migrant worker’s legal residence depends on a sponsor, usually the employer. Several states have reformed it.", codex:"migrant-workers-rights"},
-   {id:"free-movement", term:"Free movement (regional)", def:"An arrangement letting citizens of member states enter, live and often work in each other’s countries with few conditions. Examples are the EU, ECOWAS and the Mercosur Residence Agreement.", codex:"free-movement-regimes"},
-   {id:"remittances", term:"Remittances", def:"Money, and sometimes goods, that migrants send to family or communities, usually in another country.", codex:"remittances"},
-   {id:"externalisation", term:"Externalization", def:"A state or group of states acting beyond its own borders to prevent or manage arrivals. Examples are funding other countries’ border control or processing asylum claims elsewhere.", codex:"externalisation-and-detention"},
-   {id:"immigration-detention", term:"Immigration detention", def:"Holding people for migration reasons, such as checking identity or carrying out a removal, rather than as punishment for a crime. International guidance says it should be a last resort.", codex:"externalisation-and-detention"}
+    {id:"early-modern-period", term:"Early modern period", def:"A label historians use for roughly 1450 to 1750. It comes from European history, and its dates are not fixed.", codex:"early-modern-empires"},
+    {id:"caravel", term:"Caravel", def:"A small, fast Portuguese sailing ship of the 1400s that could sail closer to the wind than older ships."},
+    {id:"treaty-of-tordesillas", term:"Treaty of Tordesillas (1494)", def:"An agreement in which Spain and Portugal divided the lands they might claim outside Europe along a line in the Atlantic. The people who lived there were not asked.", codex:"early-modern-empires"},
+    {id:"columbian-exchange", term:"Columbian Exchange", def:"The movement of plants, animals, diseases and people between the Americas and Afro-Eurasia after 1492. The historian Alfred Crosby named it in 1972.", codex:"columbian-exchange"},
+    {id:"encomienda", term:"Encomienda", def:"A Spanish colonial grant that gave a colonist the labor or tribute of an Indigenous community, supposedly in return for protection and religious teaching. In practice it often meant forced labor.", codex:"columbian-exchange"},
+    {id:"mita", term:"Mita", def:"An Andean system of rotating labor duty. From the 1570s, Spanish colonial officials used it to force Indigenous men to work in mines such as Potosí.", codex:"columbian-exchange"},
+    {id:"virgin-soil-epidemic", term:"Virgin soil epidemic", def:"An epidemic among people who have never met a disease before and so have no immunity. Some historians criticize the term for hiding the role of war, slavery and hunger.", codex:"columbian-exchange"},
+    {id:"gunpowder-empires", term:"Gunpowder empires", def:"A label for the Ottoman, Safavid and Mughal states, suggesting that guns and cannons helped them build large centralized states. Many historians think it explains too little.", codex:"early-modern-empires"},
+    {id:"devshirme", term:"Devshirme", def:"The Ottoman system of taking boys from Christian families, mostly in the Balkans, converting them to Islam and training them as soldiers or officials.", codex:"early-modern-empires"},
+    {id:"millet-system", term:"Millet system", def:"The later name for the Ottoman practice of letting religious communities, such as Orthodox Christians and Jews, run many of their own affairs under their own leaders.", codex:"early-modern-empires"},
+    {id:"tokugawa-shogunate", term:"Tokugawa shogunate", def:"The military government that ruled Japan in the emperor’s name from 1603 to 1868, led by shoguns of the Tokugawa family.", codex:"early-modern-empires"},
+    {id:"joint-stock-company", term:"Joint-stock company", def:"A business owned by many investors who share its profits and risks. The English and Dutch East India Companies were early examples, with powers to make war and rule territory.", codex:"early-modern-empires"},
+    {id:"manila-galleon", term:"Manila galleon", def:"Spanish ships that crossed the Pacific between Acapulco and the Philippines from 1565 to 1815, carrying American silver west and Chinese goods east.", codex:"early-modern-empires"},
+    {id:"chattel-slavery", term:"Chattel slavery", def:"Slavery in which the law treats a person as property that can be bought, sold and inherited, and their children are born enslaved.", codex:"atlantic-slavery-and-abolition"},
+    {id:"asiento", term:"Asiento", def:"A contract by which the Spanish crown gave a company or foreign state the right to supply enslaved Africans to its colonies.", codex:"atlantic-slavery-and-abolition"},
+    {id:"triangular-trade", term:"Triangular trade", def:"A simplified model of the Atlantic trade: goods from Europe to Africa, enslaved people to the Americas, plantation goods to Europe. Many voyages went directly between the Americas and Africa.", codex:"atlantic-slavery-and-abolition"},
+    {id:"middle-passage", term:"Middle Passage", def:"The forced crossing of enslaved Africans over the Atlantic to the Americas, which lasted from several weeks to a few months.", codex:"atlantic-slavery-and-abolition"},
+    {id:"maroon-community", term:"Maroon community", def:"A free settlement founded by people who escaped slavery, often in mountains, forests or swamps, such as Palmares in Brazil or the Maroon towns of Jamaica.", codex:"atlantic-slavery-and-abolition"},
+    {id:"abolitionism", term:"Abolitionism", def:"The movements of the late 1700s and 1800s that campaigned to end the slave trade and slavery. Enslaved and formerly enslaved people were among their leaders.", codex:"atlantic-slavery-and-abolition"},
+    {id:"compensated-emancipation", term:"Compensated emancipation", def:"Ending slavery while paying the owners for the loss of their “property”, as Britain did with £20 million in 1833. The freed people received nothing.", codex:"atlantic-slavery-and-abolition"},
+    {id:"scientific-revolution", term:"Scientific Revolution", def:"The change in how scholars in Europe studied nature, from about 1540 to 1700, toward observation, experiment and mathematics. Some historians question the word “revolution”.", codex:"science-and-enlightenment"},
+    {id:"heliocentrism", term:"Heliocentrism", def:"The idea that the Earth and other planets go around the Sun. Copernicus argued for it in 1543.", codex:"science-and-enlightenment"},
+    {id:"enlightenment", term:"Enlightenment", def:"An intellectual movement of the 1700s that called for reason, evidence, natural rights and toleration to guide public life. Most of its thinkers did not extend its promises to everyone.", codex:"science-and-enlightenment"},
+    {id:"rangaku", term:"Rangaku", def:"“Dutch learning”: the study of European science, medicine and geography through Dutch books in Tokugawa Japan.", codex:"science-and-enlightenment"},
+    {id:"atlantic-revolutions", term:"Atlantic revolutions", def:"The revolutions in North America, France, Haiti and Latin America between the 1770s and the 1820s, also called the age of revolutions.", codex:"age-of-revolutions"},
+    {id:"rights-of-man-declaration", term:"Declaration of the Rights of Man and of the Citizen (1789)", def:"The French National Assembly’s statement that “men are born and remain free and equal in rights”. In practice it was not applied to women or to enslaved people in the colonies.", codex:"age-of-revolutions"},
+    {id:"haitian-revolution", term:"Haitian Revolution (1791–1804)", def:"The revolution in which enslaved people in the French colony of Saint-Domingue ended slavery and created the independent state of Haiti.", codex:"age-of-revolutions"},
+    {id:"criollo", term:"Criollo (creole)", def:"In Spanish America, a person of Spanish descent born in the Americas. Criollo elites led most independence movements.", codex:"age-of-revolutions"},
+    {id:"industrial-revolution", term:"Industrial Revolution", def:"The shift, beginning in Britain around the 1760s, from making goods by hand to making them with machines in factories, using new power sources such as coal and steam.", codex:"industrial-revolution"},
+    {id:"factory-system", term:"Factory system", def:"Making goods in large workplaces where many workers run machines under one owner’s control, at a pace set by the clock and the machines.", codex:"industrial-revolution"},
+    {id:"steam-engine", term:"Steam engine", def:"A machine that burns fuel, usually coal, to boil water and uses the steam’s pressure to create motion. Newcomen (1712) and Watt (1769) built key versions.", codex:"industrial-revolution"},
+    {id:"great-divergence", term:"Great Divergence", def:"The point when western Europe’s economies pulled ahead of the richest regions of Asia. Kenneth Pomeranz (2000) placed it after about 1750; others place it earlier.", codex:"industrial-revolution"},
+    {id:"second-industrial-revolution", term:"Second Industrial Revolution", def:"A wave of new industries from about 1870, including steel, chemicals, electricity and oil-powered engines, led by Germany and the United States.", codex:"industrial-revolution"},
+    {id:"child-labor", term:"Child labor", def:"Work by children that harms their health or schooling. It became widespread under factory discipline in the 1800s and was slowly limited by laws such as Britain’s Factory Act of 1833.", codex:"industrial-society-and-labor"},
+    {id:"labor-union", term:"Labor union", def:"An organization of workers, also called a trade union, that bargains with employers over pay and conditions and can call a strike.", codex:"industrial-society-and-labor"},
+    {id:"labor-movement", term:"Labor movement", def:"The wider effort of unions, workers’ parties, cooperatives and campaigns to improve workers’ pay, conditions and rights.", codex:"industrial-society-and-labor"},
+    {id:"chartism", term:"Chartism", def:"A British movement from 1838 to about 1848 that demanded the vote for all men, a secret ballot and other political reforms set out in the People’s Charter.", codex:"industrial-society-and-labor"},
+    {id:"utopian-socialism", term:"Utopian socialism", def:"Early socialist ideas, such as Robert Owen’s, that aimed to build model cooperative communities. Marx and Engels used the label to contrast them with their own theory.", codex:"industrial-society-and-labor"},
+    {id:"nation-building", term:"Nation-building", def:"Efforts, usually by a state, to create a shared national identity through schools, a common language, army service, symbols, holidays and infrastructure.", codex:"nationalism-and-nation-states"},
+    {id:"revolutions-of-1848", term:"Revolutions of 1848", def:"A wave of uprisings in France, the German and Italian states and the Austrian Empire that demanded constitutions and national rights. Most were defeated within a year.", codex:"nationalism-and-nation-states"},
+    {id:"tanzimat", term:"Tanzimat", def:"Ottoman reforms of 1839–1876 that promised equal treatment of Muslim and non-Muslim subjects and modernized law, schools and the army.", codex:"nationalism-and-nation-states"},
+    {id:"new-imperialism", term:"New imperialism", def:"The rapid expansion of European powers, the United States and Japan from about 1870 to 1914, when they took control of most of Africa, Southeast Asia and the Pacific.", codex:"new-imperialism"},
+    {id:"berlin-conference", term:"Berlin Conference (1884–1885)", def:"A meeting of 14 states, with no African representatives, that set rules for claiming African territory and recognized King Leopold II’s Congo state. It did not draw specific borders.", codex:"new-imperialism"},
+    {id:"effective-occupation", term:"Effective occupation", def:"The rule set at the Berlin Conference that a power could claim African land only if it actually controlled it, which encouraged military conquest.", codex:"new-imperialism"},
+    {id:"congo-free-state", term:"Congo Free State (1885–1908)", def:"The colony owned personally by King Leopold II of Belgium, where forced rubber quotas were enforced with mass violence. Belgium took it over in 1908.", codex:"new-imperialism"},
+    {id:"battle-of-adwa", term:"Battle of Adwa (1896)", def:"The victory of Emperor Menelik II’s Ethiopian army over an invading Italian army on March 1, 1896, which kept Ethiopia independent.", codex:"new-imperialism"},
+    {id:"first-globalization", term:"First globalization", def:"The fast growth of trade, investment and migration between continents from about 1870 to 1914, made possible by steamships, railways, the telegraph and the gold standard. It ended with World War I.", codex:"first-globalization"},
+    {id:"gold-standard", term:"Gold standard", def:"A system in which a currency’s value is fixed to a set amount of gold. By about 1900 most major economies used it. Most countries suspended it during World War I; many returned in the 1920s and left again during the Great Depression of the 1930s.", codex:"first-globalization"},
+    {id:"suez-canal", term:"Suez Canal", def:"A canal in Egypt, opened in 1869, that links the Mediterranean and the Red Sea, so ships between Europe and Asia no longer had to sail around Africa.", codex:"first-globalization"},
+    {id:"chinese-exclusion-act", term:"Chinese Exclusion Act (1882)", def:"A US law that banned most Chinese workers from entering the United States, one of several race-based laws of the period that closed doors to Asian migrants.", codex:"first-globalization"}
   ],
   bank:[
-   {id:"e2u11-q01", lesson:"e2u11-l1", level:1, q:"Which right does the Universal Declaration of Human Rights (Article 13) give?", options:[
-     {t:"To leave any country, including one’s own, and to return to one’s own country", ok:true, why:"Correct. Article 13(2) covers leaving and returning, not entering other countries."},
-     {t:"To enter and live in any country", why:"No human rights instrument gives a general right to enter other states."},
-     {t:"To receive a passport from any country", why:"Passports are issued by one’s own state of nationality."},
-     {t:"To travel without any documents", why:"The Declaration says nothing of the kind; states may require documents."}]},
-   {id:"e2u11-q02", lesson:"e2u11-l6", level:2, q:"Tomás holds a valid tourist visa, but the officer at the airport refuses him entry. In most countries, is that possible?", options:[
-     {t:"Yes: a visa lets you ask to enter, but officers decide.", ok:true, why:"Right. A visa lets you travel and ask to be admitted, but the border officer usually makes the final decision. It is not a guarantee of entry in most systems."},
-     {t:"No: a visa is a legal guarantee of entry.", why:"In most countries the decision at the border remains with the officer."},
-     {t:"Only if the UN approves the refusal.", why:"The UN plays no role in individual entry decisions."},
-     {t:"No: visas can only be canceled before the flight leaves.", why:"Entry can be refused at the border, for example if the purpose of the trip seems different from the visa."}]},
-   {id:"e2u11-q03", lesson:"e2u11-l6", level:1, q:"What did the 1920 League of Nations conference in Paris do for passports?", options:[
-     {t:"It agreed a standard booklet format, the ancestor of today’s passport", ok:true, why:"Correct: 32 pages, 15.5 by 10.5 centimeters, with the bearer’s description."},
-     {t:"It abolished passports in Europe", why:"It did the opposite, standardizing a document that had become compulsory during the war."},
-     {t:"It created machine-readable passports with chips", why:"Machine-readable standards came from ICAO much later."},
-     {t:"It created the first refugee convention", why:"The 1951 Convention came three decades later; the Nansen passport (1922) was an earlier refugee tool."}]},
-   {id:"e2u11-q04", lesson:"e2u11-l6", level:1, q:"What was the Nansen passport?", options:[
-     {t:"An identity certificate created in 1922 for refugees who had no valid passport", ok:true, why:"Correct. It was used by about 450,000 people and honored by more than 50 countries."},
-     {t:"A passport for Norwegian polar explorers", why:"It was named after Fridtjof Nansen, but it was for refugees."},
-     {t:"A visa waiver between European states", why:"It was an identity document for refugees, not a visa arrangement."},
-     {t:"The first e-passport with a chip", why:"Chips came at the end of the 20th century, not in 1922."}]},
-   {id:"e2u11-q05", lesson:"e2u11-l1", level:3, q:"An airline refuses to let Nour board because her papers for the destination seem incomplete. What does this show about modern border control?", options:[
-     {t:"Control often happens before travel, through carriers.", ok:true, why:"Right. Carriers can be fined for transporting people without valid documents. These carrier sanctions turn check-in desks far away into part of the border."},
-     {t:"Airlines make the final decision on entry into countries.", why:"Airlines decide whether to carry passengers. The destination state decides who may enter."},
-     {t:"Border control only happens at the line.", why:"This example shows control happening before travel."},
-     {t:"Nour has been refused asylum.", why:"Nobody has examined any asylum claim. This is a document check before boarding."}]},
-   {id:"e2u11-q06", lesson:"e2u11-l6", level:2, q:"Which description of passport indexes is accurate?", options:[
-     {t:"Private firms rank them by visa-free access.", ok:true, why:"Right. They count how many destinations holders can enter without a visa in advance. Methods differ (for example on visas on arrival), and rankings change often."},
-     {t:"The UN publishes one official ranking every year.", why:"No UN body publishes such rankings."},
-     {t:"They measure the physical quality of passports.", why:"“Power” here refers to visa-free access, not the document itself."},
-     {t:"They rank countries by how many migrants they admit.", why:"They count where a passport’s holders can go, not who a country admits."}]},
-   {id:"e2u11-q07", lesson:"e2u11-l6", level:2, q:"Researchers describe a “global mobility divide”. What does it refer to?", options:[
-     {t:"Visa-free travel has grown mainly for citizens of richer countries.", ok:true, why:"Correct. Many people from poorer countries still face visa requirements. Studies of visa policies, such as Mau and colleagues (2015), describe this pattern."},
-     {t:"Rich and poor countries are separated by physical walls almost everywhere.", why:"The term describes unequal visa access, not walls."},
-     {t:"Cell phone access differs between countries.", why:"Here “mobility” means international travel, not cell phones."},
-     {t:"Everyone now travels freely without visas.", why:"Access remains very unequal."}]},
-   {id:"e2u11-q08", lesson:"e2u11-l10", level:3, q:"A politician says: “Our border is under attack; we must deploy the army now.” Using the lesson’s concepts, what is the best analysis?", options:[
-     {t:"It is a securitizing move.", ok:true, why:"Right. It frames migration as an existential threat to justify extraordinary measures; analysts would then examine the evidence and the effects. Naming the move doesn’t decide whether the policy is right; it helps you analyze the framing."},
-     {t:"It is a neutral statistical statement.", why:"“Under attack” is threat framing, not a statistic."},
-     {t:"It proves that migrants are dangerous.", why:"A speech is a claim, not evidence; the lesson asks you to check the evidence."},
-     {t:"It is an example of jus soli.", why:"Jus soli is a citizenship rule, unrelated to this framing."}]},
-   {id:"e2u11-q09", lesson:"e2u11-l6", level:3, q:"Javier can visit a country for 90 days without a visa, but takes a paid job there during his stay. What is the most likely problem?", options:[
-     {t:"Visa-free visits usually don’t allow paid work.", ok:true, why:"Right. They usually allow tourism or business meetings, so he may be breaching his conditions of stay. Permission to enter comes with conditions; work usually needs a work visa or permit."},
-     {t:"There is no problem: visa-free means no rules at all.", why:"Visa-free entry still comes with conditions about purpose and length of stay."},
-     {t:"He becomes a citizen after 90 days.", why:"Citizenship requires birth rules or naturalization, not a short visit."},
-     {t:"He is automatically a refugee.", why:"Refugee status depends on a well-founded fear of persecution, not on working."}]},
-   {id:"e2u11-q10", lesson:"e2u11-l2", level:1, q:"What does jus sanguinis mean?", options:[
-     {t:"Citizenship passed from a parent to a child", ok:true, why:"Correct: “right of blood”, wherever the child is born."},
-     {t:"Citizenship given to anyone born on the territory", why:"That is jus soli, “right of the soil”."},
-     {t:"Citizenship gained after years of residence", why:"That is naturalization."},
-     {t:"Citizenship of two countries at once", why:"That is dual citizenship."}]},
-   {id:"e2u11-q11", lesson:"e2u11-l2", level:2, q:"Lucía’s parents are visiting Mexico when she is born there. Neither parent is Mexican or a diplomat. What is most likely?", options:[
-     {t:"She is Mexican by birth, because Mexico follows jus soli.", ok:true, why:"Right. Birth on the territory is enough in most of the Americas, with narrow exceptions such as diplomats’ children."},
-     {t:"She can’t be Mexican, because neither of her parents is Mexican.", why:"That would be true under pure jus sanguinis, but Mexico uses jus soli."},
-     {t:"She must live in Mexico for ten years first.", why:"Jus soli gives citizenship at birth, without a residence period."},
-     {t:"She is automatically stateless.", why:"She gets Mexican citizenship at birth, and may also get her parents’ by descent."}]},
-   {id:"e2u11-q12", lesson:"e2u11-l2", level:1, q:"Since 1983, what decides whether a child born in the United Kingdom is British at birth?", options:[
-     {t:"Whether a parent is British or settled in the UK", ok:true, why:"Correct. The British Nationality Act 1981, in force from 1983, made UK birthright conditional."},
-     {t:"Birth in the UK alone, without conditions", why:"That was the rule before 1983."},
-     {t:"A citizenship test taken by the child", why:"Children don’t take tests to gain citizenship at birth."},
-     {t:"Whether the child is born in a hospital", why:"The place within the country doesn’t matter; parents’ status does."}]},
-   {id:"e2u11-q13", lesson:"e2u11-l7", level:2, q:"Which list gives typical requirements for naturalization?", options:[
-     {t:"Years of lawful residence, language, civics knowledge and good character", ok:true, why:"Correct. Details vary by country, but these are the common elements."},
-     {t:"Being born in the country", why:"Birth gives citizenship through jus soli, not naturalization."},
-     {t:"Owning a house and a car, and having a large amount of savings in a bank", why:"Property ownership isn’t a standard requirement, though some states ask for means of support."},
-     {t:"Approval by the UN", why:"Naturalization is decided by each state."}]},
-   {id:"e2u11-q14", lesson:"e2u11-l2", level:3, q:"A child is born in a country that gives citizenship only by descent. Her mother’s country lets only fathers pass on citizenship, and her father is stateless. What is the risk?", options:[
-     {t:"The child may be left stateless.", ok:true, why:"Right. The birth country gives citizenship only by descent, the mother can’t pass hers on, and the father has none to pass on. Unequal rules for mothers are a known cause of statelessness."},
-     {t:"The child gets the mother’s citizenship automatically.", why:"In this case the mother’s country lets only fathers pass on citizenship."},
-     {t:"The child gets the birth country’s citizenship because she was born there.", why:"That country gives citizenship only by descent, so birth there isn’t enough."},
-     {t:"The child will be a refugee.", why:"Statelessness and refugee status are different; this child hasn’t fled persecution."}]},
-   {id:"e2u11-q15", lesson:"e2u11-l7", level:1, q:"What did Tomas Hammar mean by “denizens”?", options:[
-     {t:"Long-term residents who have many rights but not full citizenship", ok:true, why:"Correct. His 1990 book described them as between guests and citizens."},
-     {t:"People who hold two citizenships at once and can vote in both countries", why:"That is dual citizenship."},
-     {t:"Tourists on short visits", why:"Denizens are long-term residents, not short-term visitors."},
-     {t:"People with no nationality", why:"That is statelessness."}]},
-   {id:"e2u11-q16", lesson:"e2u11-l7", level:2, q:"Dmitri naturalized in Germany in 2025 and kept his first citizenship. Was that possible under German law?", options:[
-     {t:"Yes: since June 2024 Germany generally accepts dual citizenship.", ok:true, why:"Right. Germany’s 2024 reform ended the general rule that people who naturalize must give up their first citizenship."},
-     {t:"No: Germany forbids dual citizenship in all cases.", why:"That was closer to the old rule. Since June 2024 Germany generally accepts dual citizenship."},
-     {t:"Only if he gave up his first citizenship within a year.", why:"No such condition applies under the 2024 rules."},
-     {t:"Only if he was born in Germany.", why:"Birthplace isn’t the test for naturalization; he applied as an adult resident."}]},
-   {id:"e2u11-q17", lesson:"e2u11-l7", level:3, q:"Mei has lived in a country for 15 years as a permanent resident. She uses public health care, works and pays taxes, but cannot vote in national elections. Which statement best describes her position?", options:[
-     {t:"She is a denizen, without full citizenship.", ok:true, why:"Right. She has secure residence and many rights. Hammar’s concept fits; whether she should get the vote is a normative debate."},
-     {t:"She is a citizen because she pays taxes and works.", why:"Paying taxes doesn’t make someone a citizen."},
-     {t:"She is stateless.", why:"She presumably has a nationality elsewhere; statelessness means none at all."},
-     {t:"She is an asylum seeker.", why:"Nothing suggests she has asked for international protection."}]},
-   {id:"e2u11-q18", lesson:"e2u11-l7", level:2, q:"What happened to Germany’s naturalization rules in 2024–25?", options:[
-     {t:"Germany cut residence to five years and accepted dual citizenship.", ok:true, why:"Correct. The 2024 reform also added a three-year fast route, which was abolished in October 2025. The five-year rule and acceptance of dual citizenship remained."},
-     {t:"Germany introduced unconditional jus soli for all children born there.", why:"Germany’s birthright rule depends on a parent’s lawful residence."},
-     {t:"Germany banned naturalization.", why:"It changed the rules but didn’t ban naturalization."},
-     {t:"Germany required ten years of residence.", why:"The usual requirement became five years, not ten."}]},
-   {id:"e2u11-q19", lesson:"e2u11-l3", level:1, q:"What did the 1967 Protocol change?", options:[
-     {t:"It removed the Convention’s time and place limits.", ok:true, why:"Correct. It removed the limit to events before 1951 and the option to cover only Europe. It made the refugee definition universal in time and place."},
-     {t:"It created UNHCR.", why:"UNHCR was created by the General Assembly in 1950 and began work in 1951."},
-     {t:"It added climate change as a reason for refugee status.", why:"No refugee treaty includes climate change as a ground."},
-     {t:"It abolished non-refoulement.", why:"Non-refoulement remains the Convention’s cornerstone."}]},
-   {id:"e2u11-q20", lesson:"e2u11-l3", level:2, q:"Which of these is **not** one of the five reasons in the 1951 refugee definition?", options:[
-     {t:"Poverty", ok:true, why:"Correct. Poverty alone is not a Convention reason. The five are race, religion, nationality, membership of a particular social group and political opinion."},
-     {t:"Religion", why:"Religion is one of the five reasons."},
-     {t:"Political opinion", why:"Political opinion is one of the five reasons."},
-     {t:"Membership of a particular social group", why:"This is one of the five reasons."}]},
-   {id:"e2u11-q21", lesson:"e2u11-l3", level:2, q:"Amara fled violence but is still inside her own country. In law, what is she?", options:[
-     {t:"An internally displaced person, because she hasn’t crossed an international border", ok:true, why:"Right. Refugee definitions require being outside one’s country; IDPs need protection too, under other rules."},
-     {t:"A refugee under the 1951 Convention", why:"The first test, being outside her country, isn’t met."},
-     {t:"A stateless person", why:"Nothing suggests she lacks a nationality."},
-     {t:"A denizen", why:"Denizenship is about long-term residents abroad without citizenship."}]},
-   {id:"e2u11-q22", lesson:"e2u11-l8", level:3, q:"Dmitri asks for asylum at a border. Before examining his claim, officials plan to send him straight back to the country he fled. Why is this a problem?", options:[
-     {t:"Non-refoulement protects him while his claim is pending.", ok:true, why:"Right. A refugee is a refugee before being recognized. Return “in any manner whatsoever” includes rejection at the frontier."},
-     {t:"There is no problem: protection only starts after recognition.", why:"Recognition is declaratory; protection from return applies before it."},
-     {t:"The problem is only that he lacks a visa.", why:"Lacking a visa doesn’t remove protection from return."},
-     {t:"The UN must approve every return.", why:"The issue is the state’s own obligation, not UN approval."}]},
-   {id:"e2u11-q23", lesson:"e2u11-l3", level:1, q:"What does the OAU Refugee Convention (1969) add to the 1951 definition?", options:[
-     {t:"People fleeing aggression, occupation or major disorder", ok:true, why:"Correct. Article I(2) covers external aggression, occupation, foreign domination and events that seriously disturb public order."},
-     {t:"People moving for better jobs", why:"Economic migration is not covered by either definition."},
-     {t:"Only people from Europe", why:"That was an option in the original 1951 Convention, not the OAU Convention."},
-     {t:"Nothing new: it repeats the 1951 Convention word for word", why:"It keeps the 1951 definition and adds a wider second paragraph."}]},
-   {id:"e2u11-q24", lesson:"e2u11-l3", level:2, q:"Which statement about the Cartagena Declaration (1984) is accurate?", options:[
-     {t:"It is non-binding, but many states wrote it into law.", ok:true, why:"Correct. Many Latin American countries have written its wider definition into their national laws. Its influence comes through national legislation."},
-     {t:"It is a binding treaty ratified by every country in the world.", why:"It is a declaration from a regional meeting, not a global treaty."},
-     {t:"It narrowed the refugee definition.", why:"It recommends a wider definition. It adds generalized violence and massive human rights violations."},
-     {t:"It created the European asylum system.", why:"It concerns Latin America, especially Central America."}]},
-   {id:"e2u11-q25", lesson:"e2u11-l3", level:1, q:"When did the EU Pact on Migration and Asylum start to apply?", options:[
-     {t:"June 12, 2026, after adoption in May 2024", ok:true, why:"Correct. The package was adopted in May 2024 and its rules became fully applicable on June 12, 2026."},
-     {t:"1951, with the Refugee Convention", why:"The Pact is a 2024 EU reform."},
-     {t:"1984, with the Cartagena Declaration", why:"Cartagena is a Latin American declaration."},
-     {t:"It has never been adopted.", why:"It was adopted in May 2024 and applies from June 12, 2026."}]},
-   {id:"e2u11-q26", lesson:"e2u11-l4", level:3, q:"A recognized refugee returns voluntarily to live permanently in her home country after conditions there change greatly. What does the Convention say?", options:[
-     {t:"Her refugee status can cease (Article 1C).", ok:true, why:"Right. Protection is no longer needed. Voluntary re-establishment and fundamental, lasting change are cessation grounds."},
-     {t:"She is excluded for having committed a crime.", why:"Exclusion (Article 1F) concerns serious crimes, not returning home."},
-     {t:"She remains a refugee forever, whatever happens.", why:"The Convention provides for status to end when protection is no longer needed."},
-     {t:"She becomes stateless.", why:"She keeps her nationality; she simply no longer needs international protection."}]},
-   {id:"e2u11-q27", lesson:"e2u11-l8", level:2, q:"Why do many experts say that states outside the 1951 Convention must also respect non-refoulement?", options:[
-     {t:"Because it is widely considered customary international law.", ok:true, why:"Right. Human rights treaties such as the Convention against Torture also ban such returns. Customary law binds states regardless of treaty membership."},
-     {t:"Because the Security Council passed a resolution requiring it every year.", why:"Its force comes from customary and treaty law, not annual resolutions."},
-     {t:"Because all states are automatically parties to the 1951 Convention.", why:"149 states are parties to the Convention or Protocol (November 2026), not all."},
-     {t:"Because UNHCR can punish states that break it.", why:"UNHCR supervises and advises; it doesn’t punish states."}]},
-   {id:"e2u11-q28", lesson:"e2u11-l4", level:1, q:"Who carries out most refugee status determination worldwide?", options:[
-     {t:"National governments", ok:true, why:"Correct. They work through asylum authorities and courts. UNHCR does it in some countries without a working national system."},
-     {t:"The UN Security Council", why:"The Security Council doesn’t decide individual claims."},
-     {t:"Airlines", why:"Airlines check documents; they don’t decide asylum claims."},
-     {t:"The International Court of Justice", why:"The ICJ decides disputes between states, not individual asylum claims."}]},
-   {id:"e2u11-q29", lesson:"e2u11-l4", level:2, q:"What does prima facie recognition mean?", options:[
-     {t:"Recognizing a whole group as refugees at once", ok:true, why:"Correct. It happens on first appearance, without full individual interviews, when the reasons for flight are clear. It is common in large movements, especially in Africa."},
-     {t:"Refusing all claims from a country", why:"It is a way of recognizing, not refusing."},
-     {t:"Recognizing someone only after ten years of waiting", why:"It is fast, group-based recognition."},
-     {t:"Granting citizenship at birth", why:"That is a citizenship rule, unrelated to RSD."}]},
-   {id:"e2u11-q30", lesson:"e2u11-l4", level:3, q:"Hana faces a real risk of serious harm from indiscriminate violence in an armed conflict at home, but no one targets her for any Convention reason. Under EU law, which status fits best?", options:[
-     {t:"Subsidiary protection, a form of complementary protection", ok:true, why:"Right. EU subsidiary protection covers serious individual threats from indiscriminate violence in armed conflict."},
-     {t:"Refugee status under the 1951 Convention", why:"Without one of the five reasons, the 1951 definition isn’t met as described."},
-     {t:"No protection at all", why:"Complementary protection exists precisely for cases like this."},
-     {t:"Naturalization", why:"Naturalization is a route to citizenship, not protection from return."}]},
-   {id:"e2u11-q31", lesson:"e2u11-l9", level:1, q:"What are the three durable solutions?", options:[
-     {t:"Voluntary repatriation, local integration and resettlement", ok:true, why:"Correct. Each ends with a secure status: at home, in the host country or in a third country."},
-     {t:"Detention, deportation and deterrence", why:"These are control measures, not solutions for refugees."},
-     {t:"Visas, passports and permits", why:"These are documents, not durable solutions."},
-     {t:"Jus soli, jus sanguinis and naturalization", why:"These are citizenship rules."}]},
-   {id:"e2u11-q32", lesson:"e2u11-l9", level:2, q:"Which description of resettlement is accurate?", options:[
-     {t:"Moving refugees on to a third country that admits them", ok:true, why:"Correct. Selected refugees move from a first country of asylum to a third country that agrees to admit them permanently. UNHCR usually identifies people; the receiving state decides."},
-     {t:"Returning refugees to their country of origin", why:"That is voluntary repatriation."},
-     {t:"Building new houses in a refugee camp", why:"Resettlement means moving to a third country."},
-     {t:"Moving within one’s own country after a disaster strikes", why:"That is internal displacement."}]},
-   {id:"e2u11-q33", lesson:"e2u11-l9", level:3, q:"About 20,000 refugees from one country have lived in a low-income host country for eight years. Is this a protracted situation under UNHCR’s definition?", options:[
-     {t:"No: the group is under 25,000, though the other two conditions are met.", ok:true, why:"Right. UNHCR’s definition needs all three: 25,000 or more, five years in a row, and a low- or middle-income host. This group fails the size test, even though their exile is long and hard."},
-     {t:"Yes: eight years is longer than five, so it is protracted.", why:"Time is only one of three conditions. The group must also have at least 25,000 people."},
-     {t:"No: the host must be a high-income country.", why:"The definition covers low- and middle-income host countries, not high-income ones."},
-     {t:"Yes: every refugee group becomes protracted after one year in exile, whatever its size.", why:"The time test is five years in a row, and there is also a size test."}]},
-   {id:"e2u11-q34", lesson:"e2u11-l9", level:1, q:"What did the UN General Assembly vote on the Global Compact on Refugees in December 2018 show?", options:[
-     {t:"Very wide support, but not every state: 181 in favor and 2 against", ok:true, why:"Correct. The United States and Hungary voted against, and three states abstained. Almost every other UN member voted in favor."},
-     {t:"Every UN member state voted in favor.", why:"It was not unanimous: two states voted against and three abstained."},
-     {t:"Most UN member states voted against it.", why:"The opposite: 181 states voted in favor and only 2 against."},
-     {t:"It was never put to the General Assembly.", why:"The Assembly affirmed it on December 17, 2018."}]},
-   {id:"e2u11-q35", lesson:"e2u11-l10", level:2, q:"What do UNHCR’s 2012 Detention Guidelines say about detaining asylum seekers?", options:[
-     {t:"Detention should be a necessary, proportionate last resort.", ok:true, why:"Correct. Seeking asylum is not unlawful. They also encourage alternatives to detention."},
-     {t:"All asylum seekers should be detained until a decision is made.", why:"The guidelines say the opposite: detention should be exceptional."},
-     {t:"Detention is a punishment for irregular entry.", why:"Immigration detention is administrative, and Article 31 limits penalties for irregular entry."},
-     {t:"Children should be detained with priority.", why:"UNHCR’s position is that children should not be detained for immigration purposes."}]},
-   {id:"e2u11-q36", lesson:"e2u11-l10", level:3, q:"A minister says detention is needed because people disappear before removal. A charity says detention harms health and alternatives work. What would a fair report do?", options:[
-     {t:"Report both arguments with who makes them, and add the evidence and any court rulings.", ok:true, why:"Right. Both sides make real arguments. A fair account attributes each one and reports evidence, such as research on alternatives and health, instead of choosing a winner."},
-     {t:"Report only the minister, because governments make the law.", why:"Leaving out the critics gives a one-sided account."},
-     {t:"Report only the charity, because it cares about people.", why:"Leaving out the government’s reasons gives a one-sided account too."},
-     {t:"Say that both sides are lying.", why:"That attacks motives and gives no evidence."}]},
-   {id:"e2u11-q37", lesson:"e2u11-l5", level:2, q:"A politician says: “The Global Compact for Migration forces us to accept more migrants.” What is the best reply?", options:[
-     {t:"It is non-binding and confirms each state’s right to set its own policy.", ok:true, why:"Correct. The GCM is a political framework with 23 objectives, not a treaty. It sets no obligation to admit anyone."},
-     {t:"He is right: it sets a quota for every country.", why:"It sets no quotas and is not legally binding."},
-     {t:"He is right, because it was adopted unanimously.", why:"It wasn’t unanimous (152 for, 5 against, 12 abstentions), and in any case it is non-binding."},
-     {t:"It applies only to refugees, so it can’t affect any other kind of migrant.", why:"It covers migration in all its forms; refugees have a separate compact."}]},
-   {id:"e2u11-q38", lesson:"e2u11-l5", level:2, q:"What is striking about who has ratified the UN Migrant Workers Convention?", options:[
-     {t:"Its parties are mostly countries of origin.", ok:true, why:"Correct. It has 60 parties (November 2026); the main destination countries in Western Europe, the United States, Canada and the Gulf have not ratified it. Scholars offer several explanations for this pattern."},
-     {t:"Every UN member has ratified it.", why:"It has 60 parties, far fewer than the UN’s membership."},
-     {t:"Only destination countries have ratified it.", why:"It is the reverse: mostly countries of origin."},
-     {t:"It has never entered into force.", why:"It entered into force on July 1, 2003."}]},
-   {id:"e2u11-q39", lesson:"e2u11-l5", level:1, q:"Under the classic kafala system, what was a worker’s legal residence tied to?", options:[
-     {t:"A sponsor, usually the employer", ok:true, why:"Correct. Changing jobs or leaving could need the sponsor’s permission."},
-     {t:"The UN", why:"Kafala is a national system in some Middle Eastern states."},
-     {t:"The worker’s trade union", why:"Residence depended on the sponsor, not a union."},
-     {t:"Nothing: workers had full freedom to change jobs", why:"Restrictions on changing jobs were a central feature."}]},
-   {id:"e2u11-q40", lesson:"e2u11-l5", level:2, q:"What did Qatar’s laws of August 30, 2020, do?", options:[
-     {t:"Let workers change jobs and set a minimum wage", ok:true, why:"Correct. Workers no longer needed an employer’s no objection certificate, and the minimum wage covers all workers. The ILO said this effectively dismantled kafala; enforcement has remained a concern for rights groups."},
-     {t:"Introduced kafala for the first time", why:"Kafala existed long before; these laws reformed it."},
-     {t:"Banned all foreign workers", why:"The laws changed workers’ rights; they didn’t ban migration."},
-     {t:"Ratified the UN Migrant Workers Convention in full", why:"Qatar has not ratified that convention."}]},
-   {id:"e2u11-q41", lesson:"e2u11-l11", level:3, q:"Priya is an Irish citizen. She moves to Belgium for a job, and on a later trip drives from Belgium into the Netherlands without a passport check. Which arrangements does she use?", options:[
-     {t:"EU free movement for the job, Schengen for the drive", ok:true, why:"Right. Ireland is outside Schengen, but Belgium and the Netherlands are both in it, and EU free movement gives her the right to work in Belgium."},
-     {t:"Schengen for both, because Ireland is in the Schengen area", why:"Ireland is in the EU but not in Schengen. Her right to work comes from EU free movement."},
-     {t:"The ECOWAS protocol", why:"ECOWAS is a West African regime."},
-     {t:"Naturalization in Belgium", why:"She doesn’t need to naturalize to work in another EU country."}]},
-   {id:"e2u11-q42", lesson:"e2u11-l11", level:2, q:"What is the status of the African Union Free Movement Protocol (adopted January 2018)?", options:[
-     {t:"It is not in force: it lacks enough ratifications.", ok:true, why:"Correct. It needs 15 ratifications and had 4 by mid-2026. Many states have signed it, but few have ratified."},
-     {t:"It has been in force across all of Africa since 2018.", why:"It needs 15 ratifications to enter into force, and had 4 by mid-2026."},
-     {t:"It was replaced by the Schengen area.", why:"Schengen is European and unrelated."},
-     {t:"It applies only to ECOWAS members.", why:"It is an AU protocol for the whole continent; ECOWAS has its own 1979 protocol."}]},
-   {id:"e2u11-q43", lesson:"e2u11-l12", level:1, q:"What is the SDG target for remittance costs?", options:[
-     {t:"By 2030, less than 3 percent, with no corridor above 5 percent", ok:true, why:"Correct: SDG target 10.c."},
-     {t:"Zero cost by 2020", why:"The target is under 3 percent by 2030."},
-     {t:"Under 10 percent by 2050", why:"The target is stricter and sooner."},
-     {t:"There is no target", why:"SDG 10.c sets one."}]},
-   {id:"e2u11-q44", lesson:"e2u11-l12", level:3, q:"Fatima compares two ways to send $200. Option A: $4 fee and a rate 4 percent worse than the market rate. Option B: $10 fee at the market rate. Which is cheaper?", options:[
-     {t:"B: it costs $10, while A costs $4 + $8 = $12.", ok:true, why:"Right. B costs 5 percent of $200 and A costs 6 percent. The exchange-rate margin on A adds $8, making it dearer despite the lower fee."},
-     {t:"A, because its fee is lower and the fee is the only real cost.", why:"The fee is only part of the cost; A’s worse exchange rate costs $8 more."},
-     {t:"They cost the same.", why:"A costs $12 and B costs $10."},
-     {t:"It can’t be worked out.", why:"Fee plus margin gives the total: $12 for A, $10 for B."}]},
-   {id:"e2u11-q45", lesson:"e2u11-l12", level:2, q:"Why are recorded remittance figures thought to understate the true total?", options:[
-     {t:"Informal transfers aren’t fully counted.", ok:true, why:"Correct. Money carried by hand or sent through informal networks is missed. Recorded figures cover formal channels; the latest year is also an estimate, revised later."},
-     {t:"Because banks deliberately hide all transfers", why:"Formal transfers are recorded; the gap comes mainly from informal channels."},
-     {t:"Because remittances are counted only every ten years", why:"The World Bank publishes estimates at least yearly."},
-     {t:"They don’t: figures are exact.", why:"Measurement gaps are well documented."}]},
-   {id:"e2u11-q46", lesson:"e2u11-l1", level:2, q:"Kenji’s new landlord must see his residence permit before signing the lease. Where does this check happen in the three zones of border control?", options:[
-     {t:"Inside the country", ok:true, why:"Right. Checks by employers, landlords or banks are control inside the country, long after a person has crossed the line."},
-     {t:"Before travel", why:"Before-travel checks happen abroad, such as visa applications and airline document checks."},
-     {t:"At the line", why:"Checks at the line happen at airports, seaports and land crossings."},
-     {t:"It isn’t border control at all", why:"In countries that require it, a landlord’s check carries out the state’s migration rules, so researchers count it as control inside the country."}]},
-   {id:"e2u11-q47", lesson:"e2u11-l1", level:3, q:"Which sentence describes the debate about controlling entry most fairly?", options:[
-     {t:"Some say communities may choose who joins; others say birthplace is luck and movement should be freer.", ok:true, why:"Right. Each side gives reasons. Writers such as Michael Walzer and Joseph Carens argued opposite positions, and a fair summary states both with their reasons."},
-     {t:"Everyone agrees that states may admit or refuse anyone they like, with no limits at all, so there is no real debate.", why:"States’ power to admit is limited by international law, and some philosophers argue for much more open borders."},
-     {t:"International law gives everyone a right to enter any country.", why:"There is a right to leave and to return home, but no general right to enter another country."},
-     {t:"Only people who want no rules at all support more open borders.", why:"That dismisses one side. Supporters of more openness give reasons, such as fairness and economic gains."}]},
-   {id:"e2u11-q48", lesson:"e2u11-l1", level:1, q:"What does Article 14 of the Universal Declaration of Human Rights say about asylum?", options:[
-     {t:"Everyone has the right to seek and to enjoy asylum from persecution in other countries.", ok:true, why:"Correct. It is a right to seek protection, not a right to be admitted wherever you choose."},
-     {t:"Every state must admit anyone who asks it for asylum and must let them stay for as long as they wish.", why:"Article 14 gives a right to seek asylum. It doesn’t require any one state to admit every person."},
-     {t:"Only citizens of UN member states may seek asylum.", why:"The right applies to everyone."},
-     {t:"Asylum may be sought only in a neighboring country.", why:"The Declaration sets no such limit."}]},
-   {id:"e2u11-q49", lesson:"e2u11-l1", level:3, q:"Ravi shows his visa to an airline agent before boarding. On arrival, an officer could still refuse him. Months later, his employer checks his work permit. What does his journey show?", options:[
-     {t:"Border control happens before travel, at the line and inside the country.", ok:true, why:"Right. His journey passes through all three zones, and only one of the checks happens at the line itself."},
-     {t:"Airlines decide who enters a country.", why:"The airline decides only whether to carry him. The officer at the border decides on entry."},
-     {t:"Once he has a visa, there are no more checks.", why:"He meets a check at the line and another inside the country."},
-     {t:"Border control happens only at the border line, when a person physically arrives.", why:"Two of the three checks happen away from the line."}]},
-   {id:"e2u11-q50", lesson:"e2u11-l2", level:1, q:"Which principle did the 1930 Hague Convention on nationality state?", options:[
-     {t:"Each state decides under its own law who its nationals are.", ok:true, why:"Correct. International law then adds limits, such as the right to a nationality in the Universal Declaration."},
-     {t:"Every child born anywhere gets the nationality of the place of birth.", why:"That would be worldwide jus soli. Most countries don’t use it."},
-     {t:"Nobody may hold two nationalities.", why:"The principle is about who decides, not about banning dual nationality."},
-     {t:"The UN decides each person’s nationality.", why:"No UN body decides nationality; each state does."}]},
-   {id:"e2u11-q51", lesson:"e2u11-l2", level:2, q:"Where does citizenship by birth on US territory come from?", options:[
-     {t:"The Fourteenth Amendment to the Constitution (1868)", ok:true, why:"Correct. In June 2026, in Trump v. Barbara, the Supreme Court held that it covers children of parents present unlawfully or temporarily."},
-     {t:"A January 2025 executive order", why:"That order tried to limit citizenship by birth; the Supreme Court held it can’t be applied."},
-     {t:"The 1930 Hague Convention", why:"That convention says each state decides its own nationals; it doesn’t set US rules."},
-     {t:"A 2026 law passed by Congress", why:"The rule comes from the Constitution, from 1868."}]},
-   {id:"e2u11-q52", lesson:"e2u11-l7", level:2, q:"Which reason is often given by governments that restrict dual citizenship?", options:[
-     {t:"A citizen should have one loyalty, without conflicting duties", ok:true, why:"Right. Military service in two countries is one example of such duties. This is the main family of reasons for restricting it."},
-     {t:"Dual citizens can’t travel abroad.", why:"Dual citizens can travel; this isn’t a reason governments give."},
-     {t:"International law forbids it.", why:"No treaty forbids dual citizenship; each state decides."},
-     {t:"It helps a country keep ties with its emigrants and diasporas abroad.", why:"That is a reason countries give for **accepting** dual citizenship."}]},
-   {id:"e2u11-q53", lesson:"e2u11-l4", level:2, q:"Why is the applicant’s credibility so central in many asylum cases?", options:[
-     {t:"The key events usually happened abroad, often with no witnesses or documents.", ok:true, why:"Right. So decision-makers rely on testimony and country information, and weigh whether the account is detailed, consistent and believable."},
-     {t:"Because asylum seekers are assumed to be lying.", why:"Guidance asks for the benefit of the doubt for generally credible accounts; nobody is assumed to be lying."},
-     {t:"Because only documents count as evidence.", why:"Testimony is evidence too, and often the main evidence."},
-     {t:"Because the home country’s police confirm each story.", why:"Contacting the alleged persecutor could put the applicant in danger."}]},
-   {id:"e2u11-q54", lesson:"e2u11-l8", level:2, q:"A state hands an asylum seeker to a neighbor that is known to send such people straight home to danger. What is this called?", options:[
-     {t:"Chain refoulement", ok:true, why:"Right. Return “in any manner whatsoever” includes handing someone to a country that will send them on to danger."},
-     {t:"Resettlement", why:"Resettlement is a planned move to a third country that admits refugees permanently."},
-     {t:"Naturalization", why:"Naturalization is becoming a citizen. It has nothing to do with this case."},
-     {t:"Lawful, because the first state didn’t send the person home itself", why:"Indirect return is covered by the rule too."}]},
-   {id:"e2u11-q55", lesson:"e2u11-l8", level:1, q:"What does Article 33(2) of the 1951 Convention allow?", options:[
-     {t:"A narrow exception for a refugee who is a serious danger to the country or community", ok:true, why:"Correct. It covers a refugee who is a danger to the country’s security, or who was convicted of a very serious crime and is a danger to the community. Courts read the exception narrowly, and human rights law still bans return to torture."},
-     {t:"Return of any refugee who entered without a visa, or who arrived by sea without any papers", why:"Irregular entry is not an exception. Article 31 protects many refugees from punishment for it."},
-     {t:"Return of any refugee after five years", why:"There is no such time limit."},
-     {t:"Return of refugees at sea", why:"The rule applies at sea wherever a state has control."}]},
-   {id:"e2u11-q56", lesson:"e2u11-l8", level:2, q:"How is the Convention against Torture’s ban on return different from Article 33 of the Refugee Convention?", options:[
-     {t:"It has no exceptions and protects everyone, not only refugees.", ok:true, why:"Right. Article 3 of the Convention against Torture bans return to a real risk of torture absolutely."},
-     {t:"It only protects recognized refugees.", why:"It protects every person, refugee or not."},
-     {t:"It allows return of people convicted of serious crimes.", why:"That exception exists only in refugee law (Article 33(2)); the torture ban has none."},
-     {t:"It applies only in Europe.", why:"It is a UN treaty with parties around the world."}]},
-   {id:"e2u11-q57", lesson:"e2u11-l8", level:3, q:"Country P wants to send an asylum seeker to Country T under a “safe third country” rule. What must P check?", options:[
-     {t:"Whether this person risks serious harm in T, or being sent on from T to danger", ok:true, why:"Right. The test is applied to each person, and courts look at the evidence at the time."},
-     {t:"Only whether T has signed an agreement with P", why:"An agreement alone isn’t enough. The risk to the person must be checked."},
-     {t:"Whether T is richer and more developed than the country the person originally fled from", why:"Wealth isn’t the test; safety for this person is."},
-     {t:"Nothing: third countries are always safe", why:"The UK Supreme Court’s 2023 Rwanda judgment shows that a plan can fail this test."}]},
-   {id:"e2u11-q58", lesson:"e2u11-l4", level:2, q:"A report says an asylum office’s recognition rate was 30% in one year. What should you check before comparing it with another country’s rate?", options:[
-     {t:"What it counts: first decisions or appeals, which kinds of protection, and the year", ok:true, why:"Right. The same decisions can give very different rates depending on what is counted."},
-     {t:"Nothing: recognition rates are always calculated in exactly the same way everywhere", why:"Methods differ, so two rates may not measure the same thing."},
-     {t:"Only the population of the country", why:"Population doesn’t tell you what the rate counts."},
-     {t:"Whether the office is run by UNHCR", why:"That doesn’t tell you how the rate was calculated."}]},
-   {id:"e2u11-q59", lesson:"e2u11-l9", level:2, q:"Why do states and UNHCR promote complementary pathways such as work and study schemes for refugees?", options:[
-     {t:"Resettlement places are far fewer than the people who need them.", ok:true, why:"Right. Complementary pathways add other legal routes to a third country."},
-     {t:"They replace the 1951 Convention.", why:"They add routes; they don’t replace refugee law."},
-     {t:"They send refugees back home.", why:"Voluntary repatriation is a different solution."},
-     {t:"They are a form of immigration detention used while claims are checked.", why:"They are legal routes to safety, not detention."}]},
-   {id:"e2u11-q60", lesson:"e2u11-l9", level:2, q:"A host country lets refugees work and open businesses. Which objective of the Global Compact on Refugees does this support most directly?", options:[
-     {t:"Helping refugees become more self-reliant", ok:true, why:"Right. Work and business let refugees support themselves."},
-     {t:"Expanding solutions in third countries", why:"That objective is about routes such as resettlement to another country."},
-     {t:"Supporting conditions for safe return home", why:"That objective is about the home country."},
-     {t:"Replacing the right to seek asylum", why:"The Compact doesn’t replace any rights; it is about sharing responsibility."}]},
-   {id:"e2u11-q61", lesson:"e2u11-l10", level:1, q:"Which of these is an example of externalization?", options:[
-     {t:"The EU–Turkey Statement of March 2016", ok:true, why:"Correct. EU states acted beyond their borders, through Türkiye, to manage arrivals."},
-     {t:"A citizenship ceremony for new citizens", why:"That is naturalization."},
-     {t:"A refugee going home by free choice", why:"That is voluntary repatriation."},
-     {t:"EU free movement for workers", why:"That is free movement between member states."}]},
-   {id:"e2u11-q62", lesson:"e2u11-l10", level:3, q:"An NGO calls an event a “pushback”; the government calls it “preventing unauthorized entry”. How should a neutral report describe it?", options:[
-     {t:"Describe what happened, say who used each term, and report any court findings.", ok:true, why:"Right. Naming the practice and the source of each description lets readers judge the evidence."},
-     {t:"Use only the government’s term, because it is official.", why:"That adopts one side’s framing."},
-     {t:"Use only the NGO’s term, because NGOs are always right.", why:"That adopts the other side’s framing."},
-     {t:"Leave the event out because the words are disputed.", why:"Disputed words are a reason to report carefully, not to stay silent."}]},
-   {id:"e2u11-q63", lesson:"e2u11-l10", level:2, q:"What does research say about whether externalization deters arrivals?", options:[
-     {t:"Studies disagree: arrivals fall on one route, but people may switch to others.", ok:true, why:"Right. The other routes are often riskier. It is also hard to know what would have happened without the policy."},
-     {t:"Every study finds it stops all journeys.", why:"That overstates the evidence."},
-     {t:"Every study finds it has no effect at all on how many people arrive by any route.", why:"That overstates the evidence in the other direction."},
-     {t:"Nobody has studied it.", why:"It is widely studied; the findings are mixed."}]},
-   {id:"e2u11-q64", lesson:"e2u11-l5", level:1, q:"According to the ILO’s December 2024 estimates, how many international migrants were in the labor force in 2022?", options:[
-     {t:"About 167.7 million, about 4.7% of all workers", ok:true, why:"Correct. About two-thirds of them worked in high-income countries."},
-     {t:"About 16.7 million, under 1% of all workers", why:"The ILO estimate is ten times larger."},
-     {t:"About 1.7 billion, half of all workers", why:"That is far more than the ILO estimate."},
-     {t:"Nobody estimates this", why:"The ILO publishes global estimates."}]},
-   {id:"e2u11-q65", lesson:"e2u11-l5", level:2, q:"What do the ILO’s fair recruitment principles say about recruitment fees?", options:[
-     {t:"Workers should not be charged them; the employer should pay.", ok:true, why:"Correct. Recruitment debts are a common route into exploitation."},
-     {t:"Workers should pay them in advance to show commitment.", why:"The principles say the opposite."},
-     {t:"Fees should equal one year’s wages.", why:"The principles say workers shouldn’t pay fees at all."},
-     {t:"Governments must pay all fees.", why:"The principle is that the employer pays, not the worker."}]},
-   {id:"e2u11-q66", lesson:"e2u11-l11", level:2, q:"Which EU members were outside the Schengen area in December 2026?", options:[
-     {t:"Ireland and Cyprus", ok:true, why:"Correct. In December 2026 the Commission said Cyprus was ready to join, but member states had not yet decided."},
-     {t:"Norway and Switzerland", why:"Both are in Schengen, but they aren’t EU members."},
-     {t:"Bulgaria and Romania", why:"They became full Schengen members in January 2025."},
-     {t:"France and Germany", why:"Both are founding Schengen members."}]},
-   {id:"e2u11-q67", lesson:"e2u11-l11", level:1, q:"What does the Mercosur Residence Agreement give citizens of member states?", options:[
-     {t:"A two-year residence and work permit that can become permanent", ok:true, why:"Correct. It was signed in 2002 and came into force in 2009."},
-     {t:"Visa-free entry for up to 90 days only", why:"That describes the ECOWAS protocol of 1979."},
-     {t:"Automatic citizenship in every member state", why:"It gives residence, not citizenship."},
-     {t:"Nothing: it is not yet in force", why:"That describes the AU Free Movement Protocol."}]},
-   {id:"e2u11-q68", lesson:"e2u11-l11", level:2, q:"What changed in West Africa in January 2025?", options:[
-     {t:"Burkina Faso, Mali and Niger formally left ECOWAS.", ok:true, why:"Correct. This raised questions about free movement between them and the remaining members."},
-     {t:"ECOWAS joined the Schengen area.", why:"Schengen is European."},
-     {t:"The AU Free Movement Protocol came into force.", why:"It had only 4 of the 15 ratifications it needs by mid-2026."},
-     {t:"ECOWAS ended visa-free entry for all members.", why:"The 1979 protocol still gives visa-free entry among members."}]},
-   {id:"e2u11-q69", lesson:"e2u11-l11", level:3, q:"Amina, a Moroccan citizen, lives legally in France. She wants a job in Belgium. Which statement is accurate?", options:[
-     {t:"Free movement doesn’t cover her; she follows Belgium’s rules for non-EU citizens.", ok:true, why:"Right. Free movement usually covers citizens of member states, not third-country nationals."},
-     {t:"She may work anywhere in the EU because she lives in France.", why:"Legal residence in one member state doesn’t give her EU free movement rights."},
-     {t:"Schengen gives her the right to work in Belgium.", why:"Schengen is about border checks, not the right to work."},
-     {t:"She must become a French citizen first, or she can never work in Belgium at all.", why:"She can apply under Belgium’s national rules without becoming French."}]},
-   {id:"e2u11-q70", lesson:"e2u11-l12", level:1, q:"In remittance studies, what is a “corridor”?", options:[
-     {t:"The route between one sending country and one receiving country", ok:true, why:"Correct. Costs are measured corridor by corridor, and they vary widely."},
-     {t:"A bank account for migrants", why:"A corridor is a route between two countries, not an account."},
-     {t:"A border crossing for workers", why:"Here the word is about money transfers between countries."},
-     {t:"A type of visa", why:"It has nothing to do with visas."}]},
-   {id:"e2u11-q71", lesson:"e2u11-l12", level:2, q:"What did Peggy Levitt mean by “social remittances”?", options:[
-     {t:"Ideas, practices and skills that travel between migrants and home", ok:true, why:"Correct. Money isn’t the only thing migration moves."},
-     {t:"Money that migrants send home through social media and messaging apps", why:"The term is about ideas and practices, not the payment channel."},
-     {t:"Government benefits paid to migrants", why:"Those are public payments, not remittances."},
-     {t:"Gifts sent between neighbors", why:"The term is about exchanges between migrants and their home communities."}]},
-   {id:"e2u11-q72", lesson:"e2u11-l12", level:3, q:"A blog subtracts the World Bank’s 2024 remittance figure from IFAD’s 2025 figure and calls the result “growth”. What is the main problem?", options:[
-     {t:"Different producers may build the figures differently, so the gap may not be growth.", ok:true, why:"Right. Compare figures from the same source and edition."},
-     {t:"Nothing: any two figures can be compared.", why:"Figures built with different methods can differ for reasons that have nothing to do with growth."},
-     {t:"Remittances never change from year to year, so any difference must be a typing mistake.", why:"They do change; the problem is comparing figures from different sources."},
-     {t:"IFAD doesn’t publish remittance figures.", why:"IFAD published a figure for 2025 in September 2026."}]}
+    {id:"e2u11-q01", lesson:"e2u11-l1", level:1, q:"What do historians usually mean by the “early modern period”?", options:[
+      {t:"Roughly 1450 to 1750, a label taken from European history", ok:true, why:"Right. It is a convenient label with no fixed dates, and it fits some regions better than others."},
+      {t:"The years after 1914, when historians say the modern world truly began", why:"The years after 1914 are usually called the 20th century or the contemporary period. Unit 12 covers them."},
+      {t:"The time before writing was invented", why:"That is prehistory, covered in Unit 10. The early modern period comes thousands of years later."},
+      {t:"The exact years when Europe ruled the whole world", why:"No such period existed, and the label is about time, not about who ruled."}
+    ]},
+    {id:"e2u11-q02", lesson:"e2u11-l1", level:1, q:"Which winds made regular sailing across the Indian Ocean possible long before 1500?", options:[
+      {t:"The trade winds of the South Atlantic", why:"Those winds mattered for Atlantic voyages after 1492, not for the older Indian Ocean trade."},
+      {t:"The monsoon winds, which change direction with the seasons", ok:true, why:"Right. Ships sailed one way with one monsoon and came back with the other."},
+      {t:"Winds created by the first steam engines", why:"Steam engines appeared in the 1700s, and they do not create winds."},
+      {t:"Polar winds that blow south from the Arctic every winter and spring", why:"Polar winds do not reach the Indian Ocean. The seasonal monsoon drove the trade."}
+    ]},
+    {id:"e2u11-q03", lesson:"e2u11-l1", level:2, q:"Which sentence describes the Treaty of Tordesillas (1494) accurately?", options:[
+      {t:"Indigenous rulers and the Spanish crown agreed to share the lands of the Americas equally between them.", why:"No Indigenous ruler took part. That is one of the key facts about the treaty."},
+      {t:"Portugal gave up all trade with Asia in exchange for Brazil.", why:"Portugal kept its route to Asia. The treaty drew a line in the Atlantic for possible claims."},
+      {t:"Spain and Portugal split up claims outside Europe, without asking local people.", ok:true, why:"Right. The two crowns drew a line in the Atlantic. The people living in those lands had no say."},
+      {t:"It ended Zheng He’s voyages by closing the Indian Ocean.", why:"The treaty was between Spain and Portugal, and Zheng He’s voyages had ended about 60 years earlier."}
+    ]},
+    {id:"e2u11-q04", lesson:"e2u11-l1", level:2, q:"Amara reads: “The Ming stopped Zheng He’s voyages, so after 1433 no Chinese ships traded abroad.” What is the best correction?", options:[
+      {t:"State voyages stopped, but private trade went on, and legal trade reopened in 1567.", ok:true, why:"Right. One government decision did not stop all Chinese merchants."},
+      {t:"The claim is correct: China had no contact with the outside world until the 1800s.", why:"Private trade continued, and China later drew in huge amounts of American silver through trade."},
+      {t:"The voyages never stopped; Zheng He sailed until 1600.", why:"Zheng He died in the 1430s, and the state voyages ended then."},
+      {t:"Chinese ships stopped trading because Portugal had taken over the whole Indian Ocean in 1433.", why:"Portuguese ships first entered the Indian Ocean in 1488 and reached India only in 1498."}
+    ]},
+    {id:"e2u11-q05", lesson:"e2u11-l1", level:3, q:"A school website says: “In 1521 Magellan’s men explored the Philippines, which had never been visited before.” Which problem is most serious?", options:[
+      {t:"The date is wrong, because Magellan’s ships really reached the Philippines a century earlier, in 1421.", why:"The date 1521 is right. The real problem is the claim about the islands."},
+      {t:"It ignores the people already there, such as Lapulapu, who beat Magellan.", ok:true, why:"Right. The islands had towns, rulers and long trade ties with China and Southeast Asia. “Never been visited” erases them."},
+      {t:"It should say Columbus instead of Magellan.", why:"Columbus never reached the Philippines. The voyage was Magellan’s."},
+      {t:"It uses the word “men”, which is too informal for a website.", why:"The informal word is a small style issue. The false claim about the islands is the serious problem."}
+    ]},
+    {id:"e2u11-q06", lesson:"e2u11-l1", level:3, q:"Kenji compares two textbooks. One says Columbus “discovered” America. The other says he “reached the Caribbean, where Taíno communities lived.” Which conclusion is best supported?", options:[
+      {t:"The first is better, because shorter sentences are always more accurate than longer ones.", why:"Length is not the test. The question is whether the sentence leaves people out."},
+      {t:"Both are equally neutral, because they describe the same voyage.", why:"They describe the same voyage, but “discovered” treats the people already there as if they did not count."},
+      {t:"The second is more accurate, because it names the people already living there.", ok:true, why:"Right. Naming the Taíno describes an encounter between peoples, which is what happened."},
+      {t:"The second is wrong, because the Taíno lived only on the mainland.", why:"The Taíno lived on Caribbean islands, including the Bahamas and Hispaniola."}
+    ]},
+    {id:"e2u11-q07", lesson:"e2u11-l2", level:1, q:"Who first used the term “Columbian Exchange”, and when?", options:[
+      {t:"Christopher Columbus, in the ship’s log he kept on his first voyage in 1492", why:"Columbus never used the term. It is a modern historian’s name for the process."},
+      {t:"The historian Alfred Crosby, in a book published in 1972", ok:true, why:"Right. Crosby’s book *The Columbian Exchange* made the term widely used."},
+      {t:"Bartolomé de las Casas, in his book of 1552", why:"Las Casas wrote about Spanish cruelty, not about the exchange of plants and animals by this name."},
+      {t:"The United Nations, in a 2019 report", why:"The term is about 50 years older than that, and it comes from a historian."}
+    ]},
+    {id:"e2u11-q08", lesson:"e2u11-l2", level:1, q:"Which of these crossed the Atlantic from Afro-Eurasia to the Americas after 1492?", options:[
+      {t:"Potatoes and maize", why:"These went the other way: they were first grown in the Americas."},
+      {t:"Cacao and tobacco", why:"These were American plants that spread to the rest of the world."},
+      {t:"Horses, cattle and smallpox", ok:true, why:"Right. Europeans brought these animals and diseases to the Americas."},
+      {t:"Turkeys, tomatoes and chili peppers", why:"Both came from the Americas."}
+    ]},
+    {id:"e2u11-q09", lesson:"e2u11-l2", level:2, q:"Why do historians give the 1492 population of the Americas as a range, such as 45–78 million, instead of one number?", options:[
+      {t:"Because no census was taken, so every figure is an estimate", ok:true, why:"Right. Historians reconstruct the figure from records, archaeology and later counts, so they show the uncertainty."},
+      {t:"Because historians want to make the numbers look bigger than they were, to make a political point", why:"A range shows uncertainty in both directions. It is a sign of honest method, not of exaggeration."},
+      {t:"Because the population changed by 33 million every year", why:"The range reflects uncertainty about one moment, not yearly change."},
+      {t:"Because Indigenous peoples refused to be counted", why:"The problem is that no one made a count of the whole hemisphere, not that people refused."}
+    ]},
+    {id:"e2u11-q10", lesson:"e2u11-l2", level:2, q:"Which example shows the Columbian Exchange affecting Africa or Asia?", options:[
+      {t:"Smallpox spreading through Tenochtitlan in 1520", why:"This happened in the Americas, not in Africa or Asia."},
+      {t:"Horses spreading across the Great Plains of North America after the Spanish brought them", why:"This was a change in the Americas."},
+      {t:"The Spanish New Laws of 1542", why:"These were laws about Indigenous people in the Americas."},
+      {t:"Cassava and maize becoming staple foods in many parts of Africa", ok:true, why:"Right. American crops changed diets and farming far from the Americas."}
+    ]},
+    {id:"e2u11-q11", lesson:"e2u11-l2", level:3, q:"A documentary says: “Smallpox, not Spaniards, destroyed the Aztec Empire.” Based on this lesson, what is the strongest response?", options:[
+      {t:"It is correct: the Spanish played no part in the fall of Tenochtitlan.", why:"Cortés led a military campaign, with many Indigenous allies, that took the city in 1521."},
+      {t:"It is wrong: smallpox did not reach Mexico until the 1800s.", why:"A smallpox epidemic struck Tenochtitlan in 1520, before the city fell."},
+      {t:"It is a false choice: smallpox weakened the city, and Cortés’s forces and allies took it.", ok:true, why:"Right. Disease and conquest worked together, and the record names who led the conquest."},
+      {t:"It is correct, because diseases are natural, so no person or government is ever to blame for deaths from them.", why:"The lesson shows that people and policies made epidemics deadlier, and the conquest itself was a human act."}
+    ]},
+    {id:"e2u11-q12", lesson:"e2u11-l2", level:3, q:"Lucía writes: “Historians agree that what happened in the Americas after 1492 was genocide.” What is the most accurate correction?", options:[
+      {t:"Historians agree that it was not genocide, because disease caused all of the deaths and no one intended them to happen.", why:"Disease did not cause all the deaths, and historians do not agree on this either."},
+      {t:"They agree on the scale and the conquest, but debate whether “genocide” fits all of it.", ok:true, why:"Right. Describe the agreed facts, then report the debate about the word."},
+      {t:"The word genocide cannot be used for anything before 1900.", why:"The legal term dates from the 1940s, but historians do apply it to earlier events. The debate is about fit, not date."},
+      {t:"No historians have written about the question.", why:"Many scholars have written about it, and they disagree."}
+    ]},
+    {id:"e2u11-q13", lesson:"e2u11-l3", level:1, q:"What was the devshirme in the Ottoman Empire?", options:[
+      {t:"A tax that only Muslims paid", why:"The devshirme was a way of recruiting people, not a tax."},
+      {t:"Taking Christian boys to be converted and trained as soldiers or officials", ok:true, why:"Right. Families had no choice, though some recruits rose to the highest offices."},
+      {t:"A trade agreement with the Safavids", why:"The Ottomans and Safavids were rivals. The devshirme was an internal recruitment system."},
+      {t:"The Ottoman name for the city of Vienna, which the sultan’s army besieged in 1529", why:"Vienna was a city the Ottomans besieged in 1529. The devshirme was a recruitment system."}
+    ]},
+    {id:"e2u11-q14", lesson:"e2u11-l3", level:1, q:"In which year did Spain found Manila, the event Flynn and Giráldez link to the start of world trade?", options:[
+      {t:"1453", why:"1453 is when the Ottomans captured Constantinople."},
+      {t:"1545", why:"1545 is when silver mining began at Potosí."},
+      {t:"1603", why:"1603 is when Tokugawa Ieyasu became shogun."},
+      {t:"1571", ok:true, why:"Right. Manila became the meeting point for American silver and Chinese goods."}
+    ]},
+    {id:"e2u11-q15", lesson:"e2u11-l3", level:2, q:"Why did so much American silver end up in China?", options:[
+      {t:"Because Chinese emperors conquered Potosí", why:"Potosí was under Spanish rule. China drew silver in through trade."},
+      {t:"Because the Ming collected taxes in silver, so it was worth more there", ok:true, why:"Right. High demand made it profitable to trade silver for Chinese goods."},
+      {t:"Because Europeans had no use for silver, so they gave it away to Chinese merchants for free", why:"Europeans used silver too, but it was worth more in China, so much of it moved east."},
+      {t:"Because Japan banned silver", why:"Japan was itself a major silver exporter to China in this period."}
+    ]},
+    {id:"e2u11-q16", lesson:"e2u11-l3", level:2, q:"Which example best shows a trading company acting like a state?", options:[
+      {t:"Merchants in Manila trading silk for silver", why:"This is ordinary trade between merchants."},
+      {t:"Akbar appointing salaried officials", why:"Akbar was an emperor, not a company."},
+      {t:"The VOC conquering the Banda Islands in 1621", ok:true, why:"Right. A company used its own armed forces to conquer territory and control a crop."},
+      {t:"The Ming government collecting taxes in silver", why:"This is a government acting as a government."}
+    ]},
+    {id:"e2u11-q17", lesson:"e2u11-l3", level:3, q:"Dmitri says: “In 1600 Europe was clearly ahead of the rest of the world.” Which evidence from this lesson challenges this most directly?", options:[
+      {t:"Portugal held a few fortified trading ports in Asia, such as Goa, Malacca and Macau.", why:"This fact fits Dmitri’s view better than it challenges it."},
+      {t:"Mughal India, Ming China and the Ottomans were among the richest states.", ok:true, why:"Right. This shows that several Asian states matched or exceeded European states in size and wealth."},
+      {t:"Spain ruled the Philippines from Manila.", why:"This is a European colony, so it does not challenge his claim."},
+      {t:"The Ottoman siege of Vienna failed.", why:"One failed siege says little about overall wealth or power."}
+    ]},
+    {id:"e2u11-q18", lesson:"e2u11-l3", level:3, q:"A website calls Tokugawa Japan a “closed country” with “no foreign trade until 1853”. Which correction is most accurate?", options:[
+      {t:"Japan traded freely with every European country.", why:"Trade was limited to certain partners and ports. Portuguese traders were expelled in 1639."},
+      {t:"Japan had no government in this period.", why:"The Tokugawa shogunate governed Japan from 1603 to 1868."},
+      {t:"Trade was controlled but continued through a few gateways.", ok:true, why:"Right. Many historians now prefer “controlled trade” to “closed country”."},
+      {t:"The website is right; Japan’s only contact was with Portugal, through the port of Nagasaki.", why:"Portugal was the one partner Japan expelled, in 1639."}
+    ]},
+    {id:"e2u11-q19", lesson:"e2u11-l4", level:1, q:"What was the Middle Passage?", options:[
+      {t:"The forced crossing of enslaved Africans to the Americas", ok:true, why:"Right. It was the middle side of the so-called triangular trade."},
+      {t:"A trade route across the Sahara", why:"That was the trans-Saharan trade, an older and separate trade."},
+      {t:"The voyage from Europe to Africa with cloth, guns, metal goods and alcohol", why:"That was the first side of the triangle, not the Middle Passage."},
+      {t:"A road through the middle of Brazil", why:"The Middle Passage was a sea crossing, not a road."}
+    ]},
+    {id:"e2u11-q20", lesson:"e2u11-l4", level:1, q:"About how many people were forced onto ships in the slave trade across the Atlantic from 1501 to 1866, according to SlaveVoyages?", options:[
+      {t:"About 1.2 million", why:"This is far too low. The database estimates more than ten times as many."},
+      {t:"About 12.5 million", ok:true, why:"Right. About 10.7 million of them arrived alive in the Americas."},
+      {t:"About 125.5 million", why:"This is ten times too high."},
+      {t:"About 388,000", why:"This is the estimate for mainland North America alone."}
+    ]},
+    {id:"e2u11-q21", lesson:"e2u11-l4", level:2, q:"What was the asiento?", options:[
+      {t:"A fort on the coast of Ghana", why:"Elmina and Cape Coast were forts. The asiento was a contract."},
+      {t:"An Ottoman tax on Christians", why:"That was the jizya in Muslim states, not the asiento."},
+      {t:"A contract to supply enslaved people to Spain’s colonies", ok:true, why:"Right. Spain used asientos because it ran few slave voyages itself."},
+      {t:"The law that ended the slave trade in Brazil", why:"Brazil ended its slave trade in 1850 by law. The asiento was a supply contract."}
+    ]},
+    {id:"e2u11-q22", lesson:"e2u11-l4", level:2, q:"Why is the “triangular trade” only a partial picture of the Atlantic slave trade?", options:[
+      {t:"Because no ships ever went to Europe", why:"Many ships did carry plantation goods to Europe. The triangle is real but incomplete."},
+      {t:"Because many voyages ran directly between Brazil and Africa", ok:true, why:"Right. The South Atlantic system linked Brazilian ports and Angola or the Bight of Benin directly."},
+      {t:"Because the trade had only two stops", why:"The point is that routes varied, not that all had two stops."},
+      {t:"Because enslaved people were carried from the Americas to Africa", why:"Enslaved people were carried from Africa to the Americas."}
+    ]},
+    {id:"e2u11-q23", lesson:"e2u11-l4", level:3, q:"A film about slavery is set entirely in the United States. A viewer concludes that most enslaved Africans were taken there. What does the SlaveVoyages evidence show?", options:[
+      {t:"The viewer is right: about 80% went to the United States, mostly to the cotton plantations of the South.", why:"The estimate for mainland North America is about 388,000, under 4% of arrivals."},
+      {t:"Under 4% went to North America; nearly half went to Brazil.", ok:true, why:"Right. The famous stories are not a guide to the scale."},
+      {t:"No enslaved Africans were taken to North America.", why:"About 388,000 were. They were a small share of the total, not none."},
+      {t:"Most went to Europe.", why:"A small number went to Europe. The vast majority went to the Americas."}
+    ]},
+    {id:"e2u11-q24", lesson:"e2u11-l4", level:3, q:"Priya is writing about the Atlantic slave trade and wants to follow the rule of naming who was responsible. Which sentence does this best?", options:[
+      {t:"“Africa lost millions of people to the Americas.”", why:"This hides who captured, sold, shipped and bought people."},
+      {t:"“Slavery happened in the Atlantic world for centuries, as part of the history of trade between the continents.”", why:"This names no actors at all."},
+      {t:"“All Europeans and all Africans were equally guilty.”", why:"This blames whole peoples, which is wrong. Responsibility lay with particular states, companies and people."},
+      {t:"“State-backed European merchants bought captives from African rulers and sold them.”", ok:true, why:"Right. It names the states, merchants, sellers and buyers without blaming whole peoples."}
+    ]},
+    {id:"e2u11-q25", lesson:"e2u11-l5", level:1, q:"What was a maroon community?", options:[
+      {t:"A free settlement founded by people who had escaped slavery", ok:true, why:"Right. Palmares in Brazil and the Jamaican Maroons are examples."},
+      {t:"A plantation owned by a trading company, worked by enslaved people under armed guards", why:"Maroon communities were the opposite: free places beyond the plantations’ control."},
+      {t:"A church group that campaigned in London", why:"That describes abolitionist societies, not maroon communities."},
+      {t:"A port where slave ships were built", why:"Maroon communities were settlements of free people, often in mountains or forests."}
+    ]},
+    {id:"e2u11-q26", lesson:"e2u11-l5", level:1, q:"Which country in the Americas was the last to abolish slavery, and when?", options:[
+      {t:"The United States, in 1865", why:"The US abolished slavery in 1865, but Cuba and Brazil did so later."},
+      {t:"Haiti, in 1804", why:"Haiti was the first to end slavery as an independent state, not the last."},
+      {t:"Brazil, in 1888", ok:true, why:"Right. The Golden Law of May 13, 1888 ended slavery in Brazil."},
+      {t:"Cuba, in 1886", why:"Cuba, then a Spanish colony, abolished slavery two years before Brazil."}
+    ]},
+    {id:"e2u11-q27", lesson:"e2u11-l5", level:2, q:"Why did David Richardson think shipboard revolts affected the size of the slave trade?", options:[
+      {t:"Revolts sank most ships before they reached the Americas.", why:"Most revolts did not sink ships. The effect worked through costs."},
+      {t:"Preventing revolts raised costs, which reduced the numbers taken.", ok:true, why:"Right. Resistance had economic effects even when revolts failed."},
+      {t:"Revolts persuaded every European government to ban the trade at once.", why:"Bans came much later and for many reasons."},
+      {t:"Revolts happened only after 1850.", why:"Revolts happened throughout the trade’s history."}
+    ]},
+    {id:"e2u11-q28", lesson:"e2u11-l5", level:2, q:"Which statement about Britain’s Slavery Abolition Act of 1833 is accurate?", options:[
+      {t:"It freed every enslaved person immediately and paid them wages for past work.", why:"Most became unpaid apprentices until 1838, and freed people received no payment."},
+      {t:"It paid £20 million to slave owners; freed people got nothing.", ok:true, why:"Right. The UK National Archives and UCL record this."},
+      {t:"It ended the slave trade, which had been legal until then.", why:"Britain had banned its slave trade in 1807. The 1833 Act ended slavery itself in most colonies."},
+      {t:"It was passed after Brazil abolished slavery.", why:"Brazil abolished slavery in 1888, more than 50 years later."}
+    ]},
+    {id:"e2u11-q29", lesson:"e2u11-l5", level:3, q:"A museum panel says: “William Wilberforce and Parliament freed the slaves.” Which addition would make it most accurate?", options:[
+      {t:"“…because slavery had stopped making money.”", why:"Drescher showed British slavery was still profitable. This adds a disputed claim, not missing actors."},
+      {t:"“…and the freed people thanked them for the gift of freedom, which had been given without any pressure from below.”", why:"This repeats the old picture of enslaved people as passive."},
+      {t:"“…after revolts and campaigns pushed them, on terms that paid owners.”", ok:true, why:"Right. This adds the actors and terms the original leaves out."},
+      {t:"“…in the year 1688.”", why:"1688 is the date of the Germantown protest, not of abolition."}
+    ]},
+    {id:"e2u11-q30", lesson:"e2u11-l5", level:3, q:"Tomás reads that Brazil banned the slave trade in 1850 and asks why slavery still existed there in 1880. What is the best explanation?", options:[
+      {t:"The ban stopped new arrivals, but those already enslaved stayed enslaved until 1888.", ok:true, why:"Right. In most countries, the trade and slavery itself were abolished in separate steps."},
+      {t:"The 1850 ban applied only to North America.", why:"It was a Brazilian law about Brazil’s own trade."},
+      {t:"Slavery in Brazil had ended in 1804, with Haiti.", why:"Haiti’s independence ended slavery in Haiti, not in Brazil."},
+      {t:"Brazil had no enslaved people after 1850.", why:"About 1.5 million people were still enslaved in Brazil in 1872."}
+    ]},
+    {id:"e2u11-q31", lesson:"e2u11-l6", level:1, q:"What is heliocentrism?", options:[
+      {t:"The idea that the Sun is at the center and the Earth goes around it", ok:true, why:"Right. Copernicus argued for it in 1543."},
+      {t:"The idea that the Earth is at the center of the universe and everything moves around it", why:"That is geocentrism, the older view that Copernicus challenged."},
+      {t:"A method of dating old objects", why:"Heliocentrism is an idea about the solar system, not a dating method."},
+      {t:"The belief that reason should guide government", why:"That is an Enlightenment idea, not heliocentrism."}
+    ]},
+    {id:"e2u11-q32", lesson:"e2u11-l6", level:1, q:"Which motto did Immanuel Kant use in 1784 to sum up the Enlightenment?", options:[
+      {t:"“Liberty, equality, fraternity”", why:"This was a slogan of the French Revolution."},
+      {t:"“Knowledge is power”", why:"This phrase is linked to Francis Bacon, not to Kant’s 1784 essay."},
+      {t:"“Dare to know”", ok:true, why:"Right. Kant urged people to use their own reason instead of simply obeying authority."},
+      {t:"“I think, therefore I am”", why:"This is René Descartes’s phrase from the 1600s."}
+    ]},
+    {id:"e2u11-q33", lesson:"e2u11-l6", level:2, q:"Why do historians say the Scientific Revolution “did not start from nothing”?", options:[
+      {t:"Because scholars built on earlier work from the Islamic world, India and China", ok:true, why:"Right. Ibn al-Haytham’s optics and Indian numerals are examples."},
+      {t:"Because it was started by Newton in 1687", why:"Newton came near the end of the period, and he too built on earlier work."},
+      {t:"Because no new discoveries were made in that period, only old ideas repeated in new books", why:"Many new discoveries were made. The point is that they built on older knowledge."},
+      {t:"Because it happened only in China", why:"The main works were written in Europe, but they used knowledge from many places."}
+    ]},
+    {id:"e2u11-q34", lesson:"e2u11-l6", level:2, q:"Mei reads that the Enlightenment “gave universal rights to all”. Which fact from this lesson best challenges this?", options:[
+      {t:"Newton published the *Principia* in 1687.", why:"This is about science, not about who received rights."},
+      {t:"France executed Olympe de Gouges, who demanded women’s rights.", ok:true, why:"Right. It shows that “universal” rights were often denied to women."},
+      {t:"The *Encyclopédie* tried to collect all useful knowledge.", why:"This is about spreading knowledge, not about who received rights."},
+      {t:"Montesquieu wrote about separation of powers.", why:"This is about how to divide power, not about who was excluded."}
+    ]},
+    {id:"e2u11-q35", lesson:"e2u11-l6", level:3, q:"A textbook chapter on the Enlightenment mentions only French and British writers. Which addition would make it most complete, based on this lesson?", options:[
+      {t:"A longer list of French writers", why:"This keeps the same narrow focus."},
+      {t:"A claim that Europe had no role in the Enlightenment", why:"That overcorrects. Many key texts were written in Europe."},
+      {t:"A section on the Scientific Revolution only", why:"This changes the topic instead of widening it."},
+      {t:"Examples from Istanbul, Japan and Haiti", ok:true, why:"Right. These show the ideas were debated and changed in many places."}
+    ]},
+    {id:"e2u11-q36", lesson:"e2u11-l6", level:3, q:"Kenji writes: “Hume was a great philosopher, so his views on race must have been scientific.” What is the best response?", options:[
+      {t:"Fame is not evidence; Hume’s footnote had no evidence and was used to justify slavery.", ok:true, why:"Right. Judge each claim by its evidence, not by the author’s fame."},
+      {t:"Kenji is right: famous philosophers in the 1700s were always careful and correct about science and about human beings.", why:"Many claims of the period were wrong, and fame is not evidence."},
+      {t:"Hume never wrote anything about race.", why:"He did, in a footnote to “Of National Characters”."},
+      {t:"Racism did not exist before the 20th century.", why:"Racist ideas were written and used in the 1700s, as this lesson shows."}
+    ]},
+    {id:"e2u11-q37", lesson:"e2u11-l7", level:1, q:"When did Haiti declare its independence?", options:[
+      {t:"July 4, 1776", why:"This is the date of the US Declaration of Independence."},
+      {t:"July 14, 1789", why:"This is the storming of the Bastille in Paris."},
+      {t:"January 1, 1804", ok:true, why:"Right. Jean-Jacques Dessalines declared Haiti independent."},
+      {t:"September 16, 1810", why:"This is when Hidalgo called for revolt in Mexico."}
+    ]},
+    {id:"e2u11-q38", lesson:"e2u11-l7", level:1, q:"Who were the criollos in Spanish America?", options:[
+      {t:"People of Spanish descent born in the Americas", ok:true, why:"Right. They led most of the independence movements."},
+      {t:"Officials sent from Spain to govern the colonies", why:"Those were people born in Spain, whose hold on top posts the criollos resented."},
+      {t:"Enslaved people who escaped to the mountains", why:"Those communities were called maroon communities."},
+      {t:"French soldiers in Saint-Domingue", why:"Criollos were a social group in Spanish America."}
+    ]},
+    {id:"e2u11-q39", lesson:"e2u11-l7", level:2, q:"What linked the debts of Britain, France and Spain to the Atlantic revolutions?", options:[
+      {t:"The debts were paid off, so the empires grew stronger.", why:"The debts were not paid off quickly; they led to new taxes."},
+      {t:"War debts led to new taxes, which met resistance.", ok:true, why:"Right. New taxes helped trigger protest in North America and the crisis in France."},
+      {t:"Their debts were owed to Haiti.", why:"Haiti did not exist yet. Later, France made Haiti pay France."},
+      {t:"The debts came from building factories.", why:"The debts came mainly from war."}
+    ]},
+    {id:"e2u11-q40", lesson:"e2u11-l7", level:2, q:"Why did France abolish slavery in its colonies in 1794?", options:[
+      {t:"Because Napoleon wanted to end it", why:"Napoleon restored slavery in 1802."},
+      {t:"Because the colonies had become unprofitable", why:"Saint-Domingue was France’s richest colony."},
+      {t:"Because of the revolt in Saint-Domingue", ok:true, why:"Right. The revolution in the colony pushed the government in Paris to act."},
+      {t:"Because the United States asked it to", why:"The United States kept slavery itself until 1865."}
+    ]},
+    {id:"e2u11-q41", lesson:"e2u11-l7", level:3, q:"A student says: “Every revolution in this period spread liberty to all people.” Which evidence best tests this claim?", options:[
+      {t:"The storming of the Bastille happened on July 14, 1789, at the start of the French Revolution.", why:"This date says nothing about who gained rights."},
+      {t:"Bolívar led campaigns in northern South America.", why:"This names a leader but does not test who gained rights."},
+      {t:"Simón Bolívar received help from Haiti.", why:"This is a fact about support, not about who gained rights."},
+      {t:"The US kept slavery, and French women had no vote until 1944.", ok:true, why:"Right. These show that rights were extended to some groups and denied to others."}
+    ]},
+    {id:"e2u11-q42", lesson:"e2u11-l7", level:3, q:"A history website calls the 1825 French demand on Haiti “a normal loan agreement”. What is the best correction?", options:[
+      {t:"It was a gift from France to help Haiti.", why:"France demanded payment from Haiti, not the reverse."},
+      {t:"France imposed it under threat, as the price of recognition.", ok:true, why:"Right. It was imposed under threat of force, not freely agreed."},
+      {t:"It was paid by the United States.", why:"Haiti paid it, finishing in 1878."},
+      {t:"It was cancelled in 1826.", why:"It was reduced in 1838 and paid until 1878."}
+    ]},
+    {id:"e2u11-q43", lesson:"e2u11-l8", level:1, q:"Why was the steam engine so important to industrialization?", options:[
+      {t:"It turned coal into motion anywhere.", ok:true, why:"Right. Factories, mines, trains and ships could use it wherever coal could be brought."},
+      {t:"It was the first machine ever invented, so nothing could be made by machine before it.", why:"Many machines existed before it, including water mills and windmills."},
+      {t:"It ran on wind.", why:"It ran on coal (or wood) heating water into steam."},
+      {t:"It was invented in Japan in 1872.", why:"Newcomen’s and Watt’s engines were built in Britain in the 1700s."}
+    ]},
+    {id:"e2u11-q44", lesson:"e2u11-l8", level:1, q:"What does the term “Great Divergence” describe?", options:[
+      {t:"The split between the Catholic and Protestant churches in Europe in the 1500s and 1600s", why:"That was the Reformation, a different topic."},
+      {t:"When western Europe’s economies pulled ahead of Asia’s richest regions", ok:true, why:"Right. Pomeranz’s 2000 book made the term widely used."},
+      {t:"The division of Africa at the Berlin Conference", why:"That is a topic of lesson 11, not the Great Divergence."},
+      {t:"The separation of Brazil from Portugal", why:"That was Brazil’s independence in 1822."}
+    ]},
+    {id:"e2u11-q45", lesson:"e2u11-l8", level:2, q:"What were the Calico Acts of 1700 and 1721?", options:[
+      {t:"British laws limiting imports of Indian cotton cloth", ok:true, why:"Right. They show that protection, not only invention, helped British industry grow."},
+      {t:"Indian laws that banned British cloth", why:"The Acts were passed by the British Parliament against Indian cloth."},
+      {t:"Laws that ended child labor", why:"Child labor laws came later, from 1833 on (lesson 9)."},
+      {t:"Treaties that opened Japan to trade", why:"Japan’s treaties with Western powers came in the 1850s."}
+    ]},
+    {id:"e2u11-q46", lesson:"e2u11-l8", level:2, q:"How did the Meiji government help start industry in Japan?", options:[
+      {t:"It banned all foreign machines and experts.", why:"It did the opposite: it hired foreign experts and imported machinery."},
+      {t:"It left industry entirely to foreign companies.", why:"The government built model factories itself. Later it sold many to Japanese private companies."},
+      {t:"It built model factories with imported machinery and experts.", ok:true, why:"Right. The state led early industrialization, then sold many factories."},
+      {t:"It waited until 1950 to build any factories.", why:"Japan’s industrialization began in the 1870s."}
+    ]},
+    {id:"e2u11-q47", lesson:"e2u11-l8", level:3, q:"Hana reads one article saying Britain industrialized because of its inventors and another saying it was because of colonies. What is the best way to use both?", options:[
+      {t:"Choose the article that was published more recently.", why:"Newer is not automatically right. The question is how the explanations fit together."},
+      {t:"Decide that both are wrong, because historians agree on a single cause.", why:"Historians do not agree on a single cause."},
+      {t:"Treat them as parts of a debate; many historians combine causes.", ok:true, why:"Right. Crafts, for example, called two of these explanations complementary."},
+      {t:"Ignore the question, because causes cannot be studied.", why:"Historians study causes carefully, using evidence and comparison."}
+    ]},
+    {id:"e2u11-q48", lesson:"e2u11-l8", level:3, q:"A museum says: “The cotton mill was a purely British achievement.” Which evidence from this lesson best challenges this?", options:[
+      {t:"Arkwright opened his water-powered cotton mill at Cromford in 1771. It was an early factory.", why:"This supports the British part of the story; it does not challenge the claim."},
+      {t:"The mills relied on Indian models, enslaved labor and world markets.", ok:true, why:"Right. The industry depended on people and places far beyond Britain."},
+      {t:"Steam trains ran from 1825.", why:"This is about railways, not about where the cotton industry’s inputs came from."},
+      {t:"Watt patented his engine in 1769.", why:"This is another British invention; it does not challenge the claim."}
+    ]},
+    {id:"e2u11-q49", lesson:"e2u11-l9", level:1, q:"What did the Chartist movement in Britain demand?", options:[
+      {t:"An end to all factories", why:"Chartists wanted political reform, not an end to industry."},
+      {t:"The vote for all men and a secret ballot", ok:true, why:"Right. The People’s Charter set out six political demands."},
+      {t:"Independence for Britain’s colonies", why:"This was not among the Chartists’ demands."},
+      {t:"A ban on trade unions", why:"Chartists were part of the wider labor movement, not opponents of unions."}
+    ]},
+    {id:"e2u11-q50", lesson:"e2u11-l9", level:1, q:"What is a labor union?", options:[
+      {t:"A workers’ group that bargains with employers", ok:true, why:"Right. Unions can also call strikes."},
+      {t:"A company owned by the government", why:"That is a state-owned enterprise, not a union."},
+      {t:"A law that limits working hours", why:"Laws like the Factory Acts did this; unions often campaigned for them."},
+      {t:"A group of factory owners who agree together on the prices they will charge", why:"That would be an employers’ association or a cartel."}
+    ]},
+    {id:"e2u11-q51", lesson:"e2u11-l9", level:2, q:"What is the “standard of living debate” about?", options:[
+      {t:"Whether factories should have been built at all", why:"The debate is about evidence on how people lived, not about whether industry should have existed."},
+      {t:"How much prices of cotton cloth rose", why:"Cloth prices fell. The debate is about workers’ well-being."},
+      {t:"Whether early industry made workers’ lives better or worse", ok:true, why:"Right. Most historians now think real wages rose slowly at first and faster from the 1840s, with health often worse in cities."},
+      {t:"Which country in Europe or Asia had the highest wages in the year 1500, before industry began", why:"The debate is about Britain during industrialization."}
+    ]},
+    {id:"e2u11-q52", lesson:"e2u11-l9", level:2, q:"Which pair correctly matches a response to industrial society with an example?", options:[
+      {t:"Anarchism: Bismarck’s accident insurance", why:"Bismarck was a conservative who strengthened the state; anarchists wanted to abolish it."},
+      {t:"Christian social teaching: *Rerum Novarum* (1891)", ok:true, why:"Right. Pope Leo XIII said owners and workers have duties to each other and that workers may form unions."},
+      {t:"Marxist socialism: the Rochdale shop owned by its members (1844)", why:"Rochdale was a cooperative, not a Marxist project."},
+      {t:"Utopian socialism: the Mines Act of 1842", why:"The Mines Act was a government reform law."}
+    ]},
+    {id:"e2u11-q53", lesson:"e2u11-l9", level:3, q:"A factory owner in 1840 says: “The Factory Act is useless, nobody follows it.” Based on this lesson, which response is most accurate?", options:[
+      {t:"The Act was enforced strictly, by thousands of inspectors who visited every mill in the country.", why:"It created only four inspectors for the whole country."},
+      {t:"The Act did nothing at all for children.", why:"It set a minimum age, limited hours and required school, even if many broke it."},
+      {t:"Enforcement was weak, but the Act set limits that later laws built on.", ok:true, why:"Right. A weak law can still set a standard that others strengthen."},
+      {t:"Child labor had already ended by 1840.", why:"Child labor continued long after 1840 in Britain and elsewhere."}
+    ]},
+    {id:"e2u11-q54", lesson:"e2u11-l9", level:3, q:"Sione hears that “only socialists created welfare programs”. Which example from this lesson shows this is not accurate?", options:[
+      {t:"Robert Owen’s New Lanark", why:"Owen was a utopian socialist, so this does not challenge the claim."},
+      {t:"The Communist Manifesto of 1848", why:"This is a socialist text, so it does not challenge the claim."},
+      {t:"The London match factory strike of 1888", why:"This was a workers’ strike, not a welfare program."},
+      {t:"Bismarck, a conservative, created social insurance in Germany", ok:true, why:"Right. He introduced social insurance partly to weaken the socialists."}
+    ]},
+    {id:"e2u11-q55", lesson:"e2u11-l10", level:1, q:"When and where was the German Empire proclaimed?", options:[
+      {t:"In 1848, in Frankfurt", why:"1848 saw revolutions and the Frankfurt Assembly, but no empire was proclaimed."},
+      {t:"On March 17, 1861, in the city of Turin", why:"That was the proclamation of the Kingdom of Italy."},
+      {t:"On January 18, 1871, at Versailles", ok:true, why:"Right. It was proclaimed after Prussia’s victory over France."},
+      {t:"In 1830, in London", why:"1830 is when the powers recognized an independent Greece."}
+    ]},
+    {id:"e2u11-q56", lesson:"e2u11-l10", level:1, q:"What was the Tanzimat?", options:[
+      {t:"Ottoman reforms of 1839–1876 promising equal treatment", ok:true, why:"Right. Reformers hoped a shared Ottoman identity would hold the empire together."},
+      {t:"A Japanese law on conscription that created a national army", why:"Japan introduced conscription in 1873, but that was not the Tanzimat."},
+      {t:"A treaty dividing Africa", why:"The Berlin Conference (lesson 11) is a different topic."},
+      {t:"A Russian policy of Russification", why:"Russification was a Russian policy. The Tanzimat was Ottoman."}
+    ]},
+    {id:"e2u11-q57", lesson:"e2u11-l10", level:2, q:"What do “modernist” scholars of nationalism, such as Gellner and Anderson, argue?", options:[
+      {t:"That nations have existed unchanged since ancient times", why:"This is close to the view modernists reject."},
+      {t:"That nations are modern, growing with schools, industry and print", ok:true, why:"Right. Smith and others argue that older ethnic ties also mattered."},
+      {t:"That nationalism exists only in modern art", why:"The debate is about the age of nations, not about art."},
+      {t:"That nation-states are the only possible form of government", why:"Modernists explain how nations formed; they do not claim this."}
+    ]},
+    {id:"e2u11-q58", lesson:"e2u11-l10", level:2, q:"Which is an example of nation-building after unification?", options:[
+      {t:"Garibaldi’s volunteer campaign that conquered Sicily and southern Italy in 1860", why:"This was part of unification itself, not the later building of a shared identity."},
+      {t:"Britain’s occupation of Egypt in 1882", why:"This was a colonial occupation, not nation-building."},
+      {t:"The Battle of Ayacucho in 1824", why:"This ended Spanish rule in South America; it was a battle, not nation-building."},
+      {t:"Teaching one standard national language in all state schools", ok:true, why:"Right. Schools, armies, symbols and a shared language were tools of nation-building."}
+    ]},
+    {id:"e2u11-q59", lesson:"e2u11-l10", level:3, q:"Mei’s textbook says: “Japan in 1868 was already a single nation with one language and culture.” Which evidence from this lesson most complicates this?", options:[
+      {t:"The Meiji government brought in conscription in 1873, building a national army of young men from all regions.", why:"This is a nation-building step, but it does not show that Japan was not yet one nation."},
+      {t:"Japan absorbed the Ryukyu Kingdom in 1879 and pressed its people to change.", ok:true, why:"Right. This shows that the nation’s borders and its shared culture were partly built after 1868."},
+      {t:"Japan’s first railway opened in 1872.", why:"This is about industry, not about national identity."},
+      {t:"The Tomioka Silk Mill opened in 1872.", why:"This is about industry, not about national identity."}
+    ]},
+    {id:"e2u11-q60", lesson:"e2u11-l10", level:3, q:"A speaker says: “Nationalism has always been a force for freedom.” Which response is most accurate?", options:[
+      {t:"Agree: every nationalist movement in the 1800s brought freedom to everyone.", why:"Some nationalist policies excluded or pressured minorities."},
+      {t:"Disagree: nationalism has never helped any people win freedom.", why:"Nationalism powered independence movements in Greece, Latin America and the Philippines."},
+      {t:"It depends: it powered independence, and also exclusion and war.", ok:true, why:"Right. The lesson calls these the “two faces” of nationalism."},
+      {t:"Nationalism did not exist before 1945.", why:"Nationalism was a major force throughout the 1800s."}
+    ]},
+    {id:"e2u11-q61", lesson:"e2u11-l11", level:1, q:"Which two African states were not under European rule in 1914?", options:[
+      {t:"Egypt and Morocco", why:"Britain occupied Egypt from 1882, and France and Spain divided Morocco in 1912."},
+      {t:"Ethiopia and Liberia", ok:true, why:"Right. Ethiopia defended its independence at Adwa in 1896."},
+      {t:"The Congo and Namibia", why:"Both were colonies: the Belgian Congo and German Southwest Africa."},
+      {t:"Ghana and Nigeria", why:"Both were British colonies; these names came with independence."}
+    ]},
+    {id:"e2u11-q62", lesson:"e2u11-l11", level:1, q:"What was the rule of “effective occupation” set at the Berlin Conference?", options:[
+      {t:"A power could claim land only if it controlled it", ok:true, why:"Right. This encouraged powers to send armies to make their claims real."},
+      {t:"African rulers had to approve any foreign claim", why:"No African rulers took part, and their approval was not required."},
+      {t:"Every power received an equal share of land", why:"The conference did not divide land equally."},
+      {t:"All colonies had to be given independence within 50 years", why:"No such rule existed."}
+    ]},
+    {id:"e2u11-q63", lesson:"e2u11-l11", level:2, q:"Why are estimates of deaths in the Congo Free State so wide, from about 1 to 10 million?", options:[
+      {t:"Because historians disagree about whether any violence happened in the Congo at all", why:"The violence is well documented, including by Casement’s 1904 report."},
+      {t:"Because there was no census until 1924", ok:true, why:"Right. Historians reconstruct the figures from incomplete evidence, which creates a wide range."},
+      {t:"Because the Congo Free State lasted only one year", why:"It lasted from 1885 to 1908."},
+      {t:"Because most of the deaths came after Belgium took over in 1908", why:"The estimates concern Leopold’s rule (1885–1908). The range is wide because there was no census until 1924."}
+    ]},
+    {id:"e2u11-q64", lesson:"e2u11-l11", level:2, q:"Which statement about the Indian famine of 1876–1878 follows this unit’s rule of naming who did what?", options:[
+      {t:"“Millions of people died in India in those years because the monsoon rains failed for two seasons in a row.”", why:"This names only a natural cause. It hides the policy choices that are on record."},
+      {t:"“The British people starved India.”", why:"This blames a whole people instead of the government that made the decisions."},
+      {t:"“Lytton’s government kept exports going and cut relief; about 6–10 million died.”", ok:true, why:"Right. It names the government and policies and gives a range."},
+      {t:"“The famine was nobody’s responsibility.”", why:"The record documents specific policy decisions by the colonial government."}
+    ]},
+    {id:"e2u11-q65", lesson:"e2u11-l11", level:3, q:"Amara reads a blog post that says colonial rule in Africa was “good overall because of the railways”. Which response best reflects how historians approach this?", options:[
+      {t:"Agree, because building projects always outweigh harms.", why:"Historians reject treating atrocities as something that can be cancelled out."},
+      {t:"Disagree, because there were no railways in colonial Africa.", why:"Railways were built; the issue is how to judge them."},
+      {t:"Ask who decided, who benefited and who paid, and check the evidence.", ok:true, why:"Right. This avoids the “balance sheet” and uses evidence."},
+      {t:"Avoid the question, because colonialism cannot be studied.", why:"Historians study colonialism with many kinds of evidence."}
+    ]},
+    {id:"e2u11-q66", lesson:"e2u11-l11", level:3, q:"A quiz says: “Japan was a victim of imperialism, never an imperial power.” Which evidence from this lesson best corrects this?", options:[
+      {t:"Japan took Taiwan in 1895 and Korea in 1910.", ok:true, why:"Right. Japan faced unequal treaties and also became a colonial power."},
+      {t:"Japan opened the Tomioka Silk Mill in 1872 with French machinery.", why:"This is about industry, not empire."},
+      {t:"Japan’s first railway opened in 1872.", why:"This is about industry, not empire."},
+      {t:"Siam stayed independent.", why:"This is about Siam, not Japan."}
+    ]},
+    {id:"e2u11-q67", lesson:"e2u11-l12", level:1, q:"Which years do historians usually give for the “first globalization”?", options:[
+      {t:"About 1450–1500", why:"These years saw the first voyages, not the fast growth of trade and migration that defines the first globalization."},
+      {t:"About 1870–1914", ok:true, why:"Right. It ended with World War I."},
+      {t:"About 1945–1990", why:"These are the years after World War II, covered in Unit 12."},
+      {t:"About 1990–2020", why:"This is the more recent wave of globalization."}
+    ]},
+    {id:"e2u11-q68", lesson:"e2u11-l12", level:1, q:"What did O’Rourke and Williamson show about prices in the first globalization?", options:[
+      {t:"Prices of goods such as wheat converged across oceans.", ok:true, why:"Right. The gap between prices in different markets fell."},
+      {t:"Prices became completely equal everywhere by 1880.", why:"Gaps narrowed; they did not disappear."},
+      {t:"Prices rose sharply because of the Suez Canal.", why:"Cheaper transport tended to lower the price gaps between markets."},
+      {t:"Prices stopped changing because of the gold standard.", why:"The gold standard stabilized exchange rates; prices still changed."}
+    ]},
+    {id:"e2u11-q69", lesson:"e2u11-l12", level:2, q:"Why did planters and colonial governments hire indentured workers from India and China in the 1800s?", options:[
+      {t:"To replace enslaved labor after abolition", ok:true, why:"Right. British colonial governments organized Indian indenture from the 1830s to 1917."},
+      {t:"Because the Chinese Exclusion Act required it", why:"That Act blocked Chinese migration to the US; it did not create indenture."},
+      {t:"Because Indian workers asked to be enslaved", why:"Indenture was a contract system, often entered under pressure. It was not slavery chosen by workers."},
+      {t:"To build the Suez Canal", why:"The canal was built in Egypt; indenture mainly supplied plantations."}
+    ]},
+    {id:"e2u11-q70", lesson:"e2u11-l12", level:2, q:"Which development most directly ended the first globalization?", options:[
+      {t:"The opening of the Suez Canal in 1869, which changed the main shipping routes", why:"The canal helped build the first globalization."},
+      {t:"World War I, which cut trade and closed borders", ok:true, why:"Right. Unit 12 continues the story."},
+      {t:"The Berlin Conference of 1884–1885", why:"That conference was part of the new imperialism, not the end of globalization."},
+      {t:"The Factory Act of 1833", why:"This was a British labor law long before the period."}
+    ]},
+    {id:"e2u11-q71", lesson:"e2u11-l12", level:3, q:"Dmitri says: “Globalization started in the 1990s with the internet.” Which response draws best on this unit?", options:[
+      {t:"He is right; there was no world trade before 1990.", why:"The unit shows world trade from 1571 and fast growth from 1870 to 1914."},
+      {t:"Globalization began in 1914 with World War I.", why:"The war ended the first globalization; it did not start it."},
+      {t:"Steamships, cables and migration made 1870–1914 a first globalization.", ok:true, why:"Right. The recent wave is one of several."},
+      {t:"Globalization is only about the internet, so earlier periods do not count.", why:"Globalization means links through trade, migration, travel and media, not only the internet."}
+    ]},
+    {id:"e2u11-q72", lesson:"e2u11-l12", level:3, q:"Lin is writing a summary of Unit 11 and wants to avoid a one-sided story. Which plan fits the unit best?", options:[
+      {t:"Tell the story only through European inventors and explorers.", why:"This leaves out most of the world’s people and the record of coercion and resistance."},
+      {t:"List every war with no causes or sources.", why:"A list of wars without causes, actors or evidence is not a historical account."},
+      {t:"Say that everyone was equally responsible for everything.", why:"The unit names specific actors and avoids both blaming whole peoples and spreading blame vaguely."},
+      {t:"Use several regions, name who decided and paid, and give ranges.", ok:true, why:"Right. These are the habits the whole unit practiced."}
+    ]}
   ]
 });

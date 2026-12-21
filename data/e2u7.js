@@ -1,2566 +1,1725 @@
-/* Social Science Primers · International Relations Unit 7 · Cooperation, law and the global economy */
+/* Social Science Primers · Geography primer, Unit 3 (display Unit 7) · People: population, cities and movement (Dec 2026: 12 lessons, one idea each) */
 ICA.addUnit({
-  id:"e2u7", track:"e2", n:7, title:"Cooperation, law and the global economy", icon:"🤝",
-  blurb:"How states cooperate without a world government. You will meet the United Nations, regional organizations, international law and its courts, human rights and the responsibility to protect. Then you will look at the rules and arguments behind trade, money and development.",
+  id:"e2u7", track:"e2", n:7, title:"People: population, cities and movement", icon:"🏙️",
+  blurb:"Twelve lessons on where people are, how their numbers change and how they move. Learn how countries count people, what the UN’s latest figures say about world population, and how to measure density, births, deaths and growth. Read fertility rates, the demographic transition and population pyramids. Then weigh the debates about population, see migration through a geographer’s eyes, and study how cities grow and how they are organized inside.",
   goals:[
-    "Explain what the United Nations is and is not, how its main organs work, and why the Security Council veto is debated",
-    "Compare regional groups such as the EU, the African Union, ASEAN, Mercosur and the Pacific Islands Forum, and say why they differ",
-    "Name the sources of international law, tell treaties from custom, and explain why states usually comply without a world police",
-    "Tell the two world courts apart, and describe human rights and the responsibility to protect fairly",
-    "Explain comparative advantage, tariffs and the WTO, exchange rates, the IMF and the World Bank, and debt crises",
-    "Compare three views of who gains from the world economy, and read development and aid figures with care"
+    "Explain how countries count people with censuses, registers, surveys and estimates. Say who is often missed",
+    "Describe how the world’s population has grown, with dated UN figures. Work out density, birth and death rates, growth and doubling time",
+    "Explain fertility and the replacement level. Use the demographic transition model and know its limits. Read population pyramids from many regions",
+    "Describe the main debates about population fairly. Name the governments that forced birth policies on people, where the record shows it",
+    "Use push and pull, distance decay and Ravenstein’s ideas to explain where people move. Explain how cities grow, how “urban” is defined and how cities are laid out"
   ],
   read:[
-    {book:"eir", where:"Chapter 5 “International Law” (Knut Traisbach), Chapter 6 “International Organisations” (Shazelina Z. Abidin), Chapter 8 “Global Political Economy” (Günter Walzenbach), Chapter 10 “Global Poverty and Wealth” (James Arvanitakis & David J. Hornsby) and Chapter 11 “Protecting People” (Alex J. Bellamy)", note:"Short chapters that assume some background. Read each one after the matching lesson: the lessons build the basics first. The reading is extra."},
-    {book:"ospol", where:"Chapter 15 “International Law and International Organizations” and Chapter 16 “International Political Economy”", note:"A gentler textbook treatment with many examples. Section numbers are given in each lesson."}
+    {book:"hgeog", where:"Chapter 2 “Population and Health” (sections 2.2–2.7), Chapter 3 “Migration” (sections 3.2–3.4) and Chapter 12 “Human Settlements” (sections 12.3 “Urbanization” and 12.4 “Urban Patterns”)", note:"The free human geography textbook for this primer. Read each section after the matching lesson. Its examples are mostly from North America and Europe; the lessons add examples from other regions and newer UN figures."},
+    {book:"soc", where:"Chapter 20 “Population, Urbanization, and the Environment”, sections 20.1 “Demography and Population” and 20.2 “Urbanization”", note:"The sociology view of the same topics, already used in Unit 4 of the Social Science Primers."}
   ],
   lessons:[
-  /* ===================== LESSON 1 · The UN: a club with a rulebook ===================== */
-  {id:"e2u7-l1", title:"The United Nations: a club with a rulebook", minutes:85,
-   hook:{q:"The United Nations began in 1945 with 51 member states. About how many does it have today?", options:["About 110","About 150","193","About 250"], answer:2, reveal:"**193.** Most of today’s members were colonies, or parts of other states, in 1945. South Sudan became the 193rd member in 2011. A state joins when the Security Council recommends it and the General Assembly agrees by a two-thirds vote. This lesson explains what the UN is, what its rulebook says, and what its main parts do."},
+  /* ===================== LESSON 1 · Counting people ===================== */
+  {id:"e2u7-l1", title:"Counting people: censuses, registers and estimates", minutes:80,
+   hook:{q:"In 2022 Bangladesh counted its people in a national census. A check afterward found that some people had been missed. By how much did the official total change?", options:["It did not change, because a published census total is final","It fell by about 1 million, because some people were counted twice","It rose by about 4.7 million, from 165.1 to 169.8 million","It roughly doubled, from about 165 million to over 300 million"], answer:2, reveal:"**It rose by about 4.7 million.** The Bangladesh Bureau of Statistics first reported 165.1 million people. A separate check found that about 2.75% of people had been missed, so the adjusted total became 169.8 million. Every count misses someone. This lesson shows how countries count people and how they find and fix the gaps."},
    goals:[
-     "Explain why the UN was created and why it is not a world government",
-     "Use the three principles of Article 2 of the UN Charter to judge simple cases",
-     "Name the six main organs and say what each one does",
-     "Tell a binding decision from a recommendation, and work out a General Assembly vote"
+     "Say what the Geography primer’s Unit 7 covers and how it links to earlier units",
+     "Explain how a census, a population register and a sample survey each count people",
+     "Correct a census count using the result of a post-enumeration survey",
+     "Explain why some groups are often missed and why population numbers are estimates"
    ],
    learn:[
-    {h:"A club with a rulebook", body:[
-      {lead:"Picture a residents’ association for a huge apartment building. Every apartment is independent, and nobody is the landlord. But the residents have signed a shared rulebook, meet in one hall and run some shared services."},
-      "That is roughly what the **[[united-nations|United Nations]]** (UN) is. It is an [[intergovernmental-organization|intergovernmental organization]]: its members are [[state|states]], not people. Its rulebook is the **[[un-charter|UN Charter]]**, a treaty signed in San Francisco on **June 26, 1945**. A treaty is a written agreement between states that binds them under international law (Lesson 5 explains treaties). The Charter came into force on **October 24, 1945**, now celebrated as United Nations Day.",
-      "The UN was built after the Second World War, and after a failure. The **League of Nations** (founded in 1920) had not stopped aggression in the 1930s. Japan invaded Manchuria in 1931, and Italy invaded Ethiopia in 1935. The United States never joined the League, and several powers left it. The UN’s designers wanted an organization that the great powers would join and stay in.",
-      "Article 1 of the Charter lists the UN’s purposes:",
-      {list:[
-        "keep international peace and security;",
-        "build friendly relations based on equal rights and the [[self-determination]] of peoples;",
-        "cooperate on economic, social and humanitarian problems, and promote human rights."
-      ]}
+    {h:"The census too big to count by hand", body:[
+      {lead:"In 1880, the United States counted its people. Then the slow part began."},
+      "Clerks in Washington sorted and added up the answers by hand. The Census Office was collecting more data than it could tabulate, and the results took years to publish.",
+      "A young engineer named Herman Hollerith had an idea. Each person’s answers could be punched as holes in set places on a card. An electric machine could then read the holes and count them.",
+      "The Census Office used Hollerith’s machines for the 1890 census. According to the Census Bureau, it published the 1890 results 18 months sooner than those of 1880.",
+      "Hollerith’s company later became part of IBM. So one root of modern computing is a very old question: how many people are there?",
+      "The question is still hard today: how do you count everyone, quickly and fairly? This lesson shows how countries do it, and who is still missed."
     ]},
-    {h:"Three principles in Article 2", body:[
-      "Article 2 sets the rules that members promise to follow. Three of them matter most for this unit.",
-      {list:[
-        "**Sovereign equality** (2.1): every member is legally equal, whatever its size. This builds on the idea of [[sovereignty]] from Unit 5: each state has the final say over its own territory.",
-        "**No threat or use of force** against another state’s territory or independence (2.4). The Charter names two exceptions. One is self-defense against an armed attack (Article 51). The other is force that the Security Council authorizes.",
-        "**Non-intervention** (2.7): the UN may not interfere in a state’s own internal business. The exception is action ordered by the Security Council."
-      ]},
-      {key:"The UN is not a world government. It has no army of its own, it can’t tax anyone, and it can only do what its member states allow. In the language of {{anarchy-ir}}, it works inside anarchy rather than ending it."},
-      {h:"Your turn 1"},
-      "Use Article 2 and its two exceptions. In your notes, write **allowed** or **not allowed** for each invented case, with the reason. The answers are at the start of the next part.",
-      {ol:[
-        "Country A’s army is attacked across the border, and A fights back to defend itself.",
-        "Country B sends troops into its neighbor because the neighbor insulted B’s leader.",
-        "The Security Council authorizes force to stop an invasion, and Country C sends planes.",
-        "Country D invades its neighbor to collect an unpaid debt."
-      ]}
+    {h:"Why count people?", body:[
+      {lead:"Before a government can plan a school, it needs to know how many children will need a seat."},
+      "The same is true for hospitals, buses, water pipes and vaccines. Election seats are often shared out by population too. So are many budgets. A town that is counted as 40,000 people when it really has 50,000 may get too few teachers and too few doctors.",
+      "**Population geography** studies how many people there are, where they are and how those numbers change. It asks the geographer’s question: why here and not there? To answer it, we first need numbers we can trust.",
+      "This is Unit 7 of the Social Science Primers, the third unit of the Geography primer. Unit 5 explained maps, scale and place. Unit 6 covered climate, landforms and natural hazards. This unit is about people: how they are counted, how their numbers grow, where they move and how cities form. Unit 8 turns to resources and the environment.",
+      {table:[["Lessons","Main question"],["1–2","How do we count people, and how fast is the world’s population growing?"],["3–4","Where do people live, and how do births and deaths change numbers?"],["5–7","Why are families getting smaller, and what do population pyramids show?"],["8","What are the big debates about population?"],["9","Why do people move, and how far?"],["10–11","How do cities grow, and how are they organized inside?"],["12","How do we put it all together?"]]},
+      "You may have met some of these ideas before. Unit 4 of the Social Science Primers introduced {{demography}} from a sociology view. International Studies, Units 19–22, explain migration in depth. This unit adds the geographer’s view: place, distance and pattern."
     ]},
-    {h:"The six main organs", body:[
-      "**Answers to Your turn 1.** (1) Allowed: self-defense against an armed attack (Article 51). (2) Not allowed: an insult is not an armed attack. (3) Allowed: force authorized by the Security Council. (4) Not allowed: using force to collect a debt is exactly what Article 2.4 bans.",
-      "The Charter (Article 7) sets up six main bodies, called **principal organs**. Five are in New York. The court is in The Hague, in the Netherlands.",
-      {fig:'<svg viewBox="0 0 340 352"><rect class="d-panel" x="10" y="8" width="320" height="40" rx="8" stroke-width="2"/><text x="170" y="26" text-anchor="middle">UN Charter (1945)</text><text class="s" x="170" y="41" text-anchor="middle">sets up all six organs (Article 7)</text><rect class="d-lup" x="10" y="64" width="155" height="76" rx="8" stroke-width="2"/><text x="87" y="88" text-anchor="middle">General Assembly</text><text class="s" x="87" y="106" text-anchor="middle">all 193 members</text><text class="s" x="87" y="122" text-anchor="middle">one state, one vote</text><rect class="d-rose" x="175" y="64" width="155" height="76" rx="8" stroke-width="2"/><text x="252" y="88" text-anchor="middle">Security Council</text><text class="s" x="252" y="106" text-anchor="middle">15 members, 5 permanent</text><text class="s" x="252" y="122" text-anchor="middle">decisions can bind all</text><rect class="d-gold" x="10" y="154" width="155" height="76" rx="8" stroke-width="2"/><text x="87" y="178" text-anchor="middle">Secretariat</text><text class="s" x="87" y="196" text-anchor="middle">international staff, led</text><text class="s" x="87" y="212" text-anchor="middle">by the Secretary-General</text><rect class="d-sage" x="175" y="154" width="155" height="76" rx="8" stroke-width="2"/><text x="252" y="178" text-anchor="middle">ECOSOC</text><text class="s" x="252" y="196" text-anchor="middle">54 members: economic</text><text class="s" x="252" y="212" text-anchor="middle">and social cooperation</text><rect class="d-soft" x="10" y="244" width="155" height="76" rx="8" stroke-width="2"/><text x="87" y="268" text-anchor="middle">Court of Justice</text><text class="s" x="87" y="286" text-anchor="middle">15 judges, The Hague</text><text class="s" x="87" y="302" text-anchor="middle">disputes between states</text><rect class="d-ink" x="175" y="244" width="155" height="76" rx="8" stroke-width="1.5" stroke-dasharray="5 4" fill="none"/><text x="252" y="268" text-anchor="middle">Trusteeship Council</text><text class="s" x="252" y="286" text-anchor="middle">oversaw trust territories</text><text class="s" x="252" y="302" text-anchor="middle">suspended since 1994</text><text class="s" x="170" y="342" text-anchor="middle">Dashed: still in the Charter, no longer active.</text></svg>', alt:"The UN Charter at the top sets up six organs. The General Assembly has all 193 members, one vote each. The Security Council has 15 members, 5 of them permanent, and its decisions can bind all. The Secretariat is led by the Secretary-General. ECOSOC has 54 members. The International Court of Justice has 15 judges in The Hague. The Trusteeship Council is shown dashed because it suspended work in 1994.", cap:"The UN’s six principal organs. Only the Security Council can make decisions that bind every member."}
+    {h:"The census: counting everyone at one time", body:[
+      "A [[census]] is an official count of a whole population at one time. Trained workers, called enumerators, visit every home or ask people to answer online or on paper. The census usually also asks about age, sex, education, work, housing and where people were born.",
+      "The UN recommends that countries hold a census at least once every ten years. Most countries do so in or near years ending in 0 or 1. The rounds are named after the decade, so the censuses held between 2015 and 2024 belong to the “2020 round”.",
+      {fig:'<svg viewBox="0 0 340 330"><defs><marker id="e2u7-l1-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 z"/></marker></defs><rect class="d-sage" x="10" y="10" width="100" height="78" rx="8" stroke-width="2"/><text x="60" y="34" text-anchor="middle">Census</text><text class="s" x="60" y="54" text-anchor="middle">everyone,</text><text class="s" x="60" y="70" text-anchor="middle">every ~10 years</text><rect class="d-gold" x="120" y="10" width="100" height="78" rx="8" stroke-width="2"/><text x="170" y="34" text-anchor="middle">Registers</text><text class="s" x="170" y="54" text-anchor="middle">births, deaths,</text><text class="s" x="170" y="70" text-anchor="middle">moves, all year</text><rect class="d-lup" x="230" y="10" width="100" height="78" rx="8" stroke-width="2"/><text x="280" y="34" text-anchor="middle">Surveys</text><text class="s" x="280" y="54" text-anchor="middle">a sample,</text><text class="s" x="280" y="70" text-anchor="middle">more detail</text><path class="d-ink" d="M60 88 L150 140" stroke-width="2" marker-end="url(#e2u7-l1-ar)" fill="none"/><path class="d-ink" d="M170 88 L170 138" stroke-width="2" marker-end="url(#e2u7-l1-ar)" fill="none"/><path class="d-ink" d="M280 88 L190 140" stroke-width="2" marker-end="url(#e2u7-l1-ar)" fill="none"/><rect class="d-panel" x="40" y="146" width="260" height="70" rx="8" stroke-width="2"/><text x="170" y="172" text-anchor="middle">Statistics office</text><text class="s" x="170" y="192" text-anchor="middle">checks, corrects and combines</text><text class="s" x="170" y="208" text-anchor="middle">the sources</text><path class="d-ink" d="M170 216 L170 250" stroke-width="2" marker-end="url(#e2u7-l1-ar)" fill="none"/><rect class="d-rose" x="40" y="256" width="260" height="64" rx="8" stroke-width="2"/><text x="170" y="282" text-anchor="middle">Population estimates</text><text class="s" x="170" y="302" text-anchor="middle">national figures, then UN figures</text></svg>', alt:"Three boxes at the top. The census counts everyone about every ten years. Registers record births, deaths and moves all year. Surveys ask a sample in more detail. Arrows from all three go down to a statistics office that checks, corrects and combines the sources. An arrow then goes down to population estimates: national figures, then UN figures.", cap:"Three main sources of population data. Every published population figure is an estimate built from them."},
+      "A census is the most complete source, but it is also slow and expensive. It needs maps of every street and village, thousands of enumerators and years of planning. Some countries cannot hold one on time because of cost, conflict or political disputes. Nigeria, for example, held its last national census in 2006. Its newer population figures are estimates and projections.",
+      "Hollerith’s machines (see the opening) made the counting stage much faster. Today many countries go further: people can answer online, and computers process the answers as they arrive.",
+      {ex:"Bangladesh held its census in June 2022. The first report gave **165.1 million** people.\n1. A separate team from the Bangladesh Institute of Development Studies then visited a sample of areas again. This is a **post-enumeration survey**.\n2. It found a net undercount of about **2.75%**: more people were missed than were counted twice.\n3. The Bangladesh Bureau of Statistics adjusted the total to **169.8 million**.\n4. Check: 169.8 − 165.1 = 4.7 million. And 4.7 ÷ 169.8 ≈ 2.8%, close to the 2.75% found (the published figures are rounded).\nThe lesson: the first count is a starting point. Good statistics offices test it and publish the correction.", label:"Example: correcting a census"}
     ]},
-    {h:"What each organ does", body:[
-      {table:[
-        ["Organ","Who sits on it","What it does"],
-        ["[[general-assembly|General Assembly]]","All 193 members, one vote each","Debates, recommends, approves the budget and elects members of other organs"],
-        ["[[security-council|Security Council]]","15 members: 5 permanent, 10 elected for two years","In charge of peace and security; can order sanctions or allow force. Any one of the 5 permanent members can block a decision with a **veto** (Lesson 2)"],
-        ["Secretariat","International staff","Runs the UN day to day; led by the [[un-secretary-general|Secretary-General]]"],
-        ["Economic and Social Council (ECOSOC)","54 members elected by the Assembly","Coordinates economic, social and environmental work"],
-        ["[[international-court-of-justice|International Court of Justice]] (ICJ)","15 judges elected for nine years","Settles legal disputes between states; gives advisory opinions"],
-        ["Trusteeship Council","The five permanent Council members","Supervised territories on the way to self-rule; suspended in 1994"]
-      ]}
+    {h:"Registers and vital statistics", body:[
+      "A second source works all year round. A [[population-register]] is an official list of residents that is updated whenever someone is born, dies or moves. In Denmark, Finland, Norway and Sweden, registers are so complete that the census is made from them. No enumerators need to knock on doors. This is called a **register-based census**. The Netherlands runs a “virtual census” that combines its registers with existing surveys.",
+      "Most countries keep at least **[[vital-registration|civil registration and vital statistics]]**. That means the official recording of births, deaths and marriages. A birth certificate is your own entry in this system. When registration is complete, a country knows its births and deaths every year, as well as every ten years.",
+      "But registration is not complete everywhere. In some places a birth certificate costs money, or the office is far away. Then many births and deaths are never recorded. Statisticians must estimate them from surveys instead.",
+      {tip:"Registers and censuses answer different questions. A register shows changes over the year. A census gives a full picture of one moment, with many details about each household."}
     ]},
-    {h:"The Court and the Trusteeship Council", body:[
-      "The ICJ’s **judgments** bind the states in the case. Its **advisory opinions** answer legal questions from UN bodies. They are not binding as such, but they carry great legal weight. Lesson 6 looks at the Court more closely.",
-      "The Trusteeship Council oversaw “trust territories” such as Tanganyika, Togoland and Western Samoa as they moved toward self-rule. When Palau, the last one, became independent in 1994, the council suspended its work. Its story is part of {{decolonization}}."
+    {h:"Surveys and estimates", body:[
+      "A **sample survey** asks a smaller group of households, chosen at random, many detailed questions. The international Demographic and Health Surveys (DHS) program, for example, has run surveys in more than 90 countries since 1984. They ask about births, child deaths, contraception and health. Surveys are cheaper than a census and can ask more questions. But they describe a sample, so their results have a margin of error.",
+      "Between censuses, statistics offices produce **population estimates**. They start from the last census. Then they add births, subtract deaths and add net migration, year by year. This is called the **component method**, because it uses the three components of change. Lesson 4 shows the arithmetic.",
+      "Global figures are estimates too. The UN Population Division publishes *World Population Prospects* (WPP), which combines censuses, registers and surveys from every country. The latest edition, **WPP 2024**, covers 237 countries and areas. When this unit gives a world figure, it comes from WPP 2024 unless it says otherwise.",
+      "An estimate describes the past or the present. A [[population-projection]] describes the future. It shows what will happen *if* certain assumptions about births, deaths and migration hold. Projections are not predictions; Lesson 2 explains the difference."
     ]},
-    {h:"The General Assembly: one state, one vote", body:[
-      "The General Assembly is the most representative body. Tuvalu’s vote counts the same as India’s. But most of its resolutions are **recommendations**. They can carry great political weight, and some have shaped international law, but they do not bind states.",
-      "The exception is the UN’s own business, such as the budget. Members must pay what the Assembly decides (Article 17).",
-      "How many votes does a resolution need? Under Article 18, “important questions” need **two-thirds of the members present and voting**. Examples are recommendations on peace and security, elections to other organs and the budget. Other questions need a simple majority. A state that **abstains** (is present but votes neither yes nor no) does not count as “voting”. Many resolutions pass without any vote, by consensus.",
-      {ex:"A resolution on an important question gets 120 yes votes, 30 no votes and 40 abstentions.\nThe states “present and voting” are 120 + 30 = 150. The abstentions are left out.\nTwo-thirds of 150 is 100. It got 120 yes votes, so it passes.\nShare of yes votes: 120 ÷ 150 × 100 = 80%.", label:"Example: an Assembly vote (invented figures)"},
-      {h:"Your turn 2"},
-      "Another invented resolution on an important question gets **141** yes votes, **7** no votes and **32** abstentions. Work out the share of yes votes among those voting. Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. Tap A1, type `=141+7` and tap **Enter**. Expected: **148**. In A2 type `=141/A1*100`. Round to one decimal place. Always start with `=`. Tap **Back to the lesson** to return. Then write in your notes: does it pass, and does it bind the states? The answer is at the start of the next part.",
-      {lab:"practice", t:"Your turn 2: a General Assembly vote (practice sheet)"}
+    {h:"Where is each person counted?", body:[
+      "A census must decide **where** to count each person. This matters to geographers, because it decides which town or region gets each person in the totals.",
+      "There are two main approaches. A **de facto** count records people where they are on census night, including visitors and travelers. A **de jure** count records people at their **usual residence**, the place where they normally live, even if they are away that night. Most countries now use usual residence, often defined as the place where a person has lived, or plans to live, for at least six or twelve months.",
+      {ex:"Tomás normally lives in a mountain town. On census night he is working in the capital for two weeks.\nA **de facto** census counts him in the capital.\nA **de jure** census counts him in his town.\nNow imagine 30,000 seasonal workers like him. Under a de facto count, the capital looks bigger and the mountain region smaller than they usually are.", label:"Example: one person, two places"},
+      "Students, soldiers, prisoners and people in care homes raise similar questions. Each statistics office publishes its rules. When you compare two countries, check that they count in the same way."
     ]},
-    {h:"The Secretariat and the wider UN family", body:[
-      "**Answer to Your turn 2.** A2 shows **95.27…**, about **95.3%**. That is more than two-thirds (about 66.7%), so it passes. It is still a recommendation: it does not legally bind the states.",
-      "The **Secretariat** is the UN’s staff. The [[un-secretary-general|Secretary-General]] leads it. The General Assembly appoints the Secretary-General when the Security Council recommends someone (Article 97). By custom, a term lasts five years. The job carries moral authority. Under Article 99, the Secretary-General can bring any threat to peace to the Security Council’s attention. But the Secretary-General can’t command states.",
-      "“The UN” often means the whole **UN system**, which is much bigger than the six organs:",
-      {list:[
-        "**Funds and programs** set up by the UN itself. Examples are UNICEF (for children), the UN Development Programme (UNDP), the World Food Programme (WFP) and the UN refugee agency (UNHCR).",
-        "**[[specialized-agency|Specialized agencies]]**: separate organizations with their own members, budgets and governing bodies, linked to the UN by agreements. Examples are WHO (health), the ILO (work) and UNESCO (education, science and culture). The [[imf|IMF]] and the [[world-bank|World Bank]] are agencies too (Lesson 10)."
-      ]},
-      "Some agencies are older than the UN. The International Telecommunication Union (ITU) dates from 1865, and the Universal Postal Union (UPU) from 1874. They touch daily life in small ways. A postcard crosses borders under UPU rules. Phones and satellites share radio frequencies coordinated through the ITU.",
-      {tip:"When a news story says “the UN said…”, ask which part of the UN. Was it the Secretary-General, the Security Council, the General Assembly, an agency like WHO, or an independent expert? They have very different powers."},
-      {h:"Your turn 3"},
-      "Read four invented headlines. In your notes, write which part of the UN acted, and whether the decision **binds** states or is **advice or a recommendation**. The answers are at the start of the next part.",
-      {ol:[
-        "“UN health body issues new guidance on a virus.”",
-        "“UN Council orders arms embargo on Country X under Chapter VII.”",
-        "“UN members vote 150–10 to call for a ceasefire.”",
-        "“UN chief warns Council of growing threat in region.”"
-      ]}
+    {h:"Who gets missed, and why it matters", body:[
+      "Every count misses someone. The people most often missed are not random. Census offices around the world report similar hard-to-count groups:",
+      {list:["**Very young children**, especially babies, who parents sometimes leave off the form","**People without a fixed home**, such as homeless people or nomadic herders","**People who fear officials**, such as migrants without legal status","**People in remote or unsafe areas**, such as mountain villages or conflict zones","**People in crowded or informal housing**, where addresses are unclear"]},
+      "When a group is undercounted, it can lose services and political voice. That is why many offices run post-enumeration surveys, use local guides and print forms in several languages.",
+      "Counts can also become political. Where seats or money follow population, groups may push for higher figures for their region. In Nigeria, the 1973 census results were cancelled after disputes, and later counts were also argued over. Census questions about ethnicity, religion or language can be sensitive for the same reason. Statistics offices try to protect their independence so that the numbers are trusted.",
+      {key:"Every population figure is an estimate. Ask who counted, when, how, and who might be missing."}
+    ]},
+    {h:"Where you’ll see this", body:[
+      "Census data and the questions in this lesson reach you in several ways.",
+      {table:[["Where","Who runs it","What it does"],["**Online census forms**","National statistics offices","In the 2020 US census, every household could answer online for the first time, according to the Census Bureau. Many other countries now offer online forms too."],["**Population clocks**","For example, the US Census Bureau’s Population Clock","Shows a running figure for the US population. It is an estimate built with the component method, not a live count of people."],["**Maps and apps**","Companies and public agencies","When a map app or website gives a town’s population, the figure usually comes from a census or an estimate based on one."]]},
+      "Whenever you see a population figure, ask the questions from this lesson: who counted, when, how, and who might be missing?"
     ]},
     {h:"Common misconceptions", body:[
-      "**Answers to Your turn 3.** (1) WHO, a specialized agency: advice. (2) The Security Council: binding (Lesson 2 explains Chapter VII). (3) The General Assembly: a recommendation. (4) The Secretary-General, using Article 99: a warning, not a decision.",
-      {list:[
-        "“**The UN ordered…**” Usually only the Security Council can order. The Assembly and the agencies recommend, advise or help.",
-        "“**The Secretary-General runs the world.**” The Secretary-General runs the UN’s staff and has moral authority. But the Secretary-General can’t give orders to states.",
-        "“**The UN failed, so it is useless.**” Its failures are real and well documented (Lesson 8). But some of its bodies also do work that rarely makes headlines, from vaccine programs to air safety rules. A fair judgment asks: which body, at what task, compared with what?"
-      ]},
-      {key:"Realists see the UN as a stage where great powers act. {{liberalism-ir|Liberals}} see an institution that makes cooperation cheaper. {{constructivism|Constructivists}} see a place where norms such as self-determination spread. Each lens, from Unit 6, notices something real."}
+      {table:[["Misconception","Closer to the truth"],["A census counts everyone perfectly.","Every census misses some people and counts others twice. Post-enumeration surveys measure the error, and offices adjust for it."],["Every country holds a census every ten years.","The UN recommends it, but some countries delay for years because of cost, conflict or political disputes."],["Population figures between censuses are guesses.","They are estimates built carefully from the last census plus registered births, deaths and migration."],["A projection tells us what will happen.","A projection shows what would happen if its assumptions held. The future can differ."]]}
     ]},
     {h:"Key terms", body:[
-      "Here are the main terms from this lesson, with short definitions. Tap a term to open its full glossary entry.",
-      {terms:["united-nations","un-charter","general-assembly","security-council"]}
-    ]},
-    {h:"More key terms", body:[
-      "The rest of this lesson’s main terms. Tap a term to open its full glossary entry.",
-      {terms:["un-secretary-general","specialized-agency","international-court-of-justice","advisory-opinion"]}
+      {terms:["census","population-register","vital-registration","post-enumeration-survey","usual-residence","population-projection"]}
     ]}
    ],
    try:[
-    {id:"e2u7-l1-x1", after:1, type:"mcq", q:"Article 2 of the Charter bans the threat or use of force against other states. Which situation does the Charter itself accept as an exception?", options:[
-      {t:"A state defends itself against an armed attack, or uses force authorized by the Security Council", ok:true, why:"Right. Article 51 keeps the right of self-defense against an armed attack, and Chapter VII lets the Security Council authorize force. Those are the two exceptions the Charter names."},
-      {t:"A state uses force because the General Assembly passed a resolution that criticizes its neighbor", why:"General Assembly resolutions are recommendations. The Charter gives the Assembly no power to authorize force against a state."},
-      {t:"A state using force to collect an unpaid debt from another state", why:"Using force to collect debts is exactly the kind of force Article 2.4 forbids; it is not an exception."},
-      {t:"Any state using force as long as it informs the Secretary-General first", why:"Telling the Secretary-General doesn’t make force lawful. The Secretary-General has no power to allow force at all."}
-    ]},
-    {id:"e2u7-l1-x2", after:3, type:"match", q:"Match each UN organ with what it does.", pairs:[
-      ["General Assembly","Every member has one vote; it debates, recommends and approves the budget","All 193 members sit in the Assembly with equal votes, and most of its resolutions are recommendations."],
-      ["Security Council","Can make decisions that bind every member on peace and security","Under Article 25, members agree to carry out the Council’s decisions."],
-      ["Secretariat","International staff who run the UN day to day","Led by the Secretary-General, the Secretariat is the UN’s administration."],
-      ["International Court of Justice","Settles legal disputes between states","The ICJ in The Hague hears cases between states, not individuals."],
-      ["Trusteeship Council","Supervised territories moving toward self-rule, now suspended","It suspended work in 1994 when Palau, the last trust territory, became independent."]
-    ]},
-    {id:"e2u7-l1-x9", after:5, type:"number", q:"An invented General Assembly resolution on an important question gets 90 yes votes, 50 no votes and 50 abstentions. What percentage of the members present and voting said yes? Round to one decimal place.", answer:64.3, tol:0.1, unit:"%", why:"Abstentions don’t count as voting, so those voting are 90 + 50 = 140. Then 90 ÷ 140 × 100 = **64.3%**. That is less than two-thirds (66.7%), so the resolution **fails**, even though more states voted yes than no.", wrongs:[
-      {v:47.4, tol:0.1, why:"That divides by 190, which counts the abstentions. Under Article 18, abstaining states are not “present and voting”, so divide by 90 + 50 = 140."},
-      {v:35.7, tol:0.1, why:"That is the share of **no** votes (50 ÷ 140). The question asks for the yes share: 90 ÷ 140."},
-      {v:180, tol:0.5, why:"That divides 90 by 50. The yes share is yes votes divided by everyone voting: 90 ÷ (90 + 50) × 100."}
-    ], hint2:"Add the yes and no votes to find who is voting. Then divide the yes votes by that number and multiply by 100."},
-    {id:"e2u7-l1-x10", after:6, type:"sort", q:"Who does each job in the UN system?", buckets:["Secretary-General","General Assembly","A specialized agency"], items:[
-      {t:"Warns the Security Council about a growing threat to peace", b:0, why:"Article 99 lets the Secretary-General bring threats to the Council’s attention."},
-      {t:"Leads the UN’s international staff", b:0, why:"The Secretary-General is the UN’s chief administrative officer."},
-      {t:"Approves the budget and decides each member’s share", b:1, why:"Budget decisions are the Assembly’s, and they bind members (Article 17)."},
-      {t:"Appoints a new Secretary-General after the Council recommends one", b:1, why:"Article 97: the Assembly appoints on the Council’s recommendation."},
-      {t:"Sets international rules for sending letters and parcels", b:2, why:"The Universal Postal Union, a specialized agency, does this."},
-      {t:"Gives health guidance to governments about a new virus", b:2, why:"The World Health Organization is a specialized agency with its own members and budget."}
-    ]},
-    {id:"e2u7-l1-x8", after:7, type:"explain", q:"A headline calls the UN ‘a world government that failed’. Explain why the UN is not a world government, using what the Charter lets it do and not do.", size:"4–5 sentences", model:"The UN is an intergovernmental organization. Its members are sovereign states, bound by the Charter, a treaty. It has no army of its own. It can’t tax anyone, and it can only do what its members allow. Most General Assembly resolutions are recommendations. Article 2(7) bars the UN from interfering in matters essentially within a state’s domestic jurisdiction. Only the Security Council can take binding decisions on peace and security. Any of its five permanent members can block them with a veto. So the UN works inside anarchy rather than abolishing it.", points:["Says the UN’s members are sovereign states bound by a treaty", "Notes it has no army of its own and can’t tax", "Explains that most General Assembly resolutions are recommendations", "Explains that only the Security Council can bind, subject to the veto"]}
+    {id:"e2u7-l1-x1", after:2, type:"mcq", q:"A country’s census reported 9.6 million people. A post-enumeration survey later found a net undercount. What should a careful reader expect?", options:[
+      {t:"The adjusted total will be higher than 9.6 million.", ok:true, why:"Right. A net undercount means more people were missed than counted twice, so the corrected total goes up."},
+      {t:"The adjusted total will be lower than 9.6 million.", why:"That would follow from a net overcount. An undercount means people were missed, so the total rises."},
+      {t:"The census must be held again from the start.", why:"Offices adjust the count using the survey. They do not repeat the whole census."},
+      {t:"Nothing changes, because census results cannot be revised.", why:"Census results are often revised. Bangladesh raised its 2022 total from 165.1 to 169.8 million after its check."}]},
+    {id:"e2u7-l1-x2", after:3, type:"sort", q:"Which data source does each description fit best?", buckets:["Census","Population register","Sample survey"], items:[
+      {t:"Enumerators try to reach every household in the country in one month.", b:0, why:"A full count at one time is a census."},
+      {t:"A new baby is added to the official list the week she is born.", b:1, why:"Continuous recording of births, deaths and moves is a register."},
+      {t:"8,000 randomly chosen households answer 200 questions about health.", b:2, why:"A random sample with many detailed questions is a survey."},
+      {t:"Finland produces its census figures without any door-to-door counting.", b:1, why:"Finland uses a register-based census: the figures come from the register."},
+      {t:"Results come with a margin of error because not everyone was asked.", b:2, why:"Only samples have a margin of error from sampling."},
+      {t:"It happens in most countries about once every ten years.", b:0, why:"The UN recommends a census at least every ten years."}]},
+    {id:"e2u7-l1-x3", after:3, type:"number", q:"A census counts 4.8 million people in a region. The post-enumeration survey finds that 4% of the region’s real population was missed (and nobody was counted twice). What is the corrected population, in millions?", answer:5.0, tol:0.005, unit:"million", why:"The 4.8 million counted are the 96% who were not missed. So the real total is 4.8 ÷ 0.96 = **5.0 million**. Check: 4% of 5.0 million is 0.2 million, and 5.0 − 0.2 = 4.8.", wrongs:[{v:4.992, tol:0.002, why:"You added 4% of the counted figure (4.8 × 1.04). But the 4% is a share of the real population, which is larger. Divide by 0.96 instead."},{v:4.608, tol:0.002, why:"You subtracted 4%. An undercount means people were missed, so the real figure is higher, not lower."},{v:0.192, tol:0.002, why:"That is 4% of 4.8 million, the number missed if the 4% applied to the count. The question asks for the corrected total."}], hint2:"The people counted are 100% − 4% = 96% of the real population."},
+    {id:"e2u7-l1-x4", after:4, type:"mcq", q:"A news story says: “The country’s population will be 61 million in 2050.” Which wording would describe a UN projection more accurately?", options:[
+      {t:"“The UN’s medium scenario projects about 61 million in 2050, if its assumptions about births, deaths and migration hold.”", ok:true, why:"Right. A projection is conditional. It shows what follows from stated assumptions, often with a range around it."},
+      {t:"“The census counted 61 million people in 2050.”", why:"A census counts people who are alive now. It cannot count people in a future year."},
+      {t:"“The UN has decided that the country’s population will reach 61 million, and the government must plan for exactly that number.”", why:"The UN does not decide population size. It estimates and projects."},
+      {t:"“Surveys show 61 million people live there today.”", why:"The figure is for 2050, so it is a projection, not a survey result for today."}]},
+    {id:"e2u7-l1-x5", after:6, type:"spot", q:"A city report describes its new population count. Tap the parts that should worry a careful reader.", ask:"looks like a problem", parts:["The city counted 412,000 residents. ",{t:"Forms were printed in the city’s three main languages. ", flag:false, why:"Printing forms in several languages helps more people take part. This is good practice."},{t:"Enumerators skipped the riverside settlement because it has no street addresses. ", flag:true, why:"Skipping an area with no addresses misses the people who live there. People in informal housing are often missed."},{t:"A post-enumeration survey will check a sample of areas next month. ", flag:false, why:"This is how good offices measure and correct errors."},{t:"Babies under one year were not recorded, because “they don’t need services yet”. ", flag:true, why:"Babies are often missed, and they do need services: vaccines, clinics and, soon, schools. Leaving them out is a clear error."},{t:"The final figure will be published with a note on its methods.", flag:false, why:"Publishing methods lets others judge the figure. This is good practice."}]},
+    {id:"e2u7-l1-x6", after:6, type:"explain", q:"A friend says, “Population numbers are facts. You just count the people.” Using the lesson, explain why every population figure is really an estimate.", size:"3–5 sentences", model:"Counting people is harder than it sounds. A census tries to reach everyone at one time. But it misses some groups, such as babies, homeless people and people in remote or unsafe areas. It also counts some people twice. Post-enumeration surveys measure these errors, and offices adjust the totals. Between censuses, figures are built from births, deaths and migration, which may not all be registered. So every published figure is a careful estimate, and we should ask who counted, how and who might be missing.", points:["Says a census misses some people (names a hard-to-count group)","Mentions checking and correcting, such as a post-enumeration survey","Explains that figures between censuses are built from births, deaths and migration","Concludes that published figures are estimates to read with care"]}
    ],
-   apply:{intro:"Look at the UN as it really works, using its free public websites. No account is needed.", tasks:[
-     {t:"Find three UN bodies in your everyday life", how:["Think about something you used this week: a letter or parcel, a flight, a phone call, food labels, a vaccine record.","Search for which UN agency sets or coordinates international standards for it. Examples: ITU, UPU, ICAO (flights), WHO, FAO (food).","Check on the agency’s own website what it does and who its members are."], write:"Three things you used, the agency linked to each, and what the agency does (in your own words)…"},
-     {t:"Check one “the UN said” news story", how:["Find a recent news story that says “the UN” did or said something.","Work out which part of the UN it was. Was it the Secretary-General, the Security Council, the General Assembly, an agency, or an independent expert?","Decide whether it was a binding decision, a recommendation, advice or a warning."], write:"The story… Which part of the UN… Binding, recommendation, advice or warning… How I could tell…"}
-   ], proof:"Three UN agencies linked to your daily life. One news story where you named the part of the UN that acted and said whether its decision binds."},
-   read:[
-     {book:"eir", where:"Chapter 6 “International Organisations” (Shazelina Z. Abidin)", note:"Read it after Lesson 2: it adds why states create international organizations and how much independence they have."},
-     {book:"ospol", where:"Section 15.1 “The Problem of Global Governance” and Section 15.3 “The United Nations and Global Intergovernmental Organizations (IGOs)”", note:"A gentle overview of the UN’s structure with more examples."}
-   ]
+   apply:{intro:"These tasks help you see how your own country, or any country you choose, counts its people. They use free official websites. You never need to share where you live.",
+    tasks:[
+     {t:"Find a country’s latest census", how:["Choose any country. Search for its national statistics office (for example, “national statistics office” plus the country’s name).","Find the year of its most recent census and the total population it counted.","Look for any note on how the count was checked, such as a post-enumeration survey, and whether the total was adjusted."], write:"Country… statistics office… census year… total counted… was it checked or adjusted? how…"},
+     {t:"Compare a national figure with the UN figure", how:["Open the UN’s World Population Prospects data portal (population.un.org/wpp) and find the same country.","Note the UN’s estimate for the census year and compare it with the national census total.","Write one sentence on why the two might differ (date in the year, adjustments, definitions)."], write:"National figure… UN figure for the same year… difference… a possible reason…"},
+     {t:"List the hard-to-count groups", how:["Think about one country or region you know well.","List three groups of people who might be hard to count there, and why.","For each group, suggest one way a statistics office could reach them."], write:"Group 1… why… how to reach them… Group 2… Group 3…"}
+    ],
+    proof:"Notes on one country’s latest census, including any correction. A comparison of the national and UN figures with a possible reason for the difference. Three hard-to-count groups, each with an idea for reaching them."},
+   read:[{book:"hgeog", where:"Chapter 2 “Population and Health”, sections 2.1 “Introduction” and 2.2 “Thinking about Population”", note:"Read it after this lesson for the textbook’s introduction to population geography."},{book:"soc", where:"Chapter 20, section 20.1 “Demography and Population”", note:"A short sociology view of how population is studied."}],
+   sources:[{t:"United Nations (2017), Principles and Recommendations for Population and Housing Censuses, Revision 3 (ST/ESA/STAT/SER.M/67/Rev.3), UN Statistics Division", url:"https://unstats.un.org/unsd/demographic-social/Standards-and-Methods/files/Principles_and_Recommendations/Population-and-Housing-Censuses/Series_M67rev3-E.pdf"},{t:"Baffour, B., King, T. & Valente, P. (2013), The Modern Census: Evolution, Examples and Evaluation, International Statistical Review 81(3)", url:"https://doi.org/10.1111/insr.12036"},{t:"O’Hare, W. P. (2015), The Undercount of Young Children in the U.S. Decennial Census, SpringerBriefs in Population Studies, Springer", url:"https://doi.org/10.1007/978-3-319-18917-8"},{t:"Obono, O. & Omoluabi, E. (2014), Technical and political aspects of the 2006 Nigerian population and housing census, African Population Studies 27(2)", url:"https://doi.org/10.11564/27-2-472"},{t:"National Population Commission of Nigeria, Census enumeration: history of censuses in Nigeria", url:"https://nationalpopulation.gov.ng/census-enumeration"},{t:"Bangladesh Sangbad Sangstha (Feb 6, 2023), PEC report of census: country’s total population stands at 16,98,28,911 (BIDS and BBS release)", url:"https://www.bssnews.net/news/109279"},{t:"UN DESA Population Division (2024), World Population Prospects 2024: Summary of Results (Key Messages)", url:"https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf"},{t:"US Census Bureau (2016), History and the Census: Herman Hollerith and Mechanical Tabulation", url:"https://www.census.gov/about/history/stories/monthly/2016/january-2016.html"}]
   },
-  /* ===================== LESSON 2 · The Security Council, the veto and reform ===================== */
-  {id:"e2u7-l6", title:"The Security Council, the veto and UN reform", minutes:85,
-   hook:{q:"The UN Charter still names five permanent members of the Security Council. Two of the names in that text no longer match the governments that hold the seats. Which two?", options:["The “Republic of China” and the “Union of Soviet Socialist Republics”","France and the United Kingdom","The United States and India","None: the text is updated every time a government changes"], answer:0, reveal:"**The Republic of China and the USSR.** Article 23 still uses the names of 1945. It was amended in 1965 to add seats, but the names were never updated. In 1971 a General Assembly resolution gave China’s seat to the People’s Republic of China. In 1991 Russia took over the Soviet Union’s seat. Changing the Charter is very hard, which is one reason the United Nations still looks a lot like the world of 1945. This lesson explains how the Council works and why people argue about reforming it."},
+  /* ===================== LESSON 2 · World population ===================== */
+  {id:"e2u7-l2", title:"World population: how many, how fast, and what comes next", minutes:80,
+   hook:{q:"The UN’s World Population Prospects 2024 projects how the world’s population will change this century. What does it project?", options:["Growth will speed up and keep going, passing 15 billion by 2100","The population will peak at about 10.3 billion in the mid-2080s, then fall slightly","The population has already peaked, and it has been falling slowly since 2020","The population will double again, to over 16 billion by the year 2100"], answer:1, reveal:"**A peak of about 10.3 billion in the mid-2080s.** The UN projects that the world will grow from about 8.2 billion in 2024 to a peak, then fall a little, to about 10.2 billion by 2100. It also says there is about an 80% chance that the peak comes this century. This lesson explains how we got to 8 billion and why growth is slowing."},
    goals:[
-     "Work out whether a Security Council resolution passes",
-     "Tell Chapter VI action from Chapter VII action",
-     "Present the arguments for and against the veto fairly",
-     "Calculate a member’s share of the UN budget, and describe the main reform positions"
+     "Describe the growth of world population from about 1 billion to over 8 billion, with dated UN figures",
+     "Calculate the percentage change in a population between two dates",
+     "Explain why growth is slowing and what population momentum means",
+     "Read a UN projection as a set of assumptions, not a prediction"
    ],
    learn:[
-    {h:"The Council’s special power", body:[
-      {lead:"In Lesson 1 most UN bodies could only recommend. One body is different."},
-      "The [[security-council|Security Council]] has the main responsibility for international peace and security. Under Article 25 of the Charter, members agree to “accept and carry out” its decisions. No other UN body has that power over peace and war.",
-      "Its **five permanent members** (often called the **P5**) are China, France, Russia, the United Kingdom and the United States. They were the main winning powers of 1945. The General Assembly elects the other **ten** members for two-year terms. The seats are shared out by region:",
-      {table:[
-        ["Region","Elected seats"],
-        ["Africa","3"],
-        ["Asia-Pacific","2"],
-        ["Eastern Europe","1"],
-        ["Latin America and the Caribbean","2"],
-        ["Western Europe and other states","2"]
-      ]},
-      "The Council grew from 11 to 15 members in 1965. This is its only enlargement so far."
+    {h:"A baby in Sarajevo", body:[
+      {lead:"On October 12, 1999, UN Secretary-General Kofi Annan visited Koševo hospital in Sarajevo, the capital of Bosnia and Herzegovina, to welcome a newborn baby."},
+      "The UN had chosen that day as the approximate day when the world’s population reached six billion.",
+      "The baby had been born that day. The UN called the baby, as a symbol, the world’s six billionth citizen. The date itself was a UN estimate, not a count.",
+      
+      "But nobody could know which baby was really number six billion. Hundreds of thousands of babies are born around the world every day, and the world total is itself an estimate.",
+      "This lesson looks at how the world grew from one billion people to eight billion, and where it may go next."
     ]},
-    {h:"Counting a vote", body:[
-      "Article 27 sets the voting rule. A **procedural** decision, such as setting the agenda, needs nine “yes” votes. Every other decision needs **nine “yes” votes and no “no” vote from any permanent member**. A “no” from one of the five is the [[veto]].",
-      "Since the Council’s early years, a permanent member that **abstains** has not been treated as vetoing. The ICJ accepted this practice in 1971.",
-      {ex:"A draft resolution gets 13 votes in favor, 1 against and 1 abstention.\n1. If the “no” came from an elected member: 13 is at least 9, and no permanent member voted no. So it passes.\n2. If the “no” came from a permanent member: that is a veto. So it fails, even with 13 in favor.\n3. If instead 8 vote yes and 7 abstain: it fails. It never reached nine yes votes.", label:"Example: counting a vote"},
-      {h:"Your turn 1"},
-      "Build a small vote counter. Open the practice sheet. Tap **Clear the sheet** first, then tap it again to confirm. In A1 to A5, type the votes of the five permanent members, tapping **Enter** after each one: `Y`, `Y`, `A`, `Y`, `Y` (Y means yes, N means no and A means abstain). In A6, type the number of elected members voting yes: `6`. Then type these three formulas:",
-      {ex:"A7: =COUNTIF(A1:A5,\"Y\")+A6\nA8: =COUNTIF(A1:A5,\"N\")\nA9: =IF(AND(A7>=9,A8=0),\"passes\",\"fails\")", label:"Type these formulas", mono:true},
-      "A7 counts all the yes votes. A8 counts the permanent members’ no votes. A9 applies Article 27. Expected: A7 **10**, A8 **0**, A9 **passes**. Now change A3 from `A` to `N`. Write in your notes what A9 shows, and why. Then change A3 back to `A`, and change A6 to `4`. Write what A9 shows now. Tap **Back to the lesson** to return. The answers are at the start of the next part.",
-      {lab:"practice", t:"Your turn 1: a Security Council vote counter (practice sheet)"}
+    {h:"From 1 billion to 8 billion", body:[
+      {lead:"For almost all of human history, the world’s population grew very slowly."},
+      "Births were many, but so were deaths, especially of babies and young children. Food was often short. Diseases spread easily. The UN estimates that the world reached its first billion people only in about 1804. The second billion came in about 1927, the third in about 1960 and the fourth in about 1974.",
+      "Then growth sped up. Better food supplies, clean water, vaccines and medicines meant that far more children survived. By **1950** there were about **2.5 billion** people. The next billions came much faster.",
+      {table:[["World population","Year (UN marker)","Years since the last billion"],["5 billion","1987","—"],["6 billion","1999","12"],["7 billion","2011","12"],["8 billion","2022 (November 15)","11"]]},
+      "The UN chose symbolic days for these milestones. Nobody knows the exact day, because every figure is an estimate (Lesson 1). But the pattern is clear: during the late 1900s, the world added a billion people about every 12 years.",
+      "The Sarajevo baby (see the opening) was one of these symbols. The UN never claimed that he was really the six billionth person.",
+      {fig:'<svg viewBox="0 0 340 320"><path class="d-ink" d="M40 270 L325 270 M40 270 L40 50" stroke-width="2" fill="none"/><text class="s" x="34" y="274" text-anchor="end">0</text><text class="s" x="34" y="194" text-anchor="end">4</text><text class="s" x="34" y="114" text-anchor="end">8</text><path class="d-soft" d="M40 190 L325 190 M40 110 L325 110" stroke-width="1" stroke-dasharray="3 4" fill="none"/><text class="s" x="40" y="290" text-anchor="middle">1800</text><text class="s" x="133" y="290" text-anchor="middle">1900</text><text class="s" x="227" y="290" text-anchor="middle">2000</text><text class="s" x="318" y="290" text-anchor="middle">2100</text><path class="d-ink" d="M40 250 Q150 242 180 220 L214.5 170 L236.9 130 L249.1 106" stroke-width="3" fill="none"/><path class="d-ink" d="M249.1 106 Q285 66 305.1 64 L320 66" stroke-width="3" stroke-dasharray="6 5" fill="none"/><circle class="d-inkf" cx="180" cy="220" r="4"/><circle class="d-inkf" cx="249.1" cy="106" r="4"/><circle class="d-inkf" cx="305.1" cy="64" r="4"/><text class="s" x="186" y="236">2.5 bn, 1950</text><text class="s" x="236" y="100" text-anchor="end">8.2 bn, 2024</text><text class="s" x="300" y="44" text-anchor="end">peak ~10.3 bn,</text><text class="s" x="300" y="58" text-anchor="end">mid-2080s</text><text class="s" x="46" y="66">billions of people</text><text class="s" x="170" y="310" text-anchor="middle">solid: estimates · dashed: UN projection</text></svg>', alt:"A line chart of world population from 1800 to 2100. The line rises slowly from about 1 billion in 1800 to 2.5 billion in 1950, then climbs steeply to 8.2 billion in 2024. A dashed line shows the UN projection, rising more slowly to a peak of about 10.3 billion in the mid-2080s and leveling off near 10.2 billion in 2100.", cap:"World population: past estimates and the UN’s medium projection. Source: UN DESA, World Population Prospects 2024."}
     ]},
-    {h:"What the Council can do", body:[
-      "**Answer to Your turn 1.** With A3 = N, A9 shows **fails**: one permanent “no” is a veto, even with 10 yes votes. With A3 = A and A6 = 4, A7 shows 8 and A9 shows **fails**: there are no vetoes, but only 8 yes votes.",
-      "The Charter gives the Council two main sets of tools.",
-      {list:[
-        "**Chapter VI**: encourage peaceful settlement. For example, the Council can call for talks, investigate a dispute or send a mediator. These are recommendations.",
-        "**Chapter VII**: first, the Council decides that there is a threat to the peace (Article 39). Then it can order measures without force, such as [[sanctions]], arms embargoes or travel bans (Article 41). Or it can authorize the use of force (Article 42). Chapter VII decisions bind every member."
-      ]},
-      "The Council also sets up peace operations, which you will meet in Unit 8 as {{peacekeeping}}. The soldiers wear blue helmets, but they belong to national armies lent to the UN. The Charter planned agreements that would give the Council its own forces (Article 43), but they were never made.",
-      {h:"Your turn 2"},
-      "In your notes, write **Chapter VI** or **Chapter VII** for each invented Council action. The answers are at the start of the next part.",
-      {ol:[
-        "The Council asks two governments to start talks and offers a mediator.",
-        "The Council decides a war is a threat to the peace and bans all arms sales to both sides.",
-        "The Council freezes the bank accounts of leaders who organized attacks on civilians.",
-        "The Council sends a team to find the facts about a border dispute."
-      ]}
+    {h:"Measuring change: percentages", body:[
+      "To compare growth between dates, geographers use the **percentage change**: the change divided by the starting value, times 100.",
+      {ex:"How much did world population grow between 1950 and 2024?\n1. Change = 8.2 billion − 2.5 billion = 5.7 billion.\n2. Divide by the starting value: 5.7 ÷ 2.5 = 2.28.\n3. Times 100: **228%** growth.\nSo in 2024 the world had more than three times as many people as in 1950 (8.2 ÷ 2.5 ≈ 3.3).\nCommon mistake: dividing by the end value (5.7 ÷ 8.2 ≈ 70%). Always divide by the starting value.", label:"Example: percentage change"},
+      "Over those 74 years, the average growth was about 1.6% per year. That sounds small. But growth builds on itself, like interest on savings. A population growing 1.6% a year more than triples in 74 years. Lesson 4 shows how to work out these growth rates and doubling times."
     ]},
-    {h:"Why the veto exists, and why it is debated", body:[
-      "**Answers to Your turn 2.** (1) Chapter VI: peaceful settlement. (2) Chapter VII: a threat to the peace and an arms embargo. (3) Chapter VII: sanctions under Article 41. (4) Chapter VI: investigating a dispute.",
-      "The founders’ bargain was simple. The great powers would only join an organization that could not act against their vital interests. A {{realism|realist}} reads this as power written into law. **Defenders** add that the veto keeps the strongest states inside the system instead of walking out, as several did from the League. It also stops the Council from ordering action that a great power would fight.",
-      "**Critics** say the veto lets a permanent member block action on a crisis even when it, or an ally, is involved. They add that permanent membership is frozen in the shape of 1945. Counting vetoes understates their effect. The threat of a veto often stops a draft from ever reaching a vote, which some call the “hidden veto”.",
-      "The General Assembly has tried workarounds. The 1950 [[uniting-for-peace|“Uniting for Peace”]] resolution says the Assembly can **recommend** collective action when a veto leaves the Council stuck. Since a 2022 resolution, the Assembly also meets automatically to debate any veto. The state that used the veto is invited to explain itself.",
-      {h:"Your turn 3"},
-      "Write 3 to 5 sentences in your notes that present **both** views of the veto fairly. Don’t say which side is right. Check your writing against this list:",
-      {list:[
-        "It gives one reason the founders created the veto.",
-        "It gives one argument that defenders make today.",
-        "It gives one argument that critics make.",
-        "It names one workaround the General Assembly has tried."
-      ]},
-      "A model answer is at the start of the next part."
+    {h:"Growth is slowing", body:[
+      "The world is still growing, but more slowly each decade. The growth rate peaked at about 2% per year in the late 1960s. Today it is below 1% per year.",
+      "The main reason is falling **fertility**: the average number of children per woman. According to WPP 2024, global fertility fell from **3.3 births per woman in 1990** to **2.3 in 2024**. More than half of all countries now have fertility below 2.1, the level at which each generation just replaces itself in the long run (Lesson 5).",
+      "At the same time, people live longer. Global life expectancy at birth reached **73.3 years in 2024**, up 8.4 years since 1995. Longer lives add to population size, but they cannot keep it growing for ever when births are few.",
+      {table:[["Group of countries (WPP 2024)","Number","Share of world population, 2024"],["Population already peaked before 2024","63","28%"],["Projected to peak between 2025 and 2054","48","10%"],["Projected to keep growing until 2054 or later","126","62% (the rest)"]]},
+      "According to WPP 2024, the countries that have already peaked include China, Germany, Japan and Russia. Many of those that will keep growing are in Africa south of the Sahara. Others are in Asia, the Americas and Oceania."
     ]},
-    {h:"Who pays, and how much", body:[
-      "**Model answer to Your turn 3.** The founders gave the five great powers of 1945 a veto because they would only join if the UN could not act against them. Defenders say the veto keeps the strongest states inside the system and stops the Council from ordering action a great power would fight. Critics say it lets a permanent member block action on crises that involve it or its allies. They also say the permanent seats reflect 1945, not today. Since 2022 the General Assembly meets to debate every veto.",
-      "The UN has several pots of money. The **regular budget** pays for the Secretariat and core work. Each member pays a share set by the General Assembly every three years, called the **scale of assessments**. It is based mainly on each country’s share of world income, with adjustments for poorer countries.",
-      {table:[
-        ["Rule in the 2025–2027 scale","Share of the regular budget"],
-        ["Highest share allowed (the ceiling), paid by the United States","22%"],
-        ["China","20.004%"],
-        ["Japan","6.930%"],
-        ["Least developed countries pay no more than","0.01%"],
-        ["Lowest share anyone pays (the floor)","0.001%"]
-      ]},
-      {ex:"Imagine the regular budget for a year is US$3,000 million (invented figure).\nThe US share: 22% of 3,000 = 0.22 × 3,000 = US$660 million.\nThe floor: 0.001% of 3,000 = 0.00001 × 3,000 = US$0.03 million, or US$30,000.", label:"Example: assessed shares"}
+    {h:"Why growth continues after fertility falls: momentum", body:[
+      "Here is a puzzle. If fertility is falling so fast, why will the world keep growing for another 60 years?",
+      "The answer is **[[population-momentum|population momentum]]**. When many people in a population are young, there are many future parents. Even if each couple has only two children, the large number of couples means many births. The population keeps growing until those large young groups grow old.",
+      {ex:"Imagine two villages, each with 1,000 people and two children per couple.\n• **Village A** is young: 400 people are under 20.\n• **Village B** is older: 150 people are under 20.\nIn 20 years, Village A will have about 200 new couples, and Village B about 75. Same family size, very different numbers of births. Village A keeps growing for decades. Village B soon starts to shrink.", label:"Example: momentum in two villages"},
+      "WPP 2024 estimates that this young age structure explains about **79%** of the world’s population increase between 2024 and 2054. Only a small part comes from fertility staying above replacement level.",
+      {key:"Growth is slowing because families are smaller, but it continues for decades because of momentum: today’s many young people will be tomorrow’s parents."}
     ]},
-    {h:"Voluntary money and influence", body:[
-      "Peacekeeping has a separate, larger budget. Much of the rest of the UN system runs on **voluntary contributions**, often earmarked (set aside) by donors for particular projects. This gives big donors extra influence over priorities. When large contributors pay late or cut voluntary funding, programs shrink. In 2025, during a serious cash shortage, the Secretary-General launched a reform and cost-cutting effort called **UN80**, after the UN’s 80th anniversary.",
-      {warn:"Assessed shares follow ability to pay. They don’t buy votes. In the General Assembly, the state paying 22% and the state paying 0.001% each have one vote."}
+    {h:"A changing map of growth, and an older world", body:[
+      "Growth is not spread evenly. Most of the world’s growth to 2054 will take place in countries where fertility is still above replacement or where the population is very young. Many of these are in sub-Saharan Africa. Others are in South Asia, the Middle East and the Pacific. At the same time, many countries in Europe and East Asia are already shrinking.",
+      "This changes the map of where the world’s people live. In 1950, Europe had a larger share of the world’s people than Africa: about 22% against 9%, according to UN figures. Today Africa’s share is larger (17% against Europe’s 10% in 2018), and the UN projects it will keep rising through this century.",
+      "The world is also getting older. WPP 2024 projects two turning points:",
+      {list:["By the **mid-2030s**, people aged 80 and over (about 265 million) will outnumber babies under one year old.","By the **late 2070s**, people aged 65 and over (about 2.2 billion) will outnumber children under 18."]},
+      "These changes come from the same two trends: fewer births and longer lives. Lesson 7 shows how to read them in population pyramids, and Unit 4 of the Social Science Primers looked at what {{population-ageing-dependency|population aging}} means for care and pensions."
     ]},
-    {h:"Reform: a club that kept growing", body:[
-      "The UN of 1945 had 51 members, mostly from Europe and the Americas. As colonies won independence, membership grew fast. Seventeen new states joined in 1960 alone, most of them African.",
-      {fig:'<svg viewBox="0 0 340 372"><text x="170" y="20" text-anchor="middle">UN member states</text><g class="s"><text x="12" y="49">1945</text><text x="12" y="83">1955</text><text x="12" y="117">1960</text><text x="12" y="151">1970</text><text x="12" y="185">1980</text><text x="12" y="219">1990</text><text x="12" y="253">2000</text><text x="12" y="287">2011</text></g><g class="d-lup" stroke-width="1.5"><rect x="56" y="34" width="61" height="20" rx="3"/><rect x="56" y="68" width="91" height="20" rx="3"/><rect x="56" y="102" width="118" height="20" rx="3"/><rect x="56" y="136" width="151" height="20" rx="3"/><rect x="56" y="170" width="184" height="20" rx="3"/><rect x="56" y="204" width="190" height="20" rx="3"/><rect x="56" y="238" width="225" height="20" rx="3"/><rect x="56" y="272" width="230" height="20" rx="3"/></g><text x="123" y="49">51</text><text x="153" y="83">76</text><text x="180" y="117">99</text><text x="213" y="151">127</text><text x="246" y="185">154</text><text x="252" y="219">159</text><text x="287" y="253">189</text><text x="292" y="287">193</text><text class="s" x="170" y="322" text-anchor="middle">Big jumps: decolonization (1955–1980) and new</text><text class="s" x="170" y="338" text-anchor="middle">states after the Cold War (1990s). South Sudan</text><text class="s" x="170" y="354" text-anchor="middle">became the 193rd member in 2011.</text></svg>', alt:"Bar chart of UN membership: 51 in 1945, 76 in 1955, 99 in 1960, 127 in 1970, 154 in 1980, 159 in 1990, 189 in 2000 and 193 in 2011.", cap:"Source: United Nations, “Growth in United Nations membership”. Most of today’s members were colonies or parts of other states in 1945."},
-      "The General Assembly changed with its members. Newly independent states formed groups such as the Group of 77 (founded in 1964), which pushed decolonization and development up the agenda. The Security Council changed much less. Africa, with 54 UN members, has no permanent seat.",
-      {h:"The main reform positions"},
-      {list:[
-        "The **G4** (Brazil, Germany, India and Japan) seek permanent seats for themselves. They also support new permanent seats for Africa.",
-        "**Uniting for Consensus**, a group that includes Italy, Pakistan, Argentina, Mexico and the Republic of Korea, opposes new permanent seats. It prefers more elected seats, some with longer terms.",
-        "The **African Union’s common position** (the 2005 Ezulwini Consensus) asks for two permanent African seats with all the rights of current members, including the veto while it exists. It also asks for more elected seats for Africa."
-      ]},
-      "Any change needs a Charter amendment. That takes a two-thirds vote in the General Assembly. Then two-thirds of members must ratify it (formally approve it at home), **including all five permanent members** (Article 108). So each of the five can block reform. This is one reason talks have continued for decades without agreement.",
-      {key:"The Security Council is the only UN body that can bind every member, and five states can block it. Supporters see a price worth paying to keep great powers inside; critics see a system frozen in 1945."}
+    {h:"Projections are “if” statements", body:[
+      "A [[population-projection]] starts from the number of people today. Then it adds assumptions about future births, deaths and migration. The UN’s main figures use a **medium scenario**. This is the most likely path if current trends go on.",
+      "But the UN also shows the uncertainty. It runs thousands of possible futures and reports a range. In WPP 2024 it estimated about an **80% probability** that world population will peak within this century. Ten years earlier, it put this chance at about 30%. The change shows how fast fertility has fallen in many countries.",
+      "Projections have been fairly accurate for the world as a whole over a few decades, because most people who will be adults in 2050 are already born. They are less certain for single countries, for the far future and for places where migration changes quickly.",
+      {warn:"Be careful with headlines such as “The world will have 10.3 billion people.” The careful version is: “The UN’s medium scenario projects about 10.3 billion at the peak, in the mid-2080s.”"}
     ]},
-    {h:"Key terms", body:[
-      "Here are the main terms from this lesson, with short definitions. Tap a term to open its full glossary entry.",
-      {terms:["security-council","veto","sanctions","uniting-for-peace"]}
-    ]}
-   ],
-   try:[
-    {id:"e2u7-l1-x3", after:1, type:"mcq", q:"A draft Security Council resolution gets 12 votes in favor. One permanent member votes against, and two elected members abstain. What happens?", options:[
-      {t:"It fails, because a permanent member voted no", ok:true, why:"Correct. A substantive resolution needs nine yes votes and no “no” vote from a permanent member. The permanent member’s no vote is a veto."},
-      {t:"It passes, because 12 is more than the nine votes needed", why:"Nine votes are necessary but not enough: a “no” from any of the five permanent members blocks the resolution."},
-      {t:"It passes, because only abstentions by permanent members count as vetoes", why:"It’s the other way around. By long practice a permanent member’s abstention does not block a resolution; its “no” vote does."},
-      {t:"It goes to the General Assembly, which decides automatically", why:"Since 2022 the Assembly meets to debate a veto, but it doesn’t take over the decision. It can only recommend."}
-    ]},
-    {id:"e2u7-l1-x4", after:2, type:"sort", q:"Sort each item: does it legally bind the states concerned, or is it a recommendation or opinion?", buckets:["Legally binding","Recommendation or opinion"], items:[
-      {t:"A Security Council decision under Chapter VII imposing an arms embargo", b:0, why:"Chapter VII decisions bind all members under Article 25."},
-      {t:"A General Assembly resolution calling on states to protect migrant workers", b:1, why:"On matters like this the Assembly makes recommendations. They carry political weight but don’t bind."},
-      {t:"The General Assembly’s decision on how much each member pays to the regular budget", b:0, why:"Budget matters are the exception. Article 17 says members must pay what the Assembly shares out among them."},
-      {t:"A judgment of the International Court of Justice in a case between two states", b:0, why:"A judgment binds the parties to that case (Article 94 of the Charter, Article 59 of the Court’s Statute)."},
-      {t:"An advisory opinion of the International Court of Justice", b:1, why:"Advisory opinions are not binding as such, though they are treated as authoritative statements of the law."},
-      {t:"A Secretary-General’s report recommending more aid for a region", b:1, why:"The Secretary-General can advise and warn, but has no power to bind states."}
-    ]},
-    {id:"e2u7-l1-x6", after:3, type:"spot", q:"A student wrote this news summary. Tap the claims that get the UN wrong.", ask:"gets the UN wrong", parts:[
-      "“The UN, ",
-      {t:"which acts as the world’s government,", flag:true, why:"The UN is an organization of sovereign states with no power to tax, legislate for or command them. It is not a world government."},
-      " has ",
-      {t:"193 member states.", flag:false, why:"Correct: South Sudan became the 193rd member in 2011."},
-      " Yesterday ",
-      {t:"the General Assembly ordered both countries to withdraw their troops,", flag:true, why:"The Assembly can call on or recommend; it can’t order. Binding orders on peace and security come from the Security Council."},
-      " and ",
-      {t:"the Secretary-General vetoed a rival proposal.", flag:true, why:"The Secretary-General has no vote and no veto. Only the five permanent members of the Security Council have a veto."},
-      " Earlier, a Security Council resolution ",
-      {t:"passed with nine votes in favor while two permanent members abstained.", flag:false, why:"This can be right: nine yes votes is enough, and by long practice an abstention by a permanent member isn’t a veto."},
-      " The Council’s ",
-      {t:"five permanent members are China, France, Russia, the United Kingdom and the United States.", flag:false, why:"Correct. These are the P5."},
-      "”"
-    ]},
-    {id:"e2u7-l1-x5", after:4, type:"number", q:"Imagine (invented figures) that the UN regular budget for a year is US$3,200 million. A country’s assessed share is 0.5%. How much does it owe, in millions of US dollars?", answer:16, tol:0.01, unit:"million US$", why:"0.5% means 0.5 ÷ 100 = 0.005. Then 0.005 × 3,200 million = 16 million US dollars.", wrongs:[
-      {v:1600, tol:0.5, why:"That multiplies by 0.5 instead of 0.5%. A percentage must be divided by 100 first: 0.5% = 0.005."},
-      {v:160, tol:0.5, why:"That uses 5% (0.05) instead of 0.5% (0.005). Check the decimal point."},
-      {v:1.6, tol:0.01, why:"That uses 0.05% (0.0005). 0.5% is ten times larger: 0.005 × 3,200 = 16."}
-    ], hint2:"Turn the percentage into a decimal by dividing by 100, then multiply by the budget."},
-    {id:"e2u7-l1-x7", after:6, type:"order", q:"Put these events in the order they happened.", items:[
-      {t:"The League of Nations is founded", why:"1920, after the First World War."},
-      {t:"The UN Charter is signed in San Francisco", why:"June 26, 1945."},
-      {t:"The Charter enters into force", why:"October 24, 1945, once enough states, including the five permanent members, had ratified it."},
-      {t:"The Security Council grows from 11 to 15 members", why:"1965, the Council’s only enlargement so far."},
-      {t:"The Trusteeship Council suspends its work", why:"1994, after Palau, the last trust territory, became independent."},
-      {t:"South Sudan becomes the 193rd member", why:"2011, the most recent new member."}
-    ]}
-   ],
-   apply:{intro:"Watch the Council at work, and compare views on reform. The UN’s press and meetings pages are free and need no account.", tasks:[
-     {t:"Read one Security Council meeting record", how:["Open the UN’s press site (press.un.org) and choose coverage of “Security Council” meetings. Or search the web for “Security Council meetings coverage” plus this month.","Pick one meeting that ended in a vote.","Note the vote: how many in favor, against and abstaining, and whether any permanent member voted no.","Read one or two statements: what reasons did states give for their vote?"], write:"Meeting date and topic… The vote count… Passed or failed, and why… One reason a state gave…"},
-     {t:"Compare two views of reform", how:["Search for short official statements on Security Council reform from two countries or groups. For example, try the G4, Uniting for Consensus or the African Union.","Note what each one wants: new permanent seats, more elected seats, changes to the veto.","Note the reasons each gives. Don’t decide who is right; describe the arguments."], write:"Group 1: what it wants and why… Group 2: what it wants and why… What they agree on…"}
-   ], proof:"Notes on one real Council vote and the reasons states gave. A neutral summary of two reform positions."},
-   read:[
-     {book:"ospol", where:"Section 15.3 “The United Nations and Global Intergovernmental Organizations (IGOs)”", note:"For more on the Security Council, its powers and the veto."}
-   ]
-  },
-  /* ===================== LESSON 3 · Why neighbors organize, and how deeply ===================== */
-  {id:"e2u7-l2", title:"Regional organizations: why neighbors organize, and how deeply", minutes:85,
-   hook:{q:"How many official languages does the European Union work in?", options:["2: English and French","6, the same as the UN","24","1: English"], answer:2, reveal:"**24.** EU laws are published in all of them. Anyone can write to the EU institutions in any of the 24 and get a reply in the same language. That shows how much the EU’s members have built together: shared laws must be readable by everyone they bind. Other regional organizations chose much lighter designs. This lesson explains the choices."},
-   goals:[
-     "Give the main reasons states form regional organizations",
-     "Tell intergovernmental from supranational designs",
-     "Place free trade areas, customs unions, common markets and monetary unions on a ladder, and explain rules of origin",
-     "Describe how the EU pooled sovereignty, and compare two explanations of why"
-   ],
-   learn:[
-    {h:"Why neighbors organize", body:[
-      {lead:"Think of the households on one street. They can’t vote on each other’s lives, but they share a road, drains and a noise problem. Together they also have a louder voice at the town council."},
-      "States feel the same pull toward their neighbors. [[regionalism|Regionalism]] means states in one part of the world building shared organizations and rules. The usual reasons are:",
-      {list:[
-        "**Trade**: a bigger market for local firms, and cheaper goods when border taxes fall.",
-        "**Peace among neighbors**: many regional bodies began as ways to stop old rivals fighting.",
-        "**A louder voice**: small and middle-sized states bargain better together, at the UN, at trade talks or with great powers.",
-        "**Shared problems**: rivers, fisheries, migration, disease and disasters cross borders.",
-        "**Identity**: a sense of being “African”, “Southeast Asian” or “Pacific” that leaders want to express."
-      ]},
-      "The UN Charter welcomes this. Chapter VIII encourages “regional arrangements” to settle local disputes peacefully. But it keeps the Security Council in charge of any use of force.",
-      {h:"Your turn 1"},
-      "Here are five invented news items. In your notes, write the main reason for regional cooperation that each one shows: trade, peace, voice, shared problems or identity. The answers are at the start of the next part.",
-      {ol:[
-        "Four river states agree to share data on floods.",
-        "A regional group speaks with one voice at a world trade meeting.",
-        "Two old rivals open their border and remove taxes on each other’s goods.",
-        "Leaders launch a regional youth festival “to celebrate who we are”.",
-        "A regional body sends mediators when fighting breaks out between two members."
-      ]}
-    ]},
-    {h:"Who has the final say?", body:[
-      "**Answers to Your turn 1.** (1) Shared problems. (2) A louder voice. (3) Trade (and also peace between old rivals). (4) Identity. (5) Peace among neighbors.",
-      "The most important question about any regional organization is **who has the final say**.",
-      {list:[
-        "**[[intergovernmentalism|Intergovernmental]]** bodies keep decisions in the hands of member governments, often by **consensus** (everyone must agree), so each member can block a decision. States cooperate but give up little [[sovereignty]].",
-        "**[[supranationalism|Supranational]]** bodies have institutions above the states. These can make, enforce or interpret rules that bind members, sometimes by majority vote. Members **pool sovereignty**: they share some decisions that they used to make alone."
-      ]},
-      "Most organizations mix the two. The European Union is the most supranational. Most others are mainly intergovernmental.",
-      {h:"Your turn 2"},
-      "Read this invented organization. In your notes, write whether each feature is **intergovernmental** or **supranational**, and then say which design the organization mainly has. The answer is at the start of the next part.",
-      {ex:"The Riverland Union\n1. Leaders meet twice a year and decide by consensus.\n2. A small secretariat books rooms and writes reports.\n3. A Riverland Court can rule that a member broke the union’s fishing rules, and its rulings bind.\n4. Any member can leave with six months’ notice.", label:"Your turn 2: an invented organization"}
-    ]},
-    {h:"A ladder of economic integration", body:[
-      "**Answer to Your turn 2.** (1) Intergovernmental: consensus lets each government block. (2) Intergovernmental: the secretariat serves governments and makes no rules. (3) Supranational: a court above the states with binding rulings. (4) Intergovernmental: states keep control of membership. So the Riverland Union is **mainly intergovernmental**, with one supranational part, the court.",
-      "Economists describe steps of economic integration. Each step adds a layer of shared rules on top of the one before. A **tariff** is a tax on imported goods (Lesson 9 says more).",
-      {fig:'<svg viewBox="0 0 340 384"><defs><marker id="e2u7-l2-a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><path class="d-ink" d="M22 352 L22 30" stroke-width="2" marker-end="url(#e2u7-l2-a)"/><text class="s" x="14" y="20">more pooling</text><rect class="d-sage" x="40" y="286" width="290" height="66" rx="8" stroke-width="2"/><text x="52" y="306">1 Free trade area</text><text class="s" x="52" y="324">no tariffs between members; each</text><text class="s" x="52" y="340">keeps its own tariffs on outsiders</text><rect class="d-gold" x="40" y="208" width="290" height="66" rx="8" stroke-width="2"/><text x="52" y="228">2 Customs union</text><text class="s" x="52" y="246">+ one common tariff on goods from</text><text class="s" x="52" y="262">outside (Mercosur aims for this)</text><rect class="d-lup" x="40" y="130" width="290" height="66" rx="8" stroke-width="2"/><text x="52" y="150">3 Common market</text><text class="s" x="52" y="168">+ free movement of services, money</text><text class="s" x="52" y="184">and people (the EU single market)</text><rect class="d-rose" x="40" y="52" width="290" height="66" rx="8" stroke-width="2"/><text x="52" y="72">4 Economic and monetary union</text><text class="s" x="52" y="90">+ a shared currency and central bank</text><text class="s" x="52" y="106">(the euro area, inside the EU)</text><text class="s" x="185" y="374" text-anchor="middle">Real organizations rarely fit one step exactly.</text></svg>', alt:"A ladder of four steps, from bottom to top. Free trade area: no tariffs between members, and each keeps its own outside tariffs. Customs union: adds a common outside tariff, as Mercosur aims for. Common market: adds free movement of services, money and people, as in the EU single market. Economic and monetary union: adds a shared currency and central bank, as in the euro area.", cap:"Each step up means members share more decisions. Examples of free trade areas include the ASEAN Free Trade Area and the African Continental Free Trade Area."}
-    ]},
-    {h:"Why climb past step 1?", body:[
-      "In a [[free-trade-area|free trade area]], each member keeps its own tariff on goods from outside. So an importer can bring goods in through the member with the lowest outside tariff, then move them on to the others tax-free. Members stop this with **[[rules-of-origin|rules of origin]]**: rules that decide where a product was really made, so only goods made inside the area travel tax-free.",
-      "A [[customs-union|customs union]] solves the problem another way. Members agree on one common tariff on goods from outside, so every door costs the same. But then they must negotiate trade deals with outsiders together. A [[common-market|common market]] adds free movement of services, money and people. A [[monetary-union|monetary union]] adds a shared currency.",
-      {tip:"The steps describe economics, not success. A free trade area that works well is not a “failed” common market. Members choose the depth they want."},
-      {h:"Your turn 3"},
-      "Invented figures. Countries P and Q have a free trade area but no rules of origin. P charges a 4% tariff on car parts from outside; Q charges 12%. An importer wants to sell US$10,000 of foreign car parts in Q. How much tariff does it save by bringing them in through P? Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. In A1 type `=10000*12/100` and tap **Enter**. In A2 type `=10000*4/100`. In A3 type `=A1-A2`. Always start with `=`. Tap **Back to the lesson** to return. The answer is at the start of the next part.",
-      {lab:"practice", t:"Your turn 3: the cheapest door (practice sheet)"}
-    ]},
-    {h:"The European Union: pooling sovereignty", body:[
-      "**Answer to Your turn 3.** A1 shows **1200** (the tariff through Q), A2 shows **400** (through P), and A3 shows **800**. The importer saves **US$800** by using P’s door. That lost tax is why free trade areas need rules of origin, and why some members move up to a customs union.",
-      "Europe’s project began with coal and steel, the raw materials of war. On May 9, 1950, the French foreign minister Robert Schuman proposed putting French and German coal and steel under a shared authority. The aim was to make war between them “materially impossible”. In 1951 six states (Belgium, France, West Germany, Italy, Luxembourg and the Netherlands) created the European Coal and Steel Community.",
-      {list:[
-        "**1957**: the Treaties of Rome create the European Economic Community.",
-        "**1979**: the first direct elections to the European Parliament.",
-        "**1992**: the Maastricht Treaty creates the [[european-union|European Union]] (in force in 1993).",
-        "**1999–2002**: the euro is introduced. Bulgaria became the 21st member to use it in January 2026.",
-        "**2020**: the United Kingdom leaves. The EU now has **27** members."
-      ]},
-      "The EU has institutions with real power above its members:",
-      {list:[
-        "The **European Commission** proposes laws and checks that members follow them.",
-        "Two bodies usually make laws together. One is the **Council of the EU**, made up of ministers from each government. The other is the **European Parliament**, which voters elect.",
-        "The **Court of Justice of the EU** has ruled since the 1960s that EU law comes first. Where EU law and national law clash, in the areas the treaties cover, EU law wins."
-      ]}
-    ]},
-    {h:"Why did Europe go so far?", body:[
-      "Scholars still argue about **why** Europe integrated so far. Two classic answers:",
-      {list:[
-        "**[[neofunctionalism|Neofunctionalists]]** follow Ernst Haas’s *The Uniting of Europe* (1958). They stress **spillover**: cooperation in one sector creates pressure to cooperate in the next. Shared rules on coal and steel, in their view, led to shared rules on transport, competition and, later, money.",
-        "**Intergovernmentalists** reply that governments stayed in charge. In their view, governments pooled power only when it served their national interests, and they bargained hard over every step."
-      ]},
-      "Both sides use evidence. Neofunctionalists point to the Commission and the Court pushing integration forward. Intergovernmentalists point to the long, tough bargaining over each new treaty, and to moments when governments refused to go further."
+    {h:"Where you’ll see this", body:[
+      {table:[["Where","What to know"],["**Population counters on websites**","Many websites show a world population number that rises every second. It is a model based on estimated births and deaths per second, not a live count."],["**The UN’s data portal**","The UN Population Division’s online data portal shows WPP 2024 figures and charts for every country, free, from 1950 to 2100."],["**Our World in Data**","This free website, run by a research team at the University of Oxford, publishes charts on population and many other topics."],["**News headlines**","Stories about “record” or “peak” population often quote one UN scenario. Look for the year of the data and the word “projected”."]]}
     ]},
     {h:"Common misconceptions", body:[
-      {list:[
-        "“**Regional organizations replace states.**” Even in the EU, states remain UN members, keep their own armies and decide on treaty changes.",
-        "“**A group that decides by consensus can’t get anything done.**” Consensus slows decisions down. But decisions may last longer, because nobody lost a vote.",
-        "“**Deeper is always better.**” Each step means giving up some control. Members choose the depth that suits them."
-      ]},
-      {key:"Regional organizations answer one question in different ways: how much will we decide together, and how much stays at home? The EU went furthest, pooling sovereignty in shared institutions."}
+      {table:[["Misconception","Closer to the truth"],["World population is growing faster than ever.","The number added each year is still large, but the growth rate peaked in the late 1960s and has fallen to below 1% a year."],["If fertility falls to 2.1, growth stops at once.","Momentum keeps a young population growing for decades."],["UN projections are predictions.","They are “if” statements based on stated assumptions, shown with ranges of uncertainty."],["Most of the world’s countries are still growing fast.","More than half of countries have fertility below replacement level, and 63 had already peaked by 2024."]]}
     ]},
     {h:"Key terms", body:[
-      "Here are the main terms from this lesson, with short definitions. Tap a term to open its full glossary entry.",
-      {terms:["regionalism","intergovernmentalism","supranationalism","free-trade-area","customs-union"]}
-    ]},
-    {h:"More key terms", body:[
-      "The rest of this lesson’s main terms. Tap a term to open its full glossary entry.",
-      {terms:["common-market","monetary-union","neofunctionalism","european-union"]}
+      {terms:["population-momentum","population-projection","life-expectancy","population-ageing"]}
     ]}
    ],
    try:[
-    {id:"e2u7-l2-x1", after:1, type:"sort", q:"Sort each feature. Is it typical of an intergovernmental design or a supranational one?", buckets:["Intergovernmental","Supranational"], items:[
-      {t:"Decisions are taken only when every member agrees", b:0, why:"Consensus gives each government a veto, so states keep control. This is the intergovernmental model."},
-      {t:"A regional court whose rulings override conflicting national law", b:1, why:"A court above national law is a classic supranational institution, as with the EU’s Court of Justice."},
-      {t:"A directly elected regional parliament that helps make binding laws", b:1, why:"Voters choose members who help make laws above the national level. That is above the states."},
-      {t:"Leaders meet once a year and issue a joint statement", b:0, why:"Summits and declarations keep decisions with governments. Nothing binds members against their will."},
-      {t:"A regional commission that proposes laws and checks members obey them", b:1, why:"A body that can act against a member’s wishes stands above the states, like the European Commission."},
-      {t:"A small secretariat that organizes meetings but cannot make rules", b:0, why:"A secretariat that serves governments and makes no rules leaves governments in charge, like ASEAN’s."}
-    ]},
-    {id:"e2u7-l2-x2", after:2, type:"order", q:"Put the steps of economic integration in order, from least to most pooling.", items:[
-      {t:"Free trade area: no tariffs between members", why:"The first step: members drop tariffs on each other but keep their own outside tariffs."},
-      {t:"Customs union: plus a common tariff on outsiders", why:"Adds one shared tariff wall, so members must also negotiate with outsiders together."},
-      {t:"Common market: plus free movement of services, money and people", why:"Adds the free movement of the means of production, not just goods."},
-      {t:"Economic and monetary union: plus a shared currency", why:"The deepest step: a common currency and central bank, as in the euro area."}
-    ]},
-    {id:"e2u7-l2-x4", after:3, type:"mcq", q:"Countries P and Q remove all tariffs on each other’s goods. P charges 5% on imported bicycles from outside; Q charges 30%. Importers start shipping foreign bicycles into P and then trucking them to Q. What is going on, and what is a standard fix?", options:[
-      {t:"P and Q are a free trade area; rules of origin would stop it", ok:true, why:"Right. In a free trade area each member keeps its own outside tariffs, so goods enter through the cheapest door. Rules of origin limit tariff-free trade to goods really made inside; a common outside tariff (a customs union) would also remove the gap."},
-      {t:"P and Q are a monetary union; they should drop their shared currency", why:"Nothing here involves a shared currency. The problem is different outside tariffs."},
-      {t:"P and Q are a customs union; they should raise tariffs on each other", why:"A customs union would already have a common outside tariff, so the gap couldn’t exist."},
-      {t:"This is normal free trade and can’t be prevented", why:"It can be managed: that is exactly what rules of origin are for."}
-    ]},
-    {id:"e2u7-l2-x8", after:4, type:"mcq", q:"Countries in one group share a single currency, and one central bank sets a single interest rate for all of them. Which step of the ladder have they reached?", options:[
-      {t:"Economic and monetary union", ok:true, why:"Right. A shared currency and a shared central bank are the top step, as in the euro area."},
-      {t:"A free trade area", why:"A free trade area only removes tariffs between members. Each keeps its own currency."},
-      {t:"A customs union", why:"A customs union adds a common outside tariff, but not a shared currency."},
-      {t:"A common market", why:"A common market frees the movement of goods, services, money and people. A shared currency is one step further."}
-    ]},
-    {id:"e2u7-l2-x9", after:5, type:"explain", q:"In the 1990s most EU members agreed to share one currency, the euro. Explain how a neofunctionalist and an intergovernmentalist would each explain this decision.", size:"3–5 sentences", model:"A neofunctionalist would point to spillover. After members built a single market, differences between their currencies made trade costly and uncertain. That created pressure for the next step, a shared currency, and EU institutions pushed for it. An intergovernmentalist would say the governments stayed in charge. Each one agreed to the euro only because it served its own national interests, and they bargained hard over the rules. Both views agree that the euro deepened pooled sovereignty.", points:["Describes the neofunctionalist idea of spillover from one area to the next", "Applies spillover to the single market and the currency", "Gives the other view: governments stayed in charge and chose what suited them", "Keeps the two explanations separate and fair"]}
+    {id:"e2u7-l2-x1", after:1, type:"order", q:"Put these world population milestones in time order, earliest first.", items:[
+      {t:"About 1 billion people", why:"The UN estimates the first billion was reached in about 1804."},
+      {t:"About 2.5 billion people", why:"This was the world population in 1950."},
+      {t:"5 billion people", why:"The UN’s marker year for 5 billion is 1987."},
+      {t:"7 billion people", why:"The UN marked 7 billion in 2011."},
+      {t:"8 billion people", why:"The UN marked 8 billion on November 15, 2022."},
+      {t:"A projected peak of about 10.3 billion", why:"WPP 2024 projects the peak in the mid-2080s."}]},
+    {id:"e2u7-l2-x2", after:2, type:"number", q:"A country had 40 million people in 2000 and 52 million in 2025. What was the percentage change?", answer:30, tol:0.5, unit:"%", why:"Change = 52 − 40 = 12 million. Divide by the **starting** value: 12 ÷ 40 = 0.30. Times 100 = **30%**.", wrongs:[{v:23.1, tol:0.3, why:"You divided by the end value (12 ÷ 52). Percentage change always uses the starting value."},{v:12, tol:0.1, why:"12 is the change in millions, not a percentage. Divide it by 40 and multiply by 100."},{v:130, tol:0.5, why:"130% is the new value as a share of the old one (52 ÷ 40). The change is 30%."}], hint2:"Divide the change (12 million) by the 2000 value."},
+    {id:"e2u7-l2-x3", after:3, type:"mcq", q:"Which statement about world population growth is accurate, according to WPP 2024?", options:[
+      {t:"Global fertility fell from 3.3 births per woman in 1990 to 2.3 in 2024.", ok:true, why:"Right. These are the WPP 2024 figures. Falling fertility is the main reason growth is slowing."},
+      {t:"The world’s growth rate is higher now than at any time in history, and it is still rising.", why:"The growth rate peaked in the late 1960s at about 2% a year and is now below 1%."},
+      {t:"No country’s population has peaked yet.", why:"WPP 2024 says 63 countries and areas, with 28% of the world’s people, had already peaked before 2024."},
+      {t:"Life expectancy has fallen since 1995.", why:"It rose by 8.4 years, to 73.3 years in 2024."}]},
+    {id:"e2u7-l2-x4", after:4, type:"mcq", q:"Two countries both have fertility of exactly 2.1. Country P has many people in their teens and twenties; Country Q has few. What should we expect over the next 30 years?", options:[
+      {t:"P will keep growing for longer, because of population momentum.", ok:true, why:"Right. P has many future parents, so births stay high for decades even with small families."},
+      {t:"Both will stop growing at once, because fertility is at replacement.", why:"Replacement fertility only stops growth in the long run. Age structure decides what happens first."},
+      {t:"Q will grow faster, because it has more older people.", why:"Older people have few or no births. Q’s population is more likely to shrink."},
+      {t:"Neither can change, because migration is not mentioned.", why:"Births and deaths alone change population size. Migration is a third factor, not the only one."}]},
+    {id:"e2u7-l2-x5", after:6, type:"sort", q:"Is each statement an **estimate** of the past or present, or a **projection** of the future?", buckets:["Estimate","Projection"], items:[
+      {t:"The world had about 8.2 billion people in 2024.", b:0, why:"A figure for a year that has passed, built from data: an estimate."},
+      {t:"The world will reach about 10.3 billion in the mid-2080s.", b:1, why:"A future figure based on assumptions: a projection."},
+      {t:"Global life expectancy was 73.3 years in 2024.", b:0, why:"An estimate for a past year."},
+      {t:"By the late 2070s, people aged 65+ will outnumber children under 18.", b:1, why:"A statement about the future, so a projection."},
+      {t:"There is about an 80% chance that world population peaks this century.", b:1, why:"A probability about the future, from the UN’s projections."}]},
+    {id:"e2u7-l2-x6", after:6, type:"explain", q:"More than half of all countries have fertility below 2.1. Explain to a friend why the world is still expected to grow until the 2080s.", size:"3–4 sentences", model:"Fertility is falling, so families are smaller than before. But many countries still have a lot of young people, who will become parents in the coming decades. Even with small families, so many parents produce many births, so the population keeps growing. This is called population momentum, and the UN says it explains most of the growth to 2054. Growth also continues in countries where fertility is still above replacement.", points:["Names population momentum or explains the large number of young future parents","Says small families can still mean many births when there are many parents","Mentions that some countries still have fertility above replacement","Links the end of growth to the young groups growing older"]}
    ],
-   apply:{intro:"Look at regional cooperation from where you are. Official sites are free to read and need no account.", tasks:[
-     {t:"Map your country’s regional memberships", how:["Search for your country’s foreign ministry page that lists the regional organizations it belongs to. Or look at the member lists on the organizations’ own sites.","Pick two of them.","For each, note when it was founded, how many members it has, and whether it works mainly by consensus or has institutions that can bind members.","Place each one on the ladder of economic integration, if it has a trade side."], write:"Organization 1: founded, members, design, step on the ladder… Organization 2: the same…"},
-     {t:"Read the Schuman Declaration", how:["Search for “Schuman Declaration May 9, 1950, full text” on the EU’s own website (european-union.europa.eu).","It is about one page. Read it once for the main idea.","Find the sentence that says war should become “materially impossible”. Then find one sentence about the shared authority."], write:"The main aim in my words… The sentence about war… What the shared authority would do…"}
-   ], proof:"Notes that describe two regional organizations your country belongs to, their design and their step on the ladder. The aims of the Schuman Declaration in your own words."},
-   read:[
-     {book:"ospol", where:"Section 15.4 “How Do Regional IGOs Contribute to Global Governance?”", note:"Read it after this lesson and the next one, for more on the EU, the AU and ASEAN."},
-     {book:"eir", where:"Chapter 6 “International Organisations” (Shazelina Z. Abidin)", note:"Its discussion of how much independence international organizations have applies to regional bodies too."}
-   ]
+   apply:{intro:"These tasks use the UN’s free population data. You can choose any country; you never need to say where you live.",
+    tasks:[
+     {t:"Find one country’s population curve", how:["Open the UN World Population Prospects data portal (population.un.org/wpp) and choose a country.","Find its total population in 1950, today and in 2100 (medium scenario).","Note whether its population has peaked already, will peak before 2054, or keeps growing."], write:"Country… 1950… today… 2100… peaked already / peaks before 2054 / keeps growing…"},
+     {t:"Calculate a percentage change", how:["Use your country’s 1950 and latest figures.","Calculate the percentage change: (new − old) ÷ old × 100.","Compare it with the world’s 228% between 1950 and 2024."], write:"Old… new… change… percentage… compared with the world…"},
+     {t:"Rewrite a headline", how:["Find a news headline about population (any country).","Decide if it reports an estimate or a projection.","Rewrite it so that it names its source, its year and, for a projection, that it is a scenario."], write:"Original headline… estimate or projection?… my careful version…"}
+    ],
+    proof:"Population figures for one country for 1950, today and 2100, with its peak status. A percentage change worked step by step. One headline rewritten with source, year and the word “projects” where needed."},
+   read:[{book:"hgeog", where:"Chapter 2 “Population and Health”, section 2.7 “Future Population”", note:"Read it after this lesson. It explains why projections are difficult and why surprises can change them."}],
+   sources:[{t:"UN DESA Population Division (2024), World Population Prospects 2024: Summary of Results", url:"https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf"},{t:"UN DESA Population Division (2024), World Population Prospects 2024: Key Messages", url:"https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf"},{t:"UN Population Division (1999), The World at Six Billion (ESA/P/WP.154), United Nations", url:"https://digitallibrary.un.org/record/3925186"},{t:"Bongaarts, J. (2009), Human population growth and the demographic transition, Philosophical Transactions of the Royal Society B 364(1532)", url:"https://doi.org/10.1098/rstb.2009.0137"},{t:"National Research Council (2000), Beyond Six Billion: Forecasting the World’s Population, ch. 2 “The Accuracy of Past Projections”, National Academies Press", url:"https://doi.org/10.17226/9828"},{t:"United Nations (Oct 12, 1999), press release SG/SM/7169 on the Secretary-General’s visit to Koševo hospital, Sarajevo, to greet the symbolic six billionth world citizen", url:"https://press.un.org/en/1999/19991012.sgsm7169.doc.html"},{t:"Central Statistics Office Ireland (2019), Environmental Indicators Ireland 2019: Global context, table 1.1 (share of world population by region, source: United Nations)", url:"https://www.cso.ie/en/releasesandpublications/ep/p-eii/eii19/globalcontext/"},{t:"Majdzińska, A. (2024), Depopulation and population ageing in Europe in the 2010s: a regional approach, European Spatial Research and Policy 31(2)", url:"https://doi.org/10.18778/1231-1952.31.2.05"}]
   },
-  /* ===================== LESSON 4 · Regional organizations around the world ===================== */
-  {id:"e2u7-l7", title:"Regional organizations around the world", minutes:85,
-   hook:{q:"In July 2025 the International Court of Justice gave a unanimous opinion on states’ duties to protect the climate. Which countries led the push to ask the Court?", options:["The European Union’s largest economies","Pacific island states, led by Vanuatu","The five permanent members of the Security Council","Oil-exporting states of the Gulf"], answer:1, reveal:"**Pacific island states, led by Vanuatu.** Small states working together through their regional networks persuaded the UN General Assembly to ask the Court for an advisory opinion. Regional groups can give small members a much louder voice. This lesson looks at regional organizations in Africa, Southeast Asia, South America and the Pacific, and asks why they look so different from the EU."},
+  /* ===================== LESSON 3 · Density and distribution ===================== */
+  {id:"e2u7-l3", title:"Where people live: density and distribution", minutes:80,
+   hook:{q:"Australia had about 28 million people in mid-2026. Bangladesh counted about 170 million in its 2022 census. Roughly how many times more people per square kilometer does Bangladesh have?", options:["About 2 times","About 6 times","About 30 times","About 300 times"], answer:3, reveal:"**About 300 times.** Australia has about 3.6 people per km² of land; Bangladesh has about 1,150. Yet most Australians live in a few coastal cities, where density is far higher than the national average. This lesson shows how to calculate density and why one national number can hide so much."},
    goals:[
-     "Describe how the AU, ASEAN, Mercosur and the Pacific Islands Forum began, what they aim for and how they decide",
-     "Read a short table comparing regional organizations",
-     "Explain why regional organizations differ, using history, power, economics and ideas",
-     "Avoid judging every region by the EU’s yardstick"
+     "Calculate arithmetic, physiological and agricultural density",
+     "Explain what each kind of density shows and what it hides",
+     "Describe the main clusters of world population",
+     "Explain why people live where they do, using physical and human factors"
    ],
    learn:[
-    {h:"The African Union: from non-interference to non-indifference", body:[
-      {lead:"In Lesson 3 the EU pooled sovereignty. Many other regions chose to guard it. Their history explains a lot."},
-      "The **Organisation of African Unity (OAU)** was founded in Addis Ababa on May 25, 1963, by 32 independent African states. The date is still marked as Africa Day. Its great causes were ending colonial rule and apartheid. Having just won sovereignty, members guarded it closely. The OAU kept a strict rule of [[non-interference]] in each other’s internal affairs.",
-      "That rule was tested by the tragedies of the 1990s, above all the 1994 genocide against the Tutsi in Rwanda (Lesson 8). African leaders replaced the OAU with the [[african-union|African Union (AU)]]. Its founding treaty, the Constitutive Act, was adopted in Lomé in 2000, and the AU was launched in Durban in 2002. It has **55** member states.",
-      {list:[
-        "Article 4(h) gives the Union the **right to intervene** in a member state, by decision of its Assembly of leaders, in grave circumstances: war crimes, genocide and crimes against humanity. It was one of the first treaty texts of its kind.",
-        "Governments that take power by breaking the constitution, for example in a military takeover, can’t take part in the AU. Several have been suspended in recent years.",
-        "A Peace and Security Council (working since 2004) manages crises and can send missions.",
-        "The **African Continental Free Trade Area** (agreement signed in 2018, trading since 2021) aims to join most of the continent into one market. In 2023 the AU became a permanent member of the G20."
-      ]},
-      "The shift is often summed up as a move from **non-interference** to **non-indifference**. How far practice matches the text is debated. Interventions under Article 4(h) have been rare, and the AU often depends on outside funding for its peace operations."
+    {h:"The most crowded block on Earth", body:[
+      {lead:"In the 1980s, tens of thousands of people lived in a single city block in Hong Kong. Nobody counted them exactly; one estimate for 1986 was 45,000."},
+      "The place was called Kowloon Walled City. It covered about 2.6 hectares, the area of fewer than four soccer fields.",
+      "Its buildings, up to 13 stories high by the end of the 1970s, stood so close together that very little daylight reached the lanes inside, except through a few light wells. Homes and small businesses shared the same narrow corridors.",
+      "For decades, few building rules were enforced there. In 1987 the Hong Kong government, with the agreement of the Chinese authorities, decided to clear it and build a park. The government paid compensation to the residents, and demolition crews knocked the buildings down in 1993 and 1994. Today the site is a public park.",
+      "Using the 1986 estimate, the Walled City had about 1.7 million people per km². This lesson shows how such numbers are worked out, and why one density figure never tells the whole story."
     ]},
-    {h:"ASEAN: the “ASEAN Way”", body:[
-      "The [[asean|Association of Southeast Asian Nations (ASEAN)]] was founded by the Bangkok Declaration of **August 8, 1967**. Its founders were Indonesia, Malaysia, the Philippines, Singapore and Thailand. The region was tense: Indonesia and Malaysia had just ended an armed confrontation, and war was raging in Vietnam. ASEAN grew to ten members by 1999. **Timor-Leste became the eleventh in October 2025.**",
-      "ASEAN is known for the **“ASEAN Way”**. Members talk in private, decide by consensus and keep diplomacy informal. They also avoid interfering in each other’s internal affairs. ASEAN has a secretariat in Jakarta, but no court or commission above the states.",
-      "**Critics** say consensus lets one member block action, and that non-interference has meant silence about human rights abuses. **Supporters** point out that no two ASEAN members have fought a full-scale war against each other since 1967. There has been deadly border fighting, though, for example between Cambodia and Thailand in 2008–2011 and again in 2025. Supporters also note that ASEAN brings great powers to its own meetings on its own terms. Amitav Acharya, whom you met in Unit 6 ({{global-ir}}), argues that ASEAN built a regional community through shared norms rather than strong institutions.",
-      "The rules can bend. After the 2021 military takeover in Myanmar, ASEAN agreed on a “Five-Point Consensus” on ending the violence. From late 2021 it invited only a non-political representative of Myanmar to its summits. It kept that limit at its 2026 summits, after Myanmar’s elections. In November 2026, leaders said they might restore Myanmar’s full place step by step, but only if it makes real progress on the Five-Point Consensus. That was an unusual step for an organization built on non-interference.",
-      {h:"Your turn 1"},
-      "Compare the AU and ASEAN in your notes. For each one, write one or two words for: (a) how it began, (b) its rule on interfering in members, and (c) one thing it does when a government takes power by force. The answer is at the start of the next part."
+    {h:"Density: people per unit of area", body:[
+      {lead:"Two rooms can hold the same number of people and feel completely different, because one room is much smaller."},
+      "**[[population-density|Population density]]** measures how crowded a place is. The simplest version, **[[arithmetic-density|arithmetic density]]**, is the number of people divided by the land area. It is usually given as people per square kilometer (km²).",
+      {ex:"**Australia.** The Australian Bureau of Statistics reported 27,990,860 people on June 30, 2026. Australia’s land area is about 7,688,000 km².\n27,990,860 ÷ 7,688,000 ≈ **3.6 people per km²**.\n\n**Bangladesh.** The 2022 census, after adjustment, gave about 169.8 million people. The land area is about 147,600 km².\n169,800,000 ÷ 147,600 ≈ **1,150 people per km²**.\n\n1,150 ÷ 3.6 ≈ 320. So Bangladesh is roughly 300 times as dense as Australia.", label:"Example: arithmetic density"},
+      "Arithmetic density is easy to calculate and easy to compare. But it treats every square kilometer as the same. A square kilometer of desert counts as much as a square kilometer of rich farmland."
     ]},
-    {h:"Mercosur and the Pacific Islands Forum", body:[
-      "**Answer to Your turn 1.** AU: (a) replaced the OAU in 2002, after the 1990s tragedies; (b) a treaty right to intervene over grave crimes; (c) suspends the government. ASEAN: (a) founded by five states in 1967, in a tense region; (b) non-interference, the “ASEAN Way”; (c) after Myanmar’s 2021 takeover, invited only a non-political representative to its summits.",
-      {h:"Mercosur"},
-      "[[mercosur|Mercosur]] (Mercosul in Portuguese, the “Southern Common Market”) was created by the Treaty of Asunción on March 26, 1991. Its founders were Argentina, Brazil, Paraguay and Uruguay. It grew out of a reconciliation between Argentina and Brazil, long-time rivals, after both returned to civilian rule in the 1980s. It is a customs union with a common external tariff, though with many exceptions. Bolivia became a full member in 2024. Venezuela has been suspended since 2016, and indefinitely since 2017 under the bloc’s democracy clause. Chile, Colombia and several other states are associate members.",
-      {h:"The Pacific Islands Forum"},
-      "The [[pacific-islands-forum|Pacific Islands Forum]] began in 1971 as the South Pacific Forum and took its current name in 2000. It has **18 members**: Australia, New Zealand, island countries from Fiji to Tuvalu, and the French territories of New Caledonia and French Polynesia. Most members are small states spread across a huge ocean. So the Forum focuses on what they share: fisheries, the ocean and, in the past, nuclear testing (the 1985 Treaty of Rarotonga created a nuclear-free zone). Above all, it focuses on **climate change**, which its 2018 Boe Declaration calls the single greatest threat to the region. Its leaders also speak of a shared identity as the **“Blue Pacific”**: many islands joined, not divided, by one ocean. Their long-term plan is called the 2050 Strategy for the Blue Pacific Continent (2022).",
-      {fig:'<svg viewBox="0 0 340 300"><text x="170" y="20" text-anchor="middle">Full members, 2026</text><g class="s"><text x="12" y="54">AU</text><text x="12" y="94">EU</text><text x="12" y="134">PIF</text><text x="12" y="174">ASEAN</text><text x="12" y="214">Mercosur</text></g><g class="d-lup" stroke-width="1.5"><rect x="80" y="38" width="200" height="24" rx="3"/><rect x="80" y="78" width="98" height="24" rx="3"/><rect x="80" y="118" width="65" height="24" rx="3"/><rect x="80" y="158" width="40" height="24" rx="3"/><rect x="80" y="198" width="22" height="24" rx="3"/></g><text x="286" y="55">55</text><text x="184" y="95">27</text><text x="151" y="135">18</text><text x="126" y="175">11</text><text x="108" y="215">6</text><text class="s" x="170" y="256" text-anchor="middle">Mercosur: 6 full members, one of them</text><text class="s" x="170" y="274" text-anchor="middle">(Venezuela) suspended. More members does</text><text class="s" x="170" y="292" text-anchor="middle">not mean deeper integration.</text></svg>', alt:"Bar chart of full members in 2026. African Union: 55. European Union: 27. Pacific Islands Forum: 18. ASEAN: 11. Mercosur: 6, with Venezuela suspended.", cap:"Size and depth are different things. The EU has half the AU’s members but pools far more sovereignty."},
-      {h:"Your turn 2"},
-      "Read this short table. In your notes, answer: (a) Which organization was founded as the Cold War was ending (1989–1991)? (b) Which three decide mainly by consensus? (c) Which one has the most supranational institutions? The answers are at the start of the next part.",
-      {table:[
-        ["Organization","Founded","Decides mainly by"],
-        ["EU (roots)","1951","Shared institutions; often majority votes"],
-        ["ASEAN","1967","Consensus"],
-        ["Pacific Islands Forum","1971","Consensus among leaders"],
-        ["Mercosur","1991","Consensus among governments"]
-      ]}
+    {h:"Better measures: physiological and agricultural density", body:[
+      "Geographers use two more measures to show pressure on the land that can grow food.",
+      {list:["**[[physiological-density|Physiological density]]** = population ÷ **arable land** (land that can be farmed). It shows how many people each unit of farmland must support.","**[[agricultural-density|Agricultural density]]** = number of **farmers** ÷ arable land. It shows how many farmers work each unit of farmland."]},
+      {fig:'<svg viewBox="0 0 340 330"><rect class="d-panel" x="10" y="10" width="150" height="150" rx="6" stroke-width="2"/><rect class="d-sage" x="10" y="10" width="150" height="110" rx="6" stroke-width="2"/><text x="85" y="62" text-anchor="middle">arable</text><text class="s" x="85" y="80" text-anchor="middle">200,000 km²</text><text class="s" x="85" y="145" text-anchor="middle">dry hills</text><rect class="d-panel" x="180" y="10" width="150" height="150" rx="6" stroke-width="2"/><rect class="d-sage" x="180" y="120" width="150" height="40" rx="6" stroke-width="2"/><text class="s" x="255" y="145" text-anchor="middle">arable 30,000 km²</text><text x="255" y="62" text-anchor="middle">desert</text><text x="85" y="186" text-anchor="middle">Country A</text><text x="255" y="186" text-anchor="middle">Country B</text><text class="s" x="85" y="206" text-anchor="middle">12 million people</text><text class="s" x="255" y="206" text-anchor="middle">12 million people</text><text class="s" x="85" y="222" text-anchor="middle">300,000 km² land</text><text class="s" x="255" y="222" text-anchor="middle">300,000 km² land</text><rect class="d-gold" x="10" y="236" width="320" height="86" rx="8" stroke-width="2"/><text x="170" y="258" text-anchor="middle">Arithmetic density: both 40 per km²</text><text class="s" x="170" y="280" text-anchor="middle">Physiological density:</text><text class="s" x="170" y="298" text-anchor="middle">A = 60 per km² of farmland</text><text class="s" x="170" y="314" text-anchor="middle">B = 400 per km² of farmland</text></svg>', alt:"Two square countries of the same size, each with 12 million people on 300,000 square kilometers. In Country A, most of the land, 200,000 square kilometers, is arable, with dry hills at the bottom. In Country B, most land is desert and only a strip of 30,000 square kilometers is arable. Both have an arithmetic density of 40 people per square kilometer. But physiological density is 60 per square kilometer of farmland in A and 400 in B.", cap:"Same arithmetic density, very different pressure on farmland. Two invented countries."},
+      {ex:"Country B (above) has 12 million people and 30,000 km² of arable land. 3.6 million of its people are farmers.\nPhysiological density = 12,000,000 ÷ 30,000 = **400 people per km² of farmland**.\nAgricultural density = 3,600,000 ÷ 30,000 = **120 farmers per km² of farmland**.\nA high physiological density means each field must feed many people, or food must be imported. A high agricultural density often means small farms and less use of machines.", label:"Example: two more densities"},
+      "Egypt is a real case of this pattern. Most of the country is desert, and most Egyptians live in the narrow Nile Valley and the Nile Delta. Its arithmetic density looks moderate, but its physiological density is very high.",
+      {h:"Egypt in numbers"},
+      "Egypt’s people are clustered along one river:",
+      {table:[["Measure","Egypt"],["Where people live","About 97% of the population in the Nile Valley and the delta, about 4% of the country’s area (FAO, 2005)"],["Cultivated land","About 3% of the total area (FAO, 2005)"],["Rest of the country","Mostly desert, with a few oases"]]},
+      "So the people of Egypt depend on a narrow green strip, while most of the map is almost empty. That is why physiological density tells Egypt’s story better than arithmetic density.",
+      "The idea of **[[carrying-capacity|carrying capacity]]** goes one step further. It asks how many people a piece of land can support. The answer is not fixed: it changes with technology, trade and how people use resources. Lesson 8 returns to this debate."
     ]},
-    {h:"Many more regional bodies", body:[
-      "**Answers to Your turn 2.** (a) Mercosur, in March 1991 (the Soviet Union ended in December 1991, so it was founded as the Cold War was ending). (b) ASEAN, the Pacific Islands Forum and Mercosur. (c) The EU.",
-      "There are many more regional organizations. Here are a few:",
-      {table:[
-        ["Organization","Founded","Main focus"],
-        ["League of Arab States","1945","Political coordination among Arab states"],
-        ["Organization of American States","1948","Democracy, rights and security in the Americas"],
-        ["Caribbean Community (CARICOM)","1973","Economic integration of Caribbean states"],
-        ["ECOWAS (West Africa)","1975","Economic integration; also mediation and security"],
-        ["SAARC (South Asia)","1985","Regional cooperation, often stalled by rivalries"]
-      ]}
+    {h:"Where the world’s people are", body:[
+      "People are not spread evenly. Geographers call the pattern of where people live the **[[population-distribution|population distribution]]**. It can be **clustered** (many people close together) or **dispersed** (spread out).",
+      "The part of Earth where people live permanently is sometimes called the **[[ecumene]]**. Large areas outside it are too dry, too cold, too high or too steep for many people. Examples are the Sahara, central Australia, Siberia, the Arctic, and the high Andes and Himalayas.",
+      "A few large clusters hold most of the world’s people:",
+      {list:["**East Asia**: eastern China, the Korean Peninsula and Japan","**South Asia**: India, Pakistan and Bangladesh, especially the plains of the Ganges and Indus rivers","**Southeast Asia**: Java in Indonesia, the Philippines, and the river valleys of Viet Nam and Thailand","**Europe**, from Britain to western Russia","**West Africa**, especially along the coast of the Gulf of Guinea and in Nigeria","**The Nile Valley** in Egypt. The Americas have smaller clusters, such as the northeast of the United States, central Mexico and the southeast of Brazil."]},
+      "Asia alone holds about six in every ten people on Earth, according to UN estimates. Within every country, people also cluster: on coasts, in river valleys and around cities. In Australia and Canada, most people live in a band near the coast or the southern border, while vast inland areas have very few residents."
     ]},
-    {h:"Leaving, and working with the UN", body:[
-      "Membership can shrink as well as grow. Mali, Burkina Faso and Niger left ECOWAS in January 2025. They left after a dispute over the bloc’s response to military takeovers in all three, and they had already formed their own Alliance of Sahel States. The United Kingdom left the EU in 2020.",
-      "Regional bodies also work with the UN. Under Chapter VIII the UN often works alongside them. One example is the joint African Union–UN mission in Darfur, Sudan, from 2007."
+    {h:"Why people live where they do", body:[
+      "Geographers explain distribution with two groups of factors. They always work together.",
+      {table:[["Physical factors","Human factors"],["Climate: enough rain and warmth for crops","History: where farming and cities began long ago"],["Water: rivers, lakes and groundwater","Jobs: industry, ports, services and capital cities"],["Relief: flat land is easier to farm and build on","Transport: roads, railways and ports"],["Soils: fertile river and volcanic soils","Government decisions: new capitals, land rules, settlement schemes"]]},
+      "Physical factors set limits, but they do not decide everything. Singapore and Hong Kong have little farmland, yet they are among the densest places on Earth because of trade and jobs. Brazil moved its capital inland to Brasília in 1960, partly to draw people away from the coast. Nigeria made Abuja its capital in 1991, in the center of the country.",
+      "Dry regions show the same mix of causes. In the Arabian Peninsula and much of North Africa, people cluster along coasts, rivers and oases, where there is water. Modern cities there also grew around ports, oil industries and government centers. In the Pacific, many island countries have most of their people on the main island, around the capital and its port.",
+      {key:"Physical geography makes some places easier to live in. Human decisions about trade, jobs and government explain much of where people actually cluster."}
     ]},
-    {h:"Why they differ", body:[
-      "Why is the EU so supranational and ASEAN so careful about sovereignty? Each lens from Unit 6 points to different causes.",
-      {table:[
-        ["Factor","What it suggests"],
-        ["History","States that won freedom from colonial rule more recently tend to guard sovereignty closely (the OAU, ASEAN). Western Europe’s states pooled sovereignty after two terrible wars among themselves."],
-        ["Power","A {{realism|realist}} notes that the US backed European unity during the Cold War. A regional leader also shapes each body, such as France and Germany together, Brazil, Indonesia or Australia."],
-        ["Economics","A {{liberalism-ir|liberal}} notes that where neighbors already trade a lot with each other, deeper rules pay off more."],
-        ["Ideas and identity","A {{constructivism|constructivist}} notes that shared habits and ideas, such as consensus or “ever closer union”, become part of how members see themselves."]
-      ]}
+    {h:"Scale changes the picture", body:[
+      "A national density is an average. It hides great differences inside the country. Australia’s 3.6 people per km² includes both empty desert and busy inner-city streets with thousands of people per km².",
+      "The Kowloon Walled City (see the opening) was an extreme case of this. Any average for the whole of Hong Kong hid it completely.",
+      "This is the scale problem from Unit 5: the same data can tell different stories at different scales. A map of countries makes Canada look almost empty. A map of small districts shows that most Canadians live in a few crowded corridors.",
+      {ex:"An invented country, Verdania, has three regions.\nCoast: 6,000,000 people on 20,000 km², so 300 per km².\nPlains: 3,000,000 people on 100,000 km², so 30 per km².\nMountains: 1,000,000 people on 380,000 km², so about 2.6 per km².\nWhole country: 10,000,000 people on 500,000 km², so **20 per km²**.\nNo region has a density close to 20. The national average describes almost nobody’s real surroundings. Six in ten people live at 300 per km², fifteen times the average.", label:"Example: an average that fits no one"},
+      "Geographers show density on maps in two main ways. A **[[choropleth-map|choropleth map]]** shades each area by its density; Unit 5 showed how such maps can mislead when areas are very different in size. A **[[dot-density-map|dot map]]** places one dot for a set number of people, so clusters stand out. Newer **gridded** maps divide the land into equal squares, such as 1 km², and estimate the people in each one from census data and satellite images.",
+      {warn:"When you read “the world’s most crowded country”, ask: crowded by which measure, and at what scale? A small city-state, such as Monaco or Singapore, will top any list of arithmetic density, but that compares a city with whole countries."}
     ]},
-    {h:"Your turn: the Pacific and Europe", body:[
-      {h:"Your turn 3"},
-      "Why does the Pacific Islands Forum put climate change first, when the EU’s founders put coal and steel first? Write 3 to 5 sentences in your notes. Check your writing against this list:",
-      {list:[
-        "It uses at least two factors from the table, such as history and ideas.",
-        "It gives one fact about the Pacific Forum’s members (for example, small states spread across a huge ocean).",
-        "It gives one fact about Europe in 1950.",
-        "It does not say that one region is more advanced than the other."
-      ]},
-      "A model answer is at the start of the next part."
+    {h:"Where you’ll see this", body:[
+      {table:[["Where","What it shows"],["**Gridded population maps**","Free maps, such as those of the WorldPop project, estimate the people in each small square of land."],["**Satellite view in map apps**","Zoom out over any country and you can see clusters of rooftops along coasts, rivers and roads, and empty land between them."],["**Night-light images**","Satellite images of Earth at night show its lights. Bright clusters often match dense populations, but lights also show wealth and electricity, not only people."]]},
+      "When an app or article calls a place “crowded” or “empty”, ask which measure it uses, and at what scale."
     ]},
     {h:"Common misconceptions", body:[
-      "**Model answer to Your turn 3.** History matters: Europe in 1950 had just come through two world wars, so its founders tied together the coal and steel used for war. Most Pacific Forum members are small island states spread across a huge ocean. For them, rising seas and stronger storms are the biggest danger, which the 2018 Boe Declaration says. Ideas matter too: Pacific leaders speak of a shared “Blue Pacific” identity built around the ocean. Each region put first the threat its members felt most.",
-      {list:[
-        "“**Every region is trying to become the EU.**” Many members deliberately prefer looser designs. Judging other regions by the EU’s yardstick is a form of [[eurocentrism|Eurocentrism]] that {{global-ir|Global IR}} scholars criticize.",
-        "“**Regional bodies never deal with members’ internal politics.**” The AU suspends governments after coups, and Mercosur has a democracy clause.",
-        "“**Small members have no influence.**” Pacific states, working together, got the General Assembly to ask the ICJ for its climate opinion."
-      ]},
-      {key:"Regional organizations reflect their regions: their history, power balance, economies and ideas. Judge each one against its own aims, not against the EU."}
+      {table:[["Misconception","Closer to the truth"],["High density means poverty.","Some of the densest places, such as Singapore and the Netherlands, are wealthy. Density says how close together people are, not how well they live."],["A country with low density has lots of free, usable land.","Much of that land may be desert, ice or mountains. Physiological density can be high even when arithmetic density is low."],["A country is “overpopulated” if it is dense.","Geographers avoid this label. Whether land can support people depends on technology, trade and how resources are shared."],["One density figure describes the whole country.","It is an average. Smaller units show clusters and empty areas."]]}
     ]},
     {h:"Key terms", body:[
-      "Here are the main terms from this lesson, with short definitions. Tap a term to open its full glossary entry.",
-      {terms:["african-union","asean","mercosur","pacific-islands-forum","non-interference"]}
+      {terms:["population-density","arithmetic-density","physiological-density","agricultural-density","carrying-capacity","population-distribution","ecumene"]}
     ]}
    ],
    try:[
-    {id:"e2u7-l7-x1", after:4, type:"mcq", q:"The African Union suspends governments that take power in a coup, and Mercosur suspended Venezuela under its democracy clause. What do these examples show?", options:[
-      {t:"Regional bodies sometimes take positions on members’ internal politics", ok:true, why:"Right. Both rules limit the old idea that a member’s internal politics is nobody else’s business. Members accepted these rules in their founding agreements."},
-      {t:"The AU and Mercosur have become supranational like the EU", why:"Suspension rules don’t put a body above its members. Both are still run mainly by governments, with no bodies that make binding laws."},
-      {t:"Regional bodies can remove a member’s government by force whenever they like", why:"Suspension means a government can’t take part in the body’s activities. It is not the use of force, and the AU’s right to intervene needs a decision of its Assembly in grave cases."},
-      {t:"Non-interference has been abolished everywhere", why:"ASEAN still stresses non-interference, and even the AU uses its rules rarely. The picture is mixed."}
-    ]},
-    {id:"e2u7-l2-x3", after:4, type:"match", q:"Match each organization with a feature that belongs to it.", pairs:[
-      ["European Union","A court whose rulings on EU law take precedence over national law","The Court of Justice of the EU has held since the 1960s that EU law prevails where the treaties apply."],
-      ["African Union","A treaty right to intervene in a member state over genocide, war crimes and crimes against humanity","Article 4(h) of the AU’s Constitutive Act, adopted in 2000."],
-      ["ASEAN","Consensus, quiet diplomacy and non-interference, known as its “Way”","The “ASEAN Way” has guided the association since 1967."],
-      ["Mercosur","A customs union with a common external tariff","Created in 1991, it applies a common outside tariff, with exceptions."],
-      ["Pacific Islands Forum","Declares climate change the single greatest threat to its region","Its 2018 Boe Declaration says so."]
-    ]},
-    {id:"e2u7-l2-x6", after:4, type:"spot", q:"Tap the claims in this summary that are wrong.", ask:"is wrong", parts:[
-      "“",
-      {t:"ASEAN was founded in 1967 by five states", flag:false, why:"Correct. Five states signed the Bangkok Declaration in 1967. They were Indonesia, Malaysia, the Philippines, Singapore and Thailand."},
-      " and ",
-      {t:"now has a shared currency like the euro.", flag:true, why:"ASEAN has no shared currency. Its members keep their own currencies."},
-      " ",
-      {t:"The African Union replaced the Organisation of African Unity in 2002.", flag:false, why:"Correct: the AU was launched in Durban in 2002."},
-      " ",
-      {t:"Mercosur is a military alliance of South American states.", flag:true, why:"Mercosur is a trade bloc, a customs union, not a military alliance."},
-      " ",
-      {t:"The EU has 27 members.", flag:false, why:"Correct since the United Kingdom left in 2020."},
-      " ",
-      {t:"All regional organizations are slowly turning into copies of the EU.", flag:true, why:"Many members choose to keep looser designs on purpose. Not every region follows the same path."},
-      "”"
-    ]},
-    {id:"e2u7-l2-x5", after:5, type:"mcq", q:"For decades ASEAN members avoided criticizing each other in public and built habits of consultation. Four scholars explain why members still haven’t gone to war with each other. Which explanation is constructivist?", options:[
-      {t:"Shared norms of consultation and restraint have become part of how members see themselves and each other", ok:true, why:"Correct. Constructivists explain behavior through norms and identity: what states come to believe is appropriate."},
-      {t:"No member is strong enough to defeat the others, and outside powers balance each other", why:"That explanation rests on the distribution of power: a realist argument."},
-      {t:"Members trade so much with each other that war would be too costly", why:"Interdependence raising the cost of war is a classic liberal argument."},
-      {t:"Ruling elites cooperate to protect their shared class interests and foreign investment", why:"This explains cooperation through class and through who owns money and businesses. That is a Marxist or critical argument."}
-    ]},
-    {id:"e2u7-l2-x7", after:7, type:"explain", q:"Explain why the EU is far more supranational than ASEAN. Use at least two of history, power and ideas. Do not treat the EU as the model every region should follow.", size:"4–5 sentences", model:"The EU has institutions with real power above its members, such as the European Commission. Its rules bind member states, so members pool sovereignty. ASEAN follows the ‘ASEAN Way’: consultation, consensus and non-interference, with no supranational body. History helps explain the gap. Western Europe’s states pooled sovereignty after two terrible wars among themselves. Many ASEAN members had recently won independence, often after colonial rule, and guard sovereignty closely. Power mattered too: the US backed European unity during the Cold War. Judging other regions by the EU’s standard is a form of Eurocentrism. Many members prefer looser designs.", points:["Explains the difference between supranational and intergovernmental designs", "Gives a historical reason for the difference", "Gives a second reason, about power or ideas", "Says the EU is not the model every region should follow"]}
+    {id:"e2u7-l3-x1", after:1, type:"number", q:"An island has 2.4 million people and a land area of 16,000 km². What is its arithmetic density, in people per km²?", answer:150, tol:0.5, unit:"people per km²", why:"Arithmetic density = population ÷ land area = 2,400,000 ÷ 16,000 = **150 people per km²**.", wrongs:[{v:0.0067, tol:0.0005, why:"You divided the area by the population. Density is people ÷ area."},{v:15, tol:0.1, why:"Check the zeros: 2,400,000 ÷ 16,000 is 150, not 15."},{v:1500, tol:1, why:"Check the zeros: 2,400,000 ÷ 16,000 is 150, not 1,500."}], hint2:"Write both numbers in full: 2,400,000 people ÷ 16,000 km²."},
+    {id:"e2u7-l3-x2", after:2, type:"number", q:"The same island has 2.4 million people but only 4,000 km² of arable land. What is its physiological density, in people per km² of arable land?", answer:600, tol:1, unit:"people per km² of arable land", why:"Physiological density = population ÷ arable land = 2,400,000 ÷ 4,000 = **600 people per km²** of farmland. It is four times the arithmetic density, because only a quarter of the land can be farmed.", wrongs:[{v:150, tol:1, why:"That is the arithmetic density, which uses all the land. Physiological density divides by farmland only."},{v:60, tol:0.5, why:"Check the zeros: 2,400,000 ÷ 4,000 is 600."}], hint2:"Divide the whole population by the arable area, not the total area."},
+    {id:"e2u7-l3-x3", after:2, type:"match", q:"Match each measure to what it divides.", pairs:[
+      ["Arithmetic density","Total population ÷ total land area","The simplest measure: every square kilometer counts the same."],
+      ["Physiological density","Total population ÷ arable land","It shows how many people each unit of farmland supports."],
+      ["Agricultural density","Number of farmers ÷ arable land","It shows how many farmers work each unit of farmland."],
+      ["Carrying capacity","The number of people a piece of land can support","Not a division of counts: an estimate that changes with technology and trade."]]},
+    {id:"e2u7-l3-x4", after:4, type:"sort", q:"Is each reason for where people live mainly a **physical** or a **human** factor?", buckets:["Physical factor","Human factor"], items:[
+      {t:"Fertile soil on a river delta", b:0, why:"Soil comes from the natural environment: physical."},
+      {t:"A new capital city built in the center of a country", b:1, why:"A government decision: human."},
+      {t:"A port that grew into a trading center", b:1, why:"Trade and jobs are human factors, even if the harbor itself is natural."},
+      {t:"Mountains too steep and cold for farming", b:0, why:"Relief and climate: physical."},
+      {t:"Reliable rainfall for crops", b:0, why:"Climate: physical."},
+      {t:"A railway line that opened a region to settlers", b:1, why:"Transport built by people: human."}]},
+    {id:"e2u7-l3-x5", after:5, type:"mcq", q:"A report says, “Country K has only 4 people per km², so there is plenty of room for more farms.” What is the best response?", options:[
+      {t:"The average hides where land is usable. Check the arable land and where people cluster.", ok:true, why:"Right. A low arithmetic density can include deserts or ice. Physiological density and a map at a finer scale show the real pressure on farmland."},
+      {t:"The report is correct, because a low arithmetic density always means that there is free, usable land.", why:"Low arithmetic density often reflects land that cannot be farmed, as in central Australia."},
+      {t:"The report is wrong, because density can never be below 10.", why:"Many countries have arithmetic densities below 10 per km², such as Australia (about 3.6)."},
+      {t:"Density says nothing about land at all.", why:"Density does describe people per area. The problem is that an average treats all land as equal."}]},
+    {id:"e2u7-l3-x6", after:5, type:"explain", q:"Egypt’s arithmetic density looks moderate, but geographers say its people are very crowded. Explain how both can be true.", size:"3–4 sentences", model:"Arithmetic density divides the whole population by the whole land area, which in Egypt is mostly desert. But most Egyptians live in the narrow Nile Valley and Delta, where the farmland is. If we divide the population by arable land instead, we get the physiological density, which is very high. So the average hides the fact that people cluster on a small share of the land.", points:["Explains arithmetic density uses all land, including desert","Says most people live along the Nile","Names physiological density (population ÷ arable land)","Concludes that the average hides the cluster"]}
    ],
-   apply:{intro:"Read regional organizations in their own words. Official sites are free to read and need no account.", tasks:[
-     {t:"Read a founding text", how:["Choose one short founding text. One choice is the ASEAN Declaration (1967, about two pages). Another is Articles 3 and 4 of the African Union’s founding Act (2000).","List the aims it states.","Find one sentence about sovereignty or interference. What does it promise?"], write:"Document… Three aims it lists… The sentence about sovereignty, in my own words…"},
-     {t:"Follow one regional summit", how:["Pick a regional organization in a region you care about, such as ASEAN, the AU, Mercosur, CARICOM or the Pacific Islands Forum. Search for its most recent summit.","Read the official statement or a news report about it.","Note one decision, and whether it binds members or only states an aim."], write:"Organization and date… One decision… Binding or an aim, and how I could tell…"}
-   ], proof:"The stated aims of one founding document and its line on sovereignty. One decision from a recent regional summit, with your judgment on whether it binds."},
-   read:[
-     {book:"ospol", where:"Section 15.4 “How Do Regional IGOs Contribute to Global Governance?”", note:"More on the EU, the AU and ASEAN."}
-   ]
+   apply:{intro:"These tasks use free maps and official data. Choose any country you like.",
+    tasks:[
+     {t:"Calculate three densities", how:["Choose a country. Find its latest population (national statistics office or the UN) and its land area.","Find its arable land as a share of land area (for example, from FAO or World Bank data pages).","Calculate arithmetic density, then the arable area, then physiological density."], write:"Country… number of people… land area… people per km²… share of land that can be farmed… farm area… people per km² of farmland…"},
+     {t:"Find the clusters on a map", how:["Open a population density map of the same country. Many statistics offices publish one, and global maps exist on sites such as the WorldPop project or NASA’s SEDAC.","Mark in your notes where people cluster and where they are few.","For each cluster, name one physical and one human reason."], write:"Clusters… physical reason… human reason… empty areas… why…"}
+    ],
+    proof:"Three density figures for one country, each with its working. Notes on two or more clusters on a map, each with a physical and a human explanation."},
+   read:[{book:"hgeog", where:"Chapter 2 “Population and Health”, section 2.6 “Measuring The Impact Of Population”", note:"Read it after this lesson. It defines arithmetic, physiological and agricultural density and carrying capacity."}],
+   sources:[{t:"Dorrell, D. & Henderson, J. P. (n.d.), Introduction to Human Geography, section 2.6 “Measuring the Impact of Population”, University of North Georgia Press, CC BY open textbook (LibreTexts copy)", url:"https://socialsci.libretexts.org/Bookshelves/Geography_(Human)/Introduction_to_Human_Geography_(Dorrell_and_Henderson)/02%3A_Population_and_Health/2.06%3A_Measuring_The_Impact_Of_Population"},{t:"Tatem, A. J. (2017), WorldPop, open data for spatial demography, Scientific Data 4, 170004", url:"https://doi.org/10.1038/sdata.2017.4"},{t:"Lau, P. L. K., Lai, L. W. C. & Ho, D. C. W. (2018), Quality of life in a “high-rise lawless slum”: a study of the “Kowloon Walled City”, Land Use Policy 76", url:"https://repository.hku.hk/bitstream/10722/259448/1/Content.pdf"},{t:"Leisure and Cultural Services Department, Hong Kong (n.d.), Kowloon Walled City Park: history", url:"https://lcsd.gov.hk/en/parks/kwcp/historical.html"},{t:"FAO AQUASTAT (2005), Irrigation in Africa in figures: Egypt country profile, Food and Agriculture Organization", url:"https://www.fao.org/fileadmin/user_upload/aquastat/pdf_files/EGY_egypt_cp.pdf"},{t:"Rego, R. L. (2021), New capital cities in the Global South: post-modernist context, modernist layout in Nigeria and Brazil, Cidades, Comunidades e Territórios", url:"https://doi.org/10.15847/cct.21820"},{t:"Australian Bureau of Statistics (Dec 17, 2026), National, state and territory population, June 2026", url:"https://www.abs.gov.au/statistics/people/population/national-state-and-territory-population/latest-release"},{t:"Bangladesh Bureau of Statistics (2023), Population and Housing Census 2022: National Report, vol. I (area 147,570 km²)", url:"https://file-khulna.portal.gov.bd/uploads/9445a99d-43fb-41cc-a28d-e2453697db8b//659/50b/1dc/65950b1dca846629329934.pdf"},{t:"de Oliveira, M. (2006), Brasília: uma cidade ou uma capital à época de sua inauguração?, Cadernos Metrópole 15", url:"https://revistas.pucsp.br/index.php/metropole/article/view/8779"},{t:"Unumen, J. O. & Adepoju, A. (2019), Evidence of utilisation of the lessons of history for planning and development in Nigeria: the example of the contrast between Lagos and Abuja, AFRREV 13(1)", url:"https://core.ac.uk/download/478408282.pdf"}]
   },
-  /* ===================== LESSON 5 · International law: where the rules come from ===================== */
-  {id:"e2u7-l3", title:"International law: where the rules come from", minutes:85,
-   hook:{q:"States sign agreements called “conventions”, “covenants”, “protocols” and “statutes”. Is an agreement with one of those names a treaty?", options:["No: only a document called a “treaty” is a treaty","Yes, if states agree in writing to be bound by it under international law: the name doesn’t decide","Only if the UN Secretary-General wrote it","Only if every state in the world signs it"], answer:1, reveal:"**Yes: the name doesn’t decide.** A treaty is any written agreement between states that they intend to be bound by under international law. The UN Charter, the Convention on the Rights of the Child and the Rome Statute are all treaties. This lesson explains where the rules between states come from, and how a treaty is made."},
+  /* ===================== LESSON 4 · Births, deaths and growth ===================== */
+  {id:"e2u7-l4", title:"Births, deaths and growth: rates and doubling time", minutes:85,
+   hook:{q:"In the year to June 30, 2026, Australia’s population grew by 389,200 people. About how much of that growth came from more births than deaths?", options:["All of it","About three quarters","About a quarter","None: deaths were higher than births"], answer:2, reveal:"**About a quarter.** The Australian Bureau of Statistics reported a natural increase (births minus deaths) of 102,800. Net overseas migration added 286,400. So about 26% of growth was natural increase and about 74% came from migration. This lesson shows how to calculate these parts of growth and what they tell us."},
    goals:[
-     "Explain how international law differs from the law inside a country",
-     "Name the sources in Article 38 of the ICJ Statute, and tell treaties from customary law",
-     "Decide whether a state is bound by a treaty",
-     "Put the steps of a treaty’s life cycle in order, and read a treaty’s status"
+     "Calculate crude birth and death rates and the rate of natural increase",
+     "Explain how natural increase and net migration together make up population growth",
+     "Estimate doubling time with the rule of 70, and explain that it is an approximation",
+     "Interpret natural decrease and negative growth"
    ],
    learn:[
-    {h:"Law without a world police", body:[
-      {lead:"Imagine fishing villages sharing one lake. There is no police force on the water, but over the years the villages have agreed on net sizes and fishing seasons. Most villages keep to them, because they want the others to keep to them too."},
-      "That is the basic situation of [[international-law|international law]]: the rules that bind states in their dealings with each other. More and more, they also bind international organizations and individuals. Inside a country, [[law]] is made by a legislature, applied by courts and enforced by police. Between states, none of those exist in the same form.",
-      {table:[
-        ["","Inside a country","Between states"],
-        ["Who makes the rules?","A parliament or other law-maker","Mostly the states themselves, by agreement and practice"],
-        ["Must you go to court?","Yes, if someone sues you","Only if the state has agreed to the court"],
-        ["Who enforces?","Police, courts, prisons","Other states, international bodies and the costs of breaking rules"]
-      ]},
-      "Because states are [[sovereignty|sovereign]], the starting point is **consent**. A state is generally bound by rules it has accepted, either in writing or by how it acts. This is why some people ask whether international law is “really law”. Most international lawyers answer yes. The rules exist, states argue in their terms, courts apply them, and breaking them has costs. What is different is how they are made and enforced.",
-      {tip:"This unit is about **public international law**, the law between states. **Private international law** deals with everyday cases between people or firms in different countries. An example is deciding which country’s courts hear a dispute over a sale."}
+    {h:"A shopkeeper reads the death lists", body:[
+      {lead:"In 1662, a London shopkeeper named John Graunt published a small book about births and deaths."},
+      "Every week, the parishes of London printed lists called the Bills of Mortality. They counted burials, with a cause for each death, and christenings (baptisms) of babies.",
+      "Graunt did something new. He collected many years of these lists and looked for patterns in the numbers. From them he estimated the size of London’s population, birth and death rates for males and females, and the spread of some diseases. He found about 14 males for every 13 females, and estimated that about 36 of every 100 children born alive died before the age of six.",
+      "Graunt’s book, *Natural and Political Observations upon the Bills of Mortality*, is often called the beginning of demography. Births, deaths and people moving in and out are also the four flows in this lesson."
     ]},
-    {h:"Treaties", body:[
-      "The standard list of sources is in Article 38(1) of the Statute of the International Court of Justice, a treaty attached to the UN Charter. It tells the Court to apply three sources, with two helpers:",
-      {fig:'<svg viewBox="0 0 340 352"><text x="170" y="20" text-anchor="middle">Article 38(1), ICJ Statute</text><rect class="d-lup" x="10" y="34" width="320" height="60" rx="8" stroke-width="2"/><text x="22" y="56">(a) Treaties</text><text class="s" x="22" y="76">written agreements between states</text><rect class="d-gold" x="10" y="104" width="320" height="60" rx="8" stroke-width="2"/><text x="22" y="126">(b) Customary law</text><text class="s" x="22" y="146">general practice plus belief it is required</text><rect class="d-sage" x="10" y="174" width="320" height="60" rx="8" stroke-width="2"/><text x="22" y="196">(c) General principles of law</text><text class="s" x="22" y="216">shared by legal systems, such as good faith</text><rect class="d-ink" x="10" y="254" width="320" height="60" rx="8" stroke-width="1.5" stroke-dasharray="5 4" fill="none"/><text x="22" y="276">(d) Helpers, not sources</text><text class="s" x="22" y="296">court decisions, writings of top scholars</text><text class="s" x="170" y="340" text-anchor="middle">Solid: sources of law. Dashed: ways to identify it.</text></svg>', alt:"Article 38(1) of the ICJ Statute lists the sources. (a) Treaties: written agreements between states. (b) Customary law: general practice plus the belief that it is required. (c) General principles of law shared by legal systems, such as good faith. Shown dashed: (d) court decisions and the writings of leading scholars, as extra (subsidiary) means of identifying the law.", cap:"Article 38(1) lists three sources and two “subsidiary means” for working out what the law is."},
-      "A [[treaty]] is a written agreement between states (or international organizations) under international law. Treaties have many names. A treaty may be called a convention, a covenant, a protocol, a charter, an agreement or a statute.",
-      "Two rules matter most:",
-      {list:[
-        "**A treaty binds only its parties**, the states that have agreed to be bound. A state that never joined is not bound by the treaty itself.",
-        "**Treaties must be kept in good faith.** Lawyers call this *pacta sunt servanda* (Latin for “agreements must be kept”). The 1969 Vienna Convention on the Law of Treaties writes it down."
-      ]},
-      {h:"Your turn 1"},
-      "Invented facts. The Lake Treaty bans very small fishing nets. Arland and Belmar joined it. Corva signed it but never ratified it (approved it at home). Dunia never signed. In your notes, write whether each state is **bound by the treaty** or **not bound**, and why. The answers are at the start of the next part."
+    {h:"Four flows change every population", body:[
+      {lead:"Think of a population as water in a tank: some flows in, some flows out."},
+      "Only four things can change the size of a population. **Births** and **immigration** add people. **Deaths** and **emigration** remove people. This simple accounting is sometimes called the **demographic balancing equation**.",
+      {fig:'<svg viewBox="0 0 340 300"><defs><marker id="e2u7-l4-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 z"/></marker></defs><rect class="d-panel" x="95" y="95" width="150" height="110" rx="10" stroke-width="2"/><text x="170" y="140" text-anchor="middle">Population</text><text class="s" x="170" y="160" text-anchor="middle">at the start</text><text class="s" x="170" y="176" text-anchor="middle">of the year</text><rect class="d-sage" x="10" y="12" width="120" height="50" rx="8" stroke-width="2"/><text x="70" y="42" text-anchor="middle">+ Births</text><rect class="d-sage" x="210" y="12" width="120" height="50" rx="8" stroke-width="2"/><text x="270" y="42" text-anchor="middle">+ Immigration</text><rect class="d-rose" x="10" y="238" width="120" height="50" rx="8" stroke-width="2"/><text x="70" y="268" text-anchor="middle">− Deaths</text><rect class="d-rose" x="210" y="238" width="120" height="50" rx="8" stroke-width="2"/><text x="270" y="268" text-anchor="middle">− Emigration</text><path class="d-ink" d="M90 62 L125 92" stroke-width="2" marker-end="url(#e2u7-l4-ar)" fill="none"/><path class="d-ink" d="M250 62 L215 92" stroke-width="2" marker-end="url(#e2u7-l4-ar)" fill="none"/><path class="d-ink" d="M125 205 L90 236" stroke-width="2" marker-end="url(#e2u7-l4-ar)" fill="none"/><path class="d-ink" d="M215 205 L250 236" stroke-width="2" marker-end="url(#e2u7-l4-ar)" fill="none"/><text class="s" x="22" y="90">natural</text><text class="s" x="22" y="104">increase</text><text class="s" x="268" y="90">net</text><text class="s" x="268" y="104">migration</text></svg>', alt:"A box labeled population at the start of the year. Arrows come in from births at top left and immigration at top right. Arrows go out to deaths at bottom left and emigration at bottom right. The left side, births minus deaths, is labeled natural increase. The right side, immigration minus emigration, is labeled net migration.", cap:"Population change = (births − deaths) + (immigration − emigration)."},
+      "Births minus deaths is the **[[natural-increase|natural increase]]**. Immigration minus emigration is [[net-migration|net migration]], which International Studies, Unit 19, explains in detail. Together they give the total change:",
+      {ex:"Population change = (births − deaths) + (immigration − emigration)\n= natural increase + net migration", mono:true, label:"The balancing equation"}
     ]},
-    {h:"Customary law", body:[
-      "**Answers to Your turn 1.** Arland and Belmar: bound, because they are parties. Corva: not bound yet; signing is usually only a step (the last part of this lesson explains). Dunia: not bound by the treaty, because it never agreed. (Dunia could still be bound by the same rule if it becomes custom, as this part explains.)",
-      "[[customary-international-law|Customary international law]] is unwritten law that grows from what states do. It needs **two** ingredients:",
-      {ol:[
-        "a general and consistent **state practice**: many states act the same way, over time;",
-        "**[[opinio-juris|opinio juris]]** (Latin for “opinion of law”): states act that way because they believe the law requires it. They don’t do it just to be polite or because it is easy."
-      ]},
-      "Custom binds all states, not only those that helped form it (with narrow exceptions).",
-      {ex:"For centuries, states treated foreign ambassadors as immune from arrest, and they did so because they believed they had to. That was customary law long before the 1961 Vienna Convention on Diplomatic Relations wrote it down.\nBy contrast, ships dipping their flags to salute each other is a courtesy. States do it, but nobody thinks it is legally required, so it is not custom.", label:"Example: custom or courtesy?"},
-      {h:"Your turn 2"},
-      "In your notes, write **custom**, **courtesy** or **not clear** for each invented practice, with the reason. The answers are at the start of the next part.",
-      {ol:[
-        "For 80 years, almost all states have let foreign ships pass peacefully through their coastal waters, and they say they must allow it.",
-        "Leaders usually send flowers when another country celebrates its national day. Nobody says it is required.",
-        "Almost all states have stopped testing nuclear weapons, but several say they are free to test again."
-      ]}
+    {h:"Crude birth and death rates", body:[
+      "A count of births means little without the population size. 50,000 births is a lot for a small country and very few for a large one. So demographers use rates per 1,000 people, called [[crude-rate|crude rates]] (Unit 4 of the Social Science Primers introduced them).",
+      {list:["**[[crude-birth-rate|Crude birth rate]] (CBR)** = births in a year ÷ population × 1,000","**[[crude-death-rate|Crude death rate]] (CDR)** = deaths in a year ÷ population × 1,000"]},
+      {ex:"A region has 1.5 million people. In one year there are 45,000 births and 12,000 deaths.\n• CBR = 45,000 ÷ 1,500,000 × 1,000 = **30 per 1,000**.\n• CDR = 12,000 ÷ 1,500,000 × 1,000 = **8 per 1,000**.", label:"Example: crude rates"},
+      "They are called “crude” because they ignore age. An older population has a higher death rate even if its health care is excellent, simply because more of its people are old. That is why some wealthy countries with long life expectancy have higher crude death rates than younger, poorer countries.",
+      "A more precise death measure for children is the **[[infant-mortality-rate|infant mortality rate]]**: deaths of babies under one year old per 1,000 live births. It is often used as a sign of a country’s health conditions, because it changes quickly when clean water, vaccines and care for mothers improve."
     ]},
-    {h:"General principles, helpers and a few rules above the rest", body:[
-      "**Answers to Your turn 2.** (1) Custom: general practice plus the belief that it is required. (2) Courtesy: practice, but no belief in a legal duty. (3) Not clearly custom: the practice is widespread, but several states deny it is a legal duty, so opinio juris is in doubt.",
-      "[[general-principles-of-law|General principles of law]] fill gaps with principles found across the world’s legal systems. Examples are good faith, or the idea that nobody may profit from their own wrongdoing. Article 38 calls them principles “recognized by civilized nations”. That phrase comes from 1920, and many lawyers now see it as an embarrassing leftover from the colonial era.",
-      "**Court decisions** and the **writings of leading scholars** are not sources themselves. They help identify what the law is.",
-      {h:"A few rules above the rest"},
-      "A few norms are so basic that no treaty may override them. They are called [[jus-cogens|jus cogens]] (“peremptory”, which means they allow no exceptions), and Article 53 of the Vienna Convention defines them. The UN’s International Law Commission has listed widely recognized examples. They include the bans on aggression, [[genocide]], crimes against humanity, slavery, torture, and racial discrimination and apartheid. The list also includes basic rules of the [[international-humanitarian-law|law of war]] and the right of peoples to [[self-determination]]."
+    {h:"Why crude rates can mislead: two countries compared", body:[
+      "Crude rates are useful, but comparing them across places needs care. Here is a common surprise.",
+      {ex:"Two invented countries each have 10 million people.\n• **Country Y** is young: 40% are under 20, and only 5% are over 65. It has 70,000 deaths a year. CDR = 70,000 ÷ 10,000,000 × 1,000 = **7 per 1,000**.\n• **Country O** is old: 18% are under 20, and 28% are over 65. It has 120,000 deaths a year. CDR = **12 per 1,000**.\nCountry O may have longer life expectancy and better hospitals. Its crude death rate is higher simply because more of its people are old.", label:"Example: the crude death rate paradox"},
+      "Demographers solve this with **age-standardized** rates. These compare places as if they had the same mix of ages. They also use life expectancy and infant mortality. The same care applies to birth rates. A place with many young adults has a high crude birth rate, even if families are small.",
+      "This is one reason why the world’s crude death rate is low, about 7.5 per 1,000 in 2024, according to World Bank data based on UN estimates. The world’s population is still fairly young. As it ages, the crude death rate is expected to rise even if health keeps improving."
     ]},
-    {h:"A treaty’s life cycle", body:[
-      "Treaties are made in steps. The steps matter, because a state that has only signed is usually not yet bound.",
-      {fig:'<svg viewBox="0 0 340 404"><defs><marker id="e2u7-l3-a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><g stroke-width="2"><rect class="d-soft" x="30" y="8" width="280" height="54" rx="8"/><rect class="d-lup" x="30" y="86" width="280" height="54" rx="8"/><rect class="d-gold" x="30" y="164" width="280" height="54" rx="8"/><rect class="d-sage" x="30" y="242" width="280" height="54" rx="8"/><rect class="d-rose" x="30" y="320" width="280" height="54" rx="8"/></g><g class="d-ink" stroke-width="2"><path d="M170 62 L170 82" marker-end="url(#e2u7-l3-a)"/><path d="M170 140 L170 160" marker-end="url(#e2u7-l3-a)"/><path d="M170 218 L170 238" marker-end="url(#e2u7-l3-a)"/><path d="M170 296 L170 316" marker-end="url(#e2u7-l3-a)"/></g><text x="170" y="30" text-anchor="middle">1 Negotiate</text><text class="s" x="170" y="50" text-anchor="middle">diplomats agree on a text</text><text x="170" y="108" text-anchor="middle">2 Adopt and sign</text><text class="s" x="170" y="128" text-anchor="middle">“we intend to join”: not yet bound</text><text x="170" y="186" text-anchor="middle">3 Ratify</text><text class="s" x="170" y="206" text-anchor="middle">approved at home, then deposited</text><text x="170" y="264" text-anchor="middle">4 Enter into force</text><text class="s" x="170" y="284" text-anchor="middle">once enough states have ratified</text><text x="170" y="342" text-anchor="middle">5 Implement and review</text><text class="s" x="170" y="362" text-anchor="middle">laws changed, reports, meetings</text><text class="s" x="170" y="394" text-anchor="middle">A state may also join later by accession.</text></svg>', alt:"Five steps from top to bottom. Negotiate a text. Adopt and sign (a sign of intention to join, not yet bound). Ratify (approved at home and deposited). Enter into force once enough states have ratified. Implement and review. States may also join later by accession.", cap:"The treaty life cycle. Each country decides how it ratifies. It may use a vote in parliament, an order by the president or a vote by the people."}
+    {h:"The rate of natural increase", body:[
+      "The **rate of natural increase** (RNI) is the crude birth rate minus the crude death rate. Because both are per 1,000, demographers divide by 10 to turn the result into a percentage.",
+      {ex:"Using the region above: CBR 30, CDR 8.\nRNI = (30 − 8) ÷ 10 = **2.2% per year**.\nCommon mistake: forgetting to divide by 10 and writing “22%”. 22 per 1,000 is the same as 2.2 per 100.", label:"Example: rate of natural increase"},
+      "When deaths are higher than births, the result is negative. This is **natural decrease**. Japan, Italy, South Korea and many countries in Eastern Europe have more deaths than births each year. Their populations shrink unless immigration makes up the difference.",
+      "When natural decrease and emigration happen together, the fall can be large. Several countries in Eastern Europe, such as Bulgaria, Latvia and Lithuania, have far fewer people today than in 1990. Low birth rates and many young adults moving abroad both played a part. In contrast, Gulf states such as Qatar and the United Arab Emirates have grown very fast, mainly through immigration of workers."
     ]},
-    {h:"Signing, ratifying and entering into force", body:[
-      {list:[
-        "**Signing** usually shows an intention to join. Under Article 18 of the Vienna Convention, a state that has signed should not act to defeat the treaty’s main purpose, until it makes clear it will not join. But it is not yet bound by the treaty’s rules.",
-        "**[[ratification|Ratification]]** is the formal act of agreeing to be bound, after the country’s own approval process. The state then deposits its ratification with a depositary, often the UN Secretary-General. A state that joins a treaty without signing it first does so by **accession**.",
-        "**Entry into force** often waits for a threshold. The [[paris-agreement|Paris climate agreement]] (December 2015) needed at least 55 parties covering at least 55% of world greenhouse gas emissions. It entered into force on November 4, 2016.",
-        "States can sometimes add **reservations**: they opt out of particular clauses, if the treaty allows it. They can also **withdraw** under the treaty’s own rules."
-      ]}
+    {h:"Adding migration: the growth rate", body:[
+      "The **[[population-growth-rate|population growth rate]]** includes migration too. It is the total change in a year divided by the population at the start, times 100.",
+      {ex:"**Australia, year to June 30, 2026** (Australian Bureau of Statistics).\nNatural increase: 102,800.\nNet overseas migration: 286,400.\nTotal growth: 102,800 + 286,400 = 389,200.\nPeople at the end of the year: 27,990,860. So at the start: 27,990,860 − 389,200 = 27,601,660.\nGrowth rate: 389,200 ÷ 27,601,660 × 100 ≈ **1.4%**.\nShare of growth from migration: 286,400 ÷ 389,200 ≈ **74%**.", label:"Example: growth with migration"},
+      "In some countries, migration is the main source of growth, as in Australia. In others, emigration cancels part of natural increase. WPP 2024 notes that in some countries emigration adds to population decline, while in others immigration slows it.",
+      "Graunt (see the opening) was one of the first to work out rates like these from counts of births and deaths.",
+      {tip:"For the whole world, net migration is zero: every emigrant is someone else’s immigrant. So world population changes only through births and deaths."}
     ]},
-    {h:"Your turn: is the River Treaty in force?", body:[
-      {h:"Your turn 3"},
-      "Invented figures, and a different treaty with different states. The **River Treaty** enters into force when **at least four** states that together catch **at least 60%** of the river’s fish have ratified it. Read the table.",
-      {table:[
-        ["State","Share of the catch","Status"],
-        ["Galen","25%","Ratified"],
-        ["Hollin","20%","Signed only"],
-        ["Istra","15%","Ratified"],
-        ["Jorra","10%","Ratified"],
-        ["Kesh","8%","Ratified"],
-        ["Lumo","22%","Not signed"]
-      ]}
+    {h:"Doubling time and the rule of 70", body:[
+      "How long would it take a population to double if it kept growing at the same rate? This is the **[[doubling-time|doubling time]]**. A quick way to estimate it is the **[[rule-of-70|rule of 70]]**:",
+      {ex:"Doubling time ≈ 70 ÷ growth rate (in %)", mono:true, label:"The rule of 70 (an approximation)"},
+      {ex:"The region above grows at 2.2% per year (with no migration).\nDoubling time ≈ 70 ÷ 2.2 ≈ **32 years**.\nThe exact calculation, which needs logarithms, gives 31.9 years. The rule is close.\n\nA country growing at 0.6% a year: 70 ÷ 0.6 ≈ **117 years**.", label:"Example: doubling time"},
+      {table:[["Growth rate per year","Rule of 70","Exact doubling time"],["1%","70 years","69.7 years"],["2%","35 years","35.0 years"],["3.5%","20 years","20.1 years"],["7%","10 years","10.2 years"]]},
+      "The rule is an **approximation**. It works well for the small rates that populations usually have, and it becomes a little less accurate as rates get larger. It also assumes the rate stays the same, which real populations rarely do. Treat a doubling time as “what would happen if”, not as a forecast."
     ]},
-    {h:"Your turn 3: work it out", body:[
-      "Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. In A1, add up the shares of the states that have **ratified**: type `=25+15+10+8` and tap **Enter**. In A2, see what happens if Hollin ratifies: type `=A1+20`. Always start with `=`. Tap **Back to the lesson** to return. In your notes, write whether the treaty is in force now, and whether it would be after Hollin ratifies. The answer is at the start of the next part.",
-      {lab:"practice", t:"Your turn 3: is the treaty in force? (practice sheet)"}
+    {h:"Where you’ll see this", body:[
+      {table:[["Where","What to know"],["**Rates in the news**","Reports give deaths, illnesses or crimes “per 100,000 people”. This is the same idea as a crude rate per 1,000: it lets you compare places of different sizes."],["**Excess deaths**","During the COVID-19 pandemic, many statistics offices and websites such as Our World in Data published “excess deaths”: deaths above the number expected in a normal year."],["**International data websites**","Free websites of international organizations give birth rates, death rates, infant mortality and growth rates for almost every country."]]},
+      "When you see a rate, check what it is “per”, and whether the population being compared is young or old."
     ]},
     {h:"Common misconceptions", body:[
-      "**Answer to Your turn 3.** A1 shows **58**: four states have ratified, but they catch only 58%, less than 60%. So the treaty is **not yet in force**. A2 shows **78**: if Hollin ratifies, five states with 78% have ratified, so it **enters into force**. Hollin’s signature alone did not count.",
-      {list:[
-        "“**Signing a treaty binds a state.**” Usually only ratification or accession does.",
-        "“**A treaty binds everyone once it is in force.**” It binds its parties. Only custom binds all states.",
-        "“**General Assembly resolutions are international law.**” Mostly they are recommendations, though they can be evidence of what states believe the law is.",
-        "“**If it isn’t written down, it isn’t law.**” Customary law is unwritten and still binds."
-      ]},
-      {key:"International law is made mainly by states, through treaties they join and customs they accept as law. Consent is the starting point, and a few basic norms stand above any treaty."}
+      {table:[["Misconception","Closer to the truth"],["A high crude death rate means poor health care.","It can simply mean an older population. Age-specific measures, such as the infant mortality rate, show health conditions better."],["Natural increase and population growth are the same.","Growth also includes net migration, which can be larger than natural increase."],["A rate of 22 per 1,000 is 22%.","It is 2.2%. Divide a rate per 1,000 by 10 to get a percentage."],["The rule of 70 gives the exact doubling time.","It is an approximation that assumes a constant rate. It is close for small rates."]]}
     ]},
     {h:"Key terms", body:[
-      "Here are the main terms from this lesson, with short definitions. Tap a term to open its full glossary entry.",
-      {terms:["international-law","treaty","customary-international-law","opinio-juris"]}
-    ]},
-    {h:"More key terms", body:[
-      "The rest of this lesson’s main terms. Tap a term to open its full glossary entry.",
-      {terms:["general-principles-of-law","jus-cogens","ratification"]}
+      {terms:["crude-birth-rate","crude-death-rate","natural-increase","population-growth-rate","doubling-time","infant-mortality-rate","crude-rate","rule-of-70"]}
     ]}
    ],
    try:[
-    {id:"e2u7-l3-x2", after:2, type:"mcq", q:"For decades, nearly every state has sent condolence messages when another country’s head of state dies. No government thinks it is legally required. Is this customary international law?", options:[
-      {t:"No: there is practice but no opinio juris, so it is a courtesy, not custom", ok:true, why:"Correct. Custom needs both general practice and the belief that the practice is legally required. Without that belief, it is international courtesy (comity)."},
-      {t:"Yes: anything nearly every state does for decades becomes custom", why:"Practice alone isn’t enough. States must also act out of a sense of legal obligation."},
-      {t:"Yes, but only for states that have signed a treaty on it", why:"Custom is unwritten and doesn’t depend on signing anything. The issue here is the missing belief in obligation."},
-      {t:"No, because custom can only come from the General Assembly", why:"Custom comes from what states do and believe, not from Assembly votes."}
-    ]},
-    {id:"e2u7-l3-x1", after:3, type:"sort", q:"Sort each item by the category of Article 38(1) it belongs to.", buckets:["Treaty","Customary law","General principle","Helps identify the law"], items:[
-      {t:"The Vienna Convention on Diplomatic Relations (1961)", b:0, why:"A written agreement between states: a treaty."},
-      {t:"For centuries, states treated envoys as immune from arrest because they believed they had to", b:1, why:"A general practice, plus the belief that the law requires it (opinio juris), makes customary law."},
-      {t:"Good faith, a principle found in legal systems all over the world", b:2, why:"Principles shared across legal systems are general principles of law."},
-      {t:"An earlier ICJ judgment that a lawyer cites to show what the rule is", b:3, why:"Judicial decisions are subsidiary means: they help identify the law but are not a source themselves."},
-      {t:"A respected book on the law of the sea by a leading scholar", b:3, why:"Writings of highly qualified scholars are also subsidiary means."},
-      {t:"The UN Convention on the Law of the Sea (1982)", b:0, why:"Another written agreement: a treaty, binding on its parties."}
-    ]},
-    {id:"e2u7-l3-x3", after:4, type:"order", q:"Put the steps of a multilateral treaty’s life cycle in order.", items:[
-      {t:"Diplomats negotiate the text", why:"Everything starts with agreeing what the treaty will say."},
-      {t:"The text is adopted and states sign it", why:"Signing shows an intention to join; it usually doesn’t yet bind."},
-      {t:"Each state approves it through its own procedure and deposits its ratification", why:"Ratification is the formal consent to be bound."},
-      {t:"Enough ratifications arrive and the treaty enters into force", why:"Many treaties set a threshold, such as a minimum number of parties."},
-      {t:"Parties change their laws, report and meet to review it", why:"Implementation and review keep the treaty working after it is in force."}
-    ]},
-    {id:"e2u7-l3-x4", after:5, type:"mcq", q:"Country K signed a treaty two years ago but its parliament has not ratified it. Which statement is most accurate?", options:[
-      {t:"K isn’t bound yet, but shouldn’t undermine the treaty", ok:true, why:"Correct. Signature usually expresses intent only. Article 18 of the Vienna Convention adds a limited duty: while K hasn’t made clear it won’t join, it should not act to defeat the treaty’s main purpose."},
-      {t:"K is fully bound, because signing is the same as ratifying", why:"For most treaties, signature is subject to ratification. Only ratification, accession or a similar act binds."},
-      {t:"K can be taken to the ICJ for not ratifying", why:"There is no duty to ratify a treaty one has signed."},
-      {t:"The treaty is invalid for everyone until K ratifies", why:"A treaty’s entry into force depends on its own threshold, not on any single signatory."}
-    ]},
-    {id:"e2u7-l3-x9", after:8, type:"explain", q:"Dunia never joined the Lake Treaty. Years later, almost every lake state follows the treaty’s ban on small nets and says the ban is now required by law. Explain whether Dunia could be bound by the ban, and why.", size:"3–5 sentences", model:"Dunia is not bound by the treaty itself, because a treaty binds only its parties and Dunia never agreed. But the same rule can also become customary international law. Custom needs a general and consistent state practice and opinio juris, the belief that the practice is legally required. Here almost every state follows the ban and says it is required, so both parts seem to be there. Custom binds all states, so Dunia could be bound by the ban as custom, even without joining the treaty.", points:["Says a treaty binds only its parties, so Dunia isn’t bound by the treaty itself", "Names the two parts of custom: state practice and opinio juris", "Applies both parts to the facts", "Concludes that Dunia could be bound through custom"]}
+    {id:"e2u7-l4-x1", after:2, type:"number", q:"A town of 80,000 people records 1,120 births in a year. What is its crude birth rate, per 1,000 people?", answer:14, tol:0.1, unit:"per 1,000", why:"CBR = 1,120 ÷ 80,000 × 1,000 = **14 per 1,000**.", wrongs:[{v:1.4, tol:0.05, why:"That is the rate per 100 (a percentage). The crude birth rate is per 1,000 people."},{v:0.014, tol:0.001, why:"You divided but did not multiply by 1,000."}], hint2:"Divide births by population, then multiply by 1,000."},
+    {id:"e2u7-l4-x2", after:4, type:"number", q:"A country has a crude birth rate of 18 per 1,000 and a crude death rate of 12 per 1,000. What is its rate of natural increase, in percent per year?", answer:0.6, tol:0.01, unit:"% per year", why:"RNI = (18 − 12) ÷ 10 = 6 ÷ 10 = **0.6% per year**.", wrongs:[{v:6, tol:0.05, why:"6 is the difference per 1,000. Divide by 10 to turn it into a percentage."},{v:3, tol:0.05, why:"You added the rates and divided by 10. Natural increase is births minus deaths."}], hint2:"Subtract the death rate from the birth rate, then divide by 10."},
+    {id:"e2u7-l4-x3", after:5, type:"sort", q:"Does each event add to **natural increase**, add to **net migration**, or neither?", buckets:["Natural increase","Net migration","Neither"], items:[
+      {t:"A baby is born in the country.", b:0, why:"Births are part of natural increase."},
+      {t:"A worker arrives from abroad to live for two years.", b:1, why:"A long-term arrival is immigration, part of net migration."},
+      {t:"A family moves from one city to another in the same country.", b:2, why:"An internal move does not change the national total."},
+      {t:"A citizen leaves to live abroad permanently.", b:1, why:"Emigration reduces net migration."},
+      {t:"An elderly person dies.", b:0, why:"Deaths reduce natural increase."},
+      {t:"A tourist visits for a week.", b:2, why:"Short visits are not migration and don’t change the resident population."}]},
+    {id:"e2u7-l4-x4", after:5, type:"mcq", q:"Country R had 10,000,000 people at the start of the year. It had 90,000 births, 110,000 deaths and net migration of +50,000. Which statement is correct?", options:[
+      {t:"It had natural decrease, but grew by 0.3% because of migration.", ok:true, why:"Right. Natural change = 90,000 − 110,000 = −20,000. Total = −20,000 + 50,000 = +30,000. 30,000 ÷ 10,000,000 = 0.3%."},
+      {t:"It shrank by 0.2%, because deaths exceeded births.", why:"−0.2% is natural change only. Net migration of +50,000 turns it into growth."},
+      {t:"It grew by 0.5%, because 50,000 people arrived.", why:"That ignores the natural decrease of 20,000."},
+      {t:"It grew by 2.5%, because births and migration add up to 140,000.", why:"Deaths must be subtracted, and 140,000 would be 1.4%, not 2.5%."}]},
+    {id:"e2u7-l4-x5", after:6, type:"number", q:"Using the rule of 70, about how many years would a population growing at 2.8% a year take to double?", answer:25, tol:0.3, unit:"years", why:"Doubling time ≈ 70 ÷ 2.8 = **25 years**. (The exact figure is 25.1 years.) It assumes the rate stays at 2.8%.", wrongs:[{v:196, tol:1, why:"You multiplied 70 × 2.8. The rule divides 70 by the rate."},{v:0.04, tol:0.005, why:"You divided 2.8 by 70. Put 70 on top."}], hint2:"Divide 70 by the growth rate in percent."},
+    {id:"e2u7-l4-x6", after:6, type:"explain", q:"A student says, “Country Z has a higher crude death rate than Country Y, so its health care must be worse.” Explain why this conclusion might be wrong, and what you would check instead.", size:"3–4 sentences", model:"A crude death rate counts deaths per 1,000 people of all ages, so it depends heavily on age structure. If Country Z has many more old people than Country Y, it will have more deaths per 1,000 even with excellent health care. To compare health, I would check measures that remove the age effect, such as the infant mortality rate or life expectancy at birth.", points:["Explains that crude rates ignore age structure","Says an older population has more deaths per 1,000","Names a better measure, such as infant mortality or life expectancy"]}
    ],
-   apply:{intro:"Read the law itself. The UN’s treaty website is free and needs no account.", tasks:[
-     {t:"Look up one treaty’s status", how:["Open the UN Treaty Collection (treaties.un.org) and choose “Status of Treaties”, or search the web for the treaty’s name plus “status”.","Pick a treaty from this unit, such as the Convention on the Rights of the Child or the Paris Agreement.","Find your country (or any country) in the list: did it sign, ratify or accede, and when? Did it make reservations?"], write:"Treaty… Country… Date signed… Date it joined… Any opt-outs… What the difference means…"}
-   ], proof:"Notes on one treaty’s signature and ratification record for one country, and what each step means."},
-   read:[
-     {book:"ospol", where:"Section 15.2 “International Law”", note:"A short, clear account of treaties and custom."},
-     {book:"eir", where:"Chapter 5 “International Law” (Knut Traisbach)", note:"Read it after Lesson 6: it adds the debate about whether international law limits powerful states."}
-   ]
+   apply:{intro:"These tasks use official statistics. Choose any country; you don’t need to say where you live.",
+    tasks:[
+     {t:"Split growth into its parts", how:["Find the latest population figures from a country’s statistics office. Many show births, deaths and migration in separate lines.","Note births, deaths, natural increase and net migration.","Calculate the growth rate and the share of growth from migration, as in the Australia example."], write:"Country and period… births… deaths… natural increase… net migration… growth rate… share from migration…"},
+     {t:"Test the rule of 70", how:["Choose three growth rates, such as 0.5%, 1.5% and 4%.","Calculate the doubling time with the rule of 70.","If you can, use a calculator to check: doubling time = log(2) ÷ log(1 + rate ÷ 100). Note how close the rule is."], write:"Rate… rule of 70… exact… difference…"}
+    ],
+    proof:"Growth for one country split into natural increase and net migration, with the growth rate and the migration share calculated. Three doubling times from the rule of 70, ideally with the exact value beside each."},
+   read:[{book:"hgeog", where:"Chapter 2 “Population and Health”, section 2.4 “Population Is Dynamic”", note:"Read it after this lesson. It defines crude birth and death rates, doubling time and population momentum."}],
+   sources:[{t:"Connor, H. (2022), John Graunt F.R.S. (1620–74): the founding father of human demography, epidemiology and vital statistics, Journal of Medical Biography 32(1)", url:"https://doi.org/10.1177/09677720221079826"},{t:"Dorrell, D. & Henderson, J. P. (n.d.), Introduction to Human Geography, section 2.4 “Population Is Dynamic”, University of North Georgia Press, CC BY open textbook (LibreTexts copy)", url:"https://socialsci.libretexts.org/Bookshelves/Geography_(Human)/Introduction_to_Human_Geography_(Dorrell_and_Henderson)/02%3A_Population_and_Health/2.04%3A_Population_Is_Dynamic"},{t:"Msemburi, W. et al. (2023), The WHO estimates of excess mortality associated with the COVID-19 pandemic, Nature 613", url:"https://doi.org/10.1038/s41586-022-05522-2"},{t:"Australian Bureau of Statistics (Dec 17, 2026), National, state and territory population, June 2026", url:"https://www.abs.gov.au/statistics/people/population/national-state-and-territory-population/latest-release"},{t:"UN DESA Population Division (2024), World Population Prospects 2024: Summary of Results", url:"https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf"},{t:"Bongaarts, J. (2009), Human population growth and the demographic transition, Philosophical Transactions of the Royal Society B 364(1532)", url:"https://doi.org/10.1098/rstb.2009.0137"},{t:"Majdzińska, A. (2024), Depopulation and population ageing in Europe in the 2010s: a regional approach, European Spatial Research and Policy 31(2)", url:"https://doi.org/10.18778/1231-1952.31.2.05"},{t:"Yun, J. et al. (2022), Birth rate transition in the Republic of Korea: trends and prospects, Journal of Korean Medical Science 37(42)", url:"https://doi.org/10.3346/jkms.2022.37.e304"},{t:"World Bank, World Development Indicators: Death rate, crude (per 1,000 people), World (from UN World Population Prospects)", url:"https://data.worldbank.org/indicator/SP.DYN.CDRT.IN"}]
   },
-  /* ===================== LESSON 6 · Making the rules stick: compliance and courts ===================== */
-  {id:"e2u7-l8", title:"Making the rules stick: compliance and the courts", minutes:85,
-   hook:{q:"Louis Henkin, a leading 20th-century scholar of international law, wrote one sentence about how often states obey it. People still quote it. What did it say?", options:["Almost all nations observe almost all principles of international law and almost all of their obligations almost all of the time","International law is not really law, because nobody can enforce it","States obey international law only when a great power is watching","International law is whatever the strongest state says it is"], answer:0, reveal:"**“Almost all nations observe almost all principles of international law and almost all of their obligations almost all of the time.”** It comes from his book *How Nations Behave* (first published in 1968). It is an observation, not a measurement, and critics point out that the rules broken can be the most important ones. But it captures something easy to miss. Violations make headlines, while everyday compliance (on mail, flights, borders, embassies, the sea) goes unnoticed. This lesson asks why states mostly follow the rules, and what courts can do when they don’t."},
+  /* ===================== LESSON 5 · Fertility ===================== */
+  {id:"e2u7-l5", title:"Fertility: why families are getting smaller", minutes:85,
+   hook:{q:"“Replacement-level fertility” is the number of children per woman that keeps a population the same size in the long run, without migration. In countries where almost all children survive, what is it?", options:["Exactly 2.0","About 2.1","About 3","About 4"], answer:1, reveal:"**About 2.1.** Two children replace two parents. The extra 0.1 is there because slightly more boys than girls are born, and because a few girls die before they can have children. Where more children die young, replacement level is higher. This lesson explains how fertility is measured and why it has fallen almost everywhere."},
    goals:[
-     "Give five reasons states usually comply without a world police",
-     "Describe how rule-breaking is answered, and how each IR lens sees compliance",
-     "Tell the International Court of Justice from the International Criminal Court: who each one judges and how",
-     "Find the claim and the evidence in an argument about the ICC"
+     "Calculate a total fertility rate from age-specific birth rates",
+     "Explain why replacement level is about 2.1, and why it is higher where child deaths are common",
+     "Explain the main reasons fertility falls, and why it is very low in some countries",
+     "Describe population policies, and the difference between support and coercion"
    ],
    learn:[
-    {h:"Why states mostly comply", body:[
-      {lead:"If nobody can arrest a state, why do states mostly follow the rules? Several reasons work together."},
-      {list:[
-        "**[[reciprocity|Reciprocity]]**: states treat others as they are treated. A state that mistreats foreign diplomats can expect its own diplomats to be mistreated.",
-        "**Coordination and self-interest**: many rules, like air traffic or postal standards, make life easier for everyone. Breaking them would hurt the breaker.",
-        "**Reputation**: a state known for breaking promises finds it harder to make deals.",
-        "**Domestic law**: many countries build treaty rules into their own law, so their own courts and officials apply them.",
-        "**Habit and identity**: officials are trained in the rules and see following them as what a respectable state does."
-      ]},
-      {h:"Your turn 1"},
-      "In your notes, write the main reason for compliance that each invented case shows. The answers are at the start of the next part.",
-      {ol:[
-        "A country’s top court tells a ministry to follow a treaty that parliament made part of national law.",
-        "Pilots everywhere use the same English radio phrases, because mix-ups would be dangerous for everyone.",
-        "A government keeps a costly trade promise because it wants partners to trust it in next year’s talks.",
-        "After State A expels two of State B’s diplomats, B expels two of A’s."
-      ]}
+    {h:"Family planning in Matlab", body:[
+      {lead:"In Matlab, a rural area of Bangladesh crossed by rivers and canals, a research center brought family planning to women in their villages."},
+      "The center, now called icddr,b, ran a Maternal Child Health and Family Planning project there. It offered women contraception and health care for mothers and children. The project began in late 1977 in one half of the area, while the other half kept the usual government services, so the two could be compared. Female health workers visited households every month.",
+      "The center had recorded births and deaths in Matlab since 1966, so researchers could measure what changed.",
+      "The difference showed quickly. By 1979, women in the project area had about 4.8 children each at the rates of that year, against about 6.3 in the comparison half, which kept the usual government services.",
+      "This lesson explains how fertility is measured, and why it has fallen in so many places."
     ]},
-    {h:"When rules are broken", body:[
-      "**Answers to Your turn 1.** (1) Domestic law. (2) Coordination and self-interest. (3) Reputation. (4) Reciprocity.",
-      "When rules are broken, there are responses. They include protests, cases in court, [[countermeasures]], [[sanctions]] and, in the gravest cases, Security Council action. **Countermeasures** are steps a wronged state takes to push the wrongdoer to comply. They would normally be unlawful, but are allowed if they are in proportion and can be reversed. How do they differ from reciprocity? Reciprocity is the **reason**: states expect to be treated as they treat others. A countermeasure is a **tool**: a specific step that a wronged state takes until the other side complies. In world trade, for example, a state that wins a case may raise tariffs on the loser if the loser does not change its policy (Lesson 9).",
-      "So no single authority enforces the law. Each state does its own part. Enforcement is also slow and uneven, especially against powerful states.",
-      {h:"Through the lenses"},
-      {table:[
-        ["Lens","How it sees international law"],
-        ["{{realism|Realism}}","Law mirrors power. States obey when it suits them and break it when vital interests are at stake."],
-        ["{{liberalism-ir|Liberal institutionalism}}","Law and institutions reduce uncertainty and make cooperation cheaper, so states have good reasons to keep them."],
-        ["{{constructivism|Constructivism}}","Legal norms shape what states see as legitimate and who they think they are."],
-        ["Critical and postcolonial views","Much international law was made when most of the world was colonized, and it is enforced selectively. Scholars of **Third World Approaches to International Law** (TWAIL), such as Antony Anghie, trace these roots. They also show how newer states used law to win independence and rights."]
-      ]},
-      {h:"Your turn 2"},
-      "Read two invented quotes. In your notes, write which lens each one uses, and one piece of evidence that each speaker could point to. You can use the speaker’s own example, or the hook at the start of this lesson. The next part tells the full story of the 1986 case. The answers are at the start of the next part.",
-      {ex:"Speaker 1: “The ICJ ruled against a superpower in 1986, and the superpower ignored the ruling. Law bends to power.”\nSpeaker 2: “Even governments that break the rules deny they are breaking them. They argue in legal terms because they want to be seen as lawful.”", label:"Your turn 2: two views"}
+    {h:"Measuring fertility: the total fertility rate", body:[
+      {lead:"A crude birth rate depends on how many young adults a population has. To compare family size, we need a different measure."},
+      "The **[[total-fertility-rate|total fertility rate]]** (TFR) is the average number of children per woman. It assumes she has children at today’s birth rates for each age, all through her childbearing years. Unit 4 of the Social Science Primers introduced it. Here we calculate it.",
+      "Demographers first find the **age-specific fertility rate** for each five-year age group: births to women of that age per 1,000 women of that age. Then they add the rates and multiply by 5, because each woman spends five years in each group. Dividing by 1,000 gives children per woman.",
+      {ex:"Births per 1,000 women in a year, by age:\n15–19: 20 · 20–24: 90 · 25–29: 110 · 30–34: 80 · 35–39: 40 · 40–44: 10 · 45–49: 2\n1. Add them: 20 + 90 + 110 + 80 + 40 + 10 + 2 = 352.\n2. Multiply by 5 (years in each group): 352 × 5 = 1,760 births per 1,000 women.\n3. Divide by 1,000: **TFR = 1.76 children per woman**.\nCommon mistake: forgetting to multiply by 5. That gives 0.35, which is far too low.", label:"Example: calculating a TFR"},
+      {ex:"Imagine that, starting this year, women in a country decide to have each child two years later than before, but the same number of children in the end.\n1. This year and next, fewer women are at the age when they would now have a first child. Births drop.\n2. The TFR, calculated from this year’s births, falls, for example from 1.8 to 1.6.\n3. A few years later, the delayed births happen, and the TFR rises back toward 1.8.\nCompleted family size did not change. Demographers call this a **timing effect** (or tempo effect).", label:"Example: when the TFR falls but families do not shrink"},
+      "The TFR is a snapshot of one year. It is not the family size of any real woman. If women start having children later in life, the TFR can fall for a few years even when final family size changes little."
     ]},
-    {h:"Two courts in The Hague", body:[
-      "**Answers to Your turn 2.** Speaker 1: **realism**; evidence: the Nicaragua case below, where the United States did not comply. Speaker 2: **constructivism**; evidence: Henkin’s point that states argue in the law’s terms, or states that deny breaking rules rather than reject the rules.",
-      "The two best-known international courts are often confused, partly because both are in The Hague. The main question is **who is on trial**.",
-      {fig:'<svg viewBox="0 0 340 340"><rect class="d-lup" x="8" y="8" width="158" height="322" rx="10" stroke-width="2"/><rect class="d-rose" x="174" y="8" width="158" height="322" rx="10" stroke-width="2"/><text x="87" y="34" text-anchor="middle">ICJ</text><text class="s" x="87" y="52" text-anchor="middle">Court of Justice</text><text x="253" y="34" text-anchor="middle">ICC</text><text class="s" x="253" y="52" text-anchor="middle">Criminal Court</text><g class="s"><text x="20" y="84">Judges: states</text><text x="20" y="102">State v. state</text><text x="20" y="134">Part of the UN</text><text x="20" y="152">(set up 1945)</text><text x="20" y="184">Needs both states’</text><text x="20" y="202">consent</text><text x="20" y="234">No prisons:</text><text x="20" y="252">rulings, not</text><text x="20" y="270">sentences</text><text x="20" y="302">Also: advisory</text><text x="20" y="320">opinions</text><text x="186" y="84">Judges: people</text><text x="186" y="102">Prosecutor v. person</text><text x="186" y="134">Independent of the</text><text x="186" y="152">UN (Rome Statute)</text><text x="186" y="184">Four gravest crimes</text><text x="186" y="202">(such as genocide)</text><text x="186" y="234">Can imprison, but</text><text x="186" y="252">relies on states</text><text x="186" y="270">to make arrests</text><text x="186" y="302">Last resort after</text><text x="186" y="320">national courts</text></g></svg>', alt:"Two columns. ICJ: judges states, state against state. Part of the UN since 1945. Needs both states’ consent. Gives rulings, not sentences. Also gives advisory opinions. ICC: judges individuals, with a prosecutor against a person. Independent of the UN under the Rome Statute. Covers the four gravest crimes. Can imprison but relies on states to arrest. Acts only as a last resort after national courts.", cap:"Same city, different jobs: the ICJ settles disputes between states; the ICC tries individuals."},
-      {h:"The International Court of Justice (ICJ)"},
-      "The [[international-court-of-justice|ICJ]] is the UN’s main court. Its 15 judges come from different regions and legal traditions. The General Assembly and the Security Council, voting separately, elect them for nine years. Only **states** can be parties to its cases, and only if they have **consented**. They can consent by a special agreement for one case, by a treaty clause that sends disputes to the Court, or by a declaration accepting the Court in advance. UN bodies can also ask it for an [[advisory-opinion|advisory opinion]].",
-      {list:[
-        "**Cameroon v. Nigeria (2002)**: the Court ruled on a long-disputed land and sea border, including the Bakassi peninsula. Under an agreement mediated by the UN in 2006, Nigeria handed the area over, a process completed in 2008.",
-        "**Nicaragua v. United States (1986)**: the Court found that US support for armed rebels in Nicaragua broke international law. The United States disputed the Court’s jurisdiction (its right to hear the case), left the main phase of the case and did not comply. This shows the limits of a court without enforcement.",
-        "**Climate change (2025)**: the General Assembly asked for an advisory opinion. The Court gave a unanimous opinion on states’ legal duties to protect the climate system."
-      ]}
+    {h:"Why replacement is about 2.1", body:[
+      "**[[replacement-level-fertility|Replacement-level fertility]]** is the TFR at which each generation just replaces itself, without migration. In countries where almost all children survive, it is about **2.1**.",
+      {fig:'<svg viewBox="0 0 340 300"><defs><marker id="e2u7-l5-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 z"/></marker></defs><rect class="d-lup" x="70" y="10" width="200" height="50" rx="8" stroke-width="2"/><text x="170" y="32" text-anchor="middle">100 women</text><text class="s" x="170" y="50" text-anchor="middle">each has 2.1 children</text><path class="d-ink" d="M170 60 L170 84" stroke-width="2" marker-end="url(#e2u7-l5-ar)" fill="none"/><rect class="d-panel" x="70" y="88" width="200" height="50" rx="8" stroke-width="2"/><text x="170" y="110" text-anchor="middle">210 babies</text><text class="s" x="170" y="128" text-anchor="middle">about 105 boys per 100 girls</text><path class="d-ink" d="M170 138 L170 162" stroke-width="2" marker-end="url(#e2u7-l5-ar)" fill="none"/><rect class="d-gold" x="70" y="166" width="200" height="50" rx="8" stroke-width="2"/><text x="170" y="188" text-anchor="middle">about 102 girls</text><text class="s" x="170" y="206" text-anchor="middle">a few die before adulthood</text><path class="d-ink" d="M170 216 L170 240" stroke-width="2" marker-end="url(#e2u7-l5-ar)" fill="none"/><rect class="d-sage" x="70" y="244" width="200" height="50" rx="8" stroke-width="2"/><text x="170" y="266" text-anchor="middle">about 100 women</text><text class="s" x="170" y="284" text-anchor="middle">the next generation of mothers</text></svg>', alt:"A flow from top to bottom. 100 women each have 2.1 children. That makes 210 babies, with about 105 boys for every 100 girls. That is about 102 girls. A few die before adulthood. About 100 women remain as the next generation of mothers.", cap:"Why 2.1 replaces a generation where nearly all children survive. Figures rounded."},
+      "Two facts push replacement above 2.0. First, slightly more boys than girls are born, about 105 boys for every 100 girls. Only girls will later have children. Second, some girls die before they reach childbearing age.",
+      "Where many children still die young, more births are needed to replace a generation. Studies of different countries have found replacement levels of 2.5 or more where child mortality is high. So “2.1” is a rule for low-mortality countries, not a universal constant.",
+      {tip:"Fertility at replacement does not stop growth at once. Lesson 2 showed that a young population keeps growing for decades because of momentum."}
     ]},
-    {h:"The International Criminal Court (ICC)", body:[
-      "The [[international-criminal-court|ICC]] was created by the **Rome Statute**, adopted on July 17, 1998, which entered into force on July 1, 2002. It is a separate treaty organization, not part of the UN. It tries **individuals**, including heads of state, for four crimes: [[genocide|genocide]], [[crimes-against-humanity|crimes against humanity]], [[war-crimes|war crimes]] and the crime of aggression.",
-      {list:[
-        "**[[complementarity|Complementarity]]**: the ICC acts only when national courts are unwilling or unable to genuinely investigate and prosecute. It is a court of last resort.",
-        "**Jurisdiction**: it can act over crimes committed on the territory of a state party, or by a state party’s national. It can also act when the Security Council refers a situation to it, or when a non-member accepts its jurisdiction.",
-        "**Membership**: 125 states were parties at the time of writing (late 2026). Several major powers are not, including China, India, Russia and the United States. Five states (Burkina Faso, Chad, Mali, Niger and Venezuela) sent the UN formal notice in June and July 2026 that they would leave. A withdrawal takes effect one year after the UN receives the notice, so these five stay parties until mid-2027. Hungary had also given notice, in 2025, but in 2026 its new government canceled it before it took effect.",
-        "**Enforcement**: it has no police. Arrests depend on states’ cooperation."
-      ]}
+    {h:"A world of very different family sizes", body:[
+      "WPP 2024 put the world’s TFR at **2.3** in 2024, down from **3.3** in 1990. More than half of all countries are now below 2.1. But the range is wide.",
+      {table:[["Fertility level (TFR)","Examples (around 2024)"],["High: about 4 or more","Several countries of sub-Saharan Africa, such as Niger, Chad and Somalia, where it is about 6"],["Middle: about 2–3","India, Indonesia, Egypt and others"],["Low: about 1.3–1.9","Brazil, France, the United States, Iran, Australia and others"],["Very low: below about 1.3","South Korea (the world’s lowest, under 1), Japan, China, Italy, Spain, Thailand"]]},
+      "Fertility can change fast. In Bangladesh, the TFR was over 6 in the early 1970s (about 6.3 in 1975) and about 2.3 by 2011. In Iran, it fell from around 7 in the early 1980s to 1.9 in 2006, which researchers call the largest and fastest fall in fertility ever recorded. In both cases, contraception became easy to get, more girls stayed in school and more children survived.",
+      "Matlab (see the opening) showed one part of Bangladesh’s story: when contraception and health care became easy to get, many women chose to use them.",
+      "Very early childbearing is also part of the picture. WPP 2024 estimates that about 4.7 million babies in 2024, about 3.5% of all births, were born to mothers under 18, including about 340,000 to girls under 15. Such early births carry higher health risks and often end a girl’s schooling. They are most common where child marriage persists and where girls have little access to education and health care.",
+      {warn:"These levels change from year to year, and sources differ slightly. Always check the source and year before you quote a country’s TFR."}
     ]},
-    {h:"A debated court", body:[
-      "Before the ICC existed, the Security Council set up two temporary courts. One was for the former Yugoslavia (1993), the other for Rwanda (1994).",
-      "The AU and others criticized the ICC’s early focus on African situations. Defenders note that the African governments concerned referred several of those cases to the Court themselves, and that it has since opened investigations on other continents. Critics also point to long, costly trials and to warrants that are not carried out. Supporters point to convictions, for example for using child soldiers.",
-      {h:"Your turn 3"},
-      "Read this invented opinion. In your notes, write (a) the main **claim**, (b) the **evidence** the writer gives, and (c) one fact from this lesson that the writer leaves out. The answers are at the start of the next part.",
-      {ex:"“The ICC is unfair to Africa. For its first ten years, almost all its cases came from African countries. That proves the Court picks on African leaders.”", label:"Your turn 3: an opinion"}
+    {h:"Why fertility falls", body:[
+      "Researchers agree that no single cause explains falling fertility. Several usually work together:",
+      {list:["**More children survive.** When parents expect their children to live, they no longer need many births to be sure some survive.","**Education, especially for girls.** Women who stay in school longer tend to marry later and have fewer children.","**Cities and jobs.** In cities, children are more costly (housing, school fees) and less often work on family farms.","**Access to contraception.** Family planning lets people have the number of children they want.","**Changing ideas.** Ideas about the ideal family, spread by schools, media and migration, can change across a whole region."]},
+      "Researchers argue about which factor matters most in each place. Economists often stress the costs of children; others stress education, health or the spread of new ideas. Most agree the causes combine."
+    ]},
+    {h:"Very low fertility, and population policies", body:[
+      "In countries with very low fertility, surveys often show that people want more children than they have. Common reasons include housing costs, insecure jobs, long working hours and the difficulty of combining paid work with care. Care work still falls mostly on women in many places.",
+      {h:"South Korea: the world’s lowest fertility"},
+      {table:[["Year","TFR (Statistics Korea)"],["2015","1.24"],["2018","0.98, the first time below 1"],["2023","0.72, a record low"],["2024","0.75, the first rise in nine years"]]},
+      "News reports in 2025 linked the small rise in 2024 partly to a surge in marriages. One year is too short to show a new trend.",
+      "Governments respond with **[[population-policy|population policies]]**. **Pronatalist** policies try to raise births: child payments, paid parental leave, cheaper childcare and housing help. France and the Nordic countries are often studied as examples, and South Korea has spent heavily on such programs. The evidence is mixed. Some studies find that these policies raise fertility a little, others find no effect, and some find that they mainly change when people have children rather than how many. None has brought fertility back to past levels.",
+      "**Antinatalist** policies try to lower births. Free information and free contraception have helped fertility fall in many places, with people choosing freely. But some governments have used force. Lesson 8 names those cases and the governments that ran them.",
+      {key:"The international standard, agreed at the UN International Conference on Population and Development in Cairo in 1994, is that people have the right to decide freely how many children to have, and when. Policies may support choices; they must not force them."}
+    ]},
+    {h:"Where you’ll see this", body:[
+      {table:[["Where","What to know"],["**“Record low births” headlines**","Check whether the story gives the number of births, the crude birth rate or the TFR. They can move differently."],["**Survey data tools**","Free online tools from large international health surveys let you compare TFR, wanted family size and contraceptive use across countries."],["**UN data portal**","Shows each country’s TFR from 1950, with the UN’s projections."]]},
+      "Fertility numbers are about real families. When they are used in arguments, remember the Cairo principle: people have the right to decide freely."
     ]},
     {h:"Common misconceptions", body:[
-      "**Answers to Your turn 3.** (a) Claim: the ICC is unfair to Africa and picks on African leaders. (b) Evidence: in its first ten years, almost all its cases came from African countries. (c) Left out: several of those cases were referred by the African governments themselves, and the Court has since opened investigations on other continents. The evidence is real, but it doesn’t prove the claim on its own.",
-      {list:[
-        "“**The ICJ tries war criminals.**” No: it hears cases between states. Individuals are tried by the ICC, special tribunals or national courts.",
-        "“**The ICC is the UN’s court.**” It is an independent treaty body, though the Security Council can refer situations to it.",
-        "“**International law is useless because the powerful sometimes break it.**” Breaking the rules has costs, and most rules are kept most of the time. But enforcement against the powerful is weak."
-      ]},
-      {key:"States mostly comply because of reciprocity, self-interest, reputation, domestic law and habit. Courts help, but only with consent (the ICJ) or as a last resort that depends on states (the ICC)."}
+      {table:[["Misconception","Closer to the truth"],["Replacement level is always exactly 2.1.","It is about 2.1 where almost all children survive, and higher where child mortality is high."],["Low fertility means people don’t want children.","In many low-fertility countries, people report wanting more children than they have, but face costs and constraints."],["High fertility comes from a culture that wants big families.","Fertility responds to child survival, education, income, jobs and access to contraception. It has fallen fast in every major region and religion."],["Fertility only falls in rich countries.","Bangladesh and Iran saw rapid falls at modest income levels."]]}
     ]},
     {h:"Key terms", body:[
-      "Here are the main terms from this lesson, with short definitions. Tap a term to open its full glossary entry.",
-      {terms:["reciprocity","international-court-of-justice","advisory-opinion","international-criminal-court"]}
-    ]},
-    {h:"More key terms", body:[
-      "The rest of this lesson’s main terms. Tap a term to open its full glossary entry.",
-      {terms:["complementarity","crimes-against-humanity","war-crimes"]}
+      {terms:["total-fertility-rate","replacement-level-fertility","population-policy"]}
     ]}
    ],
    try:[
-    {id:"e2u7-l3-x7", after:0, type:"mcq", q:"Rules for sending mail between countries are almost never broken, even by states that break other rules. What best explains this?", options:[
-      {t:"The rules solve a coordination problem that benefits every state", ok:true, why:"Right. Every state gains from following the rules and would lose by breaking them. When a rule makes life easier for everyone and costs little, self-interest and reciprocity keep states in line without any police."},
-      {t:"A world police force inspects every post office", why:"There is no such force. Compliance here comes from shared benefit."},
-      {t:"The Security Council has imposed sanctions to enforce postal rules", why:"The Council deals with threats to peace and security, not mail."},
-      {t:"Postal rules are jus cogens norms that no state may break", why:"Jus cogens covers a small set of fundamental norms such as the ban on genocide. Postal rules are ordinary treaty rules."}
-    ]},
-    {id:"e2u7-l3-x8", after:1, type:"explain", q:"No world police can arrest a state. Explain why states still follow international law most of the time, and how a realist would qualify your answer.", size:"4–5 sentences", model:"Several reasons work together. Reciprocity: a state that mistreats foreign diplomats can expect its own diplomats to be mistreated. Self-interest: many rules, such as air traffic or postal standards, simply make life easier. Reputation: a state known for breaking promises finds it harder to make deals. Many countries also build treaty rules into their own law, and officials come to see following them as what a respectable state does. A realist would add that law mirrors power: states obey when it suits them and may break it when vital interests are at stake.", points:["Gives one reason for compliance, such as reciprocity", "Gives a second reason, such as self-interest or reputation", "Gives a further reason, such as domestic law or habit and identity", "Adds the realist view that states may break law when vital interests are at stake"]},
-    {id:"e2u7-l8-x1", after:3, type:"mcq", q:"State A wants to take State B to the ICJ over a fishing dispute. B has never accepted the Court’s jurisdiction, has no treaty that sends such disputes to the Court, and refuses to agree to this case. What happens?", options:[
-      {t:"The Court can’t hear the case unless B consents", ok:true, why:"Right. The ICJ hears cases only with the consent of the states involved, given by special agreement, a treaty clause or an advance declaration."},
-      {t:"The Court hears it anyway, because all UN members must accept it", why:"UN members are parties to the Court’s Statute, but that doesn’t mean they accept every case. Consent is still needed."},
-      {t:"The Security Council orders B to appear", why:"The Council doesn’t decide who appears before the ICJ. Consent is the basis of the Court’s jurisdiction."},
-      {t:"The ICC takes the case instead", why:"The ICC tries individuals for international crimes. It doesn’t hear disputes between states."}
-    ]},
-    {id:"e2u7-l3-x5", after:5, type:"match", q:"Which body would normally deal with each situation?", pairs:[
-      ["Two states disagree about where their sea border lies, and both accept the Court","International Court of Justice (a contentious case)","Disputes between consenting states are the ICJ’s core job."],
-      ["The General Assembly wants the law on states’ climate obligations clarified","International Court of Justice (an advisory opinion)","UN organs can ask for advisory opinions. The Assembly did exactly this, and the Court answered in 2025."],
-      ["A militia commander is accused of recruiting children under 15 as fighters, and no national court will act","International Criminal Court","It tries individuals for war crimes when national courts are unwilling or unable."],
-      ["A war crimes suspect is being genuinely prosecuted by their own country’s courts","National courts, with the ICC standing back","Complementarity: a genuine national case keeps the ICC out."]
-    ]},
-    {id:"e2u7-l3-x6", after:5, type:"spot", q:"Tap the mistakes in this opinion piece.", ask:"is a mistake", parts:[
-      "“",
-      {t:"The International Criminal Court, the UN’s own court,", flag:true, why:"The ICC is an independent treaty body created by the Rome Statute, not a UN organ. The ICJ is the UN’s principal court."},
-      " ",
-      {t:"was created by the Rome Statute", flag:false, why:"Correct: adopted in 1998, in force since 2002."},
-      " and ",
-      {t:"can try anyone in the world for any crime.", flag:true, why:"It covers only four crimes, and only where it has jurisdiction. That means crimes on a member’s land or by a member’s citizens, or cases the Security Council sends it."},
-      " ",
-      {t:"It steps in only when national courts are unwilling or unable to act.", flag:false, why:"Correct: this is the principle of complementarity."},
-      " Meanwhile ",
-      {t:"the International Court of Justice sends convicted leaders to prison.", flag:true, why:"The ICJ judges disputes between states. It has no criminal jurisdiction over people."},
-      " ",
-      {t:"Its judgments bind the states that are parties to a case.", flag:false, why:"Correct: under the Charter and the Court’s Statute, parties must comply, even if enforcement is weak."},
-      "”"
-    ]}
+    {id:"e2u7-l5-x1", after:1, type:"number", q:"Age-specific fertility rates (births per 1,000 women) are: 15–19: 5; 20–24: 45; 25–29: 70; 30–34: 50; 35–39: 20; 40–44: 5; 45–49: 1. What is the TFR?", answer:0.98, tol:0.005, unit:"children per woman", why:"Sum = 5 + 45 + 70 + 50 + 20 + 5 + 1 = 196. Multiply by 5 years per group: 980 births per 1,000 women. Divide by 1,000: **TFR = 0.98**. This is a very low fertility level, like South Korea’s.", wrongs:[{v:0.196, tol:0.002, why:"You forgot to multiply by 5. Each woman spends five years in each age group."},{v:196, tol:0.5, why:"That is only the sum of the rates. Multiply by 5 and divide by 1,000."},{v:980, tol:1, why:"That is births per 1,000 women. Divide by 1,000 to get children per woman."}], hint2:"Add the seven rates, multiply by 5, then divide by 1,000."},
+    {id:"e2u7-l5-x2", after:2, type:"mcq", q:"In some countries, many children die before age 15. Why is the replacement level higher there?", options:[
+      {t:"More births are needed so that enough girls survive to become mothers.", ok:true, why:"Right. Replacement counts the daughters who live to have children. Where more die young, more births are needed."},
+      {t:"Because more boys than girls are born there.", why:"The sex ratio at birth is similar almost everywhere, about 105 boys per 100 girls. The difference comes from child deaths."},
+      {t:"Because families there want more children.", why:"The family size people want affects how many children they have. The replacement level is a different thing: it is worked out from survival."},
+      {t:"It isn’t: replacement is 2.1 everywhere.", why:"2.1 holds where nearly all children survive. Studies find 2.5 or more where child mortality is high."}]},
+    {id:"e2u7-l5-x3", after:3, type:"match", q:"Match each TFR to the best description.", pairs:[
+      ["6.0","High fertility, as in Niger around 2024","Several sub-Saharan countries had a TFR of about 6 around 2024."],
+      ["2.3","The world average in 2024 (WPP 2024)","WPP 2024 gives 2.3 for the world, down from 3.3 in 1990."],
+      ["2.1","Replacement level where almost all children survive","Two children replace two parents; the extra 0.1 covers the sex ratio at birth and a few early deaths."],
+      ["0.8","Very low fertility, like South Korea in recent years","South Korea’s TFR has been below 1 in recent years, the lowest in the world."]]},
+    {id:"e2u7-l5-x4", after:4, type:"sort", q:"Would each change usually push fertility **down** or **up**?", buckets:["Usually lowers fertility","Usually raises fertility"], items:[
+      {t:"More girls finish secondary school.", b:0, why:"Longer education is linked to later marriage and fewer children."},
+      {t:"Child deaths fall sharply.", b:0, why:"When children survive, parents need fewer births to reach the family size they want."},
+      {t:"Free, easy-to-get contraception.", b:0, why:"People can avoid births they don’t want."},
+      {t:"A large new child payment and cheap childcare.", b:1, why:"Pronatalist support can raise births a little."},
+      {t:"Families move from farms to cities with high housing costs.", b:0, why:"Children cost more in cities and less often work on family farms."},
+      {t:"Longer paid parental leave for both parents.", b:1, why:"It makes combining work and children easier, which may raise births a little."}]},
+    {id:"e2u7-l5-x5", after:5, type:"mcq", q:"A government with very low fertility wants more births. Which policy fits the Cairo 1994 principle that people decide freely how many children to have?", options:[
+      {t:"Offering paid parental leave and cheaper childcare.", ok:true, why:"Right. It supports people who want children, without forcing anyone."},
+      {t:"Banning contraception so that more pregnancies occur.", why:"This removes free choice. In 1966 Ceaușescu’s government in Romania banned most abortions and made contraception almost impossible to get. It caused great harm (Lesson 8)."},
+      {t:"Fining women who have no children by age 35.", why:"Penalizing people for their choices is coercive."},
+      {t:"Requiring every couple to have at least three children.", why:"A quota on births removes the right to decide."}]},
+    {id:"e2u7-l5-x6", after:5, type:"explain", q:"A commentator says, “Fertility is high in some countries because of their culture.” Using the lesson, explain why researchers find this explanation too simple.", size:"3–5 sentences", model:"Fertility has fallen in every major region, religion and culture, sometimes very fast, as in Bangladesh and Iran. These falls followed changes in conditions: more children surviving, more girls in school, more people in cities and easier access to contraception. So fertility responds to circumstances people face, not to a fixed culture. Ideas do matter, but they change too, and they work together with health, education and costs.", points:["Gives a real example of rapid decline","Names at least two conditions, such as child survival, education or contraception","Says ideas and culture change and are not fixed","Avoids blaming a people or religion"]}
    ],
-   apply:{intro:"Read real cases and real news. The ICJ’s website is free and needs no account.", tasks:[
-     {t:"Read the summary of one ICJ case", how:["Open the ICJ website (icj-cij.org) and choose “Cases”.","Pick one finished case and open the press release or summary of the judgment or opinion.","Note who the parties were, what they disagreed about, what the Court decided, and how the Court got jurisdiction."], write:"Case name… Parties… The question… The decision… How the states consented…"},
-     {t:"Spot international law in a news story", how:["Find one news story that mentions international law, a treaty or a court.","Note which source of law it relies on (a treaty, custom, a court ruling) and which body is involved.","Check whether the story confuses the ICJ and the ICC, or treats a recommendation as binding."], write:"The story… The law it mentions… The body involved… Anything it got wrong or left unclear…"}
-   ], proof:"One ICJ case summary in your own words, including how the Court got jurisdiction. One news story checked for legal accuracy."},
-   read:[
-     {book:"eir", where:"Chapter 5 “International Law” (Knut Traisbach)", note:"Read it after this lesson: it adds the debate about whether international law limits powerful states."},
-     {book:"ospol", where:"Section 15.2 “International Law”", note:"A short account of the two courts."}
-   ]
+   apply:{intro:"These tasks use free UN data and your own reflection. Your notes stay private.",
+    tasks:[
+     {t:"Trace one country’s fertility", how:["Open the UN World Population Prospects data portal (population.un.org/wpp). Choose a country.","Find its TFR in 1970, 1990 and the latest year.","Note when it fell below 2.1, if it has, and look up one reason given for the change."], write:"Country… TFR 1970… 1990… latest… year below 2.1… one reason…"},
+     {t:"Compare two countries", how:["Choose a second country from a different region.","Compare their TFR and their infant mortality rate.","Write two sentences on how the lesson’s factors might explain the difference."], write:"Country A… TFR… infant mortality… Country B… TFR… infant mortality… explanation…"},
+     {t:"Read a policy", how:["Find one current family policy from any government. Examples are a child payment, paid leave for parents or a family planning program.","Decide whether it is pronatalist, antinatalist or neither.","Check it against the Cairo 1994 principle: does it support free choice?"], write:"Policy and country… type… does it respect free choice? why…"}
+    ],
+    proof:"One country’s TFR over time with a reason for the change. A two-country comparison of fertility and infant mortality. One policy classified and checked against the principle of free choice."},
+   read:[{book:"hgeog", where:"Chapter 2 “Population and Health”, section 2.4 “Population Is Dynamic”", note:"Read it after this lesson for the textbook’s treatment of fertility and replacement level."}],
+   sources:[{t:"Espenshade, T. J., Guzman, J. C. & Westoff, C. F. (2003), The surprising global variation in replacement fertility, Population Research and Policy Review 22(5)", url:"https://doi.org/10.1023/B:POPU.0000020882.29684.8e"},{t:"Bongaarts, J. & Feeney, G. (1998), On the quantum and tempo of fertility, Population and Development Review 24(2) (Population Council working paper version)", url:"https://doi.org/10.31899/pgy6.1010"},{t:"Alam, N. et al. (2014), Distribution of cause of death in rural Bangladesh during 2003–2010: evidence from two rural areas within Matlab Health and Demographic Surveillance site, Global Health Action 7", url:"https://doi.org/10.3402/gha.v7.25510"},{t:"Abbasi-Shavazi, M. J., McDonald, P. & Hosseini-Chavoshi, M. (2009), The Fertility Transition in Iran: Revolution and Reproduction, Springer", url:"https://doi.org/10.1007/978-90-481-3198-3"},{t:"Beaujouan, E. & Berghammer, C. (2019), The gap between lifetime fertility intentions and completed fertility in Europe and the United States: a cohort approach, Population Research and Policy Review 38(4)", url:"https://doi.org/10.1007/s11113-019-09516-3"},{t:"Gauthier, A. H. (2007), The impact of family policies on fertility in industrialized countries: a review of the literature, Population Research and Policy Review 26(3)", url:"https://doi.org/10.1007/s11113-007-9033-x"},{t:"UN DESA Population Division (2024), World Population Prospects 2024: Summary of Results", url:"https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf"},{t:"UNFPA, International Conference on Population and Development (ICPD), Cairo 1994", url:"https://www.unfpa.org/icpd"},{t:"Saha, U. R. & Bairagi, R. (2007), Inconsistencies in the relationship between contraceptive use and fertility in Bangladesh, International Family Planning Perspectives 33(1)", url:"https://www.guttmacher.org/pubs/journals/3303107.html"},{t:"Rabbi, A. M. F. & Kabir, M. (2015), Explaining fertility transition of a developing country: an analysis of quantum and tempo effect, Fertility Research and Practice 1", url:"https://doi.org/10.1186/2054-7099-1-4"}]
   },
-  /* ===================== LESSON 7 · Human rights ===================== */
-  {id:"e2u7-l4", title:"Human rights: from a declaration to treaties and courts", minutes:85,
-   hook:{q:"The first draft of Article 1 of the Universal Declaration of Human Rights began “All men are born free and equal”. One delegate is widely credited with getting it changed to “All human beings”. Who?", options:["Eleanor Roosevelt of the United States","Hansa Mehta of India","René Cassin of France","Charles Malik of Lebanon"], answer:1, reveal:"**Hansa Mehta**, an Indian reformer and campaigner for women’s rights, is widely credited with the change. Eleanor Roosevelt chaired the drafting committee, and Cassin and Malik were key drafters too. People from many traditions shaped the Declaration, including P. C. Chang of China. This lesson follows human rights from that declaration to today’s treaties, UN bodies and regional courts."},
+  /* ===================== LESSON 6 · The demographic transition ===================== */
+  {id:"e2u7-l6", title:"The demographic transition model: uses and limits", minutes:85,
+   hook:{q:"In the demographic transition model, populations grow fastest at one point. What usually happens first to start that fast growth?", options:["Birth rates rise sharply while death rates stay high","Death rates fall while birth rates stay high","Both birth and death rates fall together","Many people arrive from abroad, looking for work"], answer:1, reveal:"**Death rates fall while birth rates stay high.** When food, clean water and medicine improve, fewer people die, especially children. Birth rates usually fall later, sometimes decades later. In the gap, the population grows fast. This lesson explains the model, where it came from and where it fails."},
    goals:[
-     "Explain what human rights are, and the three duties states have",
-     "Describe the Universal Declaration and the core human rights treaties",
-     "Explain how the UN watches states, and present the universality debate fairly",
-     "Compare the regional systems of Europe, the Americas and Africa, and what exists in Asia"
+     "Describe the stages of the demographic transition model and the birth and death rates in each",
+     "Explain why death rates usually fall before birth rates",
+     "Link the model to the epidemiological transition",
+     "Evaluate the model’s limits, using examples from several regions"
    ],
    learn:[
-    {h:"Rights you carry everywhere", body:[
-      {lead:"Most rules belong to a place: the rules of a club, a school or a country. Human rights are meant to be different. They are rights you have because you are human, wherever you are and whoever governs you."},
-      "Before 1945, how a government treated its own people was mostly seen as its own business, part of its [[sovereignty]]. The Holocaust and other atrocities of the Second World War changed that. The UN Charter made promoting “respect for human rights and for fundamental freedoms for all without distinction as to race, sex, language, or religion” one of the UN’s purposes.",
-      "[[human-rights|Human rights]] in international law are rights that every person holds. States have three kinds of duty:",
-      {list:[
-        "**Respect**: the state itself must not violate rights. For example, police must not torture suspects.",
-        "**Protect**: the state must stop others from violating rights. For example, police must stop a mob attacking someone.",
-        "**Fulfill**: the state must take steps so people can enjoy rights. For example, it builds schools so children can be educated."
-      ]},
-      {key:"Human rights law is unusual international law. States make it, but it protects people, often against their own state."},
-      {h:"Your turn 1"},
-      "In your notes, write which duty (respect, protect or fulfill) each invented case is about. The answers are at the start of the next part.",
-      {ol:[
-        "A government trains midwives so that women in remote villages can get safe care when giving birth.",
-        "A court orders police to stop arresting journalists for their reports.",
-        "Labor inspectors close a factory where a private owner keeps workers locked in."
-      ]}
+    {h:"The priests who counted Sweden", body:[
+      {lead:"In 1749, every parish priest in Sweden received a new duty: to count."},
+      "The kingdom, which then also included Finland, set up the Tabellverket, a system of printed tables. Priests already wrote baptisms and burials in their church books. Now they also had to add them up, count the people of the parish by age, and send the totals to the government.",
+      "In 1756 the government set up a commission, the Tabellkommissionen, to make sure the tables were filled in well. Pehr Wargentin, whom Statistics Sweden calls the father of Swedish statistics, led the work.",
+      "That commission was the direct predecessor of Statistics Sweden, the country’s statistics office, founded in 1858. So Sweden’s population tables reach back to 1749. According to Statistics Sweden, only Sweden and Finland have continuous population records that go back so far.",
+      "In those long columns you can watch a demographic transition happen: first deaths fall, then births. That is one reason the model in this lesson was built from European history."
     ]},
-    {h:"The Universal Declaration (1948)", body:[
-      "**Answers to Your turn 1.** (1) Fulfill: the state takes steps so people can enjoy the right to health. (2) Respect: the state’s own police must stop violating free expression. (3) Protect: the state stops a private person violating workers’ rights.",
-      "The UN’s Commission on Human Rights, chaired by Eleanor Roosevelt, drafted the [[universal-declaration-human-rights|Universal Declaration of Human Rights (UDHR)]]. Its drafters included P. C. Chang of China, Charles Malik of Lebanon, René Cassin of France, Hansa Mehta of India and John Humphrey of Canada, who prepared the first draft.",
-      "The General Assembly adopted it in Paris on **December 10, 1948**, now Human Rights Day. The UN then had 58 members. The vote was 48 in favor, none against and 8 abstentions; two members did not vote. The abstainers were six communist states of Eastern Europe, including the USSR and Yugoslavia, plus Saudi Arabia and South Africa. Its 30 articles cover two broad families of rights:",
-      {table:[
-        ["Civil and political rights","Economic, social and cultural rights"],
-        ["Life, liberty and security of person","Social security"],
-        ["Freedom from torture and slavery","Work, fair pay and rest"],
-        ["Fair trial and equality before the law","An adequate standard of living, including food and housing"],
-        ["Freedom of thought, religion, expression and assembly","Education"],
-        ["Taking part in government, through free elections","Taking part in cultural life"]
-      ]},
-      "The UDHR is a **declaration**, not a treaty, so it was not legally binding when adopted. It has since inspired dozens of national constitutions. Many international lawyers think that some of its provisions, such as the ban on torture, have become [[customary-international-law|customary law]] (Lesson 5).",
-      {h:"Your turn 2"},
-      "How much support did the Declaration have? Work it out two ways. Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. In A1 type `=48/58*100` and tap **Enter** (yes votes as a share of all members). In A2 type `=48/(48+0)*100` (yes votes as a share of those who voted yes or no). Round to one decimal place. Always start with `=`. Tap **Back to the lesson** to return. In your notes, write both results and one sentence on why they differ. The answer is at the start of the next part.",
-      {lab:"practice", t:"Your turn 2: support for the Declaration (practice sheet)"}
+    {h:"A model, not a law", body:[
+      {lead:"A model is a simplified picture of a pattern. It helps us see the main shape, but it leaves out details."},
+      "The **[[demographic-transition|demographic transition]]** model describes how a population moves from high birth and death rates to low ones. Unit 4 of the Social Science Primers introduced it from a sociology view. Here we look at it as geographers: what it explains, how it fits different places and where it breaks down.",
+      "The idea grew from studies of Europe and North America. The American demographer Warren Thompson described the stages in 1929. Frank Notestein developed the model and its explanation in 1945. Both built it from the history of countries that industrialized first.",
+      "Long records such as Sweden’s tables (see the opening) made that possible."
     ]},
-    {h:"From declaration to treaties", body:[
-      "**Answer to Your turn 2.** A1 shows **82.8%**: 48 of all 58 members voted yes. A2 shows **100%**: nobody voted against. They differ because the first counts abstentions and absent members, and the second leaves them out. Both are true; a careful writer says which one they use.",
-      "Turning the Declaration into binding law took two treaties, adopted in 1966 and in force in 1976. They are the **International Covenant on Civil and Political Rights** (ICCPR) and the **International Covenant on Economic, Social and Cultural Rights** (ICESCR). With the UDHR they form the “International Bill of Human Rights”. Other core treaties followed:",
-      {table:[
-        ["Treaty (common short name)","Adopted"],
-        ["Elimination of Racial Discrimination (ICERD)","1965"],
-        ["Civil and Political Rights (ICCPR); Economic, Social and Cultural Rights (ICESCR)","1966"],
-        ["Elimination of Discrimination against Women (CEDAW)","1979"],
-        ["Against Torture (CAT)","1984"],
-        ["Rights of the Child (CRC)","1989"],
-        ["Rights of Migrant Workers and their Families","1990"],
-        ["Rights of Persons with Disabilities; Protection from Enforced Disappearance","2006"]
-      ]},
-      "The Convention on the Rights of the Child is the most widely ratified human rights treaty. Every UN member is a party except the United States, which has signed it but not ratified it."
+    {h:"The stages", body:[
+      {fig:'<svg viewBox="0 0 340 330"><path class="d-soft" d="M90 40 L90 250 M150 40 L150 250 M210 40 L210 250 M270 40 L270 250" stroke-width="1" stroke-dasharray="3 4" fill="none"/><text x="60" y="30" text-anchor="middle">1</text><text x="120" y="30" text-anchor="middle">2</text><text x="180" y="30" text-anchor="middle">3</text><text x="240" y="30" text-anchor="middle">4</text><text x="300" y="30" text-anchor="middle">5?</text><path class="d-ink" d="M30 250 L330 250 M30 250 L30 40" stroke-width="2" fill="none"/><path class="d-ink" d="M30 98 L150 98 C180 100 190 180 210 190 L270 202 L330 214" stroke-width="3" fill="none"/><path class="d-ink" d="M30 110 L45 95 L60 115 L75 100 L90 108 C110 112 130 180 150 190 L210 210 L270 210 L330 206" stroke-width="2" stroke-dasharray="7 4" fill="none"/><path class="d-ink" d="M30 242 L90 240 C140 234 190 172 230 146 L270 138 L330 142" stroke-width="2" stroke-dasharray="2 4" fill="none"/><path class="d-ink" d="M138 102 L138 180 M133 108 L138 102 L143 108 M133 174 L138 180 L143 174" stroke-width="1.5" fill="none"/><text class="s" x="138" y="70" text-anchor="middle">gap =</text><text class="s" x="138" y="86" text-anchor="middle">fast growth</text><rect class="d-panel" x="20" y="264" width="300" height="60" rx="8" stroke-width="1"/><path class="d-ink" d="M32 282 L62 282" stroke-width="3"/><text class="s" x="70" y="286">birth rate</text><path class="d-ink" d="M176 282 L206 282" stroke-width="2" stroke-dasharray="7 4"/><text class="s" x="214" y="286">death rate</text><path class="d-ink" d="M32 306 L62 306" stroke-width="2" stroke-dasharray="2 4"/><text class="s" x="70" y="310">total population (not to scale)</text></svg>', alt:"A chart with five stages from left to right. The birth rate line stays high through stages 1 and 2, falls steeply in stage 3 and is low in stages 4 and 5. The death rate line is high and uneven in stage 1, falls steeply in stage 2, and is low in stages 3 to 5, rising slightly in stage 5. The wide gap between the lines in stages 2 and 3 is labeled fast growth. A dotted population line stays low in stage 1, rises steeply in stages 2 and 3, and levels off in stages 4 and 5.", cap:"The demographic transition model. Stage 5 was added later and is debated."},
+      {table:[["Stage","Birth rate","Death rate","Growth"],["1 High and stable","High","High and uneven (famine, disease)","Very slow"],["2 Early expanding","Stays high","Falls fast","Fast"],["3 Late expanding","Falls","Keeps falling slowly","Slowing"],["4 Low and stable","Low","Low","Very slow"],["5 Declining (debated)","Very low","Low, may rise as people age","Can be negative"]]},
+      {ex:"A country in stage 2 has a crude birth rate of 40 and a crude death rate of 15.\nRate of natural increase = (40 − 15) ÷ 10 = **2.5% a year**.\nDoubling time ≈ 70 ÷ 2.5 = **28 years** (rule of 70, an approximation).\nIn stage 4, with rates of 11 and 9, natural increase is only 0.2% a year, and doubling would take about 350 years.", label:"Example: growth in two stages"},
+      {ex:"Invented country Lumaro, crude rates per 1,000.\nIn 1950: births 46, deaths 28, natural increase 1.8%.\nIn 1970: births 45, deaths 15, natural increase 3.0%.\nIn 1990: births 33, deaths 9, natural increase 2.4%.\nIn 2020: births 17, deaths 7, natural increase 1.0%.\n**Reading it:** In 1950, both rates are high: late stage 1 or early stage 2. By 1970, the death rate has almost halved while births stay high: stage 2, with the fastest growth. By 1990, births are falling: stage 3. By 2020, both are low and growth is slowing: moving toward stage 4.\nThe exact stage boundaries are a judgment. Say what the numbers show first, then name the stage.", label:"Example: placing a country in the model"},
+      "No country today has a whole population in stage 1. Placing countries in stages is always approximate, and a country’s regions may be at different points."
     ]},
-    {h:"How the UN watches, and a real debate", body:[
-      "The UN can’t force states to respect rights. It watches, reports and asks questions:",
-      {list:[
-        "**[[treaty-body|Treaty bodies]]**: each core treaty has a committee of independent experts. States send it regular reports, and the committee questions them and makes recommendations. Some committees also hear complaints from individuals, if the state has accepted that procedure.",
-        "**The [[human-rights-council|Human Rights Council]]**: 47 states elected by the General Assembly. It was created in 2006 to replace the Commission on Human Rights. Through the [[universal-periodic-review|Universal Periodic Review]], other states examine every UN member’s record every few years.",
-        "**Independent experts**, called special rapporteurs, investigate themes or countries. The **Office of the High Commissioner for Human Rights** (created in 1993) supports the whole system."
-      ]},
-      {h:"Universal or relative?"},
-      "In 1993, a meeting of Asian governments issued the **Bangkok Declaration**. It accepted universal rights, but it stressed national and regional differences. It also warned against using rights to interfere in states’ affairs. A few months later, the UN’s World Conference in Vienna declared that all human rights are “universal, indivisible and interdependent and interrelated”.",
-      "Supporters of universality stress that people of many cultures drafted the Declaration. They add that rights protect individuals against those in power, wherever they live. Critics, including some postcolonial scholars, ask whose values and priorities dominate. They point out that powerful states criticize others more readily than themselves. Scholars from every region take both points seriously.",
-      {h:"Your turn 3"},
-      "Write 3 to 5 sentences in your notes that present both sides of the 1993 debate. Don’t say which side is right. Check your writing against this list:",
-      {list:[
-        "It says what the Bangkok Declaration stressed.",
-        "It says what the Vienna conference declared.",
-        "It gives one argument from supporters of universality.",
-        "It gives one concern raised by critics."
-      ]},
-      "A model answer is at the start of the next part."
+    {h:"Why death rates fall first", body:[
+      "Death rates usually start to fall before birth rates. Lower death rates come from changes that almost everyone welcomes: more reliable food, clean water, sewers, vaccines and antibiotics. They can spread quickly, especially once they exist elsewhere.",
+      "Birth rates depend on choices inside families and on ideas about family size. They often change more slowly. Parents first need to see that children survive. Schools and contraception must also reach them (Lesson 5).",
+      "The change in what people die of has its own name. Abdel Omran described the **[[epidemiological-transition|epidemiological transition]]** in 1971. At first, most deaths come from infections and famine. Later, most come from long-term diseases of older age, such as heart disease and cancer.",
+      {key:"The gap between a falling death rate and a still-high birth rate is what produced fast population growth in the 1800s in Europe and in the 1900s across most of the world."}
     ]},
-    {h:"Regional systems", body:[
-      "**Model answer to Your turn 3.** In 1993 the Bangkok Declaration accepted that rights are universal. But it stressed national and regional differences, and warned against using rights to interfere. The Vienna conference said all rights are universal and depend on each other. Supporters of universality say people of many cultures drafted the Declaration, and that rights protect individuals everywhere. Critics ask whose priorities dominate, and note that powerful states criticize others more than themselves.",
-      "Some regions have built their own systems, often stronger than the UN’s because they include courts.",
-      {table:[
-        ["Region","Main treaty","Court or body"],
-        ["Europe (46 states of the Council of Europe, a separate body from the EU)","European Convention on Human Rights, 1950","European Court of Human Rights, Strasbourg; binding judgments; individuals can apply"],
-        ["The Americas (Organization of American States)","American Convention on Human Rights, 1969 (in force 1978)","Inter-American Commission (Washington) and Inter-American Court (San José, Costa Rica)"],
-        ["Africa (African Union)","African Charter on Human and Peoples’ Rights, 1981 (in force 1986)","African Commission (Banjul) and African Court (Arusha, Tanzania); the Court began in 2004"],
-        ["Southeast Asia (ASEAN)","ASEAN Human Rights Declaration, 2012","An intergovernmental commission (since 2009); no court"]
-      ]},
-      "The African Charter is distinctive. Alongside individual rights, it includes **peoples’ rights**, such as self-determination and development. It also includes **duties** of individuals toward family and community. Asia and the Pacific have no region-wide human rights court. The Arab League adopted an Arab Charter on Human Rights in 2004.",
-      {fig:'<svg viewBox="0 0 340 372"><defs><marker id="e2u7-l4-a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><g stroke-width="2"><rect class="d-soft" x="40" y="8" width="260" height="52" rx="8"/><rect class="d-lup" x="40" y="86" width="260" height="52" rx="8"/><rect class="d-gold" x="8" y="172" width="156" height="66" rx="8"/><rect class="d-gold" x="176" y="172" width="156" height="66" rx="8"/><rect class="d-sage" x="40" y="272" width="260" height="52" rx="8"/></g><g class="d-ink" stroke-width="2" fill="none"><path d="M170 60 L170 82" marker-end="url(#e2u7-l4-a)"/><path d="M140 138 L96 168" marker-end="url(#e2u7-l4-a)"/><path d="M200 138 L244 168" marker-end="url(#e2u7-l4-a)"/><path d="M86 238 L130 268" marker-end="url(#e2u7-l4-a)"/><path d="M254 238 L210 268" marker-end="url(#e2u7-l4-a)"/></g><text x="170" y="30" text-anchor="middle">A person’s rights are violated</text><text class="s" x="170" y="48" text-anchor="middle">by their own state’s officials</text><text x="170" y="108" text-anchor="middle">National courts first</text><text class="s" x="170" y="126" text-anchor="middle">“exhaust domestic remedies”</text><text x="86" y="196" text-anchor="middle">Regional court</text><text class="s" x="86" y="214" text-anchor="middle">if the state accepts it:</text><text class="s" x="86" y="230" text-anchor="middle">a binding judgment</text><text x="254" y="196" text-anchor="middle">UN treaty body</text><text class="s" x="254" y="214" text-anchor="middle">if the state accepts it:</text><text class="s" x="254" y="230" text-anchor="middle">“views”, not binding</text><text x="170" y="294" text-anchor="middle">The state is asked to act</text><text class="s" x="170" y="312" text-anchor="middle">pay, change a law, reopen a case</text><text class="s" x="170" y="348" text-anchor="middle">Follow-up is monitored, but nobody</text><text class="s" x="170" y="364" text-anchor="middle">can force a state to comply.</text></svg>', alt:"A flow chart. A person’s rights are violated by their state. They go to national courts first. Then, if the state has accepted it, they go to a regional court (binding judgment) or a UN treaty body (non-binding views). The state is asked to act, such as paying compensation, changing a law or reopening a case. Follow-up is monitored, but compliance can’t be forced.", cap:"How an individual complaint usually travels. International bodies are a backstop, not a first stop."},
-      "Before a person can go to an international body, they must normally **exhaust domestic remedies**: use the courts in their own country first. National courts get the first chance to put things right.",
-      {h:"Common misconceptions"},
-      {list:[
-        "“**The UDHR is a binding treaty.**” It is a declaration. The binding obligations are in the Covenants and other treaties, and in custom.",
-        "“**Human rights are a purely Western idea.**” The drafters came from many traditions and regions. Newly independent states pushed hard for the treaty against racial discrimination and for the right of peoples to self-determination in both Covenants. The debate about whose priorities dominate is real, but the simple claim is inaccurate.",
-        "“**The Council of Europe is part of the EU.**” It is a separate, larger organization of 46 states."
-      ]}
+    {h:"Where the model fits, and where it does not", body:[
+      "The model describes the broad history of most countries well: today, almost all have lower birth and death rates than a century ago. But it has important limits.",
+      {list:["**It is based on Europe.** Europe’s transition took more than a century, and tens of millions of Europeans emigrated to the Americas and Oceania (about 52 million people left Europe for overseas destinations between 1815 and 1930), which eased the pressure of growth. Later transitions had no such outlet.","**Speed differs.** In Europe the death rate fell slowly over generations. In many countries in Asia, Africa and Latin America, it fell within a few decades after 1945, when vaccines and antibiotics spread. Fertility then fell much faster too: South Korea went from about 6 children per woman in the 1960s to below replacement level by 1983, in less than 25 years, and to 1.3 by 2001. In England the same change took almost 130 years.","**The order can differ.** France was the first country in Europe where fertility fell. The first signs appeared in the 1790s, about a century before most of Western Europe, and before the country industrialized. Economic historians still debate why it happened so early.","**Progress can stall.** In some countries of sub-Saharan Africa, fertility decline slowed for several years in the 2000s before continuing. Wars and epidemics can also raise death rates for a time.","**Migration is missing.** The model shows only births and deaths. For many countries today, migration matters as much (Lesson 4).","**It does not predict timing.** It says the order in which things often happen, not when, or what level fertility will end at."]},
+      "The model also says nothing about what *causes* the changes. Some researchers stress economic development; others stress education, health programs or the spread of ideas. Lesson 5 showed that fertility fell quickly in Bangladesh at a modest income level, which a strictly economic version of the model would not expect.",
+      {h:"A fast fall: Sri Lanka"},
+      "Sri Lanka, then called Ceylon, shows how fast death rates could fall after 1945.",
+      {list:["**What happened:** the crude death rate fell from about 20 per 1,000 in 1946 to about 14 per 1,000 in 1947, according to figures cited by the demographer C. M. Langford (1996).","**One cause:** spraying with the insecticide DDT against malaria-carrying mosquitoes, which began in earnest in late 1945. Malaria fell from very high levels to just 17 reported cases in 1963.","**The debate:** Scholars disagree about how much of the fall DDT caused. Some studies credited malaria control with close to half of it. Others, including Langford, point out that deaths were already falling in the early 1940s, and that the end of wartime food shortages and better health services also mattered. Langford concluded that the evidence cannot settle the question."]},
+      "In Sweden, a similar fall in deaths took generations. In Sri Lanka it took a few years."
     ]},
-    {h:"Key terms", body:[
-      "Here are the main terms from this lesson, with short definitions. Tap a term to open its full glossary entry.",
-      {terms:["human-rights","universal-declaration-human-rights","treaty-body","human-rights-council","universal-periodic-review"]}
-    ]}
-   ],
-   try:[
-    {id:"e2u7-l4-x2", after:1, type:"sort", q:"Sort each right into the family it belongs to.", buckets:["Civil and political","Economic, social and cultural"], items:[
-      {t:"Freedom of expression", b:0, why:"A classic civil and political right, in the ICCPR."},
-      {t:"A fair trial before an independent court", b:0, why:"Due process is a civil and political right."},
-      {t:"Voting in genuine periodic elections", b:0, why:"Political participation is in the ICCPR."},
-      {t:"Free primary education", b:1, why:"Education is an economic, social and cultural right, in the ICESCR."},
-      {t:"Safe and healthy working conditions", b:1, why:"Rights at work belong to the ICESCR."},
-      {t:"The highest attainable standard of health", b:1, why:"The right to health is in the ICESCR."}
+    {h:"Stage 5 and beyond", body:[
+      "The original model ended at stage 4, with birth and death rates in balance. But in many countries, fertility fell far below replacement and stayed there. Deaths now exceed births in Japan, Italy, South Korea and much of Eastern Europe.",
+      "Some textbooks add a **stage 5** for this. Others say it is not a stage at all, because fertility may rise again, and because migration can keep populations stable. The debate is open. What is clear is that the model never promised a “final” resting point.",
+      "Today the world’s regions are spread across the model. Much of Europe and East Asia has very low fertility and, in places, natural decrease. Much of Latin America, South and Southeast Asia, North Africa and the Middle East has low death rates and fertility near or below replacement. Many countries in Africa south of the Sahara still have high but falling fertility, with death rates far lower than in the past. Every region includes countries at different points.",
+      {warn:"The stages are not a ladder of progress or a ranking of countries. A country in stage 2 is not “behind”. The model describes rates, not the value of a society."}
     ]},
-    {id:"e2u7-l4-x1", after:3, type:"order", q:"Put these milestones of the human rights system in order.", items:[
-      {t:"The UN Charter names human rights among the UN’s purposes", why:"1945: the starting point."},
-      {t:"The General Assembly adopts the Universal Declaration", why:"December 10, 1948, in Paris."},
-      {t:"The two International Covenants are adopted", why:"1966; they entered into force in 1976."},
-      {t:"The Convention on the Elimination of Discrimination against Women is adopted", why:"1979."},
-      {t:"The Convention on the Rights of the Child is adopted", why:"1989; it became the most widely ratified human rights treaty."},
-      {t:"The Human Rights Council replaces the Commission on Human Rights", why:"2006."}
-    ]},
-    {id:"e2u7-l4-x9", after:3, type:"mcq", q:"An expert committee meets in Geneva. It reads a state’s report on how it treats children, asks the state’s officials hard questions and then publishes recommendations. Which part of the UN system is this?", options:[
-      {t:"A treaty body, here for the Convention on the Rights of the Child", ok:true, why:"Right. Each core treaty has a committee of independent experts that reviews state reports and makes recommendations."},
-      {t:"The Universal Periodic Review", why:"In the UPR, other **states** review a country’s whole record. Here independent experts review one treaty."},
-      {t:"The Security Council acting under Chapter VII", why:"The Security Council deals with peace and security, and it is made of states, not independent experts."},
-      {t:"The International Criminal Court", why:"The ICC tries individuals for international crimes. It doesn’t review state reports."}
-    ]},
-    {id:"e2u7-l4-x3", after:4, type:"mcq", q:"Ana lives in a member state of the Council of Europe. She believes her trial was unfair and wants to take her case to the European Court of Human Rights. What must she normally do first?", options:[
-      {t:"Take her case through the available courts in her own country", ok:true, why:"Correct. International bodies normally require “exhaustion of domestic remedies”: national courts get the first chance to put things right."},
-      {t:"Ask the UN Security Council to refer her case", why:"The Security Council deals with peace and security. Individuals apply to the European Court directly."},
-      {t:"Persuade another state to sue her government at the ICJ for her", why:"Individuals can apply to the European Court themselves; the ICJ isn’t a human rights court for individuals."},
-      {t:"Get her government’s permission to apply", why:"The whole point of the system is that individuals can complain against their state; no permission is needed."}
-    ]},
-    {id:"e2u7-l4-x4", after:4, type:"match", q:"Match each regional system with its feature.", pairs:[
-      ["Europe","A court in Strasbourg whose judgments bind the 46 member states of the Council of Europe","The European Court of Human Rights applies the 1950 Convention."],
-      ["The Americas","A commission in Washington and a court in San José","The Inter-American Commission and Court apply the American Convention."],
-      ["Africa","A charter that adds peoples’ rights and individual duties","The African Charter on Human and Peoples’ Rights (1981) is distinctive in this."],
-      ["Southeast Asia","A declaration and an intergovernmental commission, but no court","ASEAN adopted a Human Rights Declaration in 2012; its commission dates from 2009."]
-    ]}
-   ],
-   apply:{intro:"Read human rights texts and records directly. They are free and need no account.", tasks:[
-     {t:"Read the UDHR and pick three articles", how:["Open the Universal Declaration on the UN’s website (un.org). It is available in hundreds of languages, so choose one you read comfortably.","Read all 30 articles. They are short.","Pick three articles that matter most to your daily life, and one you hadn’t heard of before."], write:"Three articles and why they matter to me… One that surprised me…"},
-     {t:"Look at one country’s Universal Periodic Review", how:["Open the UN human rights office site (ohchr.org) and find “Universal Periodic Review”, then the page for any country.","Read the summary of recommendations other states made.","Note which recommendations the state accepted or only noted, and which states made them."], write:"Country… Three recommendations… Accepted or noted… Patterns I see…"}
-   ], proof:"Notes on three UDHR articles in your own words, and on one country’s UPR recommendations."},
-   read:[
-     {book:"ospol", where:"Section 15.2 “International Law” and Section 15.5 “Non-state Actors: Nongovernmental Organizations (NGOs)”", note:"For how human rights NGOs watch states and push for change."}
-   ]
-  },
-  /* ===================== LESSON 8 · The responsibility to protect ===================== */
-  {id:"e2u7-l9", title:"When states fail: the responsibility to protect", minutes:80,
-   hook:{q:"*Content note: this lesson discusses genocide and mass killing. It describes them briefly and factually.* In April 1994, as mass killing spread in Rwanda, a small UN peacekeeping force was already in the country. What did the Security Council do with it?", options:["Sent thousands more troops at once","Cut it sharply, to a few hundred","Handed it to the African Union","Gave it new orders to stop the killing by force"], answer:1, reveal:"**It cut it sharply.** On April 21, 1994, the Council voted to reduce the force to about 270 people. Over about 100 days, hundreds of thousands of people were murdered. A UN-commissioned independent inquiry later described a failure of the whole UN system. This lesson asks the hard question that followed: what should the world do when a government fails to protect its people, or turns on them?"},
-   goals:[
-     "Explain the hard question that Rwanda, Srebrenica and Kosovo raised about sovereignty",
-     "Explain where the responsibility to protect came from and the four crimes it covers",
-     "Sort actions into R2P’s three pillars",
-     "Describe R2P in practice, and the debates about it, fairly"
-   ],
-   learn:[
-    {h:"When the state is the threat", body:[
-      {lead:"Human rights treaties assume a government that is willing to protect its people. What if the government itself is the threat, or cannot stop the killing?"},
-      "In **Rwanda**, over about 100 days from April 1994, hundreds of thousands of people were murdered. Most of them were Tutsi. Moderate Hutu and others who opposed the killing were also murdered. The UN now calls it the 1994 genocide against the Tutsi in Rwanda. As the hook showed, the Security Council cut its small peacekeeping force instead of reinforcing it.",
-      "In **Srebrenica**, in Bosnia and Herzegovina, in July 1995, more than 8,000 Bosniak men and boys were killed. Bosnian Serb forces had overrun a town that the UN had declared a “safe area”. International courts later ruled that this was [[genocide]].",
-      "Both cases showed the same problem. The UN and its members had information and some presence, but they did not act in time."
-    ]},
-    {h:"Kosovo and Annan’s question", body:[
-      "In 1999, NATO bombed Yugoslavia for 78 days. The reason was the treatment of Kosovo’s Albanian population. It did this **without** Security Council authorization, which Russia and China were expected to block. This was a case of [[humanitarian-intervention|humanitarian intervention]]: using force in another state, without its consent, to stop mass atrocities.",
-      "Opinions split sharply. Some called it a necessary rescue. Others called it an illegal use of force that broke the Charter. An independent international commission on Kosovo called it “illegal but legitimate”.",
-      "In 2000, Secretary-General Kofi Annan put the problem to the world. Suppose using force to stop mass killing is an unacceptable attack on sovereignty, he said. Then how should the world respond to a Rwanda or a Srebrenica?",
-      {h:"Your turn 1"},
-      "In your notes, write one sentence for each view of Kosovo: (a) “a necessary rescue” and (b) “an illegal use of force”. For each, name what that view stresses most. The answer is at the start of the next part."
-    ]},
-    {h:"Sovereignty as responsibility", body:[
-      "**Answer to Your turn 1** (your wording can differ). (a) Supporters said force was needed to stop mass killing when the Security Council was blocked; they stress **protecting people**. (b) Critics said the Charter allows force only in self-defense or with Council authorization; they stress **the rules on force** and the risk that powerful states use “rescue” as an excuse.",
-      "One answer came from the International Commission on Intervention and State Sovereignty. Canada set it up, and Gareth Evans of Australia and Mohamed Sahnoun of Algeria co-chaired it. Its 2001 report was called *The Responsibility to Protect*. It built on an idea developed by the Sudanese diplomat Francis Deng and colleagues: **sovereignty as responsibility**. Sovereignty, they argued, protects a state from outside interference, but it also carries a duty to protect the state’s own people. The African Union had already written a right to intervene into its founding Act in 2000 (Lesson 4).",
-      "At the **2005 World Summit**, world leaders endorsed a version of the [[responsibility-to-protect|responsibility to protect]] (R2P) in paragraphs 138 and 139 of the Outcome Document. It covers four things only:",
-      {list:[
-        "**[[genocide|Genocide]]**: acts meant to destroy a national, ethnic, racial or religious group.",
-        "**[[war-crimes|War crimes]]**: serious breaches of the laws of war, such as attacking civilians.",
-        "**[[ethnic-cleansing|Ethnic cleansing]]**: forcing a group out of an area by violence and terror.",
-        "**[[crimes-against-humanity|Crimes against humanity]]**: serious acts such as murder or torture, as part of a large or planned attack on civilians."
-      ]}
-    ]},
-    {h:"Three pillars", body:[
-      "In 2009 Secretary-General Ban Ki-moon described R2P as three pillars:",
-      {fig:'<svg viewBox="0 0 340 330"><rect class="d-panel" x="10" y="8" width="320" height="58" rx="8" stroke-width="2"/><text x="170" y="32" text-anchor="middle">Protect people from four crimes</text><text class="s" x="170" y="52" text-anchor="middle">genocide, war crimes, ethnic cleansing, CAH</text><g stroke-width="2"><rect class="d-lup" x="10" y="80" width="98" height="200" rx="8"/><rect class="d-gold" x="116" y="80" width="94" height="200" rx="8"/><rect class="d-rose" x="218" y="80" width="112" height="200" rx="8"/></g><text x="59" y="106" text-anchor="middle">Pillar 1</text><text x="163" y="106" text-anchor="middle">Pillar 2</text><text x="274" y="106" text-anchor="middle">Pillar 3</text><g class="s" text-anchor="middle"><text x="59" y="136">Each state</text><text x="59" y="154">protects its</text><text x="59" y="172">own people</text><text x="163" y="136">Others help</text><text x="163" y="154">states do this:</text><text x="163" y="172">advice,</text><text x="163" y="190">training, aid</text><text x="274" y="136">If a state is</text><text x="274" y="154">manifestly</text><text x="274" y="172">failing: timely,</text><text x="274" y="190">decisive action</text><text x="274" y="208">through the UN,</text><text x="274" y="226">force only with</text><text x="274" y="244">Security</text><text x="274" y="262">Council approval</text></g><text class="s" x="170" y="306" text-anchor="middle">CAH means crimes against humanity.</text><text class="s" x="170" y="322" text-anchor="middle">Most R2P work is prevention (pillars 1 and 2).</text></svg>', alt:"A roof labeled ‘protect people from four crimes: genocide, war crimes, ethnic cleansing, crimes against humanity’ rests on three pillars. Pillar 1: each state protects its own people. Pillar 2: others help states do this through advice, training and aid. Pillar 3: if a state is manifestly failing, timely and decisive collective action through the UN, with force only with Security Council approval.", cap:"The three pillars of R2P, as set out in the Secretary-General’s 2009 report."},
-      "“Manifestly failing” means clearly failing, for everyone to see. Pillar 3 starts with peaceful tools: diplomacy, mediation, sanctions and referral to the ICC. Force comes last.",
-      {warn:"R2P is a political commitment, not a new legal right to invade. Using force still requires the Security Council under the Charter. Military action is a last resort within pillar 3, which also includes diplomacy and sanctions."},
-      {h:"Your turn 2"},
-      "In your notes, write the pillar (1, 2 or 3) for each invented action. The answers are at the start of the next part.",
-      {ol:[
-        "A government sets up a commission to stop hate speech against a minority before elections.",
-        "A regional bank funds a judges’ training program that a government asked for.",
-        "The Security Council asks the ICC to look into mass killing after the government ignored warnings.",
-        "Mediators sent by the UN hold talks with a government whose forces are attacking villages, after it refused offers of help."
-      ]}
-    ]},
-    {h:"R2P in practice", body:[
-      "**Answers to Your turn 2.** (1) Pillar 1: the state protects its own people. (2) Pillar 2: help that the state asked for. (3) Pillar 3: a collective response through the UN, without force. (4) Pillar 3: the state is failing and refused help, so this is a collective response, using diplomacy first.",
-      {list:[
-        "**Kenya, 2008**: deadly violence followed an election. Mediation led by Kofi Annan, on behalf of the AU, helped broker a power-sharing deal. It is often cited as R2P working through diplomacy.",
-        "**Libya, 2011**: Security Council Resolution 1973 authorized “all necessary measures” to protect civilians. Ten members voted for it, and five abstained: Brazil, China, Germany, India and Russia. A NATO-led air campaign followed, and the government fell. Critics argued the mission went beyond protecting civilians to changing the government. Brazil then proposed a related idea, “responsibility while protecting”, calling for stricter rules on how such mandates are carried out.",
-        "**Since then**, Security Council divisions, including vetoes, have blocked strong collective action in several crises. Supporters and critics both describe R2P as applied unevenly."
-      ]},
-      {h:"Your turn 3"},
-      "Use the vote rule from Lesson 2 on Resolution 1973: 10 yes, 0 no, 5 abstentions (two of them permanent members, China and Russia). In your notes, answer: (a) Did it pass, and why? (b) What is the smallest number of “yes” members who could have switched to abstaining and made it fail? (c) What could one permanent member have done to block it alone? The answers are at the start of the next part."
-    ]},
-    {h:"Through the lenses", body:[
-      "**Answers to Your turn 3.** (a) It passed: 10 yes votes is at least nine, and no permanent member voted no. Abstentions are not vetoes. (b) **Two**: with 8 yes votes it would have failed. (c) Voted no: one permanent “no” is a veto.",
-      "A {{realism|realist}} expects R2P to be used when it suits powerful states and ignored when it doesn’t. A {{constructivism|constructivist}} notes that a new norm has changed the language of debate. Governments now argue about how, not whether, mass atrocities concern everyone. {{postcolonialism-ir|Postcolonial}} critics hear echoes of the colonial “civilizing mission” in intervention by powerful states. Many African and Asian supporters stress pillar 2 and prevention.",
-      {h:"Common misconceptions"},
-      {list:[
-        "“**R2P lets any country invade another to stop abuses.**” It works within the Charter, and force needs Security Council authorization.",
-        "“**R2P means military intervention.**” Most of it is prevention and help (pillars 1 and 2), and pillar 3 starts with peaceful tools.",
-        "“**NATO used R2P in Kosovo.**” R2P did not exist yet in 1999. The Kosovo debate helped inspire it."
-      ]},
-      {key:"R2P recasts sovereignty as responsibility. States must protect their people from four crimes, others should help, and the UN should respond when a state clearly fails. But it creates no new right to use force."}
-    ]},
-    {h:"Key terms", body:[
-      "Here are the main terms from this lesson, with short definitions. Tap a term to open its full glossary entry.",
-      {terms:["responsibility-to-protect","humanitarian-intervention","genocide","ethnic-cleansing","crimes-against-humanity","war-crimes"]}
-    ]}
-   ],
-   try:[
-    {id:"e2u7-l4-x5", after:3, type:"sort", q:"Under R2P, which pillar does each action belong to?", buckets:["Pillar 1: the state’s own duty","Pillar 2: helping states","Pillar 3: collective response"], items:[
-      {t:"A government passes laws against hate speech that incites violence and trains police to protect minorities", b:0, why:"A state protecting its own population is pillar one."},
-      {t:"Neighboring states fund an early-warning system that a country asked for", b:1, why:"Outside help for a state that wants to protect its people is pillar two."},
-      {t:"A UN team advises a government on preventing violence before an election", b:1, why:"Assistance and capacity-building are pillar two."},
-      {t:"The Security Council imposes targeted sanctions on leaders organizing mass killings", b:2, why:"When a state is manifestly failing, collective measures through the UN are pillar three."},
-      {t:"The Security Council authorizes force to protect civilians from imminent massacre", b:2, why:"The last-resort part of pillar three, which needs Council authorization."}
-    ]},
-    {id:"e2u7-l9-x1", after:4, type:"order", q:"Put these events in the order they happened.", items:[
-      {t:"Genocide against the Tutsi in Rwanda", why:"1994, over about 100 days from April."},
-      {t:"Killings at Srebrenica, a UN “safe area”", why:"July 1995."},
-      {t:"NATO bombs Yugoslavia over Kosovo without Council authorization", why:"1999."},
-      {t:"The African Union’s founding Act gives it a right to intervene over grave crimes", why:"Adopted in 2000."},
-      {t:"World leaders endorse the responsibility to protect", why:"The 2005 World Summit, paragraphs 138 and 139."},
-      {t:"The Security Council authorizes “all necessary measures” in Libya", why:"Resolution 1973, March 2011."}
-    ]},
-    {id:"e2u7-l4-x6", after:4, type:"spot", q:"Tap the claims in this column that are inaccurate.", ask:"is inaccurate", parts:[
-      "“",
-      {t:"The responsibility to protect gives any state the right to invade a country to stop abuses.", flag:true, why:"R2P works within the Charter: force needs Security Council authorization, and it covers only four crimes."},
-      " ",
-      {t:"World leaders endorsed it at the 2005 World Summit.", flag:false, why:"Correct: paragraphs 138 and 139 of the Outcome Document."},
-      " ",
-      {t:"It covers genocide, war crimes, ethnic cleansing and crimes against humanity.", flag:false, why:"Correct: those are its four crimes."},
-      " Like ",
-      {t:"the Universal Declaration of Human Rights, a binding treaty,", flag:true, why:"The UDHR is a declaration adopted by the General Assembly, not a treaty, though parts may now be customary law."},
-      " R2P reflects a changed view of sovereignty. In Libya in 2011 ",
-      {t:"the Security Council authorized measures to protect civilians.", flag:false, why:"Correct: Resolution 1973."},
-      " ",
-      {t:"Since then, R2P has been applied consistently in every crisis.", flag:true, why:"Supporters and critics agree it has been applied unevenly. Council divisions have blocked action in several crises."},
-      "”"
-    ]},
-    {id:"e2u7-l4-x7", after:5, type:"mcq", q:"An analyst says: “Since R2P, even governments accused of atrocities argue that they are protecting civilians, not that atrocities are their own business.” Which lens is she using?", options:[
-      {t:"Constructivism: a new norm has changed what states must say", ok:true, why:"Right. States must now speak in a certain way to be seen as legitimate. Constructivists study how norms change the language and expectations of states, even when behavior lags behind."},
-      {t:"Realism: power alone decides what states say", why:"A realist would stress interests and power, not the spread of a norm changing how states justify themselves."},
-      {t:"Liberalism: trade and institutions make cooperation cheaper", why:"Liberals stress interdependence and institutions. The analyst’s point is about a norm changing how states justify themselves."},
-      {t:"Neofunctionalism: cooperation spills over from one sector to others", why:"Neofunctionalism explains regional integration, not the spread of human rights norms."}
-    ]},
-    {id:"e2u7-l4-x8", after:5, type:"explain", q:"In 2000 Kofi Annan asked how the world should respond to a Rwanda or a Srebrenica, if humanitarian intervention is an unacceptable attack on sovereignty. Explain how the responsibility to protect (R2P) tries to answer him. Explain why it is not a right to invade.", size:"4–5 sentences", model:"R2P builds on the idea of sovereignty as responsibility. Sovereignty is both a shield and a duty to protect one’s people. Endorsed in 2005, it covers four crimes: genocide, war crimes, ethnic cleansing and crimes against humanity. It has three pillars. Each state protects its own people. Others help states do this. If a state is manifestly failing, there should be timely, collective action through the UN. But R2P is a political commitment, not a new legal right. Force still needs Security Council approval and is a last resort. Supporters and critics both say it has been applied unevenly.", points:["Explains sovereignty as responsibility", "Names the four crimes or the three pillars", "Explains that collective action comes when a state manifestly fails", "Explains that force still needs Security Council approval, so it is not a right to invade"]}
-   ],
-   apply:{intro:"Compare real positions on R2P. UN meeting records are free and need no account.", tasks:[
-     {t:"Compare two views of R2P", how:["Find two short statements on R2P from different governments or regional groups. One source is a General Assembly debate on R2P (search “General Assembly debate responsibility to protect statement”).","Note what each one stresses: prevention, sovereignty, Council action, or the risks of misuse.","Summarize both fairly, without deciding which is right."], write:"Statement 1: who and main points… Statement 2: who and main points… Where they agree…"}
-   ], proof:"A balanced summary of two governments’ or groups’ views on R2P."},
-   read:[
-     {book:"eir", where:"Chapter 11 “Protecting People” (Alex J. Bellamy)", note:"Read it after this lesson. Written by a leading R2P scholar, it adds detail on how the norm developed and where it has struggled."}
-   ]
-  },
-  /* ===================== LESSON 9 · Trade ===================== */
-  {id:"e2u7-l5", title:"Trade: why countries trade, and the rules they made", minutes:90,
-   hook:{q:"A country puts a 20% tariff on imported shoes. Who actually hands the tariff money to that country’s government?", options:["The government of the country that exported the shoes","The foreign factory that made them","The business in the importing country that brings the shoes in","Nobody: tariffs are only paperwork"], answer:2, reveal:"**The importing business** pays the tariff to its own country’s customs service. Who ends up bearing the cost is a separate question. Importers may pass it on to shoppers as higher prices, or foreign makers may cut their prices to stay competitive. Studies of the 2018–2019 US–China tariff increases found that most of the cost was passed on to buyers in the importing country. This lesson looks at why countries trade, why they sometimes protect themselves, and the rules they made."},
-   goals:[
-     "Explain comparative advantage with opportunity cost, and its limits",
-     "Name the tools of protectionism, calculate a tariff, and compare the arguments for and against",
-     "Explain what GATT and the WTO do, including most-favored-nation and national treatment",
-     "Apply the WTO’s two non-discrimination rules to simple cases"
-   ],
-   learn:[
-    {h:"Where politics meets money", body:[
-      {lead:"Look at a phone. Its design, chips, screen, battery, minerals and assembly may come from a dozen countries. The parts move under trade rules, are priced in currencies and are taxed at borders. Every step involves political decisions."},
-      "[[international-political-economy|International political economy]] (IPE) studies how politics and economics shape each other across borders. Who sets the rules of trade and money? Who gains and who loses? How does wealth turn into power, and power into wealth? It connects with [[globalization]], which you met in sociology.",
-      "The last four lessons cover these questions. This lesson is about trade and its rules. Lesson 10 covers money and debt, Lesson 11 three views of who gains, and Lesson 12 development and aid."
-    ]},
-    {h:"Why trade? Comparative advantage", body:[
-      "Adam Smith (*The Wealth of Nations*, 1776) argued that countries gain by specializing in what they make most efficiently and trading for the rest. David Ricardo (*On the Principles of Political Economy and Taxation*, 1817) made a more surprising point. Trade can benefit both sides **even if one country is better at making everything**.",
-      "The idea that matters is **[[opportunity-cost|opportunity cost]]**: what you give up to make something. Picture a skilled lawyer who also types faster than her assistant. She still pays the assistant to type, because every hour she spends typing is an hour of legal work lost.",
-      {fig:'<svg viewBox="0 0 340 318"><text x="170" y="20" text-anchor="middle">One worker, one day (invented figures)</text><rect class="d-lup" x="8" y="34" width="158" height="190" rx="10" stroke-width="2"/><rect class="d-gold" x="174" y="34" width="158" height="190" rx="10" stroke-width="2"/><text x="87" y="58" text-anchor="middle">Coralia</text><text x="253" y="58" text-anchor="middle">Montaña</text><g class="s" text-anchor="middle"><text x="87" y="84">6 sacks of rice</text><text x="87" y="102">or 2 radios</text><text x="253" y="84">1 sack of rice</text><text x="253" y="102">or 1 radio</text><text x="87" y="138">1 radio costs</text><text x="87" y="156">3 sacks of rice</text><text x="253" y="138">1 radio costs</text><text x="253" y="156">1 sack of rice</text><text x="87" y="192">cheaper at: rice</text><text x="253" y="192">cheaper at: radios</text></g><path class="d-ink" d="M20 120 L154 120 M186 120 L320 120 M20 174 L154 174 M186 174 L320 174" stroke-width="1"/><rect class="d-sage" x="8" y="236" width="324" height="74" rx="10" stroke-width="2"/><text x="170" y="258" text-anchor="middle">Trade at 2 sacks of rice per radio:</text><text class="s" x="170" y="278" text-anchor="middle">Coralia gets a radio for 2 sacks, not 3.</text><text class="s" x="170" y="296" text-anchor="middle">Montaña gets 2 sacks for a radio costing it 1.</text></svg>', alt:"Coralia: one worker-day makes 6 sacks of rice or 2 radios, so 1 radio costs 3 sacks of rice; it is relatively cheaper at rice. Montaña: one worker-day makes 1 sack or 1 radio, so 1 radio costs 1 sack; it is relatively cheaper at radios. Trading at 2 sacks per radio, Coralia gets a radio for 2 sacks instead of 3, and Montaña gets 2 sacks for a radio that cost it 1.", cap:"Coralia is better at both goods (absolute advantage), but each country has a comparative advantage in one."},
-      "Coralia is more productive at both goods: it has an [[absolute-advantage|absolute advantage]]. But for Coralia a radio costs 3 sacks of rice, while for Montaña it costs only 1. So Montaña has the [[comparative-advantage|comparative advantage]] in radios, and Coralia in rice. Suppose each specializes and they trade at any price between 1 and 3 sacks per radio. Then **both** end up with more than they could make alone.",
-      {h:"Your turn 1"},
-      "Invented figures. In Kalo, one worker-day makes 8 fish or 4 baskets. In Tumi, one worker-day makes 3 fish or 3 baskets. Work out what one basket costs each country in fish, and what one fish costs in baskets. Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. Type these, tapping **Enter** after each: in A1 `=8/4` (Kalo: fish per basket), in A2 `=3/3` (Tumi: fish per basket), in A3 `=4/8` (Kalo: baskets per fish), in A4 `=3/3` (Tumi: baskets per fish). Always start with `=`. Tap **Back to the lesson** to return. In your notes, write which country has the comparative advantage in baskets, and which in fish. The answer is at the start of the next part.",
-      {lab:"practice", t:"Your turn 1: opportunity costs (practice sheet)"}
-    ]},
-    {h:"What the model leaves out", body:[
-      "**Answer to Your turn 1.** A1 = **2** and A2 = **1**: a basket costs Kalo 2 fish but Tumi only 1, so **Tumi** has the comparative advantage in baskets. A3 = **0.5** and A4 = **1**: a fish costs Kalo half a basket but Tumi a whole one, so **Kalo** has it in fish. Kalo is better at both (absolute advantage), but both gain by specializing.",
-      "The model is powerful, but simple. Economists and critics point to what it leaves out:",
-      {list:[
-        "**Gains for a country are not gains for everyone.** Rice farmers in Montaña and radio workers in Coralia may lose their jobs, even if each country as a whole gains. Whether the winners help the losers is a political choice.",
-        "**Adjustment is slow.** The model assumes workers can move easily between industries. Real economies adjust slowly and painfully, and some regions are hit hard.",
-        "**Comparative advantage can change.** A country that specializes in raw materials today may want to build industries tomorrow. That is the starting point for the critics in Lesson 11."
-      ]}
-    ]},
-    {h:"Protectionism and tariffs", body:[
-      "[[protectionism|Protectionism]] means policies that shield domestic producers from foreign competition. The main tools are:",
-      {list:[
-        "**[[tariff|Tariffs]]**: taxes on imports, usually a percentage of the goods’ value.",
-        "**[[quota|Quotas]]**: limits on how much of a good can be imported.",
-        "**[[subsidy|Subsidies]]**: government money that helps domestic producers, such as grants, tax breaks or cheap loans.",
-        "**Rules and standards** that make imports harder. They may or may not be justified by safety or health."
-      ]},
-      {ex:"A shop imports jackets valued at US$40 each. The tariff is 25%.\nTariff per jacket = 25% × 40 = 0.25 × 40 = US$10, paid by the importer to its own customs service.\nIf the importer passes the whole cost on, each jacket now costs the store US$50 before it adds its own profit.", label:"Example: a tariff (invented figures)"},
-      {table:[
-        ["Arguments for protection","Arguments against"],
-        ["**Infant industries** need time to grow before they face world competition (Alexander Hamilton, 1791; Friedrich List, 1841)","Consumers, and firms that use imports, pay higher prices"],
-        ["Some industries matter for national security","Other countries retaliate, so exporters lose markets"],
-        ["Protects jobs and communities from sudden shocks","Protected firms may stay inefficient"],
-        ["A bargaining chip in negotiations","Can spiral into trade wars that hurt everyone"]
-      ]},
-      "The classic warning is the 1930s. The United States raised many tariffs in the Smoot–Hawley Act of 1930. Other countries retaliated, and world trade fell steeply during the Great Depression. Economists still debate how much the tariffs deepened the Depression. But the episode shaped the drive after 1945 to cut trade barriers through shared rules.",
-      {h:"Your turn 2"},
-      "Read two invented statements about a new tariff on imported steel. In your notes, write which arguments from the table each speaker uses, and one thing each speaker leaves out. The answer is at the start of the next part.",
-      {ex:"Steelworkers’ union: “The tariff saves 4,000 jobs in our towns, and a country at war needs its own steel.”\nCar maker: “Our steel now costs more, so our cars cost more. And our partners have already put tariffs on our cars in return.”", label:"Your turn 2: two views of a steel tariff"}
-    ]},
-    {h:"Rules for trade: from GATT to the WTO", body:[
-      "**Answer to Your turn 2.** The union uses **protecting jobs and communities** and **national security**; it leaves out higher costs for firms that use steel, and the risk of retaliation. The car maker uses **higher prices** for users of imports and **retaliation**; it leaves out the jobs in steel towns. Each speaker sees one side of the same policy.",
-      "In 1947, 23 countries signed the **[[gatt|General Agreement on Tariffs and Trade (GATT)]]**. Over eight rounds of talks, its members cut tariffs on manufactured goods sharply. The last round, the Uruguay Round, created the [[world-trade-organization|World Trade Organization (WTO)]], which opened on **January 1, 1995**. It had 166 members at the time of writing; the newest, Comoros and Timor-Leste, joined in 2024.",
-      "Two rules of **non-discrimination** are at its heart:",
-      {list:[
-        "**[[most-favoured-nation|Most-favored-nation]] (MFN) treatment**: a lower tariff given to one member must be given to all members. There are agreed exceptions, such as free trade areas and customs unions (Lesson 3), and special preferences for developing countries.",
-        "**[[national-treatment|National treatment]]**: imported goods that are already inside a country must be treated like local goods. This covers things like taxes and safety rules."
-      ]},
-      "Two more features matter. **Decisions are by consensus**, so new agreements are hard to reach. The Doha Round, launched in 2001 with a focus on development, stalled for years, largely over agriculture. And there is **dispute settlement**: members bring complaints, panels rule, and the winner may retaliate if the loser doesn’t comply. The WTO’s Appellate Body hears appeals. But since December 2019 it has been unable to take new appeals, because the appointment of its members has been blocked; this was still the case at the time of writing. Some members use an interim appeal arrangement instead.",
-      "Developing countries have used WTO rules to challenge rich countries’ farm subsidies. They have also criticized the rules on patents for medicines. In 2001 WTO ministers declared that patent rules should not stop members from protecting public health, including access to medicines.",
-      {h:"Your turn 3"},
-      "Invented cases. Countries A and B are WTO members. In your notes, write whether each case is **allowed** or **breaks a rule** (MFN or national treatment), and why. The answers are at the start of the next part.",
-      {ol:[
-        "A cuts its tariff on wine from B to 2%, but keeps 10% for wine from all other members. A and B have no trade agreement.",
-        "A and B form a free trade area and remove all tariffs on each other’s goods.",
-        "A charges a 10% sales tax on imported milk but only 5% on local milk."
-      ]}
+    {h:"Where you’ll see this", body:[
+      {table:[["Where","What to know"],["**Gapminder Tools**","A free website from the Gapminder Foundation, which Hans Rosling, Ola Rosling and Anna Rosling Rönnlund started in Stockholm in 2005. Its bubble charts let you play the years forward and watch countries move from big families and short lives to small families and long lives."],["**Our World in Data**","Free charts on population and health for many countries."],["**News about “shrinking” countries**","Stories about natural decrease are about stage 5. Remember that the stage is debated, and that migration can change the picture."]]}
     ]},
     {h:"Common misconceptions", body:[
-      "**Answers to Your turn 3.** (1) Breaks **MFN**: the lower tariff must go to all members, unless there is an agreed exception. (2) **Allowed**: free trade areas are an agreed exception to MFN. (3) Breaks **national treatment**: once inside, imported milk must be taxed like local milk.",
-      {list:[
-        "“**Trade is a contest where one side’s gain is the other’s loss.**” Comparative advantage shows that both countries can gain. But particular groups inside each country can lose.",
-        "“**Foreign exporters pay tariffs.**” Importers pay them. The cost is then shared in ways that depend on the market.",
-        "“**The WTO forces countries to remove all tariffs.**” Members agree on maximum tariff levels, and many tariffs remain. The WTO’s main rules are about non-discrimination and keeping promises."
-      ]},
-      {key:"Countries trade because specializing by comparative advantage can make both sides better off. But some groups lose, so trade is always political, and states built shared rules (GATT, then the WTO) to keep it open and fair."}
+      {table:[["Misconception","Closer to the truth"],["Every country must pass through the same stages at the same speed.","The order is broadly common, but speed and details differ a lot. Some steps can come early or late."],["Population growth starts because birth rates rise.","It usually starts because death rates fall while birth rates stay high."],["The model explains why fertility falls.","It describes the pattern. The causes are debated: economics, education, health and ideas all play a part."],["Stage 4 is a stable end point.","In many countries, births fell very low and deaths now exceed births. Some call this stage 5."]]}
     ]},
     {h:"Key terms", body:[
-      "Here are the main terms from this lesson, with short definitions. Tap a term to open its full glossary entry.",
-      {terms:["international-political-economy","opportunity-cost","absolute-advantage","comparative-advantage","protectionism","tariff"]}
-    ]},
-    {h:"More key terms", body:[
-      "The rest of this lesson’s main terms. Tap a term to open its full glossary entry.",
-      {terms:["quota","subsidy","gatt","world-trade-organization","most-favoured-nation","national-treatment"]}
+      {terms:["demographic-transition","epidemiological-transition","natural-increase"]}
     ]}
    ],
    try:[
-    {id:"e2u7-l5-x1", after:1, type:"number", q:"Using the invented figures from the lesson: in Coralia one worker-day makes 6 sacks of rice or 2 radios. How many sacks of rice does Coralia give up to make one radio?", answer:3, tol:0, unit:"sacks", why:"One day makes 6 sacks or 2 radios, so 2 radios cost 6 sacks: 1 radio costs 6 ÷ 2 = 3 sacks of rice. That is Coralia’s opportunity cost of a radio.", wrongs:[
-      {v:0.33, tol:0.01, why:"That is the cost of one sack of rice measured in radios (2 ÷ 6 = 1/3 radio). The question asks for the cost of one radio in sacks: 6 ÷ 2."},
-      {v:6, tol:0, why:"6 sacks is what Coralia gives up for 2 radios, not one. Divide by 2."},
-      {v:2, tol:0, why:"2 is the number of radios a day makes, not the rice given up per radio."}
-    ], hint2:"Divide the rice a worker could make (6) by the radios the same worker could make instead (2)."},
-    {id:"e2u7-l5-x2", after:1, type:"mcq", q:"In the same example, Montaña makes 1 sack of rice or 1 radio a day. Which country has the comparative advantage in radios?", options:[
-      {t:"Montaña, because a radio costs it only 1 sack of rice, compared with 3 for Coralia", ok:true, why:"Correct. Comparative advantage is about the lower opportunity cost, not about being more productive."},
-      {t:"Coralia, because it makes more radios per worker", why:"That is absolute advantage. Coralia gives up more rice for each radio (3 sacks), so its comparative advantage is in rice."},
-      {t:"Neither: Coralia is better at everything, so trade can’t help", why:"This is the misconception Ricardo overturned. Different opportunity costs mean both can gain."},
-      {t:"Both equally, since each makes radios", why:"Their opportunity costs differ (1 sack against 3). So only one has the comparative advantage in radios."}
-    ]},
-    {id:"e2u7-l5-x8", after:2, type:"explain", q:"Use opportunity cost to explain why a country that is better at making everything can still gain from trade. Also explain why some people in that country may still lose.", size:"4–5 sentences", model:"Comparative advantage, from David Ricardo, rests on opportunity cost: what you give up to make something. A country may have an absolute advantage, making both goods more efficiently, like a lawyer who types faster than her assistant. But every hour she spends typing is an hour of legal work lost, so she gains by hiring the assistant. In the same way, each country gains by specializing in the good it gives up least to make and trading for the rest, and so does its partner. But gains for a country are not gains for everyone: workers in the shrinking industry may lose their jobs.", points:["Defines opportunity cost", "Tells absolute advantage from comparative advantage", "Explains that both countries can gain by specializing and trading", "Notes that some groups inside a country can lose"]},
-    {id:"e2u7-l5-x3", after:3, type:"number", q:"A café imports coffee machines valued at US$600 each. The tariff is 15%. How much tariff does the café pay on one machine, in US dollars? (Invented figures.)", answer:90, tol:0.01, unit:"US$", why:"15% = 0.15. 0.15 × 600 = US$90, paid by the importer (the café) to its own customs service.", wrongs:[
-      {v:690, tol:0.5, why:"US$690 is the machine plus the tariff. The question asks only for the tariff."},
-      {v:15, tol:0.01, why:"15 is the tariff rate in percent, not the amount. Multiply 0.15 by 600."},
-      {v:40, tol:0.01, why:"That divides 600 by 15. A 15% tariff means multiplying by 0.15."},
-      {v:9, tol:0.01, why:"That uses 1.5% (0.015). Check the decimal point: 15% = 0.15."}
-    ], hint2:"Change 15% into a decimal and multiply by the value of the machine."},
-    {id:"e2u7-l5-x9", after:3, type:"sort", q:"Which tool of protectionism is each invented policy?", buckets:["Tariff","Quota","Subsidy"], items:[
-      {t:"No more than 50,000 tons of sugar may be imported this year", b:1, why:"A limit on the amount of imports is a quota."},
-      {t:"Imported bicycles pay a tax of 12% of their value at the border", b:0, why:"A tax on imports at the border is a tariff."},
-      {t:"The government pays local rice farmers $100 for every ton they grow", b:2, why:"Government money that helps domestic producers is a subsidy."},
-      {t:"Only 2,000 foreign cars may enter the country each month", b:1, why:"A fixed limit on how many can come in is a quota."},
-      {t:"A state-owned bank gives the national airline cheap loans that private lenders wouldn’t", b:2, why:"Help from public money that lowers a domestic firm’s costs is a subsidy."}
-    ]},
-    {id:"e2u7-l5-x10", after:4, type:"mcq", q:"Country A, a WTO member, requires imported toys to pass a safety test that local toys don’t need, although both kinds are made to the same standard. Which WTO rule is A most likely breaking?", options:[
-      {t:"National treatment", ok:true, why:"Right. Once imported goods are inside, they must be treated like local goods. A test only for imports treats them worse."},
-      {t:"Most-favored-nation treatment", why:"MFN is about treating all members’ goods equally with each other at the border. Here the problem is imports versus local goods."},
-      {t:"Rules of origin", why:"Rules of origin decide where a product was made, for tariff purposes. They are not about safety tests inside the country."},
-      {t:"Consensus decision-making", why:"Consensus is how WTO members make decisions together. It isn’t a rule about how a member treats imports."}
-    ]}
+    {id:"e2u7-l6-x1", after:2, type:"order", q:"Put these descriptions in the order of the demographic transition model, from stage 1 to stage 4.", items:[
+      {t:"High births and high, uneven deaths: the population hardly grows.", why:"Stage 1: famine and disease keep death rates high."},
+      {t:"Deaths fall fast while births stay high: growth speeds up.", why:"Stage 2: better food, water and medicine lower deaths first."},
+      {t:"Births begin to fall: growth slows.", why:"Stage 3: families have fewer children."},
+      {t:"Births and deaths are both low: growth is very slow.", why:"Stage 4: low rates in balance."}]},
+    {id:"e2u7-l6-x2", after:2, type:"number", q:"A country has a crude birth rate of 34 per 1,000 and a crude death rate of 9 per 1,000, with no migration. Using the rule of 70, about how many years would it take to double?", answer:28, tol:0.3, unit:"years", why:"Natural increase = (34 − 9) ÷ 10 = 2.5% a year. Doubling time ≈ 70 ÷ 2.5 = **28 years**. (The rule of 70 is an approximation; the exact value is 28.1.)", wrongs:[{v:2.8, tol:0.05, why:"You divided 70 by 25 (the rate per 1,000). Turn it into a percentage first: 25 ÷ 10 = 2.5%."},{v:2.5, tol:0.05, why:"2.5% is the growth rate. Divide 70 by it to get the doubling time."}], hint2:"First find the rate of natural increase in percent, then divide 70 by it."},
+    {id:"e2u7-l6-x3", after:3, type:"mcq", q:"Why do death rates usually fall before birth rates in the transition?", options:[
+      {t:"Food, water and medicine that reduce deaths spread quickly; family-size decisions change more slowly.", ok:true, why:"Right. Lower death rates come from changes almost everyone accepts at once. Birth rates follow choices and ideas that take longer to change."},
+      {t:"Governments always ban large families first.", why:"Most fertility decline came from voluntary choices, not bans. And bans would lower births, not deaths."},
+      {t:"Birth rates cannot fall until a country is rich, so deaths always fall for decades before births can follow.", why:"Fertility has fallen in some countries at modest income levels, such as Bangladesh."},
+      {t:"People want more children when deaths fall.", why:"When children survive, parents usually want fewer births, not more."}]},
+    {id:"e2u7-l6-x4", after:4, type:"spot", q:"A student wrote this summary of the model. Tap the claims that are wrong or overstated.", ask:"is wrong or overstated", parts:["The demographic transition model describes a shift from high to low birth and death rates. ",{t:"It was built mainly from the history of Europe and North America. ", flag:false, why:"Correct: Thompson and Notestein based it on countries that industrialized first."},{t:"Every country passes through the stages at the same speed as Europe did. ", flag:true, why:"Wrong. Many later transitions were much faster; South Korea’s fertility fell below replacement in less than 25 years."},{t:"In stage 2, death rates fall while birth rates stay high. ", flag:false, why:"Correct: this gap causes fast growth."},{t:"The model includes migration as a third line. ", flag:true, why:"Wrong. The model shows only births and deaths. Migration is missing, which is one of its limits."},{t:"Stage 4 countries are more advanced than stage 2 countries in every way.", flag:true, why:"Wrong. The stages describe rates, not the value or progress of a society."}]},
+    {id:"e2u7-l6-x5", after:4, type:"match", q:"Match each case to the limit of the model it shows.", pairs:[
+      ["France’s fertility fell from the late 1700s, before industrialization","The order can differ","The model expects falling fertility after industrialization and lower death rates."],
+      ["South Korea’s fertility fell from about 6 to below replacement in less than 25 years","Speed differs","Europe’s change took more than a century."],
+      ["Millions of Europeans emigrated during their transition","Europe had an outlet later transitions lacked","Emigration eased growth in Europe; the model ignores migration."],
+      ["Fertility decline paused for some years in several countries","Progress can stall","The model shows a smooth fall, but real change can stop and start."]]},
+    {id:"e2u7-l6-x6", after:5, type:"explain", q:"A friend says, “The demographic transition model proves that all poor countries will grow rich and have small families, just like Europe.” Explain what the model can and cannot tell us.", size:"3–5 sentences", model:"The model describes a common pattern: death rates fall first, then birth rates, and growth is fast in between. Most countries have followed this broad order, so it is useful for describing change. But it was built from Europe’s history and does not prove anything about the future. Transitions elsewhere have been faster or followed a different order, and the model says nothing about income or timing. It also leaves out migration and does not explain why rates change.", points:["Describes what the model shows (deaths fall first, then births)","Says it is based on Europe’s history","Notes that speed, order or timing differ","Says the model describes, not proves or predicts"]}
    ],
-   apply:{intro:"Look at trade rules from where you are. The WTO’s website is free and needs no account.", tasks:[
-     {t:"Look up your country’s tariffs", how:["Search for “WTO tariff profiles” plus your country’s name (or any country), or open the WTO website (wto.org) and look for “Tariff and trade data”.","Find the simple average tariff on farm goods and on other goods.","Find one product group with a high tariff, and think of one reason a government might protect it."], write:"Country… Average tariff on farm goods… On other goods… One high-tariff group… A possible reason…"},
-     {t:"Read a trade story through both sides", how:["Find one news story about a tariff, a quota or a trade dispute.","List who says they gain and who says they lose.","Note which arguments from this lesson each side uses."], write:"The story… Who gains, and their argument… Who loses, and their argument…"}
-   ], proof:"One country’s average tariffs and one protected product group. One trade story with the winners’ and losers’ arguments listed."},
-   read:[
-     {book:"ospol", where:"Chapter 16, Sections 16.1 “The Origins of International Political Economy” and 16.2 “The Advent of the Liberal Economy”", note:"A gentle history of the ideas in this lesson."},
-     {book:"eir", where:"Chapter 8 “Global Political Economy” (Günter Walzenbach)", note:"Read it after Lesson 10."}
-   ]
+   apply:{intro:"These tasks use the UN’s free data to test the model on real countries.",
+    tasks:[
+     {t:"Draw one country’s transition", how:["On the UN World Population Prospects data portal, choose a country and find its crude birth rate and crude death rate for 1950, 1975, 2000 and the latest year.","Sketch the two lines on paper, with years along the bottom.","Mark which stage of the model the country seems to be in now, and why."], write:"Country… CBR and CDR in 1950… 1975… 2000… latest… stage now… reason…"},
+     {t:"Find a case that doesn’t fit", how:["Compare your country with one from another region.","Look for one way that either country does not follow the model, such as speed, a stall or the role of migration."], write:"Second country… how it differs from the model…"}
+    ],
+    proof:"A hand-drawn sketch (or a note of the figures) of one country’s birth and death rates since 1950, with its likely stage. One way that a real country differs from the model."},
+   read:[{book:"hgeog", where:"Chapter 2 “Population and Health”, section 2.5 “The Demographic Transition”", note:"Read it after this lesson for the textbook’s version of the model and its stages."},{book:"soc", where:"Chapter 20, section 20.1 “Demography and Population”", note:"The sociology summary of the model, used in Unit 4."}],
+   sources:[{t:"Bongaarts, J. (2009), Human population growth and the demographic transition, Philosophical Transactions of the Royal Society B 364(1532)", url:"https://doi.org/10.1098/rstb.2009.0137"},{t:"Omran, A. R. (1971, reprinted 2005), The epidemiologic transition: a theory of the epidemiology of population change, Milbank Quarterly 83(4)", url:"https://doi.org/10.1111/j.1468-0009.2005.00398.x"},{t:"Langford, C. M. (1996), Reasons for the decline in mortality in Sri Lanka immediately after the Second World War: a re-examination of the evidence, Health Transition Review 6", url:"https://openresearch-repository.anu.edu.au/bitstream/1885/41304/2/Langf2_1.pdf"},{t:"Karunaweera, N. D., Galappaththy, G. N. L. & Wirth, D. F. (2014), On the road to eliminate malaria in Sri Lanka, Malaria Journal 13", url:"https://doi.org/10.1186/1475-2875-13-59"},{t:"Bongaarts, J. (2008), Fertility transitions in developing countries: progress or stagnation?, Studies in Family Planning 39(2)", url:"https://doi.org/10.1111/j.1728-4465.2008.00157.x"},{t:"Murphy, T. E. (2015), Old habits die hard (sometimes), Journal of Economic Growth 20", url:"https://doi.org/10.1007/s10887-015-9111-6"},{t:"Frejka, T. (2016), The demographic transition revisited: a cohort perspective, Max Planck Institute for Demographic Research working paper WP 2016-012", url:"https://www.demogr.mpg.de/papers/working/wp-2016-012.pdf"},{t:"Statistics Sweden, The history of Statistics Sweden", url:"https://www.scb.se/statistics-swedens-history"},{t:"Yoo, S. H. (2014), Educational differentials in cohort fertility during the fertility transition in South Korea, Demographic Research 30(53)", url:"https://www.demographic-research.org/volumes/vol30/53/30-53.pdf"},{t:"Baines, D. (1995), Emigration from Europe 1815–1930, Cambridge University Press", url:"https://doi.org/10.1017/CBO9781139170994"}]
   },
-  /* ===================== LESSON 10 · Money and finance ===================== */
-  {id:"e2u7-l10", title:"Money across borders: the IMF, the World Bank and debt crises", minutes:85,
-   hook:{q:"In August 1971 the United States stopped doing something that had held the world’s money system together since the 1940s. What?", options:["Exchanging US dollars held by other governments for gold, at a fixed price","Printing new dollar notes","Paying its share of the UN budget","Trading with Europe"], answer:0, reveal:"**It stopped exchanging dollars for gold.** Under the system agreed at Bretton Woods in 1944, other governments could swap dollars for gold at US$35 an ounce, and other currencies were fixed to the dollar. When the US ended the gold link, the fixed system broke down, and by 1973 the major currencies “floated”. This lesson explains how money moves between countries, and what the IMF and the World Bank do when things go wrong."},
+  /* ===================== LESSON 7 · Population pyramids ===================== */
+  {id:"e2u7-l7", title:"Reading population pyramids", minutes:80,
+   hook:{q:"In Qatar and the United Arab Emirates, the population pyramid has a huge bulge of men aged about 25–45. What best explains it?", options:["Many more boys than girls are born there","Large numbers of men have moved there to work","Women there live much shorter lives","Women are not counted in the census"], answer:1, reveal:"**Large numbers of men have moved there to work.** Most residents of these Gulf states are foreign workers, and most of the workers in construction and other industries are men. A pyramid shows the result of births, deaths and migration over many decades. This lesson shows how to read the shape and what it tells you."},
    goals:[
-     "Explain what an exchange rate is, and calculate how a falling currency changes import prices",
-     "Describe the Bretton Woods system and how it ended",
-     "Tell the IMF from the World Bank, and explain how their votes work",
-     "Present both sides of the debate on loan conditions and on debt relief"
+     "Read a population pyramid: axes, age groups, and men and women",
+     "Recognize expansive, constrictive and near-stationary shapes, and explain what produces each",
+     "Find the effects of migration, wars, baby booms and policies in a pyramid",
+     "Calculate dependency ratios from age groups and explain their limits"
    ],
    learn:[
-    {h:"Why money needs rules too", body:[
-      {lead:"Trade needs money. A firm that buys goods from another country usually has to pay in that country’s currency, or in US dollars."},
-      "An **exchange rate** is the price of one currency in another. For example, if one US dollar buys 4 units of a country’s currency, the exchange rate is 4 to 1. When a currency **falls** (it takes more of it to buy a dollar), imports get more expensive at home, and the country’s exports get cheaper abroad.",
-      "A country also needs foreign money to pay for imports and to repay debts. It earns foreign money from exports, from tourists, from money that migrants send home, and from foreign investment. A country’s **balance of payments** is its record of all the money coming in from abroad and going out. If a country runs short of foreign money, it may be unable to pay for food, fuel or medicine imports. That is a **balance-of-payments crisis**.",
-      {h:"Your turn 1"},
-      "Invented figures. A hospital in Country A buys a machine priced at US$200. At first, 1 US dollar buys 4 crowns (A’s currency). Then the crown falls to 5 per dollar. Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. In A1 type `=200*4` and tap **Enter** (the cost in crowns before). In A2 type `=200*5` (after). In A3 type `=(A2-A1)/A1*100` (the rise in percent). Always start with `=`. Tap **Back to the lesson** to return. The answer is at the start of the next part."
-      ,{lab:"practice", t:"Your turn 1: a falling currency (practice sheet)"}
+    {h:"The year of the Fire Horse", body:[
+      {lead:"In 1966, the number of babies born in Japan suddenly fell by about a quarter."},
+      "There was no war, no famine and no new law. The cause was a date. In the traditional 60-year calendar, 1966 was a *hinoeuma*, or Fire Horse, year. An old folk belief held that it was a bad omen for a girl to be born in such a year.",
+      {table:[["Year","Births in Japan"],["1966 (Fire Horse)","about 1.36 million, about 463,000 (about 25%) fewer than in 1965"]]},
+      "Many couples avoided having a child that year, and some had abortions. A study published in 1975 found that the induced abortion rate in 1966 was well above the expected trend.",
+      "Sixty years later, the people born in 1966 still form a narrow bar in Japan’s population pyramid, between two wider ones. This lesson shows how to read marks like this."
     ]},
-    {h:"From Bretton Woods to floating", body:[
-      "**Answer to Your turn 1.** A1 = **800** crowns, A2 = **1,000** crowns, A3 = **25**. The same machine now costs 25% more in crowns, though its dollar price did not change. That is why a falling currency can hurt a country that imports essentials.",
-      "In July 1944, before the Second World War had ended, delegates from 44 Allied countries met at Bretton Woods, in the United States. They wanted to avoid a repeat of the 1930s, when currency chaos and trade barriers had deepened the Great Depression. John Maynard Keynes of Britain and Harry Dexter White of the United States were the main architects.",
-      "The **[[bretton-woods|Bretton Woods]]** system had **fixed exchange rates**. Other currencies were fixed to the US dollar, and the dollar could be exchanged for gold at US$35 an ounce. In August 1971 the United States ended that gold link, and by 1973 the major currencies were **[[floating-exchange-rate|floating]]**: their prices were set by markets. Many smaller countries still fix their currency to a bigger one.",
-      {fig:'<svg viewBox="0 0 340 392"><text x="170" y="20" text-anchor="middle">Money across borders: key dates</text><path class="d-ink" d="M60 36 L60 372" stroke-width="2"/><g class="d-lup" stroke-width="2"><circle cx="60" cy="50" r="6"/><circle cx="60" cy="92" r="6"/><circle cx="60" cy="134" r="6"/><circle cx="60" cy="176" r="6"/><circle cx="60" cy="218" r="6"/><circle cx="60" cy="260" r="6"/><circle cx="60" cy="302" r="6"/><circle cx="60" cy="344" r="6"/></g><g class="s"><text x="10" y="55">1944</text><text x="10" y="97">1971</text><text x="10" y="139">1973</text><text x="10" y="181">1982</text><text x="10" y="223">1996</text><text x="10" y="265">1997</text><text x="10" y="307">2008</text><text x="10" y="349">2020</text></g><text x="76" y="55">Bretton Woods: IMF, World Bank</text><text x="76" y="97">US ends the dollar–gold link</text><text x="76" y="139">Major currencies float</text><text x="76" y="181">Debt crisis starts in Mexico</text><text x="76" y="223">HIPC debt relief begins</text><text x="76" y="265">Asian financial crisis</text><text x="76" y="307">Global financial crisis</text><text x="76" y="349">G20 Common Framework</text></svg>', alt:"A timeline of key dates. In 1944, Bretton Woods creates the IMF and the World Bank. In 1971, the US ends the link between the dollar and gold. In 1973, major currencies float. In 1982, a debt crisis starts in Mexico. In 1996, debt relief for the poorest begins. In 1997, a financial crisis hits Asia. In 2008, a global financial crisis begins. In 2020, the G20 agrees on a new plan for debt.", cap:"The rules for money changed many times after 1944. The institutions created then are still at the center."}
+    {h:"How a pyramid is built", body:[
+      {lead:"A population pyramid is a picture of a population’s age and sex at one moment."},
+      "A **[[population-pyramid|population pyramid]]** is a pair of horizontal bar charts set back to back. Each bar is an age group, usually five years wide (0–4, 5–9, 10–14 and so on), with the youngest at the bottom. Men are usually on the left and women on the right. Each bar’s length shows the number, or the percentage, of people in that group.",
+      "Each age group is a **[[cohort]]**: people born in the same years. As time passes, each cohort moves up the pyramid, and gets smaller as its members die or move away. So a pyramid is also a record of the past. A narrow bar for people aged 50–54 tells you something happened about 50 years ago.",
+      {tip:"Check the axis first. A pyramid in percentages shows shape and lets you compare countries of different sizes. A pyramid in numbers shows real size. Mixing them up is a common error."}
     ]},
-    {h:"The IMF and the World Bank", body:[
-      "Bretton Woods created two institutions. Both are owned by their member countries, and both have their headquarters in Washington, D.C.",
-      {table:[
-        ["","International Monetary Fund (IMF)","World Bank"],
-        ["Main job","Watches the world economy, gives advice, and lends to countries that run short of foreign money","Lends and gives grants for long-term development: roads, power, schools, health"],
-        ["Time frame","Mostly short-term crises","Mostly long-term projects and policies"],
-        ["Members","191 at the time of writing","Almost every country"]
-      ]},
-      "The [[world-bank|World Bank]] first paid for Europe’s rebuilding after the war. Its International Development Association (IDA, 1960) gives the poorest countries grants and very cheap loans. The [[imf|IMF]] lent to members short of foreign money from its early years. After fixed rates ended in 1973, its main jobs became watching members’ economies and lending in crises."
+    {h:"Three basic shapes", body:[
+      {fig:'<svg viewBox="0 0 340 404"><text x="170" y="22" text-anchor="middle">A young population (expansive)</text><rect class="d-sage" x="140" y="32" width="10" height="15" stroke-width="1"/><rect class="d-sage" x="190" y="32" width="10" height="15" stroke-width="1"/><text class="s" x="170" y="44" text-anchor="middle">70+</text><rect class="d-sage" x="132" y="50" width="18" height="15" stroke-width="1"/><rect class="d-sage" x="190" y="50" width="18" height="15" stroke-width="1"/><text class="s" x="170" y="62" text-anchor="middle">60–69</text><rect class="d-sage" x="122" y="68" width="28" height="15" stroke-width="1"/><rect class="d-sage" x="190" y="68" width="28" height="15" stroke-width="1"/><text class="s" x="170" y="80" text-anchor="middle">50–59</text><rect class="d-sage" x="110" y="86" width="40" height="15" stroke-width="1"/><rect class="d-sage" x="190" y="86" width="40" height="15" stroke-width="1"/><text class="s" x="170" y="98" text-anchor="middle">40–49</text><rect class="d-sage" x="95" y="104" width="55" height="15" stroke-width="1"/><rect class="d-sage" x="190" y="104" width="55" height="15" stroke-width="1"/><text class="s" x="170" y="116" text-anchor="middle">30–39</text><rect class="d-sage" x="75" y="122" width="75" height="15" stroke-width="1"/><rect class="d-sage" x="190" y="122" width="75" height="15" stroke-width="1"/><text class="s" x="170" y="134" text-anchor="middle">20–29</text><rect class="d-sage" x="50" y="140" width="100" height="15" stroke-width="1"/><rect class="d-sage" x="190" y="140" width="100" height="15" stroke-width="1"/><text class="s" x="170" y="152" text-anchor="middle">10–19</text><rect class="d-sage" x="25" y="158" width="125" height="15" stroke-width="1"/><rect class="d-sage" x="190" y="158" width="125" height="15" stroke-width="1"/><text class="s" x="170" y="170" text-anchor="middle">0–9</text><text x="170" y="198" text-anchor="middle">An older population (constrictive)</text><rect class="d-lup" x="80" y="208" width="70" height="15" stroke-width="1"/><rect class="d-lup" x="190" y="208" width="70" height="15" stroke-width="1"/><text class="s" x="170" y="220" text-anchor="middle">70+</text><rect class="d-lup" x="65" y="226" width="85" height="15" stroke-width="1"/><rect class="d-lup" x="190" y="226" width="85" height="15" stroke-width="1"/><text class="s" x="170" y="238" text-anchor="middle">60–69</text><rect class="d-lup" x="55" y="244" width="95" height="15" stroke-width="1"/><rect class="d-lup" x="190" y="244" width="95" height="15" stroke-width="1"/><text class="s" x="170" y="256" text-anchor="middle">50–59</text><rect class="d-lup" x="60" y="262" width="90" height="15" stroke-width="1"/><rect class="d-lup" x="190" y="262" width="90" height="15" stroke-width="1"/><text class="s" x="170" y="274" text-anchor="middle">40–49</text><rect class="d-lup" x="75" y="280" width="75" height="15" stroke-width="1"/><rect class="d-lup" x="190" y="280" width="75" height="15" stroke-width="1"/><text class="s" x="170" y="292" text-anchor="middle">30–39</text><rect class="d-lup" x="85" y="298" width="65" height="15" stroke-width="1"/><rect class="d-lup" x="190" y="298" width="65" height="15" stroke-width="1"/><text class="s" x="170" y="310" text-anchor="middle">20–29</text><rect class="d-lup" x="95" y="316" width="55" height="15" stroke-width="1"/><rect class="d-lup" x="190" y="316" width="55" height="15" stroke-width="1"/><text class="s" x="170" y="328" text-anchor="middle">10–19</text><rect class="d-lup" x="105" y="334" width="45" height="15" stroke-width="1"/><rect class="d-lup" x="190" y="334" width="45" height="15" stroke-width="1"/><text class="s" x="170" y="346" text-anchor="middle">0–9</text><text class="s" x="80" y="372" text-anchor="middle">◀ men</text><text class="s" x="260" y="372" text-anchor="middle">women ▶</text><text class="s" x="170" y="394" text-anchor="middle">bar length = share of the population</text></svg>', alt:"Two population pyramids. The top one shows a young population. Its longest bars are at the bottom, for ages 0 to 19. The bars get shorter toward 70 and over, like a triangle. The bottom one shows an older population. Its bars for children are short. The longest bars are for ages 50 to 69. Even the bar for 70 and over is fairly long. So it is narrow at the base and wide higher up.", cap:"Two simplified pyramids. Men on the left, women on the right; youngest at the bottom."},
+      {table:[["Shape","What it looks like","What produces it","Examples"],["Expansive","Wide base, narrow top, like a triangle","High fertility, many children; shorter lives in the past","Niger, Uganda, Afghanistan"],["Constrictive","Narrower base than the middle","Births falling for decades; long lives","Japan, Italy, South Korea, China"],["Near-stationary","Similar-sized bars up to old age","Fertility near replacement for a long time; long lives","France, Sweden, Australia (roughly)"]]},
+      "These are ideal types. Real pyramids are uneven. And a shape is not a judgment: a young population and an old population each have their own opportunities and their own pressures.",
+      {ex:"Japan’s official estimate for September 2026 found that **29.6%** of the population was aged 65 or over, a record. In a pyramid, this shows as wide bars near the top, and bars for children that are narrower than those for people in their 50s. Births have been below replacement level since the 1970s, so each new cohort at the base has been smaller than the one before.\nIn Niger, by contrast, roughly half of the population is under 15, so the base is the widest part.", label:"Example: two real shapes"}
     ]},
-    {h:"Votes follow money", body:[
-      "At both the IMF and the World Bank, a member’s voting power depends mainly on its financial contribution. The United States holds just over 16% of the votes at the IMF. The most important IMF decisions need 85% of the votes, so the US can block them alone. By tradition, a European leads the IMF and an American leads the World Bank. Many [[global-south|Global South]] governments want a larger say.",
-      {h:"Your turn 2"},
-      "Invented figures. An institution needs **85%** of votes for big decisions. Member R has 16% of the votes. Members S, T and U have 6%, 5% and 5%. Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. In A1 type `=100-16` and tap **Enter** (the most votes left without R). In A2 type `=100-(6+5+5)` (the most votes left without S, T and U together). Always start with `=`. Tap **Back to the lesson** to return. In your notes, write who can block a big decision. The answer is at the start of the next part.",
-      {lab:"practice", t:"Your turn 2: who can block? (practice sheet)"}
+    {h:"Reading the story in the bars", body:[
+      "Pyramids record events. Here are the most common marks to look for.",
+      {list:["**Baby booms** show as wide bands that move up over time. Many countries in Europe, North America and Oceania had a boom after 1945.","**Wars and famines** show as dents: fewer births, and deaths among young adults. In Russia’s pyramid, the losses of the Second World War are still visible in the oldest age groups.","**Migration** adds or removes working-age adults. Gulf states have a bulge of men aged 25–45 from labor migration. Some places that send many workers abroad, such as parts of the Philippines, Nepal or Tonga, have a dent in the same ages.","**Government policies** can leave marks. In China, the birth limits from 1980 to 2015 narrowed the base. In the 2000s the number of boys born for every 100 girls rose well above the usual level of about 105. Researchers link this to sex-selective abortion, son preference and the birth limits together.","**Women outliving men** shows as wider bars on the women’s side at older ages, almost everywhere."]},
+      "Japan’s 1966 bar (see the opening) shows that a dent can also come from a belief: fewer births in one year, then a narrow bar that moves up the pyramid for a lifetime.",
+      {ex:"You are given an invented country’s pyramid. Read it in four steps.\n1. **Axis:** percentages, so you are comparing shape, not size.\n2. **Base:** the 0–4 bar is shorter than the 5–9 and 10–14 bars. Births have fallen in the last five to ten years.\n3. **Middle:** a bulge at ages 30–39 on the men’s side only. That suggests men arriving for work, not a baby boom, which would affect both sides.\n4. **Top:** wider bars for women from age 70. Women live longer.\n**Summary:** a country where fertility recently fell and many male workers have arrived. Next, check the census report to confirm the migration.", label:"Example: reading a pyramid step by step"},
+      "Local pyramids tell local stories. A university town has a bulge at ages 18–24. A coastal retirement town has a wide top. A new suburb has many young adults and small children. Geographers compare local pyramids to understand what kind of place each one is."
     ]},
-    {h:"Loans with conditions", body:[
-      "**Answer to Your turn 2.** A1 = **84** and A2 = **84**. Both are below 85, so **R alone** can block a big decision, and so can **S, T and U together**. Small members can block only by joining forces.",
-      "IMF and World Bank loans usually come with **[[conditionality|conditions]]**: the borrowing government agrees to change some policies. In the 1980s and 1990s, **[[structural-adjustment|structural adjustment]]** programs required cutting government budgets, selling state firms and opening markets. The economist John Williamson named a list of such policies the **[[washington-consensus|Washington Consensus]]** in 1989, and the name was later used for the whole package.",
-      "The debate continues:",
-      {list:[
-        "**Critics** say the conditions were one-size-fits-all, cut health and education spending and deepened some crises. Many made this argument during the 1997–98 Asian financial crisis.",
-        "**Defenders** reply that countries came to the Fund already in crisis, and that lenders need to know they will be repaid. They add that the institutions have changed, for example by protecting social spending in newer programs."
-      ]}
+    {h:"Median age and dependency ratios", body:[
+      "Two numbers summarize a pyramid. The **[[median-age|median age]]** is the age that divides the population into two equal halves: half are younger, half are older. A young country may have a median age under 20; some aging countries have a median age near 50.",
+      "The **[[dependency-ratio|dependency ratio]]** compares the age groups that usually depend on others with the working-age group. Unit 4 of the Social Science Primers introduced it.",
+      {ex:"An invented country has 10 million people:\n• 0–14 years: 3.0 million\n• 15–64 years: 6.0 million\n• 65 and over: 1.0 million\n1. Total dependency ratio = (3.0 + 1.0) ÷ 6.0 × 100 = **66.7** dependents per 100 people of working age.\n2. [[old-age-dependency-ratio|Old-age dependency ratio]] = 1.0 ÷ 6.0 × 100 = **16.7**.\n3. Share aged 65 and over = 1.0 ÷ 10.0 × 100 = **10%**.\nCommon mistake: dividing by the whole population instead of the working-age group.", label:"Example: dependency ratios"},
+      {warn:"Dependency ratios use ages, not real lives. Many people over 65 work or care for grandchildren, and many people aged 15–24 are studying, not working. Read the ratio as a rough guide, not a count of who supports whom."}
     ]},
-    {h:"When countries can’t repay: debt crises and relief", body:[
-      "Governments borrow to build roads, schools and power plants. Debt owed by a national government is called **[[sovereign-debt|sovereign debt]]**. When interest rates rise, or a currency falls, the debt can become impossible to repay. In 1982 Mexico said it could not pay, and a **debt crisis** spread across Latin America and beyond. The 1980s became known there as a “lost decade”.",
-      "Two schemes brought [[debt-relief|debt relief]]: the Heavily Indebted Poor Countries initiative (HIPC, 1996, widened in 1999 after pressure from the Jubilee 2000 campaign) and the Multilateral Debt Relief Initiative (2005). Together they canceled much of the debt of the poorest countries.",
-      "Finance can also spread crises fast. The 2008 global financial crisis began in US housing loans and spread through banks worldwide. In 2020 the G20 created a **Common Framework** to help poor countries restructure their debts. Today lenders include China, private bondholders, Western governments and the Bretton Woods institutions, so agreements can be slow. Newer lenders, such as the Asian Infrastructure Investment Bank and the BRICS countries’ New Development Bank, began work in the mid-2010s."
+    {h:"Pyramids and the future", body:[
+      "Because each cohort moves up, a pyramid helps to project the future. A wide base today means many people entering working age in 15–20 years, and many new parents soon after. This is the [[population-momentum|momentum]] of Lesson 2.",
+      "When fertility falls, there is a period when the working-age group is large compared with children and older people. Economists call the possible boost to growth from this the [[demographic-dividend|demographic dividend]]. It is a chance, not a promise: it depends on jobs, education and health. Some East Asian economies are often cited as having used it; whether other regions will do the same is debated.",
+      "Later, the large working-age cohorts grow old, and the top of the pyramid widens. That is the stage Japan, Italy and South Korea have reached, and many other countries will follow. {{population-ageing-dependency|Unit 4’s Codex entry on population aging}} looks at care and pensions."
     ]},
-    {h:"Your turn: both sides of loan conditions", body:[
-      {h:"Your turn 3"},
-      "Write 3 to 5 sentences in your notes about IMF loan conditions, presenting **both** sides fairly. Check your writing against this list:",
-      {list:[
-        "It says what conditionality means.",
-        "It gives one criticism and one example of when it was made.",
-        "It gives one reply from defenders.",
-        "It doesn’t say which side is right."
-      ]},
-      "A model answer is at the start of the next part."
+    {h:"Where you’ll see this", body:[
+      {table:[["Where","What it offers"],["**UN data portal**","Free population pyramids for every country, from 1950 to 2100."],["**Pyramid websites**","Some free websites draw pyramids from UN figures. You can move through the years and watch the cohorts climb."],["**National statistics offices**","Many publish interactive pyramids, some animated, with their own projections."],["**News graphics on aging**","Before you react to a chart, check the axis: numbers or percentages, and which year."]]}
     ]},
     {h:"Common misconceptions", body:[
-      "**Model answer to Your turn 3.** IMF loans usually come with conditions: the government agrees to change some policies, such as cutting its budget. Critics say these conditions were one-size-fits-all and cut health and education spending, a charge many made during the 1997–98 Asian crisis. Defenders reply that countries arrive already in crisis and lenders need to be repaid. They add that newer programs protect social spending.",
-      {list:[
-        "“**The IMF and the World Bank are the same.**” The Fund deals mainly with financial stability and short-term crises. The Bank deals with long-term development.",
-        "“**Every member has an equal vote at the IMF.**” Votes follow financial contributions, unlike the UN General Assembly’s one state, one vote.",
-        "“**A falling currency is always bad.**” It makes imports more expensive, but it also makes exports cheaper abroad, which can help exporters."
-      ]},
-      {key:"Money crosses borders through exchange rates and debts. The IMF handles crises and the World Bank funds development, both with votes that follow money, and both are debated."}
+      {table:[["Misconception","Closer to the truth"],["A pyramid shape is the “normal” or healthy shape.","Shapes reflect past births, deaths and migration. None is normal; each brings different needs."],["The wider side of the pyramid is always the women’s side.","At young ages there are usually slightly more boys. Women outnumber men mostly at older ages."],["A dent in a pyramid must mean a war.","It can also mean emigration, a fall in births, an epidemic or a policy."],["A high old-age dependency ratio means older people are a burden.","The ratio counts ages only. Many older people work, volunteer and give care."]]}
     ]},
     {h:"Key terms", body:[
-      "Here are the main terms from this lesson, with short definitions. Tap a term to open its full glossary entry.",
-      {terms:["bretton-woods","floating-exchange-rate","imf","world-bank","conditionality"]}
-    ]},
-    {h:"More key terms", body:[
-      "The rest of this lesson’s main terms. Tap a term to open its full glossary entry.",
-      {terms:["structural-adjustment","washington-consensus","sovereign-debt","debt-relief"]}
+      {terms:["population-pyramid","cohort","median-age","dependency-ratio","old-age-dependency-ratio","demographic-dividend","sex-ratio"]}
     ]}
    ],
    try:[
-    {id:"e2u7-l10-x1", after:0, type:"number", q:"Invented figures. A pharmacy imports a box of medicine priced at US$50. The exchange rate moves from 10 to 12 local units per US dollar. By how many local units does the price of one box rise?", answer:100, tol:0.01, unit:"local units", why:"Before: 50 × 10 = 500 local units. After: 50 × 12 = 600. The rise is 600 − 500 = **100** local units (a 20% rise), though the dollar price did not change.", wrongs:[
-      {v:2, tol:0.01, why:"2 is the change in the exchange rate (12 − 10). Multiply each rate by the US$50 price first."},
-      {v:600, tol:0.5, why:"600 is the new price. The question asks how much it **rose**: 600 − 500."},
-      {v:20, tol:0.01, why:"20 is the rise in **percent**. The question asks for the rise in local units: 600 − 500 = 100."}
-    ], hint2:"Work out the price in local units before (50 × 10) and after (50 × 12), then subtract."},
-    {id:"e2u7-l10-x3", after:0, type:"mcq", q:"A country’s currency falls sharply against the US dollar. Which group is most likely to gain?", options:[
-      {t:"Firms that sell their goods abroad", ok:true, why:"Right. Their goods are now cheaper for foreign buyers, so they may sell more."},
-      {t:"Families who buy imported food and fuel", why:"Imports now cost more in the local currency, so these families pay more."},
-      {t:"A government with large debts in US dollars", why:"It now needs more local currency to repay each dollar, so its debt is harder to pay."},
-      {t:"Students paying fees at a university abroad", why:"Fees in foreign currency now cost more in their own currency."}
-    ]},
-    {id:"e2u7-l10-x4", after:2, type:"sort", q:"Which institution would you most likely turn to in each invented case?", buckets:["IMF","World Bank"], items:[
-      {t:"A government can’t pay for fuel imports and needs a loan this month", b:0, why:"Short-term balance-of-payments crises are the IMF’s core lending job."},
-      {t:"A poor country wants a grant to build rural clinics over ten years", b:1, why:"Long-term development projects, with grants for the poorest through IDA, are the World Bank’s job."},
-      {t:"Finance ministers want an outside check on risks in their economy", b:0, why:"Watching members’ economies and giving advice (surveillance) is an IMF job."},
-      {t:"A country needs a 25-year loan to build a power plant", b:1, why:"Long-term infrastructure finance is World Bank work."}
-    ]},
-    {id:"e2u7-l10-x2", after:5, type:"order", q:"Put these events in the order they happened.", items:[
-      {t:"The Bretton Woods conference creates the IMF and the World Bank", why:"July 1944."},
-      {t:"The United States ends the dollar’s link to gold", why:"August 1971."},
-      {t:"Mexico says it can’t pay its debts, and a debt crisis spreads", why:"1982."},
-      {t:"The Heavily Indebted Poor Countries initiative begins", why:"1996."},
-      {t:"The global financial crisis spreads from US housing loans", why:"2008."},
-      {t:"The G20 creates the Common Framework for debt", why:"2020."}
-    ]},
-    {id:"e2u7-l10-x5", after:5, type:"explain", q:"A government borrowed US dollars when 1 dollar cost 4 units of its currency. Now 1 dollar costs 6 units. Explain why its debt has become harder to repay, and describe one way the poorest countries have received help with debts.", size:"3–5 sentences", model:"The government collects taxes in its own currency but must repay in dollars. Each dollar of debt used to cost 4 units and now costs 6, so the same debt costs 50% more in local money. That leaves less for schools, clinics and other spending, and the country may be unable to pay. For the poorest countries, schemes such as HIPC (1996) and the Multilateral Debt Relief Initiative (2005) canceled much of their debt. Since 2020 the G20’s Common Framework has tried to bring different lenders together to restructure debts.", points:["Explains that the debt is in dollars but income is in local currency", "Uses the numbers to show the debt now costs more (4 to 6 units, or 50% more)", "Says why this matters for the country", "Names one form of debt relief, such as HIPC, MDRI or the Common Framework"]}
+    {id:"e2u7-l7-x1", after:1, type:"mcq", q:"In a population pyramid, a bar for ages 40–44 is much narrower than the bars for 35–39 and 45–49. What is the best first reading?", options:[
+      {t:"Something reduced the number of people born about 40–44 years ago, or many people of that age left.", ok:true, why:"Right. Each bar is a cohort. A dent points to fewer births at that time, or later deaths or emigration in that group."},
+      {t:"People aged 40–44 have a higher birth rate.", why:"A bar shows how many people are in an age group, not their birth rate."},
+      {t:"The country has fewer men than women.", why:"A dent in one age group says nothing about the overall sex balance. Check the two sides."},
+      {t:"The census forgot that age group.", why:"Undercounts happen, but a dent in a single age group usually has a demographic cause."}]},
+    {id:"e2u7-l7-x2", after:2, type:"sort", q:"Which shape would each population most likely have?", buckets:["Expansive","Constrictive","Near-stationary"], items:[
+      {t:"Fertility of 6 for decades; many children", b:0, why:"High fertility makes each new cohort larger: a wide base."},
+      {t:"Fertility below 1.3 for 30 years; long lives", b:1, why:"Each new cohort is smaller than the last: a narrow base."},
+      {t:"Fertility near 2 for many decades; long lives", b:2, why:"Cohorts stay similar in size until old age."},
+      {t:"A country where about half of the people are under 15", b:0, why:"A very young population has a wide base."},
+      {t:"A country where 29% are aged 65 and over", b:1, why:"A very old population, like Japan in 2025, has a wide top and a narrower base."}]},
+    {id:"e2u7-l7-x3", after:3, type:"match", q:"Match each local pyramid to the place it most likely describes.", pairs:[
+      ["Big bulge at ages 18–24, both sexes","A university town","Students arrive at about 18 and leave after their studies."],
+      ["Wide bars at ages 65 and over, few children","A coastal retirement town","Retirees move in; few young families live there."],
+      ["Many more men than women aged 25–45","A city with many male labor migrants","Labor migration can add many working-age men."],
+      ["Dent at ages 20–40, many children and older people","A rural area that sends many workers abroad","Working-age adults have left; children and grandparents stay."]]},
+    {id:"e2u7-l7-x4", after:4, type:"number", q:"A country has 2.4 million people aged 0–14, 7.0 million aged 15–64 and 1.4 million aged 65 and over. What is its total dependency ratio?", answer:54.3, tol:0.15, unit:"dependents per 100 of working age", why:"Dependents = 2.4 + 1.4 = 3.8 million. Total dependency ratio = 3.8 ÷ 7.0 × 100 ≈ **54.3**.", wrongs:[{v:35.2, tol:0.3, why:"You divided by the whole population (10.8 million). Divide by the working-age group (7.0 million)."},{v:20, tol:0.2, why:"That is only the old-age dependency ratio (1.4 ÷ 7.0 × 100). The total ratio adds the children too."},{v:34.3, tol:0.2, why:"That is only the child (young-age) dependency ratio (2.4 ÷ 7.0 × 100). Add the older people too."}], hint2:"Add the two dependent groups, divide by the 15–64 group and multiply by 100."},
+    {id:"e2u7-l7-x5", after:5, type:"mcq", q:"A country’s fertility has fallen in the last 20 years, and its working-age group is now large compared with children and older people. Which statement is most accurate?", options:[
+      {t:"It has a chance of a demographic dividend, if there are enough jobs, skills and health care.", ok:true, why:"Right. The dividend is possible, not automatic. It depends on what the working-age group can do."},
+      {t:"Its economy will certainly grow faster.", why:"A favorable age structure is only a chance. Without jobs, the large working-age group may face unemployment."},
+      {t:"Its population will start shrinking at once, because the large working-age group has fewer children than before.", why:"Momentum and a large group of young adults usually keep growth going for some time."},
+      {t:"Its dependency ratio must be rising.", why:"Fewer children and a large working-age group usually mean the dependency ratio is falling for now."}]},
+    {id:"e2u7-l7-x6", after:5, type:"explain", q:"Explain how a population pyramid can show the history of a country. Give two examples of events that leave marks.", size:"3–5 sentences", model:"Each bar of a pyramid is a cohort of people born in the same years, and the cohort moves up the pyramid as time passes. So events that changed births, deaths or migration leave marks that stay visible for decades. A baby boom shows as a wide band that moves upward. A war or famine shows as a dent, from fewer births and deaths of young adults. Labor migration can add a bulge of working-age men, as in Gulf states, or leave a dent in sending areas.", points:["Explains that bars are cohorts that move up over time","Gives one example such as a baby boom, war or famine","Gives a second example such as migration or a policy","Links the mark to births, deaths or migration"]}
    ],
-   apply:{intro:"Look at real money data. These sites are free and need no account.", tasks:[
-     {t:"Track one exchange rate", how:["Search for your currency (or any currency) against the US dollar, for example on your central bank’s website.","Note the rate today and one year ago.","Work out the change in percent: (new − old) ÷ old × 100. If your currency is the dollar, use the euro instead."], write:"Currency… Rate a year ago… Rate today… Change in percent… Who gains and who loses from this change…"},
-     {t:"Read one IMF country page", how:["Open the IMF website (imf.org) and search for a country.","Find whether it has a current IMF program or loan, and the latest press release about it.","Note one condition or policy promise, if there is one."], write:"Country… Program or no program… One condition or promise… What the government says about it…"}
-   ], proof:"One exchange rate with its yearly change worked out. Notes on one country’s relationship with the IMF."},
-   read:[
-     {book:"ospol", where:"Section 16.3 “The Bretton Woods Institutions”", note:"A clear history of the IMF and World Bank."},
-     {book:"eir", where:"Chapter 8 “Global Political Economy” (Günter Walzenbach)", note:"It adds how global finance changed after the Cold War."}
-   ]
+   apply:{intro:"These tasks use the UN’s free pyramid tool and other official data. Choose any countries you like.",
+    tasks:[
+     {t:"Read two pyramids from different regions", how:["Open the UN World Population Prospects data portal (population.un.org/wpp). Find the pyramids for two countries in different regions.","Describe each shape: expansive, constrictive or near-stationary.","Find one dent or bulge in each and suggest what caused it."], write:"Country 1… shape… dent or bulge… cause?… Country 2… shape… dent or bulge… cause?…"},
+     {t:"See the future in a pyramid", how:["On the same portal, change the year to 2050 for one country.","Note how the shape changes.","Calculate or look up its old-age dependency ratio now and in 2050."], write:"Country… shape now… shape in 2050… old-age dependency ratio now… in 2050…"},
+     {t:"Imagine a local pyramid", how:["Think of a kind of place you know: a student area, a village, a new suburb.","Sketch the pyramid you would expect there, without using real data about where you live.","Write two sentences explaining your sketch."], write:"Kind of place… expected shape… why…"}
+    ],
+    proof:"Two pyramids described, each with a shape and one explained mark. One country’s shape and old-age dependency ratio now and in 2050. A sketched local pyramid with an explanation."},
+   read:[{book:"hgeog", where:"Chapter 2 “Population and Health”, section 2.4 “Population Is Dynamic”", note:"Read it after this lesson. It explains pyramids, cohorts and the dependency ratio."}],
+   sources:[{t:"Annals of Human Biology (1975), Increased induced abortion rate in 1966, an aspect of a Japanese folk superstition, vol. 2(2), pp. 111–115", url:"https://doi.org/10.1080/03014467500000651"},{t:"Hesketh, T. & Zhu, W. X. (2006), Abnormal sex ratios in human populations: causes and consequences, Proceedings of the National Academy of Sciences 103(36)", url:"https://doi.org/10.1073/pnas.0602203103"},{t:"De Bel-Air, F. (2014), Demography, Migration, and Labour Market in Qatar, Gulf Labour Markets and Migration Explanatory Note 8/2014, Migration Policy Centre and Gulf Research Center", url:"https://cadmus.eui.eu/bitstream/handle/1814/32431/GLMM_ExpNote_08%E2%80%932014.pdf?sequence=1"},{t:"Bloom, D., Canning, D. & Sevilla, J. (2003), The Demographic Dividend: A New Perspective on the Economic Consequences of Population Change, RAND", url:"https://www.rand.org/pubs/monograph_reports/MR1274.html"},{t:"Statistics Bureau of Japan (Sep 20, 2026), Statistical Topics No. 149: Japan’s older people in statistics (29.6% aged 65 or over)", url:"https://www.stat.go.jp/data/topics/pdf/topics149.pdf"},{t:"Dorrell, D. & Henderson, J. P. (n.d.), Introduction to Human Geography, section 2.4 “Population Is Dynamic”, University of North Georgia Press, CC BY open textbook (LibreTexts copy)", url:"https://socialsci.libretexts.org/Bookshelves/Geography_(Human)/Introduction_to_Human_Geography_(Dorrell_and_Henderson)/02%3A_Population_and_Health/2.04%3A_Population_Is_Dynamic"},{t:"Bongaarts, J. (2009), Human population growth and the demographic transition, Philosophical Transactions of the Royal Society B 364(1532)", url:"https://doi.org/10.1098/rstb.2009.0137"},{t:"Raymo, J. M. (2022), The second demographic transition in Japan: a review of the evidence, China Population and Development Studies 6", url:"https://doi.org/10.1007/s42379-022-00116-x"},{t:"Vishnevsky, A. (2016), Demographic consequences of the Great Patriotic War, Demographic Review 3(2)", url:"https://demreview.hse.ru/article/download/7311/8183"}]
   },
-  /* ===================== LESSON 11 · Three views of the world economy ===================== */
-  {id:"e2u7-l11", title:"Who gains? Three views of the world economy", minutes:85,
-   hook:{q:"In 1950 the Argentine economist Raúl Prebisch argued that countries exporting raw materials, such as coffee and copper, would tend to fall behind. What was his main reason?", options:["Prices of raw materials tend to fall over time compared with prices of manufactured goods","Raw materials would run out by the year 2000","Rich countries had banned raw-material imports","Raw materials are too heavy to ship far"], answer:0, reveal:"**Prices of raw materials tend to fall over time compared with prices of manufactured goods.** So, he argued, a coffee exporter must sell more and more coffee to buy the same machine. The economist Hans Singer made a similar argument the same year. Their idea became one of three classic ways of seeing the world economy. This lesson compares all three."},
+  /* ===================== LESSON 8 · Debates about population ===================== */
+  {id:"e2u7-l8", title:"Debates about population: Malthus, his critics and who decides", minutes:90,
+   hook:{q:"In 1980 the biologist Paul Ehrlich and the economist Julian Simon made a bet. Ehrlich bet that the prices of five metals, after inflation, would rise over ten years as resources ran short. Simon bet they would fall. Who won?", options:["Ehrlich: all five prices rose","Simon: all five prices fell","Nobody: the bet was cancelled","It was a draw"], answer:1, reveal:"**Simon won: after inflation, the prices of all five metals fell between 1980 and 1990.** Some economists see this as evidence that people find new supplies and substitutes. Others point out that over different decades Ehrlich would have won, and that metal prices are not the whole story of the environment. This lesson presents the main positions in this old debate, and who was responsible when population policy turned to force."},
    goals:[
-     "Describe the mercantilist, liberal and structuralist views and their cousins in IR theory",
-     "Calculate a trade balance and a simple terms-of-trade index",
-     "Explain import substitution, UNCTAD and the New International Economic Order",
-     "Read one economic policy through two views fairly"
+     "Explain Malthus’s argument and the evidence since 1798",
+     "Describe neo-Malthusian views and the arguments of Boserup, Simon and Sen, fairly",
+     "Explain why many researchers look at consumption and distribution as well as numbers",
+     "Name the governments that forced birth policies on people. Explain the approach based on rights that was agreed in Cairo in 1994"
    ],
    learn:[
-    {h:"One event, three readings", body:[
-      {lead:"In Unit 6 you saw one crisis through several IR lenses. Economists and political scientists do the same with the world economy."},
-      "International political economy has three classic views. Each is a lens, and each notices something real:",
-      {table:[
-        ["View","Core belief","Cousin in IR theory"],
-        ["[[mercantilism|Mercantilism]], or economic nationalism","Wealth is a source of power; the state should build national industry and guard its economic independence","{{realism|Realism}}"],
-        ["[[economic-liberalism|Economic liberalism]]","Open markets and specialization make everyone richer; institutions help states cooperate","{{liberalism-ir|Liberalism}}"],
-        ["[[structuralism|Structuralism]]","The world economy is built so that rich “core” countries gain at the expense of poorer ones","{{marxism-ir|Marxist and critical theory}}"]
-      ]},
-      {fig:'<svg viewBox="0 0 340 384"><rect class="d-panel" x="10" y="8" width="320" height="60" rx="8" stroke-width="2"/><text x="170" y="32" text-anchor="middle">Event: a country raises tariffs on</text><text x="170" y="52" text-anchor="middle">imported cars to build its own industry</text><rect class="d-rose" x="10" y="84" width="320" height="86" rx="8" stroke-width="2"/><text x="22" y="106">Mercantilist</text><text class="s" x="22" y="126">Good: a national car industry brings</text><text class="s" x="22" y="142">jobs, skills and independence, as many</text><text class="s" x="22" y="158">rich countries did on their way up.</text><rect class="d-lup" x="10" y="182" width="320" height="86" rx="8" stroke-width="2"/><text x="22" y="204">Liberal</text><text class="s" x="22" y="224">Costly: drivers pay more, partners may</text><text class="s" x="22" y="240">retaliate, and resources go where the</text><text class="s" x="22" y="256">country has no comparative advantage.</text><rect class="d-sage" x="10" y="280" width="320" height="96" rx="8" stroke-width="2"/><text x="22" y="302">Structuralist</text><text class="s" x="22" y="322">Understandable: without industry the</text><text class="s" x="22" y="338">country stays a raw-material exporter,</text><text class="s" x="22" y="354">and global rules now make it harder for</text><text class="s" x="22" y="370">late developers to protect industries.</text></svg>', alt:"One event, a country raising tariffs on imported cars to build its own industry, seen three ways. Mercantilist: good, it brings jobs, skills and independence as rich countries did. Liberal: costly, drivers pay more, partners may retaliate, and resources go where the country has no comparative advantage. Structuralist: understandable, without industry the country stays a raw-material exporter, and global rules make it harder for late developers.", cap:"Same tariff, three readings."}
+    {h:"A bet on the future", body:[
+      {lead:"In 1980, two scientists who disagreed about population made a bet."},
+      "Julian Simon, an economist, believed that human ingenuity would make resources cheaper over time. Paul Ehrlich, a biologist and the author of *The Population Bomb*, believed that growing numbers of people would make them scarcer and more expensive.",
+      {table:[["The bet",""],["Metals","A bundle of five metals, chosen by Ehrlich and his colleagues"],["Stake","$1,000 worth of the metals at 1980 prices"],["Period","1980 to 1990"],["Rule","If prices, adjusted for inflation, rose, Simon would pay the difference. If they fell, Ehrlich would pay."],["Result","The inflation-adjusted price of the bundle fell sharply, so Simon won and Ehrlich paid him in 1990."]]},
+      "Simon won. But metal prices rise and fall with the world economy. A 2010 study by three economists looked at the prices of the same metals from 1900 to 2008. It found that Ehrlich would have won most of the possible ten-year bets over the century, by a wide margin.",
+      "So the bet did not settle the debate. This lesson explains both sides, and why geographers also ask whose consumption matters, and who decides."
     ]},
-    {h:"Mercantilism: wealth as power", body:[
-      "Mercantilism is the oldest view. From the 1500s to the 1700s, European states tried to export more than they imported and to pile up gold and silver, because wealth paid for armies and fleets.",
-      "Later thinkers gave it a development argument. Alexander Hamilton, the first US Treasury Secretary, wrote his *Report on Manufactures* in 1791. The German economist Friedrich List wrote *The National System of Political Economy* in 1841. Both argued for protecting **[[infant-industry|infant industries]]**: new industries that need time and protection to grow before they can compete with established foreign firms.",
-      "Today the view is often called **economic nationalism**. It appears in debates about industrial policy (government help for chosen industries), safe supply chains and economic sanctions. Arguments like these have grown since the 2008 financial crisis and the trade tensions of recent years. They have returned even in countries long known for open trade.",
-      "A **trade balance** is a country’s exports minus its imports. If exports are bigger, it has a **trade surplus**; if imports are bigger, a **trade deficit**. Mercantilists treat a surplus as a sign of strength.",
-      {h:"Your turn 1"},
-      "Invented figures, in billions of US dollars. Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. Work out each trade balance: in A1 type `=120-100` (Arland: exports 120, imports 100) and tap **Enter**; in A2 type `=80-95` (Belmar: exports 80, imports 95); in A3 type `=60-60` (Corva). Always start with `=`. Tap **Back to the lesson** to return. In your notes, write which country a mercantilist would praise, and one reason a liberal might not worry about Belmar’s result. The answer is at the start of the next part.",
-      {lab:"practice", t:"Your turn 1: three trade balances (practice sheet)"}
+    {h:"Malthus: population against food", body:[
+      {lead:"Is there a limit to how many people the Earth can feed? This question has been argued for more than two centuries."},
+      "In 1798 an English clergyman, Thomas Robert Malthus, published *An Essay on the Principle of Population*. He argued that people, if nothing stops them, multiply **geometrically** (1, 2, 4, 8, 16…). Food, he said, can grow only **arithmetically** (1, 2, 3, 4, 5…). Unit 4 of the Social Science Primers introduced this [[malthusian-theory|Malthusian theory]].",
+      {fig:'<svg viewBox="0 0 340 310"><path class="d-ink" d="M40 260 L320 260 M40 260 L40 40" stroke-width="2" fill="none"/><path class="d-ink" d="M40 257 L85 254 L130 247 L175 234 L220 209 L265 158 L310 55" stroke-width="3" fill="none"/><path class="d-ink" d="M40 257 L85 254 L130 250 L175 247 L220 244 L265 241 L310 238" stroke-width="3" stroke-dasharray="7 5" fill="none"/><circle class="d-inkf" cx="310" cy="55" r="4"/><circle class="d-inkf" cx="310" cy="238" r="4"/><text class="s" x="302" y="50" text-anchor="end">population: 64</text><text class="s" x="302" y="228" text-anchor="end">food: 7</text><text class="s" x="40" y="278" text-anchor="middle">0</text><text class="s" x="175" y="278" text-anchor="middle">3</text><text class="s" x="310" y="278" text-anchor="middle">6</text><text class="s" x="175" y="296" text-anchor="middle">periods of about 25 years</text><text class="s" x="50" y="70">Malthus’s 1798 picture:</text><text class="s" x="50" y="86">1, 2, 4, 8… against 1, 2, 3…</text><text class="s" x="50" y="102">(not what happened)</text></svg>', alt:"A line chart over six periods of about 25 years. A solid line for population doubles each period, from 1 to 64, rising steeply at the end. A dashed line for food rises by one each period, from 1 to 7. Labels say this is Malthus’s 1798 picture, not what happened.", cap:"Malthus’s argument in a picture. Food production in fact grew faster than population after 1950."},
+      "Malthus said growth would be held back by **checks**. “Positive checks” raise deaths: famine, disease and war. “Preventive checks” lower births: in later editions, he stressed late marriage and what he called moral restraint.",
+      "What happened? Malthus wrote just before the fastest population growth in history. World population grew from about 1 billion to over 8 billion. Yet food production grew even faster, thanks to new crops, fertilizers, irrigation, machines and trade. Famines did not disappear, but Malthus’s main prediction, that growth must end in mass hunger, did not come true at the global scale."
     ]},
-    {h:"Economic liberalism: shared gains", body:[
-      "**Answer to Your turn 1.** A1 = **20** (a surplus), A2 = **−15** (a deficit), A3 = **0** (balanced). A mercantilist would praise **Arland**. A liberal might say Belmar’s deficit is not a problem in itself: for example, it may be importing machines that will raise its future output, and its consumers get cheaper goods.",
-      "Economic liberalism follows Adam Smith and David Ricardo (Lesson 9). On this view, trade is not a contest: specializing by comparative advantage makes both sides richer. Liberals also value shared institutions, such as the WTO and the IMF, because they lower the cost of cooperating. This links to liberal institutionalism in IR.",
-      "Liberals often point to East Asia. Several economies there, such as the Republic of Korea and Taiwan, grew fast after the 1960s by selling to world markets. Liberals say openness and exports drove this growth, and that many protected industries elsewhere stayed weak. Others reply that these governments also guided and protected chosen industries for years. The evidence is debated, and many economists now say that context and policy design matter."
+    {h:"Neo-Malthusians: limits of the planet", body:[
+      "In the 20th century, some writers revived Malthus’s worry in new forms. They are called **[[neo-malthusian|neo-Malthusians]]**.",
+      {list:["**Paul Ehrlich’s *The Population Bomb* (1968)** warned of mass famines in the 1970s. These famines on the scale he described did not happen, and critics point to that. Supporters say his warning helped spread family planning and environmental awareness.","**The *Limits to Growth* report (1972)** was written by Donella Meadows and colleagues for the Club of Rome. It used computer models of a planet with limited resources. It asked what happens if people, industry and resource use keep growing. It described scenarios, not exact predictions. People still argue about how well they match what has happened since."]},
+      "Today, neo-Malthusian concerns focus less on food and more on climate, water, forests and wildlife. In 1971, Ehrlich and John Holdren proposed a simple formula, often called **IPAT**. Impact on the environment = Population × Affluence × Technology. Affluence means how much each person consumes. Technology means how much damage each unit of consumption causes. So numbers of people are only one of three factors."
     ]},
-    {h:"Structuralism: core and periphery", body:[
-      "Structuralism has strong Latin American roots. In Unit 3 you met [[dependency-theory|dependency theory]] and [[world-systems-theory|world-systems theory]]: rich **core** countries and poorer **periphery** countries, linked in ways that keep the periphery poor. Structuralism in political economy uses the same picture.",
-      "Raúl Prebisch was working at the UN’s Economic Commission for Latin America when, in 1950, he and Hans Singer made their famous argument. It is about the **[[terms-of-trade|terms of trade]]**: how many imports a country can buy with its exports. If coffee prices fall while machine prices rise, a coffee exporter can buy fewer machines with the same coffee. Its terms of trade get worse.",
-      "Their ideas shaped policy:",
-      {list:[
-        "**[[import-substitution|Import substitution]]**: protecting new domestic industries so a country makes goods it used to import. It was widely used in Latin America and elsewhere from the 1950s to the 1970s.",
-        "**UNCTAD**, the UN Conference on Trade and Development, began in 1964. Prebisch was its first head. It gave developing countries a place to discuss trade.",
-        "The **[[new-international-economic-order|New International Economic Order]]** (1974): a General Assembly declaration. Developing countries pushed it. It called for fairer rules on trade, prices of raw materials, money and technology."
-      ]},
-      {h:"Your turn 2"},
-      "Invented figures. Between two years, a coffee exporter’s export price index fell from 100 to 80, and the price index of the machines it imports rose from 100 to 125. A terms-of-trade index is export prices ÷ import prices × 100. Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. In A1 type `=80/125*100` and tap **Enter**. Always start with `=`. Tap **Back to the lesson** to return. In your notes, write the result and what it means for buying machines. The answer is at the start of the next part.",
-      {lab:"practice", t:"Your turn 2: a terms-of-trade index (practice sheet)"}
+    {h:"The critics: Boserup, Simon and Sen", body:[
+      "Other thinkers argued that people are minds and hands as well as mouths to feed.",
+      {list:["**{{ester-boserup|Ester Boserup}}**, a Danish economist, turned Malthus around in *The Conditions of Agricultural Growth* (1965). She studied farming in Africa and Asia. She argued that when there are more people, farmers **intensify**. They rest fields for shorter times, build terraces, dig canals and put more work into each field. So growth can lead to new methods instead of hunger.","**Julian Simon**, in *The Ultimate Resource* (1981), argued that human ingenuity is the ultimate resource. When something becomes scarce, its price rises, and people find substitutes and new supplies. The famous wager is one piece of his evidence.","**Amartya Sen**, in *Poverty and Famines* (1981), showed that many famines happened when there was enough food in the country. People starved because they lost the means to buy or grow food, through falling wages, rising prices or war. Famine, he argued, depends on who can get food as well as on how much food exists. The Codex has more on {{amartya-sen|Sen}}."]},
+      "Critics of the critics reply that ingenuity has costs. Intensive farming can damage soils and water. Cheap resources can hide damage, such as greenhouse gases, that markets do not price. Many researchers today accept parts of each side: limits exist, but they depend on technology, institutions and choices.",
+      "The wager in the opening of this lesson was Simon’s famous piece of evidence. Remember that its result depended on the decade chosen.",
+      {table:[["Position","Main claim","Main criticism"],["Malthus (1798)","Population outruns food; checks follow","Food grew faster than people after 1800"],["Neo-Malthusian","Growth threatens environmental limits","Some famous predictions failed; focuses on numbers more than consumption"],["Boserup (1965)","Pressure drives farming innovation","Innovation can be slow and damage the land"],["Simon (1981)","Ingenuity overcomes scarcity","Prices miss environmental costs"],["Sen (1981)","Famines come from lack of access, not only lack of food","Does not settle long-run environmental limits"]]}
     ]},
-    {h:"Weighing the views", body:[
-      "**Answer to Your turn 2.** A1 = **64**. The index fell from 100 to 64, so the same amount of coffee now buys about **36% fewer** machines. This is the kind of change Prebisch and Singer warned about.",
-      "The economist Ha-Joon Chang wrote *Kicking Away the Ladder* (2002). He argued that today’s rich countries, such as Britain and the United States, protected their own industries while they were growing. In his view, they then wrote global rules that stop poorer countries from doing the same. Liberal economists reply that many protected industries failed, and that openness worked better in several cases.",
-      "In practice, most governments mix the three views. A government may keep open trade in most goods while protecting a few industries it sees as strategic. A useful habit is to ask, for any economic news story, which view the writer assumes.",
-      {h:"Your turn 3"},
-      "Read this invented story. Then write 3 to 5 sentences in your notes reading it through **two** views. Don’t say which view is right.",
-      {ex:"Country Z produces a metal used in batteries. It bans exports of the raw metal, so companies must build factories in Z to process it before selling it abroad.", label:"Your turn 3: an invented news story"},
-      "Check your writing against this list:",
-      {list:[
-        "It names the two views it uses.",
-        "It says how each view would judge the ban, with one reason each.",
-        "It uses at least one term from this lesson (such as infant industry, terms of trade or comparative advantage).",
-        "It stays neutral."
-      ]},
-      "A model answer is at the start of the next part."
+    {h:"Numbers, consumption and fairness", body:[
+      "A geographer always asks: **whose** numbers, and **where**? The environmental impact of one person varies hugely between places. A person in a high-income country uses far more energy and materials, and causes far more greenhouse gas emissions, than a person in a low-income country. Unit 8 gives the measured figures by country and per person.",
+      "This is why many researchers warn against blaming population growth in poorer countries for global environmental problems. Fast growth today is mostly in countries with low emissions per person. Most past emissions came from countries that industrialized first. How to share responsibility for the future is a genuine debate, which Unit 8 and International Studies, Unit 17, explore.",
+      {key:"Population size matters, but so do consumption, technology and how resources are shared. Geographers avoid calling any country “overpopulated”, because the label hides these other factors."},
+      {ex:"Two invented regions each want to cut their impact on the environment by half.\nRegion A: 10 million people, each with an impact of 8 units. Total 80.\nRegion B: 40 million people, each with an impact of 1 unit. Total 40.\nRegion A has a quarter of B’s people but twice B’s total impact. Halving A’s impact per person (to 4) saves 40 units. Halving B’s population would save only 20, and would take decades.\nThe numbers are invented, but the pattern is real: per-person differences can matter more than headcounts.", label:"Example: impact = people × impact per person"}
+    ]},
+    {h:"When population policy used force", body:[
+      "Fear of population growth has sometimes led governments to violate people’s rights. The record names who was responsible.",
+      {list:["**China.** The government ran a one-child policy from 1980 until 2015, when a two-child policy replaced it. In many places officials enforced it with fines and pressure on employers. They also forced women to have IUDs fitted, sterilizations and abortions. The sociologist Martin Whyte and his colleagues note that most of China’s fall in fertility had already happened in the 1970s, before the one-child policy: fertility fell from close to six children per woman around 1970 to 2.7–2.8 by the end of the decade. They add that the earlier “later, longer, fewer” campaign behind that fall was itself mandatory and coercive, not voluntary.","**India.** During the Emergency of 1975–77, Prime Minister Indira Gandhi’s government ran a sterilization drive with quotas for officials. In 2025 the government told Parliament that more than 10.7 million sterilizations were done in 1975–76 and 1976–77, far above the target of about 6.7 million. Many were forced. The Shah Commission, which investigated the Emergency, received reports of 1,774 deaths linked to sterilization. The backlash damaged voluntary family planning for years.","**Peru.** In the 1990s, President Alberto Fujimori’s government ran a state birth-control program. According to the UN’s 2024 press release on the case, it forcibly sterilized more than 300,000 women, mostly poor, rural and Indigenous, and about 25,000 men. Many did not give real consent. In 2024 a UN committee on women’s rights (CEDAW) found that the forced sterilizations broke women’s rights. It called them violence and discrimination against women.","**Romania.** Policies can force births too. In 1966 Nicolae Ceaușescu’s government banned most abortions to raise births, and contraception became almost impossible to get. Many women died from unsafe abortions before the ban ended in 1989. Researchers writing in 1992 found that these policies had given Romania the highest maternal mortality rate in Europe, about 150 deaths per 100,000 live births.","**Eugenics laws** in the early and mid-1900s targeted people that officials judged “unfit”. Under them, tens of thousands of people were sterilized by force in many US states, in Sweden and in other countries. In the United States alone, 40,000 eugenic sterilizations were recorded between 1907 and 1945. In Nazi Germany, the government had some 400,000 people forcibly sterilized by 1945, and its racial hygiene program went on to mass murder: about 200,000 people were killed in its “euthanasia” programs from 1939."]},
+      "These were decisions by governments and officials. The people harmed were most often poor people, minorities and women. In 1994 a UN meeting in Cairo agreed a different approach. It was the **International Conference on Population and Development**. 179 governments adopted its Programme of Action. It put people’s rights, reproductive health and the education of girls and women at the center, instead of number targets.",
+      {warn:"Explaining these cases is not the same as blaming a whole people. Responsibility belongs to the governments, officials and laws that made and enforced the decisions."}
+    ]},
+    {h:"Where you’ll see this", body:[
+      {table:[["Where","What to know"],["**Footprint calculators**","Online calculators estimate a person’s footprint. “Earth Overshoot Day” marks the day in each year when humanity has used up nature’s budget for that year. These results are estimates with stated assumptions, but they show that consumption matters as much as numbers."],["**Emissions per person**","Our World in Data publishes free charts of CO2 emissions. Unit 8 uses such figures."],["**Posts about “overpopulation”**","Ask the IPAT questions: how many people, how much each consumes, and with what technology. Ask who is being blamed, and on what evidence."]]}
     ]},
     {h:"Common misconceptions", body:[
-      "**Model answer to Your turn 3** (one possible answer). A mercantilist or structuralist would welcome the ban. It helps Z move from exporting a raw material to processing it, building skills and an industry, and it may protect Z from worsening terms of trade. A liberal would worry that buyers abroad will pay more and may retaliate. A liberal would also worry that Z is pushing investment into processing even if that is not its comparative advantage.",
-      {list:[
-        "“**Mercantilism is just history.**” Its ideas return in debates about industrial policy, supply chains and sanctions.",
-        "“**Liberals think governments should do nothing.**” Economic liberals support shared rules and institutions; they mostly oppose barriers to trade.",
-        "“**Structuralists oppose all trade.**” They argue about the terms and rules of trade, and many supported trade among developing countries."
-      ]},
-      {key:"The same policy can look wise, wasteful or understandable, depending on your view: national strength, shared gains, or a structure that favors some countries over others."}
+      {table:[["Misconception","Closer to the truth"],["Malthus was proved completely right.","Food production outpaced population at the global scale. His warning about limits is still debated in new forms."],["Malthus was proved completely wrong, so limits don’t matter.","His forecast about food failed. But limits on climate, water and wildlife are real concerns today."],["Famines happen because there are too many people.","Sen showed that many famines happen when food exists but people lose access to it, through prices, wages or war."],["Population control programs were all voluntary family planning.","Some governments used force. Examples are China, India in the Emergency, and Peru under Fujimori."]]}
     ]},
     {h:"Key terms", body:[
-      "Here are the main terms from this lesson, with short definitions. Tap a term to open its full glossary entry.",
-      {terms:["mercantilism","infant-industry","economic-liberalism","structuralism"]}
-    ]},
-    {h:"More key terms", body:[
-      "The rest of this lesson’s main terms. Tap a term to open its full glossary entry.",
-      {terms:["terms-of-trade","import-substitution","new-international-economic-order"]}
+      {terms:["malthusian-theory","neo-malthusian","ipat","coercive-population-policy","carrying-capacity"]}
     ]}
    ],
    try:[
-    {id:"e2u7-l11-x1", after:1, type:"mcq", q:"A minister says: “Our trade surplus grew again this year. That proves our nation is getting stronger.” Which view is the minister using?", options:[
-      {t:"Mercantilism: a surplus is a sign of national power", ok:true, why:"Right. Treating a surplus as national strength is the classic mercantilist idea."},
-      {t:"Economic liberalism: both sides gain from trade", why:"Liberals see trade as shared gains and don’t treat a surplus as proof of strength."},
-      {t:"Structuralism: the core gains at the periphery’s expense", why:"Structuralists look at a country’s place in the world economy, core or periphery. They don’t treat a surplus as proof of strength."},
-      {t:"Comparative advantage: specialize in the lowest opportunity cost", why:"Comparative advantage is the liberal case for specialization. It says nothing about a surplus proving strength."}
-    ]},
-    {id:"e2u7-l5-x5", after:4, type:"sort", q:"Which IPE view does each statement express?", buckets:["Mercantilist","Liberal","Structuralist"], items:[
-      {t:"“We must make our own steel. A country that can’t is at the mercy of others in a crisis.”", b:0, why:"National strength and independence first: economic nationalism."},
-      {t:"“Lower tariffs on both sides would let each country do what it does best, and both would be richer.”", b:1, why:"Mutual gains from specialization and open markets: the liberal view."},
-      {t:"“Countries that export only coffee and copper stay poor because the system rewards those who make the machines.”", b:2, why:"A structure that favors the industrial core over the countries that export raw materials is structuralism."},
-      {t:"“Shared trade rules and a neutral dispute system make cooperation easier for everyone.”", b:1, why:"Institutions that reduce uncertainty and enable cooperation are a liberal theme."},
-      {t:"“Rich countries protected their industries while growing, then wrote rules stopping others from doing the same.”", b:2, why:"This argument, made by Ha-Joon Chang and others, highlights how global rules can lock in an unequal structure."},
-      {t:"“A trade surplus is a sign of national power, so we should export more than we import.”", b:0, why:"Treating a surplus as strength is a classic mercantilist idea."}
-    ]},
-    {id:"e2u7-l11-x2", after:3, type:"mcq", q:"In the 1960s a country puts high tariffs on imported refrigerators and gives cheap loans to local firms, so that refrigerators are made at home instead. What is this strategy called?", options:[
-      {t:"Import substitution", ok:true, why:"Right. Protecting new domestic industries so the country makes goods it used to import is import substitution."},
-      {t:"Comparative advantage", why:"Comparative advantage is the liberal case for specializing and trading, not for making imports at home."},
-      {t:"Structural adjustment", why:"Structural adjustment (Lesson 10) went the other way: cutting budgets and opening markets."},
-      {t:"Most-favored-nation treatment", why:"MFN is a WTO rule about treating all members equally at the border, not a development strategy."}
-    ]},
-    {id:"e2u7-l11-x3", after:4, type:"match", q:"Match each thinker with the argument linked to them.", pairs:[
-      ["Friedrich List (1841)","New industries need protection before they can compete","List, like Hamilton before him, argued for infant-industry protection."],
-      ["David Ricardo (1817)","Both countries can gain from trade, even if one is better at everything","Ricardo’s comparative advantage is the core of the liberal case."],
-      ["Raúl Prebisch and Hans Singer (1950)","Raw-material exporters face falling terms of trade","Their argument is a founding idea of structuralism."],
-      ["Ha-Joon Chang (2002)","Rich countries protected their industries, then wrote rules stopping others from doing so","His *Kicking Away the Ladder* makes this argument."]
-    ]},
-    {id:"e2u7-l11-x4", after:4, type:"explain", q:"A government protects a new electric-car industry with tariffs for ten years. Explain how a mercantilist and a liberal would each judge this policy, using one idea from this lesson for each.", size:"3–5 sentences", model:"A mercantilist would support it as infant-industry protection. Like Hamilton and List argued, a new industry may need time behind tariffs to grow strong enough to compete, and it brings jobs, skills and independence. A liberal would worry about the costs. Buyers pay more for cars, partners may retaliate, and money goes into an industry where the country may not have a comparative advantage. The liberal would also ask whether the protection will really end after ten years.", points:["Gives the mercantilist judgment, using infant-industry protection", "Gives the liberal judgment, using costs, retaliation or comparative advantage", "Keeps the two views separate", "Stays neutral"]}
+    {id:"e2u7-l8-x1", after:1, type:"mcq", q:"Which statement describes Malthus’s 1798 argument accurately?", options:[
+      {t:"People multiply faster than food can grow, so checks such as famine or later marriage hold numbers back.", ok:true, why:"Right. That is the core of the *Essay on the Principle of Population*."},
+      {t:"Population growth always causes new farming methods.", why:"That is closer to Boserup’s argument from 1965, which turned Malthus around."},
+      {t:"Famines are caused by lack of access to food, not lack of food.", why:"That is Amartya Sen’s argument from 1981."},
+      {t:"Human ingenuity is the ultimate resource.", why:"That is Julian Simon’s view, from 1981."}]},
+    {id:"e2u7-l8-x2", after:3, type:"match", q:"Match each thinker or report to their main idea.", pairs:[
+      ["Ester Boserup (1965)","Population pressure pushes farmers to intensify","She studied farming in Africa and Asia."],
+      ["Paul Ehrlich (1968)","Population growth would soon cause mass famines","*The Population Bomb*; the famines he described did not happen on that scale."],
+      ["Meadows and colleagues (1972)","Model scenarios of growth on a finite planet","*The Limits to Growth*, for the Club of Rome."],
+      ["Amartya Sen (1981)","Famines are about who can get food","*Poverty and Famines* showed famines with enough food in the country."]]},
+    {id:"e2u7-l8-x3", after:4, type:"number", q:"Using IPAT, Region X has 5 million people, each consuming 6 units a year, with technology causing 2 units of damage per unit consumed. Region Y has 20 million people, each consuming 1 unit, with 2 units of damage per unit. How many times larger is X’s total impact than Y’s?", answer:1.5, tol:0.01, unit:"times", why:"X: 5 × 6 × 2 = 60. Y: 20 × 1 × 2 = 40. 60 ÷ 40 = **1.5**. X has a quarter of Y’s people but a larger total impact, because each person consumes much more.", wrongs:[{v:0.25, tol:0.01, why:"That compares only population (5 ÷ 20). IPAT multiplies by consumption and technology too."},{v:0.67, tol:0.01, why:"You divided Y by X (40 ÷ 60). The question asks how many times larger X is."},{v:6, tol:0.01, why:"That compares only consumption per person. Multiply each region’s three factors first."}], hint2:"Multiply P × A × T for each region, then divide X by Y."},
+    {id:"e2u7-l8-x4", after:5, type:"sort", q:"Is each policy **voluntary** (it supports free choice) or **coercive** (it forces people)?", buckets:["Voluntary","Coercive"], items:[
+      {t:"Free contraception and information at local clinics", b:0, why:"People choose whether to use them."},
+      {t:"Sterilization quotas that officials must meet", b:1, why:"Quotas, as in India’s Emergency, push officials to force people."},
+      {t:"A ban on abortion to raise births", b:1, why:"Romania’s 1966 ban removed people’s choice."},
+      {t:"Keeping girls in school longer, with free fees", b:0, why:"It widens choices and is linked to lower fertility."},
+      {t:"Fines and job loss for couples who have a second child", b:1, why:"Penalties like these were used to enforce China’s one-child policy."},
+      {t:"Paid parental leave for mothers and fathers", b:0, why:"It supports people who want children without forcing anyone."}]},
+    {id:"e2u7-l8-x5", after:5, type:"mcq", q:"A blog post says, “Peru’s forced sterilizations show that Indigenous people were the problem.” Which response fits the evidence and the lesson?", options:[
+      {t:"Fujimori’s government and its officials were to blame. Indigenous women were the main victims.", ok:true, why:"Right. The UN committee found that the state violated women’s rights. Blame belongs to those who made and enforced the decisions, not the people harmed."},
+      {t:"The post is fair. The program mainly targeted Indigenous areas, so Indigenous people must have caused the problem.", why:"Targeting a group shows the government’s discrimination. It does not make the group responsible."},
+      {t:"Nobody was responsible, because it was a health program.", why:"The UN committee found the state responsible for violating rights. Calling it health policy does not remove responsibility."},
+      {t:"The sterilizations were voluntary, so no one was harmed.", why:"Many were done without informed consent. The UN committee found violations of rights."}]},
+    {id:"e2u7-l8-x6", after:5, type:"explain", q:"A speaker says, “The world’s environmental problems are caused by too many people in poor countries.” Using the lesson, explain what this claim leaves out.", size:"3–5 sentences", model:"The claim looks only at numbers of people. It ignores consumption and technology, the other two parts of IPAT. A person in a rich country uses far more energy and materials than a person in a poor country. So a place with fewer people can have a larger total impact. Fast growth today is mostly in countries with low emissions per person. Most past emissions came from countries that industrialized first. So researchers look at numbers, consumption and sharing together, and avoid blaming any one group.", points:["Mentions consumption or affluence and technology, not only numbers","Notes that impact per person differs greatly between countries","Mentions past or present emissions from richer countries","Avoids blaming a whole group or country"]}
    ],
-   apply:{intro:"Read the news through the three views. Any news site will do.", tasks:[
-     {t:"One story, three readings", how:["Find one news story about a tariff, a trade deal, an export ban or industrial policy.","Write one sentence each on how a mercantilist, a liberal and a structuralist would read it.","Note whose voices the story includes. Look for governments, businesses, workers, and people in the countries affected."], write:"The story… How a mercantilist reads it… How a liberal reads it… How a structuralist reads it… Whose voices are in it, and whose are missing…"}
-   ], proof:"One economic news story read through all three views, with notes on whose voices it includes."},
-   read:[
-     {book:"ospol", where:"Section 16.1 “The Origins of International Political Economy”", note:"A gentle introduction to the three views."},
-     {book:"eir", where:"Chapter 8 “Global Political Economy” (Günter Walzenbach)", note:"It places the views in recent debates."}
-   ]
+   apply:{intro:"These tasks help you weigh arguments for yourself. Keep your own opinions in your notes; nobody needs to see them.",
+    tasks:[
+     {t:"Find the position in a news story", how:["Find a recent article or opinion piece about population (any country).","Decide which view it is closest to: Malthus, the neo-Malthusians, Boserup, Simon or Sen.","Note what evidence it gives and what it leaves out, such as consumption or distribution."], write:"Article… closest position… evidence given… what is missing…"},
+     {t:"Read the Cairo principles", how:["Search for the ICPD Programme of Action (1994) on the UN Population Fund (UNFPA) website.","Find one sentence about individual rights or choice in family size.","Write one sentence on how it differs from target-based population control."], write:"Sentence from the Programme of Action… how it differs…"},
+     {t:"Apply IPAT to two places", how:["Choose two countries from different regions.","Look up population and one measure of consumption or emissions per person (for example from Our World in Data), with the year.","Multiply to compare totals, and write what the comparison shows."], write:"Country A… population… per person… total… Country B… total… what it shows…"}
+    ],
+    proof:"One article placed in the debate, with evidence and gaps noted. One sentence from the Cairo Programme of Action and a comparison with target-based policy. An IPAT-style comparison of two countries with sources and years."},
+   read:[{book:"hgeog", where:"Chapter 2 “Population and Health”, sections 2.3 “Population and Development” and 2.6 “Measuring The Impact Of Population”", note:"Read them after this lesson. Section 2.3 frames the question of whether population growth leads to innovation or hunger."}],
+   sources:[{t:"Malthus, T. R. (1798), An Essay on the Principle of Population, J. Johnson, London (Project Gutenberg text)", url:"https://www.gutenberg.org/files/4239/4239-h/4239-h.htm"},{t:"Turner, B. L. II & Fischer-Kowalski, M. (2010), Ester Boserup: an interdisciplinary visionary relevant for sustainability, PNAS 107(51) (reprinted in Ester Boserup’s Legacy on Sustainability, Springer, 2014)", url:"https://doi.org/10.1007/978-94-017-8678-2_1"},{t:"Kiel, K., Matheson, V. & Golembiewski, K. (2010), Luck or skill? An examination of the Ehrlich–Simon bet, Ecological Economics 69(7)", url:"https://econpapers.repec.org/RePEc:eee:ecolec:v:69:y:2010:i:7:p:1365-1367"},{t:"Chertow, M. R. (2000), The IPAT equation and its variants, Journal of Industrial Ecology 4(4)", url:"https://doi.org/10.1162/10881980052541927"},{t:"Whyte, M. K., Wang, F. & Cai, Y. (2015), Challenging myths about China’s one-child policy, The China Journal 74", url:"https://doi.org/10.1086/681664"},{t:"Lok Sabha (Parliament of India), unstarred question 4156, answered Aug 19, 2025: sterilizations during the Emergency (Shah Commission figures)", url:"https://eparlib.sansad.in/bitstream/123456789/2995902/1/AU4156_xF5DqZ.pdf"},{t:"Stephenson, P. et al. (1992), The public health consequences of restricted induced abortion: lessons from Romania, American Journal of Public Health 82(10)", url:"https://doi.org/10.2105/ajph.82.10.1328"},{t:"IPCC (2022), Climate Change 2022: Mitigation of Climate Change, Summary for Policymakers, section B.3", url:"https://www.ipcc.ch/report/ar6/wg3/chapter/summary-for-policymakers/"},{t:"UN Committee on the Elimination of Discrimination against Women, press release via Scoop (Oct 30, 2024): Peru’s forced sterilisation policy violated women’s rights", url:"https://www.scoop.co.nz/stories/WO2410/S00396.htm"},{t:"Bachrach, S. (2004), In the name of public health: Nazi racial hygiene, New England Journal of Medicine 351(5)", url:"https://www.ushmm.org/m/pdfs/07192004-nazi-racial-hygiene-bachrach.pdf"}]
   },
-  /* ===================== LESSON 12 · Development, global goals and aid ===================== */
-  {id:"e2u7-l12", title:"Development, global goals and aid", minutes:80,
-   hook:{q:"In 1970 the UN asked rich countries to give 0.7% of their national income as aid each year. In 2025, how many members of the OECD’s aid committee met that target?", options:["None","Four","About half","All of them"], answer:1, reveal:"**Four**, according to the OECD’s first figures for 2025: Norway, Luxembourg, Sweden and Denmark. Aid from the committee’s members fell sharply that year. This lesson asks what “development” means, how the world measures progress toward its global goals, and how to read aid figures with care."},
+  /* ===================== LESSON 9 · Migration, a geographer’s view ===================== */
+  {id:"e2u7-l9", title:"Migration through a geographer’s eyes: distance, steps and streams", minutes:85,
+   hook:{q:"Which group is larger: people living outside their country of birth, or people who have moved to another place inside their own country?", options:["People living outside their country of birth, by far","About the same, in almost every region of the world","People who moved inside their own country, by far","No one knows, because neither group has ever been counted"], answer:2, reveal:"**People who moved inside their own country, by far.** UN DESA counted about 304 million international migrants in 2024. A UN Development Programme report estimated about 740 million internal migrants back in 2009. Most moves are short, and most stay inside one country. Geographers study why distance matters so much."},
    goals:[
-     "Explain two ways of defining development",
-     "Describe the Millennium Development Goals and the Sustainable Development Goals",
-     "Read SDG progress figures with care and turn percentages into counts",
-     "Calculate aid as a share of national income, and present the aid debate fairly"
+     "Explain push factors, pull factors, intervening obstacles and intervening opportunities",
+     "Explain distance decay and use a simple gravity model",
+     "Test Ravenstein’s 19th-century generalizations against migration today",
+     "Describe moves inside countries: from villages to cities, from cities to small towns, and moves that governments forced on people"
    ],
    learn:[
-    {h:"What counts as development?", body:[
-      {lead:"Two countries can have the same average income, yet people in one live longer and learn more. Which one is more “developed”?"},
-      "For a long time, development meant rising income per person. The economist Amartya Sen (*Development as Freedom*, 1999) argued that it means expanding people’s real freedoms: being healthy, educated and able to shape their own lives. His work, with Mahbub ul Haq’s, lies behind the [[human-development-index|Human Development Index]], which you met in Unit 3. It combines health, education and income.",
-      "Others ask further questions. Can growth continue within the planet’s limits? Why do measures like GDP leave out unpaid care work, mostly done by women? Who decides what counts as “developed”? These debates shape the global goals below."
+    {h:"The great journey home", body:[
+      {lead:"Every winter, in the weeks around the Lunar New Year, China sees what is often called the largest yearly movement of people on Earth."},
+      "It is called *chunyun*, the Spring Festival travel rush. Very many people who work in cities go home to their families in towns and villages. China’s 2020 census counted about 375.8 million people living away from the place where their household was registered. A few weeks later, the travelers go back.",
+      "Train tickets sell out weeks in advance, and highways fill with cars. The rush lasts about 40 days, and railways and roads are the busiest.",
+      "Many of the travelers are internal migrants. They live and work far from the place where their household is registered, a system this lesson explains below.",
+      "Online maps built from phones’ location data can show the rush day by day, and which routes are busiest. It is a picture of the ideas in this lesson: flows, corridors and return movements."
     ]},
-    {h:"From the MDGs to the SDGs", body:[
-      "In 2000 the UN agreed eight [[millennium-development-goals|Millennium Development Goals]] (MDGs) for 2015. They focused on poor countries: halving extreme poverty, schooling for all children, child and maternal health, and more.",
-      "On **September 25, 2015**, every UN member adopted the [[sustainable-development-goals|Sustainable Development Goals]] (SDGs): **17 goals and 169 targets** for 2030. They run from ending poverty and hunger to clean energy and climate action, with the promise to “leave no one behind”. Unlike the MDGs, the SDGs apply to **every** country, rich and poor. They are a political commitment, not a treaty.",
-      "Each year the UN checks progress. Its *Sustainable Development Goals Report 2026* (July 2026) looked at the **139** targets with enough data to judge. It found that **36%** were on track or making moderate progress, **49%** were moving too slowly, and **15%** had gone backwards from their 2015 starting point.",
-      {h:"Your turn 1"},
-      "Turn those percentages into numbers of targets. Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. In A1 type `=139*36/100` and tap **Enter**. In A2 type `=139*49/100`. In A3 type `=139*15/100`. Round each to a whole number. Always start with `=`. Tap **Back to the lesson** to return. Then check in your notes that the three whole numbers add up to 139. The answer is at the start of the next part.",
-      {lab:"practice", t:"Your turn 1: SDG targets as numbers (practice sheet)"}
+    {h:"Migration as a geographer sees it", body:[
+      {lead:"Migration studies asks who moves and why. Geography adds: from where, to where, how far, and what it does to places."},
+      "[[migration|Migration]] is a change of usual residence, either inside a country or across a border. International Studies, Units 19–22, explain migration in depth: who counts as a migrant, the theories, the law and the politics. This lesson does not repeat that. It looks at **spatial patterns**: distance, direction and the links between places.",
+      "Two numbers set the scale. UN DESA counted about **304 million** international migrants in 2024, about 3.7% of the world’s people. A UN Development Programme report in 2009 estimated about **740 million** internal migrants. Moves inside countries, especially from villages to towns and cities, are far more common than moves abroad.",
+      {tip:"Geographers often describe migration as **flows** between places: lines on a map with a direction and a size. A strong two-way link between two places is a migration corridor."}
     ]},
-    {h:"Reading progress figures with care", body:[
-      "**Answer to Your turn 1.** A1 = 50.04, about **50** targets on track or moderate. A2 = 68.11, about **68** too slow. A3 = 20.85, about **21** gone backwards. 50 + 68 + 21 = **139**.",
-      {fig:'<svg viewBox="0 0 340 200"><text x="170" y="20" text-anchor="middle">139 SDG targets with data (2026 report)</text><rect class="d-sage" x="20" y="40" width="108" height="44" stroke-width="2"/><rect class="d-gold" x="128" y="40" width="147" height="44" stroke-width="2"/><rect class="d-rose" x="275" y="40" width="45" height="44" stroke-width="2"/><text x="74" y="67" text-anchor="middle">36%</text><text x="201" y="67" text-anchor="middle">49%</text><text x="297" y="67" text-anchor="middle">15%</text><g class="s"><rect class="d-sage" x="20" y="108" width="14" height="14"/><text x="42" y="120">On track or moderate progress (about 50)</text><rect class="d-gold" x="20" y="134" width="14" height="14"/><text x="42" y="146">Moving too slowly (about 68)</text><rect class="d-rose" x="20" y="160" width="14" height="14"/><text x="42" y="172">Gone backwards since 2015 (about 21)</text><text x="20" y="194">30 of the 169 targets lacked enough data.</text></g></svg>', alt:"A bar in three parts for the 139 SDG targets with data in the 2026 report. On track or making moderate progress: 36%, about 50 targets. Moving too slowly: 49%, about 68. Gone backwards since 2015: 15%, about 21. Another 30 of the 169 targets lacked enough data.", cap:"Source: UN, The Sustainable Development Goals Report 2026."},
-      "Global figures like these are useful, but read them carefully:",
-      {list:[
-        "**What is being counted?** These are percentages of **targets**, not of people or countries.",
-        "**What is left out?** Only 139 of the 169 targets had enough data. The other 30 are not in the figures at all.",
-        "**Is it a first estimate?** Many figures are **preliminary**: early numbers that are revised later.",
-        "**Are prices adjusted?** Money figures “in **real terms**” are adjusted for changes in prices and exchange rates, so years can be compared fairly."
-      ]}
+    {h:"Push, pull and what lies between", body:[
+      "The simplest explanation of migration uses [[push-pull|push and pull factors]]. Push factors make people want to leave a place: few jobs, conflict, drought, discrimination. Pull factors attract them to another: work, safety, schools, family. Some migration researchers, such as Hein de Haas, criticize push–pull models. They argue that the models treat people as objects moved by outside forces, and that migration also depends on what people hope for and what they are able to do. Others still find push and pull a useful first checklist.",
+      "In 1966 the demographer Everett Lee added **intervening obstacles**: things between the two places that make moving harder, such as cost, distance, borders, visas and language. He also stressed **personal factors**: the same conditions push one person and not another. Unit 4 of the Social Science Primers and the Codex entry on {{push-pull-theories|push and pull theories}} give more detail.",
+      "Geographers add one more idea. In 1940 the sociologist Samuel Stouffer proposed **[[intervening-opportunity|intervening opportunities]]**: a good opportunity closer to home can stop people from going farther. A village family may plan to move to the capital, but a new factory in the nearby town may keep them there.",
+      {ex:"Fatima lives in a farming village where the rains have failed twice (**push**). Her cousin says there is work in the capital, 600 km away (**pull**). The bus fare is a month’s income, and she has two small children (**intervening obstacles**). Then a food-processing plant opens in the market town 40 km away (**intervening opportunity**). Fatima moves to the town.", label:"Example: one decision, four ideas"}
     ]},
-    {h:"Aid: what counts, and how much", body:[
-      "[[official-development-assistance|Official development assistance]] (ODA) is government aid that aims to promote the development and welfare of developing countries. It is given as grants or cheap loans. The OECD’s Development Assistance Committee (DAC), a group of mostly rich donor countries, defines it and publishes the figures.",
-      "In 1970 the UN General Assembly set a target for rich countries to give **0.7%** of their **[[gni|gross national income]]** (GNI) as aid. GNI is the total income earned by a country’s people and firms in a year.",
-      "According to the OECD’s preliminary figures for 2025, aid from DAC members fell by **23.1%** in real terms to **US$174.3 billion**. That was the largest one-year drop on record. It was about **0.26%** of their combined GNI. Four countries met the 0.7% target: Norway, Luxembourg, Sweden and Denmark.",
-      {ex:"A donor’s GNI is US$600 billion and it gives US$3 billion in aid.\nShare: 3 ÷ 600 × 100 = 0.5% of GNI.\nThe 0.7% target would be 600 × 0.7 ÷ 100 = US$4.2 billion.\nSo it would need 4.2 − 3 = US$1.2 billion more.", label:"Example: aid as a share of income (invented figures)"},
-      {h:"Your turn 2"},
-      "Invented figures. A donor’s GNI is **US$820 billion**, and it gives **US$3.1 billion** in aid. Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. In A1 type `=3.1/820*100` and tap **Enter** (aid as a percent of GNI). In A2 type `=820*0.7/100` (the 0.7% target in billions). In A3 type `=A2-3.1` (how much more it would need). Round each result to two decimal places. Always start with `=`. Tap **Back to the lesson** to return. The answer is at the start of the next part.",
-      {lab:"practice", t:"Your turn 2: aid as a share of income (practice sheet)"}
+    {h:"Distance decay", body:[
+      "In 1970 the geographer Waldo Tobler wrote what he called the **first law of geography**. It says: “Everything is related to everything else, but near things are more related than distant things.”",
+      "For migration, this means **[[distance-decay|distance decay]]**: the number of people moving between two places usually falls as the distance between them grows. Distance costs money, time and contact. People also know more about places near them.",
+      {fig:'<svg viewBox="0 0 340 300"><path class="d-ink" d="M50 250 L320 250 M50 250 L50 30" stroke-width="2" fill="none"/><path class="d-ink" d="M58 44 C90 150 140 205 200 225 S290 242 318 244" stroke-width="3" fill="none"/><circle class="d-inkf" cx="62" cy="58" r="4"/><circle class="d-inkf" cx="92" cy="128" r="4"/><circle class="d-inkf" cx="130" cy="178" r="4"/><circle class="d-inkf" cx="175" cy="214" r="4"/><circle class="d-inkf" cx="235" cy="232" r="4"/><circle class="d-inkf" cx="300" cy="240" r="4"/><circle class="d-inkf" cx="250" cy="196" r="5"/><text class="s" x="318" y="158" text-anchor="end">a big city far away</text><text class="s" x="318" y="174" text-anchor="end">breaks the pattern</text><text class="s" x="185" y="270" text-anchor="middle">distance from the origin</text><text class="s" x="44" y="40" text-anchor="end">many</text><text class="s" x="44" y="248" text-anchor="end">few</text><text class="s" x="62" y="22">number of migrants</text></svg>', alt:"A chart with distance from the origin along the bottom and number of migrants up the side. A curve falls steeply at first and then flattens: many migrants go to nearby places and few go to distant ones. One point far from the origin is above the curve, labeled a big city far away breaks the pattern.", cap:"Distance decay: most moves are short. Large destinations can attract people from farther away."},
+      "Distance decay is a tendency, not a rule. Large cities, family networks and cheap flights can pull people from far away. Some long corridors are strong because of history and networks. Examples are the links between former colonies and the countries that ruled them. Another is the link between Pacific Islands and cities in New Zealand and Australia.",
+      "A **[[gravity-model|gravity model]]**, borrowed from physics, combines size and distance. Multiply the two places’ numbers of people. Then divide by the distance between them, often squared. The bigger the result, the larger the flow it expects.",
+      {ex:"A town is choosing between two cities.\n• City A: 2 million people, 100 km away.\n• City B: 8 million people, 400 km away.\nGravity score = population ÷ distance².\n• A: 2,000,000 ÷ (100 × 100) = 200\n• B: 8,000,000 ÷ (400 × 400) = 50\nA’s score is 4 times B’s. The model expects more people from the town to move to A, even though B is four times larger.\nThis is a rough model. Real flows also depend on jobs, family links and transport.", label:"Example: a simple gravity model"}
     ]},
-    {h:"Does aid work?", body:[
-      "**Answer to Your turn 2.** A1 = 0.378…, about **0.38%** of GNI. A2 = **5.74**: the target would be US$5.74 billion. A3 = **2.64**: the donor would need about US$2.64 billion more.",
-      "Whether aid works is debated:",
-      {list:[
-        "Some economists argue for **more and better-targeted aid**. They point to strong results from specific programs, such as vaccines or bed nets that prevent malaria.",
-        "Others, including critics from countries that receive aid, argue that aid can **weaken accountability**: governments may answer to donors instead of their own citizens. It can also crowd out local businesses and initiative.",
-        "Most agree that **quality matters as much as quantity**, and that results depend on the place, the sector and how aid is delivered."
-      ]},
-      "Aid is only one source of money for development. Governments’ own tax revenues are usually the largest. Money sent home by migrant workers, called [[remittances]], is now larger than official aid for many low- and middle-income countries. Lending by China and other countries outside the DAC, and cooperation among developing countries (“South–South cooperation”), have also grown.",
-      {h:"Your turn 3"},
-      "Write 3 to 5 sentences in your notes presenting two views of aid fairly. Check your writing against this list:",
-      {list:[
-        "It gives one argument for more aid, with an example.",
-        "It gives one concern about aid.",
-        "It mentions at least one other source of money for development.",
-        "It doesn’t say which side is right."
-      ]},
-      "A model answer is at the start of the next part."
+    {h:"Ravenstein’s laws, tested today", body:[
+      "In 1885 and 1889, the geographer E. G. Ravenstein studied British census data on where people were born and where they lived. He published generalizations now called [[ravensteins-laws|Ravenstein’s laws of migration]].",
+      {table:[["Ravenstein’s idea","Does it hold today?"],["Most migrants move short distances.","Largely yes. Moves inside countries outnumber moves abroad, and many stay within one region."],["Migration often happens in steps (village, town, city).","Often: [[step-migration|step migration]] is common, though cheap transport lets more people move in one jump."],["Each stream produces a counter-stream.","Yes: people move both ways; return migration is large."],["Long-distance migrants tend to go to big cities.","Largely yes: global cities attract international migrants."],["Economic motives dominate.","Often, but forced migration, family reunion and study are also major causes."],["Rural people are more likely to migrate than urban people.","It held during urbanization. In highly urban countries, many moves are between or out of cities."]]},
+      "Ravenstein also wrote that women moved more than men over short distances. Researchers today study gender in migration in much more depth (International Studies, Unit 20).",
+      "The chunyun rush (see the opening) is a counter-stream you can watch every year: millions go home, then millions come back."
+    ]},
+    {h:"Internal migration and the growth of cities", body:[
+      "[[internal-migration|Internal migration]] reshapes countries. In most of the world over the past century, the largest stream has been **[[rural-urban-migration|rural–urban migration]]**. People move from villages to towns and cities for jobs, schools and services. It is one of the three sources of city growth (Lesson 10).",
+      "China’s 2020 census counted about **375.8 million** “floating” people: people living outside the area where their household was registered. China’s **hukou** system registers each household in one place. Many of these migrants had limited access to city services, such as schools, though reforms have eased some rules. India, Nigeria, Indonesia and Brazil also have very large internal flows. These include seasonal moves between farms and cities.",
+      "Many of them are the travelers of the chunyun rush (see the opening).",
+      "In many high-income countries, a different pattern appeared from the 1970s: **[[counterurbanization]]**, a movement of people from large cities to smaller towns and the countryside. Retirees, remote workers and families seeking cheaper housing take part. It does not mean cities are emptying; often it happens at the same time as growth in city centers.",
+      "Not all internal moves are chosen. Governments have moved whole populations by force. In 1944, the Soviet government under Joseph Stalin deported entire peoples, mainly to Central Asia. They included the Chechens, the Ingush and the Crimean Tatars. In February 1944 the security police (NKVD and NKGB) deported about 387,000 Chechens and 91,000 Ingush to Kazakhstan and Kirghizia; in May they deported more than 180,000 Crimean Tatars. Very many died on the way or in exile. Lesson 11 describes forced removals inside cities under apartheid South Africa."
+    ]},
+    {h:"How migration changes places", body:[
+      "Migration changes both the place people leave and the place they go.",
+      {list:["**Places of origin** may lose young adults. Their pyramids show a dent at working ages (Lesson 7). But they may gain money sent home (**remittances**), new skills and new ideas.","**Places of destination** gain workers and often grow younger. They need housing, schools and services for newcomers.","**Corridors** carry more than people: money, goods, information and ideas flow along the same routes."]},
+      {h:"Tonga: a country linked by corridors"},
+      {list:["**Where people go:** many Tongans live and work in New Zealand, Australia and the United States.","**Money home:** a large share of Tongans live abroad, and Tonga’s economy depends heavily on the money they send home, called remittances. In 2021 remittances equaled about 44% of Tonga’s GDP, one of the highest shares in the world.","**The pyramid:** like other places that send many workers abroad, Tonga’s pyramid shows a dent at working ages (Lesson 7)."]},
+      "Distance decay alone would not predict these long corridors. History, family networks and work visas explain them.",
+      "In 1971 Wilbur Zelinsky linked migration to the demographic transition. He called his idea the **mobility transition**. As societies change, the main type of move changes too. For example, moves from villages to cities give way to moves between cities. International Studies, Unit 20, discusses this and the related {{migration-and-development-hump|migration hump}}."
+    ]},
+    {h:"Where you’ll see this", body:[
+      {table:[["Where","What it shows"],["**Migration maps from phone data**","Online maps of the chunyun rush are one example. During the COVID-19 pandemic, some companies published reports from phone data that showed how people’s trips changed."],["**Sending money home**","Some websites compare the cost of sending money between countries. The cost can differ a lot from one service to another."],["**Maps of commutes**","Many statistics offices publish maps of where people travel to work. Most lines are short: distance decay at work."]]}
     ]},
     {h:"Common misconceptions", body:[
-      "**Model answer to Your turn 3.** Supporters of aid argue that well-targeted programs, such as vaccines, save many lives, so donors should give more. Critics, including some in countries that receive aid, worry that it can make governments answer to donors instead of their own citizens. Most agree that how aid is delivered matters as much as how much is given. Aid is also only one source of money: taxes and remittances are often larger.",
-      {list:[
-        "“**Rich countries give a big share of their income in aid.**” On average it was about 0.26% of GNI in 2025, far below the 0.7% target.",
-        "“**The SDGs are only for poor countries.**” They apply to every country.",
-        "“**36% of the world has reached the SDGs.**” The figure is about targets with data, not about people."
-      ]},
-      {key:"Development can mean higher incomes or wider freedoms. The world agreed shared goals for 2030, but progress is uneven, aid is falling, and reading the figures well means asking what is counted and what is left out."}
+      {table:[["Misconception","Closer to the truth"],["Most migrants cross international borders.","Internal migrants far outnumber international ones."],["Migrants go to the richest place they can reach.","Distance, cost, networks and nearer opportunities strongly shape where people go."],["Distance decay is a law that always holds.","It is a tendency. Big cities, family networks and history create long-distance corridors."],["Cities grow only because people move to them.","Births in the city and the renaming of nearby areas as urban also add people (Lesson 10)."]]}
     ]},
     {h:"Key terms", body:[
-      "Here are the main terms from this lesson, with short definitions. Tap a term to open its full glossary entry.",
-      {terms:["human-development-index","millennium-development-goals","sustainable-development-goals","official-development-assistance"]}
-    ]},
-    {h:"More key terms", body:[
-      "The rest of this lesson’s main terms. Tap a term to open its full glossary entry.",
-      {terms:["gdp","gni","remittances"]}
+      {terms:["push-pull","intervening-opportunity","distance-decay","gravity-model","ravensteins-laws","step-migration","rural-urban-migration","counterurbanization"]}
     ]}
    ],
    try:[
-    {id:"e2u7-l5-x7", after:2, type:"mcq", q:"The UN’s 2026 report found that 36% of the 139 assessable SDG targets were on track or making moderate progress, and 15% had gone backwards. Which conclusion does that support?", options:[
-      {t:"About a third are progressing well enough; most are not", ok:true, why:"Correct. 36% on track or moderate leaves 64% moving too slowly or going backwards."},
-      {t:"36% of the world’s people have reached the goals", why:"The figures are about targets, not people."},
-      {t:"All 169 targets were measured, and most of them have been met", why:"Only 139 of 169 could be assessed, and only 36% were on track or making moderate progress; 15% had gone backwards."},
-      {t:"The SDGs have been abandoned", why:"Slow progress isn’t abandonment: the goals remain the agreed framework to 2030."}
-    ]},
-    {id:"e2u7-l5-x6", after:3, type:"spot", q:"Tap the mistakes in this explainer.", ask:"is a mistake", parts:[
-      "“",
-      {t:"The Sustainable Development Goals, 17 goals adopted in 2015,", flag:false, why:"Correct: adopted on September 25, 2015."},
-      " ",
-      {t:"apply only to poor countries.", flag:true, why:"The SDGs are universal: they apply to every country. That was a key difference from the MDGs."},
-      " ",
-      {t:"In 1970 the UN set a target for rich countries to give 0.7% of their national income in aid,", flag:false, why:"Correct: a General Assembly resolution of 1970."},
-      " ",
-      {t:"and most of them now meet it.", flag:true, why:"Only a handful do: four OECD donors met it in 2025 according to preliminary OECD data."},
-      " ",
-      {t:"The Bretton Woods conference of 1944 created the WTO.", flag:true, why:"Bretton Woods created the IMF and the World Bank. The WTO began in 1995, growing out of GATT (1947)."},
-      " ",
-      {t:"IMF loans usually come with policy conditions.", flag:false, why:"Correct: this is called conditionality."},
-      "”"
-    ]},
-    {id:"e2u7-l5-x4", after:3, type:"match", q:"Match each institution with its main job.", pairs:[
-      ["International Monetary Fund","Lends to countries that can’t pay for imports or defend their currency, and watches the world economy","The IMF deals with financial stability and balance-of-payments crises."],
-      ["World Bank","Finances long-term development projects, with grants and cheap loans for the poorest","The Bank, through the IBRD and IDA, focuses on development."],
-      ["World Trade Organization","Sets trade rules and settles trade disputes between members","The WTO, since 1995, runs the rules that began with GATT."],
-      ["UNCTAD","A UN body on trade and development created in 1964 to voice developing countries’ concerns","Raúl Prebisch was its first Secretary-General."],
-      ["OECD Development Assistance Committee","Defines what counts as official development assistance and reports donors’ figures","Its definition and data are the standard source for aid statistics."]
-    ]},
-    {id:"e2u7-l12-x1", after:3, type:"number", q:"Invented figures. A donor’s gross national income is US$400 billion. How much aid, in billions of US dollars, would it need to give to meet the 0.7% target exactly?", answer:2.8, tol:0.01, unit:"billion US$", why:"0.7% = 0.7 ÷ 100 = 0.007. Then 0.007 × 400 = **US$2.8 billion**.", wrongs:[
-      {v:280, tol:0.5, why:"That multiplies by 0.7 instead of 0.7%. Divide 0.7 by 100 first: 0.007 × 400 = 2.8."},
-      {v:28, tol:0.05, why:"That uses 7% (0.07). The target is 0.7%, ten times smaller: 0.007 × 400 = 2.8."},
-      {v:0.28, tol:0.005, why:"That uses 0.07% (0.0007). 0.7% is 0.007, so 0.007 × 400 = 2.8."}
-    ], hint2:"Turn 0.7% into a decimal by dividing by 100, then multiply by the GNI."},
-    {id:"e2u7-l12-x2", after:4, type:"explain", q:"A news headline says: “Aid hits a record low.” Using this lesson, explain what you would check before accepting the headline, and why remittances and taxes matter to the story.", size:"3–5 sentences", model:"I would check whether the figure is in real terms, adjusted for prices and exchange rates, so that years can be compared fairly. I would check whether it is preliminary, because early figures are revised. I would also check what is being measured: the total in dollars, or aid as a share of donors’ GNI, which was about 0.26% in 2025. Finally, aid is only one source of development money. Taxes and remittances are often larger, so a fall in aid matters most in countries that depend on it heavily.", points:["Checks whether the figure is in real terms", "Checks whether it is preliminary", "Checks what is measured: the total or the share of GNI", "Says aid is one source among others, such as taxes and remittances"]}
+    {id:"e2u7-l9-x1", after:2, type:"sort", q:"Classify each part of Mei’s decision to move.", buckets:["Push factor","Pull factor","Intervening obstacle","Intervening opportunity"], items:[
+      {t:"Her factory in the home town closed.", b:0, why:"Losing work pushes her to leave."},
+      {t:"A friend says nurses are needed in a coastal city.", b:1, why:"Work at the destination pulls her."},
+      {t:"Moving to the coastal city needs a work permit she doesn’t have.", b:2, why:"Rules between origin and destination make moving harder."},
+      {t:"A hospital in a closer city offers her a job first.", b:3, why:"A good chance nearer home can stop a longer move."},
+      {t:"Her home town has frequent floods.", b:0, why:"A hazard at the origin is a push."},
+      {t:"The bus to the coast costs two weeks’ pay.", b:2, why:"Cost is an obstacle between the places."}]},
+    {id:"e2u7-l9-x2", after:3, type:"number", q:"Using the gravity score population ÷ distance², compare City P (3 million people, 150 km away) and City Q (12 million people, 600 km away). How many times larger is P’s score than Q’s?", answer:4, tol:0.01, unit:"times", why:"P: 3,000,000 ÷ (150 × 150) = 3,000,000 ÷ 22,500 ≈ 133.3. Q: 12,000,000 ÷ (600 × 600) = 12,000,000 ÷ 360,000 ≈ 33.3. 133.3 ÷ 33.3 = **4**.", wrongs:[{v:0.25, tol:0.01, why:"You divided Q by P. The question asks how many times larger P’s score is."},{v:1, tol:0.01, why:"You divided by distance, not distance squared. Then both give 20,000, a ratio of 1. Square the distance first."}], hint2:"Square each distance before dividing."},
+    {id:"e2u7-l9-x3", after:3, type:"mcq", q:"Many people move between Pacific Island countries and cities in New Zealand and Australia, thousands of kilometers away. How does this fit distance decay?", options:[
+      {t:"Distance decay is a tendency. Networks, history and jobs can make strong long corridors.", ok:true, why:"Right. Distance decay describes the usual pattern; strong links can overcome distance."},
+      {t:"It proves distance decay is false.", why:"One strong corridor does not erase the general pattern that most moves are short."},
+      {t:"It shows that islands have no internal migration.", why:"Island countries also have internal moves, such as from outer islands to the capital."},
+      {t:"Distance decay only applies to the movement of goods and trade, never to people moving to new homes, so it says nothing here.", why:"It applies to many kinds of interaction, including migration."}]},
+    {id:"e2u7-l9-x4", after:4, type:"match", q:"Match each modern observation to the Ravenstein idea it supports.", pairs:[
+      ["Internal migrants far outnumber international migrants","Most migrants move short distances","Short moves are the most common."],
+      ["A village family moves to a nearby town, and later to the capital","Migration often happens in steps","This is step migration."],
+      ["Many people who moved to a city later return to their home region","Each stream produces a counter-stream","Flows go both ways."],
+      ["International migrants concentrate in a few global cities","Long-distance migrants tend to go to big cities","Large centers attract people from far away."]]},
+    {id:"e2u7-l9-x5", after:5, type:"mcq", q:"In a high-income country, a census shows people leaving a big city for small towns 100–200 km away, while the city center also gains young residents. What is the best description?", options:[
+      {t:"Counterurbanization at the same time as growth in the city center.", ok:true, why:"Right. Both can happen together: some people leave for smaller places while others move into the center."},
+      {t:"Rural–urban migration.", why:"The movement described is from a big city to small towns, the opposite direction."},
+      {t:"Proof that the city is dying.", why:"The center is gaining residents. Counterurbanization does not mean a city is emptying."},
+      {t:"International migration.", why:"All the moves described are inside one country."}]},
+    {id:"e2u7-l9-x6", after:5, type:"explain", q:"Explain to a friend why most migrants move only a short distance, using at least two ideas from the lesson.", size:"3–5 sentences", model:"Moving farther usually costs more money and time, and people know less about distant places, so the number of migrants falls as distance grows. This is called distance decay. Ravenstein noticed the same pattern in British census data in the 1880s, and it still holds: internal migrants far outnumber international ones. A good opportunity nearer home, called an intervening opportunity, can also stop people from going farther. Long moves do happen where networks or big cities make them easier.", points:["Names distance decay or explains cost and knowledge","Mentions Ravenstein or the internal vs international numbers","Mentions intervening opportunities or obstacles","Notes that networks or big cities can create exceptions"]}
    ],
-   apply:{intro:"Read real development data. These sites are free and need no account.", tasks:[
-     {t:"Read one SDG with data", how:["Open the UN SDG site (sdgs.un.org) or the UN statistics SDG report pages (unstats.un.org/sdgs).","Choose one goal that interests you.","Find one indicator for your region or country and its trend over time.","Note the source and year of the figure."], write:"Goal… Indicator… Value and year… Trend… Source…"},
-     {t:"Check one donor’s aid", how:["Search for “OECD ODA” plus a donor country’s name, or open the OECD’s official development assistance page (oecd.org).","Find its latest aid as a share of GNI.","Compare it with the 0.7% target, and note whether the figure is preliminary."], write:"Donor… Aid as % of GNI… Year… Preliminary or final… Above or below 0.7%…"}
-   ], proof:"One SDG indicator with its source and year. One donor’s aid share compared with the 0.7% target."},
-   read:[
-     {book:"eir", where:"Chapter 10 “Global Poverty and Wealth” (James Arvanitakis & David J. Hornsby)", note:"Read it after this lesson: it adds the debates about measuring poverty."},
-     {book:"ospol", where:"Section 16.6 “Considering Poverty, Inequality, and the Environmental Crisis”", note:"A gentle overview of poverty and development."}
-   ]
-  }
+   apply:{intro:"These tasks use maps and official data. You don’t need to describe your own moves or share where you live.",
+    tasks:[
+     {t:"Map one migration corridor", how:["Choose a well-known migration corridor between two countries or two regions of one country.","Find it on an online map and measure the distance.","Note the push and pull factors given in one reliable source, and whether distance decay seems to hold."], write:"Corridor… distance… push factors… pull factors… does distance decay help explain it?…"},
+     {t:"Test distance decay with real data", how:["Many statistics offices publish tables of internal moves between regions. Find one for any country.","Pick one origin region and list the three destinations with the most arrivals from it.","Check whether they are among the nearest regions, and explain any exception."], write:"Country… origin… top three destinations… nearest? exceptions and why…"}
+    ],
+    proof:"Notes on one corridor with distance, factors and a judgment about distance decay. A small table of moves from one region, with a comment on whether nearby places receive the most migrants."},
+   read:[{book:"hgeog", where:"Chapter 3 “Migration”, sections 3.2 “Definitions and Data” and 3.3 “Global, National, Regional, and Local Patterns”", note:"Read them after this lesson for the textbook’s view of migration patterns at several scales."}],
+   sources:[{t:"UN DESA Population Division (2025), International Migrant Stock 2024: Key facts and figures (advance unedited version)", url:"https://www.developmentaid.org/api/frontend/cms/file/2025/07/undesa_pd_2025_intlmigstock_2024_key_facts_and_figures_advance-unedited.pdf"},{t:"UNDP (2009), Human Development Report 2009: Overcoming Barriers: Human Mobility and Development", url:"https://hdr.undp.org/content/human-development-report-2009"},{t:"de Haas, H. (2021), A theory of migration: the aspirations-capabilities framework, Comparative Migration Studies 9(1)", url:"https://doi.org/10.1186/s40878-020-00210-4"},{t:"Barnes, T. J. (2004), A paper related to everything but more related to local things, Annals of the Association of American Geographers 94(2)", url:"https://blogs.ubc.ca/trevorbarnes/files/2015/01/PAPER_Paper_related_to_everything.pdf"},{t:"Pohl, J. O. (2000), Stalin’s genocide against the “Repressed Peoples”, Journal of Genocide Research 2(2)", url:"https://www.gwern.net/doc/history/2000-pohl.pdf"},{t:"National Bureau of Statistics of China (May 11, 2021), Main Data of the Seventh National Population Census", url:"https://www.stats.gov.cn/english/PressRelease/202105/t20210510_1817185.html"},{t:"Dorrell, D. & Henderson, J. P. (n.d.), Introduction to Human Geography, section 3.3 “Global, National, Regional, and Local Patterns”, University of North Georgia Press, CC BY open textbook (LibreTexts copy)", url:"https://socialsci.libretexts.org/Bookshelves/Geography_(Human)/Introduction_to_Human_Geography_(Dorrell_and_Henderson)/03%3A_Migration/3.03%3A_Global_National_Regional_and_Local_Patterns"},{t:"Piché, V. (2013), Contemporary migration theories as reflected in their founding texts, Population (English edition) 68(1)", url:"https://muse.jhu.edu/article/515516"},{t:"Champion, A. G. (1994), Population change and migration in Britain since 1981: evidence for continuing deconcentration, Environment and Planning A 26(10)", url:"https://doi.org/10.1068/a261501"},{t:"Chan, K. W. (2021), China’s hukou system and migrant integration, KNOMAD Policy Brief 16, World Bank", url:"https://documents1.worldbank.org/curated/en/099602108162412425/pdf/IDU-d5869799-d4e1-4013-b821-7feee15cb1e7.pdf"}]
+  },
+  /* ===================== LESSON 10 · Urbanization ===================== */
+  {id:"e2u7-l10", title:"Urbanization: what counts as a city, and how cities grow", minutes:85,
+   hook:{q:"Using countries’ own definitions, the UN finds that about 58% of the world’s people were urban in 2025. Using one common international method, what share lived in cities or towns?", options:["About 30%","About 58%: the same","About 81%","About 99%"], answer:2, reveal:"**About 81%.** The UN’s World Urbanization Prospects 2025 used a single method for every country for the first time. It found 45% of people in cities and 36% in towns. Adding up countries’ own definitions gives only 58% urban. Same world, different definitions. This lesson explains why “urban” is so hard to define, and how cities grow."},
+   goals:[
+     "Explain why countries define “urban” differently, with examples",
+     "Describe the Degree of Urbanization method and the UN’s 2025 figures, with their source",
+     "Describe megacities and where they are, and explain the three sources of urban growth",
+     "Explain primate cities and the rank-size rule, and calculate with the rule"
+   ],
+   learn:[
+    {h:"A city built in one lifetime", body:[
+      {lead:"In 1980, the government of China chose a small border town for an experiment."},
+      "The town was Shenzhen, across the river from Hong Kong. The government made it one of China’s first Special Economic Zones, where foreign companies could invest and build factories under special rules.",
+      "At the time, it was a largely rural area of small villages. Then factories, offices and housing spread across those villages, and young workers came from all over China.",
+      "China’s 2020 census counted about 17.6 million people in Shenzhen. In about 40 years, a group of villages had become one of the largest cities in the world.",
+      "Shenzhen’s growth came from all three sources that this lesson explains: people moving in, children born to them, and villages that became part of the city."
+    ]},
+    {h:"What counts as urban?", body:[
+      {lead:"Is a place of 3,000 people a town or a village? The answer depends on the country you ask."},
+      "[[urbanization|Urbanization]] is the growth in the share of a population living in towns and cities. Unit 4 of the Social Science Primers introduced it. To measure it, each country needs a definition of “urban”, and those definitions differ a lot.",
+      {table:[["Country","Urban means (simplified)"],["Denmark","A settlement of at least 200 people"],["Argentina","A settlement of at least 2,000 people"],["India","A town with a municipal government, or a place with at least 5,000 people, density of at least 400 per km², and at least 75% of male workers outside farming"],["Japan","Cities (shi) of at least 50,000 people, in the UN’s list of national definitions"],["Some other countries","Places named urban by government decision, whatever their size"]]},
+      "So a place of 3,000 people is urban in Denmark and Argentina but not in India or Japan. When we add up national figures, we add up different things. Comparisons between countries can mislead.",
+      {warn:"Before comparing two countries’ urban shares, check how each one defines “urban”. A small difference in the threshold can move millions of people from “rural” to “urban”."}
+    ]},
+    {h:"A common yardstick: the Degree of Urbanization", body:[
+      "In March 2020 the UN Statistical Commission approved one method for comparing countries: the **[[degree-of-urbanization|Degree of Urbanization]]**. Six bodies built it together: the European Commission, the FAO, the ILO, the OECD, UN-Habitat and the World Bank.",
+      "The method lays a grid of 1 km² cells over the whole world and counts people in each cell from census data and satellite images. Then:",
+      {list:["**Cities**: groups of touching cells, each with at least 1,500 people per km², with at least 50,000 people in total.","**Towns and semi-dense areas**: groups of cells with at least 300 people per km² and at least 5,000 people in total.","**Rural areas**: mostly cells with fewer than 300 people per km²."]},
+      {fig:'<svg viewBox="0 0 340 300"><text x="170" y="20" text-anchor="middle">World population, 2025</text><text class="s" x="90" y="44" text-anchor="middle">Degree of Urbanization</text><text class="s" x="250" y="44" text-anchor="middle">National definitions</text><rect class="d-rose" x="50" y="56" width="80" height="99" stroke-width="2"/><text x="90" y="104" text-anchor="middle">Cities</text><text class="s" x="90" y="122" text-anchor="middle">45%</text><rect class="d-gold" x="50" y="155" width="80" height="79" stroke-width="2"/><text x="90" y="192" text-anchor="middle">Towns</text><text class="s" x="90" y="210" text-anchor="middle">36%</text><rect class="d-sage" x="50" y="234" width="80" height="42" stroke-width="2"/><text class="s" x="90" y="259" text-anchor="middle">Rural 19%</text><rect class="d-lup" x="210" y="56" width="80" height="128" stroke-width="2"/><text x="250" y="114" text-anchor="middle">Urban</text><text class="s" x="250" y="132" text-anchor="middle">58%</text><rect class="d-sage" x="210" y="184" width="80" height="92" stroke-width="2"/><text x="250" y="226" text-anchor="middle">Rural</text><text class="s" x="250" y="244" text-anchor="middle">42%</text><text class="s" x="170" y="294" text-anchor="middle">Source: UN DESA, World Urbanization Prospects 2025</text></svg>', alt:"Two stacked bars for the world’s population in 2025. The left bar, using the Degree of Urbanization, shows cities 45%, towns 36% and rural areas 19%. The right bar, adding up national definitions, shows urban 58% and rural 42%.", cap:"The same world measured two ways. Cities plus towns make 81% under the common method."},
+      "The common method makes countries comparable. Critics note that it counts people by density, not by what they do: a dense farming area may count as a town. Many countries keep their own definition for national planning and use the common one for international comparison. Both have uses."
+    ]},
+    {h:"How fast, and where", body:[
+      "In 1950, when the world had about 2.5 billion people, about **20%** lived in cities. By 2025, under the common method, cities held **45%** of the world’s 8.2 billion people (WUP 2025).",
+      "There were about **12,000 cities** in 2025. Most are not huge: 96% had fewer than 1 million people, and 81% had fewer than 250,000. Towns were the most common type of settlement in 71 countries. Rural areas were the most common type in 62 countries, down from 116 in 1975.",
+      "Patterns differ by region. Latin America and the Caribbean, Northern America and Europe are highly urban. Asia has the most city dwellers and most megacities. Sub-Saharan Africa has the fastest-growing towns and cities, and is the only region where rural populations have still grown substantially in recent years. The UN projects that two-thirds of the world’s population growth to 2050 will be in cities, and the rest in towns.",
+      "Not all cities grow. More than 3,000 cities shrank between 2015 and 2025, according to WUP 2025, many of them in China and India, but also in Europe, Japan and elsewhere. Causes include low fertility, the loss of industries and people moving to bigger centers."
+    ]},
+    {h:"Megacities", body:[
+      "A **[[megacity]]** is a metropolitan area with 10 million or more people. Their number rose from **8 in 1975 to 33 in 2025**, and **19** of the 33 are in Asia (WUP 2025).",
+      {table:[["Largest cities, 2025 (WUP 2025)","Population"],["Jakarta, Indonesia","nearly 42 million"],["Dhaka, Bangladesh","about 37 million"],["Tokyo, Japan","about 33 million"]]},
+      "Cairo was the only city outside Asia in the top ten. The UN projects 37 megacities by 2050. Among those on track to pass 10 million are Addis Ababa (Ethiopia), Dar es Salaam (Tanzania), Hajipur (India) and Kuala Lumpur (Malaysia).",
+      {ex:"Older UN lists put Tokyo first. In WUP 2025, Jakarta and Dhaka are larger. Did Jakarta suddenly grow by millions? No. The new method draws each city’s edge where dense settlement ends on the grid, not where the city’s legal boundary is. Jakarta’s dense built-up area spreads far beyond the city government’s borders, so the new method counts many more people.\nLesson: a city ranking depends on where the boundary is drawn. Always check the method.", label:"Example: why the ranking changed"}
+    ]},
+    {h:"Where urban growth comes from", body:[
+      "Cities grow in three ways:",
+      {ol:["**Natural increase**: more births than deaths among people already living in the city.","**Migration**: people moving in from rural areas, other cities or abroad, minus people leaving.","**Reclassification**: villages near a growing city become dense enough, or are officially named urban. Their people are now counted as urban, though they never moved."]},
+      {ex:"A city had 2,000,000 people at the start of a decade and 2,600,000 at the end.\nNatural increase: 280,000.\nNet migration: 220,000.\nReclassified suburbs: 100,000.\nCheck: 280,000 + 220,000 + 100,000 = 600,000.\nShares of growth: natural increase 280 ÷ 600 ≈ **47%**. Migration ≈ **37%**. Reclassification ≈ **17%**.\nIn many fast-growing cities today, natural increase adds about as much as migration, or more.", label:"Example: splitting urban growth"},
+      "This matters for policy. If a city grows mainly from its own births, stopping migration will not stop growth. Housing, schools and clinics are needed either way.",
+      "In Shenzhen (see the opening), all three worked together. Migrants arrived and had children, and old villages were absorbed by the growing city and counted as urban."
+    ]},
+    {h:"City systems: primate cities and the rank-size rule", body:[
+      "Geographers also compare the cities of one country with each other. In 1939 the geographer Mark Jefferson described the **[[primate-city|primate city]]**. This is a main city that is far larger than any other city in the country. It dominates the economy and politics. Bangkok in Thailand and Lima in Peru are often given as examples.",
+      "In other countries, city sizes follow a smoother pattern, called the **[[rank-size-rule|rank-size rule]]**: the city ranked *n* is about 1/*n* the size of the largest city. So the second city is about half the size of the first, and the third about a third.",
+      {ex:"The largest city of a country has 9 million people.\nRank-size rule: 2nd ≈ 9 ÷ 2 = 4.5 million; 3rd ≈ 9 ÷ 3 = 3 million; 4th ≈ 9 ÷ 4 = 2.25 million.\nIf the real second city has only 1 million people, the largest city is about 9 times the second, far more than the rule expects. That suggests a primate city pattern.", label:"Example: rank-size"},
+      "Neither pattern is “right”. Primate cities often grew as the centers of colonial administration and trade, or because government and investment were concentrated in the capital. A more balanced system can spread jobs and services, but it depends on history, transport and how power is shared between regions."
+    ]},
+    {h:"Where you’ll see this", body:[
+      {table:[["Where","What it shows"],["**Google Earth’s time-lapse**","A free tool that plays satellite images going back several decades. You can watch cities such as Shenzhen, Lagos or Las Vegas spread across the land."],["**GHSL city data**","International agencies publish free grid data on cities, towns and rural areas, using the Degree of Urbanization."],["**Population figures in apps**","A map app or website may give a city’s population for the city government’s area, or for the whole built-up area. The two can differ by millions."]]}
+    ]},
+    {h:"Common misconceptions", body:[
+      {table:[["Misconception","Closer to the truth"],["“Urban” means the same thing everywhere.","Countries use different rules. Only a common method lets us compare them."],["Most city dwellers live in megacities.","Most cities are small: 96% of cities had fewer than 1 million people in 2025."],["Cities grow only because rural people move in.","Natural increase and reclassification also add many people."],["Tokyo is still the world’s largest city by every measure.","Under WUP 2025’s method, Jakarta and Dhaka are larger. Rankings depend on how boundaries are drawn."]]}
+    ]},
+    {h:"Key terms", body:[
+      {terms:["urbanization","degree-of-urbanization","megacity","rural-urban-migration","primate-city","rank-size-rule"]}
+    ]}
+   ],
+   try:[
+    {id:"e2u7-l10-x1", after:1, type:"mcq", q:"Country E counts any settlement of 2,000 people as urban. Country F needs 50,000. Both report “60% urban”. What can you conclude?", options:[
+      {t:"Not much: the same percentage describes different things, so the two are not directly comparable.", ok:true, why:"Right. Under E’s threshold, many small places count as urban; under F’s, only large ones do."},
+      {t:"The two countries are equally urban.", why:"They use different definitions, so equal percentages don’t show equal urbanization."},
+      {t:"Country E is more urban, because its lower threshold shows that more of its people live in cities and towns.", why:"A lower threshold makes the share look higher; it doesn’t make the country more urban by a common measure."},
+      {t:"One of the countries must have made an error.", why:"Both may be correct by their own definitions. That is the problem with comparing them."}]},
+    {id:"e2u7-l10-x2", after:2, type:"sort", q:"Under the Degree of Urbanization, how would each place be classified?", buckets:["City","Town or semi-dense area","Rural area"], items:[
+      {t:"80,000 people in touching cells, each with 3,000 people per km²", b:0, why:"Over 1,500 per km² and over 50,000 in total: a city."},
+      {t:"12,000 people in touching cells with 600 people per km²", b:1, why:"Over 300 per km² and over 5,000 in total, but not dense or large enough for a city."},
+      {t:"Farms and hamlets with 40 people per km²", b:2, why:"Below 300 per km²: rural."},
+      {t:"30,000 people in cells with 2,000 people per km²", b:1, why:"Dense enough for a city, but fewer than 50,000 people in total, so a town."},
+      {t:"2 million people in a dense metropolitan area", b:0, why:"Dense and large: a city."}]},
+    {id:"e2u7-l10-x3", after:4, type:"mcq", q:"According to the UN’s World Urbanization Prospects 2025, which statement is accurate?", options:[
+      {t:"The number of megacities rose from 8 in 1975 to 33 in 2025, and 19 are in Asia.", ok:true, why:"Right. These are WUP 2025 figures."},
+      {t:"Most of the world’s 12,000 cities have more than 1 million people, and most city dwellers live in megacities.", why:"96% of cities had fewer than 1 million people in 2025."},
+      {t:"Tokyo is the world’s most populous city.", why:"Under the new method, Jakarta (nearly 42 million) and Dhaka are larger than Tokyo (33 million)."},
+      {t:"No cities shrank between 2015 and 2025.", why:"More than 3,000 cities shrank in that decade."}]},
+    {id:"e2u7-l10-x4", after:5, type:"number", q:"A city grew from 5.0 to 6.0 million in ten years. Natural increase added 450,000 people, reclassification added 150,000, and the rest came from net migration. What share of the growth came from net migration, in percent?", answer:40, tol:0.5, unit:"%", why:"Total growth = 6.0 − 5.0 = 1.0 million. Migration = 1,000,000 − 450,000 − 150,000 = 400,000. Share = 400,000 ÷ 1,000,000 × 100 = **40%**.", wrongs:[{v:8, tol:0.2, why:"You divided migration by the starting population (400,000 ÷ 5,000,000). The question asks for a share of the growth."},{v:45, tol:0.2, why:"45% is the share from natural increase. Subtract both other parts from the total to find migration."},{v:55, tol:0.2, why:"You subtracted only natural increase. Reclassification must be subtracted too."}], hint2:"First find the total growth, then subtract natural increase and reclassification."},
+    {id:"e2u7-l10-x5", after:6, type:"number", q:"A country’s largest city has 12 million people. Using the rank-size rule, how many people would the 3rd-largest city be expected to have, in millions?", answer:4, tol:0.01, unit:"million", why:"Rank-size rule: city of rank *n* ≈ largest ÷ *n*. 12 ÷ 3 = **4 million**.", wrongs:[{v:36, tol:0.1, why:"You multiplied by the rank. The rule divides by it."},{v:6, tol:0.01, why:"That is the expected size of the 2nd city (12 ÷ 2)."}], hint2:"Divide the largest city’s population by the rank."},
+    {id:"e2u7-l10-x6", after:6, type:"explain", q:"A headline says, “Over half the world is now urban.” Another says, “Four in five people live in cities or towns.” Explain how both can be based on UN figures for 2025.", size:"3–4 sentences", model:"The two headlines use different definitions of urban. Adding up each country’s own definition, the UN finds about 58% of people urban in 2025. Using the common Degree of Urbanization method, it finds 45% in cities and 36% in towns, which is 81% together. Because countries’ thresholds differ, the common method gives a different, comparable answer. A careful reader checks which definition a figure uses.", points:["Says the figures use different definitions","Gives 58% for national definitions","Gives 45% cities plus 36% towns (81%) for the common method","Says to check the definition"]}
+   ],
+   apply:{intro:"These tasks use official definitions and UN data. You don’t need to say where you live.",
+    tasks:[
+     {t:"Find a country’s definition of urban", how:["Choose a country. Find how its statistics office defines an urban area. Search for “urban definition” and the office’s name.","Note the threshold or rule.","Compare it with the Degree of Urbanization’s city and town thresholds."], write:"Country… national definition… how it differs from the common method…"},
+     {t:"Look up one city in World Urbanization Prospects", how:["Open the UN World Urbanization Prospects 2025 data (population.un.org/wup).","Find one city from any region and its population in 1975, 2025 and 2050.","Note whether it is, or will become, a megacity."], write:"City… 1975… 2025… 2050… megacity? when…"},
+     {t:"Test the rank-size rule", how:["Find the populations of the five largest cities in one country (with source and year).","Calculate what the rank-size rule predicts for ranks 2–5.","Decide whether the country has a primate city."], write:"Country… cities and populations… rule’s predictions… primate city? why…"}
+    ],
+    proof:"One national definition of urban compared with the common method. One city’s past, present and projected population. A rank-size comparison for five cities with a judgment about primacy."},
+   read:[{book:"hgeog", where:"Chapter 12 “Human Settlements”, section 12.3 “Urbanization”", note:"Read it after this lesson. It covers the history of cities, primate cities and the rank-size rule. Its urban share (54% in 2017) uses national definitions."}],
+   sources:[{t:"UN DESA Population Division (2025), World Urbanization Prospects 2025: Summary of Results", url:"https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2024_key_messages_wup_2025.pdf"},{t:"European Commission, FAO, ILO, OECD, UN-Habitat & World Bank (2021), Applying the Degree of Urbanisation: a methodological manual to define cities, towns and rural areas for international comparisons", url:"https://unstats.un.org/unsd/statcom/52nd-session/documents/BG-4a-DEGURBA_Manual-E.pdf"},{t:"Menashe-Oren, A. & Bocquier, P. (2021), Urbanization is no longer driven by migration in low- and middle-income countries (1985–2015), Population and Development Review 47(3)", url:"https://doi.org/10.1111/padr.12407"},{t:"United Nations Statistics Division (2023), Demographic Yearbook 2023, notes to table 6: national definitions of urban", url:"https://unstats.un.org/unsd/demographic-social/products/dyb/documents/dyb2023/Notes06.pdf"},{t:"Shenzhen Municipal Government, Shenzhen Government Online: city profile", url:"https://www.sz.gov.cn/en_szgov/aboutsz/profile/content/post_12542766.html"},{t:"Shenzhen Municipal Government (2021), Shenzhen’s population in 2020 stood at 17.56 million (seventh census)", url:"https://www.sz.gov.cn/en_szgov/news/latest/content/post_8771774.html"},{t:"Hutchison, R. (ed.) (2010), Primate city, Encyclopedia of Urban Studies, SAGE", url:"https://sk.sagepub.com/ency/edvol/embed/urbanstudies/chpt/primate-city"},{t:"Statistics Denmark, Urban areas: statistical presentation (definition: at least 200 inhabitants)", url:"https://www.dst.dk/en/Statistik/dokumentation/documentationofstatistics/urban-areas/statistical-presentation"},{t:"UN News (Nov 2025), Cities now home to nearly half of humanity (World Urbanization Prospects 2025)", url:"https://news.un.org/en/story/2025/11/1166395"}]
+  },
+  /* ===================== LESSON 11 · Inside cities ===================== */
+  {id:"e2u7-l11", title:"Inside cities: models, suburbs, informal settlements and gentrification", minutes:90,
+   hook:{q:"The UN’s Sustainable Development Goals Report 2026 counts city dwellers who lived in slums or informal settlements in 2024. About how many were there?", options:["About 10 million, about one in five hundred urban residents","About 100 million, about one in fifty urban residents","About 1.16 billion, about one in four urban residents","Almost 4 billion, the great majority of urban residents"], answer:2, reveal:"**About 1.16 billion, or about 24.8% of urban residents.** These are neighborhoods where homes lack one or more basics: safe water, sanitation, durable walls, enough space or secure rights to stay. They are also places where people work, raise families and build communities. This lesson looks at how cities are organized inside, and who decides what happens to neighborhoods."},
+   goals:[
+     "Describe the concentric zone, sector and multiple nuclei models and explain what each simplifies",
+     "Explain how cities in different regions differ from these models",
+     "Describe suburbs, sprawl and informal settlements accurately and with respect. Name the governments behind forced evictions and segregation, where the record shows it",
+     "Explain gentrification and present the arguments and evidence on more than one side"
+   ],
+   learn:[
+    {h:"A map on a museum floor", body:[
+      {lead:"On February 11, 1966, the apartheid government of South Africa, through its minister P. W. Botha, declared District Six, a lively neighborhood in central Cape Town, a “white” area."},
+      "People of many backgrounds and religions lived there side by side. Under the Group Areas Act, those not classified as white were ordered to leave.",
+      "Over the following years the government moved them, by force where they refused, to townships on the Cape Flats, many kilometers away. Government bulldozers knocked down their homes. By 1982, more than 60,000 people had been moved.",
+      "For years, most of the cleared land stayed empty. Today the District Six Museum, which opened in the 1990s, keeps the residents’ memories. On its floor is a large map of the old streets, where former residents have written in where their homes once stood.",
+      "This lesson looks at how cities are arranged inside, and asks a geographer’s question with a historian’s care: who decided?"
+    ]},
+    {h:"The city center and the first models", body:[
+      {lead:"Every city is different. But many share a pattern: offices in the middle, homes around them, factories along rivers and railways."},
+      "Most older cities have a **[[central-business-district|central business district]]** (CBD): the oldest commercial core, where transport routes meet and land is most expensive. Around it, land uses change with distance and access.",
+      "In the 1920s, researchers at the University of Chicago tried to describe this pattern. In 1925, **Ernest Burgess** proposed the **[[concentric-zone-model|concentric zone model]]**: rings around the CBD. Next to the center was a “zone in transition” with older housing and small factories; then working-class homes; then better-off residential areas; and on the edge, commuters’ homes.",
+      "In 1939, **Homer Hoyt** proposed the **[[sector-model|sector model]]**. Studying many US cities, he found that land uses spread out in wedges along transport routes. A high-income wedge, for example, tends to grow outward in one direction, away from industry.",
+      {fig:'<svg viewBox="0 0 340 330"><text x="85" y="18" text-anchor="middle">Concentric zones</text><text x="255" y="18" text-anchor="middle">Sectors</text><circle class="d-sage" cx="85" cy="105" r="78" stroke-width="2"/><circle class="d-gold" cx="85" cy="105" r="60" stroke-width="2"/><circle class="d-lup" cx="85" cy="105" r="42" stroke-width="2"/><circle class="d-rose" cx="85" cy="105" r="24" stroke-width="2"/><circle class="d-panel" cx="85" cy="105" r="10" stroke-width="2"/><text class="s" x="85" y="109" text-anchor="middle">1</text><text class="s" x="85" y="92" text-anchor="middle">2</text><text class="s" x="85" y="76" text-anchor="middle">3</text><text class="s" x="85" y="58" text-anchor="middle">4</text><text class="s" x="85" y="40" text-anchor="middle">5</text><circle class="d-panel" cx="255" cy="105" r="78" stroke-width="2"/><path class="d-rose" d="M255 105 L255 27 A78 78 0 0 1 322 66 Z" stroke-width="2"/><path class="d-sage" d="M255 105 L322 66 A78 78 0 0 1 322 144 Z" stroke-width="2"/><path class="d-gold" d="M255 105 L322 144 A78 78 0 0 1 216 173 Z" stroke-width="2"/><path class="d-lup" d="M255 105 L216 173 A78 78 0 0 1 216 37 Z" stroke-width="2"/><path class="d-sage" d="M255 105 L216 37 A78 78 0 0 1 255 27 Z" stroke-width="2"/><circle class="d-panel" cx="255" cy="105" r="12" stroke-width="2"/><text class="s" x="255" y="109" text-anchor="middle">1</text><text class="s" x="282" y="58" text-anchor="middle">I</text><text class="s" x="302" y="109" text-anchor="middle">3</text><text class="s" x="262" y="150" text-anchor="middle">4</text><text class="s" x="214" y="109" text-anchor="middle">5</text><text class="s" x="240" y="50" text-anchor="middle">3</text><rect class="d-panel" x="10" y="200" width="320" height="124" rx="8" stroke-width="1"/><text class="s" x="22" y="222">1 central business district (CBD)</text><text class="s" x="22" y="242">2 zone in transition: old housing, small industry</text><text class="s" x="22" y="262">3 working-class housing</text><text class="s" x="22" y="282">4 middle-class housing</text><text class="s" x="22" y="302">5 high-income or commuter housing</text><text class="s" x="22" y="318">I industry along a railway or river (sectors)</text></svg>', alt:"Two simple city models. On the left are five rings around the center, numbered 1 to 5. They are the central business district, the zone in transition, working-class homes, middle-class homes and commuter homes. On the right, wedges spread out from the central business district. One wedge is industry along a railway or river. The others are working-class, middle-class and high-income homes.", cap:"Two classic models of the city, from Chicago in 1925 and US cities in 1939. Both are simplified."}
+    ]},
+    {h:"More centers, and cities beyond North America", body:[
+      "In 1945, **Chauncy Harris and Edward Ullman** proposed the **[[multiple-nuclei-model|multiple nuclei model]]**. A large city, they argued, grows around several centers at once: a port, a university, an airport, an old town that was swallowed up. Later, US writers used the term **edge cities** for large office and shopping centers that grew far from the old downtown.",
+      "These models came from US cities of the early 1900s. Cities elsewhere often differ:",
+      {list:["**Latin America.** Ernest Griffin and Larry Ford made a model in 1980. It has a strong CBD and a “spine” of shops and wealthy homes along one main avenue. Poorer, self-built neighborhoods are on the edge. So the wealthy often live near the center and the poor at the edge. This is the opposite of Burgess’s Chicago.","**Europe.** Many old European cities kept dense historic centers where better-off people live, and some built large social housing estates on the edge.","**Africa, Asia and the Middle East.** Many cities have several cores. There may be an old town from before colonial rule, a colonial district and newer business centers. Gated communities and informal neighborhoods grow at the edge."]},
+      {key:"Urban models are simplified ideas for asking questions, such as “why do wealthy households cluster here?” They are not maps of any real city."}
+    ]},
+    {h:"Suburbs and sprawl", body:[
+      "[[suburbanization|Suburbanization]] is the growth of new communities around a city’s edge. They are usually close enough for a daily trip to work. In the United States, Canada and Australia, suburbs spread fast after 1945, with cars, highways and cheap home loans.",
+      "**[[urban-sprawl|Urban sprawl]]** describes low-density growth that spreads outward and depends on cars. Supporters of suburban growth point to more space, private gardens and cheaper land. Critics point to long commutes, loss of farmland, higher costs for roads and pipes, and more air pollution. Planners in many countries now promote **compact cities** or “smart growth”: denser building near public transport.",
+      "Suburbs differ around the world. Around Paris, many *banlieues* are poorer than the center. Around many fast-growing cities in Africa, Asia and Latin America, both gated communities and informal settlements spread at the edge."
+    ]},
+    {h:"Informal settlements: describing them accurately", body:[
+      "In an **[[informal-settlement|informal settlement]]**, people live without secure legal rights to their land or home. Homes are often built outside official planning rules. UN-Habitat calls a household a slum household if it lacks one or more of five things. They are safe water, decent toilets, strong housing, enough space and secure tenure (the right to stay).",
+      "The SDG Report 2026 estimates that **1.16 billion** urban residents, **24.8%**, lived in slums or informal settlements in 2024. Some are very large, such as parts of Dharavi in Mumbai, Kibera in Nairobi, Orangi in Karachi and many favelas in Rio de Janeiro. Others are small clusters along railways, rivers or hillsides. Land like this is often left empty because floods or landslides can reach it, so the people who build there face more [[hazard-exposure|exposure]] to hazards (Unit 6).",
+      "Informal settlements are not simply places of failure. Residents build homes over many years, run businesses and organize community groups. Many people move there because it is the only housing they can afford near work. The reasons they exist are usually a shortage of affordable housing, land rules that poorer people cannot meet, and city governments that did not plan for growth.",
+      "Policies have changed. Many governments once cleared settlements. Today, UN-Habitat and many governments prefer **upgrading in place**. They add water, drains, paths, electricity and legal titles while people stay. Two well-known examples are Jakarta’s Kampung Improvement Program, from 1969, and Karachi’s Orangi Pilot Project, from 1980, which local people led. Results vary. It matters a great deal that residents take part.",
+      {h:"One case: Orangi’s lanes"},
+      {table:[["",""],["Place","Orangi, a large informal area of Karachi, Pakistan"],["Started","1980, by the Orangi Pilot Project (OPP), a community-owned and community-managed project"],["Who built the sewers","The local residents, who organized the work; OPP trained them and simplified the designs so they were affordable. Main sewer lines were the government’s responsibility."],["Before it","Bucket latrines, soakpits and open sewers"]]},
+      "The approach later spread to other settlements in Pakistan."
+    ]},
+    {h:"Who decided? Evictions and segregation", body:[
+      "Where people live inside cities is shaped by decisions, and the record shows who made some of the most harmful ones.",
+      {list:["**Zimbabwe, 2005.** The government’s Operation Murambatsvina (“Operation Restore Order”) knocked down homes and market stalls in cities across the country. The police and the army carried it out. A UN Special Envoy, Anna Tibaijuka, reported that about 700,000 people lost their homes, their income or both. She said it was done in an “indiscriminate and unjustified manner”.","**South Africa under apartheid.** The National Party government’s Group Areas Act of 1950 assigned parts of cities by race. Under it and related laws, the government removed whole communities by force. Examples are Sophiatown in Johannesburg, which the government began to demolish in 1955, and District Six in Cape Town from the late 1960s. People were moved to distant townships.","**United States, 1930s–1960s.** A federal agency, the Home Owners’ Loan Corporation, drew maps in the 1930s that marked many Black and immigrant neighborhoods as “hazardous” for lending, a practice called **redlining**. Federal mortgage rules and private lenders followed similar practices. Researchers link these decisions to lasting differences in home ownership and wealth. The Fair Housing Act of 1968 made housing discrimination illegal."]},
+      "These patterns were not natural results of the market or of where people “chose” to live. They came from laws, agencies and officials. The UN treats forced evictions without due process as a serious violation of human rights.",
+      "District Six (see the opening) is one of these removals. After apartheid ended, former residents could claim back their land. In February 2004, Nelson Mandela handed the keys of new homes there to elderly former residents who were returning."
+    ]},
+    {h:"Gentrification: two sides of change", body:[
+      "[[gentrification|Gentrification]] is the arrival of better-off residents and investment in a historically less wealthy area, often with rising rents. The sociologist Ruth Glass coined the word in London in 1964. It now happens in cities on every continent.",
+      {table:[["Arguments that see benefits","Arguments that see harms"],["New investment repairs old buildings and streets","Rising rents push long-term renters out"],["More shops, services and jobs nearby","Local shops and community places close"],["Higher tax income for city services","Long-term residents lose political voice and a sense of belonging"],["Less concentrated poverty","Displacement can move poverty elsewhere rather than reduce it"]]},
+      "The evidence is mixed. Some studies in US cities find that poorer residents of changing areas move out no faster than those in other poor areas. Other studies find that many people, especially renters, are pushed out. They also note a harder problem to measure: poorer people can no longer move in. Cities respond with rent rules, social housing and community land trusts. Some require new buildings to include affordable homes. Each policy has its own debate."
+    ]},
+    {h:"Where you’ll see this", body:[
+      {table:[["Where","What it shows"],["**Old redlining maps**","Some free websites show the 1930s federal “redlining” maps for US cities, which you can lay over today’s streets."],["**OpenStreetMap**","Volunteers map streets and buildings that are missing from official maps, including in informal settlements, so that aid groups and residents can use them."],["**Street View history**","In some map apps you can view older street images of the same place and see a neighborhood change over the years."]]},
+      "When you see a neighborhood called “bad” or “up-and-coming”, ask the question from this lesson: who decided, and who benefits?"
+    ]},
+    {h:"Common misconceptions", body:[
+      {table:[["Misconception","Closer to the truth"],["Urban models describe how real cities look.","They are simplified ideas from particular places and times. Real cities mix features of several models."],["In every city, the rich live in the suburbs.","In many Latin American and European cities, wealthy areas are central and poorer areas are on the edge."],["Informal settlements are temporary camps of people without work.","Many are long-established neighborhoods where residents work, build and organize."],["Segregation in cities just happened naturally.","In many cases it was created by laws and agencies, such as apartheid’s Group Areas Act or US redlining."]]}
+    ]},
+    {h:"Key terms", body:[
+      {terms:["central-business-district","concentric-zone-model","sector-model","multiple-nuclei-model","suburbanization","urban-sprawl","informal-settlement","forced-eviction","gentrification"]}
+    ]}
+   ],
+   try:[
+    {id:"e2u7-l11-x1", after:1, type:"match", q:"Match each model to its main idea.", pairs:[
+      ["Concentric zone model (Burgess, 1925)","Rings of land use around the CBD","Based on Chicago in the 1920s."],
+      ["Sector model (Hoyt, 1939)","Wedges of land use along transport routes","Hoyt studied many US cities."],
+      ["Multiple nuclei model (Harris and Ullman, 1945)","Growth around several centers at once","A port, an airport or an old town can each become a center."],
+      ["Latin American city model (Griffin and Ford, 1980)","A commercial and wealthy spine, with self-built neighborhoods on the edge","The wealthy often live near the center."]]},
+    {id:"e2u7-l11-x2", after:2, type:"mcq", q:"In a city, the wealthiest households live along one avenue near the old center, and the newest, self-built neighborhoods are on the far edge. Which model fits best?", options:[
+      {t:"The Latin American city model", ok:true, why:"Right. Griffin and Ford’s model has a wealthy spine near the center and poorer, self-built areas at the periphery."},
+      {t:"The concentric zone model, exactly as Burgess drew it", why:"Burgess placed better-off commuters at the edge, the opposite of this city."},
+      {t:"The multiple nuclei model", why:"Nothing here suggests several separate centers."},
+      {t:"No model can describe any part of it", why:"Models are simplified, but this pattern matches one well-known model."}]},
+    {id:"e2u7-l11-x3", after:4, type:"spot", q:"A city report describes an informal settlement. Tap the sentences that are inaccurate or disrespectful.", ask:"is inaccurate or disrespectful", parts:["About 40,000 people live in the hillside settlement. ",{t:"Most homes lack piped water and secure legal title. ", flag:false, why:"This is an accurate description of what households lack."},{t:"Residents live there because they don’t want to work. ", flag:true, why:"This blames residents. Many work in the city; affordable housing near work is the usual reason."},{t:"Several community groups run savings schemes and a school. ", flag:false, why:"Accurate and respectful: it shows residents’ own organization."},{t:"The settlement is a blight that should simply be bulldozed. ", flag:true, why:"Loaded language, and forced eviction without due process is a rights violation. Upgrading in place is a common alternative."},{t:"The city plans to add drains and paths with residents’ input.", flag:false, why:"This describes upgrading in place with participation."}]},
+    {id:"e2u7-l11-x4", after:5, type:"mcq", q:"Who was responsible for the forced removal of residents from District Six in Cape Town?", options:[
+      {t:"South Africa’s apartheid government, under the Group Areas Act of 1950", ok:true, why:"Right. The National Party government declared the area for whites only and removed residents by force from the late 1960s."},
+      {t:"The residents, who chose to leave", why:"They were forcibly removed by law. They did not choose to go."},
+      {t:"Market forces alone, through rising rents that pushed poorer families out over many years", why:"This was a government action under a racial law, not a market process like gentrification."},
+      {t:"A natural disaster", why:"No disaster was involved; it was a policy decision."}]},
+    {id:"e2u7-l11-x5", after:6, type:"sort", q:"Is each statement an argument that gentrification **brings benefits** or that it **causes harm**?", buckets:["Benefit argument","Harm argument"], items:[
+      {t:"Old buildings are repaired and streets made safer.", b:0, why:"An argument for benefits from investment."},
+      {t:"Long-term renters are pushed out by rising rents.", b:1, why:"Displacement is the main harm argument."},
+      {t:"The city collects more tax for services.", b:0, why:"A fiscal benefit argument."},
+      {t:"Lower-income families can no longer afford to move in.", b:1, why:"Exclusionary displacement: a harm argument."},
+      {t:"Local shops that served the old community close.", b:1, why:"Loss of community places is a harm argument."}]},
+    {id:"e2u7-l11-x6", after:6, type:"explain", q:"A friend says, “Poor people end up in bad neighborhoods because of their own choices.” Using the lesson, explain what this leaves out.", size:"3–5 sentences", model:"Where people can live depends on housing prices, land rules and decisions by governments and lenders, not only on choice. In the United States, federal maps in the 1930s marked Black neighborhoods as risky for loans. In South Africa, the apartheid government forced people out of areas like District Six. Informal settlements grow mainly because there is not enough affordable housing near work. So the pattern of neighborhoods often reflects laws and policies made by people in power.", points:["Mentions housing costs, land rules or lack of affordable housing","Gives a real case of government decisions shaping neighborhoods","Names who was responsible in that case","Avoids blaming residents"]}
+   ],
+   apply:{intro:"These tasks ask you to observe and read, not to visit or photograph anyone’s home. Respect people’s privacy.",
+    tasks:[
+     {t:"Test a model on a city map", how:["Open an online map of any large city you choose (not necessarily where you live).","Find the CBD, a main industrial area, and a high-income area (descriptions or property sites can help).","Decide which model fits best, and note one way the city does not fit."], write:"City… CBD… industry… high-income area… best model… what doesn’t fit…"},
+     {t:"Read about an upgrading program", how:["Search for one program that upgraded an informal settlement, in any country. Use UN-Habitat or a government site.","Note what was improved, who took part and what problems were reported."], write:"Program and place… improvements… residents’ role… problems reported…"},
+     {t:"Two sides of a neighborhood change", how:["Find a news story about gentrification in any city.","List one argument about benefits and one about harms that it mentions.","Note what evidence each side gives."], write:"Story… benefit argument and evidence… harm argument and evidence…"}
+    ],
+    proof:"One city compared with an urban model, with a mismatch noted. Notes on one upgrading program. A news story on gentrification with an argument and evidence from each side."},
+   read:[{book:"hgeog", where:"Chapter 12 “Human Settlements”, section 12.4 “Urban Patterns”", note:"Read it after this lesson. It covers the concentric zone, sector and multiple nuclei models, edge cities, gentrification and sprawl, mainly in North American and European cities."}],
+   sources:[{t:"United Nations (2026), The Sustainable Development Goals Report 2026, Goal 11", url:"https://unstats.un.org/sdgs/report/2026/goal-11/"},{t:"Dorrell, D. & Henderson, J. P. (n.d.), Introduction to Human Geography, section 12.4 “Urban Patterns”, University of North Georgia Press, CC BY open textbook (LibreTexts copy)", url:"https://socialsci.libretexts.org/Bookshelves/Geography_(Human)/Introduction_to_Human_Geography_(Dorrell_and_Henderson)/12%3A_Human_Settlements/12.04%3A_Urban_Patterns"},{t:"Tibaijuka, A. K. (2005), Report of the Fact-Finding Mission to Zimbabwe to assess the Scope and Impact of Operation Murambatsvina, UN Special Envoy on Human Settlements Issues", url:"https://hrlibrary.umn.edu/research/ZIM%20UN%20Special%20Env%20Report.pdf"},{t:"Beyers, C. (2008), The cultural politics of “community” and citizenship in the District Six Museum, Cape Town, Anthropologica 50(2)", url:"https://cas-sca.journals.uvic.ca/index.php/anthropologica/article/download/2513/2304/3550"},{t:"Aaronson, D., Hartley, D. & Mazumder, B. (2021), The effects of the 1930s HOLC “redlining” maps, American Economic Journal: Economic Policy 13(4)", url:"https://doi.org/10.1257/pol.20190414"},{t:"McKinnish, T., Walsh, R. & White, T. K. (2010), Who gentrifies low-income neighborhoods?, Journal of Urban Economics 67", url:"https://doi.org/10.1016/j.jue.2009.08.003"},{t:"Newman, K. & Wyly, E. K. (2006), The right to stay put, revisited: gentrification and resistance to displacement in New York City, Urban Studies 43(1)", url:"https://doi.org/10.1080/00420980500388710"},{t:"MIT Upgrading Urban Communities resource (n.d.), Case example: Orangi Pilot Project, Karachi", url:"https://web.mit.edu/urbanUpgrading/upgrading/case-examples/ce-PK-ora.html"},{t:"Lodge, T. (1981), The destruction of Sophiatown, Journal of Modern African Studies 19(1)", url:"https://doi.org/10.1017/S0022278X00054148"},{t:"Lees, L. & Rozena, S. (2025), A gentrification stage-model for London? Through the “looking Glass” of Kensington, Transactions of the Institute of British Geographers 51(1)", url:"https://doi.org/10.1111/tran.70012"}]
+  },
+  /* ===================== LESSON 12 · Putting it together ===================== */
+  {id:"e2u7-l12", title:"Putting it together: reading a place’s population story", minutes:85,
+   hook:{q:"A headline says: “City X is the world’s fastest-growing city!” Which question should you ask first?", options:["Is the city beautiful, and do the photos with the headline show new buildings?","Growing by what measure, by which definition of the city, according to whom, and in which years?","How many tourists visit the city each year, and which countries do they come from?","Is the mayor popular, and has the city won any international awards recently?"], answer:1, reveal:"**Measure, definition, source and years.** “Fastest-growing” could mean the most people added or the highest percentage. The city could be defined by its legal boundary or by its built-up area. Each choice can change the answer. This last lesson brings together the unit’s tools into one way of reading population information."},
+   goals:[
+     "Combine the unit’s measures to describe one place’s population",
+     "Use a checklist to read population news and data critically",
+     "Separate responsibility for decisions from blame on whole groups",
+     "Say how this unit links to Unit 8 and to other units in the track"
+   ],
+   learn:[
+    {h:"Charts on a stage", body:[
+      {lead:"In February 2006, Hans Rosling, who had started the Gapminder Foundation in Stockholm the year before, walked onto the stage of the TED conference with moving charts of world data."},
+      "As Rosling played the years forward, the charts showed families getting smaller and lives getting longer.",
+      "Rosling used them to challenge myths about the so-called “developing world”. His talk showed the newer picture with data.",
+      "With Ola Rosling and Anna Rosling Rönnlund, he had founded the Gapminder Foundation in Stockholm in 2005. Their book *Factfulness* came out in 2018, the year after Hans Rosling died. Its title joins the words “fact” and “fullness”: a habit of checking the facts before believing a dramatic story about the world.",
+      "This last lesson does the same with the tools of this unit: put the numbers together, show the working and tell a place’s story fairly."
+    ]},
+    {h:"Your toolkit from this unit", body:[
+      {lead:"In eleven lessons you have collected the main tools of population geography."},
+      {table:[["Question","Tools from this unit"],["How many people, and how do we know?","Census, registers, surveys, estimates, projections (Lessons 1–2)"],["Where are they?","Arithmetic, physiological and agricultural density; distribution; scale (Lesson 3)"],["How is the number changing?","Crude rates, natural increase, net migration, growth rate, doubling time (Lesson 4)"],["Why are families changing?","TFR, replacement level, timing effects, policies (Lesson 5)"],["What stage, and what shape?","Demographic transition, pyramids, dependency ratios (Lessons 6–7)"],["What are the debates?","Malthus and his critics, IPAT, rights and coercion (Lesson 8)"],["Who moves, and how far?","Push and pull, distance decay, Ravenstein, internal migration (Lesson 9)"],["Where do people live: city, town or village?","Definitions of urban, megacities, sources of urban growth, urban models (Lessons 10–11)"]]},
+      "Each tool answers one question. A geographer combines them to tell the story of a place: how many people, where, how they got there and what is changing."
+    ]},
+    {h:"Worked case: one region, all the tools", body:[
+      "Here is an invented region, Kestria, described with every tool in the unit.",
+      {ex:"**Data (invented):** census 2024: 4.0 million people (after a post-enumeration survey added 3%). Land: 50,000 km², of which 10,000 km² arable. Births 100,000; deaths 32,000; net migration −8,000 in the year. TFR 2.9. 42% of people under 15, 4% over 65. Urban (national definition) 38%; the capital holds 1.2 million, the next city 200,000.\n\n1. **Density:** 4,000,000 ÷ 50,000 = 80 per km². Physiological: 4,000,000 ÷ 10,000 = 400 per km² of farmland. Pressure on farmland is high.\n2. **Rates:** CBR = 25 per 1,000; CDR = 8 per 1,000; natural increase = 1.7%.\n3. **Growth:** (100,000 − 32,000 − 8,000) ÷ 4,000,000 = 60,000 ÷ 4,000,000 = 1.5% a year. Some young people leave.\n4. **Doubling (rule of 70, approximate):** 70 ÷ 1.5 ≈ 47 years, if the rate stayed the same.\n5. **Transition and pyramid:** deaths low, births still fairly high: about stage 3. A wide base (42% under 15) means strong momentum.\n6. **Dependency ratio:** (42 + 4) ÷ 54 × 100 ≈ 85 dependents per 100 of working age.\n7. **City system:** the capital is 6 times the second city; the rank-size rule expects 2 times. Kestria has a primate city.\n\n**Story:** Kestria is a young, growing region with high pressure on its farmland, some emigration and one dominant city. Momentum means growth will continue for decades even as fertility falls.", label:"Example: Kestria’s population story"},
+      "Notice what the story does **not** say. It does not call Kestria “overpopulated”, and it does not blame its people for anything. It describes numbers, shows the working and leaves room for questions: Are there jobs for the many young people? Is farming changing? Why do people leave?"
+    ]},
+    {h:"A real case in one paragraph: Australia", body:[
+      "The same tools work on real places. Here is Australia, using figures from this unit.",
+      {ex:"**People and growth:** 27,990,860 people on June 30, 2026, growing about 1.4% a year (Australian Bureau of Statistics).\n**Where growth came from:** about 74% from net overseas migration (286,400) and 26% from natural increase (102,800).\n**Density:** about 3.6 people per km² on average. But most people live in a few coastal cities in the east and southwest, so the average hides strong clusters.\n**Story:** a growing country where migration drives most of the growth, with people concentrated on the coast and a very empty interior.\n**What we did not say:** we gave no opinion on whether migration should be higher or lower. That is a political question. The numbers describe; they do not decide.", label:"Example: Australia’s population story"}
+    ]},
+    {h:"A checklist for population news", body:[
+      "Population numbers appear in news, speeches and social media every day. Here is a checklist drawn from the whole unit.",
+      "Rosling’s habit (see the opening) was the same: before you believe a story about the world, look at the numbers and how they were made.",
+      {fig:'<svg viewBox="0 0 340 360"><rect class="d-sage" x="10" y="8" width="320" height="46" rx="8" stroke-width="2"/><text x="24" y="28">1 Source and year?</text><text class="s" x="24" y="45">census, register, survey, estimate, projection</text><rect class="d-gold" x="10" y="66" width="320" height="46" rx="8" stroke-width="2"/><text x="24" y="86">2 Count, rate or share?</text><text class="s" x="24" y="103">per 1,000, per km², percent, per woman</text><rect class="d-lup" x="10" y="124" width="320" height="46" rx="8" stroke-width="2"/><text x="24" y="144">3 Which definition?</text><text class="s" x="24" y="161">urban, city boundary, migrant, residence</text><rect class="d-rose" x="10" y="182" width="320" height="46" rx="8" stroke-width="2"/><text x="24" y="202">4 Which scale?</text><text class="s" x="24" y="219">a national average can hide clusters</text><rect class="d-soft" x="10" y="240" width="320" height="46" rx="8" stroke-width="2"/><text x="24" y="260">5 Past, present or “if”?</text><text class="s" x="24" y="277">an estimate or a projection with assumptions</text><rect class="d-panel" x="10" y="298" width="320" height="54" rx="8" stroke-width="2"/><text x="24" y="318">6 Who is missing, who is blamed?</text><text class="s" x="24" y="336">undercounts; responsibility for decisions,</text><text class="s" x="24" y="349">not blame on whole groups</text></svg>', alt:"Six boxes in a column, each with a question. One: source and year? Two: count, rate or share? Three: which definition? Four: which scale? Five: past, present or a projection? Six: who is missing, and who is blamed? Small notes under each give examples.", cap:"Six questions to ask about any population figure."},
+      {ex:"**Headline:** “Country M’s population explodes: 2 million more people!”\n1. *Source and year?* Not given. A careful reader finds the statistics office release: 2 million more people over ten years, 2014–2024.\n2. *Count or rate?* 2 million more, reaching 50 million, is about 4% in ten years, about 0.4% a year: slow growth.\n3. *Definition?* Residents by usual residence.\n4. *Scale?* Most growth was in two cities; many rural districts shrank.\n5. *Past or “if”?* Past: an estimate.\n6. *Who is blamed?* The word “explodes” suggests a threat. The data show slow growth.\n**Careful version:** “Country M’s population grew by about 4% between 2014 and 2024 (national statistics office), with growth mainly in two cities.”", label:"Example: rewriting a headline"}
+    ]},
+    {h:"Responsibility, not stereotypes", body:[
+      "This unit has named governments and agencies that made harmful decisions. It named forced birth policies in China, India during the Emergency, Peru and Romania. It named forced evictions in Zimbabwe and apartheid removals in South Africa. It named redlining in the United States and deportations in the Soviet Union. In each case, the record shows who decided and what followed.",
+      "That is different from blaming whole peoples. Population change is explained by causes: child survival, education, jobs, land, laws, prices, conflict. Words such as “overpopulated”, “flood of migrants” or “population bomb” turn those causes into a threat from a group. Geographers avoid them, because they hide the decisions and conditions that really shape where and how people live.",
+      {key:"Ask what happened, who decided and what the evidence shows. Hold decision-makers accountable for their actions; don’t blame people for who they are."}
+    ]},
+    {h:"Where next", body:[
+      "People always live in an environment. They need water, land, food and energy, and their choices change the air, the soil and the climate. **Unit 8, Resources, land use and the environment**, the last unit of the Geography primer, turns to these links. The tools you have learned here, especially density, IPAT and the habit of asking “whose consumption?”, will be useful there.",
+      "For more depth on migration, International Studies, Units 19–22, cover who migrants are, why they move, the law and the politics. Unit 4 of the Social Science Primers looks at {{population-ageing-dependency|population aging}} and {{urbanization|city life}} from a sociology view. And the History primer, Units 9–12, tells the longer human story behind many of the patterns you have met: empires, colonial cities, the slave trade and the great migrations.",
+    ]},
+    {h:"Where you’ll see this", body:[
+      {table:[["Where","How the unit helps"],["**Gapminder Tools**","Free bubble charts of population, fertility and life expectancy. Use them to test a claim about “how the world is”."],["**Our World in Data and the UN data portal**","Free charts that name their sources. Check the source and year, as the checklist says."],["**Fact-checks**","Many news organizations have fact-checking teams. They often check population and migration claims."],["**Your feeds**","Posts about population and migration are common. Use the checklist, and the rule of responsibility, not stereotypes."]]}
+    ]},
+    {h:"Common misconceptions", body:[
+      {table:[["Misconception","Closer to the truth"],["One number can tell a place’s population story.","Each measure answers one question. Combine several and show the working."],["A big increase in numbers always means fast growth.","Compare with the base: 2 million can be slow growth in a large country."],["Naming who was responsible is taking sides.","Stating what governments or agencies did, with evidence, is accuracy. Blaming whole groups is the error to avoid."],["Population geography is only about counting.","It is also about place: where people are, why there, how they move and how cities are shaped."]]}
+    ]},
+    {h:"Key terms", body:[
+      {terms:["population-density","natural-increase","population-pyramid","distance-decay","degree-of-urbanization","coercive-population-policy"]}
+    ]}
+   ],
+   try:[
+    {id:"e2u7-l12-x1", after:2, type:"number", q:"A region has 6.0 million people, 150,000 births, 48,000 deaths and net migration of +12,000 in a year. What is its growth rate, in percent?", answer:1.9, tol:0.01, unit:"%", why:"Change = 150,000 − 48,000 + 12,000 = 114,000. Growth rate = 114,000 ÷ 6,000,000 × 100 = **1.9%**.", wrongs:[{v:1.7, tol:0.01, why:"That is natural increase only (102,000 ÷ 6,000,000). Add net migration."},{v:1.5, tol:0.01, why:"You subtracted migration. Net migration is +12,000, so it adds to growth."},{v:3.5, tol:0.01, why:"You added deaths instead of subtracting them."}], hint2:"Births − deaths + net migration, then divide by the population."},
+    {id:"e2u7-l12-x2", after:2, type:"match", q:"Match each question about a place to the tool that answers it.", pairs:[
+      ["How crowded is the farmland?","Physiological density","Population ÷ arable land."],
+      ["Will the population keep growing even if families get smaller?","The population pyramid (momentum)","A wide base means many future parents."],
+      ["Is one city far bigger than the rest?","The rank-size rule","Compare the largest city with the second."],
+      ["Are most moves short?","Distance decay","Flows usually fall with distance."]]},
+    {id:"e2u7-l12-x3", after:4, type:"spot", q:"A social media post about a country’s census. Tap the parts a careful reader should question.", ask:"should be questioned", parts:["The national statistics office released the 2025 census results this week. ",{t:"The population is 31.2 million, up from 29.8 million in 2015. ", flag:false, why:"A count with a source and two dates: a sound starting point."},{t:"This shows the country is overpopulated. ", flag:true, why:"The label “overpopulated” hides consumption, land use and technology. The figures also show slow growth, about 0.5% a year."},{t:"The capital region has the highest density. ", flag:false, why:"A clear, checkable statement about one scale."},{t:"By 2100 there will definitely be 60 million people. ", flag:true, why:"Any figure for 2100 is a projection that depends on assumptions. “Definitely” is wrong."},{t:"Migrants are flooding the cities. ", flag:true, why:"“Flooding” is a loaded word, and the post gives no migration data at all."}]},
+    {id:"e2u7-l12-x4", after:5, type:"mcq", q:"Which sentence follows the lesson’s rule of “responsibility, not stereotypes”?", options:[
+      {t:"“Zimbabwe’s government ordered the 2005 demolitions. A UN envoy found that about 700,000 people lost homes, income or both.”", ok:true, why:"Right. It names who decided and what followed, with a source."},
+      {t:"“People in poor countries cause most of the world’s environmental damage by having too many children, so they are the ones to blame.”", why:"It blames whole populations and ignores consumption and technology."},
+      {t:"“Nobody was responsible for apartheid’s forced removals; it was just history.”", why:"The removals were carried out by a government under a named law. Responsibility can be stated."},
+      {t:"“Some cultures are simply careless about cities.”", why:"It explains a problem by a group’s supposed character, which the unit rejects."}]},
+    {id:"e2u7-l12-x5", after:6, type:"mcq", q:"Unit 8 is about resources, land use and the environment. Which idea from this unit will help most when comparing two countries’ total environmental impact?", options:[
+      {t:"IPAT: impact depends on population, consumption per person and technology together.", ok:true, why:"Right. Comparing totals needs all three factors, not only headcounts."},
+      {t:"The rank-size rule.", why:"It compares city sizes, not environmental impact."},
+      {t:"The infant mortality rate.", why:"It measures child health, not environmental impact."},
+      {t:"The Degree of Urbanization.", why:"It classifies settlements; it does not measure impact on its own."}]},
+    {id:"e2u7-l12-x6", after:6, type:"explain", q:"Choose one tool from this unit and explain to a friend how it can stop them from being misled by a population headline.", size:"3–5 sentences", model:"Rates are one useful tool. A headline might say a country added 2 million people, which sounds huge. But if the country has 50 million people and the 2 million came over ten years, that is only about 4%, or 0.4% a year, which is slow growth. Turning a count into a rate, with its years and source, shows whether a change is really large. It also lets you compare countries of different sizes fairly.", points:["Names a specific tool from the unit","Shows how a headline could mislead","Explains how the tool corrects it, ideally with numbers","Mentions checking the source, year or definition"]}
+   ],
+   apply:{intro:"These tasks bring the whole unit together. Choose any place; you don’t need to write about where you live.",
+    tasks:[
+     {t:"Write a population story for one country", how:["Choose a country. Use its statistics office and the UN data portals for the latest figures, with years.","Calculate or find: density, crude birth and death rates, growth rate, TFR, the shape of the pyramid and the urban share (with its definition).","Write the country’s population story in five or six sentences, like the Kestria example. Avoid labels such as “overpopulated”."], write:"Country… figures with sources and years… my five-sentence population story…"},
+     {t:"Check a headline", how:["Find one population or migration headline from any news source.","Apply the six questions from the checklist.","Rewrite it in a careful version."], write:"Headline… answers to the six questions… careful version…"}
+    ],
+    proof:"A short, sourced population story for one country, built from at least five measures. One headline checked with the six questions and rewritten."},
+   read:[{book:"hgeog", where:"Chapter 2 “Population and Health”, section 2.9 “Summary”, and Chapter 3 “Migration”, section 3.6 “The Future of Human Movement and Conclusion”", note:"Read them to review the unit. They also point forward to how population and movement may change."}],
+   sources:[{t:"Gapminder Foundation (n.d.), History of Gapminder", url:"https://www.gapminder.org/about/about-gapminder/history/"},{t:"Rosling, H. (2006), The best stats you’ve ever seen, TED2006 talk", url:"https://www.ted.com/talks/hans_rosling_the_best_stats_you_ve_ever_seen"},{t:"Australian Bureau of Statistics (Dec 17, 2026), National, state and territory population, June 2026", url:"https://www.abs.gov.au/statistics/people/population/national-state-and-territory-population/latest-release"},{t:"Bongaarts, J. (2009), Human population growth and the demographic transition, Philosophical Transactions of the Royal Society B 364(1532)", url:"https://doi.org/10.1098/rstb.2009.0137"},{t:"National Research Council (2000), Beyond Six Billion: Forecasting the World’s Population, National Academies Press", url:"https://doi.org/10.17226/9828"},{t:"Dorrell, D. & Henderson, J. P. (n.d.), Introduction to Human Geography, section 2.6 “Measuring the Impact of Population”, University of North Georgia Press, CC BY open textbook (LibreTexts copy)", url:"https://socialsci.libretexts.org/Bookshelves/Geography_(Human)/Introduction_to_Human_Geography_(Dorrell_and_Henderson)/02%3A_Population_and_Health/2.06%3A_Measuring_The_Impact_Of_Population"}]
+  },
   ],
-  checkpoint:["e2u7-q04","e2u7-q02","e2u7-q12","e2u7-q15","e2u7-q20","e2u7-q23","e2u7-q31","e2u7-q36","e2u7-q38","e2u7-q62","e2u7-q40","e2u7-q44"],
+  checkpoint:["e2u7-q02","e2u7-q09","e2u7-q15","e2u7-q21","e2u7-q27","e2u7-q34","e2u7-q39","e2u7-q46","e2u7-q52","e2u7-q58","e2u7-q64","e2u7-q69"],
   cpBank:[
-   {id:"e2u7-cp01", lesson:"e2u7-l8", level:1, q:"A former defense minister is accused of crimes against humanity. Her country’s courts are unwilling to investigate. Her country is a party to the Rome Statute. Which court could try her?", options:[
-     {t:"The International Court of Justice", why:"The ICJ hears cases between states only. It does not try individuals."},
-     {t:"The UN Security Council", why:"The Security Council is a political body, not a court. It can refer situations to the ICC but doesn’t hold trials."},
-     {t:"The International Criminal Court", ok:true, why:"Correct. The ICC tries individuals, including senior officials, for crimes against humanity. National courts may be unwilling to act. Then complementarity allows the ICC to act."},
-     {t:"The Human Rights Council", why:"The Human Rights Council is made up of states and reviews records. It cannot try or sentence anyone."}]},
-   {id:"e2u7-cp02", lesson:"e2u7-l5", level:1, q:"WTO member A cuts its tariff on rice from member B to 5%. A and B are not in a free trade area. Under the most-favored-nation rule, what must A do?", options:[
-     {t:"Nothing more: the cut applies only to B", why:"That is exactly what the most-favored-nation rule forbids. A lower tariff given to one member must be given to all."},
-     {t:"Offer the same 5% tariff on rice to all WTO members", ok:true, why:"Right. Non-discrimination means a lower tariff for one member goes to every member, with exceptions such as free trade areas."},
-     {t:"Raise its tariffs on all other goods from B to balance the cut", why:"The rule doesn’t require raising tariffs. It requires extending the lower tariff to everyone."},
-     {t:"Treat imported rice better than local rice", why:"National treatment means imports, once inside, are treated like local goods, not better. And the question is about the tariff itself."}]},
-   {id:"e2u7-cp03", lesson:"e2u7-l4", level:1, q:"A private group threatens to attack a journalist, and the police step in to stop them. Which of the state’s human rights duties is it carrying out?", options:[
-     {t:"Respect", why:"The duty to respect means the state itself must not violate rights. Here the threat comes from a private group."},
-     {t:"Fulfill", why:"The duty to fulfill means taking steps so people can enjoy rights, like building schools. Stopping an attack by others is a different duty."},
-     {t:"Complementarity", why:"Complementarity is the ICC’s rule of acting only when national courts won’t. It isn’t a human rights duty of states."},
-     {t:"Protect", ok:true, why:"Yes. The duty to protect means stopping others from violating people’s rights, as the police do here."}]},
-   {id:"e2u7-cp04", lesson:"e2u7-l6", level:2, q:"Four drafts go to the Security Council. Which vote result means the draft **fails**?", options:[
-     {t:"9 yes, 4 no from elected members, 2 abstentions", why:"This passes. It has the nine yes votes needed, and “no” votes from elected members are not vetoes."},
-     {t:"10 yes, no votes against, 5 abstentions including three permanent members", why:"This passes. Since the Council’s early years, a permanent member’s abstention has not been treated as a veto."},
-     {t:"14 yes and 1 no from an elected member", why:"This passes easily. Only a “no” from one of the five permanent members blocks a resolution; the Council doesn’t need unanimity."},
-     {t:"11 yes, 1 no from a permanent member, 3 abstentions", ok:true, why:"Correct. A substantive decision needs nine yes votes and no “no” from any permanent member. One permanent “no” is a veto, however many yes votes there are."}]},
-   {id:"e2u7-cp05", lesson:"e2u7-l2", level:2, q:"A historian argues that European governments stayed in charge throughout and pooled power only when it served their own national interests. Which explanation of European integration is this?", options:[
-     {t:"Neofunctionalism", why:"Neofunctionalists stress spillover. Cooperation in one sector creates pressure in the next, sometimes beyond what governments planned."},
-     {t:"Intergovernmentalism", ok:true, why:"Right. Intergovernmentalists say governments stayed in control. They pooled sovereignty only when it suited their national interests."},
-     {t:"Structuralism", why:"Structuralism is an IPE view that the world economy favors rich core countries. It isn’t an explanation of why Europe integrated."},
-     {t:"The responsibility to protect", why:"R2P is about protecting people from mass atrocities. It has nothing to do with explaining European integration."}]},
-   {id:"e2u7-cp06", lesson:"e2u7-l3", level:2, q:"Many states sign a treaty banning a certain type of fishing net. Country Z never signs or joins it, and the rule has not become customary law. Is Z bound by the treaty?", options:[
-     {t:"Yes, because a treaty binds every state once enough states join", why:"A treaty binds only its parties. Entry into force makes it binding on those who joined, not on everyone."},
-     {t:"Yes, because any treaty adopted at the UN binds all members", why:"Being adopted at the UN doesn’t make a treaty bind non-parties. Consent is the starting point of international law."},
-     {t:"Only if the International Court of Justice orders it to be", why:"The ICJ applies the law; it can’t make a non-party a party. And it hears cases only with the states’ consent."},
-     {t:"No: a treaty binds only its parties, and Z has not consented", ok:true, why:"Correct. States are generally bound by rules they have accepted. A treaty binds its parties; only custom binds all states."}]},
-   {id:"e2u7-cp07", lesson:"e2u7-l4", level:2, q:"A rural community argues that a mining project violates its collective right to development. Which regional human rights treaty is distinctive in naming such **peoples’ rights**?", options:[
-     {t:"The African Charter on Human and Peoples’ Rights", ok:true, why:"Yes. Besides the rights of each person, the African Charter names rights of whole peoples, such as development. It also names each person’s duties to family and community."},
-     {t:"The European Convention on Human Rights", why:"The European Convention focuses on individual civil and political rights, enforced by the Court in Strasbourg. Peoples’ rights are the African Charter’s distinctive feature."},
-     {t:"The ASEAN Human Rights Declaration", why:"ASEAN has a declaration and a commission, but no court, and peoples’ rights are not its distinctive feature."},
-     {t:"The American Convention on Human Rights", why:"The American Convention set up the Inter-American system. But the treaty known for naming peoples’ rights is the African Charter."}]},
-   {id:"e2u7-cp08", lesson:"e2u7-l5", level:2, q:"Invented figures. In Aldo, one worker-day makes 4 cheeses or 2 bikes. In Brin, one worker-day makes 1 cheese or 1 bike. Which statement about comparative advantage is correct?", options:[
-     {t:"Aldo has it in both goods, because it is more productive at both", why:"Being more productive at both is absolute advantage. Comparative advantage depends on opportunity cost, which differs between the goods."},
-     {t:"Aldo has it in bikes and Brin in cheese", why:"This is reversed. A bike costs Aldo 2 cheeses but costs Brin only 1, so Brin has the comparative advantage in bikes."},
-     {t:"Brin has it in bikes and Aldo in cheese", ok:true, why:"Correct. A bike costs Brin 1 cheese but Aldo 2, so Brin should make bikes. A cheese costs Aldo half a bike but Brin a whole one, so Aldo should make cheese."},
-     {t:"Neither: trade can’t help when one country is better at everything", why:"Ricardo’s point is the opposite: both can gain from trade even when one country is better at making everything."}]},
-   {id:"e2u7-cp09", lesson:"e2u7-l9", level:3, q:"Evidence of mass atrocities in a country grows. A draft Security Council resolution authorizing force to protect civilians gets 12 yes votes, but one permanent member votes no. A minister says: “R2P lets us send troops anyway.” What is the best response?", options:[
-     {t:"The resolution passed with 12 votes, so force is authorized", why:"A “no” from a permanent member is a veto. The resolution failed, however many yes votes it had."},
-     {t:"R2P lets any state intervene by force once atrocities are proven", why:"R2P is a political commitment, not a new legal right to invade. Force still needs Security Council authorization."},
-     {t:"After a veto, the General Assembly can order force that binds all members", why:"Under “Uniting for Peace” the Assembly can only recommend collective action. Its resolutions on such matters don’t bind states."},
-     {t:"The veto blocked the resolution. R2P doesn’t override the Charter. But diplomacy, sanctions and Assembly debate remain possible", ok:true, why:"Right. The vote failed because of the veto. R2P works within the Charter, and its third pillar also includes peaceful tools, not only force."}]},
-   {id:"e2u7-cp10", lesson:"e2u7-l7", level:3, q:"Which statement about the African Union’s founding Act and the responsibility to protect is correct?", options:[
-     {t:"The AU copied R2P into its Act after world leaders endorsed it in 2005", why:"The order is reversed. The AU’s Constitutive Act was adopted in 2000, five years before the 2005 World Summit."},
-     {t:"The AU wrote a right to intervene over grave crimes into its treaty in 2000, before world leaders endorsed R2P in 2005", ok:true, why:"Correct. Article 4(h) allows the AU, by decision of its Assembly, to intervene over war crimes, genocide and crimes against humanity. This is a shift from non-interference to non-indifference."},
-     {t:"The AU Act keeps the OAU’s strict rule of non-interference, so it rejects R2P’s ideas", why:"The AU replaced the OAU partly to move away from strict non-interference after the tragedies of the 1990s."},
-     {t:"Article 4(h) lets any single member state invade a neighbor on its own decision", why:"Intervention under Article 4(h) needs a decision of the AU Assembly. It is not a right for one state acting alone."}]},
-   {id:"e2u7-cp11", lesson:"e2u7-l8", level:3, q:"Country P wins a WTO case showing that Country Q’s subsidies break the rules. Q does not change its policy, so P raises tariffs on some of Q’s goods, as the rules allow. What does this show about how international rules are enforced?", options:[
-     {t:"The WTO has its own police force that fines countries", why:"No international body has a police force. Enforcement depends on states themselves."},
-     {t:"Enforcement is decentralized. The wronged state itself takes permitted steps to push the other to comply", ok:true, why:"Right. In the WTO the winner may retaliate if the loser doesn’t comply, and in international law generally wronged states use countermeasures. There is no world police."},
-     {t:"The International Criminal Court will now prosecute Q’s trade minister", why:"The ICC tries individuals for genocide, crimes against humanity, war crimes and aggression. It does not try trade disputes."},
-     {t:"P’s tariffs are illegal unless the Security Council authorizes them", why:"The Security Council deals with threats to peace. WTO retaliation after a ruling is allowed under the trade rules themselves."}]},
-   {id:"e2u7-cp12", lesson:"e2u7-l10", level:3, q:"A small state notices that in the UN General Assembly its vote counts the same as the largest economy’s, but at the IMF its voice is tiny. What explains the difference?", options:[
-     {t:"The Assembly gives each sovereign state one vote. IMF votes follow financial contributions", ok:true, why:"Correct. The principle of sovereign equality gives every member one vote in the Assembly. At the IMF, voting power depends on each member’s financial contribution, so large contributors have far more say."},
-     {t:"Both bodies use one state, one vote; the small state is mistaken", why:"The IMF doesn’t use one state, one vote. Voting power there depends on each member’s financial contribution."},
-     {t:"In both bodies votes follow payments, so its UN budget share of 0.001% gives it a tiny Assembly vote", why:"UN budget shares follow ability to pay but don’t buy votes. In the Assembly every member has exactly one vote."},
-     {t:"The IMF gives the Security Council’s five permanent members a veto", why:"The P5 veto belongs to the Security Council only. At the IMF, voting power comes from financial contributions."}]}
+    {id:"e2u7-cp01", lesson:"e2u7-l1", level:1, q:"A country has no census for 18 years, but publishes a population figure every year. Where do those yearly figures most likely come from?", options:[
+      {t:"From guesses made by the government without any data", why:"Yearly figures are built from data, not invented."},
+      {t:"From the last census, plus births and net migration, minus deaths", ok:true, why:"Right. This is the component method used between censuses."},
+      {t:"From the number of passports issued each year", why:"Passports cover only some people and say nothing about births or deaths."},
+      {t:"From counting houses on satellite images each year, with no other data at all", why:"Images help map settlements, but they cannot give a full population estimate on their own."}]},
+    {id:"e2u7-cp02", lesson:"e2u7-l3", level:1, q:"Island R has 600,000 people on 2,000 km². Island T has 600,000 people on 20,000 km². Which statement is correct?", options:[
+      {t:"R’s arithmetic density is 300 per km², ten times T’s 30.", ok:true, why:"Right. 600,000 ÷ 2,000 = 300; 600,000 ÷ 20,000 = 30."},
+      {t:"Both have the same density, because they have the same population.", why:"Density divides by area, and the areas differ tenfold."},
+      {t:"T is ten times denser, because it has more land for each person.", why:"More land per person means lower density, not higher."},
+      {t:"R’s density is 3,000 per km² and T’s is 300 per km².", why:"Check the zeros: 600,000 ÷ 2,000 is 300."}]},
+    {id:"e2u7-cp03", lesson:"e2u7-l7", level:1, q:"A town’s pyramid has its widest bars at ages 18–23, for both men and women, and few children. What kind of place is it most likely?", options:[
+      {t:"A retirement town by the sea", why:"A retirement town has its widest bars at older ages."},
+      {t:"A place with very high fertility", why:"High fertility would make the base widest, not ages 18–23."},
+      {t:"A university town", ok:true, why:"Right. Students arrive at about 18 and leave after their studies."},
+      {t:"A town that many young adults have left for work elsewhere", why:"That would create a dent at those ages, not a bulge."}]},
+    {id:"e2u7-cp04", lesson:"e2u7-l2", level:2, q:"Country G grew from 12 million to 15 million people between 2000 and 2024, while its fertility fell from 3.0 to 2.2. Which explanation fits both lessons on growth and fertility?", options:[
+      {t:"Fertility fell, but momentum from a young population kept births high, so the population still grew by 25%.", ok:true, why:"Right. (15 − 12) ÷ 12 = 25%; a young age structure keeps growth going as fertility falls."},
+      {t:"The figures must be wrong, because falling fertility always stops growth at once.", why:"Growth continues for decades after fertility falls, because of momentum."},
+      {t:"The population grew by only 20%, which shows that fertility must have risen again during the period, not fallen.", why:"The growth was 25% (divide by the 2000 value), and fertility fell."},
+      {t:"Growth came from immigration, because a fertility rate below 3 cannot add people.", why:"Fertility above replacement, and momentum, both add people."}]},
+    {id:"e2u7-cp05", lesson:"e2u7-l4", level:2, q:"A small country had 3,000,000 people. In one year it recorded 24,000 births, 36,000 deaths and net migration of −6,000. What was its growth rate?", options:[
+      {t:"−0.4%, from natural decrease only", why:"That leaves out the emigration: net migration was −6,000."},
+      {t:"−0.6%", ok:true, why:"Right. 24,000 − 36,000 − 6,000 = −18,000; −18,000 ÷ 3,000,000 = −0.6%."},
+      {t:"+0.6%, because more people left than died", why:"Both deaths above births and net emigration reduce the population."},
+      {t:"−2.2%, from adding all three numbers", why:"Births add and deaths subtract; −2.2% does not follow from any correct step."}]},
+    {id:"e2u7-cp06", lesson:"e2u7-l5", level:2, q:"In Country J, 1 child in 8 dies before age 15. A planner says, “Our replacement level is 2.1, like everywhere else.” What is the best reply?", options:[
+      {t:"Correct: 2.1 is a fixed rule for every country.", why:"2.1 holds only where almost all children survive."},
+      {t:"Replacement will be higher than 2.1, because more births are needed for enough girls to reach adulthood.", ok:true, why:"Right. Where child mortality is high, replacement can be 2.5 or more."},
+      {t:"Replacement will be lower than 2.1. Fewer children survive, so there are fewer future parents to replace in each generation.", why:"Fewer survivors means more births are needed, not fewer."},
+      {t:"Replacement level depends only on migration.", why:"It is defined without migration; it depends on survival and the sex ratio at birth."}]},
+    {id:"e2u7-cp07", lesson:"e2u7-l6", level:2, q:"In 1960, Country H had a birth rate of 44 and a death rate of 13 per 1,000. Which stage of the transition fits, and what is its rule-of-70 doubling time?", options:[
+      {t:"Stage 1, with a doubling time of more than 100 years", why:"Stage 1 has high death rates; 13 is already low, and growth is fast."},
+      {t:"Stage 2, with a doubling time of about 23 years", ok:true, why:"Right. (44 − 13) ÷ 10 = 3.1%; 70 ÷ 3.1 ≈ 23 years, an approximation."},
+      {t:"Stage 4, with a doubling time of about 2 years", why:"Stage 4 has low birth rates, and 70 ÷ 31 mixes up per 1,000 and percent."},
+      {t:"Stage 5, because the population is shrinking", why:"Births are far above deaths, so the population grows."}]},
+    {id:"e2u7-cp08", lesson:"e2u7-l8", level:2, q:"A report about a famine says that food prices tripled and wages collapsed, while grain was still being exported from the region. Whose idea does this support most?", options:[
+      {t:"Malthus: the region had simply run out of food", why:"Grain was still available and being exported, so lack of food alone does not explain it."},
+      {t:"Boserup: farmers were about to intensify their methods", why:"Boserup wrote about how farming changes when there are more people. She did not explain famines where food is present."},
+      {t:"Sen: people lost the means to get food that existed", ok:true, why:"Right. Prices and wages cut people’s access, which is Sen’s entitlement argument."},
+      {t:"Simon: rising prices would soon bring new supplies", why:"Simon wrote about long-run scarcity, not about famines where food is present."}]},
+    {id:"e2u7-cp09", lesson:"e2u7-l9", level:3, q:"Villagers in Region M mostly move to a town 30 km away. Ten years later a large city 800 km away becomes the top destination, after a cheap bus line and a few early migrants’ networks appear. How do the unit’s ideas explain this?", options:[
+      {t:"Distance decay is a tendency: lower costs and networks reduced the effect of distance.", ok:true, why:"Right. Cheaper transport lowers an intervening obstacle, and networks give information and help."},
+      {t:"It proves that distance never mattered in Region M.", why:"At first, most people moved short distances, as distance decay predicts."},
+      {t:"It is counterurbanization, because people now go farther.", why:"Counterurbanization is a move from big cities to smaller places, not the reverse."},
+      {t:"It shows that the town 30 km away became an intervening opportunity, which pulled people farther away from home.", why:"An intervening opportunity would keep people nearby; here people went farther."}]},
+    {id:"e2u7-cp10", lesson:"e2u7-l10", level:3, q:"A report ranks Country Q’s urban share at 35% and says Q is “one of the least urban countries”. Q defines urban as places of 100,000 people or more. Using the unit, what is the most careful judgment?", options:[
+      {t:"The claim is proved, because 35% is low by any standard.", why:"35% under a very high threshold may be much higher under a common method."},
+      {t:"The claim may be wrong: Q’s strict definition leaves out towns; a common method could give a much higher share.", ok:true, why:"Right. Definitions change urban shares a lot, as 58% versus 81% for the world shows."},
+      {t:"The claim must be wrong, because every country is at least 50% urban.", why:"Some countries are mostly rural even under the common method."},
+      {t:"Urban shares cannot be compared between countries in any way at all.", why:"They can, with a common method such as the Degree of Urbanization."}]},
+    {id:"e2u7-cp11", lesson:"e2u7-l11", level:3, q:"A city’s official history says a neighborhood of 20,000 people “was cleared to make way for progress.” Records show the national government passed a law assigning the area to one racial group and removed the residents by force. Which description fits the unit’s approach?", options:[
+      {t:"Keep the official wording, because “progress” describes what happened in neutral terms.", why:"The wording hides who decided and what was done."},
+      {t:"Say the residents chose to move for better homes.", why:"The records show forced removal under a law, not a choice."},
+      {t:"Explain it as a natural result of the housing market at the time.", why:"A racial law and forced removal are government decisions, not market outcomes."},
+      {t:"Name the government and the law, and describe the forced removal and its effects, with sources.", ok:true, why:"Right. State who decided and what followed, as with apartheid’s Group Areas Act removals."}]},
+    {id:"e2u7-cp12", lesson:"e2u7-l12", level:3, q:"Invented Region Z has 5 million people on 100,000 km², of which 10,000 km² is arable. It has a TFR of 1.4, a median age of 47, and natural decrease offset by immigration. Which summary is best?", options:[
+      {t:"A young, fast-growing region with low pressure on its farmland", why:"A TFR of 1.4 and a median age of 47 describe an older population, and physiological density is 500 per km² of farmland."},
+      {t:"An older, low-fertility region kept from shrinking by immigration, with high pressure on its farmland (500 per km²)", ok:true, why:"Right. 5,000,000 ÷ 10,000 = 500 per km² of arable land; low fertility and natural decrease show an older population."},
+      {t:"An overpopulated region that must stop all migration at once", why:"The unit avoids this label, and stopping migration would turn the region’s balance into decline."},
+      {t:"A stage 2 region with a doubling time of about 14 years", why:"Stage 2 has high fertility and fast growth; this region has natural decrease."}]}
   ],
   codex:[
-   {id:"united-nations", title:"The United Nations", aka:["UN","UN Charter","UN system"], tags:["international relations","international organizations"],
-    summary:"The organization of almost every state, founded in 1945 to keep the peace and encourage cooperation. It works through six principal organs and a large family of agencies.",
-    levels:{
-     starter:[
-      "The United Nations is an organization whose members are countries: 193 of them. It was created at the end of the Second World War, when its founding treaty, the UN Charter, was signed in San Francisco on June 26, 1945. The Charter came into force on October 24, 1945.",
-      "Think of it as a shared meeting hall plus a rulebook. Every member has a seat in the General Assembly. A smaller Security Council deals with threats to peace. A staff led by the Secretary-General runs the organization, and many agencies, such as the World Health Organization and UNICEF, do practical work around the world.",
-      {key:"The UN is not a world government. It can only do what its member states agree to let it do."},
-      "Its main jobs are keeping peace, protecting human rights, helping development and coordinating action on shared problems such as disease, refugees and climate."
-     ],
-     builder:[
-      "The Charter sets out the UN’s purposes (Article 1) and principles (Article 2): sovereign equality of members, peaceful settlement of disputes, a ban on the threat or use of force against other states (with exceptions for self-defense and Security Council action) and non-intervention in matters essentially within a state’s domestic jurisdiction.",
-      {table:[
-        ["Organ","Main role"],
-        ["General Assembly","All members, one vote each; recommendations, budget, elections"],
-        ["Security Council","15 members; binding decisions on peace and security"],
-        ["Secretariat","Staff led by the Secretary-General"],
-        ["ECOSOC","54 members; economic and social coordination"],
-        ["International Court of Justice","Disputes between states; advisory opinions"],
-        ["Trusteeship Council","Supervised trust territories; suspended in 1994"]
-      ]},
-      "Beyond these are funds and programs (UNICEF, UNDP, WFP, UNHCR) and specialized agencies with their own members and budgets (WHO, ILO, FAO, UNESCO, the IMF and World Bank, among others).",
-      "Membership grew from 51 in 1945 to 193 by 2011, mostly through decolonization. The regular budget is shared by a scale of assessments based on ability to pay; for 2025–2027 the highest share is 22% and the lowest 0.001%. Peacekeeping has its own budget, and much of the system depends on voluntary contributions.",
-      "In the General Assembly, “important questions”, such as recommendations on peace and security, elections to the Councils and budget questions, need a two-thirds majority of members present and voting (Article 18); others need a simple majority. Many resolutions are adopted by consensus without a vote. The Secretary-General can bring to the Security Council’s attention any matter that may threaten peace (Article 99), and also offers “good offices”: quiet mediation between parties."
-     ],
-     pro:[
-      "Three debates recur. **Effectiveness**: the UN is criticized for failures such as Rwanda (1994) and Srebrenica (1995) and for Security Council paralysis, while defenders point to largely invisible successes in health, aviation, refugee protection and standard-setting. **Representation**: the Security Council reflects 1945, and reform requires a Charter amendment ratified by two-thirds of members including all five permanent members (Article 108). **Money**: dependence on a few large contributors and on earmarked voluntary funding shapes priorities; in 2025 the Secretary-General launched the UN80 reform initiative amid a cash shortage.",
-      "Theories read the UN differently. Realists see a forum that reflects great-power interests, with the veto as power written into law. Liberal institutionalists see an institution that lowers the cost of cooperation and provides information. Constructivists see an arena where norms such as self-determination, human rights and the responsibility to protect are defined and spread. The English School sees the UN as a central institution of international society.",
-      "Legal details matter when reading the news. General Assembly resolutions are generally recommendations, although budget decisions bind and some resolutions are cited as evidence of customary law. Security Council decisions bind under Article 25, but the Council also adopts non-binding statements and recommendations. The Secretary-General is appointed by the Assembly on the Council’s recommendation (Article 97), by practice for five-year terms."
-     ]
-    },
-    related:["un-security-council","international-law","international-courts","regional-organizations","decolonization","peacekeeping"],
-    read:[{book:"ospol", where:"Section 15.3 “The United Nations and Global Intergovernmental Organizations (IGOs)”"},{book:"eir", where:"Chapter 6 “International Organisations”"}],
-    sources:[{t:"United Nations: UN Charter (full text)", url:"https://www.un.org/en/about-us/un-charter/full-text"},{t:"United Nations: Growth in United Nations membership", url:"https://www.un.org/en/about-us/growth-in-un-membership"}],
-    checked:"2026-11"},
-
-   {id:"un-security-council", title:"The UN Security Council and the veto", aka:["Security Council","P5","veto"], tags:["international relations","united nations"],
-    summary:"The 15-member UN body with primary responsibility for peace and security, whose decisions bind all members and whose five permanent members hold a veto.",
-    levels:{
-     starter:[
-      "The Security Council is the part of the UN that deals with wars and threats to peace. It has 15 members. Five are permanent: China, France, Russia, the United Kingdom and the United States. The other ten are elected for two years at a time.",
-      "Its decisions are special: all UN members have agreed to carry them out. It can order sanctions, such as bans on selling weapons to a country, and it can authorize the use of force.",
-      "Each permanent member has a **veto**: if one of them votes no, a decision fails, even if every other member votes yes. The veto was the price of getting the great powers of 1945 to join.",
-      {key:"Nine yes votes, and no “no” from any permanent member: that is what a Security Council decision needs."}
-     ],
-     builder:[
-      "Under Article 27 of the Charter, procedural matters need nine affirmative votes; all other matters need nine affirmative votes “including the concurring votes of the permanent members”. Since the early years, a permanent member’s abstention has not been treated as a veto, a practice the International Court of Justice accepted in 1971.",
-      "Elected seats are shared by region: three for Africa, two for Asia-Pacific, one for Eastern Europe, two for Latin America and the Caribbean, and two for Western Europe and other states. Retiring members can’t be re-elected immediately. The Council grew from 11 to 15 members in 1965.",
-      {list:[
-        "**Chapter VI**: peaceful settlement, such as calling for talks, mediation or an investigation.",
-        "**Chapter VII**: determining a threat to the peace (Article 39), measures without force such as sanctions (Article 41), and authorizing force (Article 42).",
-        "Creating peace operations and, in 1993 and 1994, international criminal tribunals for the former Yugoslavia and Rwanda; referring situations to the ICC."
-      ]},
-      "The Charter text still names the “Republic of China” and the “Union of Soviet Socialist Republics”. General Assembly resolution 2758 (1971) gave China’s seat to the People’s Republic of China, and Russia took over the Soviet seat in 1991.",
-      "The Council can meet at any time, and its presidency rotates monthly among members in English alphabetical order. Besides binding resolutions, it issues presidential statements and press statements, which signal its views but are weaker tools. Its agenda has widened from wars between states to civil wars, terrorism, the protection of civilians, and women, peace and security (Resolution 1325, 2000)."
-     ],
-     pro:[
-      "Workarounds to deadlock: the 1950 **Uniting for Peace** resolution lets the General Assembly recommend collective measures when the Council fails because of a veto; a 2022 Assembly resolution requires the Assembly to meet and debate whenever a veto is cast. Proposals for permanent members to refrain voluntarily from vetoing in mass-atrocity situations (a French–Mexican initiative and a code of conduct backed by many states) have wide support but are not binding.",
-      "Sanctions have shifted since the 1990s from comprehensive embargoes, whose humanitarian costs were heavily criticized, toward **targeted** measures such as asset freezes and travel bans on named individuals and entities, monitored by committees and expert panels.",
-      "Reform positions: the G4 (Brazil, Germany, India, Japan) seek permanent seats; Uniting for Consensus opposes new permanent seats and prefers more elected or longer-term seats; the African Union’s Ezulwini Consensus (2005) asks for two permanent African seats with full prerogatives, including the veto while it exists, and more elected seats. Intergovernmental negotiations have run in the General Assembly since 2009 without agreement. Realists expect any change to follow shifts in power; others stress legitimacy: a Council seen as unrepresentative may find its decisions less respected.",
-      "The pattern of vetoes has shifted over time: the Soviet Union cast most of them in the early decades, the United States many from the 1970s onward, and Russia and China more often in recent years. Counting vetoes understates their effect, because the threat of a veto often stops drafts from ever being put to a vote, sometimes called the “hidden veto”."
-     ]
-    },
-    related:["united-nations","international-law","responsibility-to-protect","peacekeeping"],
-    read:[{book:"ospol", where:"Section 15.3 “The United Nations and Global Intergovernmental Organizations (IGOs)”"}],
-    sources:[{t:"United Nations: UN Charter, Chapter V (The Security Council)", url:"https://www.un.org/en/about-us/un-charter/chapter-5"}],
-    checked:"2026-11"},
-
-   {id:"regional-organizations", title:"Regional organizations", aka:["regionalism","regional IGOs","regional integration"], tags:["international relations","international organizations"],
-    summary:"Organizations of states in one region, from consensus-based forums to the supranational EU, built for trade, peace, voice and shared problems.",
-    levels:{
-     starter:[
-      "A regional organization is a club of neighboring states. Examples include the European Union, the African Union, the Association of Southeast Asian Nations (ASEAN), Mercosur in South America and the Pacific Islands Forum.",
-      "Neighbors organize for several reasons: to trade more easily, to keep peace among themselves, to have a louder voice in the world and to tackle problems that cross borders, such as rivers, fishing or disease.",
-      "They are built very differently. Some, like ASEAN, are forums where governments decide everything together by consensus. The EU has its own institutions, such as a court and a parliament, that can make rules members must follow.",
-      {key:"The key question about any regional organization is who has the final say: the member governments, or shared institutions above them."}
-     ],
-     builder:[
-      {table:[
-        ["Organization","Founded","Design in brief"],
-        ["European Union (27 members)","1951 roots; EU from 1993","Supranational: Commission, Parliament, Court of Justice; single market; euro for most members"],
-        ["African Union (55 members)","OAU 1963; AU 2002","Mainly intergovernmental; right to intervene over atrocity crimes; suspends members after coups"],
-        ["ASEAN (11 members)","1967","Intergovernmental; consensus and non-interference (“the ASEAN Way”)"],
-        ["Mercosur","1991","Customs union with a common external tariff (with exceptions)"],
-        ["Pacific Islands Forum (18 members)","1971","Intergovernmental; ocean, fisheries and climate as priorities"]
-      ]},
-      "Economic integration is often described in steps: a free trade area (no internal tariffs), a customs union (plus a common outside tariff), a common market (plus free movement of services, capital and people), and economic and monetary union (plus a shared currency).",
-      "Chapter VIII of the UN Charter encourages regional arrangements to settle local disputes, while enforcement action needs Security Council authorization.",
-      "Regional bodies matter for security too. The AU’s Peace and Security Council and ECOWAS have deployed missions; the Organization of American States and the EU send election observers; ASEAN hosts forums such as the ASEAN Regional Forum and the East Asia Summit, where great powers meet on ASEAN’s terms (“ASEAN centrality”). In trade, the African Continental Free Trade Area (trading since 2021) covers most of Africa, and Mercosur negotiates with outsiders as a bloc. Under Chapter VIII the UN often works alongside regional bodies, as in the joint AU–UN mission in Darfur from 2007."
-     ],
-     pro:[
-      "Theories of integration: **neofunctionalism** (Ernst Haas, *The Uniting of Europe*, 1958) emphasizes spillover from one sector to another and the role of supranational actors; **intergovernmentalism** holds that governments remain in control and pool sovereignty only where it serves national interests. Constructivist accounts, such as Amitav Acharya’s work on ASEAN, stress shared norms and identity in building regional communities without strong institutions.",
-      "Why designs differ: recent experience of colonial rule makes many governments protective of sovereignty; the distribution of power within a region shapes who leads; deep existing trade makes binding rules more valuable; and norms such as consensus or “ever closer union” become part of members’ identities.",
-      "Membership and rules change. Timor-Leste joined ASEAN in October 2025, Bolivia became a full Mercosur member in 2024, the United Kingdom left the EU in 2020, and Mali, Burkina Faso and Niger left ECOWAS in January 2025. Democracy clauses (Mercosur’s, the AU’s rules on unconstitutional changes of government) show regional bodies taking positions on members’ internal politics. A common analytical error is to treat the EU as the yardstick for all regionalism; Global IR scholars argue that each region should be studied on its own terms.",
-      "Overlapping memberships complicate the picture: many African states belong to several regional economic communities at once, each with its own trade rules. This is an example of what the economist Jagdish Bhagwati called the “spaghetti bowl” of overlapping trade agreements."
-     ]
-    },
-    related:["united-nations","global-trade","global-ir","sovereignty"],
-    read:[{book:"ospol", where:"Section 15.4 “How Do Regional IGOs Contribute to Global Governance?”"}],
-    sources:[{t:"ASEAN: About ASEAN", url:"https://asean.org/about-asean"},{t:"African Union: Member States", url:"https://au.int/en/member_states/countryprofiles2"},{t:"MERCOSUR: Mercosur countries", url:"https://www.mercosur.int/en/about-mercosur/mercosur-countries"}],
-    checked:"2026-11"},
-
-   {id:"international-law", title:"International law", aka:["public international law","law of nations","treaties and custom"], tags:["international relations","law"],
-    summary:"The rules that bind states and other international actors, made mainly by treaties and custom, and enforced without a world police.",
-    levels:{
-     starter:[
-      "International law is the set of rules that countries have agreed to follow in their dealings with each other: how ambassadors are treated, where borders at sea lie, how prisoners of war must be treated, how planes cross borders.",
-      "Unlike the law inside a country, there is no world parliament, no court everyone must attend and no world police. Most rules are made by states themselves, either by signing written agreements (treaties) or by long practice that they accept as binding (custom).",
-      "Why follow rules nobody can enforce? Mostly because following them pays: a country that mistreats foreign diplomats can expect its own diplomats to be mistreated, and one that breaks promises finds it hard to make deals.",
-      {key:"International law rests on consent and reciprocity: states mostly keep the rules because they want others to keep them too."}
-     ],
-     builder:[
-      "Article 38(1) of the ICJ Statute lists the sources: (a) international conventions (treaties); (b) international custom, “as evidence of a general practice accepted as law”; (c) general principles of law; and (d), as subsidiary means, judicial decisions and the teachings of the most highly qualified scholars.",
-      {list:[
-        "**Treaties** bind their parties. The Vienna Convention on the Law of Treaties (1969) sets the rules, including *pacta sunt servanda*: treaties must be performed in good faith.",
-        "**Customary law** needs state practice plus *opinio juris* (the belief that the practice is legally required). It binds states generally.",
-        "**Jus cogens** norms, such as the bans on genocide, slavery, torture and aggression, cannot be overridden by any treaty (Vienna Convention, Article 53)."
-      ]},
-      "A treaty goes through these steps: negotiation, adoption and signature, ratification (or accession), entry into force, and implementation. Signature usually does not bind, though a signatory should not defeat the treaty’s object and purpose (Article 18).",
-      "Enforcement is decentralized: reciprocity, reputation, domestic courts applying treaty rules, countermeasures, sanctions and, in the gravest cases, Security Council action.",
-      "Key branches include the law of the sea (the 1982 UN Convention on the Law of the Sea sets territorial seas of up to 12 nautical miles and exclusive economic zones of up to 200), diplomatic law, international humanitarian law (the 1949 Geneva Conventions), human rights law, trade law, environmental law and international criminal law. Each country’s constitution decides how treaties take effect at home: in some, ratified treaties apply directly in national courts; in others, a law must first turn them into domestic law."
-     ],
-     pro:[
-      "Debates over compliance divide along theoretical lines. Realists argue law reflects power and constrains strong states little when vital interests are at stake. Liberal institutionalists argue legal rules reduce transaction costs and increase transparency. Constructivists and many legal scholars stress legitimacy and internalization: officials come to treat rules as part of what their state is. Louis Henkin’s observation that “almost all nations observe almost all principles of international law and almost all of their obligations almost all of the time” (*How Nations Behave*) is often quoted, and as often criticized for downplaying the importance of the violations that do occur.",
-      "Third World Approaches to International Law (TWAIL), associated with scholars such as Antony Anghie (*Imperialism, Sovereignty and the Making of International Law*, 2004), argue that the discipline took shape through colonial encounters and that its application remains selective, while recognizing that newer states used law, such as the right to self-determination and the law of the sea, to advance their interests. The phrase “civilized nations” in Article 38(1)(c), inherited from the 1920 Statute of the Permanent Court, is widely regarded as anachronistic.",
-      "Soft law (declarations, guidelines, codes of conduct) is not formally binding but can shape behavior and later harden into treaty or custom. General Assembly resolutions can be evidence of opinio juris when adopted with wide support and consistent practice."
-     ]
-    },
-    related:["international-courts","human-rights-regime","united-nations","un-security-council"],
-    read:[{book:"eir", where:"Chapter 5 “International Law”"},{book:"ospol", where:"Section 15.2 “International Law”"}],
-    sources:[{t:"International Court of Justice: Statute of the Court", url:"https://www.icj-cij.org/statute"},{t:"OpenStax Introduction to Political Science, 15.2 International Law", url:"https://openstax.org/books/introduction-political-science/pages/15-2-international-law"}],
-    checked:"2026-11"},
-
-   {id:"human-rights-regime", title:"The international human rights system", aka:["human rights regime","UDHR","human rights treaties"], tags:["international relations","human rights","law"],
-    summary:"The declarations, treaties, UN bodies and regional courts that set out and monitor the rights every person holds.",
-    levels:{
-     starter:[
-      "Human rights are rights every person has simply by being human: to life, to be free from torture, to a fair trial, to speak freely, to education, to health and more.",
-      "Before 1945, how a government treated its own people was mostly seen as its own business. After the horrors of the Second World War, the new United Nations made human rights an international concern.",
-      "The founding text is the Universal Declaration of Human Rights, adopted by the UN General Assembly in Paris on December 10, 1948. It has been translated into more than 500 languages. It is a declaration, not a treaty, but later treaties turned its ideas into binding law.",
-      {key:"States make human rights law, and human rights law protects people, often against their own state."}
-     ],
-     builder:[
-      "The two Covenants (on civil and political rights, and on economic, social and cultural rights) were adopted in 1966 and entered into force in 1976. With the UDHR they form the International Bill of Human Rights. Further core treaties cover racial discrimination (1965), discrimination against women (1979), torture (1984), children (1989), migrant workers (1990), persons with disabilities (2006) and enforced disappearance (2006).",
-      {list:[
-        "**Treaty bodies**: expert committees review state reports and, where states accept it, individual complaints.",
-        "**Human Rights Council** (2006, 47 members): debates, resolutions and the Universal Periodic Review of every UN member.",
-        "**Special procedures**: independent rapporteurs on themes and countries.",
-        "**OHCHR**: the UN human rights office, created in 1993."
-      ]},
-      "Regional systems: the European Court of Human Rights (Strasbourg), the Inter-American Commission and Court (Washington, San José), and the African Commission and Court on Human and Peoples’ Rights (Banjul, Arusha). ASEAN has a declaration (2012) and a commission (2009) but no court. Individuals usually must exhaust national remedies first.",
-      "Much of the daily work is done closer to home. National human rights institutions (independent commissions or ombudspersons set up by states, guided by the UN’s 1993 Paris Principles) and NGOs, from international groups to local associations, document abuses, help victims bring cases and press governments to report honestly to treaty bodies. Reporting, review and public pressure, sometimes called “naming and shaming”, are the system’s main tools, because UN bodies can’t enforce their recommendations."
-     ],
-     pro:[
-      "Duties are often described as respect, protect and fulfill. Civil and political rights are typically framed as immediate obligations; economic, social and cultural rights as obligations of progressive realization, subject to available resources, though with immediate core obligations such as non-discrimination.",
-      "The universality debate: the 1993 Bangkok Declaration by Asian governments stressed national and regional particularities; the Vienna Declaration of the same year affirmed that rights are “universal, indivisible and interdependent and interrelated”. Scholars from every region contribute to both sides: some emphasize that the UDHR’s drafters came from diverse traditions and that rights protect the weak; others highlight selective criticism by powerful states and ask whose priorities dominate.",
-      "Effectiveness research is mixed: ratification alone does not reliably change behavior, but treaties appear to matter more where domestic courts, civil society and democratic institutions can use them. Regional courts issue binding judgments, yet implementation can take years, and states have sometimes withdrawn from individual-petition procedures.",
-      "The system keeps evolving. In 2022 the General Assembly recognized a human right to a clean, healthy and sustainable environment (a non-binding resolution), and the UN Guiding Principles on Business and Human Rights, endorsed by the Human Rights Council in 2011, set out what states and companies are expected to do. Debates continue about rights online, privacy and surveillance."
-     ]
-    },
-    related:["responsibility-to-protect","international-law","international-courts","united-nations"],
-    read:[{book:"ospol", where:"Section 15.2 “International Law”"}],
-    sources:[{t:"United Nations: Universal Declaration of Human Rights", url:"https://www.un.org/en/about-us/universal-declaration-of-human-rights"},{t:"OHCHR: Universal Periodic Review", url:"https://www.ohchr.org/en/hr-bodies/upr/upr-home"}],
-    checked:"2026-11"},
-
-   {id:"international-courts", title:"International courts: the ICJ and the ICC", aka:["ICJ","ICC","World Court","Hague courts"], tags:["international relations","law"],
-    summary:"The International Court of Justice settles disputes between states; the International Criminal Court tries individuals for the gravest crimes.",
-    levels:{
-     starter:[
-      "Two famous international courts are in The Hague, in the Netherlands, and they are easy to confuse.",
-      "The **International Court of Justice (ICJ)** is the UN’s court. It settles legal disputes between **countries**, for example over a border, and gives advice on legal questions when UN bodies ask.",
-      "The **International Criminal Court (ICC)** tries **people**, including leaders, accused of genocide, war crimes, crimes against humanity and aggression. It was created by a treaty, the Rome Statute, and is not part of the UN.",
-      {key:"ICJ: state against state. ICC: prosecutor against a person."},
-      "Neither court has its own police. The ICJ relies on states to respect its rulings, and the ICC relies on states to arrest suspects and hand them over. Both still matter: the ICJ helps states settle disputes peacefully, and the ICC exists so that people accused of the worst crimes cannot count on escaping justice."
-     ],
-     builder:[
-      {table:[
-        ["","ICJ","ICC"],
-        ["Created","1945, by the UN Charter","Rome Statute adopted 1998, in force 2002"],
-        ["Judges","15, nine-year terms","18, nine-year terms"],
-        ["Who is judged","States","Individuals"],
-        ["Jurisdiction","Only with the states’ consent","Crimes on member territory or by member nationals, Security Council referrals, or accepted jurisdiction"],
-        ["Outcome","Binding judgment for the parties; advisory opinions","Conviction and prison sentence, or acquittal"]
-      ]},
-      "ICJ consent can come from a special agreement, a treaty clause or a declaration accepting jurisdiction in advance. Cases range from boundaries (Cameroon v. Nigeria, 2002) to the use of force (Nicaragua v. United States, 1986); its 2025 advisory opinion on climate change was unanimous.",
-      "The ICC works by **complementarity**: it acts only when national courts are unwilling or unable genuinely to prosecute. 125 states were parties at the time of writing (late 2026); China, India, Russia and the United States are not. It depends on states to arrest suspects.",
-      "Inside the ICC, an independent Prosecutor investigates; Pre-Trial Chambers decide whether to issue arrest warrants and confirm charges; Trial and Appeals Chambers hear cases. Victims can take part and may receive reparations, supported by a Trust Fund for Victims. The Assembly of States Parties elects the judges and the Prosecutor and approves the budget. The ICJ, for its part, has decided many land and maritime disputes from every region, and compliance can come years later, as when Nigeria completed the handover of the Bakassi peninsula in 2008."
-     ],
-     pro:[
-      "Compliance with ICJ judgments is fairly high when both parties consented to the case, and weaker when jurisdiction was contested. Under Article 94 of the Charter, a party may take non-compliance to the Security Council, where a veto can block action, as happened after the Nicaragua judgment.",
-      "The ICC has faced sustained criticism: its early cases were concentrated in Africa, prompting AU objections, though several of those situations were referred by the governments concerned; its trials are long and costly; and its arrest warrants depend on cooperation from states that may have political reasons not to cooperate. Supporters point to convictions for crimes such as using child soldiers and destroying cultural heritage, and to investigations on several continents. Burundi (2017) and the Philippines (2019) withdrew. In June and July 2026, Burkina Faso, Chad, Mali, Niger and Venezuela gave the UN formal notice of withdrawal; under Article 127 of the Rome Statute, a withdrawal takes effect one year after the UN receives the notice, so theirs take effect in mid-2027. Hungary gave notice in 2025, but in May 2026 its new government canceled it before it took effect. The Court can still deal with crimes committed while a state was a party.",
-      "Other bodies fill gaps: ad hoc tribunals (Yugoslavia 1993, Rwanda 1994), hybrid courts mixing national and international judges (for example in Sierra Leone and Cambodia), regional human rights courts, the International Tribunal for the Law of the Sea, WTO dispute panels and arbitration. National courts also try international crimes, sometimes under universal jurisdiction."
-     ]
-    },
-    related:["international-law","human-rights-regime","responsibility-to-protect","united-nations"],
-    read:[{book:"ospol", where:"Section 15.2 “International Law”"}],
-    sources:[{t:"International Court of Justice: Statute of the Court", url:"https://www.icj-cij.org/statute"},{t:"International Criminal Court: About the Court", url:"https://www.icc-cpi.int/about/the-court"},{t:"ICC Assembly of States Parties: The States Parties to the Rome Statute", url:"https://asp.icc-cpi.int/states-parties"}],
-    checked:"2026-12"},
-
-   {id:"responsibility-to-protect", title:"The responsibility to protect (R2P)", aka:["R2P","RtoP","sovereignty as responsibility"], tags:["international relations","human rights","security"],
-    summary:"The 2005 commitment that states must protect their people from four mass-atrocity crimes, and that others should help. When a state manifestly fails, the international community should act through the UN.",
-    levels:{
-     starter:[
-      "The responsibility to protect, often written R2P, is an answer to a hard question: what should the world do when a government fails to protect its own people from mass killing, or carries it out itself?",
-      "The idea grew from the failures of the 1990s, especially the 1994 genocide against the Tutsi in Rwanda and the 1995 killings at Srebrenica, when the UN and its members did not stop atrocities.",
-      "R2P says that sovereignty is both a shield and a responsibility. Every state must protect its people from genocide, war crimes, ethnic cleansing and crimes against humanity. Other countries should help. If a state clearly fails, the international community should respond through the UN, peacefully if possible.",
-      {key:"R2P is a political commitment, not a license to invade: force still needs Security Council approval."}
-     ],
-     builder:[
-      "The International Commission on Intervention and State Sovereignty (2001), co-chaired by Gareth Evans and Mohamed Sahnoun, developed the idea, building on Francis Deng’s concept of “sovereignty as responsibility”. The African Union’s Constitutive Act (2000) had already given the AU a right to intervene over war crimes, genocide and crimes against humanity.",
-      "World leaders endorsed R2P in paragraphs 138–139 of the 2005 World Summit Outcome Document, limited to four crimes and with collective action through the Security Council “on a case-by-case basis”. In 2009 Secretary-General Ban Ki-moon set out three pillars:",
-      {ol:[
-        "Each state’s responsibility to protect its population.",
-        "International assistance to help states meet that responsibility.",
-        "Timely and decisive collective response when a state is manifestly failing, using diplomatic, humanitarian and other peaceful means first, and force only under the Charter."
-      ]},
-      "Cases often discussed include Kenya (mediation in 2008), Côte d’Ivoire and Libya (force authorized by the Council in 2011), and crises where Council divisions blocked action.",
-      "Prevention tools include early warning (the UN Office on Genocide Prevention and the Responsibility to Protect publishes a Framework of Analysis for Atrocity Crimes), mediation, human rights monitoring, targeted sanctions and referrals to the ICC. The General Assembly holds regular debates on R2P, and many states have appointed national focal points to coordinate their own prevention work."
-     ],
-     pro:[
-      "Libya is the main controversy. Resolution 1973 (10 votes in favor, 5 abstentions) authorized “all necessary measures” to protect civilians; critics, including several abstaining states, argued the NATO-led operation became regime change, damaging trust in later R2P debates. Brazil’s “responsibility while protecting” proposal sought stricter criteria and accountability for those carrying out mandates.",
-      "Theoretical readings differ. Constructivists treat R2P as a norm that changed the terms of debate even where behavior lags. Realists see selective application shaped by interests. Postcolonial critics see risks of renewed paternalism by powerful states; many Global South scholars and governments instead emphasize pillars one and two and the AU’s doctrine of non-indifference, arguing that prevention, not intervention, is the heart of R2P.",
-      "Legally, R2P created no new exception to the ban on force: lawful force still requires self-defense or Security Council authorization. Debate continues about whether “humanitarian intervention” without authorization, as in Kosovo in 1999, could ever be lawful; most states and scholars say no under current law.",
-      "Measuring success is hard: atrocities that are prevented leave no headlines, while failures are highly visible. Researchers therefore study near-misses and cases where early diplomacy, the presence of peacekeepers or the threat of prosecution may have changed leaders’ calculations, and debate how much credit any international action deserves."
-     ]
-    },
-    related:["human-rights-regime","un-security-council","international-courts","peacekeeping"],
-    read:[{book:"eir", where:"Chapter 11 “Protecting People”"}],
-    sources:[{t:"UN Office on Genocide Prevention and the Responsibility to Protect: About R2P", url:"https://www.un.org/en/genocide-prevention/responsibility-protect/about"}],
-    checked:"2026-11"},
-
-   {id:"international-political-economy", title:"International political economy", aka:["IPE","global political economy","mercantilism, liberalism and structuralism"], tags:["international relations","economics"],
-    summary:"The study of how politics and economics shape each other across borders, usually through mercantilist, liberal and structuralist lenses.",
-    levels:{
-     starter:[
-      "International political economy (IPE) asks how money and power interact between countries. Who writes the rules of trade? Why do some countries get rich and others stay poor? Who rescues a country that can’t pay its debts, and on what terms?",
-      "Everyday life is full of IPE: the price of fuel, the parts in a phone, a tax on imported cars, a loan to a government in crisis.",
-      "There are three classic ways to see it. **Mercantilists** say wealth is power, so the state should build up national industry. **Liberals** say open trade lets everyone gain. **Structuralists** say the system is set up so that rich countries gain at poorer countries’ expense.",
-      {key:"Economic questions between states are always also political questions: who gains, who decides, who pays."}
-     ],
-     builder:[
-      {table:[
-        ["View","Key ideas","Associated thinkers"],
-        ["Mercantilism, or economic nationalism","Trade surpluses, national industry, infant-industry protection","Alexander Hamilton (1791), Friedrich List (1841)"],
-        ["Economic liberalism","Specialization, comparative advantage, open markets, institutions","Adam Smith (1776), David Ricardo (1817)"],
-        ["Structuralism","Core and periphery, unequal exchange, dependency","Raúl Prebisch and Hans Singer (1950), dependency and world-systems theorists"]
-      ]},
-      "Each view has a cousin in IR theory: mercantilism with realism, economic liberalism with liberalism, structuralism with Marxist and critical theory.",
-      "Key institutions: the WTO (trade rules), the IMF (financial stability) and the World Bank (development), plus regional development banks, UNCTAD and groupings such as the G20.",
-      "Three questions organize much of the field. **Trade**: who gains from opening markets and who should be protected (see {{global-trade}}). **Money and finance**: how exchange rates, capital flows and debt crises are managed, and by whom (see {{bretton-woods-institutions}}). **Development**: why income and wellbeing differ so much between countries, and what policies or rules could change that (see {{development-ir}}). [[multinational-corporation|Multinational corporations]], central banks, credit-rating agencies and investors are major actors in all three. Most real governments mix the three views, for example combining open trade in some sectors with protection or industrial policy in others. A useful habit is to ask, for any economic news story, which view the writer assumes."
-     ],
-     pro:[
-      "The terms are slippery. In IR, “neoliberal” usually means [[neoliberal-institutionalism|neoliberal institutionalism]] (Keohane and others), a theory about cooperation; in economics and public debate, “neoliberalism” usually means market-oriented policies such as privatization and deregulation. Similarly, “structuralism” covers several related traditions, from Latin American structuralist economics to Marxist and world-systems analysis.",
-      "Modern IPE also studies hegemonic stability (the idea that an open world economy needs a leading power to underpin it), the politics of global finance and currencies, the developmental state (Chalmers Johnson’s 1982 study of Japan and later work on the Republic of Korea), global value chains, and the power of multinational corporations. Feminist IPE examines unpaid and care work and the gendered effects of trade and austerity.",
-      "Ha-Joon Chang’s *Kicking Away the Ladder* (2002) argues that today’s rich countries used protection while industrializing and now urge others not to; liberal economists reply that many protected industries failed and that export-oriented openness worked better in East Asia. The evidence is debated, and many economists now take a middle position that context and policy design matter.",
-      "Since the 2008 global financial crisis and the trade tensions of the late 2010s and 2020s, debates over industrial policy, supply-chain security and economic sanctions have revived arguments that sound mercantilist, even in countries long associated with economic liberalism."
-     ]
-    },
-    related:["global-trade","bretton-woods-institutions","development-ir","marxism-ir","theories-global-inequality"],
-    read:[{book:"ospol", where:"Section 16.1 “The Origins of International Political Economy”"},{book:"eir", where:"Chapter 8 “Global Political Economy”"}],
-    sources:[{t:"OpenStax Introduction to Political Science, 16.1 The Origins of International Political Economy", url:"https://openstax.org/books/introduction-political-science/pages/16-1-the-origins-of-international-political-economy"}],
-    checked:"2026-11"},
-
-   {id:"bretton-woods-institutions", title:"The Bretton Woods institutions: IMF and World Bank", aka:["IMF","World Bank","Bretton Woods"], tags:["international relations","economics"],
-    summary:"The International Monetary Fund and the World Bank, created at Bretton Woods in 1944 to stabilize money and finance reconstruction and development.",
-    levels:{
-     starter:[
-      "In July 1944, before the Second World War had ended, delegates from 44 Allied countries met at Bretton Woods in the United States. They wanted to avoid a repeat of the 1930s, when currency chaos and trade barriers deepened the Great Depression.",
-      "They created two institutions. The **International Monetary Fund (IMF)** helps keep the world’s money system stable and lends to countries in financial trouble. The **World Bank** lends money and gives grants for development: roads, schools, power, health.",
-      "Both are owned by their member countries, but voting depends on how much each country contributes, so richer countries have more say.",
-      {key:"IMF: short-term crises and financial stability. World Bank: long-term development."},
-      "Both have their headquarters in Washington, D.C., and almost every country is a member. They are part of the wider UN family as specialized agencies, but they run independently, with their own boards and voting rules."
-     ],
-     builder:[
-      "Under the original Bretton Woods system, currencies were pegged to the US dollar, and the dollar was convertible into gold at US$35 an ounce. The United States ended convertibility in August 1971 and major currencies floated from 1973. The IMF shifted to surveillance of members’ economies, advice and crisis lending.",
-      {list:[
-        "**IMF**: it has 191 members and is funded mainly by quotas that reflect members’ economic size. It lends with **conditionality** (policy conditions).",
-        "**World Bank Group**: the IBRD lends to middle-income countries. The International Development Association (1960) offers grants and very cheap loans to the poorest.",
-        "**Governance**: the United States holds just over 16% of IMF votes. Key decisions need 85%, so the US has a blocking vote. By convention a European heads the IMF and an American heads the World Bank."
-      ]},
-      "In the 1980s and 1990s, **structural adjustment** loans required budget cuts, privatization and trade liberalization, the “Washington Consensus” named by John Williamson in 1989.",
-      "The IMF also creates Special Drawing Rights (SDRs), a reserve asset based on a basket of major currencies; in 2021 it made its largest-ever allocation, worth about US$650 billion, to help members through the COVID-19 crisis. The World Bank Group also includes the International Finance Corporation, which invests in private firms. The Bank tracks extreme poverty using the [[international-poverty-line|international poverty line]] you met in Unit 3."
-     ],
-     pro:[
-      "Critics argue that conditionality imposed one-size-fits-all policies, cut social spending and worsened crises, a charge widely debated after the 1997–98 Asian financial crisis; that governance under-represents emerging and developing economies; and that leadership conventions lack legitimacy. Defenders reply that countries arrive in crisis, that lenders need assurance of repayment, and that the institutions have changed: more emphasis on social spending floors, debt relief for the poorest (HIPC from 1996, the Multilateral Debt Relief Initiative from 2005) and quota reforms, though reform has been slow.",
-      "New institutions reflect shifting power: the Asian Infrastructure Investment Bank and the New Development Bank of the BRICS began work in the mid-2010s, and China became a major bilateral lender. Debt restructurings now involve many kinds of creditors, which the G20’s Common Framework (2020) tries to coordinate.",
-      "Each theory reads them differently. Liberals see the institutions as public goods that reduce instability. Realists see them as tools of their most powerful members. Structuralists see them as enforcers of a core-periphery order.",
-      "Quota reviews periodically realign shares with economic weight. A 2010 reform that raised emerging economies’ shares took effect only in 2016, after long delays in approval by the United States Congress, and critics note that shares still lag behind some economies’ weight in the world economy."
-     ]
-    },
-    related:["international-political-economy","global-trade","development-ir"],
-    read:[{book:"ospol", where:"Section 16.3 “The Bretton Woods Institutions”"}],
-    sources:[{t:"IMF: What is the IMF?", url:"https://www.imf.org/en/About/Factsheets/IMF-at-a-Glance"},{t:"OpenStax Introduction to Political Science, 16.3 The Bretton Woods Institutions", url:"https://openstax.org/books/introduction-political-science/pages/16-3-the-bretton-woods-institutions"}],
-    checked:"2026-11"},
-
-   {id:"global-trade", title:"Global trade and the WTO", aka:["free trade","comparative advantage","protectionism","tariffs","WTO","GATT"], tags:["international relations","economics"],
-    summary:"Why countries trade, why they sometimes protect themselves, and how GATT and the WTO set shared trade rules.",
-    levels:{
-     starter:[
-      "Countries trade because no country can make everything well and cheaply. David Ricardo showed in 1817 that two countries can both gain from trade even if one is better at making everything, as long as each specializes in what it gives up least to make. This is **comparative advantage**.",
-      "Sometimes governments protect local producers with **tariffs** (taxes on imports), quotas or subsidies. The importing business pays the tariff to its own government, and the cost is often passed on to buyers.",
-      "Since 1995, the **World Trade Organization (WTO)** has run the main global trade rules. Its 166 members (at the time of writing) account for most of world trade.",
-      {key:"Trade can make countries better off overall, but some groups inside each country can lose, which is why trade is political."}
-     ],
-     builder:[
-      {ex:"Invented example: one worker-day makes 6 sacks of rice or 2 radios in Coralia, and 1 sack or 1 radio in Montaña. A radio costs Coralia 3 sacks and Montaña 1. Montaña has the comparative advantage in radios, Coralia in rice. At a trade price between 1 and 3 sacks per radio, both gain.", label:"Comparative advantage"},
-      "Arguments for protection include infant industries, national security, cushioning communities against shocks and bargaining leverage. Arguments against include higher prices, retaliation, inefficiency and trade wars, as in the 1930s after the US Smoot–Hawley tariffs.",
-      {list:[
-        "**GATT** (1947, 23 countries; in force 1948) cut tariffs through eight rounds.",
-        "**WTO** (from January 1, 1995): its core rules are most-favored-nation treatment, national treatment, decisions by consensus and binding dispute settlement.",
-        "**Exceptions** include free trade areas and customs unions, preferences for developing countries, and exceptions for security and health."
-      ]},
-      "Much of today’s trade runs through **global value chains**: a product is designed in one country, its parts are made in several others and it is assembled somewhere else, so one phone crosses many borders. That is why tariffs on parts can raise costs for a country’s own manufacturers. Services (tourism, transport, finance, software) and digital trade are a growing share. Alongside the WTO, hundreds of regional and bilateral agreements set trade rules, some reaching far beyond tariffs into investment, labor and environmental standards."
-     ],
-     pro:[
-      "The Doha Development Round (2001) stalled, largely over agriculture, and the WTO’s negotiating function has since produced narrower deals. Since December 2019 the Appellate Body has been unable to hear appeals because appointments have been blocked, so a panel ruling can be appealed “into the void”; some members use the Multi-Party Interim Appeal Arbitration Arrangement (MPIA) instead.",
-      "Distribution matters: the Stolper–Samuelson theorem predicts that trade raises returns to a country’s abundant factor and lowers them for its scarce factor, and research on import competition has found concentrated local job losses in affected regions. Economists debate how large and lasting such effects are and what policies (retraining, regional support, social insurance) best address them.",
-      "Tariff incidence depends on market conditions; studies of the 2018–2019 US–China tariff rounds found that most of the cost was passed through to buyers in the importing country. Intellectual-property rules (the TRIPS agreement) remain contested; the 2001 Doha Declaration affirmed that they should not prevent members from protecting public health.",
-      "Joining the WTO means negotiating accession terms with existing members, which can take many years; Comoros and Timor-Leste joined in 2024. Developing countries receive “special and differential treatment”, such as longer transition periods, although members largely designate themselves as developing, which is itself disputed."
-     ]
-    },
-    related:["international-political-economy","bretton-woods-institutions","regional-organizations","development-ir"],
-    read:[{book:"ospol", where:"Section 16.2 “The Advent of the Liberal Economy”"},{book:"eir", where:"Chapter 8 “Global Political Economy”"}],
-    sources:[{t:"WTO: What is the WTO?", url:"https://www.wto.org/english/thewto_e/whatis_e/whatis_e.htm"}],
-    checked:"2026-11"},
-
-   {id:"development-ir", title:"Development, aid and the SDGs", aka:["international development","SDGs","foreign aid","ODA","debt relief"], tags:["international relations","development","economics"],
-    summary:"How the world defines and pursues development: the Sustainable Development Goals, official aid, debt and the debates about what works.",
-    levels:{
-     starter:[
-      "“Development” is about people living longer, healthier and freer lives with enough income to meet their needs. For a long time it was measured mainly by income per person; today measures such as the Human Development Index also count health and education.",
-      "In 2015 every UN member adopted the **Sustainable Development Goals**: 17 goals and 169 targets for 2030, from ending poverty and hunger to clean energy and climate action. They apply to all countries, rich and poor.",
-      "Rich countries give **aid** (officially, “official development assistance”). In 1970 they were asked to give 0.7% of their national income; only a few do. Many poor countries also struggle with **debt**, which can absorb money needed for schools and clinics.",
-      {key:"Development is unequal and contested: people disagree about what it means, who should pay and what works."}
-     ],
-     builder:[
-      "The Millennium Development Goals (2000–2015) had eight goals focused on poor countries. The SDGs (adopted September 25, 2015) are broader and universal, with the pledge to “leave no one behind”. The UN’s *Sustainable Development Goals Report 2026* found that of 139 targets with enough data, 36% were on track or making moderate progress, 49% were moving too slowly, and 15% had fallen below their 2015 baseline.",
-      "The OECD’s Development Assistance Committee defines ODA as government aid that promotes and specifically targets the economic development and welfare of developing countries. Its preliminary 2025 figures show US$174.3 billion, down 23.1% in real terms from 2024 (the largest annual drop on record), about 0.26% of members’ combined GNI; Norway, Luxembourg, Sweden and Denmark met 0.7%.",
-      "Debt relief came through the Heavily Indebted Poor Countries initiative (1996), the Multilateral Debt Relief Initiative (2005), and the G20 Common Framework (2020). Remittances from migrant workers now exceed aid for many low- and middle-income countries.",
-      "Development finance comes from many sources besides aid: governments’ own tax revenues (usually the largest), private investment, remittances, development-bank loans and philanthropy. The 2015 Addis Ababa Action Agenda set out how to finance the SDGs, and the fourth UN conference on financing for development met in Seville, Spain, in 2025."
-     ],
-     pro:[
-      "Theories of development connect directly to sociology’s theories of global inequality: [[modernization-theory|modernization theory]] (stages of growth), [[dependency-theory|dependency theory]] (underdevelopment produced by unequal ties to the core), [[world-systems-theory|world-systems theory]] (core, semi-periphery, periphery). Amartya Sen’s capability approach (*Development as Freedom*, 1999) underpins human development measures.",
-      "Aid effectiveness is contested: some economists argue for scaled-up, well-targeted aid; others, including critics from aid-receiving countries, argue aid can weaken accountability or distort markets. Evidence suggests effects depend heavily on context, sector and delivery; randomized evaluations have shown strong results for some specific interventions while leaving broader questions open. South–South cooperation and lending by China and other non-DAC providers have diversified development finance.",
-      "Read the figures carefully. ODA numbers are reported in real terms (adjusted for prices and exchange rates), preliminary figures are revised, and in-donor refugee costs and debt relief can count as ODA, which affects comparisons. SDG progress reports cover only targets with enough trend data.",
-      "Critical, feminist and postcolonial scholars add further questions: whether growth-centered development fits within planetary limits (the “degrowth” and “post-development” debates), how unpaid care work, mostly done by women, is left out of GDP and many development measures, and who gets to define what counts as “developed”."
-     ]
-    },
-    related:["international-political-economy","bretton-woods-institutions","global-stratification","theories-global-inequality","measuring-inequality"],
-    read:[{book:"eir", where:"Chapter 10 “Global Poverty and Wealth”"},{book:"ospol", where:"Section 16.6 “Considering Poverty, Inequality, and the Environmental Crisis”"}],
-    sources:[{t:"UN Statistics Division: The Sustainable Development Goals Report 2026 (press release)", url:"https://unstats.un.org/sdgs/files/report/2026/SDG_Report_2026_Press_Release_EN.pdf"},{t:"OECD: International aid fell sharply in 2025 (April 2026)", url:"https://www.oecd.org/en/about/news/press-releases/2026/04/international-aid-fell-sharply-in-2025-says-oecd.html"}],
-    checked:"2026-12"}
+    {id:"counting-populations", title:"Counting populations: censuses, registers and surveys", aka:["census methods","post-enumeration survey","population registers"], tags:["population geography","data"], summary:"How countries count people with censuses, registers and surveys, how they measure and correct errors, and who is often missed.",
+     levels:{
+      starter:["Every population figure starts with counting. A **census** tries to count everyone in a country at one time, usually about once every ten years. A **population register** is a list of residents that is updated all year as people are born, die or move. A **sample survey** asks a smaller, random group many detailed questions.","No count is perfect. Babies, homeless people, nomads, migrants without legal status and people in remote or unsafe areas are often missed. So statistics offices check their work. After Bangladesh’s June 2022 census, a check found about 2.75% of people had been missed, and the official total rose from 165.1 million to 169.8 million.",{key:"Every population number is an estimate. Ask who counted, when, how and who might be missing."}],
+      builder:["**Where people are counted.** A *de jure* census counts people at their usual residence; a *de facto* census counts them where they are on census night. Most countries now use usual residence, often defined by a stay of six or twelve months.","**Checking the count.** A **post-enumeration survey** re-interviews a sample of areas soon after the census and matches the records. It estimates the net error: people missed minus people counted twice. If 4% were missed, the counted total is 96% of the real one, so the real total is the count divided by 0.96.","**Register-based censuses.** Denmark, Finland, Norway, Sweden and the Netherlands produce census figures from linked registers without door-to-door counting. This needs complete registers and trusted personal identity numbers.","**Between censuses**, offices use the component method: last census plus births, minus deaths, plus net migration. Global figures, such as the UN’s World Population Prospects 2024 for 237 countries and areas, combine all these sources."],
+      pro:["Census quality depends on maps, staff and public trust. Delays happen for cost, conflict or politics. Nigeria’s last national census was held in 2006; its 1973 results were cancelled after disputes, showing how counts linked to seats and money can become contested.","Civil registration is incomplete in many countries, so birth and death rates are estimated from surveys such as the Demographic and Health Surveys, using questions about the births and deaths of relatives. These methods have known biases, which demographers model and correct.","Ethics matter. Census data are confidential by law in most countries, and questions on ethnicity, religion or citizenship can be sensitive. International principles on official statistics stress professional independence, so that figures are trusted across political divides. When reading any count, look for a methods note, the post-enumeration results and how the hardest-to-count groups were handled."]},
+     related:["measuring-migration","world-population-trends","demography"], read:[{book:"hgeog", where:"Chapter 2 “Population and Health”, section 2.2 “Thinking about Population”"}],
+     sources:[{t:"The Financial Express (Bangladesh): Bangladesh population 169.82 million (adjusted census report, BBS)", url:"https://thefinancialexpress.com.bd/national/bangladesh-population-16982-million"},{t:"UN DESA: World Population Prospects 2024, Key Messages", url:"https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf"}], checked:"2026-12"},
+    {id:"world-population-trends", title:"World population: growth, peak and momentum", aka:["World Population Prospects","8 billion","population peak"], tags:["population geography","UN data"], summary:"From about 1 billion in 1804 to 8.2 billion in 2024, and a UN-projected peak of about 10.3 billion in the mid-2080s (WPP 2024).",
+     levels:{
+      starter:["For most of history, the world’s population grew very slowly. The UN estimates that it reached 1 billion in about 1804. It was about 2.5 billion in 1950, passed 8 billion in November 2022 and was about 8.2 billion in 2024.","Growth is now slowing, because families are smaller. Global fertility fell from 3.3 children per woman in 1990 to 2.3 in 2024. The UN projects a peak of about 10.3 billion in the mid-2080s, then a slight fall to about 10.2 billion by 2100.","The world still grows for decades because many people are young and will soon be parents. This is called population momentum.",{key:"Growth is slowing, but momentum keeps it going until the 2080s, according to the UN’s medium scenario."}],
+      builder:[{table:[["Indicator (WPP 2024)","Value"],["World population, 2024","about 8.2 billion"],["Projected peak","about 10.3 billion, mid-2080s"],["2100","about 10.2 billion"],["Fertility, 1990 and 2024","3.3 and 2.3 births per woman"],["Life expectancy, 2024","73.3 years (up 8.4 since 1995)"],["Countries already peaked","63, with 28% of world population"],["Chance of a peak this century","about 80%"]]},"WPP 2024 estimates that about 79% of growth between 2024 and 2054 comes from today’s young age structure, not from high fertility. It also projects that people aged 65+ will outnumber children under 18 by the late 2070s, and that people aged 80+ will outnumber babies by the mid-2030s."],
+      pro:["WPP uses probabilistic projections: it simulates many possible paths for fertility and mortality in each country and reports the median and prediction intervals. The medium scenario is the median path. Ten years before WPP 2024, the UN put the chance of a 21st-century peak at about 30%; faster-than-expected fertility declines raised it to about 80%.","Projections for the world over a few decades have been fairly accurate, since most adults of 2050 are already born. They are weaker for single countries, the far future and places with volatile migration. Different teams (for example, IHME or IIASA) project lower peaks, because they assume faster fertility decline linked to education; their assumptions differ, not their arithmetic.","Always quote a projection with its source, edition, scenario and year."]},
+     related:["counting-populations","population-change-arithmetic","fertility-and-replacement","population-ageing-dependency"], read:[{book:"hgeog", where:"Chapter 2 “Population and Health”, section 2.7 “Future Population”"}],
+     sources:[{t:"UN DESA: World Population Prospects 2024, Key Messages", url:"https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf"},{t:"UN News: Cities now home to nearly half of humanity (WUP 2025; includes 1950 world population)", url:"https://news.un.org/en/story/2025/11/1166395"}], checked:"2026-12"},
+    {id:"density-and-distribution", title:"Population density and distribution", aka:["arithmetic density","physiological density","ecumene"], tags:["population geography","measurement"], summary:"Three ways to measure density, what each hides, and why people cluster where they do.",
+     levels:{
+      starter:["**Population density** is the number of people per square kilometer. The simplest version, arithmetic density, divides the whole population by the whole land area. Australia had about 28 million people on about 7.7 million km² in 2026: about 3.6 people per km². Bangladesh had about 170 million on about 148,000 km²: about 1,150 per km².","But a national average hides a lot. Most Australians live in a few coastal cities. Most Egyptians live along the Nile. Geographers call the pattern of where people live the **population distribution**.",{key:"Density is an average. Always ask which measure, and at what scale."}],
+      builder:[{table:[["Measure","Formula","Shows"],["Arithmetic density","population ÷ land area","General crowding"],["Physiological density","population ÷ arable land","Pressure on farmland"],["Agricultural density","farmers ÷ arable land","Farm size and farming methods"]]},"Example: 12 million people on 300,000 km² is 40 per km². If only 30,000 km² is arable, physiological density is 400 per km² of farmland.","People cluster where physical conditions (climate, water, flat land, soils) and human factors (history, jobs, ports, capitals, transport) favor them. The largest clusters are in East Asia, South Asia, Southeast Asia, Europe, West Africa and the Nile Valley. The **ecumene** is the permanently inhabited part of the land."],
+      pro:["Density depends on the unit of area, so the same data can show different patterns at different scales. Geographers call this the modifiable areal unit problem: changing district boundaries can change the result. Gridded population datasets, built from censuses and satellite images, reduce the problem by using equal-sized cells.","**Carrying capacity**, the number of people an area can support, is not a fixed number for human populations. Trade lets dense places import food; technology raises yields; consumption levels change how much land each person needs. That is why geographers avoid calling a country “overpopulated”.","When you compare countries, check the year and source of both the population and the area, and say whether the area is total area or land area only."]},
+     related:["population-change-arithmetic","defining-urban-areas","ester-boserup"], read:[{book:"hgeog", where:"Chapter 2 “Population and Health”, section 2.6 “Measuring The Impact Of Population”"}],
+     sources:[{t:"Australian Bureau of Statistics: National, state and territory population (latest release, December 2026)", url:"https://www.abs.gov.au/statistics/people/population/national-state-and-territory-population/latest-release"},{t:"LibreTexts: Introduction to Human Geography (Dorrell and Henderson), 2.6 Measuring the Impact of Population", url:"https://socialsci.libretexts.org/Bookshelves/Geography_(Human)/Introduction_to_Human_Geography_(Dorrell_and_Henderson)/02%3A_Population_and_Health/2.06%3A_Measuring_The_Impact_Of_Population"}], checked:"2026-12"},
+    {id:"population-change-arithmetic", title:"Population change: rates, growth and doubling time", aka:["crude birth rate","natural increase","rule of 70","balancing equation"], tags:["population geography","calculation"], summary:"The balancing equation, crude rates, natural increase, growth rates and doubling time, with worked numbers.",
+     levels:{
+      starter:["Only four things change a population: births and immigration add people; deaths and emigration remove them. Births minus deaths is **natural increase**. Immigration minus emigration is **net migration**.","To compare places, demographers use rates per 1,000 people. A region of 1.5 million with 45,000 births has a crude birth rate of 30 per 1,000. With 12,000 deaths, its crude death rate is 8. Its rate of natural increase is (30 − 8) ÷ 10 = 2.2% a year.",{key:"Growth = natural increase + net migration. Divide a rate per 1,000 by 10 to get a percentage."}],
+      builder:["**Growth rate** = (births − deaths + net migration) ÷ starting population × 100. Australia, year to June 30, 2026: natural increase 102,800 and net overseas migration 286,400 gave growth of 389,200, about 1.4%, with about 74% from migration (Australian Bureau of Statistics).","**Doubling time** ≈ 70 ÷ growth rate in percent (the rule of 70). At 2% it is 35 years; at 1%, 70 years. The exact formula is ln 2 ÷ ln(1 + r), which gives 69.7 years at 1% and 20.1 years at 3.5%.","**Crude** rates ignore age. An older population has a higher crude death rate even with excellent health care. The infant mortality rate (deaths under age one per 1,000 live births) and life expectancy are better guides to health."],
+      pro:["Age-standardized rates apply each place’s age-specific rates to one standard age structure, so places can be compared fairly. Demographers also use the intrinsic growth rate, which a population would reach if current age-specific rates continued.","The rule of 70 comes from ln 2 ≈ 0.693 and ln(1 + r) ≈ r for small r. Some people use 69 or 72; 72 divides neatly by many numbers and is closer for rates near 8%. Any doubling time assumes a constant rate, which real populations rarely keep.","For the whole world, net migration is zero, so world growth equals natural increase. For single countries, emigration can turn natural increase into decline, and immigration can turn natural decrease into growth or slow a decline."]},
+     related:["world-population-trends","demography","density-and-distribution"], read:[{book:"hgeog", where:"Chapter 2 “Population and Health”, section 2.4 “Population Is Dynamic”"}],
+     sources:[{t:"Australian Bureau of Statistics: National, state and territory population (latest release, December 2026)", url:"https://www.abs.gov.au/statistics/people/population/national-state-and-territory-population/latest-release"},{t:"LibreTexts: Introduction to Human Geography (Dorrell and Henderson), 2.4 Population Is Dynamic", url:"https://socialsci.libretexts.org/Bookshelves/Geography_(Human)/Introduction_to_Human_Geography_(Dorrell_and_Henderson)/02%3A_Population_and_Health/2.04%3A_Population_Is_Dynamic"}], checked:"2026-12"},
+    {id:"fertility-and-replacement", title:"Fertility and replacement level", aka:["total fertility rate","replacement fertility","pronatalist policy"], tags:["population geography","fertility"], summary:"How the total fertility rate is calculated, why replacement is about 2.1, why fertility falls, and what policies can and cannot do.",
+     levels:{
+      starter:["The **total fertility rate** (TFR) is the average number of children a woman would have at today’s birth rates for each age. The world’s TFR was 2.3 in 2024, down from 3.3 in 1990 (WPP 2024).","**Replacement level** is about 2.1 where almost all children survive. Two children replace two parents; the extra 0.1 covers the fact that slightly more boys are born and that a few girls die before adulthood. Where more children die young, replacement is higher.","Fertility falls when more children survive, girls stay in school longer, people move to cities and contraception is easy to get.",{key:"About 2.1 is replacement only where almost all children survive."}],
+      builder:["**Calculating a TFR:** add the age-specific fertility rates (births per 1,000 women in each five-year age group), multiply by 5 and divide by 1,000. Rates of 20, 90, 110, 80, 40, 10 and 2 give 352 × 5 ÷ 1,000 = 1.76.","**Range:** from about 6 in some sub-Saharan countries such as Niger to below 1 in South Korea. Fertility fell fast in Bangladesh (over 6 in the early 1970s to about 2.3 by 2011) and Iran (around 7 in the early 1980s to 1.9 in 2006, which researchers call the largest and fastest fall ever recorded).","**Policies.** The evidence on pronatalist policies (child payments, parental leave, childcare) is mixed: some studies find a small rise in fertility, others find no effect, and some find that they mainly change when people have children rather than how many. The 1994 Cairo conference set the standard that people decide freely; coercive policies violate rights."],
+      pro:["The TFR is a period measure and is affected by timing: if births are postponed, the period TFR falls even if completed family size does not. Demographers use tempo-adjusted measures and cohort fertility to separate the two.","Replacement fertility is calculated from the net reproduction rate: the average number of daughters who survive to childbearing age per woman. Where child mortality is high, replacement can be 2.5 or more.","Explanations of fertility decline differ: economic theories stress the rising cost of children, others stress women’s education, child survival, family planning programs or the spread of ideas. In very-low-fertility countries, surveys often find a gap between wanted and actual family size, linked to housing, job insecurity and unequal care work. WPP 2024 also estimates 4.7 million births in 2024 to mothers under 18."]},
+     related:["world-population-trends","coercive-population-policies","demographic-transition","population-pyramids"], read:[{book:"hgeog", where:"Chapter 2 “Population and Health”, section 2.4 “Population Is Dynamic”"}],
+     sources:[{t:"UN DESA: World Population Prospects 2024, Key Messages", url:"https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf"}], checked:"2026-12"},
+    {id:"population-pyramids", title:"Population pyramids", aka:["age-sex pyramid","age structure"], tags:["population geography","charts"], summary:"How to read a population pyramid, what its shapes mean, and how events, migration and policies leave marks in it.",
+     levels:{
+      starter:["A **population pyramid** shows a population’s age and sex. Each horizontal bar is an age group, youngest at the bottom; men are usually on the left and women on the right.","A young population with many children has a wide base, like a triangle (**expansive**). A population where births have fallen for decades has a base narrower than its middle (**constrictive**). A population with fertility near replacement for a long time has bars of similar size up to old age (**near-stationary**).","No shape is “normal”. Each brings different needs: schools and jobs for a young population, health care and pensions for an older one.",{key:"Each bar is a cohort moving upward over time, so a pyramid is also a record of the past."}],
+      builder:["**Marks to look for:** baby booms (wide bands), wars and famines (dents), labor migration (bulges of working-age adults, often men, as in Qatar and the United Arab Emirates), emigration (dents in sending areas), policies (China’s narrowing base after 1980, and a sex ratio at birth that rose well above the usual 105 in the 2000s).","**Summary numbers:** the median age splits the population in half. The total dependency ratio = (ages 0–14 + 65 and over) ÷ ages 15–64 × 100; with 3.0, 6.0 and 1.0 million it is 66.7. The old-age ratio is 1.0 ÷ 6.0 × 100 = 16.7.","Japan’s official estimate for September 2026 found 29.6% aged 65 or over: a wide top and a narrow base."],
+      pro:["Check whether a pyramid shows numbers or percentages before comparing. Percentages compare shape; numbers compare size.","Dependency ratios use age as a proxy for economic dependence. Many older people work or give care, and many young adults study. Economic dependency ratios use actual employment instead.","Pyramids support projections by the cohort-component method: each cohort is aged forward, survival rates are applied, births are added at the base and migration is added by age. A wide base means momentum. A period when the working-age share is high creates the possibility of a demographic dividend, which depends on jobs, skills and health."]},
+     related:["fertility-and-replacement","population-ageing-dependency","world-population-trends"], read:[{book:"hgeog", where:"Chapter 2 “Population and Health”, section 2.4 “Population Is Dynamic”"}],
+     sources:[{t:"UN DESA: World Population Prospects 2024, Key Messages", url:"https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf"},{t:"Statistics Bureau of Japan, Statistical Topics No. 149 (2026): elderly people in Japan, September 15, 2026 (29.6% aged 65 or over)", url:"https://www.stat.go.jp/data/topics/pdf/topics149.pdf"}], checked:"2026-12"},
+    {id:"coercive-population-policies", title:"Coercive population policies and reproductive rights", aka:["forced sterilization","one-child policy","ICPD Cairo 1994"], tags:["population geography","human rights","accountability"], summary:"Governments that used force to control births, what they did and what followed, and the rights-based approach agreed in Cairo in 1994.",
+     levels:{
+      starter:["Some governments have used force to change how many children people have. The record names who was responsible.","China’s government enforced a one-child policy from 1980 to 2015, in many places with fines, forced IUD insertions, sterilizations and abortions. India’s government under Indira Gandhi ran a sterilization drive during the Emergency of 1975–77. Peru’s government under Alberto Fujimori forcibly sterilized more than 300,000 women in the 1990s, according to the UN’s 2024 press release on the case, mostly poor, rural and Indigenous, many without consent. Romania’s government under Nicolae Ceaușescu banned most abortions in 1966 to force more births, and contraception became almost impossible to get.","In 1994, governments meeting in Cairo agreed that people have the right to decide freely about having children.",{key:"Responsibility belongs to the governments and officials who made and enforced these policies, not to the people harmed."}],
+      builder:[{table:[["Case","Who was responsible","What happened"],["China, 1980–2015","The national government and local officials","Birth limits enforced with penalties and forced procedures"],["India, 1975–77","Indira Gandhi’s government during the Emergency","Sterilization quotas; more than 10.7 million operations in 1975–77, by the government’s own count to Parliament (2025)"],["Peru, 1990s","Alberto Fujimori’s government","More than 300,000 women and about 25,000 men forcibly sterilized, according to the UN (2024); a UN committee found violations (2024)"],["Romania, 1966–89","Nicolae Ceaușescu’s government","Most abortions banned and contraception hard to get; many women died from unsafe abortions"]]},"Eugenics laws in many US states, in Sweden and elsewhere also led to the forced sterilization of tens of thousands of people in the 1900s."],
+      pro:["Researchers debate how much coercion changed fertility. Martin Whyte argues that most of China’s fertility decline happened in the 1970s, before the one-child policy, mainly through the earlier “later, longer, fewer” campaign and social change. Whyte and his colleagues add that this 1970s campaign was itself mandatory and coercive, not voluntary, so the earlier decline also happened under state pressure.","In October 2024 the UN Committee on the Elimination of Discrimination against Women found that Peru’s forced sterilizations were sex-based violence and intersectional discrimination, and that the failure to investigate and give reparations was itself discrimination.","The 1994 International Conference on Population and Development Programme of Action, adopted by 179 governments, shifted policy from demographic targets to individual rights, reproductive health and girls’ education. Pronatalist coercion, such as bans on contraception, violates the same principle as antinatalist coercion."]},
+     related:["fertility-and-replacement","ester-boserup","population-debates"], read:[{book:"hgeog", where:"Chapter 2 “Population and Health”, section 2.3 “Population and Development”"}],
+     sources:[{t:"Martin K. Whyte (Harvard): article on China’s one-child policy and fertility decline", url:"https://martinwhyte.scholars.harvard.edu/resource/pdf-27"},{t:"Lok Sabha (Parliament of India), unstarred question 4156, answer of August 19, 2025: sterilizations during the Emergency", url:"https://eparlib.sansad.in/bitstream/123456789/2995902/1/AU4156_xF5DqZ.pdf"},{t:"Deccan Herald: Over 1.07 cr sterilised during Emergency, exceeding target of 67.4 lakh: Govt (August 2025)", url:"https://www.deccanherald.com/india/over-107-cr-sterilised-during-emergency-exceeding-target-of-674-lakh-govt-3687283"},{t:"OHCHR press release via Scoop: Peru: Fujimori Government’s forced sterilisation policy violated women’s rights, UN Committee says in landmark ruling (October 2024)", url:"https://www.scoop.co.nz/stories/WO2410/S00396.htm"},{t:"LSE Women, Peace and Security: María Elena Carbajal et al. v. Peru (CEDAW, 2024)", url:"https://www.lse.ac.uk/women-peace-security/tackling-violence-against-women/index-of-cases/maria-elena-carbajal-et-al-v-peru"}], checked:"2026-12"},
+    {id:"ester-boserup", title:"Ester Boserup", aka:["Boserup hypothesis","agricultural intensification"], tags:["thinker","population debates"], summary:"Danish economist (1910–1999) who argued in 1965 that population pressure drives farming innovation, turning Malthus’s argument around.",
+     levels:{
+      starter:["Ester Boserup was a Danish economist who worked on farming and development, including for the United Nations. Her best-known book is *The Conditions of Agricultural Growth* (1965).","Malthus had argued that population grows until food runs short. Boserup turned this around. She argued that when population grows, farmers find ways to produce more from the same land: they leave fields resting for shorter periods, build terraces, dig irrigation channels and use more labor. Population pressure can cause new methods, not only hunger.",{key:"Boserup’s idea: necessity drives farming innovation."}],
+      builder:["Boserup described a sequence of farming systems from long fallow (land rests for many years) to annual and multiple cropping. Each step needs more work per unit of output but produces more per unit of land. Farmers move to the next step when population density makes it worthwhile.","Her later book *Woman’s Role in Economic Development* (1970) showed that development programs often ignored women’s farm work and could worsen women’s position. It helped start the field of women in development.","Geographers use her ideas alongside Malthusian and neo-Malthusian views, and with Julian Simon’s and Amartya Sen’s arguments, to show that the link between population and resources depends on technology, institutions and access."],
+      pro:["Critics note that intensification can be slow, may need investment that poor farmers cannot afford, and can degrade soils and water. Some cases show “involution”, where more labor brings little extra output. Others support Boserup: a well-known study of Machakos in Kenya argued that land conditions improved as population grew.","Her theory is about farming systems, not a claim that any level of population is sustainable. Modern debates on environmental limits use the IPAT idea, which adds consumption and technology to population.","Boserup’s work is a reminder to explain change by conditions and decisions, not by assumptions about whole peoples."]},
+     related:["coercive-population-policies","density-and-distribution","population-debates","amartya-sen"], read:[{book:"hgeog", where:"Chapter 2 “Population and Health”, section 2.3 “Population and Development”"}],
+     sources:[{t:"LibreTexts: Introduction to Human Geography (Dorrell and Henderson), 2.3 Population and Development", url:"https://socialsci.libretexts.org/Bookshelves/Geography_(Human)/Introduction_to_Human_Geography_(Dorrell_and_Henderson)/02%3A_Population_and_Health/2.03%3A_Population_and_Development"}], checked:"2026-12"},
+    {id:"defining-urban-areas", title:"Defining urban areas and measuring urbanization", aka:["Degree of Urbanization","megacities","World Urbanization Prospects 2025"], tags:["urban geography","UN data"], summary:"Why “urban” means different things in different countries, the UN’s common method, and the 2025 figures for cities, towns and megacities.",
+     levels:{
+      starter:["Countries define “urban” differently. Denmark counts settlements of 200 people; Argentina 2,000; India uses 5,000 people plus density and work rules. So urban shares are hard to compare.","In 2020 the UN Statistical Commission endorsed a common method, the **Degree of Urbanization**. Using it, the UN’s World Urbanization Prospects 2025 found 45% of the world’s 8.2 billion people in cities, 36% in towns and 19% in rural areas. Adding up national definitions gives only 58% urban.","A **megacity** has 10 million or more people. There were 8 in 1975 and 33 in 2025, 19 of them in Asia.",{key:"Always check which definition of urban a figure uses."}],
+      builder:[{table:[["Class (Degree of Urbanization)","Rule"],["City","Touching 1 km² cells with at least 1,500 people per km², at least 50,000 people in total"],["Town and semi-dense area","Cells with at least 300 people per km², at least 5,000 people in total"],["Rural area","Mostly cells with fewer than 300 people per km²"]]},"WUP 2025 counted about 12,000 cities; 96% had fewer than 1 million people. The largest were Jakarta (nearly 42 million), Dhaka and Tokyo (33 million). The UN projects 37 megacities by 2050 and that two-thirds of population growth to 2050 will be in cities.","Cities grow through natural increase, net migration and reclassification of nearby areas."],
+      pro:["The grid method uses census data and satellite images of built-up areas, so it measures density, not economic function. Critics say dense farming regions may be classed as towns; supporters value its comparability and that it separates towns from cities.","City rankings depend on boundaries. Legal city limits, built-up urban areas and metropolitan regions give very different populations. Jakarta’s jump to first place reflects the new boundary method more than sudden growth.","Primate cities (Mark Jefferson, 1939) and the rank-size rule describe national city systems. Shrinking cities matter too: WUP 2025 counted more than 3,000 cities that lost population between 2015 and 2025."]},
+     related:["urban-models","urbanization","density-and-distribution"], read:[{book:"hgeog", where:"Chapter 12 “Human Settlements”, section 12.3 “Urbanization”"}],
+     sources:[{t:"UN DESA: World Urbanization Prospects 2025, Key Messages (PDF)", url:"https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2024_key_messages_wup_2025.pdf"},{t:"World Bank blog: How do we define cities, towns, and rural areas? (2020)", url:"https://blogs.worldbank.org/en/sustainablecities/how-do-we-define-cities-towns-and-rural-areas"},{t:"Government of India, Arthapedia: Cities and towns (Census definitions)", url:"https://ies.gov.in/arthapedia/concept/cities-and-towns"}], checked:"2026-12"},
+    {id:"urban-models", title:"Urban models, informal settlements and who shapes cities", aka:["concentric zone model","sector model","multiple nuclei model","slums","forced evictions"], tags:["urban geography","accountability"], summary:"Classic models of the inside of cities and their limits, informal settlements described accurately, and the governments and agencies behind forced evictions and segregation.",
+     levels:{
+      starter:["Geographers use simple models to ask why land uses and groups are arranged as they are inside cities. Burgess (1925) drew rings around the central business district; Hoyt (1939) drew wedges along transport routes; Harris and Ullman (1945) described several centers.","These models came from US cities. In many Latin American cities, wealthy people live near the center and poorer self-built neighborhoods are on the edge.","About 1.16 billion urban residents lived in slums or informal settlements in 2024 (SDG Report 2026). These are neighborhoods without secure rights or basic services, where people also work and organize.",{key:"City patterns come from markets, history and decisions by governments and lenders."}],
+      builder:["**Informal settlements:** UN-Habitat’s slum household lacks one or more of improved water, improved sanitation, durable housing, enough living space and secure tenure. Many governments now prefer upgrading in place, as in Jakarta’s Kampung Improvement Program (from 1969) and Karachi’s Orangi Pilot Project (from 1980).","**Decisions with names:** Zimbabwe’s government carried out Operation Murambatsvina in 2005; a UN envoy reported about 700,000 people lost homes, livelihoods or both. South Africa’s apartheid government used the Group Areas Act of 1950 to remove communities such as Sophiatown and District Six. In the United States, the federal Home Owners’ Loan Corporation’s 1930s maps marked many Black neighborhoods as “hazardous”, a practice called redlining."],
+      pro:["Gentrification (Ruth Glass, 1964) is debated. Supporters stress investment and services; critics stress displacement and loss of community. Studies disagree on how often original residents are pushed out, partly because exclusionary displacement is hard to measure.","Sprawl versus compact city debates weigh private space and cheaper land against commuting, farmland loss and emissions.","When explaining urban inequality, describe the laws, agencies, lending rules and market forces involved, with dates and sources. Avoid explaining it by the character of the people who live in poorer areas."]},
+     related:["defining-urban-areas","urbanization","coercive-population-policies"], read:[{book:"hgeog", where:"Chapter 12 “Human Settlements”, section 12.4 “Urban Patterns”"}],
+     sources:[{t:"UN News: Zimbabwe’s evictions carried out with ‘indifference to human suffering,’ UN envoy says (July 22, 2005)", url:"https://news.un.org/en/story/2005/07/146012"},{t:"LibreTexts: Introduction to Human Geography (Dorrell and Henderson), 12.4 Urban Patterns", url:"https://socialsci.libretexts.org/Bookshelves/Geography_(Human)/Introduction_to_Human_Geography_(Dorrell_and_Henderson)/12%3A_Human_Settlements/12.04%3A_Urban_Patterns"}], checked:"2026-12"},
   ],
   terms:[
-   {id:"united-nations", term:"United Nations (UN)", def:"The intergovernmental organization of 193 member states, founded in 1945 to maintain peace and security and promote cooperation and human rights.", codex:"united-nations"},
-   {id:"un-charter", term:"UN Charter", def:"The treaty that founded the United Nations, signed on June 26, 1945, and in force since October 24, 1945. It sets out the UN’s purposes, principles and organs.", codex:"united-nations"},
-   {id:"general-assembly", term:"General Assembly", def:"The UN body where all 193 members sit with one vote each. Most of its resolutions are recommendations, but its budget decisions bind members.", codex:"united-nations"},
-   {id:"security-council", term:"Security Council", def:"The 15-member UN body with primary responsibility for international peace and security; its decisions bind all members.", codex:"un-security-council"},
-   {id:"veto", term:"veto", def:"The power of each of the Security Council’s five permanent members to block a non-procedural decision by voting against it. An abstention is not a veto.", codex:"un-security-council"},
-   {id:"un-secretary-general", term:"UN Secretary-General", def:"The UN’s chief administrative officer, appointed by the General Assembly on the Security Council’s recommendation, usually for five-year terms.", codex:"united-nations"},
-   {id:"specialized-agency", term:"specialized agency", def:"A separate international organization with its own members, budget and governing body, linked to the UN by agreement. Examples are WHO, the ILO and the IMF.", codex:"united-nations"},
-   {id:"uniting-for-peace", term:"Uniting for Peace", def:"A 1950 General Assembly resolution. It says the Assembly can recommend collective measures when a veto stops the Security Council from acting on a threat to peace.", codex:"un-security-council"},
-   {id:"sanctions", term:"sanctions (international)", def:"Measures short of force, such as trade bans, arms embargoes, asset freezes or travel bans, used to pressure a state, group or person. The Security Council can make them binding under Article 41 of the Charter.", codex:"un-security-council"},
-   {id:"regionalism", term:"regionalism", def:"States in one part of the world building shared organizations and rules, for trade, security, a louder voice or common problems.", codex:"regional-organizations"},
-   {id:"intergovernmentalism", term:"intergovernmental (design)", def:"An organization in which member governments keep the final say, often deciding by consensus, so each can block decisions. Also a theory that governments stay in control of integration.", codex:"regional-organizations"},
-   {id:"supranationalism", term:"supranational (design)", def:"An organization with institutions above its member states that can make, enforce or interpret binding rules, so members pool some sovereignty.", codex:"regional-organizations"},
-   {id:"free-trade-area", term:"free trade area", def:"A group of countries that remove tariffs on each other’s goods. Each keeps its own tariffs on outsiders, usually with rules of origin.", codex:"regional-organizations"},
-   {id:"customs-union", term:"customs union", def:"A free trade area whose members also apply one common tariff to goods from outside.", codex:"regional-organizations"},
-   {id:"neofunctionalism", term:"neofunctionalism", def:"A theory of regional integration (Ernst Haas, 1958) holding that cooperation in one sector spills over into pressure for cooperation in others.", codex:"regional-organizations"},
-   {id:"european-union", term:"European Union (EU)", def:"A union of 27 European states, created by the Maastricht Treaty (in force 1993), with supranational institutions, a single market and, for most members, the euro.", codex:"regional-organizations"},
-   {id:"african-union", term:"African Union (AU)", def:"The organization of 55 African member states, launched in 2002 to replace the Organisation of African Unity (1963).", codex:"regional-organizations"},
-   {id:"asean", term:"ASEAN", def:"The Association of Southeast Asian Nations, founded in 1967 by five states, with eleven members since Timor-Leste joined in October 2025. It is known for consensus and non-interference.", codex:"regional-organizations"},
-   {id:"mercosur", term:"Mercosur", def:"The Southern Common Market, founded in 1991 by Argentina, Brazil, Paraguay and Uruguay: a customs union with a common external tariff.", codex:"regional-organizations"},
-   {id:"pacific-islands-forum", term:"Pacific Islands Forum", def:"An intergovernmental organization of 18 Pacific countries and territories, founded in 1971 as the South Pacific Forum, focused on the ocean, fisheries and climate change.", codex:"regional-organizations"},
-   {id:"non-interference", term:"non-interference", def:"The principle that states should not intervene in each other’s internal affairs; central to the UN Charter (Article 2.7) and to ASEAN.", codex:"regional-organizations"},
-   {id:"international-law", term:"international law", def:"The rules that bind states and other international actors in their relations, made mainly by treaties and custom.", codex:"international-law"},
-   {id:"treaty", term:"treaty", def:"A written agreement between states (or international organizations) governed by international law; also called a convention, covenant, protocol or charter. It binds only its parties.", codex:"international-law"},
-   {id:"ratification", term:"ratification", def:"A state’s formal act of consenting to be bound by a treaty, usually after approval at home. Signing alone usually does not bind.", codex:"international-law"},
-   {id:"customary-international-law", term:"customary international law", def:"Unwritten international law formed by general state practice that states follow because they believe it is legally required (opinio juris).", codex:"international-law"},
-   {id:"opinio-juris", term:"opinio juris", def:"Latin for “opinion of law”: the belief that a practice is legally required. With state practice, it is needed to form customary law.", codex:"international-law"},
-   {id:"general-principles-of-law", term:"general principles of law", def:"Principles found across the world’s legal systems, such as good faith, that international courts use to fill gaps. They are one of the sources in Article 38 of the ICJ Statute.", codex:"international-law"},
-   {id:"jus-cogens", term:"jus cogens", def:"Peremptory norms of international law, such as the bans on genocide, slavery, torture and aggression, which no treaty may override.", codex:"international-law"},
-   {id:"international-court-of-justice", term:"International Court of Justice (ICJ)", def:"The UN’s principal court, in The Hague. Its 15 judges settle legal disputes between consenting states and give advisory opinions.", codex:"international-courts"},
-   {id:"advisory-opinion", term:"advisory opinion", def:"An ICJ answer to a legal question asked by an authorized UN body. Not binding as such, but treated as an authoritative statement of the law.", codex:"international-courts"},
-   {id:"international-criminal-court", term:"International Criminal Court (ICC)", def:"A permanent court in The Hague, created by the Rome Statute (1998, in force 2002). It tries individuals for genocide, crimes against humanity, war crimes and aggression.", codex:"international-courts"},
-   {id:"complementarity", term:"complementarity", def:"The rule that the ICC acts only when national courts are unwilling or unable to genuinely investigate or prosecute a case.", codex:"international-courts"},
-   {id:"crimes-against-humanity", term:"crimes against humanity", def:"Serious acts such as murder, enslavement, torture or persecution committed as part of a widespread or systematic attack on a civilian population.", codex:"international-courts"},
-   {id:"war-crimes", term:"war crimes", def:"Serious violations of the laws of armed conflict, such as deliberately attacking civilians or mistreating prisoners.", codex:"international-courts"},
-   {id:"human-rights", term:"human rights", def:"Rights every person holds simply by being human, which states must respect, protect and fulfill.", codex:"human-rights-regime"},
-   {id:"universal-declaration-human-rights", term:"Universal Declaration of Human Rights (UDHR)", def:"The declaration of 30 articles adopted by the UN General Assembly in Paris on December 10, 1948. It is not a treaty, but it is the foundation of later human rights law.", codex:"human-rights-regime"},
-   {id:"treaty-body", term:"treaty body", def:"A committee of independent experts that monitors how states carry out a UN human rights treaty, reviewing reports and sometimes individual complaints.", codex:"human-rights-regime"},
-   {id:"human-rights-council", term:"Human Rights Council", def:"The UN body of 47 elected states, created in 2006, that debates human rights and runs the Universal Periodic Review.", codex:"human-rights-regime"},
-   {id:"universal-periodic-review", term:"Universal Periodic Review", def:"A process in which other states review every UN member’s human rights record every few years. They make recommendations, which the state accepts or notes.", codex:"human-rights-regime"},
-   {id:"responsibility-to-protect", term:"responsibility to protect (R2P)", def:"The 2005 commitment that each state must protect its people from genocide, war crimes, ethnic cleansing and crimes against humanity. Others should help, and if a state manifestly fails, there should be collective action through the UN.", codex:"responsibility-to-protect"},
-   {id:"international-political-economy", term:"international political economy (IPE)", def:"The study of how politics and economics shape each other across borders: trade, money, finance, development and who gains or loses.", codex:"international-political-economy"},
-   {id:"mercantilism", term:"mercantilism", def:"The view that wealth is a source of national power, so the state should build domestic industry, protect it and seek trade surpluses. Today it is often called economic nationalism.", codex:"international-political-economy"},
-   {id:"economic-liberalism", term:"economic liberalism", def:"The view that open markets, specialization and trade make all participants richer, with institutions helping states cooperate.", codex:"international-political-economy"},
-   {id:"structuralism", term:"structuralism (in IPE)", def:"A family of views, including Marxist, dependency and world-systems approaches. They hold that the world economy is structured to benefit rich core countries at the expense of the periphery.", codex:"international-political-economy"},
-   {id:"import-substitution", term:"import substitution", def:"A development strategy of protecting new domestic industries so a country makes goods it used to import. It was widely used in Latin America and elsewhere, especially from the 1950s to the 1970s.", codex:"international-political-economy"},
-   {id:"new-international-economic-order", term:"New International Economic Order (NIEO)", def:"A 1974 UN General Assembly declaration, pushed by developing countries, calling for fairer rules on trade, commodities, finance and technology.", codex:"international-political-economy"},
-   {id:"absolute-advantage", term:"absolute advantage", def:"Being able to make more of a good than another producer with the same resources.", codex:"global-trade"},
-   {id:"comparative-advantage", term:"comparative advantage", def:"Being able to make a good at a lower opportunity cost than another producer. Trade based on it can benefit both sides (David Ricardo, 1817).", codex:"global-trade"},
-   {id:"free-trade", term:"free trade", def:"Trade between countries without tariffs, quotas or other barriers set by governments.", codex:"global-trade"},
-   {id:"protectionism", term:"protectionism", def:"Government policies that shield domestic producers from foreign competition, such as tariffs, quotas and subsidies.", codex:"global-trade"},
-   {id:"tariff", term:"tariff", def:"A tax on imported goods, usually a percentage of their value, paid by the importer to its own country’s customs service.", codex:"global-trade"},
-   {id:"most-favoured-nation", term:"most-favored-nation (MFN) treatment", def:"The WTO rule that a trade advantage given to one member must be given to all members, with agreed exceptions.", codex:"global-trade"},
-   {id:"world-trade-organization", term:"World Trade Organization (WTO)", def:"The organization, established on January 1, 1995, that runs global trade rules and settles trade disputes among its 166 members.", codex:"global-trade"},
-   {id:"bretton-woods", term:"Bretton Woods", def:"The 1944 conference of 44 Allied countries that created the IMF and the World Bank. It also set up a system of fixed exchange rates tied to the US dollar and gold, which ended in 1971–1973.", codex:"bretton-woods-institutions"},
-   {id:"imf", term:"International Monetary Fund (IMF)", def:"A Bretton Woods institution of 191 members that monitors the world economy, advises governments and lends to countries in balance-of-payments trouble.", codex:"bretton-woods-institutions"},
-   {id:"world-bank", term:"World Bank", def:"A Bretton Woods institution that finances development with loans, and with grants and very cheap loans for the poorest countries.", codex:"bretton-woods-institutions"},
-   {id:"conditionality", term:"conditionality", def:"The policy conditions attached to loans from the IMF, the World Bank or other lenders.", codex:"bretton-woods-institutions"},
-   {id:"structural-adjustment", term:"structural adjustment", def:"IMF and World Bank lending programs of the 1980s and 1990s that required budget cuts, privatization and market opening.", codex:"bretton-woods-institutions"},
-   {id:"washington-consensus", term:"Washington Consensus", def:"John Williamson’s 1989 name for a package of market-oriented policies promoted by Washington-based institutions, later a label for structural adjustment in general.", codex:"bretton-woods-institutions"},
-   {id:"millennium-development-goals", term:"Millennium Development Goals (MDGs)", def:"Eight UN development goals for 2000–2015, focused on developing countries; replaced by the SDGs.", codex:"development-ir"},
-   {id:"sustainable-development-goals", term:"Sustainable Development Goals (SDGs)", def:"The 17 goals and 169 targets for 2030 adopted by all UN members on September 25, 2015, applying to every country.", codex:"development-ir"},
-   {id:"official-development-assistance", term:"official development assistance (ODA)", def:"Government aid that promotes and specifically targets the economic development and welfare of developing countries, as defined by the OECD’s Development Assistance Committee.", codex:"development-ir"},
-   {id:"common-market", term:"common market", def:"A customs union that also lets services, money and people move freely between its members, like the EU’s single market.", codex:"regional-organizations"},
-   {id:"monetary-union", term:"monetary union", def:"A group of countries that share one currency and one central bank, such as the euro area. It is the deepest step of economic integration.", codex:"regional-organizations"},
-   {id:"reciprocity", term:"reciprocity (between states)", def:"Treating other states as they treat you. A state that keeps a rule can expect others to keep it, and one that breaks it can expect the same treatment back.", codex:"international-law"},
-   {id:"ethnic-cleansing", term:"ethnic cleansing", def:"Forcing a group of people out of an area because of their ethnicity or religion, by violence and terror. It is one of the four situations covered by the responsibility to protect.", codex:"responsibility-to-protect"},
-   {id:"quota", term:"quota (trade)", def:"A limit on how much of a good may be imported in a period, such as 50,000 tons of sugar a year.", codex:"global-trade"},
-   {id:"subsidy", term:"subsidy", def:"Government money or cheap loans that help domestic producers, for example payments to farmers for each ton they grow.", codex:"global-trade"},
-   {id:"national-treatment", term:"national treatment", def:"The WTO rule that imported goods, once inside a country, must be treated like local goods, for example in taxes and safety rules.", codex:"global-trade"},
-   {id:"infant-industry", term:"infant industry", def:"A new industry that, some argue, needs protection from foreign competition until it can compete. Alexander Hamilton (1791) and Friedrich List (1841) made this case.", codex:"international-political-economy"},
-   {id:"debt-relief", term:"debt relief", def:"Canceling or restructuring a country’s debts, for example through the HIPC initiative (1996), the Multilateral Debt Relief Initiative (2005) or the G20 Common Framework (2020).", codex:"development-ir"}
+    {id:"vital-registration", term:"Civil registration and vital statistics", def:"The official, continuous recording of births, deaths, marriages and similar events, and the statistics made from those records.", codex:"counting-populations"},
+    {id:"post-enumeration-survey", term:"Post-enumeration survey", def:"A survey carried out soon after a census in a sample of areas, to measure how many people the census missed or counted twice, so that the total can be adjusted.", codex:"counting-populations"},
+    {id:"population-projection", term:"Population projection", def:"A calculation of a future population from today’s population and stated assumptions about births, deaths and migration. It shows what would happen if the assumptions held; it is not a prediction.", codex:"world-population-trends"},
+    {id:"population-momentum", term:"Population momentum", def:"Continued population growth after fertility falls, because a young population has many people who are about to become parents.", codex:"world-population-trends"},
+    {id:"life-expectancy", term:"Life expectancy at birth", def:"The average number of years a newborn would live if today’s death rates at each age stayed the same. WPP 2024 put the world figure at 73.3 years in 2024.", codex:"world-population-trends"},
+    {id:"population-density", term:"Population density", def:"The number of people per unit of area, usually per square kilometer. The simplest version is arithmetic density.", codex:"density-and-distribution"},
+    {id:"arithmetic-density", term:"Arithmetic density", def:"Total population divided by total land area. Easy to compare, but it treats deserts and farmland the same.", codex:"density-and-distribution"},
+    {id:"physiological-density", term:"Physiological density", def:"Total population divided by arable (farmable) land. It shows how many people each unit of farmland must support.", codex:"density-and-distribution"},
+    {id:"agricultural-density", term:"Agricultural density", def:"The number of farmers divided by arable land. High values often mean small farms and little use of machines.", codex:"density-and-distribution"},
+    {id:"carrying-capacity", term:"Carrying capacity", def:"The number of people a piece of land can support. It is not fixed: it changes with technology, trade and how resources are used and shared.", codex:"density-and-distribution"},
+    {id:"population-distribution", term:"Population distribution", def:"The pattern of where people live across an area: clustered in some places, dispersed or absent in others.", codex:"density-and-distribution"},
+    {id:"ecumene", term:"Ecumene", def:"The parts of Earth’s land where people live permanently, as opposed to areas too dry, cold, high or steep for many people.", codex:"density-and-distribution"},
+    {id:"crude-birth-rate", term:"Crude birth rate (CBR)", def:"Births in a year per 1,000 people in the population. “Crude” because it ignores age structure.", codex:"population-change-arithmetic"},
+    {id:"crude-death-rate", term:"Crude death rate (CDR)", def:"Deaths in a year per 1,000 people in the population. An older population can have a high CDR even with good health care.", codex:"population-change-arithmetic"},
+    {id:"natural-increase", term:"Natural increase", def:"Births minus deaths. As a rate, the crude birth rate minus the crude death rate, divided by 10 to give a percentage. When negative, it is called natural decrease.", codex:"population-change-arithmetic"},
+    {id:"population-growth-rate", term:"Population growth rate", def:"The total change in a population over a year (natural increase plus net migration), divided by the population at the start, as a percentage.", codex:"population-change-arithmetic"},
+    {id:"doubling-time", term:"Doubling time", def:"The number of years a population would take to double if its growth rate stayed the same. The rule of 70 gives a close approximation for small rates.", codex:"population-change-arithmetic"},
+    {id:"infant-mortality-rate", term:"Infant mortality rate", def:"Deaths of babies under one year old per 1,000 live births in a year. Often used as a sign of a population’s health conditions.", codex:"population-change-arithmetic"},
+    {id:"replacement-level-fertility", term:"Replacement-level fertility", def:"The total fertility rate at which each generation just replaces itself in the long run, without migration: about 2.1 where almost all children survive, and higher where many die young.", codex:"fertility-and-replacement"},
+    {id:"population-policy", term:"Population policy", def:"A government policy meant to change births, deaths or migration. Pronatalist policies try to raise births; antinatalist policies try to lower them. Since Cairo 1994, the standard is that they must respect free choice.", codex:"fertility-and-replacement"},
+    {id:"epidemiological-transition", term:"Epidemiological transition", def:"The shift, described by Abdel Omran in 1971, from deaths mainly caused by infections and famine to deaths mainly caused by chronic diseases of older age."},
+    {id:"population-pyramid", term:"Population pyramid", def:"A chart of a population’s age and sex: back-to-back horizontal bars for each age group, with the youngest at the bottom, men usually on the left and women on the right.", codex:"population-pyramids"},
+    {id:"median-age", term:"Median age", def:"The age that divides a population into two equal halves: half are younger and half are older.", codex:"population-pyramids"},
+    {id:"sex-ratio", term:"Sex ratio", def:"The number of males per 100 females. At birth it is usually about 105; at older ages women usually outnumber men.", codex:"population-pyramids"},
+    {id:"neo-malthusian", term:"Neo-Malthusian", def:"A modern view, linked to writers such as Paul Ehrlich, that population growth threatens environmental limits and should be slowed. Critics say it focuses on numbers more than consumption."},
+    {id:"ipat", term:"IPAT", def:"A formula proposed by Ehrlich and Holdren in 1971: environmental Impact = Population × Affluence (consumption per person) × Technology (impact per unit consumed). It shows that numbers are one factor of three."},
+    {id:"coercive-population-policy", term:"Coercive population policy", def:"A government policy that uses force, threats or penalties to control people’s childbearing, such as forced sterilization or bans on contraception. It violates reproductive rights.", codex:"coercive-population-policies"},
+    {id:"intervening-opportunity", term:"Intervening opportunity", def:"A chance closer to home, such as a job in a nearby town, that stops people from moving farther. The idea is from Samuel Stouffer (1940)."},
+    {id:"distance-decay", term:"Distance decay", def:"The tendency for interaction, including migration, to fall as the distance between places grows. It is a tendency, not a fixed law."},
+    {id:"gravity-model", term:"Gravity model", def:"A simple model that expects interaction between two places to rise with their populations and fall with the distance between them (often squared)."},
+    {id:"rural-urban-migration", term:"Rural–urban migration", def:"Movement from villages and the countryside to towns and cities, usually for work, schooling and services. One of the three sources of urban growth.", codex:"defining-urban-areas"},
+    {id:"counterurbanization", term:"Counterurbanization", def:"Movement of people from large cities to smaller towns and rural areas, seen in many high-income countries since the 1970s."},
+    {id:"degree-of-urbanization", term:"Degree of Urbanization", def:"A common method, endorsed by the UN Statistical Commission in 2020, that classifies 1 km² grid cells into cities (dense, 50,000+ people), towns and semi-dense areas (5,000+), and rural areas.", codex:"defining-urban-areas"},
+    {id:"megacity", term:"Megacity", def:"A metropolitan area with 10 million or more people. The UN counted 33 in 2025, 19 of them in Asia.", codex:"defining-urban-areas"},
+    {id:"primate-city", term:"Primate city", def:"A main city that is far larger than any other city in its country and dominates its economy and politics. Described by Mark Jefferson in 1939.", codex:"defining-urban-areas"},
+    {id:"rank-size-rule", term:"Rank-size rule", def:"The pattern in which the city ranked n in a country is about 1/n the size of the largest city.", codex:"defining-urban-areas"},
+    {id:"central-business-district", term:"Central business district (CBD)", def:"The commercial core of a city, usually one of its oldest parts, where transport routes meet and land is most expensive.", codex:"urban-models"},
+    {id:"concentric-zone-model", term:"Concentric zone model", def:"Ernest Burgess’s 1925 model of a city as rings of land use around the CBD, based on Chicago.", codex:"urban-models"},
+    {id:"sector-model", term:"Sector model", def:"Homer Hoyt’s 1939 model of a city in which land uses spread outward in wedges along transport routes.", codex:"urban-models"},
+    {id:"multiple-nuclei-model", term:"Multiple nuclei model", def:"Chauncy Harris and Edward Ullman’s 1945 model of a city that grows around several centers, such as a port, a university or an old town.", codex:"urban-models"},
+    {id:"urban-sprawl", term:"Urban sprawl", def:"Low-density growth that spreads outward from a city and depends on cars. Critics link it to long commutes and lost farmland.", codex:"urban-models"},
+    {id:"informal-settlement", term:"Informal settlement", def:"An area where people live without secure legal rights to their land or home, often outside official planning rules and with missing services. UN-Habitat’s slum definition covers water, sanitation, durable housing, space and secure tenure.", codex:"urban-models"},
+    {id:"forced-eviction", term:"Forced eviction", def:"Removing people from their homes or land against their will, without proper legal protection. The UN treats it as a serious human rights violation.", codex:"urban-models"}
   ],
   bank:[
-   /* ---- Lesson 1 ---- */
-   {id:"e2u7-q01", lesson:"e2u7-l1", level:1, q:"When did the UN Charter enter into force?", options:[
-     {t:"October 24, 1945", ok:true, why:"Correct. It was signed on June 26, 1945, and entered into force on October 24, now United Nations Day."},
-     {t:"June 26, 1945", why:"That is when it was signed in San Francisco. It entered into force once enough states had ratified it."},
-     {t:"1920", why:"1920 is when the League of Nations, the UN’s predecessor, was founded."},
-     {t:"December 10, 1948", why:"That is the day, three years later, when the General Assembly adopted the Universal Declaration of Human Rights."}
-   ]},
-   {id:"e2u7-q02", lesson:"e2u7-l6", level:2, q:"A draft Security Council resolution gets 8 votes in favor, none against and 7 abstentions, including all five permanent members. What happens?", options:[
-     {t:"It fails, because it has fewer than nine yes votes", ok:true, why:"Correct. A decision needs nine yes votes and no permanent “no”. There is no veto here, but 8 yes votes are not enough."},
-     {t:"It passes, because no permanent member voted no", why:"There is no veto, but the nine yes votes are also needed. With 8, it fails."},
-     {t:"It fails, because five permanent abstentions count as five vetoes", why:"By long practice an abstention is not a veto. It fails only because it has 8 yes votes, not 9."},
-     {t:"It passes, because more members voted yes than no", why:"The Council doesn’t use a simple majority of those voting. Article 27 requires nine yes votes."}
-   ]},
-   {id:"e2u7-q03", lesson:"e2u7-l1", level:1, q:"Which UN organ includes all 193 members, each with one vote?", options:[
-     {t:"The General Assembly", ok:true, why:"Correct. Every member, large or small, has one vote there."},
-     {t:"The Security Council", why:"The Council has only 15 members."},
-     {t:"The Economic and Social Council", why:"ECOSOC has 54 members elected by the Assembly."},
-     {t:"The Secretariat", why:"The Secretariat is the UN’s staff, not a body of member states."}
-   ]},
-   {id:"e2u7-q04", lesson:"e2u7-l1", level:2, q:"Kenji reads a headline: “UN demands ceasefire”. The article says the General Assembly passed the resolution by a large majority. What is the most accurate reading?", options:[
-     {t:"A recommendation with political weight, not a legal order", ok:true, why:"Correct. It doesn’t legally bind the states involved. On peace and security, Assembly resolutions are recommendations; only the Security Council can bind all members."},
-     {t:"The states involved are legally required to stop fighting immediately", why:"That would need a binding Security Council decision. The Assembly recommends."},
-     {t:"UN troops will now enforce the ceasefire", why:"The Assembly cannot order enforcement, and the UN has no standing army of its own."},
-     {t:"The resolution is meaningless because the Assembly has no power at all", why:"Assembly resolutions can matter a great deal politically. Sometimes they matter legally too, as evidence of states’ views."}
-   ]},
-   {id:"e2u7-q05", lesson:"e2u7-l6", level:3, q:"Which explanation for giving the five permanent members a veto fits the history of the UN’s founding best?", options:[
-     {t:"The great powers would only join if it couldn’t act against them", ok:true, why:"Correct. The great powers of 1945 wanted protection for their vital interests, and the League had failed partly because major powers stayed out or left. The veto was a bargain to keep the strongest states inside, a point realists stress."},
-     {t:"The five were the only states that had paid their UN dues in full", why:"Budget payments have nothing to do with the veto; assessments don’t buy votes."},
-     {t:"The five were chosen by a vote of all the world’s peoples", why:"There was no such vote; the five were the main Allied powers of the Second World War."},
-     {t:"The veto was added in 1965 when the Council was enlarged", why:"The veto was in the Charter from 1945; the 1965 change only added elected seats."}
-   ]},
-   {id:"e2u7-q06", lesson:"e2u7-l1", level:1, q:"What happened to the Trusteeship Council?", options:[
-     {t:"It suspended work in 1994, its job done", ok:true, why:"Correct. Palau, the last trust territory, became independent in 1994. Its job of supervising territories on the way to self-rule was finished."},
-     {t:"It became the Human Rights Council", why:"The Human Rights Council replaced the Commission on Human Rights in 2006."},
-     {t:"It merged with the Security Council in 1965", why:"The 1965 change enlarged the Security Council; it didn’t merge any organs."},
-     {t:"It still governs about a dozen territories", why:"No trust territories remain."}
-   ]},
-   {id:"e2u7-q07", lesson:"e2u7-l1", level:1, q:"Which statement about the UN’s specialized agencies, such as WHO and the ILO, is accurate?", options:[
-     {t:"They are separate bodies linked to the UN by agreements", ok:true, why:"Correct. They have their own members, budgets and governing bodies. That is what makes them “specialized agencies” rather than parts of the Secretariat."},
-     {t:"They are departments of the Security Council", why:"They are independent organizations, not parts of the Council."},
-     {t:"All of them were created after 1945", why:"Some are older: the ITU dates from 1865, the UPU from 1874 and the ILO from 1919."},
-     {t:"They can impose binding sanctions on states that break rules", why:"Binding sanctions on peace and security come from the Security Council."}
-   ]},
-   {id:"e2u7-q08", lesson:"e2u7-l6", level:3, q:"Fatima argues that adding new permanent seats to the Security Council will be very hard. Which fact supports her argument most directly?", options:[
-     {t:"Amendments need ratification by all five permanent members", ok:true, why:"Correct. A Charter amendment must be ratified by two-thirds of members, including all five. Under Article 108 each of the five can block any amendment, including one that changes the Council."},
-     {t:"The General Assembly has 193 members", why:"Size alone doesn’t explain the difficulty; the ratification rule does."},
-     {t:"The Secretary-General is appointed for five-year terms", why:"The Secretary-General’s term has nothing to do with Charter amendments."},
-     {t:"The UN’s regular budget is shared by a scale of assessments", why:"Budget rules don’t govern Council reform."}
-   ]},
-   {id:"e2u7-q09", lesson:"e2u7-l6", level:2, q:"Sione’s country pays the minimum share of the UN regular budget, 0.001%. What does that mean for its voice in the General Assembly?", options:[
-     {t:"It still has one vote, exactly like the country paying 22%", ok:true, why:"Correct. Sovereign equality means one state, one vote, whatever a member pays."},
-     {t:"Its vote counts for 0.001% of a full vote", why:"Votes aren’t weighted by payments in the Assembly. (They are at the IMF, which is a different organization.)"},
-     {t:"It cannot vote until it pays more", why:"Paying the assessed share keeps full voting rights; only serious arrears can suspend an Assembly vote (Article 19)."},
-     {t:"It can only vote on budget questions", why:"Every member votes on every Assembly question."}
-   ]},
-   /* ---- Lesson 2 ---- */
-   {id:"e2u7-q10", lesson:"e2u7-l2", level:1, q:"Which feature makes a regional organization supranational?", options:[
-     {t:"Institutions above the states that can make binding rules", ok:true, why:"Correct. These institutions make or enforce rules binding on members. Pooling sovereignty in shared institutions is what “supranational” means."},
-     {t:"Annual summits where leaders issue joint statements and plans", why:"Summits keep decisions with governments: an intergovernmental feature."},
-     {t:"Decisions taken only by consensus", why:"Consensus gives each member a veto, the opposite of supranational design."},
-     {t:"A secretariat that organizes meetings", why:"Almost every organization has one. A secretariat that makes no rules is not above the states."}
-   ]},
-   {id:"e2u7-q11", lesson:"e2u7-l7", level:1, q:"How was ASEAN founded?", options:[
-     {t:"By the Bangkok Declaration of 1967, signed by five states", ok:true, why:"Correct: August 8, 1967, signed by Indonesia, Malaysia, the Philippines, Singapore and Thailand."},
-     {t:"By a treaty of all ten Southeast Asian states, signed in 1999", why:"1999 is when ASEAN reached ten members, with Cambodia joining."},
-     {t:"By the UN Security Council in 1945", why:"ASEAN was created by its member states, not by the UN."},
-     {t:"As part of the European Union’s expansion", why:"ASEAN is a separate Southeast Asian organization with no link to the EU’s membership."}
-   ]},
-   {id:"e2u7-q12", lesson:"e2u7-l2", level:2, q:"Four countries agree to remove tariffs on each other’s goods and to charge the same tariff on all goods from outside. What have they created?", options:[
-     {t:"A customs union", ok:true, why:"Correct. Free internal trade plus a common external tariff is a customs union."},
-     {t:"A free trade area", why:"In a free trade area each member keeps its own outside tariffs."},
-     {t:"A monetary union", why:"Nothing here involves a shared currency."},
-     {t:"A military alliance", why:"Trade rules don’t create mutual defense commitments."}
-   ]},
-   {id:"e2u7-q13", lesson:"e2u7-l7", level:1, q:"What is distinctive about Article 4(h) of the African Union’s Constitutive Act?", options:[
-     {t:"It lets the Union intervene in a member over mass atrocities", ok:true, why:"Correct. The grounds are war crimes, genocide and crimes against humanity. Adopted in 2000, it marked a move from non-interference toward non-indifference."},
-     {t:"It creates a single African currency", why:"There is no single AU currency."},
-     {t:"It bans members from ever suspending another member government", why:"In fact the AU suspends governments that take power unconstitutionally."},
-     {t:"It makes the AU part of the United Nations", why:"The AU is a separate regional organization."}
-   ]},
-   {id:"e2u7-q14", lesson:"e2u7-l2", level:3, q:"A scholar argues: “Once European countries shared rules on coal and steel, they found they also needed shared rules on transport, competition and money.” Which theory is this?", options:[
-     {t:"Neofunctionalism: cooperation spills over from one sector to the next", ok:true, why:"Correct. Spillover is the core idea of Ernst Haas’s neofunctionalism."},
-     {t:"Intergovernmentalism: governments only pool power when it serves national interests", why:"Intergovernmentalists stress governments’ choices, not automatic spillover."},
-     {t:"Realism: European states united only to balance a rival power", why:"That is a power-based explanation. The scholar describes cooperation in one area creating pressure in the next: spillover."},
-     {t:"Supranationalism: institutions stand above the states", why:"Supranationalism describes a design, not a theory of why integration happened."}
-   ]},
-   {id:"e2u7-q15", lesson:"e2u7-l7", level:3, q:"Priya writes: “ASEAN is a failure because it still has no parliament or court like the EU.” What is the strongest criticism of her argument?", options:[
-     {t:"It judges ASEAN by an EU yardstick it never chose", ok:true, why:"Correct. ASEAN’s members deliberately chose a consensus design for their own reasons. Regional organizations should be judged against their own aims; treating the EU as the model is a Eurocentric assumption."},
-     {t:"ASEAN does have a directly elected parliament", why:"It doesn’t. The problem with the argument is its yardstick, not its facts."},
-     {t:"The EU has no court either", why:"The EU has the Court of Justice of the EU."},
-     {t:"ASEAN’s secretariat already makes binding laws for members", why:"ASEAN’s secretariat organizes meetings and makes no binding laws. The problem with the argument is its yardstick."}
-   ]},
-   {id:"e2u7-q16", lesson:"e2u7-l7", level:1, q:"What does the Pacific Islands Forum’s 2018 Boe Declaration call the single greatest threat to the region?", options:[
-     {t:"Climate change", ok:true, why:"Correct. For low-lying island states, rising seas and stronger storms threaten livelihoods and security."},
-     {t:"Trade tariffs", why:"Trade matters, but the Boe Declaration names climate change as the greatest threat."},
-     {t:"Cyber attacks", why:"Cybersecurity is mentioned in regional security work. But climate change is named as the greatest threat."},
-     {t:"Piracy", why:"Not the threat the declaration singles out."}
-   ]},
-   {id:"e2u7-q17", lesson:"e2u7-l7", level:1, q:"Which description of Mercosur is accurate?", options:[
-     {t:"A South American customs union founded in 1991", ok:true, why:"Correct. It was founded by the Treaty of Asunción. Argentina, Brazil, Paraguay and Uruguay founded it; Bolivia joined as a full member in 2024."},
-     {t:"A military alliance formed during the Cold War", why:"Mercosur is a trade bloc founded after the Cold War."},
-     {t:"A currency union using one South American currency", why:"Mercosur members keep their own currencies."},
-     {t:"The trade arm of the Organization of American States", why:"Mercosur is a separate organization."}
-   ]},
-   {id:"e2u7-q18", lesson:"e2u7-l7", level:2, q:"Tomás is updating an old textbook that says “ASEAN has ten members”. What should the update say?", options:[
-     {t:"ASEAN has eleven members since Timor-Leste joined in October 2025", ok:true, why:"Correct. Timor-Leste was admitted as the eleventh member at the October 2025 summit."},
-     {t:"ASEAN has five members, its founders", why:"ASEAN grew from five founders to ten by 1999, then eleven."},
-     {t:"ASEAN has 27 members", why:"27 is the EU’s membership."},
-     {t:"ASEAN has 55 members", why:"55 is the African Union’s membership."}
-   ]},
-   /* ---- Lesson 3 ---- */
-   {id:"e2u7-q19", lesson:"e2u7-l3", level:1, q:"What two elements does customary international law require?", options:[
-     {t:"General state practice and opinio juris", ok:true, why:"Correct. Opinio juris is the belief that the practice is legally required. Without the belief in legal obligation, a practice is only courtesy."},
-     {t:"A signed treaty and a Security Council vote", why:"Custom is unwritten and needs neither."},
-     {t:"An ICJ judgment and a General Assembly resolution", why:"These can be evidence of custom, but custom comes from practice plus opinio juris."},
-     {t:"Ratification by all five permanent members", why:"Ratification belongs to treaties, not custom."}
-   ]},
-   {id:"e2u7-q20", lesson:"e2u7-l3", level:2, q:"Country M ratified a treaty ten years ago. A new government says: “We never agreed to this treaty, so we aren’t bound by it.” What is the most accurate response?", options:[
-     {t:"M is still bound; to leave, it must withdraw under the treaty’s own rules", ok:true, why:"Correct. The state, not the government of the day, consented by ratifying. Treaties must be kept in good faith (pacta sunt servanda), and leaving needs a lawful withdrawal."},
-     {t:"M is right: a new government may ignore its predecessors’ treaties", why:"Treaties bind the state. A change of government doesn’t cancel its obligations."},
-     {t:"M is bound only if the ICJ orders it to be", why:"Ratification already binds M. The ICJ applies the law; it doesn’t make treaties binding."},
-     {t:"M is bound forever and can never leave", why:"Many treaties allow withdrawal under their own rules. Until M withdraws lawfully, though, it is bound."}
-   ]},
-   {id:"e2u7-q21", lesson:"e2u7-l3", level:1, q:"Which of these is a jus cogens norm that no treaty can override?", options:[
-     {t:"The ban on torture", ok:true, why:"Correct. It is among the peremptory norms widely recognized, with the bans on genocide, slavery and aggression."},
-     {t:"The rule that states pay UN dues on time", why:"That is an ordinary Charter obligation, not a peremptory norm."},
-     {t:"A trade agreement’s tariff schedule", why:"Treaty tariff rules can be changed by agreement; jus cogens cannot."},
-     {t:"The custom of saluting foreign ships", why:"That is a courtesy, not even a legal rule."}
-   ]},
-   {id:"e2u7-q22", lesson:"e2u7-l8", level:1, q:"Who can be a party to a contentious case at the International Court of Justice?", options:[
-     {t:"Only states", ok:true, why:"Correct. Individuals, companies and NGOs can’t bring or face cases there."},
-     {t:"Any individual whose rights were violated", why:"Individuals go to regional human rights courts or UN treaty bodies, not the ICJ."},
-     {t:"Individuals accused of war crimes", why:"They are tried by the ICC, special tribunals or national courts."},
-     {t:"Multinational companies", why:"Companies can’t be parties at the ICJ; their home state might bring a claim on their behalf."}
-   ]},
-   {id:"e2u7-q23", lesson:"e2u7-l8", level:3, q:"A militia leader from a Rome Statute state party is accused of war crimes. Her own country’s courts have opened a genuine, well-run prosecution. What does this mean for the ICC?", options:[
-     {t:"The ICC should not take the case, because of complementarity", ok:true, why:"Correct. The ICC is a court of last resort and steps back when national courts genuinely act."},
-     {t:"The ICC must take over, because international courts always come first", why:"It’s the reverse: national courts have the first responsibility."},
-     {t:"The ICJ will try her instead", why:"The ICJ hears cases between states, not criminal cases against people."},
-     {t:"Nobody can try her, because she is a national of a state party", why:"Being from a state party is what gives the ICC potential jurisdiction; here the national court is acting."}
-   ]},
-   {id:"e2u7-q24", lesson:"e2u7-l3", level:2, q:"The Paris climate agreement was adopted in December 2015 but entered into force only on November 4, 2016. Why the gap?", options:[
-     {t:"Enough parties, covering enough global emissions, had to ratify or join first", ok:true, why:"Correct. It needed at least 55 parties covering at least 55% of global emissions. Many treaties set a threshold before they enter into force."},
-     {t:"The Security Council had to approve it first, as it must for every major treaty on climate", why:"Treaties don’t need Council approval to enter into force."},
-     {t:"All UN members had to ratify it first", why:"The threshold was 55 parties and 55% of emissions, not every member."},
-     {t:"The ICJ had to declare it valid", why:"Courts don’t approve treaties before they enter into force."}
-   ]},
-   {id:"e2u7-q25", lesson:"e2u7-l8", level:2, q:"Which statement best expresses a realist view of international law?", options:[
-     {t:"States follow it when it suits them; the powerful break it", ok:true, why:"Correct. Powerful states break it when vital interests are at stake. Realists see law as reflecting the distribution of power."},
-     {t:"Legal rules reduce uncertainty, so states have good reasons to keep them", why:"That is the liberal institutionalist view."},
-     {t:"Legal norms shape what states see as legitimate and who they think they are", why:"That is a constructivist view."},
-     {t:"International law grew out of colonial encounters and is applied selectively", why:"That is the TWAIL and postcolonial critique."}
-   ]},
-   {id:"e2u7-q26", lesson:"e2u7-l8", level:2, q:"After State B harasses State A’s diplomats, State A restricts B’s diplomats in the same way until the harassment stops. Which mechanism of compliance is this?", options:[
-     {t:"Reciprocity", ok:true, why:"Correct. Each state treats the other as it is treated, which gives both a reason to keep the rules."},
-     {t:"Jus cogens", why:"Jus cogens is a category of fundamental norms, not a way of enforcing them."},
-     {t:"Complementarity", why:"Complementarity governs when the ICC acts."},
-     {t:"An advisory opinion", why:"Advisory opinions come from the ICJ, at the request of UN bodies."}
-   ]},
-   {id:"e2u7-q27", lesson:"e2u7-l8", level:3, q:"Which claim would a scholar in the Third World Approaches to International Law (TWAIL) movement most likely make?", options:[
-     {t:"International law took shape under colonialism", ok:true, why:"Correct. It is often enforced selectively, though newer states have also used it to win rights. TWAIL scholars such as Antony Anghie study these colonial roots and the uses of law by formerly colonized states."},
-     {t:"International law is a neutral science untouched by history", why:"TWAIL argues precisely the opposite."},
-     {t:"Only great powers should make international law", why:"TWAIL criticizes great-power dominance of law-making."},
-     {t:"Customary law has no role today", why:"TWAIL doesn’t claim custom is irrelevant; it examines whose practice formed it."}
-   ]},
-   /* ---- Lesson 4 ---- */
-   {id:"e2u7-q28", lesson:"e2u7-l4", level:1, q:"Who adopted the Universal Declaration of Human Rights, and when?", options:[
-     {t:"The General Assembly, in Paris, on December 10, 1948", ok:true, why:"Correct: the UN General Assembly adopted it with 48 votes in favor, none against, 8 abstentions."},
-     {t:"The Security Council, in New York, in 1945", why:"1945 is the Charter; the Security Council didn’t adopt the UDHR."},
-     {t:"The Council of Europe, in Strasbourg, in November 1950", why:"In 1950 the Council of Europe adopted the European Convention on Human Rights."},
-     {t:"The International Court of Justice, in 1966", why:"1966 is when the two Covenants were adopted; courts don’t adopt declarations."}
-   ]},
-   {id:"e2u7-q29", lesson:"e2u7-l4", level:1, q:"What is the legal status of the Universal Declaration of Human Rights?", options:[
-     {t:"A declaration, not a treaty", ok:true, why:"Correct. Binding obligations come from later treaties and, for some rights, customary law. Its ideas were made binding in the Covenants and other treaties."},
-     {t:"A treaty ratified by every state", why:"It was never a treaty open to ratification."},
-     {t:"A Security Council resolution binding all members", why:"It was adopted by the General Assembly."},
-     {t:"A judgment of the ICJ", why:"The ICJ didn’t create it."}
-   ]},
-   {id:"e2u7-q30", lesson:"e2u7-l4", level:1, q:"Which process reviews the human rights record of every UN member state?", options:[
-     {t:"The Universal Periodic Review of the Human Rights Council", ok:true, why:"Correct. Every member is reviewed by other states every few years."},
-     {t:"The Security Council’s annual human rights vote", why:"There is no such vote."},
-     {t:"The ICC’s annual audit of states", why:"The ICC tries individuals; it doesn’t review states’ records."},
-     {t:"The World Bank’s country reports", why:"The World Bank reports on development, not a review of human rights records."}
-   ]},
-   {id:"e2u7-q31", lesson:"e2u7-l4", level:3, q:"Which statement describes the 1993 debate about universal human rights fairly?", options:[
-     {t:"Bangkok stressed context and Vienna universality; both have support", ok:true, why:"Correct. The Bangkok Declaration stressed regional differences and non-interference. The Vienna Declaration called all rights universal, indivisible and interdependent. Scholars from many regions argue both sides. This answer presents both positions and who held them, without taking sides."},
-     {t:"Asian states rejected human rights entirely in 1993", why:"This goes too far. The Bangkok Declaration accepted universal rights, but stressed local context."},
-     {t:"The Vienna conference proved that human rights are only a Western idea", why:"The conference said rights are universal. The claim also ignores the many drafters from outside the West."},
-     {t:"The debate ended in 1993 and nobody discusses it now", why:"It remains an active discussion in scholarship and diplomacy."}
-   ]},
-   {id:"e2u7-q32", lesson:"e2u7-l9", level:1, q:"Which four crimes does the responsibility to protect cover?", options:[
-     {t:"Genocide, war crimes, ethnic cleansing and crimes against humanity", ok:true, why:"Correct, as set out in paragraphs 138–139 of the 2005 World Summit Outcome."},
-     {t:"Genocide, terrorism, corruption and piracy", why:"R2P is limited to mass-atrocity crimes. Terrorism, corruption and piracy aren’t among them."},
-     {t:"Any human rights violation", why:"R2P was deliberately limited to four crimes."},
-     {t:"Aggression, drug trafficking, cybercrime and large-scale financial fraud", why:"None of these is part of R2P’s scope."}
-   ]},
-   {id:"e2u7-q33", lesson:"e2u7-l9", level:2, q:"A government ignores repeated warnings while its forces attack villages. The Security Council sends a mediator and threatens targeted sanctions on the leaders responsible. Under R2P, which pillar is this?", options:[
-     {t:"Pillar three, using peaceful tools first", ok:true, why:"Correct. The state is clearly failing, so this is a collective response through the UN. Pillar three starts with diplomacy and sanctions; force is a last resort."},
-     {t:"Pillar two: helping a state that asked for help", why:"Pillar two is help a state wants. This government ignored warnings and is itself the threat."},
-     {t:"Pillar one: the state protecting its own people", why:"Pillar one is the state’s own duty. Here the state’s forces are attacking villages."},
-     {t:"It isn’t R2P, because no force is used", why:"Most R2P action is not military. Mediation and sanctions are part of pillar three."}
-   ]},
-   {id:"e2u7-q34", lesson:"e2u7-l9", level:3, q:"Why is Libya in 2011 a turning point in debates about R2P?", options:[
-     {t:"Critics said a civilian-protection mandate became regime change", ok:true, why:"Correct. The Council authorized measures to protect civilians, but critics argued the operation went on to change the regime, which made several states wary of later R2P mandates. Resolution 1973 passed with five abstentions, and the debate about how it was carried out still shapes R2P discussions."},
-     {t:"It was the first time R2P was used without any Security Council vote", why:"Resolution 1973 was a Council decision."},
-     {t:"All five permanent members voted against it", why:"No permanent member voted against; China and Russia abstained."},
-     {t:"It ended all debate about R2P", why:"It intensified the debate."}
-   ]},
-   {id:"e2u7-q35", lesson:"e2u7-l4", level:1, q:"Which region has no region-wide human rights court?", options:[
-     {t:"Asia and the Pacific", ok:true, why:"Correct. ASEAN has a declaration and a commission, but there is no region-wide court in Asia or the Pacific."},
-     {t:"Europe", why:"Europe has the European Court of Human Rights in Strasbourg."},
-     {t:"The Americas", why:"The Americas have the Inter-American Court in San José."},
-     {t:"Africa", why:"Africa has the African Court on Human and Peoples’ Rights in Arusha."}
-   ]},
-   {id:"e2u7-q36", lesson:"e2u7-l9", level:3, q:"Mei reads a blog claiming “NATO used the responsibility to protect to justify bombing Kosovo in 1999.” What is wrong with this?", options:[
-     {t:"R2P did not exist yet; it was endorsed in 2005", ok:true, why:"Correct. The commission’s report came in 2001 and leaders endorsed R2P in 2005; the Kosovo debate helped inspire it. The controversy over action without Council authorization was one reason the R2P idea was developed."},
-     {t:"Nothing: R2P was agreed in 1945", why:"R2P dates from 2001–2005, not the Charter."},
-     {t:"Kosovo was authorized by the Security Council under R2P", why:"There was no Council authorization, which is why the action was so debated."},
-     {t:"NATO is part of the UN, so it didn’t need justification", why:"NATO is a separate alliance, and any use of force needs a legal basis."}
-   ]},
-   /* ---- Lesson 5 ---- */
-   {id:"e2u7-q37", lesson:"e2u7-l5", level:1, q:"What does comparative advantage depend on?", options:[
-     {t:"Which producer has the lower opportunity cost", ok:true, why:"Correct. Even a less productive country can have a comparative advantage."},
-     {t:"Which producer makes more of the good per worker", why:"That is absolute advantage."},
-     {t:"Which country pays lower wages", why:"Wages affect costs, but comparative advantage depends on opportunity cost: what each country gives up to make the good."},
-     {t:"Which country has more WTO votes", why:"WTO decisions are by consensus; votes don’t define comparative advantage."}
-   ]},
-   {id:"e2u7-q38", lesson:"e2u7-l5", level:2, q:"Amara’s store paid US$30 in tariff on an imported bicycle valued at US$200. What was the tariff rate? (Invented figures.)", options:[
-     {t:"15%", ok:true, why:"Correct: 30 ÷ 200 = 0.15, and 0.15 × 100 = 15%."},
-     {t:"30%", why:"30 is the tariff in dollars, not the rate. Divide it by the value: 30 ÷ 200."},
-     {t:"6.7%", why:"That divides 200 by 30 and then by 100. The rate is tariff ÷ value: 30 ÷ 200 = 15%."},
-     {t:"0.15%", why:"0.15 is the decimal. Multiply by 100 to get the percentage: 15%."}
-   ]},
-   {id:"e2u7-q39", lesson:"e2u7-l5", level:1, q:"When did the World Trade Organization begin, and what did it grow out of?", options:[
-     {t:"1995, growing out of the GATT", ok:true, why:"Correct. It began on January 1, 1995, growing out of the GATT of 1947. The Uruguay Round of GATT talks created the WTO."},
-     {t:"1944, at the Bretton Woods conference", why:"Bretton Woods created the IMF and the World Bank."},
-     {t:"1957, with the Treaties of Rome", why:"The Treaties of Rome created the European Economic Community."},
-     {t:"2015, with the SDGs", why:"The SDGs are development goals, not the WTO."}
-   ]},
-   {id:"e2u7-q40", lesson:"e2u7-l11", level:3, q:"An economist argues: “The prices of coffee and copper tend to fall over time compared with the prices of machines. So countries that export raw materials keep falling behind.” Which perspective, and whose idea, is this?", options:[
-     {t:"Structuralism: the Prebisch–Singer argument from 1950", ok:true, why:"Correct. Raúl Prebisch and Hans Singer argued that the terms of trade move against raw-material exporters."},
-     {t:"Liberalism: Ricardo’s comparative advantage", why:"Ricardo argued that both sides gain from specialization. This argument says that specializing in raw materials is a trap."},
-     {t:"Mercantilism: Alexander Hamilton’s report on manufactures", why:"Hamilton argued for protecting infant industry. But the terms-of-trade argument is Prebisch and Singer’s."},
-     {t:"Neofunctionalism: Ernst Haas", why:"Haas studied European integration, not commodity prices."}
-   ]},
-   {id:"e2u7-q41", lesson:"e2u7-l10", level:1, q:"Which institutions were created at the Bretton Woods conference in 1944?", options:[
-     {t:"The International Monetary Fund and the World Bank", ok:true, why:"Correct. They are still called the Bretton Woods institutions."},
-     {t:"The UN and the Security Council", why:"The UN was founded by the Charter in 1945."},
-     {t:"The WTO and UNCTAD", why:"UNCTAD began in 1964 and the WTO in 1995."},
-     {t:"The European Union and the euro", why:"These came much later, from European treaties."}
-   ]},
-   {id:"e2u7-q42", lesson:"e2u7-l10", level:2, q:"A country’s currency is collapsing and it can’t pay for essential imports. It asks for a short-term loan and is told the loan comes with policy conditions. Which institution is it most likely dealing with?", options:[
-     {t:"The International Monetary Fund", ok:true, why:"Correct. Balance-of-payments crises are the IMF’s core lending role, and its loans carry conditionality."},
-     {t:"The World Trade Organization", why:"The WTO sets trade rules; it doesn’t lend money."},
-     {t:"The International Court of Justice", why:"The ICJ settles legal disputes; it has no money to lend."},
-     {t:"The Human Rights Council", why:"The Council deals with human rights, not loans."}
-   ]},
-   {id:"e2u7-q43", lesson:"e2u7-l12", level:1, q:"Which statement about the Sustainable Development Goals is accurate?", options:[
-     {t:"There are 17 goals for every country", ok:true, why:"Correct. The 17 goals have 169 targets for 2030. They were adopted by all UN members on September 25, 2015."},
-     {t:"There are 8 goals, for poor countries only", why:"That describes the Millennium Development Goals (2000–2015)."},
-     {t:"They are a binding treaty enforced by the ICJ", why:"The SDGs are a political commitment adopted by the General Assembly, not a treaty."},
-     {t:"They were achieved in 2015", why:"2015 is when they were adopted; their deadline is 2030."}
-   ]},
-   {id:"e2u7-q44", lesson:"e2u7-l12", level:2, q:"Invented figures: a donor country’s gross national income is US$500 billion and it gives US$2 billion in official aid. What share of GNI is that, compared with the UN’s 0.7% target?", options:[
-     {t:"0.4%, below the 0.7% target", ok:true, why:"Correct: 2 ÷ 500 = 0.004 = 0.4%."},
-     {t:"4%, well above the target", why:"2 ÷ 500 is 0.004, which is 0.4%, not 4%."},
-     {t:"0.04%, far below the target", why:"That is ten times too small: 0.004 × 100 = 0.4%."},
-     {t:"2.5%, above the target", why:"The share is aid ÷ GNI: 2 ÷ 500 = 0.004, which is 0.4%, not 2.5%."}
-   ]},
-   {id:"e2u7-q45", lesson:"e2u7-l12", level:3, q:"The OECD reports that aid fell by 23.1% “in real terms” in 2025 (preliminary data). What does “in real terms” mean, and why does “preliminary” matter?", options:[
-     {t:"It is adjusted for prices, and preliminary figures may change", ok:true, why:"Correct. The figure is adjusted for price changes and exchange rates. Real terms compare like with like over time; preliminary data are first estimates."},
-     {t:"It counts only aid that really arrived, and preliminary means final", why:"“Real terms” is about adjusting for prices, and preliminary means not final."},
-     {t:"It is the figure in US dollars of the day, with no adjustment", why:"That would be “nominal” or “current” terms."},
-     {t:"It includes private charity, and preliminary means estimated by journalists", why:"ODA is government aid, and preliminary figures come from the OECD itself."}
-   ]},
-   /* ---- Added in the December 2026 redo ---- */
-   {id:"e2u7-q46", lesson:"e2u7-l1", level:2, q:"Lucía reads that the General Assembly adopted a resolution “by consensus”. What does that mean?", options:[
-     {t:"It was adopted without a vote, because no member asked for one", ok:true, why:"Correct. Many Assembly resolutions pass by consensus: no state objects strongly enough to call a vote."},
-     {t:"Every member voted yes in a recorded vote", why:"A unanimous recorded vote is different. Consensus means no vote was taken."},
-     {t:"It now binds every member as law", why:"Consensus is about how it was adopted. Most Assembly resolutions are still only recommendations."},
-     {t:"The Security Council approved it first", why:"Assembly resolutions don’t need Council approval."}
-   ]},
-   {id:"e2u7-q47", lesson:"e2u7-l6", level:1, q:"Which chapter of the UN Charter lets the Security Council order sanctions and authorize force?", options:[
-     {t:"Chapter VII", ok:true, why:"Correct. Chapter VII covers threats to the peace (Article 39), measures without force such as sanctions (Article 41) and force (Article 42)."},
-     {t:"Chapter VI", why:"Chapter VI is about peaceful settlement: talks, mediation and investigation."},
-     {t:"Chapter VIII", why:"Chapter VIII is about regional arrangements."},
-     {t:"Article 2.7", why:"Article 2.7 says the UN must not interfere in a state’s own business. It names Chapter VII as the exception."}
-   ]},
-   {id:"e2u7-q48", lesson:"e2u7-l6", level:3, q:"Hana says: “Permanent members cast only a few vetoes a year now, so the veto hardly matters.” What is the strongest reply?", options:[
-     {t:"The threat of a veto often stops drafts from reaching a vote at all", ok:true, why:"Correct. This is sometimes called the “hidden veto”. Counting vetoes cast understates their effect."},
-     {t:"The veto was abolished in 2022", why:"It wasn’t. Since 2022 the General Assembly meets to debate each veto, but the veto itself remains."},
-     {t:"Elected members also have a veto, so there are more than it seems", why:"Only the five permanent members have a veto."},
-     {t:"Vetoes are recorded only in secret", why:"Vetoes are cast in public votes. The point is that threats can stop drafts before any vote."}
-   ]},
-   {id:"e2u7-q49", lesson:"e2u7-l2", level:1, q:"What does it mean when members of an organization “pool sovereignty”?", options:[
-     {t:"They share some decisions they used to make alone", ok:true, why:"Correct. Shared institutions take some decisions that members once made on their own."},
-     {t:"They give up being states", why:"Members remain sovereign states; they share some decisions, not their statehood."},
-     {t:"They merge their armies into one", why:"Pooling usually covers rules and policies, such as trade. Armies usually stay national."},
-     {t:"They decide everything by consensus", why:"Consensus lets each government block a decision. That keeps power at home, so it isn’t pooling."}
-   ]},
-   {id:"e2u7-q50", lesson:"e2u7-l2", level:2, q:"Dmitri’s country moves from a free trade area into a customs union with its neighbors. What can it no longer do on its own?", options:[
-     {t:"Set its own tariffs on goods from outside the union", ok:true, why:"Correct. A customs union has one common outside tariff, so members also negotiate with outsiders together."},
-     {t:"Trade with its neighbors without tariffs", why:"It can still do that: tariff-free trade inside is kept from the free trade area."},
-     {t:"Keep its own currency", why:"A shared currency comes with a monetary union, two steps higher."},
-     {t:"Hold its own elections", why:"Trade agreements don’t affect national elections."}
-   ]},
-   {id:"e2u7-q51", lesson:"e2u7-l2", level:1, q:"How did the path to today’s European Union begin?", options:[
-     {t:"With a 1950 plan to pool French and German coal and steel", ok:true, why:"Correct. The plan put them under a shared authority. The Schuman Declaration led to the European Coal and Steel Community of six states in 1951."},
-     {t:"With the euro in 1999", why:"The euro came almost 50 years later."},
-     {t:"With the Maastricht Treaty in 1992", why:"Maastricht created the EU’s current form, but the path began in 1950–1951."},
-     {t:"With a UN Security Council resolution on Europe’s future in 1945", why:"European integration was created by European states’ own treaties."}
-   ]},
-   {id:"e2u7-q52", lesson:"e2u7-l3", level:2, q:"A treaty says it will enter into force after 30 ratifications. So far 45 states have signed it and 29 have ratified it. Is it in force?", options:[
-     {t:"No: it needs 30 ratifications, and signatures don’t count toward that", ok:true, why:"Correct. Entry into force depends on the treaty’s own threshold, here 30 ratifications."},
-     {t:"Yes: 45 signatures are more than 30", why:"Signing usually shows intent only. The threshold counts ratifications."},
-     {t:"Yes, for the 29 states that ratified it", why:"Until the threshold is reached, the treaty isn’t in force for anyone."},
-     {t:"Only if the General Assembly approves it", why:"Entry into force follows the treaty’s own rules, not an Assembly vote."}
-   ]},
-   {id:"e2u7-q53", lesson:"e2u7-l3", level:1, q:"What does the rule *pacta sunt servanda* say?", options:[
-     {t:"Treaties must be kept in good faith", ok:true, why:"Correct. It is Latin for “agreements must be kept”, and the Vienna Convention on the Law of Treaties writes it down."},
-     {t:"Treaties bind every state in the world", why:"Treaties bind only their parties."},
-     {t:"Custom always comes before treaties", why:"The rule is about keeping treaties, not about ranking sources."},
-     {t:"Treaties can be broken if a new government disagrees", why:"That is exactly what the rule forbids."}
-   ]},
-   {id:"e2u7-q54", lesson:"e2u7-l8", level:2, q:"State A breaks a trade promise it made to State B. B then suspends a similar benefit it owed to A, and says it will restore it once A complies. What is B using?", options:[
-     {t:"A countermeasure", ok:true, why:"Correct. A countermeasure is a step a wronged state takes to push the wrongdoer to comply, in proportion and reversible."},
-     {t:"Complementarity", why:"Complementarity is about when the ICC acts, not about states answering each other."},
-     {t:"An advisory opinion", why:"Advisory opinions come from the ICJ at the request of UN bodies."},
-     {t:"Jus cogens", why:"Jus cogens is a category of basic norms, not a way of answering a breach."}
-   ]},
-   {id:"e2u7-q55", lesson:"e2u7-l4", level:1, q:"With the Universal Declaration, which two treaties make up the “International Bill of Human Rights”?", options:[
-     {t:"The two 1966 Covenants: on civil and political rights, and on economic, social and cultural rights", ok:true, why:"Correct. They were adopted in 1966 and entered into force in 1976."},
-     {t:"The UN Charter and the Rome Statute", why:"The Charter founded the UN and the Rome Statute the ICC. Neither is part of the Bill."},
-     {t:"The European Convention and the African Charter", why:"Those are regional treaties, not the UN’s International Bill."},
-     {t:"The Convention on the Rights of the Child and the Vienna Convention", why:"The CRC is a core treaty, but not one of the two Covenants. The Vienna Convention is about treaties in general."}
-   ]},
-   {id:"e2u7-q56", lesson:"e2u7-l9", level:1, q:"The 2001 commission proposed the responsibility to protect. Which older idea did it build on?", options:[
-     {t:"Sovereignty as responsibility: a state has a duty to protect its people", ok:true, why:"Correct. Francis Deng and colleagues developed this idea, and the commission built R2P on it."},
-     {t:"Sovereignty as absolute: no outsider may ever comment", why:"That is the view R2P tried to move beyond."},
-     {t:"Comparative advantage", why:"That is a trade idea from David Ricardo."},
-     {t:"Spillover from one sector to another", why:"That is neofunctionalism, a theory of regional integration."}
-   ]},
-   {id:"e2u7-q57", lesson:"e2u7-l9", level:2, q:"Why did NATO’s 1999 bombing over Kosovo cause such sharp debate?", options:[
-     {t:"It used force to stop abuses without Security Council authorization", ok:true, why:"Correct. Supporters called it a necessary rescue; critics called it an illegal use of force. A commission called it “illegal but legitimate”."},
-     {t:"It was authorized under R2P, which critics opposed", why:"R2P did not exist yet. It was endorsed in 2005."},
-     {t:"The Security Council had voted for it unanimously", why:"There was no Council authorization, which is why it was debated."},
-     {t:"It was carried out by the African Union", why:"It was a NATO operation."}
-   ]},
-   {id:"e2u7-q58", lesson:"e2u7-l5", level:1, q:"What does the WTO’s national treatment rule require?", options:[
-     {t:"Once imported goods are inside a country, they are treated like local goods", ok:true, why:"Correct. For example, imports can’t face higher sales taxes than the same local goods."},
-     {t:"Every member’s goods get the same tariff at the border", why:"That is most-favored-nation treatment."},
-     {t:"Every country must make its own products", why:"That would be the opposite of trade rules. National treatment is about equal treatment inside."},
-     {t:"Imports must be treated better than local goods", why:"Equal, not better, treatment is required."}
-   ]},
-   {id:"e2u7-q59", lesson:"e2u7-l5", level:3, q:"A union says a tariff on imported tires saved 1,000 jobs. An economist says the same tariff made tires more expensive for drivers and trucking firms. Which statement fits the lesson best?", options:[
-     {t:"Both can be true: protection helps some groups and costs others", ok:true, why:"Correct. Gains for protected workers and costs for buyers can happen at once. That is why trade policy is political."},
-     {t:"Only the union can be right, because jobs matter most", why:"The lesson doesn’t rank the groups. It shows that a tariff has winners and losers."},
-     {t:"Only the economist can be right, because tariffs never save jobs", why:"Protection can save some jobs in the protected industry, at a cost to others."},
-     {t:"Neither: tariffs have no effect on prices or jobs", why:"Tariffs usually raise prices for buyers and can shield producers."}
-   ]},
-   {id:"e2u7-q60", lesson:"e2u7-l5", level:2, q:"Why has the WTO’s Appellate Body been unable to hear new appeals since December 2019?", options:[
-     {t:"The appointment of its members has been blocked", ok:true, why:"Correct. Without members, it can’t hear appeals. Some members use an interim appeal arrangement instead."},
-     {t:"The WTO closed in 2019", why:"The WTO still exists, with 166 members at the time of writing."},
-     {t:"The ICJ took over trade appeals", why:"The ICJ doesn’t hear WTO appeals."},
-     {t:"Members voted to end all trade disputes", why:"Disputes continue. The problem is the blocked appointments."}
-   ]},
-   {id:"e2u7-q61", lesson:"e2u7-l10", level:1, q:"How were exchange rates set under the Bretton Woods system?", options:[
-     {t:"Currencies were fixed to the US dollar, which could be exchanged for gold", ok:true, why:"Correct. The rate was US$35 an ounce. The system lasted until the US ended the gold link in 1971; by 1973 major currencies floated."},
-     {t:"Markets set all exchange rates freely every day, just as they do for most currencies now", why:"That describes floating rates, after 1973."},
-     {t:"Every country used one world currency", why:"There was no world currency; national currencies were fixed to the dollar."},
-     {t:"The WTO set the rates each year", why:"The WTO began in 1995 and doesn’t set exchange rates."}
-   ]},
-   {id:"e2u7-q62", lesson:"e2u7-l10", level:2, q:"Tomás reads that a country is in a “balance-of-payments crisis”. What does that most likely mean?", options:[
-     {t:"It is running short of foreign money to pay for imports and debts", ok:true, why:"Correct. This is the kind of crisis in which countries often turn to the IMF."},
-     {t:"Its government budget has a small deficit", why:"A budget deficit is about the government’s own spending and taxes, not foreign money."},
-     {t:"Its exports are growing faster than its imports", why:"That would bring in more foreign money, the opposite of a crisis."},
-     {t:"It owes money to its own citizens", why:"The crisis is about money owed to, or needed from, the rest of the world."}
-   ]},
-   {id:"e2u7-q63", lesson:"e2u7-l10", level:3, q:"Mei says IMF votes are unfair: every country should have one vote, as in the UN General Assembly. Tomás says the countries that provide the money should have more say. Which statement describes this debate fairly?", options:[
-     {t:"IMF votes follow contributions; some defend this, others want more say for the Global South", ok:true, why:"Correct. This states the rule and both positions without taking sides."},
-     {t:"Mei is wrong, because the IMF already uses one state, one vote", why:"The IMF doesn’t. Voting power follows contributions."},
-     {t:"Tomás is wrong, because contributions have nothing at all to do with how IMF votes are shared", why:"They do: voting power depends mainly on contributions."},
-     {t:"The debate ended when the US gave up its votes", why:"The US still holds just over 16% of the votes."}
-   ]},
-   {id:"e2u7-q64", lesson:"e2u7-l10", level:2, q:"What was the “Washington Consensus”?", options:[
-     {t:"John Williamson’s 1989 name for a list of pro-market policies", ok:true, why:"Correct. The name was later used for the whole loan package. It included budget discipline, privatization and opening markets."},
-     {t:"An agreement among all UN members on aid levels, signed in Washington", why:"The 0.7% aid target comes from a 1970 vote in the General Assembly, not from this list."},
-     {t:"The 1944 agreement that created the IMF", why:"That was the Bretton Woods conference."},
-     {t:"A decision by the Security Council on debt", why:"The Security Council deals with peace and war, not lists of economic policies."}
-   ]},
-   {id:"e2u7-q65", lesson:"e2u7-l11", level:1, q:"What is infant-industry protection?", options:[
-     {t:"Shielding a new industry from foreign competition until it can compete", ok:true, why:"Correct. Hamilton (1791) and List (1841) argued for it."},
-     {t:"Rules that protect children working in factories", why:"Child labor rules matter, but “infant industry” means a young industry."},
-     {t:"Aid given to the poorest countries", why:"That is official development assistance."},
-     {t:"A WTO rule that bans all tariffs on new products", why:"No such rule exists; infant-industry protection usually uses tariffs."}
-   ]},
-   {id:"e2u7-q66", lesson:"e2u7-l11", level:1, q:"What did the 1974 New International Economic Order call for?", options:[
-     {t:"Fairer rules for poorer countries on trade, raw materials, money and technology", ok:true, why:"Correct. Developing countries pushed this General Assembly declaration."},
-     {t:"The end of the IMF and the World Bank", why:"It called for changing the rules, not for closing these institutions."},
-     {t:"A single world currency", why:"That was not part of the declaration."},
-     {t:"Free trade with no exceptions for developing countries", why:"It asked for better terms for developing countries, not the removal of special treatment."}
-   ]},
-   {id:"e2u7-q67", lesson:"e2u7-l11", level:2, q:"A country’s export prices rise by 10%, while the prices of what it imports stay the same. What happens to its terms of trade?", options:[
-     {t:"They improve: its exports now buy more imports", ok:true, why:"Correct. The index (export prices ÷ import prices × 100) rises from 100 to 110."},
-     {t:"They get worse", why:"They get worse when export prices fall compared with import prices. Here the opposite happened."},
-     {t:"They stay the same, because import prices didn’t change", why:"The terms of trade compare the two prices, so a rise in export prices alone changes them."},
-     {t:"They can’t be measured without GDP figures", why:"The index needs only export and import prices."}
-   ]},
-   {id:"e2u7-q68", lesson:"e2u7-l11", level:1, q:"Which pairing of an IPE view with its cousin in IR theory is correct?", options:[
-     {t:"Mercantilism and realism", ok:true, why:"Correct. Both put state power and national interest first."},
-     {t:"Economic liberalism and realism", why:"Economic liberalism’s cousin is liberalism in IR."},
-     {t:"Structuralism and liberalism", why:"Structuralism’s cousins are Marxist and critical theories."},
-     {t:"Mercantilism and constructivism", why:"Mercantilism’s cousin is realism, because both stress power."}
-   ]},
-   {id:"e2u7-q69", lesson:"e2u7-l11", level:3, q:"A writer argues that the Republic of Korea grew fast because its government guided and protected chosen industries for years, not only because it opened to world markets. How does this argument fit the debate?", options:[
-     {t:"It challenges a purely liberal account and supports infant-industry protection", ok:true, why:"Correct. Liberals stress openness and exports; this writer stresses state guidance and infant-industry protection. The evidence is debated."},
-     {t:"It proves that open trade always fails", why:"The argument is that both openness and guidance mattered, not that trade fails."},
-     {t:"It is a structuralist claim that the rich core always exploits the poor periphery", why:"It is about a government’s strategy for growth, closer to the mercantilist and infant-industry view."},
-     {t:"It shows that comparative advantage can never change", why:"It suggests the opposite: policy can help a country build new advantages."}
-   ]},
-   {id:"e2u7-q70", lesson:"e2u7-l12", level:1, q:"According to Amartya Sen, what does development mean?", options:[
-     {t:"Expanding people’s real freedoms to live the lives they value", ok:true, why:"Correct. Examples are being healthy, being educated and being able to shape your own life. His *Development as Freedom* (1999) lies behind human development measures."},
-     {t:"Only rising income per person", why:"Sen argued that income is a means, not the whole of development."},
-     {t:"Building as many factories, roads and power plants as possible, as fast as possible", why:"That is closer to a narrow industrial view, not Sen’s."},
-     {t:"Receiving more foreign aid", why:"Aid is one tool; Sen defined development by people’s freedoms."}
-   ]},
-   {id:"e2u7-q71", lesson:"e2u7-l12", level:2, q:"The UN’s 2026 SDG report judged 139 of the 169 targets. Why not all of them?", options:[
-     {t:"The other targets didn’t have enough data to judge progress", ok:true, why:"Correct. Progress reports cover only targets with enough trend data, which is one reason to read them carefully."},
-     {t:"The other 30 targets had already been met", why:"Missing from the assessment means missing data, not success."},
-     {t:"Rich countries refused to report", why:"The reason given is lack of trend data, not refusal by one group."},
-     {t:"The SDGs have only 139 targets", why:"There are 169 targets in total."}
-   ]},
-   {id:"e2u7-q72", lesson:"e2u7-l12", level:2, q:"Fatima’s family abroad sends money home every month. For many low- and middle-income countries, how does this kind of money compare with official aid?", options:[
-     {t:"Remittances are larger than official aid", ok:true, why:"Correct. Money sent home by migrant workers now exceeds official aid for many low- and middle-income countries."},
-     {t:"Remittances are always tiny compared with aid", why:"For many countries, the reverse is true."},
-     {t:"Remittances count as official aid", why:"Official aid comes from governments. Remittances are private money sent by migrants."},
-     {t:"Remittances are banned by the WTO", why:"No such ban exists."}
-   ]}
+    {id:"e2u7-q01", lesson:"e2u7-l1", level:1, q:"What is a census?", options:[
+      {t:"An official count of a whole population at one time", ok:true, why:"Right. A census tries to count everyone, usually about once every ten years."},
+      {t:"A list of residents that is updated every time someone is born, dies or moves", why:"That is a population register, which works all year round."},
+      {t:"A survey of a random sample of households with many detailed questions", why:"That is a sample survey. A census aims to reach everyone."},
+      {t:"A UN projection of a country’s future population under stated assumptions", why:"A projection looks forward. A census counts people now."}]},
+    {id:"e2u7-q02", lesson:"e2u7-l1", level:1, q:"What does a post-enumeration survey do?", options:[
+      {t:"It replaces the full census in countries that cannot afford to hold one.", why:"It is much smaller than a census and is used to check one, not replace it."},
+      {t:"It measures how many people the census missed or counted twice.", ok:true, why:"Right. It re-visits a sample of areas so the office can estimate and correct the error."},
+      {t:"It projects the population for the next ten years.", why:"Projections come from separate calculations with assumptions about the future."},
+      {t:"It records births and deaths between censuses as they happen.", why:"That is the job of civil registration."}]},
+    {id:"e2u7-q03", lesson:"e2u7-l1", level:2, q:"Finland produces its census figures without sending enumerators to homes. How is this possible?", options:[
+      {t:"It uses estimates from satellite images only.", why:"Satellite images help to map settlements, but they cannot give ages, households or jobs."},
+      {t:"It copies the UN’s World Population Prospects figures for Finland.", why:"The UN builds its figures from national data, not the other way round."},
+      {t:"It uses complete, linked population registers.", ok:true, why:"Right. Where registers are complete, a register-based census can be produced from them."},
+      {t:"It asks only a small sample of households and multiplies the answers by a fixed number.", why:"That would be a survey estimate with sampling error, not a register-based census."}]},
+    {id:"e2u7-q04", lesson:"e2u7-l1", level:2, q:"A census counts 9.5 million people. The check finds that 5% of the real population was missed. What is the corrected total?", options:[
+      {t:"About 9.98 million (9.5 × 1.05)", why:"The 5% is a share of the real population, not of the count. Multiplying by 1.05 is slightly too low."},
+      {t:"10.0 million (9.5 ÷ 0.95)", ok:true, why:"Right. The count is 95% of the real total, so divide by 0.95."},
+      {t:"About 9.03 million (9.5 × 0.95)", why:"Missing people means the real figure is higher, not lower."},
+      {t:"9.5 million: corrections are not allowed once results are published", why:"Offices often publish adjusted totals, as Bangladesh did in 2022."}]},
+    {id:"e2u7-q05", lesson:"e2u7-l1", level:3, q:"Ana works for a statistics office. Its last census found far fewer babies than the birth registers suggest. What is the most likely explanation?", options:[
+      {t:"Babies were left off many census forms, a common undercount.", ok:true, why:"Right. Very young children are one of the most often missed groups in censuses worldwide."},
+      {t:"The birth registers must be invented.", why:"Registers can have errors, but a gap of this kind more often comes from census undercounts of babies."},
+      {t:"Babies are not part of the usual resident population and are left out on purpose by census rules.", why:"Babies are usual residents and should be counted."},
+      {t:"Births fell to zero in the census year.", why:"The registers show births, so this is not consistent with the data."}]},
+    {id:"e2u7-q06", lesson:"e2u7-l1", level:3, q:"Tomás normally lives in a farming town but is working in the capital on census night. Under a **de jure** census, where is he counted?", options:[
+      {t:"In the capital, where he is that night", why:"That is the de facto approach."},
+      {t:"In his farming town, his usual residence", ok:true, why:"Right. A de jure census counts people at their usual residence."},
+      {t:"In both places, to be fair to both regions", why:"Counting him twice would be an error the census tries to avoid."},
+      {t:"Nowhere, because he is away from home on that one night", why:"He must be counted once; rules decide where."}]},
+    {id:"e2u7-q07", lesson:"e2u7-l2", level:1, q:"According to WPP 2024, about how many people lived on Earth in 2024?", options:[
+      {t:"About 6.5 billion", why:"The world passed 6 billion in 1999 and 7 billion in 2011."},
+      {t:"About 8.2 billion", ok:true, why:"Right. WPP 2024 gives about 8.2 billion for 2024."},
+      {t:"About 10.3 billion", why:"That is the projected peak in the mid-2080s, not today’s figure."},
+      {t:"About 2.5 billion", why:"That was the world population in 1950."}]},
+    {id:"e2u7-q08", lesson:"e2u7-l2", level:1, q:"What is population momentum?", options:[
+      {t:"Growth that continues after fertility falls, because many young people will become parents", ok:true, why:"Right. A young age structure keeps births high for decades."},
+      {t:"The speed at which migrants arrive", why:"Momentum is about age structure, not migration."},
+      {t:"Growth caused by rising fertility", why:"Momentum happens even when fertility is falling."},
+      {t:"A sudden fall in deaths after a new vaccine", why:"That would change mortality, not momentum."}]},
+    {id:"e2u7-q09", lesson:"e2u7-l2", level:2, q:"A town grew from 80,000 to 100,000 people. What was the percentage change?", options:[
+      {t:"20%, because 20,000 ÷ 100,000 = 0.20", why:"Divide by the starting value, not the end value."},
+      {t:"25%", ok:true, why:"Right. (100,000 − 80,000) ÷ 80,000 × 100 = 25%."},
+      {t:"125%, because 100,000 ÷ 80,000 = 1.25", why:"1.25 is the new value as a share of the old one. The change is 25%."},
+      {t:"20,000%, the number of people added", why:"20,000 is the change in people, not a percentage."}]},
+    {id:"e2u7-q10", lesson:"e2u7-l2", level:2, q:"Which statement about the world’s population growth rate is accurate?", options:[
+      {t:"It has never been higher than it is today, and it keeps rising every year.", why:"The rate peaked at about 2% a year in the late 1960s."},
+      {t:"It stopped completely in 2022, when the world reached 8 billion people.", why:"The world is still growing, though more slowly."},
+      {t:"It peaked in the late 1960s and is now below 1% a year.", ok:true, why:"Right. Falling fertility has slowed growth for decades."},
+      {t:"It depends mainly on international migration.", why:"For the whole world, net migration is zero. Only births and deaths matter."}]},
+    {id:"e2u7-q11", lesson:"e2u7-l2", level:3, q:"Hana reads: “The UN says the world will have exactly 10.3 billion people in 2084.” What is the most accurate correction?", options:[
+      {t:"The UN’s medium scenario projects a peak of about 10.3 billion in the mid-2080s, with a range of uncertainty.", ok:true, why:"Right. A projection is a scenario based on assumptions, not an exact forecast."},
+      {t:"The UN counted 10.3 billion people in its last census.", why:"The UN does not run a world census, and 10.3 billion is a future figure."},
+      {t:"The UN expects 8.2 billion in 2084.", why:"8.2 billion is the 2024 estimate."},
+      {t:"Nothing needs correcting.", why:"“Exactly” and a precise year overstate what a projection can say."}]},
+    {id:"e2u7-q12", lesson:"e2u7-l2", level:3, q:"Two countries both have a fertility rate of 1.9. Country A’s median age is 22; Country B’s is 46. Which is more likely to keep growing for the next 20 years?", options:[
+      {t:"Country B, because its older people will live longer and keep the total rising", why:"Long lives slow decline, but with few young adults, B will have few births."},
+      {t:"Neither: a fertility rate of 1.9 means both must shrink at once", why:"Below-replacement fertility leads to decline only after momentum fades."},
+      {t:"Country A, because momentum from its young population keeps births high", ok:true, why:"Right. Many young future parents mean many births even with small families."},
+      {t:"Both will grow at the same rate, because fertility is the same", why:"Age structure makes their growth very different."}]},
+    {id:"e2u7-q13", lesson:"e2u7-l3", level:1, q:"What does physiological density divide?", options:[
+      {t:"Total population by total land area", why:"That is arithmetic density."},
+      {t:"Number of farmers by arable land", why:"That is agricultural density."},
+      {t:"Total population by arable land", ok:true, why:"Right. It shows how many people each unit of farmland must support."},
+      {t:"Arable land by the number of cities", why:"This is not a standard density measure."}]},
+    {id:"e2u7-q14", lesson:"e2u7-l3", level:1, q:"What is the ecumene?", options:[
+      {t:"The part of Earth’s land where people live permanently", ok:true, why:"Right. Deserts, ice caps and high mountains lie mostly outside it."},
+      {t:"The densest city in each country", why:"The ecumene is all permanently inhabited land, not one city."},
+      {t:"The total number of people living in the world at a given time", why:"The ecumene is an area, not a number of people."},
+      {t:"A UN method for defining urban areas on a grid", why:"That is the Degree of Urbanization."}]},
+    {id:"e2u7-q15", lesson:"e2u7-l3", level:2, q:"A country has 30 million people on 600,000 km² of land, of which 50,000 km² is arable. What is its physiological density?", options:[
+      {t:"50 per km²", why:"That is the arithmetic density (30,000,000 ÷ 600,000)."},
+      {t:"600 per km² of arable land", ok:true, why:"Right. 30,000,000 ÷ 50,000 = 600."},
+      {t:"60 per km² of arable land, after dividing 30 million by 500,000", why:"Check the zeros: the arable area is 50,000 km²."},
+      {t:"12 per km², from 600,000 ÷ 50,000", why:"That divides land by land, which is not a density of people."}]},
+    {id:"e2u7-q16", lesson:"e2u7-l3", level:2, q:"Which pair of factors best explains why most Egyptians live along the Nile?", options:[
+      {t:"Water and fertile soil in a mostly desert country, plus long-established cities and farming", ok:true, why:"Right. Physical and human factors work together."},
+      {t:"Cold temperatures elsewhere in the country", why:"Egypt’s desert areas are dry, not cold."},
+      {t:"A government law that forbids living away from the river", why:"No such law explains the pattern; water, soil and history do."},
+      {t:"Random chance", why:"The pattern has clear physical and historical causes."}]},
+    {id:"e2u7-q17", lesson:"e2u7-l3", level:3, q:"Dmitri compares two countries: K has 15 people per km², L has 150. He concludes that people in L must be poorer. What is the main problem with his reasoning?", options:[
+      {t:"He should have used agricultural density instead, as it is the only correct way to measure density.", why:"Each density measure answers a different question; none shows wealth."},
+      {t:"Density measures closeness, not how well people live; dense places can be rich or poor.", ok:true, why:"Right. Singapore and the Netherlands are very dense and wealthy."},
+      {t:"His numbers must be wrong, because no country has 150 people per km².", why:"Many countries have more than 150 per km²; Bangladesh has about 1,150."},
+      {t:"Low density always means poverty, so K must be poorer than L.", why:"This makes the same mistake in the other direction."}]},
+    {id:"e2u7-q18", lesson:"e2u7-l3", level:3, q:"Priya sees that her country’s arithmetic density is 25 per km², but a district map shows one coastal district at 900 per km² and most inland districts below 5. What does this show?", options:[
+      {t:"The national figure is wrong and should be replaced by the coastal figure.", why:"The national figure is a correct average; it just hides variation."},
+      {t:"The inland districts must be undercounted.", why:"Low inland density is common where land is dry, cold or steep."},
+      {t:"A national average can hide strong clustering; scale changes the picture.", ok:true, why:"Right. Finer-scale maps reveal clusters and empty areas."},
+      {t:"The district map uses a different definition of a person.", why:"Both use the same population; only the scale of the areas differs."}]},
+    {id:"e2u7-q19", lesson:"e2u7-l4", level:1, q:"What is natural increase?", options:[
+      {t:"Immigration minus emigration", why:"That is net migration."},
+      {t:"Births minus deaths", ok:true, why:"Right. It excludes migration."},
+      {t:"Births plus immigration", why:"Natural increase subtracts deaths and ignores migration."},
+      {t:"The increase in the number of natural parks and reserves in a country", why:"The term is about births and deaths."}]},
+    {id:"e2u7-q20", lesson:"e2u7-l4", level:1, q:"What does the rule of 70 estimate?", options:[
+      {t:"The share of people over 70", why:"It is about growth, not age."},
+      {t:"The exact year a population will peak", why:"It estimates doubling time, not a peak."},
+      {t:"The approximate years for a population to double at a constant growth rate", ok:true, why:"Right. Doubling time ≈ 70 ÷ growth rate in percent."},
+      {t:"The life expectancy of a population", why:"Life expectancy is a separate measure."}]},
+    {id:"e2u7-q21", lesson:"e2u7-l4", level:2, q:"A country has a crude birth rate of 22 and a crude death rate of 7 (per 1,000). What is its rate of natural increase?", options:[
+      {t:"15%, the difference between the two rates", why:"The difference is 15 per 1,000. Divide by 10 for a percentage."},
+      {t:"1.5% per year", ok:true, why:"Right. (22 − 7) ÷ 10 = 1.5%."},
+      {t:"2.9% per year", why:"That adds the rates. Natural increase subtracts deaths."},
+      {t:"0.15% per year", why:"Dividing by 100 is one step too many: divide 15 per 1,000 by 10."}]},
+    {id:"e2u7-q22", lesson:"e2u7-l4", level:2, q:"Using the rule of 70, about how long would a population growing at 1.4% a year take to double?", options:[
+      {t:"About 98 years (70 × 1.4)", why:"The rule divides 70 by the rate."},
+      {t:"About 50 years", ok:true, why:"Right. 70 ÷ 1.4 = 50 years, an approximation that assumes the rate stays at 1.4%."},
+      {t:"About 14 years", why:"Check the division: 70 ÷ 1.4 = 50."},
+      {t:"It cannot be estimated without a census", why:"The rule needs only the growth rate."}]},
+    {id:"e2u7-q23", lesson:"e2u7-l4", level:3, q:"Country S had 20,000,000 people. In one year: 180,000 births, 230,000 deaths, net migration +150,000. What happened?", options:[
+      {t:"It shrank, because deaths were higher than births in that year.", why:"Net migration more than made up for the natural decrease."},
+      {t:"It grew by 0.5% despite natural decrease.", ok:true, why:"Right. −50,000 + 150,000 = +100,000; 100,000 ÷ 20,000,000 = 0.5%."},
+      {t:"It grew by 0.75%, from the migrants who arrived.", why:"That ignores the natural decrease of 50,000."},
+      {t:"It grew by 2.8%, since births and migration add to 330,000.", why:"Deaths must be subtracted, and 330,000 would be 1.65%."}]},
+    {id:"e2u7-q24", lesson:"e2u7-l4", level:3, q:"Kenji notes that a wealthy country with excellent hospitals has a crude death rate of 12 per 1,000, while a poorer neighbor has 6. What is the best explanation?", options:[
+      {t:"The wealthy country’s hospitals must be worse than its neighbor’s.", why:"Crude rates mix health with age structure; this conclusion does not follow."},
+      {t:"The poorer country must be hiding deaths.", why:"Under-registration is possible, but the usual reason is age structure."},
+      {t:"The wealthy country has a much older population.", ok:true, why:"Right. More older people means more deaths per 1,000, even with good health care."},
+      {t:"Crude death rates cannot be compared at all.", why:"They can, but with care; age-standardized rates are better for health comparisons."}]},
+    {id:"e2u7-q25", lesson:"e2u7-l5", level:1, q:"What was the world’s total fertility rate in 2024, according to WPP 2024?", options:[
+      {t:"About 2.3", ok:true, why:"Right. Down from 3.3 in 1990."},
+      {t:"About 3.3", why:"That was the 1990 level."},
+      {t:"About 1.2", why:"Some countries are this low, but not the world average."},
+      {t:"About 5.0", why:"The world average was last this high in the 1960s."}]},
+    {id:"e2u7-q26", lesson:"e2u7-l5", level:1, q:"Where almost all children survive, why is the replacement level a little above 2.0?", options:[
+      {t:"Because each family needs one extra child in case another child becomes ill or has an accident", why:"Replacement is worked out for a whole population. It is not advice for families."},
+      {t:"Slightly more boys are born than girls, and a few girls die before adulthood.", ok:true, why:"Right. Only daughters who survive will have children, so a little more than 2 births are needed."},
+      {t:"Because twins are common in every country", why:"Twins don’t explain the extra 0.1."},
+      {t:"Because migration always removes people from the population", why:"Replacement level is defined without migration."}]},
+    {id:"e2u7-q27", lesson:"e2u7-l5", level:2, q:"Age-specific fertility rates add up to 400 births per 1,000 women across the seven five-year groups. What is the TFR?", options:[
+      {t:"0.4, from 400 ÷ 1,000", why:"You forgot to multiply by 5 years per group."},
+      {t:"2.0", ok:true, why:"Right. 400 × 5 ÷ 1,000 = 2.0."},
+      {t:"2,000 births for every woman in the population", why:"That is 400 × 5, births per 1,000 women. Divide by 1,000."},
+      {t:"5.7, from 400 ÷ 7 ÷ 10", why:"Divide by 1,000 after multiplying by 5; the number of groups is not used this way."}]},
+    {id:"e2u7-q28", lesson:"e2u7-l5", level:2, q:"Which change is most often linked to falling fertility?", options:[
+      {t:"More girls finishing secondary school", ok:true, why:"Right. Longer education for girls is strongly linked to later marriage and fewer children."},
+      {t:"Higher infant mortality, so that more children die young before school age", why:"Higher child deaths usually go with higher fertility, not lower."},
+      {t:"Moving from cities to farms", why:"The usual move, from farms to cities, is linked to lower fertility."},
+      {t:"Banning contraception", why:"Bans tend to raise births, as in Romania after 1966."}]},
+    {id:"e2u7-q29", lesson:"e2u7-l5", level:3, q:"Lucía’s country’s TFR fell from 1.7 to 1.5 in two years. Surveys show women are having first children later, but they still expect about two children in total. What may be happening?", options:[
+      {t:"A timing effect: postponed births lower the period TFR for a while.", ok:true, why:"Right. Completed family size may change little."},
+      {t:"Women in the country no longer want children at all.", why:"The surveys show they expect about two."},
+      {t:"The census office missed about half of all the births registered in those two years.", why:"Nothing suggests a counting error; the timing explanation fits the evidence."},
+      {t:"Replacement level has risen to 3.", why:"Replacement level depends on survival, which has not changed."}]},
+    {id:"e2u7-q30", lesson:"e2u7-l5", level:3, q:"Oluwaseun’s government wants fewer births. Which approach fits the 1994 Cairo principle?", options:[
+      {t:"Setting sterilization targets for local officials, with a bonus for each one met", why:"Targets push officials to pressure people; this was the pattern in India’s Emergency."},
+      {t:"Free family planning, information and keeping girls in school", ok:true, why:"Right. These widen choices without forcing anyone."},
+      {t:"Fining parents for each child after the second, collected through their employers", why:"Penalties for births are coercive."},
+      {t:"Withholding school places from third children", why:"Punishing children for their birth order violates rights."}]},
+    {id:"e2u7-q31", lesson:"e2u7-l6", level:1, q:"In stage 2 of the demographic transition model, what happens?", options:[
+      {t:"Birth rates fall while death rates stay high", why:"The usual order is the reverse: deaths fall first."},
+      {t:"Death rates fall while birth rates stay high, so growth is fast", ok:true, why:"Right. The gap between the two rates drives fast growth."},
+      {t:"Both rates are low and stable", why:"That is stage 4."},
+      {t:"Deaths exceed births every year, and the population begins to shrink slowly", why:"That describes the debated stage 5."}]},
+    {id:"e2u7-q32", lesson:"e2u7-l6", level:1, q:"Which shift does the epidemiological transition describe?", options:[
+      {t:"From high fertility to low fertility", why:"That is part of the demographic transition."},
+      {t:"From rural to urban living", why:"That is urbanization."},
+      {t:"From infections and famine to chronic diseases of older age as the main causes of death", ok:true, why:"Right. Abdel Omran described it in 1971."},
+      {t:"From internal to international migration", why:"That is not the epidemiological transition."}]},
+    {id:"e2u7-q33", lesson:"e2u7-l6", level:2, q:"Why is the demographic transition model said to be “based on Europe”?", options:[
+      {t:"It was built from the history of countries that industrialized first, mainly in Europe and North America.", ok:true, why:"Right. Thompson (1929) and Notestein (1945) used that history."},
+      {t:"It only applies to European countries, so it cannot describe any other region of the world.", why:"It describes broad changes in most countries, but with limits."},
+      {t:"It was written by the European Union.", why:"It was developed by demographers, not an organization."},
+      {t:"European countries are still in stage 2.", why:"Most European countries are in stage 4 or 5."}]},
+    {id:"e2u7-q34", lesson:"e2u7-l6", level:2, q:"A country’s birth rate is 38 and death rate 10 per 1,000. Which stage fits best, and how fast does it grow?", options:[
+      {t:"Stage 4, growing at about 0.3% a year", why:"Stage 4 has low birth rates; 38 is high."},
+      {t:"Stage 1, with almost no growth", why:"Stage 1 has high death rates as well; 10 is low."},
+      {t:"Late stage 2 or early stage 3, growing at about 2.8% a year", ok:true, why:"Right. Deaths are low and births still high: (38 − 10) ÷ 10 = 2.8%."},
+      {t:"Stage 5, shrinking", why:"Births are far above deaths."}]},
+    {id:"e2u7-q35", lesson:"e2u7-l6", level:3, q:"Amara notes that France’s fertility began to fall in the late 1700s, before industrialization. What does this show about the model?", options:[
+      {t:"The model is of no use for any country, and we should stop using it completely.", why:"It still describes broad patterns well; this case shows a limit, not total failure."},
+      {t:"The order of changes can differ from the model’s usual sequence.", ok:true, why:"Right. The model describes a common pattern, not a fixed law."},
+      {t:"France’s statistics from the 1700s must be wrong.", why:"Historians of population have studied French records closely. The early fall in births is well recorded."},
+      {t:"France skipped stage 1.", why:"The point is about the timing of fertility decline, not skipping a stage."}]},
+    {id:"e2u7-q36", lesson:"e2u7-l6", level:3, q:"Sione says, “Countries in stage 2 are behind and less developed than those in stage 4 in every way.” What is the best reply?", options:[
+      {t:"Correct: stages rank how advanced a society is.", why:"The stages describe birth and death rates, not the value of a society."},
+      {t:"Correct, but only for countries in Africa.", why:"This adds a regional stereotype to the same error."},
+      {t:"Incorrect: the stages describe rates of births and deaths, not a ranking of societies.", ok:true, why:"Right. The model is not a ladder of progress."},
+      {t:"Incorrect: stage 2 countries are the more advanced ones, because their populations grow faster.", why:"This makes a ranking in the other direction."}]},
+    {id:"e2u7-q37", lesson:"e2u7-l7", level:1, q:"In a population pyramid, where are the youngest people shown?", options:[
+      {t:"At the top", why:"The oldest are at the top."},
+      {t:"At the bottom", ok:true, why:"Right. Age groups rise from the youngest at the bottom."},
+      {t:"On the left side", why:"The left and right sides usually show men and women."},
+      {t:"In a separate chart beside the pyramid", why:"All ages are in one chart."}]},
+    {id:"e2u7-q38", lesson:"e2u7-l7", level:1, q:"What does a wide base and narrow top usually show?", options:[
+      {t:"An old population with low fertility", why:"That gives a narrow base."},
+      {t:"A young population with high fertility", ok:true, why:"Right. This is an expansive pyramid."},
+      {t:"A population with no migration", why:"The shape mainly shows fertility and past mortality, not the absence of migration."},
+      {t:"A population where men outnumber women at every age", why:"The sides compare sexes; the base width shows children."}]},
+    {id:"e2u7-q39", lesson:"e2u7-l7", level:2, q:"A country has 3.0 million aged 0–14, 8.0 million aged 15–64 and 2.0 million aged 65+. What is the old-age dependency ratio?", options:[
+      {t:"62.5, from (3.0 + 2.0) ÷ 8.0 × 100", why:"That is the total dependency ratio."},
+      {t:"15.4, from 2.0 ÷ 13.0 × 100", why:"That is the share of the whole population aged 65+."},
+      {t:"25", ok:true, why:"Right. 2.0 ÷ 8.0 × 100 = 25."},
+      {t:"37.5, from 3.0 ÷ 8.0 × 100", why:"That is the child dependency ratio."}]},
+    {id:"e2u7-q40", lesson:"e2u7-l7", level:2, q:"In the pyramids of Qatar and the United Arab Emirates, why do men aged 25–45 far outnumber women?", options:[
+      {t:"Many more boys are born there", why:"The sex ratio at birth there is close to the usual 105."},
+      {t:"Large-scale labor migration, mostly of men", ok:true, why:"Right. Foreign workers make up most residents, and many are men in construction and other industries."},
+      {t:"Women living there are not counted in the census", why:"Women are counted; the imbalance comes from who migrates."},
+      {t:"Women emigrate at age 25", why:"No such pattern explains the bulge."}]},
+    {id:"e2u7-q41", lesson:"e2u7-l7", level:3, q:"Fatima studies a mountain district’s pyramid: many children and older people, but a deep dent at ages 20–40. What is the most likely cause?", options:[
+      {t:"A very high birth rate 20–40 years ago", why:"High births then would make those bars wider, not narrower."},
+      {t:"Working-age adults have moved away for jobs.", ok:true, why:"Right. Out-migration of young adults leaves a dent in sending areas."},
+      {t:"People aged 20–40 live longer there.", why:"Longer lives would not create a dent."},
+      {t:"The census counted only children and older people in the district.", why:"Nothing suggests such an error; migration fits the pattern."}]},
+    {id:"e2u7-q42", lesson:"e2u7-l7", level:3, q:"Mei’s country has a large working-age share after fertility fell. Her friend says, “Fast economic growth is now guaranteed.” What is the best reply?", options:[
+      {t:"Yes, a demographic dividend always arrives automatically.", why:"It depends on jobs, education and health."},
+      {t:"No, a large working-age group always causes unemployment.", why:"It can bring growth if jobs and skills are there."},
+      {t:"It is a chance for a demographic dividend, which depends on jobs, skills and health.", ok:true, why:"Right. The age structure is an opportunity, not a promise."},
+      {t:"Age structure has no link to economies.", why:"The share of working-age people can affect growth, which is why the dividend is studied."}]},
+    {id:"e2u7-q43", lesson:"e2u7-l8", level:1, q:"In 1798, what did Malthus argue?", options:[
+      {t:"People multiply faster than food can grow, so checks will hold their numbers back.", ok:true, why:"Right. That is the core of his Essay."},
+      {t:"Population pressure leads farmers to invent new methods.", why:"That is Boserup’s argument (1965)."},
+      {t:"Famines come from lack of access to food.", why:"That is Sen’s argument (1981)."},
+      {t:"Human ingenuity is the ultimate resource.", why:"That is Simon’s argument (1981)."}]},
+    {id:"e2u7-q44", lesson:"e2u7-l8", level:1, q:"In IPAT, what does the “A” stand for?", options:[
+      {t:"Agriculture, the land used to grow food", why:"A is affluence: consumption per person."},
+      {t:"Affluence, or consumption per person", ok:true, why:"Right. Impact = Population × Affluence × Technology."},
+      {t:"Area of land", why:"IPAT does not include area directly."},
+      {t:"Aid from abroad", why:"Aid is not part of the formula."}]},
+    {id:"e2u7-q45", lesson:"e2u7-l8", level:2, q:"Which finding is Amartya Sen best known for in *Poverty and Famines* (1981)?", options:[
+      {t:"Many famines happened when there was enough food, because people lost the means to get it.", ok:true, why:"Right. He focused on entitlements: wages, prices and access."},
+      {t:"Famines are always caused by too many people.", why:"Sen argued the opposite for many famines."},
+      {t:"Metal prices fall over time.", why:"That was the Simon–Ehrlich wager."},
+      {t:"Farmers intensify when population grows.", why:"That is Boserup."}]},
+    {id:"e2u7-q46", lesson:"e2u7-l8", level:2, q:"Who was responsible for Peru’s forced sterilizations in the 1990s, according to the UN women’s rights committee in 2024?", options:[
+      {t:"The women who were sterilized", why:"They were the victims. The committee found the state violated their rights."},
+      {t:"The Peruvian state, under Alberto Fujimori’s government", ok:true, why:"Right. The committee found the state-led program violated women’s rights."},
+      {t:"No one, because it was a health program", why:"Calling it health policy does not remove the state’s responsibility."},
+      {t:"International aid agencies alone, without any role for the national government", why:"The committee’s finding was against Peru."}]},
+    {id:"e2u7-q47", lesson:"e2u7-l8", level:3, q:"Region P has 8 million people each with an impact of 10 units; region Q has 40 million each with 1 unit. A speaker says Q causes more harm because it has more people. What does IPAT show?", options:[
+      {t:"The speaker is right: more people always means more harm, whatever each person consumes.", why:"Impact also depends on consumption and technology."},
+      {t:"P’s total impact (80) is twice Q’s (40).", ok:true, why:"Right. 8 × 10 = 80; 40 × 1 = 40."},
+      {t:"The two are equal.", why:"80 and 40 are not equal."},
+      {t:"IPAT cannot compare regions.", why:"Comparing totals is exactly what it helps with."}]},
+    {id:"e2u7-q48", lesson:"e2u7-l8", level:3, q:"Tomás writes, “The one-child policy was the only reason China’s fertility fell.” What does Martin Whyte’s research suggest?", options:[
+      {t:"He is right: fertility fell only after 1980, when the policy began, and not at all before that.", why:"Whyte finds most of the decline happened in the 1970s."},
+      {t:"Most of the decline happened in the 1970s, before the policy, so this is too simple.", ok:true, why:"Right. Earlier campaigns and social change did much of it."},
+      {t:"China’s fertility rose during the one-child policy years.", why:"It did not rise overall."},
+      {t:"Coercion is acceptable if fertility falls.", why:"The Cairo principle rejects coercion whatever its effect."}]},
+    {id:"e2u7-q49", lesson:"e2u7-l9", level:1, q:"What is distance decay?", options:[
+      {t:"The tendency for interaction, such as migration, to fall as distance grows", ok:true, why:"Right. Most moves are short."},
+      {t:"The slow loss of population in places that are far from the capital city", why:"It describes how flows change with distance, not population loss in remote places."},
+      {t:"The wearing away of roads over time", why:"Not this meaning."},
+      {t:"A rule that nobody moves more than 100 km", why:"It is a tendency, not a fixed limit."}]},
+    {id:"e2u7-q50", lesson:"e2u7-l9", level:1, q:"Which group was larger in the UN figures the lesson cites?", options:[
+      {t:"International migrants (about 304 million people in mid-2024)", why:"Internal migrants were estimated at about 740 million."},
+      {t:"Internal migrants (about 740 million, UNDP 2009 estimate)", ok:true, why:"Right. Moves within countries far outnumber moves abroad."},
+      {t:"They were exactly equal", why:"The estimates differ a lot."},
+      {t:"Nobody has estimated internal migration", why:"UNDP’s 2009 report estimated it."}]},
+    {id:"e2u7-q51", lesson:"e2u7-l9", level:2, q:"A family plans to move to the capital, but a new factory opens in a nearby town and they move there instead. Which idea describes the factory?", options:[
+      {t:"A push factor at the origin", why:"The factory attracts them nearby; it doesn’t push them out."},
+      {t:"An intervening opportunity", ok:true, why:"Right. Stouffer’s idea: a nearer chance can stop a longer move."},
+      {t:"An intervening obstacle", why:"An obstacle makes moving harder; the factory makes a shorter move attractive."},
+      {t:"Counterurbanization", why:"That is movement from large cities to smaller places."}]},
+    {id:"e2u7-q52", lesson:"e2u7-l9", level:2, q:"Using population ÷ distance², which city attracts a town’s migrants more: A (1 million, 50 km) or B (9 million, 300 km)?", options:[
+      {t:"B, because it is nine times larger", why:"Distance squared grows faster: B is 36 times farther in squared terms."},
+      {t:"A: its score is 400 against B’s 100", ok:true, why:"Right. 1,000,000 ÷ 2,500 = 400; 9,000,000 ÷ 90,000 = 100."},
+      {t:"They are equal, since 1 ÷ 50 and 9 ÷ 300 are close", why:"The model squares the distance."},
+      {t:"The model cannot compare them", why:"Comparing destinations is what it is for."}]},
+    {id:"e2u7-q53", lesson:"e2u7-l9", level:3, q:"Ana’s data show that most migrants from her region go to nearby towns, but many go to one distant megacity. How does this fit Ravenstein?", options:[
+      {t:"It contradicts every one of his laws, so they are out of date and should not be used today.", why:"Both patterns match his ideas."},
+      {t:"It fits: most move short distances, and long-distance migrants head for big centers.", ok:true, why:"Right. Two of his generalizations together."},
+      {t:"It shows that migration happens at random.", why:"The patterns are clear and explainable."},
+      {t:"It only fits international migration.", why:"Ravenstein studied moves within Britain."}]},
+    {id:"e2u7-q54", lesson:"e2u7-l9", level:3, q:"Dmitri reads that in 1944 entire peoples, such as the Chechens and Crimean Tatars, were moved to Central Asia. How should a geographer describe this?", options:[
+      {t:"As voluntary migration for better jobs", why:"It was forced, with no choice."},
+      {t:"As forced deportations ordered by the Soviet government under Stalin", ok:true, why:"Right. Name who decided: the Soviet government."},
+      {t:"As a result of those peoples’ own character and choices, not of any government decision", why:"It was a government decision. Explaining it by a people’s character is wrong and unfair."},
+      {t:"As counterurbanization", why:"Counterurbanization is a voluntary move from cities to smaller places."}]},
+    {id:"e2u7-q55", lesson:"e2u7-l10", level:1, q:"What is a megacity, as the UN uses the term?", options:[
+      {t:"A metropolitan area with 10 million or more people", ok:true, why:"Right. There were 33 in 2025."},
+      {t:"Any capital city, whatever its size", why:"Size, not capital status, defines a megacity."},
+      {t:"A city of at least 1 million people", why:"That is a much lower threshold."},
+      {t:"A city that is growing faster than any other city in its own region", why:"The definition is about size, not growth."}]},
+    {id:"e2u7-q56", lesson:"e2u7-l10", level:1, q:"Under the Degree of Urbanization, what is the minimum population of a city?", options:[
+      {t:"5,000 people", why:"That is the minimum for a town."},
+      {t:"50,000 people in dense touching cells", ok:true, why:"Right. Each cell needs at least 1,500 people per km²."},
+      {t:"200 people", why:"That is Denmark’s national threshold for an urban settlement."},
+      {t:"10 million people", why:"That is a megacity."}]},
+    {id:"e2u7-q57", lesson:"e2u7-l10", level:2, q:"Why did Jakarta rise to first place in the UN’s 2025 city ranking?", options:[
+      {t:"Its number of people suddenly doubled in one year, after a large wave of rural migrants arrived.", why:"No such jump happened. The method changed."},
+      {t:"The new method draws the city edge where dense settlement ends, which counts far more people.", ok:true, why:"Right. Rankings depend on how boundaries are drawn."},
+      {t:"Tokyo stopped being counted.", why:"Tokyo is still counted, at about 33 million."},
+      {t:"Indonesia changed its national definition of urban.", why:"The UN used one common method for all countries."}]},
+    {id:"e2u7-q58", lesson:"e2u7-l10", level:2, q:"A city grew by 800,000 in ten years: natural increase 400,000, reclassification 160,000, the rest net migration. What share came from migration?", options:[
+      {t:"50%, the share from natural increase", why:"That is natural increase (400,000 ÷ 800,000)."},
+      {t:"20%, from 160,000 ÷ 800,000", why:"That is reclassification."},
+      {t:"30%", ok:true, why:"Right. 800,000 − 400,000 − 160,000 = 240,000; 240,000 ÷ 800,000 = 30%."},
+      {t:"70%, from 560,000 ÷ 800,000", why:"You added two parts instead of subtracting them."}]},
+    {id:"e2u7-q59", lesson:"e2u7-l10", level:3, q:"Lucía’s country’s largest city has 10 million people and the second city 1.2 million. What does the rank-size rule suggest?", options:[
+      {t:"The country follows the rule closely.", why:"The rule expects about 5 million for the second city."},
+      {t:"A primate city pattern: the largest city is far bigger than the rule expects.", ok:true, why:"Right. 10 ÷ 1.2 ≈ 8 times, against 2 times under the rule."},
+      {t:"The second city must be undercounted.", why:"Primacy is a real pattern; no error is implied."},
+      {t:"The country has no cities at all under the common method, because its second city is too small.", why:"Both places are clearly cities."}]},
+    {id:"e2u7-q60", lesson:"e2u7-l10", level:3, q:"Kenji compares Country V (urban = 2,000+ people, 70% urban) and Country W (urban = 50,000+, 55% urban). He says V is more urbanized. What should he do first?", options:[
+      {t:"Nothing: 70% is clearly more than 55%.", why:"The two figures use different definitions."},
+      {t:"Compare them with a common method, such as the Degree of Urbanization.", ok:true, why:"Right. Only a common definition makes the shares comparable."},
+      {t:"Add the two percentages together and divide by two to get one fair average for both countries.", why:"That mixes two definitions and answers no question."},
+      {t:"Use the population of each capital instead.", why:"A single city doesn’t measure the whole country’s urban share."}]},
+    {id:"e2u7-q61", lesson:"e2u7-l11", level:1, q:"Who proposed the concentric zone model, and when?", options:[
+      {t:"Ernest Burgess, in 1925", ok:true, why:"Right. He based it on Chicago."},
+      {t:"Homer Hoyt, in 1939", why:"Hoyt proposed the sector model."},
+      {t:"Harris and Ullman, in 1945", why:"They proposed the multiple nuclei model."},
+      {t:"Ruth Glass, in 1964", why:"Glass coined the word “gentrification”."}]},
+    {id:"e2u7-q62", lesson:"e2u7-l11", level:1, q:"Which of these is part of UN-Habitat’s definition of a slum household?", options:[
+      {t:"A household that has no car or motorbike of its own", why:"Transport is not part of the definition."},
+      {t:"Lacking secure tenure, the right to stay", ok:true, why:"Right. Along with water, sanitation, durable housing and enough space."},
+      {t:"Living more than 10 km from the city center", why:"Location is not one of the five criteria."},
+      {t:"Having more than five members", why:"Household size alone is not a criterion; living space per person is."}]},
+    {id:"e2u7-q63", lesson:"e2u7-l11", level:2, q:"How does the Latin American city model differ from Burgess’s Chicago model?", options:[
+      {t:"In the Latin American model, wealthy people often live near the center, with poorer self-built areas at the edge.", ok:true, why:"Right. This reverses Burgess’s pattern of better-off commuters at the edge."},
+      {t:"It has no central business district.", why:"It has a strong CBD."},
+      {t:"It places industry in the exact center.", why:"The CBD is commercial."},
+      {t:"It is based on Chicago too.", why:"It is based on Latin American cities (Griffin and Ford, 1980)."}]},
+    {id:"e2u7-q64", lesson:"e2u7-l11", level:2, q:"What was redlining in the United States?", options:[
+      {t:"Drawing red bus routes through poor areas", why:"Redlining is about lending, not transport."},
+      {t:"Federal maps from the 1930s marking many Black and immigrant areas as “hazardous” for lending", ok:true, why:"Right. The Home Owners’ Loan Corporation drew them, and lenders followed similar practices."},
+      {t:"A city rule from the 1930s against building houses above a certain height near the downtown area", why:"That is a zoning rule, not redlining."},
+      {t:"A 1968 law that banned housing discrimination", why:"The Fair Housing Act of 1968 made such discrimination illegal."}]},
+    {id:"e2u7-q65", lesson:"e2u7-l11", level:3, q:"Amara reads that 700,000 people in Zimbabwe lost homes or livelihoods in 2005. How should this be described accurately?", options:[
+      {t:"As a natural disaster that struck the cities", why:"It was a government operation, not a natural event."},
+      {t:"As a forced eviction by Zimbabwe’s government. A UN envoy said it was unjust and hit people without care.", ok:true, why:"Right. Name the decision-maker and the source."},
+      {t:"As the residents’ own fault for building informal homes", why:"Blaming residents ignores the housing shortage and the government’s decision."},
+      {t:"As ordinary gentrification", why:"Gentrification is a market process; this was a forced eviction by the state."}]},
+    {id:"e2u7-q66", lesson:"e2u7-l11", level:3, q:"A city council debates rising rents in an old neighborhood where new cafés have opened. Which pair gives one argument from each side?", options:[
+      {t:"“Streets are repaired” and “more tax income for the city”", why:"Both are benefit arguments."},
+      {t:"“Long-term renters are pushed out” and “local shops that served the old community close”", why:"Both are harm arguments."},
+      {t:"“Old buildings are repaired” and “long-term renters are pushed out”", ok:true, why:"Right. One benefit, one harm."},
+      {t:"“Rents rise” and “rents fall”", why:"These contradict each other; they are not arguments from two sides."}]},
+    {id:"e2u7-q67", lesson:"e2u7-l12", level:1, q:"A news story says, “The city added 500,000 people.” Which question from the checklist helps most to judge whether that is fast growth?", options:[
+      {t:"Count, rate or share? Compare it with the city’s population and the years.", ok:true, why:"Right. 500,000 means different things in a city of 1 million or 30 million."},
+      {t:"Is the city beautiful?", why:"Not relevant to growth."},
+      {t:"What is the mayor’s party?", why:"Not relevant to the size of the change."},
+      {t:"How many tourists visited last year?", why:"Tourists are not residents."}]},
+    {id:"e2u7-q68", lesson:"e2u7-l12", level:1, q:"Which tool would you use to show pressure on farmland?", options:[
+      {t:"Arithmetic density, which divides by all of the country’s land", why:"It counts all land, including deserts."},
+      {t:"Physiological density", ok:true, why:"Right. Population ÷ arable land."},
+      {t:"The rank-size rule", why:"It compares city sizes."},
+      {t:"The crude death rate", why:"It measures deaths, not land."}]},
+    {id:"e2u7-q69", lesson:"e2u7-l12", level:2, q:"A region has 2.0 million people, 50,000 births, 20,000 deaths and net migration of −10,000. What is its growth rate?", options:[
+      {t:"1.5%, from births minus deaths only", why:"That leaves out net migration."},
+      {t:"1.0%", ok:true, why:"Right. (50,000 − 20,000 − 10,000) ÷ 2,000,000 = 1.0%."},
+      {t:"2.0%, adding the 10,000 who left", why:"Net migration is negative, so it reduces growth."},
+      {t:"4.0%, from births plus deaths plus migration", why:"Deaths must be subtracted."}]},
+    {id:"e2u7-q70", lesson:"e2u7-l12", level:2, q:"Which sentence names responsibility without stereotyping?", options:[
+      {t:"“Under apartheid, South Africa’s government used a race law to force out the people of District Six.”", ok:true, why:"Right. It names who decided and under which law."},
+      {t:"“Some peoples just don’t look after their cities.”", why:"It blames a group’s supposed character."},
+      {t:"“Population growth in poor countries ruins the planet.”", why:"It blames whole populations and ignores consumption."},
+      {t:"“The removals were nobody’s fault.”", why:"The record names a government and a law."}]},
+    {id:"e2u7-q71", lesson:"e2u7-l12", level:3, q:"Sione’s invented country has a TFR of 3.0, 40% of people under 15 and a capital 7 times bigger than the second city. Which summary is best?", options:[
+      {t:"A young, growing population with strong momentum and a primate city", ok:true, why:"Right. Each measure supports one part of the story."},
+      {t:"An aging, shrinking population with a balanced, rank-size city system", why:"A TFR of 3.0 and 40% under 15 mean a young, growing population."},
+      {t:"An overpopulated country that must cut births", why:"The lesson avoids this label; the data don’t support a judgment like that."},
+      {t:"A country in stage 5 of the transition", why:"Stage 5 has very low fertility."}]},
+    {id:"e2u7-q72", lesson:"e2u7-l12", level:3, q:"A post says, “Country N will definitely reach 90 million by 2080.” What is the main problem?", options:[
+      {t:"Any 2080 figure is a projection that depends on assumptions; “definitely” is wrong.", ok:true, why:"Right. Say “projects”, with the source and scenario."},
+      {t:"Populations never change, so it will stay the same.", why:"Populations change through births, deaths and migration."},
+      {t:"The census must have counted 90 million in 2080.", why:"A census cannot count future people."},
+      {t:"Projections are illegal.", why:"Projections are a normal, useful tool."}]},
   ]
 });

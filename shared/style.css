@@ -50,6 +50,9 @@ kbd{font-family:var(--mono);font-size:.82em;border:1px solid var(--line);border-
 .muted{color:var(--soft)}
 .small{font-size:.86em}
 .stack{display:grid;gap:14px}
+.stack > h2.ugrp{margin:22px 0 -2px;font-size:clamp(19px,4vw,23px)}
+.stack > h2.ugrp:first-child{margin-top:4px}
+.stack > h2.ugrp .small{font-weight:600}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .seg3{display:inline-flex;gap:3px;padding:3px;border:1.5px solid var(--line);border-radius:12px;background:var(--panel2)}
 .seg3 button{font:inherit;font-size:.9em;font-weight:700;border:0;border-radius:9px;background:transparent;color:var(--soft);padding:6px 12px;min-height:38px;cursor:pointer}

@@ -5,7 +5,7 @@
 (function(){
 "use strict";
 var ICA = window.ICA = window.ICA || {};
-ICA.version = "v269";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
+ICA.version = "v270";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
 ICA.tracks = {}; ICA.units = []; ICA.unitById = {}; ICA.lessons = {}; ICA.codex = {}; ICA.terms = {}; ICA.bank = []; ICA.bankById = {}; ICA.books = {};
 ICA.base = /\/(quests|arcade|codex|labs|forge|reader)\//.test(location.pathname) ? "../" : "./"; ICA.figs = [];  /* pages in a subfolder link home with ../ */
 
@@ -75,7 +75,7 @@ ICA.loadingScreen = function(pixel){
 
 /* ---------- store (one key, safe when storage is blocked) ---------- */
 var KEY = "itchick-academy-v1", mem = null;
-function blank(){ return {v:1, tracks:[], lessons:{}, cards:{}, arcade:{best:{}}, reports:[], settings:{theme:"system", size:"normal", level:"starter"}, last:null, welcomed:false}; }
+function blank(){ return {v:1, idmap:1, tracks:[], lessons:{}, cards:{}, arcade:{best:{}}, reports:[], settings:{theme:"system", size:"normal", level:"starter"}, last:null, welcomed:false}; }
 ICA.load = function(){
   if (mem) return mem;
   var s = null;
@@ -83,9 +83,22 @@ ICA.load = function(){
   mem = fill(s);
   return mem;
 };
+/* Dec 2026: the Social Science Primers and International Studies were reordered, and unit ids now match unit numbers.
+   Saved progress (here or from Drive sync) is carried over once with this map (old id -> new id), all at once so swaps
+   don't collide. Never edit this map; add a new version below it for any future move. */
+var IDMAP1 = {e2u5:"e2u21", e2u6:"e2u22", e2u7:"e2u23", e2u8:"e2u24", e2u21:"e2u5", e2u22:"e2u6", e2u23:"e2u7", e2u24:"e2u8",
+  e2u25:"e2u9", e2u26:"e2u10", e2u27:"e2u11", e2u28:"e2u12", e2u9:"e4u19", e2u10:"e4u20", e2u11:"e4u21", e2u12:"e4u22",
+  e4u23:"e4u14", e4u14:"e4u16", e4u16:"e4u17", e4u17:"e4u18", e4u18:"e4u23", e4u19:"e4u24", e4u20:"e4u25", e4u21:"e4u26", e4u22:"e4u27"};
+ICA.remapIds = function(s){
+  if (!s || typeof s !== "object" || (s.idmap || 0) >= 1) return s;
+  var re = /(^|[^A-Za-z0-9])(e2u(?:2[1-8]|[5-9]|1[0-2])|e4u(?:1[4-9]|2[0-3]))(?![0-9])/g, out = s;
+  try { out = JSON.parse(JSON.stringify(s).replace(re, function(m, pre, id){ return pre + (IDMAP1[id] || id); })); } catch(e){ return s; }
+  out.idmap = 1; return out;
+};
 function fill(s){
   var b = blank();
   if (!s || typeof s !== "object") return b;
+  s = ICA.remapIds(s);
   for (var k in b){ if (s[k] === undefined) s[k] = b[k]; }
   for (var k2 in b.settings){ if (s.settings[k2] === undefined) s.settings[k2] = b.settings[k2]; }
   if (!s.arcade.best) s.arcade.best = {};
@@ -189,7 +202,7 @@ ICA.syncNow = function(o){
   syncing = true; clearTimeout(syncT);
   var p = tok ? Promise.resolve(tok) : signIn(!smeta().on);
   return p.then(function(t){ tok = t; return driveGet(tok); }).then(function(rem){
-    var local = ICA.load(), merged = ICA.mergeStores(local, rem.data);
+    var local = ICA.load(), merged = ICA.mergeStores(local, ICA.remapIds(rem.data));
     /* "changed" means the learner's data really changed: ignore the save time and key order (both always differ),
        or every sync looks like a change and the page reloads itself over and over (fixed 2 Dec 2026) */
     var changed = stable(merged) !== stable(ICA.mergeStores(local, JSON.parse(JSON.stringify(local))));   /* local, put through the same merge, so empty fields the merge adds don't count */

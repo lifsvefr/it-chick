@@ -1,6 +1,6 @@
-/* Social Science Primers · Economics Unit 1 (display Unit 9) · Scarcity, choice and trade-offs (written Dec 2026: 12 lessons, one idea each) */
+/* Social Science Primers · Economics Unit 1 (display Unit 13) · Scarcity, choice and trade-offs (written Dec 2026: 12 lessons, one idea each) */
 ICA.addUnit({
-  id:"e2u13", track:"e2", n:9, title:"Scarcity, choice and trade-offs", icon:"⚖️",
+  id:"e2u13", track:"e2", n:13, title:"Scarcity, choice and trade-offs", icon:"⚖️",
   blurb:"Twelve lessons that open the Economics primer. Learn what economics studies. Then build the economist’s toolkit: scarcity, the real cost of a choice, thinking at the margin, incentives and choices over time. Work out who should make what with small sums, and read a society’s menu of choices. See how economists build models, tell facts from values and test causes with data. Then compare economic systems and meet eight thinkers, from Adam Smith to Elinor Ostrom.",
   goals:[
     "Define economics, scarcity and opportunity cost, and tell microeconomics from macroeconomics",
@@ -22,7 +22,7 @@ ICA.addUnit({
      "Define economics as the study of how people make choices when resources are scarce",
      "Tell microeconomics from macroeconomics, and sort real questions into each",
      "Explain why economies are made by people and rules, not by nature",
-     "Describe what Units 9 to 12 of this primer cover"
+     "Describe what Units 13 to 16 of this primer cover"
    ],
    learn:[
     {h:"A world full of choices", body:[
@@ -64,11 +64,11 @@ ICA.addUnit({
       {warn:"Economics is not the same as business studies or personal finance. It explains how choices, markets and whole economies work. It does not tell you what to buy, borrow or invest in."}
     ]},
     {h:"A map of the Economics primer", body:[
-      "The Social Science Primers started with Sociology (Units 1 to 4) and International Relations (Units 5 to 8). The Economics primer is Units 9 to 12. Each unit has twelve short lessons, one idea each.",
-      {table:[["Unit","Title","Main questions"],["9 (this unit)","Scarcity, choice and trade-offs","How do people choose? How do economists think and test ideas?"],["10","Markets: supply, demand and prices","How do prices form? When do markets work badly?"],["11","The whole economy: GDP, inflation and jobs","How do we measure a whole economy, and why does it grow or shrink?"],["12","Money, banks and government budgets","What is money? What do banks, central banks and governments do?"]]},
+      "The Social Science Primers started with Sociology (Units 1 to 4) and International Relations (Units 21 to 24). The Economics primer is Units 13 to 16. Each unit has twelve short lessons, one idea each.",
+      {table:[["Unit","Title","Main questions"],["13 (this unit)","Scarcity, choice and trade-offs","How do people choose? How do economists think and test ideas?"],["14","Markets: supply, demand and prices","How do prices form? When do markets work badly?"],["15","The whole economy: GDP, inflation and jobs","How do we measure a whole economy, and why does it grow or shrink?"],["16","Money, banks and government budgets","What is money? What do banks, central banks and governments do?"]]},
       "This unit is the toolkit. You will learn about scarcity, opportunity cost, thinking “at the margin”, incentives, and choices over time. Then come specialization and trade, and the production possibilities frontier. After those, you will see how economists build models and test them with data, and how societies organize their economies. The unit ends with a short history of economic ideas.",
       {h:"Your turn 2"},
-      "Write down one economic question you would like answered by the end of the primer. For example: “Why do rents in my city keep rising?” or “Why are some countries much richer than others?” Next to it, write whether you think it is a micro or a macro question. Keep it, and check it again after Unit 12."
+      "Write down one economic question you would like answered by the end of the primer. For example: “Why do rents in my city keep rising?” or “Why are some countries much richer than others?” Next to it, write whether you think it is a micro or a macro question. Keep it, and check it again after Unit 16."
     ]},
     {h:"Common misconceptions", body:[
       "**A note on Your turn 2.** Many good questions are both micro and macro. Rents in one city are a micro topic, but interest rates and population growth, which affect rents, are macro ones. It is fine to write “both”.",
@@ -100,10 +100,10 @@ ICA.addUnit({
       {t:"Whether small shops are good or bad.", why:"That is a question about values. First, find out what happened and why."}
     ]},
     {id:"e2u13-l1-x4", after:5, type:"match", q:"Match each question to the unit of this primer that answers it.", pairs:[
-      ["Why does a frost make tomatoes more expensive?","Unit 10: Markets","Prices in one market, set by supply and demand, are the topic of Unit 10."],
-      ["How is a country’s total output measured?","Unit 11: The whole economy","GDP and the measurement of the whole economy are in Unit 11."],
-      ["What does a central bank do?","Unit 12: Money, banks and budgets","Central banks, money and banks are in Unit 12."],
-      ["What is the real cost of a choice?","Unit 9: Scarcity and choice","Opportunity cost is a tool from this unit, Unit 9."]
+      ["Why does a frost make tomatoes more expensive?","Unit 14: Markets","Prices in one market, set by supply and demand, are the topic of Unit 14."],
+      ["How is a country’s total output measured?","Unit 15: The whole economy","GDP and the measurement of the whole economy are in Unit 15."],
+      ["What does a central bank do?","Unit 16: Money, banks and budgets","Central banks, money and banks are in Unit 16."],
+      ["What is the real cost of a choice?","Unit 13: Scarcity and choice","Opportunity cost is a tool from this unit, Unit 13."]
     ]},
     {id:"e2u13-l1-x5", after:6, type:"spot", q:"Priya wrote this summary after the lesson. Tap each claim that is **inaccurate**.", ask:"inaccurate", parts:[
       {t:"Economics studies how people choose when resources are scarce.", flag:false, why:"Accurate. This is the textbook definition used in the lesson."},
@@ -189,7 +189,7 @@ ICA.addUnit({
     {h:"Time is scarce too", body:[
       "Money is not the only budget. In the same 1932 essay you met in Lesson 1, Lionel Robbins wrote: “The time at our disposal is limited. There are only twenty-four hours in the day. We have to choose between the different uses to which they may be put.”",
       "A time budget works like a money budget. Hana has 10 free hours a week. A language class takes 2 hours, and each shift at a café takes 5 hours. She can take 5 classes, or work 2 shifts. Or she can work 1 shift and take 2 classes, with 1 hour left over. Each café shift costs her 2.5 classes.",
-      "Time budgets matter for everyone. A farmer has to choose between weeding and selling at the market. A parent has to choose between paid work and caring for a child. Much of the work done in homes is unpaid. Economists who study time use show that this work takes many hours, often more for women than for men. Unit 11 returns to it when it looks at what GDP misses."
+      "Time budgets matter for everyone. A farmer has to choose between weeding and selling at the market. A parent has to choose between paid work and caring for a child. Much of the work done in homes is unpaid. Economists who study time use show that this work takes many hours, often more for women than for men. Unit 15 returns to it when it looks at what GDP misses."
     ]},
     {h:"Scarcity for a whole society", body:[
       "A society faces scarcity too. It cannot have every hospital, school and road its people want. So every society has to answer three basic questions:",
@@ -436,7 +436,7 @@ ICA.addUnit({
         "What does that step cost, including time? (The marginal cost.)"
       ]},
       "Marginal thinking fits well with Lesson 3. Sunk costs don’t affect the margin, because they don’t change when you take the next step. Only future, extra costs and benefits do.",
-      "People don’t always reason like this. They may keep eating because food is on the plate, or study the subject they like instead of the one they need. Unit 10 meets **behavioral economics**, which studies these patterns. Marginal thinking is a tool for clearer choices, not a claim that everyone always uses it."
+      "People don’t always reason like this. They may keep eating because food is on the plate, or study the subject they like instead of the one they need. Unit 14 meets **behavioral economics**, which studies these patterns. Marginal thinking is a tool for clearer choices, not a claim that everyone always uses it."
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Economists think people calculate every choice.","Marginal thinking is a tool and a model. People often decide by habit or feeling."],["If something is very useful, it must be expensive.","Price depends on the value of one more unit, which is low when the good is plentiful."],["If the average return is high, one more unit is worth it.","The next unit can add much less than the average. Look at the marginal figure."],["Stop as soon as the benefit starts to fall.","Keep going while the marginal benefit is still at least the marginal cost, even if it is falling."],["Diminishing returns means output falls.","Output still rises, but each extra unit of input adds less than the one before."]]}
@@ -462,7 +462,7 @@ ICA.addUnit({
       {t:"Diminishing marginal utility", ok:true, why:"Right. Each extra bowl adds less satisfaction than the one before."},
       {t:"Sunk cost", why:"A sunk cost is money already spent that can’t be recovered. Nothing here is about past spending."},
       {t:"Scarcity has ended", why:"Rice is still scarce. Her extra satisfaction from one more bowl is what has fallen."},
-      {t:"The law of demand", why:"That law links price and quantity bought (Unit 10). This example is about her satisfaction from each extra bowl."}
+      {t:"The law of demand", why:"That law links price and quantity bought (Unit 14). This example is about her satisfaction from each extra bowl."}
     ]},
     {id:"e2u13-l4-x4", after:3, type:"number", q:"A delivery firm hires workers one at a time. Deliveries per day: **1 worker: 40**, **2 workers: 70**, **3 workers: 90**, **4 workers: 100**. How many **extra** deliveries does the **4th** worker add?", answer:10, tol:0, unit:"deliveries", why:"Marginal product of the 4th worker = deliveries with 4 workers − deliveries with 3 = 100 − 90 = **10**. The average is 100 ÷ 4 = 25, much higher than what the 4th worker adds.", wrongs:[
       {v:25, tol:0, why:"25 is the average per worker (100 ÷ 4). The question asks what the 4th worker adds: 100 − 90."},
@@ -557,7 +557,7 @@ ICA.addUnit({
         "Who can respond easily, and who can’t? Is the rule fair to both?",
         "Can it be tested on a small scale first, and checked afterwards?"
       ]},
-      "Economists disagree about the best mix of money, rules, information and social pressure. Unit 10 returns to this question when it looks at taxes, nudges and behavioral economics."
+      "Economists disagree about the best mix of money, rules, information and social pressure. Unit 14 returns to this question when it looks at taxes, nudges and behavioral economics."
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Incentives are only about money.","Social and moral incentives, like praise or a sense of duty, change behavior too."],["A penalty always reduces the behavior it targets.","A small fine can become a price, and people may do the behavior more, as in the day-care study."],["If a rule fails, people were being irrational.","People often respond sensibly to the incentive they actually face. The design was the problem."],["Paying for results always improves them.","Paying for a measure can make the measure better and the real goal worse."],["Incentives never work as planned.","Many do. The point is to think through all the likely responses first."]]}
@@ -651,8 +651,8 @@ ICA.addUnit({
     {h:"Interest: the price of time", body:[
       "**A note on Your turn 1.** Most people ask for more than 1,000, often 1,050 to 1,200 or more. People who face more uncertainty, or who need money urgently, usually ask for more. There is no single right answer: it depends on your situation.",
       "Because waiting has a cost, people who lend money usually ask to be paid for it. That payment is **interest**. It is usually stated as a percentage of the amount lent, per year: the [[interest-rate|interest rate]].",
-      "Interest works like a price. A borrower pays it to use money **now** instead of later. A saver earns it for letting someone else use their money now. Unit 12 explains how banks set interest rates, and how central banks influence them.",
-      {ex:"Mei saves **1,000 rupees** at **5% a year**.\n\n**After 1 year:** 5% of 1,000 is 1,000 × 5 ÷ 100 = 50. She has 1,000 + 50 = **1,050 rupees**.\n**After 2 years:** 5% of 1,050 is 52.50. She has 1,050 + 52.50 = **1,102.50 rupees**.\n\nIn the second year she earns interest on the first year’s interest too. That is why the second year’s interest (52.50) is a little larger than the first (50). This is called [[compound-interest|compound interest]]. Unit 12 works through it in more detail.", label:"Example: money growing forward in time"},
+      "Interest works like a price. A borrower pays it to use money **now** instead of later. A saver earns it for letting someone else use their money now. Unit 16 explains how banks set interest rates, and how central banks influence them.",
+      {ex:"Mei saves **1,000 rupees** at **5% a year**.\n\n**After 1 year:** 5% of 1,000 is 1,000 × 5 ÷ 100 = 50. She has 1,000 + 50 = **1,050 rupees**.\n**After 2 years:** 5% of 1,050 is 52.50. She has 1,050 + 52.50 = **1,102.50 rupees**.\n\nIn the second year she earns interest on the first year’s interest too. That is why the second year’s interest (52.50) is a little larger than the first (50). This is called [[compound-interest|compound interest]]. Unit 16 works through it in more detail.", label:"Example: money growing forward in time"},
       {tip:"To add 5% to an amount, multiply it by 1.05. To add 8%, multiply by 1.08. This is quicker than working out the interest and adding it."}
     ]},
     {h:"Discounting: working backward from the future", body:[
@@ -671,9 +671,9 @@ ICA.addUnit({
       {warn:"A discount rate is more than a technical number. Choosing one involves a judgment about how much the future matters. Good reports say which rate they used and show what happens with others."}
     ]},
     {h:"Patience, pressure and choices over time", body:[
-      "People don’t always behave as a fixed discount rate predicts. Many people plan to save or exercise “from next month”, then put it off again when next month comes. Researchers call this **present bias**: giving extra weight to the present compared with any later time. Unit 10 meets it again in behavioral economics.",
+      "People don’t always behave as a fixed discount rate predicts. Many people plan to save or exercise “from next month”, then put it off again when next month comes. Researchers call this **present bias**: giving extra weight to the present compared with any later time. Unit 14 meets it again in behavioral economics.",
       "Circumstances matter too. When money is very short, the present has to come first. Paying rent this week matters more than a bargain next year. So a choice that looks impatient from outside may be the only sensible choice for the person making it.",
-      "Societies also build rules to help with choices over time. Pension systems save for old age. Schools are paid for now for benefits that come years later. Laws on loans limit some costly ways of borrowing. Unit 12 looks at money, banks and government budgets in more detail.",
+      "Societies also build rules to help with choices over time. Pension systems save for old age. Schools are paid for now for benefits that come years later. Laws on loans limit some costly ways of borrowing. Unit 16 looks at money, banks and government budgets in more detail.",
       {h:"Your turn 2"},
       "Think of one choice in your life or your community where the cost comes now and the benefit later. Write the cost, the benefit, how far apart in time they are, and whether a high or low discount rate would make it look more worth doing."
     ]},
@@ -789,7 +789,7 @@ ICA.addUnit({
       {tip:"To find a comparative advantage, never compare who is faster. Compare what each producer **gives up** to make one more unit."}
     ]},
     {h:"Trade between countries, and who loses", body:[
-      "Comparative advantage is one of the main reasons economists see gains from trade between countries. In Unit 7 of these primers you met [[free-trade|free trade]] and the World Trade Organization, and International Studies, Unit 14 explains {{gains-from-trade|the gains from trade}} further.",
+      "Comparative advantage is one of the main reasons economists see gains from trade between countries. In Unit 23 of these primers you met [[free-trade|free trade]] and the World Trade Organization, and International Studies, Unit 14 explains {{gains-from-trade|the gains from trade}} further.",
       "But “both countries gain overall” is not the same as “everyone gains”. When a country imports more of a good, some workers and firms that made it at home lose their jobs or profits. They may find new work, but it can take years, and some never recover their old income. The gains are often spread thinly across many buyers. The losses are concentrated on particular towns and workers.",
       {ex:"**Claim:** “Free trade helps everyone.”\n\n**Step 1. What does the theory say?** Countries as a whole can gain, because total output rises.\n**Step 2. Who gains?** Buyers who pay lower prices, and workers in industries that export.\n**Step 3. Who may lose?** Workers and owners in industries that now face cheaper imports.\n**Step 4. A more accurate claim:** “Trade can raise a country’s total income, but some groups lose, at least for a time.”\n\nWhether and how to help the people who lose is a question about values and policy. Economists disagree about it.", label:"Example: checking a claim about trade"},
       "Comparative advantage also changes over time. Countries build skills, roads and know-how. Some economists argue that governments should protect young industries until they can compete. Others argue that this usually costs more than it brings. International Studies, Units 14 to 16 look at these debates and the evidence on each side."
@@ -891,7 +891,7 @@ ICA.addUnit({
       "Where a point lies tells you something about the economy.",
       {list:[
         "**On the frontier** (A to F): all resources are used, and none is wasted. Economists call this [[productive-efficiency|productive efficiency]]: you can’t make more of one good without making less of the other.",
-        "**Inside the frontier** (point G): the economy could make more of both goods. Some workers are unemployed, machines stand idle, or resources are used badly. In a recession, a country can find itself inside its frontier. Unit 11 looks at recessions and unemployment.",
+        "**Inside the frontier** (point G): the economy could make more of both goods. Some workers are unemployed, machines stand idle, or resources are used badly. In a recession, a country can find itself inside its frontier. Unit 15 looks at recessions and unemployment.",
         "**Outside the frontier** (point H): the economy can’t reach this with its current resources and technology. It may be possible later, if the frontier shifts out."
       ]},
       {ex:"**Situation:** A country produces 20 machines and 50 thousand tonnes of food, while many factories stand idle.\n\n**Step 1. Compare with the frontier.** At 20 machines, the frontier (point C) shows 85 thousand tonnes of food.\n**Step 2. Where is the country?** 50 is less than 85, so it is **inside** the frontier.\n**Step 3. What does it mean?** It could make more food without giving up any machines, by putting idle resources to work.", label:"Example: finding the economy’s position"}
@@ -994,7 +994,7 @@ ICA.addUnit({
       "Every model rests on [[economic-assumption|assumptions]]: statements that the model takes as true, to keep things simple. Priya’s budget line assumed that prices stay the same and that she spends on only two goods. The PPF assumed only two goods and fixed resources.",
       "One assumption is so common that it has a Latin name: [[ceteris-paribus]], meaning “other things being equal”. It lets you look at the effect of one change while holding everything else constant. “If the price of bread rises, people will buy less bread, *ceteris paribus*.” In real life, incomes, tastes and other prices may change at the same time. The model asks what this one change does on its own.",
       "Many economic models also assume [[rational-choice|rational choice]]: people have goals and choose the option that best serves them, given what they know. This doesn’t mean people are selfish or calculate everything. A parent who gives up a job to care for a child can be choosing rationally, given their goals.",
-      {warn:"Rational choice is a model, not a description of every person. Behavioral economics (Unit 10) studies the many ways real choices differ from it, such as habits, present bias and the sunk-cost trap you met in Lesson 3."},
+      {warn:"Rational choice is a model, not a description of every person. Behavioral economics (Unit 14) studies the many ways real choices differ from it, such as habits, present bias and the sunk-cost trap you met in Lesson 3."},
       {h:"Your turn 1"},
       "Take this prediction: “If bus fares go down, more people will take the bus.” Write two things that would have to stay the same (*ceteris paribus*) for the prediction to be a fair test."
     ]},
@@ -1090,7 +1090,7 @@ ICA.addUnit({
     proof:"Five sentences from one article labeled positive or normative, with evidence for the positive ones. One prediction with two assumptions behind it."
    },
    read:[
-    {book:"osecon", where:"Chapter 1 “Welcome to Economics!”, section 1.3 “How Economists Use Theories and Models to Understand Economic Issues”, and Chapter 2, section 2.3 “Confronting Objections to the Economic Approach”", note:"Read them after this lesson. Section 1.3 explains theories and models and introduces the circular flow diagram, which Unit 11 uses. Section 2.3 explains positive and normative statements."}
+    {book:"osecon", where:"Chapter 1 “Welcome to Economics!”, section 1.3 “How Economists Use Theories and Models to Understand Economic Issues”, and Chapter 2, section 2.3 “Confronting Objections to the Economic Approach”", note:"Read them after this lesson. Section 1.3 explains theories and models and introduces the circular flow diagram, which Unit 15 uses. Section 2.3 explains positive and normative statements."}
    ]
   },
   /* ===================== LESSON 10 · Evidence: causes and natural experiments ===================== */
@@ -1144,7 +1144,7 @@ ICA.addUnit({
     ]},
     {h:"Data has limits too", body:[
       "**A note on Your turn 2.** Good answers say whether the evidence is a correlation or a test, name one possible third factor, and suggest a comparison group.",
-      "Even good data has limits. Surveys miss some people, such as those without a fixed address. People may misremember or hide their incomes. Much work, such as unpaid care or informal trade, isn’t recorded at all. Official figures are often revised as more information arrives. Unit 11 looks closely at how economic statistics are made and revised.",
+      "Even good data has limits. Surveys miss some people, such as those without a fixed address. People may misremember or hide their incomes. Much work, such as unpaid care or informal trade, isn’t recorded at all. Official figures are often revised as more information arrives. Unit 15 looks closely at how economic statistics are made and revised.",
       "So economists usually look for several kinds of evidence that point the same way: experiments, natural experiments, careful comparisons and theory. When they agree, confidence grows. When they disagree, as in the Mariel case, the debate continues, and that is normal in research."
     ]},
     {h:"Common misconceptions", body:[
@@ -1238,8 +1238,8 @@ ICA.addUnit({
     {h:"Market economies: prices decide", body:[
       "In a [[market-economy|market economy]], the three questions are answered mostly by the choices of households and private firms, buying and selling in markets. Prices rise when people want more of something than is available, and fall when there is too much. Firms make what they can sell at a profit.",
       "Adam Smith described how this can work without anyone being in charge. In *The Wealth of Nations* (1776), he wrote a famous sentence: “It is not from the benevolence of the butcher, the brewer, or the baker, that we expect our dinner, but from their regard to their own interest.” *Benevolence* means kindness. Each trader serves others in order to earn a living. Smith used the image of an [[invisible-hand|“invisible hand”]] only once in that book, but it has become a common name for this idea.",
-      {ex:"**Event:** A disease destroys much of the banana harvest in one region.\n\n**Step 1. Prices signal.** Banana prices rise in that region’s shops.\n**Step 2. Buyers respond.** Some people buy fewer bananas and more apples or mangoes.\n**Step 3. Sellers respond.** Traders bring bananas from other regions, where they now sell for more.\n**Step 4. Farmers respond.** Some farmers plant more bananas, or resistant varieties.\n\nNo planner ordered any of this. The price change spread the information and the incentive. Unit 10 looks at how prices form, step by step.", label:"Example: how a price coordinates choices"},
-      "Markets have well-known weaknesses too. They can leave out people with little money. They can ignore harm to others, such as pollution. Some goods, like street lighting, are hard to sell in markets at all. Economists call these problems [[market-failure|market failures]]. Unit 10 studies them."
+      {ex:"**Event:** A disease destroys much of the banana harvest in one region.\n\n**Step 1. Prices signal.** Banana prices rise in that region’s shops.\n**Step 2. Buyers respond.** Some people buy fewer bananas and more apples or mangoes.\n**Step 3. Sellers respond.** Traders bring bananas from other regions, where they now sell for more.\n**Step 4. Farmers respond.** Some farmers plant more bananas, or resistant varieties.\n\nNo planner ordered any of this. The price change spread the information and the incentive. Unit 14 looks at how prices form, step by step.", label:"Example: how a price coordinates choices"},
+      "Markets have well-known weaknesses too. They can leave out people with little money. They can ignore harm to others, such as pollution. Some goods, like street lighting, are hard to sell in markets at all. Economists call these problems [[market-failure|market failures]]. Unit 14 studies them."
     ]},
     {h:"Mixed economies: the real world", body:[
       "Every real economy today is a [[mixed-economy|mixed economy]]. It combines markets with government plans, rules, services and some public ownership. In Units 1 to 4 you met [[capitalism]] and [[socialism]] as ideas. Real countries mix elements of both, in very different amounts.",
@@ -1329,7 +1329,7 @@ ICA.addUnit({
      "Describe the main ideas of eight thinkers, from Adam Smith in 1776 to Elinor Ostrom in 1990",
      "Link each thinker’s ideas to the problems of their time",
      "Present each thinker fairly, with a main criticism, without treating any school as simply right",
-     "Explain how this unit’s toolkit prepares you for Unit 10 on markets"
+     "Explain how this unit’s toolkit prepares you for Unit 14 on markets"
    ],
    learn:[
     {h:"Why the history of ideas matters", body:[
@@ -1353,12 +1353,12 @@ ICA.addUnit({
     {h:"Keynes and Hayek: the Great Depression and after", body:[
       "**John Maynard Keynes** (1883–1946) was a British economist. During the Great Depression of the 1930s, unemployment in many countries stayed very high for years. In *The General Theory of Employment, Interest and Money* (1936), Keynes argued that an economy can stay stuck with high unemployment when total spending is too low. In such times, he said, governments should spend more and borrow, to support demand. His ideas, known as [[keynesian-economics|Keynesian economics]], shaped policy in many countries after 1945. He also helped design the international money system agreed at Bretton Woods in 1944. A famous line of his, from 1923, makes a point about policy: “In the long run we are all dead.”",
       "**Friedrich Hayek** (1899–1992) was an Austrian-born economist who worked in London, then in the United States and later in Germany. He argued with Keynes in the 1930s about the causes of slumps. In *The Road to Serfdom* (1944) he warned that central planning could endanger political freedom. In “The Use of Knowledge in Society” (1945) he set out the knowledge problem you met in Lesson 11. He saw markets as a [[spontaneous-order|spontaneous order]]: a pattern that no one designed, which emerges from many people’s choices. He shared the Nobel prize in economics in 1974.",
-      "Critics of Keynes argue that government borrowing can pile up debt, and that spending in slumps is hard to stop in good times. Critics of Hayek argue that he underrated market failures. They also say that planning did not lead to loss of freedom in democracies with large welfare states. Unit 12 returns to the debate about government spending."
+      "Critics of Keynes argue that government borrowing can pile up debt, and that spending in slumps is hard to stop in good times. Critics of Hayek argue that he underrated market failures. They also say that planning did not lead to loss of freedom in democracies with large welfare states. Unit 16 returns to the debate about government spending."
     ]},
     {h:"Milton Friedman: money and markets", body:[
       "**Milton Friedman** (1912–2006) was an American economist at the University of Chicago. With Anna Schwartz he wrote *A Monetary History of the United States, 1867–1960* (1963). They argued that the US central bank let the amount of money in the economy shrink sharply in the early 1930s, which made the Great Depression much worse.",
       "Friedman argued that rising prices in general, or inflation, come mainly from too much money being created. This view, known as [[monetarism]], gained influence in the 1970s and 1980s, when many countries had high inflation. In *Capitalism and Freedom* (1962) he argued for a smaller role for government. He received the Nobel prize in economics in 1976. You also met his 1953 view on models in Lesson 9.",
-      "Critics argue that the link between the amount of money and inflation became much weaker from the 1980s on, so central banks stopped targeting money growth. Others criticize his support for markets in areas such as health and education. Unit 12 explains how central banks work today."
+      "Critics argue that the link between the amount of money and inflation became much weaker from the 1980s on, so central banks stopped targeting money growth. Others criticize his support for markets in areas such as health and education. Unit 16 explains how central banks work today."
     ]},
     {h:"Amartya Sen and Elinor Ostrom: widening the questions", body:[
       "{{amartya-sen|Amartya Sen}} (born 1933, in India) asked what poverty and well-being really mean. As a boy he saw the Bengal famine of 1943. In *Poverty and Famines* (1981) he argued that famines can happen even when there is enough food overall. They happen when some groups lose the means to get food, for example when their wages collapse. In *Development as Freedom* (1999) he argued that development should be judged by people’s real freedoms, or [[capability|capabilities]], as well as by income. He received the Nobel prize in economics in 1998 “for his contributions to welfare economics”.",
@@ -1366,16 +1366,16 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 400"><path class="d-ink" d="M60 20L60 388" fill="none" stroke-width="2.5"/><circle class="d-inkf" cx="60" cy="34" r="6"/><text x="74" y="30">1776 Adam Smith</text><text class="s" x="74" y="46">division of labor, markets</text><circle class="d-inkf" cx="60" cy="78" r="6"/><text x="74" y="74">1817 David Ricardo</text><text class="s" x="74" y="90">comparative advantage</text><circle class="d-inkf" cx="60" cy="122" r="6"/><text x="74" y="118">1867 Karl Marx</text><text class="s" x="74" y="134">critique of capitalism</text><circle class="d-inkf" cx="60" cy="166" r="6"/><text x="74" y="162">1936 John Maynard Keynes</text><text class="s" x="74" y="178">spending and slumps</text><circle class="d-inkf" cx="60" cy="210" r="6"/><text x="74" y="206">1944–45 Friedrich Hayek</text><text class="s" x="74" y="222">knowledge and prices</text><circle class="d-inkf" cx="60" cy="254" r="6"/><text x="74" y="250">1962–63 Milton Friedman</text><text class="s" x="74" y="266">money and inflation</text><circle class="d-inkf" cx="60" cy="298" r="6"/><text x="74" y="294">1981–99 Amartya Sen</text><text class="s" x="74" y="310">famines, capabilities</text><circle class="d-inkf" cx="60" cy="342" r="6"/><text x="74" y="338">1990 Elinor Ostrom</text><text class="s" x="74" y="354">governing the commons</text><text class="s" x="74" y="384">Years of key works</text></svg>', alt:"A vertical timeline of key works. Adam Smith in 1776: division of labor and markets. David Ricardo in 1817: comparative advantage. Karl Marx in 1867: a critique of capitalism. John Maynard Keynes in 1936: spending and slumps. Friedrich Hayek in 1944 and 1945: knowledge and prices. Milton Friedman in 1962 and 1963: money and inflation. Amartya Sen from 1981 to 1999: famines and capabilities. Elinor Ostrom in 1990: governing the commons.", cap:"Eight thinkers and the years of their key works. Each answered questions of their own time."}
     ]},
     {h:"Many voices, no single winner", body:[
-      "These eight are only a small part of the story. Economists from every region have shaped the field. Examples include the Argentine economist {{raul-prebisch|Raúl Prebisch}} on trade and development, the Caribbean economist W. Arthur Lewis on how poorer economies grow, and the many researchers working today in universities and central banks on every continent. International Studies, Unit 15 meets several of them.",
+      "These eight are only a small part of the story. Economists from every region have shaped the field. Examples include the Argentine economist {{raul-prebisch|Raúl Prebisch}} on trade and development, the Caribbean economist W. Arthur Lewis on how poorer economies grow, and the many researchers working today in universities and central banks on every continent. International Studies, Unit 16 meets several of them.",
       {table:[["Thinker","Main worry","Main answer"],["Smith","How do nations grow rich?","Division of labor, trade and competition, with a role for government"],["Marx","Why are workers poor in rich economies?","Capitalism exploits workers and will be replaced"],["Keynes","Why can unemployment last for years?","Too little total spending; government can help"],["Hayek","Can planners run an economy?","No: knowledge is spread out; prices coordinate it"],["Friedman","What causes inflation?","Mainly too much money; keep government limited"],["Sen","What is poverty really?","A lack of real freedoms, as well as of income"],["Ostrom","Must shared resources be ruined?","No: communities can govern them with good rules"]]},
       {ex:"**Statement:** “Keynes proved that governments should always spend more.”\n\n**Step 1. What did the thinker argue?** Keynes argued for more spending when an economy is stuck with high unemployment, not always.\n**Step 2. Is the claim positive or normative?** “Should” makes it normative, so “proved” is the wrong word.\n**Step 3. What do critics say?** Debt can pile up, and spending is hard to stop in good times.\n**Step 4. Fair version:** “Keynes argued that in deep slumps, governments should support spending. Others disagree about when and how much.”", label:"Example: summarizing a thinker fairly"},
       {h:"Your turn"},
       "Choose one thinker from this lesson. In your notes, write their main idea in one sentence, the problem of their time that it answered, and one criticism. Then write one sentence that a supporter might say in reply."
     ]},
-    {h:"What comes next: Unit 10, markets", body:[
+    {h:"What comes next: Unit 14, markets", body:[
       "**A note on Your turn.** A good answer is short and fair. For example: “Ostrom showed that communities can manage shared resources with their own rules. She answered the fear that commons are always overused. Critics note that her cases worked best in small, stable groups. A supporter might reply that her design principles have since been used in larger systems too.”",
       "You now have the economist’s toolkit. Scarcity makes every choice a trade-off. Opportunity cost names what you give up. Marginal thinking asks about the next step. Incentives predict how people respond. Discounting compares now and later. Comparative advantage explains trade, and the PPF shows a society’s choices. Models, evidence and the positive–normative distinction help you think clearly about all of it.",
-      "Unit 10 puts these tools to work in **markets**. You will see how demand and supply set prices, why a frost or a new tax changes them, and what happens when governments set prices by law. Then come firms and competition, wages, and the cases where markets fail: pollution, public goods, missing information. You will also meet behavioral economics, which studies how real choices differ from the models in this unit."
+      "Unit 14 puts these tools to work in **markets**. You will see how demand and supply set prices, why a frost or a new tax changes them, and what happens when governments set prices by law. Then come firms and competition, wages, and the cases where markets fail: pollution, public goods, missing information. You will also meet behavioral economics, which studies how real choices differ from the models in this unit."
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Adam Smith said governments should do nothing.","He saw duties for government, including defense, justice, public works and education."],["Keynes wanted governments to spend more at all times.","He argued for spending to support demand in slumps with high unemployment."],["One school of economics has been proved right.","Schools answer different questions and disagree about evidence and values."],["The history of economics is only about Europe and the United States.","Thinkers from every region have shaped it, and research happens on every continent."],["Shared resources are always ruined.","Ostrom found many communities that manage commons well over long periods."]]}
@@ -1440,7 +1440,7 @@ ICA.addUnit({
      {t:"Look back and look ahead", how:[
        "Look at the economic question you wrote down in Lesson 1.",
        "Write which tools from this unit help with it. Look back at the list of tools in the last part of this lesson.",
-       "Write what you still need to know. Keep the note for Units 10 to 12."
+       "Write what you still need to know. Keep the note for Units 14 to 16."
      ], write:"My question… tools that help… what I still need to know…"}
     ],
     proof:"One current debate linked to a thinker, with a reply from another school. A five-sentence fair profile of one thinker. Your Lesson 1 question with the tools that help answer it."
@@ -1535,7 +1535,7 @@ ICA.addUnit({
      pro:[
       "Lionel Robbins’s 1932 *Essay on the Nature and Significance of Economic Science* defined economics as the study of behavior as a relationship between ends and scarce means with alternative uses. The definition made economics a study of choice in general, rather than of wealth or money. Critics have argued that it is too broad, and that it leaves out power, institutions and history. Sociologists and political economists often prefer definitions that start from how societies provision themselves.",
       "Opportunity cost is easy to state and hard to measure. The next best alternative may be uncertain, or valued differently by different people. Time costs vary with circumstances: an hour costs more for someone with many offers of paid work. In cost-benefit analysis of public projects, analysts try to value forgone alternatives with “shadow prices”, which involve judgment.",
-      "The sunk-cost rule is normative advice for clear decisions. Behavioral research finds that people often keep investing because of past spending (the sunk-cost fallacy). Some argue that this can sometimes protect reputations or commitments. Unit 10 meets behavioral economics.",
+      "The sunk-cost rule is normative advice for clear decisions. Behavioral research finds that people often keep investing because of past spending (the sunk-cost fallacy). Some argue that this can sometimes protect reputations or commitments. Unit 14 meets behavioral economics.",
       "Scarcity is different from a shortage. A shortage is a gap between the amount people want to buy and the amount for sale at a given price. It can disappear when prices or supply change. Scarcity can’t."
      ]
     },
@@ -1562,7 +1562,7 @@ ICA.addUnit({
      ],
      pro:[
       "Adam Smith described the water–diamond contrast in *The Wealth of Nations* (1776): “Nothing is more useful than water: but it will purchase scarce anything.” Theories of value based on the marginal unit were developed independently in the early 1870s by William Stanley Jevons, Carl Menger and Léon Walras, a shift historians call the marginal revolution. It led to the “neoclassical” economics taught in most textbooks today.",
-      "In competitive markets, firms produce where price equals marginal cost, and consumers buy until the marginal benefit equals the price. Unit 10 develops this with supply and demand. In public policy, “marginal” thinking appears as cost-benefit analysis of the next project, and as the idea that a tax should be judged by its effect on the next unit of work or spending.",
+      "In competitive markets, firms produce where price equals marginal cost, and consumers buy until the marginal benefit equals the price. Unit 14 develops this with supply and demand. In public policy, “marginal” thinking appears as cost-benefit analysis of the next project, and as the idea that a tax should be judged by its effect on the next unit of work or spending.",
       "Critics note that marginal analysis works best for small, smooth changes. Big, lumpy choices (migrating, building a dam) don’t fit as neatly, and real decisions often follow habits or rules of thumb. Behavioral economics studies these departures.",
       "Measurement is another limit. Firms rarely know their exact marginal cost or marginal revenue. In practice they test small changes, such as one extra opening hour for a month, and watch what happens. Economists see this trial and error as marginal thinking done with real data."
      ]
@@ -1590,7 +1590,7 @@ ICA.addUnit({
       "When a measure becomes a target, it tends to stop being a good measure: Goodhart’s law, named after the economist Charles Goodhart. It applies to test scores, hospital waiting times and sales targets. Common fixes are to measure several things, audit a sample by hand, and change targets over time.",
       "The day-care result is a classic example of “crowding out”: an external reward weakens an internal or social motive. Research on this is mixed. Some studies find that payments reduce volunteering or blood donation; others find little effect or the opposite. The size of the payment, how it is framed, and the existing social norms all matter.",
       "The story of Indian cobras and a bounty, often called the “cobra effect”, is widely told but poorly documented. The Hanoi rat case is better documented in archives, which is why this unit uses it.",
-      "Economists debate how far to rely on money incentives versus rules, information and social norms. Unit 10 continues the discussion with taxes on harmful activities and the debate about “nudges”.",
+      "Economists debate how far to rely on money incentives versus rules, information and social norms. Unit 14 continues the discussion with taxes on harmful activities and the debate about “nudges”.",
       "When you read about a new policy, look for evidence from a pilot or a comparison group (Lesson 10). Reports that only count the target number, such as tails, arrests or calls handled, may hide what happened to the real goal."
      ]
     },
@@ -1608,7 +1608,7 @@ ICA.addUnit({
       {key:"To compare now and later, bring both to the same point in time: grow today’s money forward, or discount future money back."}
      ],
      builder:[
-      "Forward: multiply by (1 + rate) for each year. At 5%, 1,000 becomes 1,050 after one year and 1,102.50 after two. The second year earns interest on the first year’s interest too (compound interest, Unit 12).",
+      "Forward: multiply by (1 + rate) for each year. At 5%, 1,000 becomes 1,050 after one year and 1,102.50 after two. The second year earns interest on the first year’s interest too (compound interest, Unit 16).",
       "Backward: divide by (1 + rate) for each year.",
       {table:[["1,000 received in…","Present value at 5%","At 1%"],["1 year","952","990"],["10 years","614","905"],["50 years","87","608"]]},
       "The table shows why the choice of discount rate matters so much for long-term projects such as flood defenses, forests or climate policy. A higher rate makes distant benefits look small.",
@@ -1619,8 +1619,8 @@ ICA.addUnit({
      pro:[
       "For climate policy, the discount rate has been one of the most debated choices in economics. The 2006 *Stern Review*, prepared for the UK government by Nicholas Stern, used a very low rate and recommended strong early action. William Nordhaus and others argued for a higher rate based on observed market returns, which supported a more gradual path. The disagreement mixes positive questions (future growth, returns on capital) with normative ones (how to weigh the well-being of future generations).",
       "Many governments publish official discount rates for appraising public projects, and some use lower rates for effects far in the future. If you read a cost-benefit study, look for the rate used and whether results are shown at other rates.",
-      "Behavioral research finds “present bias”: people give extra weight to now compared with any later date, so plans made for “next month” are often put off again. Pension rules that enroll workers by default are one response; Unit 10 discusses the debate about such nudges.",
-      "Inflation matters too. If prices are expected to rise, a lender will ask for a higher interest rate to protect what the money can buy. Economists separate the interest rate you see (nominal) from the rate after inflation (real). Unit 12 explains this difference with examples."
+      "Behavioral research finds “present bias”: people give extra weight to now compared with any later date, so plans made for “next month” are often put off again. Pension rules that enroll workers by default are one response; Unit 14 discusses the debate about such nudges.",
+      "Inflation matters too. If prices are expected to rise, a lender will ask for a higher interest rate to protect what the money can buy. Economists separate the interest rate you see (nominal) from the rate after inflation (real). Unit 16 explains this difference with examples."
      ]
     },
     related:["scarcity-and-choice","economic-models-and-evidence"],
@@ -1698,7 +1698,7 @@ ICA.addUnit({
       "Ricardo also wrote on money and on taxes, and he later sat in the British Parliament, where he spoke for freer trade. The Corn Laws were finally repealed in 1846, more than twenty years after his death. Economists still use his England and Portugal example to teach the idea."
      ],
      pro:[
-      "Comparative advantage is still the starting point for the economics of trade (Unit 7 and International Studies, Unit 14). Later economists extended it: the Heckscher–Ohlin model explains comparative advantage by differences in resources such as land and labor, and newer models add economies of scale.",
+      "Comparative advantage is still the starting point for the economics of trade (Unit 23 and International Studies, Unit 14). Later economists extended it: the Heckscher–Ohlin model explains comparative advantage by differences in resources such as land and labor, and newer models add economies of scale.",
       "Criticisms: the simple model assumes workers can move easily between industries and that trade stays balanced. In reality, adjustment can be slow and painful for some workers and towns. Some economists argue that comparative advantage can be built through policy, which supports arguments for protecting young industries; others say such protection usually costs more than it brings.",
       "Ricardo’s example has also been read historically: the 1703 trade treaty between England and Portugal shaped the wine and cloth trade, and some historians argue the gains were shared unequally.",
       "**Rent and distribution.** Ricardo’s theory of rent asked who gains as an economy grows. He argued that, with the Corn Laws keeping grain prices high, landowners would take a growing share of income, at the expense of profits and growth. His focus on how income is divided between landowners, workers and owners of capital influenced later economists, including Marx. Today, economists still use the word “rent” for income that comes from owning something scarce, beyond what is needed to bring it into use."
@@ -1719,14 +1719,14 @@ ICA.addUnit({
      ],
      builder:[
       "**Key works.** *The Economic Consequences of the Peace* (1919) criticized the harsh reparations imposed on Germany after the First World War. *A Tract on Monetary Reform* (1923). *The General Theory* (1936).",
-      "**Key ideas.** Total spending (aggregate demand, Unit 11) can be too low for full employment; wages and prices may not fall fast enough to fix this; government spending and lower interest rates can help in slumps.",
+      "**Key ideas.** Total spending (aggregate demand, Unit 15) can be too low for full employment; wages and prices may not fall fast enough to fix this; government spending and lower interest rates can help in slumps.",
       "**Influence.** Keynesian economics shaped policy in many countries after 1945. Keynes helped design the international money system agreed at Bretton Woods in 1944, which created the IMF and the World Bank. Many governments used Keynesian arguments again after the 2008 financial crisis and during the COVID-19 pandemic.",
       "**The paradox of thrift.** Keynes pointed out that if every household saves more at the same time in a slump, total spending falls, incomes fall, and total saving may not rise at all. What is sensible for one family can be harmful when everyone does it together. This is one reason economists separate micro from macro questions.",
       "**How to use it.** When you hear a call for more public spending in a downturn, or for cuts, ask whether the economy has many unused resources (Lesson 8). Keynes’s argument is strongest when it does."
      ],
      pro:[
       "**Debates.** In the 1930s Keynes debated Friedrich Hayek about the causes of slumps. In the 1970s, high inflation together with high unemployment challenged simple Keynesian models and helped Milton Friedman’s monetarism gain ground. Modern “New Keynesian” models combine Keynes’s focus on demand with ideas from his critics.",
-      "**Critiques.** Critics argue that government borrowing can pile up debt, that spending programs are hard to end in good times, and that timing is difficult: help may arrive after the slump is over. Supporters reply that the costs of long unemployment are larger. Unit 12 looks at fiscal policy and this debate.",
+      "**Critiques.** Critics argue that government borrowing can pile up debt, that spending programs are hard to end in good times, and that timing is difficult: help may arrive after the slump is over. Supporters reply that the costs of long unemployment are larger. Unit 16 looks at fiscal policy and this debate.",
       "Keynes died in 1946, before the economics prize in memory of Alfred Nobel was first awarded (1969).",
       "**Fair reading.** Keynes did not argue for permanent deficits or for government to run industry. He argued that in good times governments could save, and that the aim was to keep total spending close to what the economy can produce. Later “Keynesian” policies sometimes went further than he did, and critics and supporters both use his name for positions he never held. Historians also stress that Keynes changed his views over time, as new evidence and new problems appeared, and that he worked closely with governments as an adviser as well as writing theory."
      ]
@@ -1755,7 +1755,7 @@ ICA.addUnit({
       "**Influence.** Hayek’s ideas gained influence from the 1970s, when many governments reduced their role in the economy. The knowledge problem is widely accepted by economists of many schools as a real challenge for central planning.",
       "**Critiques.** Critics argue that Hayek underrated market failures such as pollution, information problems and long slumps. They also note that the path he feared, from planning to loss of freedom, did not happen in many democracies that built large welfare states. Others argue that modern data and computing change the planning debate, though this is disputed.",
       "**Fair reading.** Hayek did not oppose all government action. In *The Road to Serfdom* he accepted some social insurance and rules for markets; his concern was central direction of the economy.",
-      "**Legacy.** Hayek helped found the Mont Pelerin Society in 1947, a meeting place for economists and thinkers who supported markets. His ideas on knowledge also influenced later work on information in economics, which Unit 10 meets in its lesson on information problems. Economists of many schools now accept that information is costly and spread out, while disagreeing about what follows for policy. Hayek also wrote on law, on the history of ideas, and on how money is issued; in 1976 he even proposed that private banks could issue competing currencies."
+      "**Legacy.** Hayek helped found the Mont Pelerin Society in 1947, a meeting place for economists and thinkers who supported markets. His ideas on knowledge also influenced later work on information in economics, which Unit 14 meets in its lesson on information problems. Economists of many schools now accept that information is costly and spread out, while disagreeing about what follows for policy. Hayek also wrote on law, on the history of ideas, and on how money is issued; in 1976 he even proposed that private banks could issue competing currencies."
      ]
     },
     related:["john-maynard-keynes","milton-friedman","economic-systems"],
@@ -1773,13 +1773,13 @@ ICA.addUnit({
      ],
      builder:[
       "**Key works.** “The Methodology of Positive Economics” (1953); *Capitalism and Freedom* (1962); *A Monetary History of the United States* (1963, with Anna Schwartz); *Free to Choose* (1980, with Rose Friedman).",
-      "**Key ideas.** Monetarism: keep money growing at a steady rate. The idea that people’s spending depends on the income they expect over several years, more than on this year’s income. And the argument, made separately by Friedman and by Edmund Phelps, that governments can’t keep unemployment low for long by accepting higher inflation (Unit 11).",
+      "**Key ideas.** Monetarism: keep money growing at a steady rate. The idea that people’s spending depends on the income they expect over several years, more than on this year’s income. And the argument, made separately by Friedman and by Edmund Phelps, that governments can’t keep unemployment low for long by accepting higher inflation (Unit 15).",
       "**Influence.** His ideas gained ground in the 1970s and 1980s, when many countries had high inflation. Several central banks set targets for the growth of money for a time.",
       "**The Great Depression.** Friedman and Schwartz showed that the amount of money in the US economy fell by about a third between 1929 and 1933, as many banks failed. They argued that the central bank could have prevented this. Many central bankers later accepted this view and acted to support banks and the money supply in crises.",
-      "**How to use it.** When inflation is high, ask how fast money and credit have been growing, as well as what else is pushing prices up (Unit 11). Today most economists treat money growth as one signal among many, not as the only cause to watch."
+      "**How to use it.** When inflation is high, ask how fast money and credit have been growing, as well as what else is pushing prices up (Unit 15). Today most economists treat money growth as one signal among many, not as the only cause to watch."
      ],
      pro:[
-      "**Critiques.** From the 1980s, the link between measures of money and inflation became unstable in many countries, so central banks stopped targeting money growth and moved to targeting inflation and setting interest rates (Unit 12). Critics also question his support for markets in areas such as education and health. Supporters point to his influence on the fight against high inflation and on central banks’ focus on price stability.",
+      "**Critiques.** From the 1980s, the link between measures of money and inflation became unstable in many countries, so central banks stopped targeting money growth and moved to targeting inflation and setting interest rates (Unit 16). Critics also question his support for markets in areas such as education and health. Supporters point to his influence on the fight against high inflation and on central banks’ focus on price stability.",
       "**Method.** His 1953 essay argued that theories should be judged by their predictions, not by the realism of their assumptions; this remains debated (Lesson 9).",
       "**Fair reading.** Friedman also proposed a “negative income tax”, a payment to people with low incomes, as a simpler alternative to many separate welfare programs.",
       "**Public role.** Friedman wrote a popular magazine column and, with Rose Friedman, presented the television series *Free to Choose* (1980). He argued for ending military conscription in the United States and for school vouchers. Admirers see him as a defender of freedom and stable money; critics see his influence behind cuts to public services and rising inequality. Both views are common, and this primer doesn’t choose between them. His work on consumption, which won praise even from critics, is still taught in most macroeconomics courses."
@@ -1929,7 +1929,7 @@ ICA.addUnit({
      {t:"Writing notes in the margins of a book", why:"In economics, the margin means the next step from where you are now."}]},
    {id:"e2u13-q20", lesson:"e2u13-l4", level:1, q:"Which example shows **diminishing marginal utility**?", options:[
      {t:"A second umbrella is less useful to you than the first", ok:true, why:"Right. The extra satisfaction from one more umbrella is smaller than from the first."},
-     {t:"An umbrella’s price rises in the rainy season", why:"That is a change in price, which Unit 10 explains with supply and demand."},
+     {t:"An umbrella’s price rises in the rainy season", why:"That is a change in price, which Unit 14 explains with supply and demand."},
      {t:"An umbrella you bought last year can’t be returned to the shop for a refund", why:"That is about a sunk cost, not about extra satisfaction."},
      {t:"A factory makes more umbrellas with more workers", why:"That is about production, not about a buyer’s satisfaction."}]},
    {id:"e2u13-q21", lesson:"e2u13-l4", level:2, q:"A farmer’s harvest rises from 2,000 kg to 2,600 kg with one more worker, and to 2,900 kg with a second extra worker. Each worker costs as much as 250 kg of crop. How many extra workers should the farmer hire?", options:[
@@ -1988,7 +1988,7 @@ ICA.addUnit({
      {t:"It works out what a future amount is worth today", ok:true, why:"Right. Discounting moves an amount backward in time to its present value."},
      {t:"It lowers the price of a good during a sale in a shop", why:"That is the everyday meaning. In economics, discounting is about time."},
      {t:"It adds interest to savings", why:"Adding interest moves money forward. Discounting moves it backward."},
-     {t:"It removes inflation from prices", why:"Removing inflation is a different adjustment, taught in Unit 11."}]},
+     {t:"It removes inflation from prices", why:"Removing inflation is a different adjustment, taught in Unit 15."}]},
    {id:"e2u13-q32", lesson:"e2u13-l6", level:1, q:"In economics, what is **interest**?", options:[
      {t:"A tax on savings", why:"Taxes are paid to governments. Interest is paid by a borrower to a lender."},
      {t:"The price paid for using money now instead of later", ok:true, why:"Right. A borrower pays it; a saver or lender earns it."},
@@ -2019,7 +2019,7 @@ ICA.addUnit({
      {t:"Being able to make more of a good than someone else, using the same amount of time", why:"That is absolute advantage."},
      {t:"Being able to make a good at a lower opportunity cost than someone else", ok:true, why:"Right. Comparative advantage compares what each producer gives up."},
      {t:"Having lower wages than another country", why:"Wages can matter, but comparative advantage is defined by opportunity cost."},
-     {t:"Being the only producer of a good", why:"That is a monopoly, a topic in Unit 10."}]},
+     {t:"Being the only producer of a good", why:"That is a monopoly, a topic in Unit 14."}]},
    {id:"e2u13-q38", lesson:"e2u13-l7", level:1, q:"In Adam Smith’s pin factory (1776), about how many pins did ten specialized workers make in a day?", options:[
      {t:"About 48,000", ok:true, why:"Right. Smith wrote “upwards of forty-eight thousand pins in a day”, about 4,800 each."},
      {t:"About 200", why:"Smith said a worker alone could not make twenty, perhaps not one. Ten specialized workers made far more."},
@@ -2044,11 +2044,11 @@ ICA.addUnit({
      {t:"A rise in total income can hide losses for some groups, such as workers in industries that face new imports", ok:true, why:"Right. Total gains and individual losses can happen at the same time."},
      {t:"Trade never raises a country’s total income, so the rise in total income must have come from something else entirely", why:"Comparative advantage shows how trade can raise total output. The problem is about who gains."},
      {t:"Workers are never affected by trade", why:"Workers in industries facing new imports can be strongly affected."},
-     {t:"Total income can’t be measured", why:"It can be measured (Unit 11). The problem is jumping from the total to every worker."}]},
+     {t:"Total income can’t be measured", why:"It can be measured (Unit 15). The problem is jumping from the total to every worker."}]},
    /* ---- Lesson 8 (e2u13-l8) ---- */
    {id:"e2u13-q43", lesson:"e2u13-l8", level:1, q:"What does a **production possibilities frontier** show?", options:[
      {t:"The combinations of two goods an economy can make when it uses all its resources and current technology", ok:true, why:"Right. It is the society’s menu of what is possible."},
-     {t:"The prices of two goods in a market", why:"Prices come from supply and demand (Unit 10). The PPF shows what can be produced."},
+     {t:"The prices of two goods in a market", why:"Prices come from supply and demand (Unit 14). The PPF shows what can be produced."},
      {t:"What a society should produce", why:"It shows what is possible. Which point is best depends on values."},
      {t:"How much of each of two goods one person can afford to buy with a fixed weekly budget at today’s prices in the shops", why:"That is a budget constraint (Lesson 2)."}]},
    {id:"e2u13-q44", lesson:"e2u13-l8", level:1, q:"A point **inside** a country’s PPF means that…", options:[

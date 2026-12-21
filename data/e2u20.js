@@ -1,6 +1,6 @@
-/* Social Science Primers · Political Science primer Unit 16 (e2u20) · Rights, courts and the rule of law (Dec 2026: 12 lessons, one idea each) */
+/* Social Science Primers · Political Science primer Unit 20 (e2u20) · Rights, courts and the rule of law (Dec 2026: 12 lessons, one idea each) */
 ICA.addUnit({
-  id:"e2u20", track:"e2", n:16, title:"Rights, courts and the rule of law", icon:"⚖️",
+  id:"e2u20", track:"e2", n:20, title:"Rights, courts and the rule of law", icon:"⚖️",
   blurb:"How law limits power, one idea per lesson. Start with the rule of law and its opposite, rule by law. Then meet the kinds of rights, bills of rights, courts and judicial review, and the world’s legal traditions. Work through fair trials, equality law, free expression, privacy, corruption and states of emergency, always comparing several countries without judging them. The last lesson closes the Political Science primer.",
   goals:[
     "Explain the rule of law, tell it apart from rule by law, and describe how indexes try to measure it",
@@ -26,8 +26,8 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Where this unit fits", body:[
-      {lead:"This is the last unit of the Political Science primer (Units 13–16 of the Social Science Primers)."},
-      "Unit 13 asked what politics, power and [[legitimacy]] are. Unit 14 looked at constitutions and the parts of a government. Unit 15 looked at elections, parties and public opinion. This unit asks a different question: **what stops the people in power from doing whatever they like?**",
+      {lead:"This is the last unit of the Political Science primer (Units 17–20 of the Social Science Primers)."},
+      "Unit 17 asked what politics, power and [[legitimacy]] are. Unit 18 looked at constitutions and the parts of a government. Unit 19 looked at elections, parties and public opinion. This unit asks a different question: **what stops the people in power from doing whatever they like?**",
       "Much of the answer is law. Law sets limits on power. Courts apply those limits. Rights tell the state what it must not do to people, and sometimes what it must do for them. Other tools, such as audit offices and a free press, help people find out when the limits are broken.",
       "The unit has twelve lessons, one idea each:",
       {ol:[
@@ -74,7 +74,7 @@ ICA.addUnit({
       "Under rule by law, the people in power use law to govern others, but they don’t accept that law limits them. Laws may be passed in the proper way and printed in an official journal. Courts may hold trials. But the rulers can change the rules at any moment, ignore court rulings they dislike, or write laws that exempt themselves.",
       {fig:'<svg viewBox="0 0 340 380"><defs><marker id="e2u20-l1-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><text x="170" y="20" text-anchor="middle">Rule of law</text><rect class="d-sage" x="70" y="32" width="200" height="40" rx="8" stroke-width="2"/><text x="170" y="57" text-anchor="middle">The law</text><rect class="d-lup" x="20" y="112" width="130" height="40" rx="8" stroke-width="2"/><text x="85" y="137" text-anchor="middle">Rulers</text><rect class="d-lup" x="190" y="112" width="130" height="40" rx="8" stroke-width="2"/><text x="255" y="137" text-anchor="middle">Everyone else</text><path class="d-ink" d="M130 73L95 110" fill="none" stroke-width="2" marker-end="url(#e2u20-l1-a)"/><path class="d-ink" d="M210 73L245 110" fill="none" stroke-width="2" marker-end="url(#e2u20-l1-a)"/><text class="s" x="170" y="172" text-anchor="middle">The law binds both, and courts are independent.</text><line class="d-soft" x1="20" y1="190" x2="320" y2="190" stroke-width="1"/><text x="170" y="216" text-anchor="middle">Rule by law</text><rect class="d-rose" x="70" y="228" width="200" height="40" rx="8" stroke-width="2"/><text x="170" y="253" text-anchor="middle">Rulers</text><rect class="d-gold" x="70" y="290" width="200" height="34" rx="8" stroke-width="2"/><text x="170" y="312" text-anchor="middle">The law (a tool)</text><rect class="d-lup" x="70" y="342" width="200" height="30" rx="8" stroke-width="2"/><text x="170" y="362" text-anchor="middle">Everyone else</text><path class="d-ink" d="M170 269L170 288" fill="none" stroke-width="2" marker-end="url(#e2u20-l1-a)"/><path class="d-ink" d="M170 325L170 340" fill="none" stroke-width="2" marker-end="url(#e2u20-l1-a)"/></svg>', alt:"Two diagrams. Top, rule of law: a box labeled The law has arrows down to two boxes, Rulers and Everyone else. A note says the law binds both and courts are independent. Bottom, rule by law: Rulers at the top, then The law (a tool), then Everyone else. Arrows go down.", cap:"Under the rule of law, the law is above everyone. Under rule by law, the rulers stand above the law and use it on others."},
       "The difference is about **direction**. Under the rule of law, law points in every direction, including upward at the rulers. Under rule by law, it points only downward.",
-      "The two ideas are ends of a scale, not two boxes. Most real countries are somewhere between them, and a country can move along the scale. Unit 14 described [[democratic-backsliding|democratic backsliding]], in which elected leaders slowly weaken the courts and other checks. Weakening the rule of law is often part of that process."
+      "The two ideas are ends of a scale, not two boxes. Most real countries are somewhere between them, and a country can move along the scale. Unit 18 described [[democratic-backsliding|democratic backsliding]], in which elected leaders slowly weaken the courts and other checks. Weakening the rule of law is often part of that process."
     ]},
     {h:"An old idea from many places", body:[
       "The idea that rulers should be bound by law is very old, and it appears in many traditions.",
@@ -210,8 +210,8 @@ ICA.addUnit({
       {list:[
         "**Constitutional rights** are written into a country’s constitution, often in a [[bill-of-rights|bill of rights]] (Lesson 3).",
         "**Legal rights** come from ordinary laws, such as a right to a refund under a consumer law.",
-        "**[[human-rights|Human rights]]** are rights every person holds because they are human. International treaties set them out, and states agree to respect them. Units 5–8 introduced them.",
-        "**[[natural-rights|Natural rights]]** are a philosophical idea: rights that people hold by nature, before any government exists. John Locke’s rights to life, liberty and property are the best-known example (Unit 13)."
+        "**[[human-rights|Human rights]]** are rights every person holds because they are human. International treaties set them out, and states agree to respect them. Units 21–24 introduced them.",
+        "**[[natural-rights|Natural rights]]** are a philosophical idea: rights that people hold by nature, before any government exists. John Locke’s rights to life, liberty and property are the best-known example (Unit 17)."
       ]},
       "This lesson is mainly about rights inside states: the rights a constitution or law gives people against their own government. These often overlap with human rights, and many constitutions borrow their wording from human rights treaties."
     ]},
@@ -356,7 +356,7 @@ ICA.addUnit({
     {h:"Entrenched and statutory bills of rights", body:[
       "A second difference is **how hard a bill of rights is to change**.",
       {list:[
-        "An **entrenched** bill of rights is part of the constitution. To change it, you need a special procedure, such as a large majority in parliament or a vote of the people ([[constitutional-amendment|constitutional amendment]], Unit 14). Germany goes further. Article 79(3) of its Basic Law forbids any change to the principles in Article 1 (human dignity) and Article 20.",
+        "An **entrenched** bill of rights is part of the constitution. To change it, you need a special procedure, such as a large majority in parliament or a vote of the people ([[constitutional-amendment|constitutional amendment]], Unit 18). Germany goes further. Article 79(3) of its Basic Law forbids any change to the principles in Article 1 (human dignity) and Article 20.",
         "A **statutory** bill of rights is an ordinary law. Parliament can change it in the normal way. New Zealand’s Bill of Rights Act 1990 and the United Kingdom’s Human Rights Act 1998 are examples. The UK act brings the rights of the European Convention on Human Rights into UK law."
       ]},
       "Some countries have no national bill of rights. Australia is the best-known example among democracies; its constitution protects only a few rights directly. Three of its states and territories (the Australian Capital Territory, Victoria and Queensland) have passed their own human rights acts. Supporters of this approach argue that parliaments, elections and the common law protect rights well enough. Critics argue that rights are then too easy to remove."
@@ -453,7 +453,7 @@ ICA.addUnit({
    learn:[
     {h:"What courts do", body:[
       {lead:"Two neighbors argue about a fence. A shop owner is accused of stealing. A family says a government office refused their pension unlawfully. Each case ends up in a court."},
-      "Courts are the part of the state that **settles legal disputes** by applying the law to facts. Unit 14 called this the judicial branch, next to the [[legislature]] and the [[executive]]. Courts do four main jobs:",
+      "Courts are the part of the state that **settles legal disputes** by applying the law to facts. Unit 18 called this the judicial branch, next to the [[legislature]] and the [[executive]]. Courts do four main jobs:",
       {list:[
         "**Decide criminal cases.** The state accuses a person of a crime, and the court decides whether the person is guilty and what the penalty should be.",
         "**Settle civil disputes** between people or groups. These include broken deals, debts, accidents and family matters.",
@@ -1333,7 +1333,7 @@ ICA.addUnit({
       "**[[accountability|Accountability]]** means that people with power must explain their actions. Others can question them and make them face results. Political scientists describe three directions.",
       {fig:'<svg viewBox="0 0 340 400"><defs><marker id="e2u20-l11-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><text x="170" y="20" text-anchor="middle">Three directions of accountability</text><rect class="d-rose" x="100" y="34" width="140" height="50" rx="10" stroke-width="2"/><text x="170" y="56" text-anchor="middle">Government</text><text class="s" x="170" y="74" text-anchor="middle">officials, ministers</text><rect class="d-lup" x="14" y="150" width="120" height="66" rx="10" stroke-width="2"/><text x="74" y="174" text-anchor="middle">Courts, audit</text><text x="74" y="192" text-anchor="middle">office,</text><text x="74" y="208" text-anchor="middle">ombudsman</text><rect class="d-gold" x="206" y="150" width="120" height="66" rx="10" stroke-width="2"/><text x="266" y="174" text-anchor="middle">Free press,</text><text x="266" y="192" text-anchor="middle">civil society</text><rect class="d-sage" x="100" y="292" width="140" height="50" rx="10" stroke-width="2"/><text x="170" y="322" text-anchor="middle">Voters</text><path class="d-ink" d="M134 166L122 84" fill="none" stroke-width="2" marker-end="url(#e2u20-l11-a)"/><path class="d-ink" d="M206 166L218 84" fill="none" stroke-width="2" marker-end="url(#e2u20-l11-a)"/><path class="d-ink" d="M170 290L170 86" fill="none" stroke-width="2" marker-end="url(#e2u20-l11-a)"/><text class="s" x="74" y="236" text-anchor="middle">horizontal</text><text class="s" x="266" y="236" text-anchor="middle">diagonal</text><text class="s" x="178" y="270">vertical (elections)</text><text class="s" x="170" y="372" text-anchor="middle">Each arrow is a way to question</text><text class="s" x="170" y="388" text-anchor="middle">and check those in power.</text></svg>', alt:"Government at the top. An arrow from Voters at the bottom points straight up, labeled vertical (elections). From the left, courts, audit office and ombudsman point at the government, labeled horizontal. From the right, free press and civil society point at it, labeled diagonal.", cap:"Vertical, horizontal and diagonal accountability."},
       {list:[
-        "**Vertical accountability** runs from citizens to rulers, mainly through elections (Unit 15). Voters can remove leaders they think are corrupt.",
+        "**Vertical accountability** runs from citizens to rulers, mainly through elections (Unit 19). Voters can remove leaders they think are corrupt.",
         "**[[horizontal-accountability|Horizontal accountability]]** means state bodies checking other state bodies. Courts, parliaments, audit offices, ombudsmen and anti-corruption agencies all do this. The scholar Guillermo O’Donnell made the term well known in 1998. It is a way for the state to watch itself.",
         "**Diagonal (or social) accountability** comes from outside the state. It works through public pressure from journalists, citizens’ groups, and people who use information laws."
       ]},
@@ -1491,7 +1491,7 @@ ICA.addUnit({
     ]},
     {h:"A send-off for the Political Science primer", body:[
       "This is the last lesson of the Political Science primer. Thank you for working through it.",
-      "Look at how far you have come. In **Unit 13** you asked what politics is. You met power, authority and [[legitimacy]], the state, ideas about society and theories of justice. In **Unit 14** you saw how constitutions divide power. You compared unitary and federal states, parliaments and presidents, and the range from democracy to autocracy. In **Unit 15** you studied elections, parties, polls and protest, and you counted seats with real formulas. In this unit you saw how law limits power. You met rights, courts, legal traditions and fair trials. Then came equality, free speech, privacy, checks on power and emergencies.",
+      "Look at how far you have come. In **Unit 17** you asked what politics is. You met power, authority and [[legitimacy]], the state, ideas about society and theories of justice. In **Unit 18** you saw how constitutions divide power. You compared unitary and federal states, parliaments and presidents, and the range from democracy to autocracy. In **Unit 19** you studied elections, parties, polls and protest, and you counted seats with real formulas. In this unit you saw how law limits power. You met rights, courts, legal traditions and fair trials. Then came equality, free speech, privacy, checks on power and emergencies.",
       "You also practiced a way of thinking. Some habits are worth keeping every time you follow politics:",
       {list:[
         "**Ask who holds power, and who checks it.** Look for the courts, auditors, journalists and voters in every story.",
@@ -1501,7 +1501,7 @@ ICA.addUnit({
         "**Compare countries.** A rule that seems natural at home may look different next to two other countries’ choices.",
         "**Give every side its strongest case.** Before you disagree with a view, state it the way its supporters would."
       ]},
-      "**Where next?** To see these ideas at the global level, go to **International Studies, Units 9–13**. They cover world bodies such as the UN, international law, human rights in world politics, security and peace, and how the world is governed beyond states. Have you done the **Economics primer** yet (Units 9–12 of the Social Science Primers)? It explains the budgets, taxes and markets behind many political choices. And the **Geography and History primers** come next. They will add the places and the past that shape every political system you have studied.",
+      "**Where next?** The **International Relations primer** (Units 21–24 of the Social Science Primers) comes next in this track. It takes these ideas to the global level: states and power, the main theories, cooperation and law, and war and peace. Later, **International Studies, Units 9–13**, goes deeper into world bodies such as the UN, international law, human rights in world politics, security and peace, and how the world is governed beyond states. Have you done the **Economics primer** yet (Units 13–16)? It explains the budgets, taxes and markets behind many political choices.",
       "Politics can feel loud and divided. The tools you now have make it possible to follow it calmly: to ask good questions, read the sources, and understand people who see things differently. Keep using them."
     ]},
     {h:"Common misconceptions", body:[
@@ -1554,9 +1554,9 @@ ICA.addUnit({
        "Compare it with South Africa’s and Kenya’s rules in this lesson."
      ], write:"Constitution… Who declares it… How long first… Votes to extend… Can courts check it?… One difference from Kenya or South Africa…"},
      {t:"Plan your next steps", how:[
-       "Look back at your notes from Units 13–16.",
+       "Look back at your notes from Units 17–20.",
        "Write down the three ideas you found most useful, and one question you still have.",
-       "Choose your next unit. It could be International Studies, Units 9–13, or the Economics primer. Or wait for the Geography and History primers."
+       "Choose your next unit. It could be the International Relations primer (Units 21–24), which comes next, or International Studies, Units 9–13."
      ], write:"Three useful ideas… One open question… My next unit and why…"}
     ],
     proof:"Notes on one constitution’s emergency rules, compared with South Africa’s and Kenya’s. A short plan with three ideas, one question and your next unit."

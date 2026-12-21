@@ -1,2158 +1,1958 @@
-/* International Studies · Migration Studies Unit 2 (e2u10; moved from the Social Science Primers, Dec 2026) · Why people move (redone Dec 2026: 12 lessons, one idea each) */
+/* Social Science Primers · History Unit 2 (Unit 10) · Big changes: farming, cities and empires (Dec 2026: 12 lessons, one idea each) */
 ICA.addUnit({
-  id:"e2u10", track:"e4", n:25, title:"Why people move", icon:"🧭",
-  blurb:"The main theories of why people migrate, and why most people stay, one idea per lesson. Start with Ravenstein’s patterns and Lee’s push and pull. Then look at wages, households, jobs and world history, networks, and wanting versus being able to move. Finish with development and the migration hump, brain drain and brain gain, gender and care, environment and climate, and the legal line between trafficking and smuggling. One invented village is seen through every lens.",
+  id:"e2u10", track:"e2", n:10, title:"Big changes: farming, cities and empires", icon:"🏺",
+  blurb:"Twelve lessons on the biggest changes in the human past, up to about 1500 CE. Follow our species out of Africa, see farming begin in many places on its own, and weigh what it gave and what it cost. Meet the first cities, states and writing systems, the empires that held huge lands together, and the religions and trade routes that crossed them. Then study the Mongol Empire, scholarship in the Islamic world, the Black Death, and states in the Americas and Africa on their own terms.",
   goals:[
-    "Explain Ravenstein’s patterns and Lee’s model of push, pull, obstacles and personal factors, and give the main critiques of push–pull thinking",
-    "Compare four economic views of migration: wage gaps, household risk, employers’ demand and the world economy. Say what each one sees and misses",
-    "Explain how networks keep migration going, and how wanting and being able to move explain both moving and staying",
-    "Read the evidence on the migration hump and on brain drain and brain gain, and say what kind of evidence each claim needs",
-    "Explain how gender and the environment shape migration, why “climate refugee” is not a legal category, and how trafficking differs from smuggling"
+    "Describe how Homo sapiens spread and how farming began in several places on its own. Give dates as ranges and say where experts disagree",
+    "Explain what farming changed and what it cost, and how the first cities, states and writing systems appeared in several regions",
+    "Explain how early empires held together through roads, taxes, armies, officials, law and religion. Name who carried out their conquests",
+    "Describe how faiths, goods, ideas and diseases moved on the Silk Roads, by sea and across the Sahara. Explain the part the Mongol Empire played",
+    "Describe learning in the Islamic world, the Black Death, and states in the Americas and Africa before 1500. Use the unit’s big debates to test claims about the past"
   ],
   read:[
-    {book:"imis", where:"Chapter 3 “Migration Drivers: Why Do People Migrate?” (Mathias Czaika and Constantin Reinprecht), Chapter 18 “Gender and Migration” (Eleonore Kofman and Parvati Raghuram) and Chapter 19 “Migration and Development” (AKM Ahsan Ullah)", note:"Open-access chapters by migration researchers. Read each after the matching lesson: they are academic in tone, and the lessons build the background they assume. Reading time isn’t included in a lesson’s time estimate."},
-    {book:"wmr", where:"Chapter 1 “Report overview: migration during a time of increasing disruption and distortion”", note:"IOM’s 2026 overview of current global patterns, for real-world context to the theories in this unit."},
-    {book:"soc", where:"Chapter 20 “Population, Urbanization, and the Environment”, Section 20.1 “Demography and Population”", note:"A short, US-centered sociology introduction to migration, immigration and emigration, with a feature on migration crises at the US southern border (LibreTexts numbers it 20.2). It doesn’t cover migration theories; this unit does."}
+    {book:"owh1", where:"Chapter 2 “Early Humans”, Chapter 3 “Early Civilizations and Urban Societies”, Chapter 4, section 4.3 “The Persian Empire”, Chapter 5 “Asia in Ancient Times”, Chapter 7 “Experiencing the Roman Empire”, Chapter 8 “The Americas in Ancient Times”, Chapter 9 “Africa in Ancient Times”, Chapters 11, 12, 14, 15 and 16", note:"The free OpenStax world history textbook (2022). Read each section after the matching lesson. The lessons add newer research and the scholarly debates."}
   ],
   lessons:[
-  /* ===================== LESSON 1 · Ravenstein’s patterns ===================== */
-  {id:"e2u10-l1", title:"The first patterns: Ravenstein’s “laws”", minutes:80,
-   hook:{q:"In 1885 a geographer studied census records of where people in the United Kingdom were born and where they lived. What did he find most migrants had done?", options:["Crossed an ocean to another continent","Moved a short distance, often to a nearby town","Moved from cities out to villages","Moved abroad as whole families"], answer:1, reveal:"**Most had moved only a short distance.** E. G. Ravenstein found that short moves to a nearby town or county far outnumbered long journeys, and that people often moved in steps. That pattern still fits a great deal of migration today. This lesson looks at his “laws”, how he found them in census records, and which still fit today."},
+  /* ===================== LESSON 1 · Early humans and the spread of Homo sapiens ===================== */
+  {id:"e2u10-l1", title:"Early humans and the spread of Homo sapiens", minutes:85,
+   hook:{q:"Our species, *Homo sapiens*, first appears in the fossil record in Africa. According to the oldest fossils found so far, roughly how long ago was that?", options:["About 30,000 years ago","About 300,000 years ago","About 3 million years ago","About 6,000 years ago"], answer:1, reveal:"**About 300,000 years ago.** Fossils from Jebel Irhoud in Morocco, published in 2017, are dated to about that age. That is much older than writing (about 5,000 years) or farming (about 12,000 years). This lesson explains how scientists know this, how people spread across the world, and why the dates keep changing."},
    goals:[
-     "Explain why migration research uses several theories, not one",
-     "Describe how Ravenstein used census records of birthplace and residence",
-     "Calculate the share of newcomers who came from nearby",
-     "Name Ravenstein’s main patterns and say which still fit today"
+     "Say when and where *Homo sapiens* first appears, and why scientists give the date as “about” and as a range",
+     "Describe how people spread from Africa to every continent but Antarctica, with a range of dates for each step",
+     "Explain that our ancestors met and had children with Neanderthals and Denisovans, and what evidence shows it",
+     "Explain how new finds change these dates, and tell a settled fact from an open debate"
    ],
    learn:[
-    {h:"Why theories of migration?", body:[
-      {lead:"Ask ten people why someone moved and you may hear ten answers: a job, a wedding, a war, a scholarship, a drought, a dream. Theories of migration look for the patterns underneath."},
-      "In Unit 24 you met the people and the numbers. You saw who counts as a [[migrant]] and the difference between [[internal-migration|internal]] and international moves. You also met kinds of movement such as [[labour-migration|labor migration]] and [[forced-migration|forced migration]]. This unit asks the next question: **why** do people move, and why do most people, most of the time, stay where they are?",
-      "There is no single answer and no single theory. Each theory works like a lens. It brings some causes into sharp focus and leaves others blurry. Some look at individuals weighing up wages. Others look at families sharing risks, employers recruiting workers, or networks of friends. Still others look at empires and world markets, or at what people hope for and are able to do.",
-      "You will meet them roughly in the order they were developed, each with its main criticisms. None of them is “the right one”: researchers usually combine several.",
-      {ex:"To see the lenses side by side, this unit keeps returning to one place: **Riverbend**, a farming village of about 2,000 people, a day’s bus ride from the capital. Riverbend and its people are **invented**. They don’t stand for any real country. Their story is put together from patterns researchers have found in many places. Real cases from around the world come alongside.\n\n**Nadia** (68) farms and has lived in Riverbend all her life. Her son **Sami** (22) is restless. Her daughter **Lina** (34) has two children and is thinking about a job abroad. Her niece **Hana** (19) wants to train as a nurse. Next door, **Omar** (25) would like to leave but can’t see how.", label:"Our running example (invented)"},
-      {key:"No theory explains all migration. Each one answers a slightly different question, at a different scale: the person, the family, the labor market, the world economy."},
-      {h:"Your turn 1"},
-      "Think of three people you know of who moved: a relative, a friend, a neighbor or a character in a film. In your notes, write one short reason for each move. Then label each reason with the scale it belongs to: **the person**, **the family**, **jobs and employers**, or **wider links between places** (history, trade, a shared language). A model answer is at the start of the next part."
+    {h:"A finger bone in a Siberian cave", body:[
+      {lead:"In 2008, Russian archaeologists digging in Denisova Cave, in the Altai Mountains of Siberia, found a tiny piece of a finger bone."},
+      "It was very small. From its shape, nobody could tell what kind of human it came from.",
+      "A small sample went to Svante Pääbo’s laboratory in Leipzig, Germany, where researchers had learned to read DNA from very old bones. In 2010, the team, with the geneticist Johannes Krause, reported a surprise. The DNA matched neither our species nor the Neanderthals.",
+      "According to the researchers, the bone came from a child of a group of humans that no one had known about. They named the group after the cave: the **Denisovans**.",
+      "A whole branch of the human family had been found, not from a skull, but from DNA. This lesson shows how finds like this one keep changing what we know about our own species."
     ]},
-    {h:"How Ravenstein found his patterns", body:[
-      "**Answer to Your turn 1 (a model).** “My aunt moved to the city for a better-paid job” is mostly about the person (and wages). “My cousin went abroad so the family had money if the harvest failed” is about the family. “A hospital abroad recruited nurses from my town” is about employers. “Many people from my country go to one European country because they learned its language at school” is about wider links. Many moves need more than one label, and that is why there are several theories.",
-      "The first systematic attempt came from **Ernst Georg Ravenstein** (1834–1913), a German-born geographer who worked in London. In 1885 he published “The Laws of Migration” in the *Journal of the Statistical Society of London*. He used the 1881 census of the United Kingdom, which recorded where each person was born and where they were living.",
-      "A **[[census]]** counts every person in a country at one time. The 1881 census asked each person two things Ravenstein needed: where they were born, and where they lived on census night. If the two places were different, the person had moved at some time in their life. By counting how far apart the places were, he could see how far people had moved.",
-      {ex:"An invented market town has 1,000 residents on census night.\n\nBorn in the town:              600\nBorn in the same county:        250\nBorn elsewhere in the country:  130\nBorn abroad:                     20\n\nNewcomers (born outside the town): 250 + 130 + 20 = 400\nShare of newcomers from the same county:\n250 ÷ 400 × 100 = 62.5%\nShare of newcomers born abroad:\n20 ÷ 400 × 100 = 5%", label:"Example: reading birthplaces (invented numbers)", mono:true},
-      "Most newcomers in this town came from nearby. That is the kind of result Ravenstein found again and again. Notice what the method can’t show: it doesn’t tell you **when** someone moved, how many stops they made on the way, or whether they moved away and came back.",
-      {h:"Your turn 2"},
-      "Another invented town has 3,000 residents. Born in the town: 1,800. Born in a nearby county: 700. Born farther away in the country: 400. Born abroad: 100. In your notes, work out (a) how many newcomers there are, (b) the share of newcomers from a nearby county and (c) the share born abroad. Round to one decimal place. The answer is at the start of the next part.",
-      "Use a calculator, or open the Formula Lab practice sheet. If the sheet isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=700+400+100` and tap **Enter**. Expected: **1200**. In A2 type `=700/A1*100`, and in A3 type `=100/A1*100`. Tap **Back to the lesson** to return.",
-      {lab:"practice", t:"Formula Lab: Practice sheet"}
+    {h:"From Unit 9 to the deep past", body:[
+      {lead:"This unit covers a very long stretch of time: from the first humans of our species to about the year 1500 CE."},
+      "In Unit 9 you learned how historians work: sources, evidence and dates. You saw that the past and what we can know about it are not the same thing. This unit puts those tools to use on the biggest changes in human life. People began to farm. They built cities and invented writing. Empires rose, trade linked distant places, and diseases traveled along the same roads.",
+      "This first lesson goes back before writing. For this period there are no letters or chronicles. Everything we know comes from bones, stone tools, ancient DNA and the layers of earth where they were found. Researchers from several subjects work together: archaeology (the study of objects and sites people left), biology and genetics.",
+      "A note on dates. Very old dates are usually written as **years ago**, counted back from today. Later dates use **[[bce-ce|BCE]]** (before the Common Era) and **CE** (the Common Era), as Unit 9 explained. To change “years ago” into BCE, subtract about 2,000. So 12,000 years ago is about 10,000 BCE.",
+      {key:"For the deep past, every date is an estimate from physical evidence. That is why careful writers say “about” and give a range."}
     ]},
-    {h:"Ravenstein’s main patterns", body:[
-      "**Answer to Your turn 2.** (a) 700 + 400 + 100 = **1,200** newcomers. (b) 700 ÷ 1,200 × 100 = **58.3%** came from a nearby county. (c) 100 ÷ 1,200 × 100 = **8.3%** were born abroad. As in the example, most newcomers came from nearby.",
-      "A second paper with the same title followed in 1889, adding data from other countries. In it he accepted that bad laws, heavy taxes, a poor climate and unwelcoming surroundings all make people move. But he argued that none of them matched the wish of most people to better themselves in material terms.",
-      "He summed up the patterns as a set of “laws”. Later writers number them differently (often seven to eleven), but the main ones are these:",
-      {table:[["Ravenstein’s pattern","What it means"],["Most migrants move short distances","Moves to the next town or county far outnumber long journeys"],["Migration happens in steps","People move from village to town, and later from town to city"],["Long-distance migrants head for big centers","Those who travel far usually go to major cities of trade and industry"],["Every stream has a counter-stream","Each main flow produces a smaller flow back the other way"],["Country people move more than town people","People born in rural areas were more likely to move"],["Women move more over short distances","Women more often moved within the country; men more often went abroad"],["Migration grows with industry and transport","Railways, factories and trade made moving easier and more common"],["The economic motive comes first","Most people moved to better themselves materially"]]},
-      {fig:'<svg viewBox="0 0 340 196"><defs><marker id="e2u10-l1-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><text class="s" x="170" y="22" text-anchor="middle">Most moves are short, and many come in steps</text><rect class="d-sage" x="6" y="54" width="92" height="50" rx="10" stroke-width="2"/><text x="52" y="84" text-anchor="middle">Village</text><rect class="d-gold" x="124" y="54" width="92" height="50" rx="10" stroke-width="2"/><text x="170" y="84" text-anchor="middle">Town</text><rect class="d-lup" x="242" y="54" width="92" height="50" rx="10" stroke-width="2"/><text x="288" y="84" text-anchor="middle">City</text><path class="d-ink" d="M99 70L122 70" fill="none" stroke-width="2" marker-end="url(#e2u10-l1-b)"/><path class="d-ink" d="M217 70L240 70" fill="none" stroke-width="2" marker-end="url(#e2u10-l1-b)"/><text class="s" x="111" y="46" text-anchor="middle">step 1</text><text class="s" x="229" y="46" text-anchor="middle">step 2</text><path class="d-ink" d="M288 106C288 150 52 150 52 108" fill="none" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#e2u10-l1-b)"/><text class="s" x="170" y="168" text-anchor="middle">A smaller counter-stream flows back</text></svg>', alt:"Three boxes in a row: Village, Town and City. Arrows labeled step 1 and step 2 lead from village to town and from town to city. A dashed arrow curves back from city to village, labeled a smaller counter-stream flows back. The title says most moves are short, and many come in steps.", cap:"Step migration and a counter-stream: two of Ravenstein’s patterns."},
-      "Two of these patterns need a word. **[[step-migration|Step migration]]** means moving in stages, not in one long jump. A **[[counter-stream]]** is the smaller flow that goes the other way: people returning home, or others moving from the city to the countryside.",
-      {ex:"Sami doesn’t go straight to the capital. First he takes a job at a rice mill in the market town 30 km away. Two years later a friend tells him about work in the capital, and he moves again. That is Ravenstein’s [[step-migration|step migration]]. Meanwhile a few retired factory workers move back from the city to Riverbend: a small counter-stream.", label:"Riverbend"},
-      {key:"Ravenstein’s “laws” are patterns found in census data: most moves are short, many happen in steps, and every main flow has a smaller flow back."}
+    {h:"Our wider family", body:[
+      "Scientists use the word [[hominin]] for humans and our close relatives after our line split from the line of chimpanzees. Many hominin species lived over the last several million years. Most of them lived in Africa, and most of them are now extinct.",
+      "Some earlier species left Africa long before our own species existed. *Homo erectus*, for example, reached western Asia and eastern Asia more than a million years ago. Later, **Neanderthals** lived in Europe and western Asia, and a group called **Denisovans** lived in Asia. Denisovans are known mainly from their DNA and from a few bones and teeth.",
+      "So for most of the past, several kinds of human lived on Earth at the same time. Today only one remains: *[[homo-sapiens|Homo sapiens]]*, our own species.",
+      {tip:"The family tree of hominins looks more like a bush than a ladder. Species branched off and lived side by side. None of them was “trying” to become us."}
     ]},
-    {h:"Which patterns still fit today?", body:[
-      "Ravenstein called them “laws”, but they are **generalizations** from data, not laws of nature. Researchers still test them. Some fit well. Others fit less well, or only in some places.",
+    {h:"Where and when our species began", body:[
+      "For many years, the oldest known fossils of *Homo sapiens* came from Ethiopia and were about 195,000 years old. Then, in 2017, a team led by Jean-Jacques Hublin published new fossils from **Jebel Irhoud** in Morocco. Heated flint tools found with the bones were dated to about **300,000 years ago**.",
+      "This changed the picture in two ways. It pushed the date of our species back by about 100,000 years. It also suggested that our species did not start in one small place in East Africa. Instead, groups across much of Africa may have slowly developed the features we share today. Researchers call this a **pan-African** origin. Many scientists support it, but it is still discussed.",
+      {ex:"**Old view (before 2017):** the oldest *Homo sapiens* fossils were about 195,000 years old, from Ethiopia.\n**New evidence:** fossils from Jebel Irhoud, Morocco, dated to about 300,000 years ago.\n**What changed:** the start date moved back about 100,000 years, and the idea of one single “birthplace” became less likely.\n**What did not change:** Africa is still where our species began. Every new find so far supports that.", label:"Example: how one find changed a date"},
+      {key:"*Homo sapiens* appears in Africa about 300,000 years ago. The exact date and the exact places are still being studied."}
+    ]},
+    {h:"Spreading across the world", body:[
+      "For most of their history, people of our species lived only in Africa. Some groups reached nearby western Asia early, but these early groups seem to have left few descendants. The main movement that gave rise to most people living outside Africa today happened later. Scientists have long dated it to roughly **70,000 to 50,000 years ago**. A 2021 review of the fossil and genetic evidence placed it between about 60,000 and 40,000 years ago. Genetic studies published in 2024 suggest it happened no later than about 43,500 years ago.",
+      "From there, people reached every continent except Antarctica. They crossed seas, deserts and ice-age land bridges. Here are the main steps, each with the range scientists currently give.",
+      {fig:'<svg viewBox="0 0 340 392"><path class="d-soft" d="M30 18 L30 352" stroke-width="3"/><circle class="d-lup" cx="30" cy="24" r="8" stroke-width="2"/><text x="50" y="29">about 300,000 years ago</text><text class="s" x="50" y="46">Homo sapiens in Africa</text><circle class="d-lup" cx="30" cy="82" r="8" stroke-width="2"/><text x="50" y="87">about 70,000–45,000 ago</text><text class="s" x="50" y="104">main spread out of Africa</text><circle class="d-sage" cx="30" cy="140" r="8" stroke-width="2"/><text x="50" y="145">at least 50,000–45,000 ago</text><text class="s" x="50" y="162">Australia (some argue 65,000)</text><circle class="d-sage" cx="30" cy="198" r="8" stroke-width="2"/><text x="50" y="203">about 47,000 ago</text><text class="s" x="50" y="220">Neanderthal genes enter our line</text><circle class="d-gold" cx="30" cy="256" r="8" stroke-width="2"/><text x="50" y="261">at least 21,000 ago (debated)</text><text class="s" x="50" y="278">people in the Americas</text><circle class="d-gold" cx="30" cy="314" r="8" stroke-width="2"/><text x="50" y="319">about 1250–1300 CE</text><text class="s" x="50" y="336">Aotearoa New Zealand settled</text><text class="s" x="170" y="380" text-anchor="middle">Not to scale. Every date is a range.</text></svg>', alt:"A vertical timeline with six points. About 300,000 years ago, Homo sapiens in Africa. About 70,000 to 45,000 years ago, the main spread out of Africa. At least 50,000 to 45,000 years ago, people in Australia, with some researchers arguing for 65,000. About 47,000 years ago, Neanderthal genes enter our line. At least 21,000 years ago, people in the Americas, a debated date. About 1250 to 1300 CE, people settle Aotearoa New Zealand. A note says the timeline is not to scale and every date is a range.", cap:"Main steps in the spread of our species. New finds keep moving these dates."},
       {list:[
-        "**Short moves outnumber long ones.** This still fits. Far more people move within their own country than across borders (Unit 24). UN DESA counted about 304 million international migrants in mid-2024. A 2009 report by the UN Development Programme estimated that there were about 740 million internal migrants. Even this older figure is more than twice as many.",
-        "**Counter-streams.** This still fits. Return migration and moves back to smaller places are common in most countries.",
-        "**Steps.** This is harder to test. Ravenstein partly described a ripple: people near a growing town move into it, and people from farther away fill their places. That is different from one person moving in stages.",
-        "**Women move more over short distances.** This varies a lot by region and route. In some places today, women are the main long-distance migrants, for example in care and domestic work (Lesson 10).",
-        "**The economic motive comes first.** Work matters a great deal, but family, study and safety are also major reasons. Later lessons show that “wanting a better life” is only half the story: people also need the means to move."
+        "**Australia and New Guinea** (then joined as one landmass called Sahul): people arrived by boat at least 45,000 to 50,000 years ago. A team led by Chris Clarkson dated tools at Madjedbebe, in northern Australia, to about 65,000 years ago (2017). Other researchers question that date.",
+        "**The Americas**: people crossed from northeast Asia. Footprints at White Sands, New Mexico, are dated to 21,000 to 23,000 years ago. A second study in 2023 supported that age, but some archaeologists still debate it.",
+        "**The Pacific Islands**: the ancestors of Polynesians and other Pacific peoples crossed open ocean in voyaging canoes. They reached the last large islands, such as Aotearoa New Zealand, only about 1250–1300 CE."
       ]},
-      {h:"Your turn 3"},
-      "Read this invented table from a national survey. It shows where people who moved in the last five years went, by sex. Then write two sentences in your notes: does Ravenstein’s pattern “women move more over short distances; men more often go abroad” fit this country? Give the numbers that show it. The answer is at the start of the next part.",
-      {table:[["Moved to…","Women","Men"],["Same province","62%","48%"],["Another province","31%","40%"],["Abroad","7%","12%"]]}
+      "{{migration-in-history|International Studies, Unit 19}}, the first Migration Studies unit, tells more of this story. Here, the point is the time scale. People lived as foragers in every region they reached for tens of thousands of years before anyone farmed."
     ]},
-    {h:"Check Your turn 3", body:[
-      "**Answer to Your turn 3.** Yes, it fits this country. 62% of women who moved stayed in the same province, against 48% of men. 12% of men went abroad, against 7% of women. One country’s table can’t show that the pattern holds everywhere, though."
+    {h:"Meeting other humans", body:[
+      "When our ancestors left Africa, they met other kinds of human. Ancient DNA shows that they had children together. In 2010, a team led by Svante Pääbo published the first draft of the Neanderthal genome. It showed that people whose ancestors lived outside Africa carry a small share of Neanderthal DNA. Studies put it at about 1 to 2 percent.",
+      "A 2024 study of ancient genomes dated this mixing to about 50,000 to 43,500 years ago, probably over several thousand years. Some people in Asia and Oceania also carry DNA from Denisovans. People in Papua New Guinea and Aboriginal Australians carry more Denisovan DNA than most other groups.",
+      "Most of what we know about Denisovans still comes from DNA, starting with the finger bone from this lesson’s opening scene.",
+      "[[ancient-dna|Ancient DNA]] means genetic material taken from old bones or teeth. It has changed this field since about 2010. Pääbo received the Nobel Prize in Physiology or Medicine in 2022 for this work.",
+      {h:"One girl, two kinds of parent"},
+      "In 2018, the same research group reported another small bone from Denisova Cave. Its DNA showed something no one had seen before:",
+      {table:[["Question","What the researchers reported"],["Who was she?","A girl who was at least 13 years old when she died"],["When did she live?","Between about 120,000 and 80,000 years ago"],["Her mother","A Neanderthal"],["Her father","A Denisovan"],["What it shows","Different kinds of human met and had children together, as the DNA of people today also shows"]]},
+      {warn:"Be careful with words like “more advanced” or “less evolved”. Neanderthals made tools, used fire, buried some of their dead and made ornaments. Scientists no longer describe them as simple. Our species survived and theirs did not, but the reasons are still debated: climate, numbers, disease and competition have all been suggested."}
+    ]},
+    {h:"Life as foragers", body:[
+      "For almost all of human history, people lived as [[hunter-gatherer|hunter-gatherers]], also called **foragers**. They got food by gathering plants, fishing and hunting, not by farming. This long period is often called the [[paleolithic|Paleolithic]], or Old Stone Age. The name comes from Greek words meaning “old stone”, because stone tools survive well.",
+      "Foragers were not all the same. Some groups moved often, following animals and seasons. Others, near rich rivers or coasts, stayed in one place for much of the year. They made tools from stone, bone and wood. They used fire, sewed clothes, made shell beads and painted on cave walls. Cave paintings more than 40,000 years old are known from Indonesia, and cave art more than 30,000 years old from Europe. In South Africa, a pattern drawn with an ochre crayon in Blombos Cave is about 73,000 years old. Australia’s oldest dated rock painting, a kangaroo, is about 17,000 years old, and older art there has not yet been dated directly.",
+      {ex:"A researcher finds a burned hearth, fish bones, stone blades and shell beads in a rock shelter.\n**What the objects suggest:** people cooked here, ate fish and made tools on the spot.\n**What the beads suggest:** people used ornaments, which usually carry meaning, such as identity or status.\n**What the objects cannot tell us:** the language people spoke, their names or their beliefs.\n**How the date is found:** by testing the burned material and the layers around it, the methods from Unit 9.", label:"Example: reading a site without writing"},
+      "Many peoples kept foraging long after farming began elsewhere. Some still forage today, often next to farming and wage work. Foraging was not a “stage” that everyone left behind. It was, and is, one successful way to live."
+    ]},
+    {h:"Where you’ll see this: the deep past in your news feed", body:[
+      "Research on early humans reaches people in several everyday ways.",
+      {table:[["Where","What you see","What to remember"],["News headlines","“New find rewrites human history”","Usually one date or one place has moved. Check the range, and whether other experts agree."],["DNA-testing services","Some companies tell customers what share of their DNA came from Neanderthals","For people with ancestors outside Africa, studies put it at a small share. Each company’s figure is an estimate."],["Health news","Studies that link some stretches of DNA inherited from Neanderthals or Denisovans to health today","Genes from the deep past can still matter today."],["Museum websites","Natural history museums show fossils online, with the dates scientists give them","Look for “about” and for ranges, as this lesson taught."]]},
+      "The finger bone from Denisova Cave was once only a news story about a strange find. Today it is part of the human family tree in textbooks."
     ]},
     {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["Most migrants cross oceans to other continents.","Most moves are short, and most migrants stay inside their own country."],["Ravenstein’s laws are fixed laws of nature.","They are 19th-century generalizations from census data. Many still fit; some don’t."],["A census shows every move a person made.","A birthplace question shows only where someone started and where they are now. It misses steps and returns."],["If one city has many migrants from abroad, Ravenstein was wrong.","One place doesn’t disprove a general pattern. Look at the whole country’s data."]]}
+      {table:[["Misconception","Closer to the truth"],["Humans evolved from chimpanzees.","Humans and chimpanzees share a common ancestor that lived millions of years ago. Neither came from the other."],["Our species has always been the only kind of human.","For most of our history, Neanderthals, Denisovans and others lived at the same time. Many people today carry some of their DNA."],["The dates are fixed facts.","They are estimates from evidence. New finds have moved them several times, and some are debated."],["Early foragers were simple people waiting for farming.","They made complex tools, art and ornaments, crossed seas, and lived well in very different environments."]]}
     ]},
     {h:"Key terms", body:[
-      {terms:["ravensteins-laws","census","step-migration","counter-stream","migration"]}
+      {terms:["hominin","homo-sapiens","paleolithic","hunter-gatherer","ancient-dna"]}
     ]}
    ],
    try:[
-    {id:"e2u10-l1-x9", after:1, type:"number", q:"An invented town has 2,000 residents. 1,500 were born in the town, and 500 were born somewhere else. Of those 500 newcomers, 320 were born in the same county. What percentage of the newcomers came from the same county?", answer:64, tol:0, unit:"%", why:"Divide the newcomers from the same county by **all newcomers**, not by all residents: 320 ÷ 500 × 100 = **64%**. Most newcomers came from nearby, as Ravenstein would expect.", wrongs:[
-      {v:16, tol:0, why:"16% is 320 ÷ 2,000: you divided by all residents. The question asks about newcomers only, so divide by 500."},
-      {v:25, tol:0, why:"25% is 500 ÷ 2,000, the share of residents who are newcomers. The question asks what share of those newcomers came from the same county."},
-      {v:36, tol:0, why:"36% is the share of newcomers who came from **farther away** (180 ÷ 500). The question asks about the same county: 320 ÷ 500."}
-    ], hint2:"Newcomers from the same county ÷ all newcomers × 100."},
-    {id:"e2u10-l1-x10", after:1, type:"mcq", q:"Ravenstein compared where people were born with where they lived on census night. What could this method **not** show him?", options:[
-      {t:"How many stops a person made between birthplace and home", ok:true, why:"Right. The census records only two places: where someone started and where they are now. Steps in between, and moves away and back, don’t appear."},
-      {t:"Whether a person had moved at some time in their life", why:"It can show that: if the two places differ, the person moved."},
-      {t:"How far apart a person’s birthplace and home were", why:"It can show that: he measured the distance between the two places."},
-      {t:"Which towns drew many newcomers", why:"It can show that: count the residents of each town who were born elsewhere."}
-    ]},
-    {id:"e2u10-l1-x1", after:2, type:"mcq", q:"A study of one province finds that most people who left its villages moved to the nearest market towns. Most of the few who traveled far went to the capital. Which of Ravenstein’s patterns does this fit best?", options:[
-      {t:"Most moves are short; long moves go to big centers.", ok:true, why:"Right. Most migrants move short distances, and the long-distance movers go to the biggest center of trade and industry: two of Ravenstein’s best-known patterns."},
-      {t:"Every stream produces a counter-stream.", why:"The study describes only flows out of the villages. Nothing here shows people moving back the other way."},
-      {t:"Women move more than men, especially over short distances.", why:"The study says nothing about who moved by sex, so it can’t show a gender pattern."},
-      {t:"Town people move more than country people.", why:"That reverses Ravenstein’s pattern (he found that rural people were more likely to move). Also, the study only looks at people who leave villages."}
-    ]},
-    {id:"e2u10-l1-x3", after:2, type:"match", q:"Match each of Ravenstein’s patterns to the Riverbend example that shows it.", pairs:[
-      ["Step migration","Sami works at the mill in the market town, then moves on to the capital","He moves in stages, village to town to city."],
-      ["Counter-stream","Retired factory workers move back from the city to Riverbend","A smaller flow in the opposite direction to the main stream."],
-      ["Most migrants move short distances","Most people who leave Riverbend go no farther than the market town","Short moves outnumber long ones."],
-      ["Migration grows with transport","A new paved road and bus service make trips to town easier, and more people go","Better transport lowers the cost of moving, so more people move."],
-      ["Long-distance migrants head for big centers","The few who go abroad go to two or three very large cities","Those who travel far go to major centers of work and trade."]
-    ]},
-    {id:"e2u10-l1-x11", after:3, type:"sort", q:"How well does each of Ravenstein’s patterns fit migration today, according to this lesson?", buckets:["Still fits well","Fits less well or varies"], items:[
-      {t:"Most migrants move short distances.", b:0, why:"Far more people move within their own country than across borders."},
-      {t:"Every main stream has a counter-stream.", b:0, why:"Return migration and moves back to smaller places are common in most countries."},
-      {t:"Women move more over short distances; men more often go abroad.", b:1, why:"This varies a lot by region and route. In some places women are the main long-distance migrants."},
-      {t:"The economic motive comes first.", b:1, why:"Work matters a great deal, but family, study and safety are also major reasons."},
-      {t:"People move in clear steps, village to town to city.", b:1, why:"This is harder to test: Ravenstein partly described a ripple across a population, not individuals moving in stages."}
-    ]},
+    {id:"e2u10-l1-x1", after:1, type:"number", q:"A layer at a site is dated to about **9,500 years ago**. Using the lesson’s rule of thumb, about which year BCE is that? Give the number only.", answer:7500, tol:100, unit:"BCE", why:"Subtract about 2,000 years for the Common Era so far: 9,500 − 2,000 = 7,500. So the layer is from about **7500 BCE**. The answer is rough, which fits the rough date.", wrongs:[{v:11500, tol:100, why:"You added 2,000 instead of subtracting it. Years ago counts back from today, and today is about 2,000 years into the Common Era, so the BCE number is smaller."},{v:9500, tol:100, why:"This keeps the “years ago” number. BCE counts back from the start of the Common Era, not from today, so you need to subtract about 2,000."}]},
+    {id:"e2u10-l1-x2", after:3, type:"mcq", q:"What did the 2017 Jebel Irhoud finds change?", options:[
+      {t:"They moved the earliest known date for our species back to about 300,000 years ago.", ok:true, why:"Right. The fossils and the heated flints found with them are dated to about 300,000 years ago, about 100,000 years older than the earlier record."},
+      {t:"They showed that our species began in North Africa only, and nowhere else on the continent at all.", why:"The finds made a single birthplace less likely. Researchers suggest groups across much of Africa contributed to our species."},
+      {t:"They showed that Homo sapiens began outside Africa.", why:"Jebel Irhoud is in Morocco, in Africa. The evidence still points to Africa as the origin."},
+      {t:"They gave an exact year for the first Homo sapiens.", why:"No method gives an exact year this far back. The date is about 300,000 years, with a margin of error."}]},
+    {id:"e2u10-l1-x3", after:4, type:"order", q:"Put these steps in the spread of our species in order, from earliest to latest.", items:[
+      {t:"Homo sapiens appears in Africa", why:"About 300,000 years ago, from fossils such as those at Jebel Irhoud."},
+      {t:"The main spread out of Africa", why:"Roughly 70,000 to 45,000 years ago; genetic studies place it no later than about 43,500 years ago."},
+      {t:"People reach Australia by boat", why:"At least 45,000 to 50,000 years ago, possibly earlier."},
+      {t:"People are in the Americas", why:"At least about 21,000 years ago on the White Sands evidence, which is still debated; much later than Australia in any case."},
+      {t:"People settle Aotearoa New Zealand", why:"About 1250–1300 CE, one of the last large places people reached."}]},
+    {id:"e2u10-l1-x4", after:5, type:"sort", q:"Is each statement a settled finding or an open debate (as of 2026)?", buckets:["Settled finding","Open debate"], items:[
+      {t:"People outside Africa carry a small share of Neanderthal DNA.", b:0, why:"Many genome studies since 2010 agree on this, at about 1 to 2 percent."},
+      {t:"People reached Australia about 65,000 years ago.", b:1, why:"The Madjedbebe date is supported by its excavators but questioned by others. The safer statement is “at least 45,000 to 50,000 years ago”."},
+      {t:"Homo sapiens first appeared in Africa.", b:0, why:"Every fossil and genetic study so far supports an African origin."},
+      {t:"Why Neanderthals died out.", b:1, why:"Climate, numbers, disease and competition have all been suggested. Researchers still disagree."},
+      {t:"The White Sands footprints show people in the Americas 21,000 years ago.", b:1, why:"A second study in 2023 supported the date, but some archaeologists still question it."},
+      {t:"People had reached every continent except Antarctica long before farming.", b:0, why:"Foragers lived in Africa, Asia, Europe, Australia and the Americas long before farming. Farming began only about 12,000 years ago."}]},
+    {id:"e2u10-l1-x5", after:6, type:"mcq", q:"Kenji reads: “Before farming, people were primitive and lived simple lives.” Which reply fits the evidence best?", options:[
+      {t:"That’s right, because they had no writing and so no culture.", why:"Culture does not need writing. Beads, art, tools and burials show rich cultures long before writing."},
+      {t:"Foragers made art, ornaments and complex tools, and crossed seas. “Primitive” does not fit.", ok:true, why:"Right. The evidence shows skilled, varied ways of life. Historians avoid “primitive” because it ranks peoples on a ladder."},
+      {t:"That’s right for Neanderthals but wrong for Homo sapiens.", why:"Neanderthals also made tools, used fire and made ornaments. The ranking is wrong for them too."},
+      {t:"We can’t say anything about foragers, because there are no written records from before farming and writing began.", why:"Archaeology, ancient DNA and dating methods tell us a lot, even without writing."}]},
+    {id:"e2u10-l1-x6", after:6, type:"explain", q:"A friend says, “The textbooks keep changing the dates of early humans, so scientists don’t really know anything.” Using the lesson, explain why the dates change and what is still well supported.", size:"3–5 sentences", model:"The dates come from physical evidence such as fossils, tools, layers of earth and ancient DNA, so they are estimates with ranges. When new sites are found or methods improve, the estimates move, as with Jebel Irhoud in 2017. That is how evidence-based knowledge should work. Some points are very well supported: our species began in Africa about 300,000 years ago, and people outside Africa carry some Neanderthal DNA. Other points, such as the first arrival in Australia or the Americas, are still debated.", points:["Says dates are estimates from physical evidence","Gives an example of a date that changed","Says changing with new evidence is normal","Separates well-supported findings from open debates"]}
    ],
-   apply:{
-    intro:"Test Ravenstein’s patterns against places and people you know. Keep your notes private unless you choose to share them. Only include other people’s stories if they are happy for you to.",
+   apply:{intro:"These tasks help you look at the deep past the way researchers do. They use free museum websites and need no account.",
     tasks:[
-     {t:"Test a Ravenstein pattern", how:[
-       "Think of a town or city you know. Where did most of the people who moved there come from: nearby areas or far away?",
-       "If you can, look up one fact about it from a national statistics office or census page, for example the share of residents born elsewhere. Note the source and year.",
-       "Write whether Ravenstein’s “most migrants move short distances” seems to fit, and why it might or might not."
-     ], write:"The place… Where newcomers seem to come from… Fact, source and year (if found)… Does the pattern fit?"},
-     {t:"Trace the steps of one family move", how:[
-       "Ask an older relative or friend, if they are happy to talk about it, where their parents or grandparents were born, and where they lived later. Or use a family in a novel or film. You can come back to this task after you have talked to someone.",
-       "Write each place in order, with the rough distance between them.",
-       "Note which of Ravenstein’s patterns you can see: short moves, steps, or a move back (a counter-stream)."
-     ], write:"The family… Place 1… Place 2… Place 3… Distances… Patterns I can see…"}
+     {t:"Read one museum page about a human fossil", how:["Open the pages on human origins at a natural history museum. Try the Smithsonian’s “Human Origins” site or a national museum in your region.","Choose one fossil or species page.","Note the date it gives, whether it says “about” or gives a range, and what kind of evidence the date comes from."], write:"Museum… fossil or species… date given… “about” or range?… evidence used…"},
+     {t:"Compare two dates for one event", how:["Search for “first people in Australia” or “first people in the Americas”. Use two reliable sites, such as a museum, a university or a public broadcaster.","Write down the date each one gives.","If they differ, note whether either site explains the debate."], write:"Event… site 1 and its date… site 2 and its date… do they mention a debate?…"},
+     {t:"Make your own deep-time scale", how:["Draw a line 30 centimeters long, or use 30 lines in a notebook.","Let the whole line stand for 300,000 years, so each centimeter is 10,000 years.","Mark where farming begins (about 12,000 years ago) and where writing begins (about 5,000 years ago)."], write:"Where farming falls on my line… where writing falls… what I notice about how much time came before…"}
     ],
-    proof:"A note with two things. First, a quick test of one Ravenstein pattern against a place you know, with a source and year if you found a figure. Second, the places in one family’s moves, in order, with the patterns you can see."
-   },
-   read:[
-    {book:"soc", where:"Chapter 20 “Population, Urbanization, and the Environment”, Section 20.1 “Demography and Population”", note:"Background reading: a short textbook introduction to migration, immigration and emigration, with examples mostly from the United States. It doesn’t discuss migration theories. LibreTexts numbers it 20.2."}
-   ]
+    proof:"Notes on one museum page and how it gives a date. Two dates for one early event and whether the sources explain a debate. A simple time scale with farming and writing marked near the end."},
+   read:[{book:"owh1", where:"Chapter 2, sections 2.1 “Early Human Evolution and Migration” and 2.2 “People in the Paleolithic Age”", note:"Read it after this lesson. Section 2.1 tells the story of early humans and their spread; section 2.2 describes foraging life. Check its dates against the lesson: some research has moved on since 2022."}],
+   sources:[{t:"Hublin, J.-J. et al. (2017), New fossils from Jebel Irhoud, Morocco and the pan-African origin of Homo sapiens, Nature 546: 289–292", url:"https://doi.org/10.1038/nature22336"},{t:"Bergström, A., Stringer, C., Hajdinjak, M., Scerri, E. M. L. & Skoglund, P. (2021), Origins of modern human ancestry, Nature 590: 229–237", url:"https://doi.org/10.1038/s41586-021-03244-5"},{t:"Reich, D. et al. (2010), Genetic history of an archaic hominin group from Denisova Cave in Siberia, Nature 468: 1053–1060", url:"https://doi.org/10.1038/nature09710"},{t:"Slon, V. et al. (2018), The genome of the offspring of a Neanderthal mother and a Denisovan father, Nature 561: 113–116", url:"https://doi.org/10.1038/s41586-018-0455-x"},{t:"Iasi, L. N. M. et al. (2024), Neanderthal ancestry through time: Insights from genomes of ancient and present-day humans, Science", url:"https://doi.org/10.1126/science.adq3010"},{t:"O’Connell, J. F. et al. (2018), When did Homo sapiens first reach Southeast Asia and Sahul?, PNAS", url:"https://doi.org/10.1073/pnas.1808385115"},{t:"Pigati, J. S. et al. (2023), Independent age estimates resolve the controversy of ancient human footprints at White Sands, Science", url:"https://doi.org/10.1126/science.adh5007"},{t:"Wilmshurst, J. M. et al. (2011), High-precision radiocarbon dating shows recent and rapid initial human colonization of East Polynesia, PNAS", url:"https://doi.org/10.1073/pnas.1015876108"},{t:"Henshilwood, C. S. et al. (2018), An abstract drawing from the 73,000-year-old levels at Blombos Cave, South Africa, Nature", url:"https://doi.org/10.1038/s41586-018-0514-3"}]
   },
-  /* ===================== LESSON 2 · Lee’s push and pull ===================== */
-  {id:"e2u10-l6", title:"Push and pull: Lee’s model and its limits", minutes:75,
-   hook:{q:"Two neighbors in a farming village face the same failed harvest. One leaves for the city; the other stays. What can a simple list of “push” and “pull” factors not explain?", options:["Why anyone leaves a village after a bad harvest","Why the same conditions lead one person to move and another to stay","Why cities attract workers","Why harvests fail"], answer:1, reveal:"**Why the same conditions lead to different choices.** A list of push and pull factors names the causes, but it doesn’t say how they combine for each person. In 1966 Everett Lee added two things to the list: obstacles between places, and personal factors. This lesson uses his model, and then looks at why researchers say even his version is only a starting point."},
+  /* ===================== LESSON 2 · Farming begins in many places ===================== */
+  {id:"e2u10-l2", title:"Farming begins: many independent centers", minutes:85,
+   hook:{q:"Did farming spread to the whole world from one place, or was it invented more than once?", options:["From one place only: the Middle East","From two places: the Middle East and China","Independently, in ten or more regions","Nobody knows anything about where farming began"], answer:2, reveal:"**In ten or more regions, independently.** A 2014 review by more than 20 researchers counted at least 11 regions in Africa, Asia, the Americas and New Guinea where people domesticated plants or animals on their own. The Middle East was early, but it was not the only source. This lesson shows where and when, and how researchers know."},
    goals:[
-     "Use Lee’s model: factors at the origin and the destination, intervening obstacles and personal factors",
-     "Explain Lee’s idea of selection, and calculate whether a group of migrants is positively selected",
-     "Give the main critiques of push–pull thinking",
-     "Say what evidence a claim about a “pull factor” needs"
+     "Explain what domestication is, and how it differs from gathering wild plants",
+     "Name the main independent centers of farming and give a dated range and an example crop for each",
+     "Describe the main explanations for why farming began when it did, and say that the question is still debated",
+     "Explain the two ways farming spread: people moving, and ideas being copied"
    ],
    learn:[
-    {h:"Lee’s four sets of factors", body:[
-      "About eighty years after Ravenstein, the American demographer **Everett S. Lee** turned his patterns into a simple model in “A Theory of Migration”, published in the journal *Demography* in 1966. It is the model most people mean when they talk about [[push-pull|push and pull factors]].",
-      "Lee said every decision to move involves four sets of factors:",
+    {h:"Seeds under siege", body:[
+      {lead:"In the 1920s and 1930s, the Russian botanist Nikolai Vavilov traveled in Asia, Africa, Europe and the Americas, collecting seeds of crops and their wild relatives."},
+      "He noticed that each crop had far more varieties in some regions than in others. He argued that these regions were where people first grew that crop, and he called them **centers of origin**.",
+      "His seeds filled a research institute in Leningrad (today’s St. Petersburg), one of the largest seed collections in the world.",
+      "Vavilov did not live to see his idea tested. In 1940, the secret police of Joseph Stalin’s government arrested him, and he died in prison in 1943.",
+      "During the German army’s siege of Leningrad (1941–1944), the institute’s staff guarded the collection. According to historians of the institute, several of them starved to death rather than eat the seeds.",
+      "Vavilov’s question, where each crop was first domesticated, is the question of this lesson."
+    ]},
+    {h:"What changed when people began to farm", body:[
+      {lead:"For more than 280,000 years, every person of our species lived by foraging. Then, in a short time on that scale, people in several regions began to grow food."},
+      "Farming means people control the growth of plants and animals for food. They plant seeds, protect the crop, store it and choose which plants to grow again. Over many generations, this changed the plants and animals themselves. The change is called [[domestication]]: wild species become dependent on people, and people come to depend on them.",
+      "A domesticated plant is different from its wild ancestor. Wild wheat drops its seeds when they are ripe, so the plant can spread. Farmers harvested the plants whose seeds stayed on the stalk, because those were easier to collect. Over time, fields filled with wheat that could not spread its own seeds. It needed people to plant it.",
+      "Dogs were domesticated first, before any farming, while all people were still foragers. Most plant and animal domestication began after about 12,000 years ago. This shift is often called the [[neolithic-revolution|Neolithic Revolution]]. *Neolithic* means “New Stone Age”. “Revolution” is a little misleading, because the change took thousands of years, as you will see.",
+      {key:"Domestication is a slow, two-way relationship. People changed plants and animals, and those plants and animals changed how people lived."}
+    ]},
+    {h:"An early center: the Fertile Crescent", body:[
+      "The [[fertile-crescent|Fertile Crescent]] is a curved band of land in southwest Asia. It runs from the Levant (today’s Israel, Palestine, Jordan, Lebanon and Syria) through southeast Türkiye to Iraq and western Iran. People there began to cultivate wheat and barley about 11,000 years ago. Peas and lentils followed. Sheep and goats were domesticated, then cattle and pigs.",
+      "Before farming was fully established, foragers in this region built something surprising. At **Göbekli Tepe**, in southeast Türkiye, they raised huge carved stone pillars, some up to 5.5 meters tall. UNESCO dates the site to between 9600 and 8200 BCE and says hunter-gatherer groups built it. Large gatherings and shared building came before full farming as well as after it.",
+      "The process was slow. A 2014 review in the journal *PNAS* looked at this. It found that wheat and barley took about 2,000 to 4,000 years to change fully into forms that cannot spread their own seeds. People cultivated wild plants for a long time before those plants became domesticated.",
+      {ex:"An archaeologist finds charred grains of barley in two layers at one site.\n**Lower, older layer:** the base of each grain shows a smooth break. The plant dropped its seeds by itself. This is **wild** barley, gathered or planted.\n**Upper, younger layer:** most grains show a rough break. Someone had to thresh them off the stalk. This is **domesticated** barley.\n**What it shows:** the change happened at this site between the two layers. Dating the layers gives a range for when it happened.", label:"Example: wild or domesticated?"}
+    ]},
+    {h:"Many centers, no single inventor", body:[
+      "For a long time, many books told the story as if farming began in the Middle East and spread to everyone else. Research since the 1990s shows something different. People in many regions domesticated local plants and animals on their own. A 2014 review led by Greger Larson counted **at least 11 regions** where this happened independently. Researchers call them [[center-of-domestication|centers of domestication]].",
+      {fig:'<svg viewBox="0 0 340 448"><text x="170" y="20" text-anchor="middle">Independent centers (years ago)</text><rect class="d-gold" x="8" y="32" width="324" height="44" rx="8" stroke-width="2"/><text x="18" y="51">Fertile Crescent: about 11,000</text><text class="s" x="18" y="68">wheat, barley, lentils; sheep, goats</text><rect class="d-sage" x="8" y="84" width="324" height="44" rx="8" stroke-width="2"/><text x="18" y="103">China: about 10,000–8,000</text><text class="s" x="18" y="120">millet (north), rice (Yangtze); pigs</text><rect class="d-lup" x="8" y="136" width="324" height="44" rx="8" stroke-width="2"/><text x="18" y="155">Mesoamerica: at least 8,700</text><text class="s" x="18" y="172">squash, then maize, beans, chili</text><rect class="d-lup" x="8" y="188" width="324" height="44" rx="8" stroke-width="2"/><text x="18" y="207">Andes and Amazonia: by 9,000</text><text class="s" x="18" y="224">squash, potato, manioc; llama</text><rect class="d-rose" x="8" y="240" width="324" height="44" rx="8" stroke-width="2"/><text x="18" y="259">New Guinea: 7,000, maybe 10,000</text><text class="s" x="18" y="276">taro, banana, yam</text><rect class="d-soft" x="8" y="292" width="324" height="44" rx="8" stroke-width="2"/><text x="18" y="311">Sahel and Sudan: about 5,500–4,500</text><text class="s" x="18" y="328">sorghum, pearl millet, African rice</text><rect class="d-soft" x="8" y="344" width="324" height="44" rx="8" stroke-width="2"/><text x="18" y="363">Ethiopian highlands: dates unclear</text><text class="s" x="18" y="380">teff, finger millet, coffee</text><rect class="d-panel" x="8" y="396" width="324" height="44" rx="8" stroke-width="2"/><text x="18" y="415">Eastern North America: about 5,000</text><text class="s" x="18" y="432">squash, sunflower, goosefoot</text></svg>', alt:"A list of eight boxes, each a center of domestication with a date in years ago and example crops. Fertile Crescent, about 11,000: wheat, barley, lentils, sheep, goats. China, about 10,000 to 8,000: millet in the north, rice along the Yangtze, pigs. Mesoamerica, at least 8,700: squash, then maize, beans and chili. Andes and Amazonia, by about 9,000: squash, potato, manioc, llama. New Guinea, 7,000 and maybe 10,000: taro, banana, yam. Sahel and Sudan, about 5,500 to 4,500: sorghum, pearl millet, African rice. Ethiopian highlands, dates unclear: teff, finger millet, coffee. Eastern North America, about 5,000: squash, sunflower, goosefoot.", cap:"A list-map in words. Dates are the earliest good evidence so far; most are ranges, and some are debated."},
+      "Vavilov’s centers of origin, from the 1920s, were an early form of this idea. Some of his centers, such as Mesoamerica and the Ethiopian highlands, are still on the list today. Others have been changed as new evidence came in.",
+      "Some details for each region:",
+      {list:[
+        "**China:** rice remains about 10,000 years old come from sites along the Yangtze River. Rice cultivation probably began about 9,000 to 8,000 years ago. Millet farming in the Yellow River region was well established by about 8,000 years ago.",
+        "**Mesoamerica** (southern Mexico and Central America): researchers found traces of farmed maize and squash at Xihuatoxtla, a rock shelter in Guerrero, Mexico. They are at least 8,700 years old. Maize came from a wild grass called teosinte.",
+        "**South America:** people in northern Peru were growing domesticated squash by at least 9,200 years ago. Potatoes and quinoa came from the Andes, and manioc (cassava) and peanuts from the lowlands.",
+        "**New Guinea:** UNESCO says the land at Kuk Swamp, in the highlands of Papua New Guinea, has been worked for 7,000 and possibly 10,000 years. It calls Kuk one of the few places with evidence of independent agricultural development.",
+        "**Africa:** in eastern Sudan, sorghum shows signs of domestication in the fourth millennium BCE (about 5,500 years ago). In northern Mali, pearl millet shows clear signs of domestication by about 2500 BCE, and fully domesticated forms by about 2000 BCE. African rice, yams, cowpeas and oil palm came from West Africa, and teff and coffee from the Ethiopian highlands.",
+        "**Eastern North America:** Indigenous peoples began to grow squash as a crop about 5,000 years ago. Sunflower and marsh elder came next, and goosefoot later."
+      ]},
+      "Researchers also study possible centers in South Asia and other regions. The exact count depends on how strict the definition is, so you will see different numbers in different books."
+    ]},
+    {h:"Why then? Explanations and debates", body:[
+      "Foragers had lived for hundreds of thousands of years without farming. Why did people in so many places begin to farm in the last 12,000 years? Researchers have offered several explanations. None explains every case.",
+      {table:[["Explanation","The idea","A problem with it"],["Climate","The last Ice Age ended about 11,700 years ago. A warmer, more stable climate made it easier to rely on plants.","It explains the timing but not why some regions farmed and others did not."],["Population pressure","More people in one area needed more food from the same land.","In some regions, population grew after farming began, not before."],["Social reasons","Feasts and gatherings, as at Göbekli Tepe, needed extra food.","It is hard to test with the evidence that survives."],["Many small steps","People managed wild plants for a long time, and the change built up slowly.","It describes how, but not fully why."]]},
+      "Most researchers now combine these ideas. A warmer climate made farming possible. Local plants, animals and choices shaped where and how it happened. Historians call this kind of explanation **multicausal**: several causes working together, as you saw in Unit 9."
+    ]},
+    {h:"How farming spread", body:[
+      "Farming spread from its centers in two main ways. Sometimes **farmers moved** and brought their crops and animals with them. Sometimes **foragers copied** the new methods and crops from neighbors.",
+      "Ancient DNA has helped researchers tell these apart. In Europe, it shows that farming came mainly with farmers whose ancestors lived in Anatolia (today’s Türkiye). They then mixed with local foragers. In Africa, farming and iron working spread with Bantu-speaking peoples. Over many centuries, they moved slowly from west-central Africa toward the east and south. In the Pacific, sailors who spoke Austronesian languages carried crops and animals from island to island.",
+      "In other places, people adopted only some parts. Many communities kept foraging and also planted a few crops. The line between forager and farmer was often blurred.",
+      {tip:"When you read that farming “arrived” in a place, ask how: did people move, or did an idea move? The answer is different in different regions."}
+    ]},
+    {h:"Where you’ll see this: centers of farming on your plate", body:[
+      "Many foods in a supermarket come from the centers in this lesson:",
+      {table:[["Food","Where it was first domesticated (this lesson)"],["Bread (wheat)","The Fertile Crescent"],["Rice","China"],["Corn (maize)","Mesoamerica"],["Potato chips","The Andes"],["Banana","New Guinea"],["Coffee","The Ethiopian highlands"],["Sunflower seeds","Eastern North America"]]},
+      {h:"Seeds saved twice"},
+      "Vavilov’s idea of a seed bank is still in use. The **Svalbard Global Seed Vault**, in the Arctic in Norway, opened in 2008. Gene banks around the world store backup copies of their seeds there. Its first withdrawal shows why:",
       {ol:[
-        "**Factors at the origin**: things about the place you live now. Some hold people there (marked **+**: family land, a good school). Some repel them (marked **−**: failed harvests, violence). And many make no difference either way (marked **0**).",
-        "**Factors at the destination**: the same mix of pluses, minuses and zeros at the place you might go. There may be jobs and higher wages, but also high rents or loneliness.",
-        "**[[intervening-obstacles|Intervening obstacles]]**: things in between that make the move harder. Examples are distance, the cost of the journey, borders, visa rules, laws on leaving or entering, and a dangerous route.",
-        "**Personal factors**: things about the person, such as age, health, family situation, skills, personality, and what they know about the other place."
+        "**Saved:** ICARDA, an international crop research center, kept a large gene bank in Syria, and it sent backup copies of its seeds to Svalbard.",
+        "**Cut off:** the war in Syria made it too hard to keep regrowing the seeds there. In 2015, the gene bank near Aleppo was still working, but it could not renew its seeds.",
+        "**Withdrawn:** in 2015, ICARDA asked for some of its seeds back. It was the first withdrawal from the vault.",
+        "**Regrown:** the seeds were planted in Lebanon and Morocco, so the collection could be rebuilt."
       ]},
-      {fig:'<svg viewBox="0 0 340 348"><defs><marker id="e2u10-l1-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><text x="70" y="28" text-anchor="middle">Origin</text><text x="270" y="28" text-anchor="middle">Destination</text><rect class="d-sage" x="8" y="40" width="124" height="160" rx="12" stroke-width="2"/><rect class="d-lup" x="208" y="40" width="124" height="160" rx="12" stroke-width="2"/><circle class="d-panel" cx="40" cy="78" r="14" stroke-width="1.5"/><text x="40" y="83" text-anchor="middle">+</text><circle class="d-panel" cx="96" cy="92" r="14" stroke-width="1.5"/><text x="96" y="97" text-anchor="middle">−</text><circle class="d-panel" cx="48" cy="130" r="14" stroke-width="1.5"/><text x="48" y="135" text-anchor="middle">0</text><circle class="d-panel" cx="100" cy="146" r="14" stroke-width="1.5"/><text x="100" y="151" text-anchor="middle">+</text><circle class="d-panel" cx="44" cy="176" r="14" stroke-width="1.5"/><text x="44" y="181" text-anchor="middle">−</text><circle class="d-panel" cx="240" cy="80" r="14" stroke-width="1.5"/><text x="240" y="85" text-anchor="middle">+</text><circle class="d-panel" cx="298" cy="96" r="14" stroke-width="1.5"/><text x="298" y="101" text-anchor="middle">0</text><circle class="d-panel" cx="246" cy="134" r="14" stroke-width="1.5"/><text x="246" y="139" text-anchor="middle">+</text><circle class="d-panel" cx="300" cy="150" r="14" stroke-width="1.5"/><text x="300" y="155" text-anchor="middle">−</text><circle class="d-panel" cx="252" cy="180" r="14" stroke-width="1.5"/><text x="252" y="185" text-anchor="middle">+</text><path class="d-gold" d="M138 200L152 120L166 200Z" stroke-width="2"/><path class="d-gold" d="M158 200L176 96L194 200Z" stroke-width="2"/><path class="d-ink" d="M112 66C148 6 192 6 228 64" fill="none" stroke-width="2" marker-end="url(#e2u10-l1-a)"/><text class="s" x="170" y="222" text-anchor="middle">Intervening</text><text class="s" x="170" y="238" text-anchor="middle">obstacles</text><rect class="d-panel" x="8" y="254" width="324" height="58" rx="10" stroke-width="1.5"/><text x="170" y="277" text-anchor="middle">Personal factors</text><text class="s" x="170" y="297" text-anchor="middle">age, health, family, skills, what you know</text><text class="s" x="170" y="336" text-anchor="middle">+ holds or attracts · − repels · 0 makes no difference</text></svg>', alt:"Lee’s model. Two boxes, Origin on the left and Destination on the right, each holding a mix of plus, minus and zero circles. Between them are two peaks labeled intervening obstacles, and an arrow arcs from origin over the obstacles to destination. Below, a box reads Personal factors: age, health, family, skills, what you know. A key says plus holds or attracts, minus repels, zero makes no difference.", cap:"Lee (1966): both places have pluses, minuses and neutral factors. Obstacles lie between them. Personal factors decide how each person weighs them."},
-      "Two details matter. First, people know the place they live much better than a place they might go. So what counts is what people **believe** about the destination, and that may be wrong. Second, the same factor can be a plus for one person and a minus for another. A busy city attracts Sami and frightens Nadia.",
-      "Notice that Lee marks pluses at the origin too. Places don’t only push people out; they also hold them, with land, family, friends, language and familiarity. That is one reason most people never move.",
-      {h:"Your turn 1"},
-      "Hana, Nadia’s niece, wants to train as a nurse in the capital. In your notes, write which of Lee’s four sets each fact belongs to: origin, destination, obstacle or personal. The answer is at the start of the next part.",
-      {ol:["The capital has three nursing schools.","Hana’s friends and her church are in Riverbend.","The school fee is due before term starts, and Hana has no savings.","Hana is 19, good at science and not afraid of hard work.","Rooms near the schools are expensive."]}
+      "News reports about the vault are easy to find online. They are a reminder that the crops first grown in the Fertile Crescent about 11,000 years ago still need people to protect them."
     ]},
-    {h:"What Lee predicted", body:[
-      "**Answer to Your turn 1.** (1) Destination, a plus. (2) Origin, a plus that holds her. (3) An obstacle: a cost that stands between the two places. (4) Personal factors. (5) Destination, a minus.",
-      "Lee also offered **hypotheses**: predictions that research can test.",
+    {h:"Common misconceptions", body:[
+      {table:[["Misconception","Closer to the truth"],["Farming was invented once, in the Middle East, and spread from there.","People in at least about 11 regions domesticated plants or animals on their own."],["Farming began suddenly, like an invention.","Cultivation of wild plants went on for thousands of years before full domestication."],["Large monuments came only after farming.","Hunter-gatherers built Göbekli Tepe before full farming."],["Once people learned about farming, they all switched to it.","Many peoples farmed partly, foraged partly, or chose not to farm for a long time."]]}
+    ]},
+    {h:"Key terms", body:[
+      {terms:["domestication","neolithic-revolution","fertile-crescent","center-of-domestication"]}
+    ]}
+   ],
+   try:[
+    {id:"e2u10-l2-x1", after:1, type:"mcq", q:"Which of these is the best sign that a plant had been **domesticated**, not just gathered?", options:[
+      {t:"People ate a lot of it.", why:"People ate many wild plants in large amounts. Eating alone does not change the plant."},
+      {t:"Its seeds stayed on the stalk, so it needed people to plant it.", ok:true, why:"Right. This change in the plant’s body shows that people had shaped it over many generations."},
+      {t:"It grew near a village.", why:"Wild plants also grow near villages. Location alone is not enough."},
+      {t:"It was drawn many times in cave paintings near the fields of the village.", why:"Paintings show what people noticed, not whether a plant had changed."}]},
+    {id:"e2u10-l2-x2", after:3, type:"match", q:"Match each region to a crop that was domesticated there.", pairs:[
+      ["Fertile Crescent","Wheat and barley","These were among the first crops, about 11,000 years ago."],
+      ["Mesoamerica","Maize (from teosinte)","Maize traces at Xihuatoxtla, Mexico, are at least 8,700 years old."],
+      ["New Guinea highlands","Taro and banana","Kuk Swamp shows farming for 7,000 and possibly 10,000 years."],
+      ["Eastern Sudan and the Sahel","Sorghum and pearl millet","Sorghum shows domestication traits in the fourth millennium BCE."],
+      ["Eastern North America","Sunflower","Indigenous peoples domesticated squash about 5,000 years ago, and sunflower soon after."]]},
+    {id:"e2u10-l2-x3", after:3, type:"number", q:"Wheat and barley were cultivated in the Fertile Crescent about **11,000 years ago**. Squash was domesticated in eastern North America about **5,000 years ago**. About how many years apart are these two starts?", answer:6000, tol:200, unit:"years", why:"Subtract the smaller from the larger: 11,000 − 5,000 = **6,000 years**. Both are “years ago”, so you subtract directly. Farming did not start everywhere at the same time.", wrongs:[{v:16000, tol:200, why:"You added the two numbers. To find the gap between two dates, subtract."},{v:4000, tol:200, why:"Check the subtraction: 11,000 − 5,000 is 6,000, not 4,000."}]},
+    {id:"e2u10-l2-x4", after:4, type:"sort", q:"Which explanation of why farming began does each statement support?", buckets:["Climate","Population pressure","Social reasons"], items:[
+      {t:"The end of the Ice Age brought warmer and more stable weather.", b:0, why:"This is the climate explanation for the timing."},
+      {t:"More people in one valley needed more food from the same land.", b:1, why:"This is population pressure."},
+      {t:"Foragers gathered in large numbers for feasts at Göbekli Tepe.", b:2, why:"Gatherings and feasts needing extra food is a social explanation."},
+      {t:"Plants became easier to rely on year after year as rainfall steadied.", b:0, why:"Steadier weather is part of the climate explanation."},
+      {t:"Leaders wanted extra grain to share and gain prestige.", b:2, why:"Prestige and sharing are social reasons."},
+      {t:"Groups that had grown larger could no longer move to new hunting areas.", b:1, why:"Crowding and lack of space is population pressure."}]},
+    {id:"e2u10-l2-x5", after:5, type:"mcq", q:"Ancient DNA from early farmers in Europe shows that most of their ancestry came from Anatolia. What does this suggest about how farming reached Europe?", options:[
+      {t:"Mainly by farmers moving and mixing with local foragers", ok:true, why:"Right. The DNA shows that people themselves moved."},
+      {t:"Only by local foragers copying their neighbors", why:"Copying alone would not change the ancestry of the people. The DNA shows newcomers."},
+      {t:"By farmers who pushed out every local forager, with no mixing between the two groups at all", why:"The DNA also shows mixing with local foragers."},
+      {t:"From the Americas, by sea", why:"There was no contact across the Atlantic at that time."}]},
+    {id:"e2u10-l2-x6", after:5, type:"explain", q:"A textbook says: “Agriculture was invented in the Middle East and later spread to the rest of the world.” Explain what is wrong with this, using the lesson.", size:"3–5 sentences", model:"The Fertile Crescent was one early center, about 11,000 years ago, but it was not the only one. Researchers count at least about 11 regions where people domesticated plants or animals on their own. Examples are rice and millet in China, maize in Mesoamerica, taro and banana in New Guinea, sorghum in Africa and sunflower in eastern North America. Farming did spread from some centers, as people moved and ideas were copied. But many regions developed it on their own.", points:["Says the Fertile Crescent was early but not the only center","Gives the idea of many independent centers","Names at least two other centers with examples","Mentions that spreading also happened, by people or ideas"]}
+   ],
+   apply:{intro:"These tasks help you see the long history of the food around you. They need no purchases: use what you already have or can see in a shop.",
+    tasks:[
+     {t:"Trace the origins of one meal", how:["Choose one meal you ate recently, or one dish common where you live.","List its main plant and animal ingredients.","For each one, look up where people first farmed it. Use a museum, university or encyclopedia page."], write:"Meal… ingredient and where it was domesticated… how many regions the meal draws on…"},
+     {t:"Compare two accounts of farming’s origins", how:["Find two short accounts of the origins of farming: for example an encyclopedia entry and a school textbook page.","Note whether each one names one center or many.","Note which regions each one leaves out."], write:"Source 1: one center or many? regions named… Source 2: … what each leaves out…"},
+     {t:"Look at a seed with new eyes", how:["Look at a grain or seed in your kitchen, such as rice, maize, beans or wheat flour on its label.","Write down which wild plant it came from and roughly when it was domesticated.","Note one way the domesticated plant differs from its wild ancestor, if you can find it."], write:"Seed… wild ancestor… when domesticated… one difference…"}
+    ],
+    proof:"A meal traced to at least two regions of domestication. Two accounts of farming’s origins compared, with what each leaves out. Notes on one seed and its wild ancestor."},
+   read:[{book:"owh1", where:"Chapter 2, section 2.3 “The Neolithic Revolution”", note:"Read it after this lesson. It explains early farming and settled life with examples from several regions."},{book:"owh1", where:"Chapter 9, section 9.2 “The Emergence of Farming and the Bantu Migrations”", note:"Optional: the African story in more detail, including the spread of farming and iron working with Bantu-speaking peoples."}],
+   sources:[{t:"Larson, G. et al. (2014), Current perspectives and the future of domestication studies, PNAS 111(17): 6139–6146", url:"https://doi.org/10.1073/pnas.1323964111"},{t:"Piperno, D. R. (2011), The origins of plant cultivation and domestication in the New World tropics, Current Anthropology 52(S4)", url:"https://doi.org/10.1086/659998"},{t:"Ranere, A. J., Piperno, D. R., Holst, I., Dickau, R. & Iriarte, J. (2009), The cultural and chronological context of early Holocene maize and squash domestication in the Central Balsas River Valley, Mexico, PNAS 106(13): 5014–5018", url:"https://doi.org/10.1073/pnas.0812590106"},{t:"Smith, B. D. (2006), Eastern North America as an independent center of plant domestication, PNAS 103(33): 12223–12228", url:"https://doi.org/10.1073/pnas.0604335103"},{t:"Zuo, X. et al. (2017), Dating rice remains through phytolith carbon-14 study reveals domestication at the beginning of the Holocene, PNAS 114(25): 6486–6491", url:"https://doi.org/10.1073/pnas.1704304114"},{t:"Winchell, F., Stevens, C. J., Murphy, C., Champion, L. & Fuller, D. Q. (2017), Evidence for sorghum domestication in fourth millennium BC eastern Sudan, Current Anthropology 58(5): 673–683", url:"https://doi.org/10.1086/693898"},{t:"Fuller, D. Q. et al. (2021), Transition from wild to domesticated pearl millet revealed in ceramic temper at three Middle Holocene sites in northern Mali, African Archaeological Review 38(2): 211–230", url:"https://doi.org/10.1007/s10437-021-09428-8"},{t:"Lipson, M. et al. (2017), Parallel palaeogenomic transects reveal complex genetic history of early European farmers, Nature 551: 368–372", url:"https://doi.org/10.1038/nature24476"},{t:"Janick, J. (2015), Nikolai Ivanovich Vavilov: Plant geographer, geneticist, martyr of science, HortScience 50(6): 772–776", url:"https://www.hort.purdue.edu/NEWCROP/pdfs/772.full.pdf"},{t:"UNESCO World Heritage Centre, Göbekli Tepe (inscribed 2018) and Kuk Early Agricultural Site (inscribed 2008)", url:"https://whc.unesco.org/en/list/1572"}]
+  },
+  /* ===================== LESSON 3 · What farming changed, and what it cost ===================== */
+  {id:"e2u10-l3", title:"What farming changed, and what it cost", minutes:85,
+   hook:{q:"Researchers compare skeletons of early farmers with skeletons of the foragers who lived before them in the same places. What do most studies find about adult height?", options:["Farmers were usually taller","Farmers were usually shorter","There was no difference anywhere","Nobody has ever measured this"], answer:1, reveal:"**Farmers were usually shorter.** A 2011 review of studies from Africa, Asia, Europe, the Middle East and the Americas found that most showed adult height falling as people came to rely on farming, along with signs of poorer health. Yet farming spread, and populations grew. This lesson looks at both sides and at the debate about whether farming made life better."},
+   goals:[
+     "Explain how farming produced food surpluses, settled villages and larger populations",
+     "Describe the evidence from skeletons for health costs of early farming",
+     "Explain how stored food could help some people become richer than others, and why experts disagree on whether this had to happen",
+     "Weigh the debate on whether farming improved people’s lives, with evidence on each side"
+   ],
+   learn:[
+    {h:"A body in the ice", body:[
+      {lead:"On September 19, 1991, two German hikers, Erika and Helmut Simon, saw a brown body in melting ice high in the Ötztal Alps, near the border between Austria and Italy."},
+      "They thought it was a climber who had died in an accident. It turned out to be a man who had died about 5,300 years ago. By then, people in the region had been farming for a long time.",
+      "Scientists call him **Ötzi**, after the valley. His body, clothes and tools were kept by the ice, so researchers have studied him more closely than almost any other ancient person.",
+      "His last meals included meat and einkorn, an early domesticated wheat. His teeth show a lot of decay.",
+      "He did not die of old age. In 2001, an X-ray showed a stone arrowhead in his left shoulder.",
+      "Ötzi’s body is a record of early farming life: its food, its illnesses and its violence. This lesson reads records like his."
+    ]},
+    {h:"More food from less land", body:[
+      {lead:"A field of grain can feed many more people than the same area of wild land."},
+      "Foragers usually need large areas to find enough food, so groups stay small. Farmers grow food close together, so the same land can support many more people. Grain can also be dried and stored for months or years.",
+      "Stored food that is more than a household needs right away is called a [[food-surplus|surplus]]. A surplus can carry a village through a bad season. It can also be traded, given to leaders, or used to feed people who do not farm, such as builders, priests and soldiers. Later lessons show how surpluses fed the first cities and armies.",
+      "Farming also tied people to one place. Fields need care, and stored grain is heavy. Living in one place for most or all of the year is called [[sedentism]]. Some foragers near rich coasts and rivers were sedentary too, but farming made settled life far more common.",
+      {key:"Farming made surpluses and settled life common. Both changed how people lived together."}
+    ]},
+    {h:"Villages, houses and more children", body:[
+      "Settled farming communities built lasting houses, storage pits and walls. They made pottery for cooking and storing food. **Çatalhöyük** in central Türkiye is one famous example. It was a large settlement of mud-brick houses, packed so close that people walked across the roofs. UNESCO dates its occupation to about 7400–6200 BCE.",
+      "Populations grew. Researchers who study ancient populations see more young children in farming cemeteries than in earlier forager ones. Many think birth rates rose. Settled mothers could have children closer together. They did not have to carry small children over long distances. And soft grain foods made it easier to feed babies after breastfeeding.",
+      "Not all early food producers settled. [[pastoralism|Pastoralists]] are people who live mainly from herding animals, such as cattle, sheep, goats, camels or llamas. Many moved with their herds between seasonal pastures. Pastoralism became a major way of life on grasslands and in dry lands from Africa to Central Asia, and it often worked alongside farming through trade.",
+      {ex:"**Forager band:** about 25 people. They move several times a year. A mother usually has a child every three to four years. Food comes from a wide area.\n**Farming village:** about 200 people. They stay all year. A mother may have a child every two years. Food comes from fields nearby and stored grain.\n**Result over centuries:** the farming population grows much faster, even if each person’s health is not better.\n(These numbers are invented to show the pattern. Real numbers varied by region.)", label:"Example: why farming populations grew"}
+    ]},
+    {h:"What the skeletons say about health", body:[
+      "People leave no diaries from this time, but their skeletons keep a record. [[bioarchaeology|Bioarchaeology]] is the study of human remains from archaeological sites. Bones and teeth show height, diet, disease, injury and periods of childhood hunger.",
+      "In 1984, Mark Nathan Cohen and George Armelagos edited a book that brought together studies from 19 regions, comparing health before, during and after the change to farming. Most of them found that health got worse. A 2011 review by Amanda Mummert and colleagues looked at newer studies. It found that most showed adult height falling as reliance on farming grew. The studies covered populations in Europe, Africa, the Middle East, Asia, South America and North America.",
+      "Researchers point to several causes:",
       {list:[
-        "**Volume.** More people move when places differ a lot, when people differ a lot, when obstacles are lower and when the economy is doing well. Without new obstacles, migration tends to grow over time.",
-        "**Streams and counter-streams.** Migration follows well-defined routes. Each main stream produces a counter-stream, as Ravenstein found.",
-        "**Selection.** Migrants are not a random sample of people. Lee called this **[[migrant-selection|selection]]**. People who answer strong attractions at the destination, such as a job offer or a university place, tend to be **positively selected**: more educated or skilled than average. People reacting mainly to minuses at home tend to be negatively selected. Where the minuses are overwhelming, such as war or famine, there may be hardly any selection: whole groups may have to leave.",
-        "**Turning points in life.** People are most likely to move at transitions: finishing school, marrying, starting work, retiring."
+        "**A narrower diet.** Many farmers ate mostly one or two starchy crops, such as wheat, rice or maize. Foragers usually ate a wider mix.",
+        "**Hunger after bad harvests.** A crop failure or a blight could cause famine.",
+        "**Tooth decay.** Starchy food led to more cavities.",
+        "**More infectious disease.** Crowded villages, waste and close contact with animals helped diseases spread. Several human diseases, such as measles, first came from animals. A disease that passes from animals to people is called a [[zoonotic-disease|zoonotic disease]]."
       ]},
-      "These ideas still guide research. Young adults are the most mobile age group in the data of many countries. In China, economic reforms began in the late 1970s. After them, hundreds of millions of people, most of them young, moved from villages to cities to work. In India’s census, marriage is the reason most women give for having moved: a life-stage move Lee would have recognized.",
-      {ex:"Lina hears that families in a rich city overseas pay well for childcare (a destination plus). Her children’s school in Riverbend is good (an origin plus). The recruitment fee and the visa paperwork are large intervening obstacles. Her personal factors: she is experienced with children, speaks some of the language, and her mother can look after her own children. Lee’s model doesn’t tell us what she will decide, but it lists what she is weighing.", label:"Example: Lina’s decision through Lee’s eyes"},
-      {ex:"In an invented district, 20% of adults finished secondary school.\nLast year 50 people left for jobs abroad, and 30 of them had finished secondary school.\n\nShare among the migrants: 30 ÷ 50 × 100 = 60%\nShare among all adults:   20%\n\n60% is three times 20%, so these migrants are positively selected on education.", label:"Example: is a group positively selected? (invented numbers)", mono:true},
-      {h:"Your turn 2"},
-      "In another invented district, 35% of adults finished secondary school. Of 80 people who left after a flood destroyed their homes, 24 had finished secondary school. In your notes, work out the share among the people who left. Then write one sentence: are they positively selected, and does that fit Lee’s idea about moves driven by strong minuses? The answer is at the start of the next part.",
-      "Use a calculator, or open the practice sheet. If it isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=24/80*100` and tap **Enter**. Expected: **30**. Tap **Back to the lesson** to return.",
-      {lab:"practice", t:"Formula Lab: Practice sheet"}
-    ]},
-    {h:"The critiques", body:[
-      "**Answer to Your turn 2.** 24 ÷ 80 × 100 = **30%**, a little below the district’s 35%. So the people who left are **not** positively selected; if anything they are slightly less educated than average. That fits Lee: when a disaster pushes many people out, there is little selection.",
-      "Lee’s model is clear, and it makes a useful checklist. But researchers have criticized push–pull thinking for decades:",
+      {h:"One body, many clues"},
+      "Ötzi, from this lesson’s opening scene, shows what bioarchaeology can find in a single person:",
+      {table:[["Evidence","What researchers found","What it suggests"],["Stomach and gut","Meat and einkorn wheat; a parasitic worm (whipworm)","A diet with farmed grain, and an infection common in settled communities"],["Teeth","Many cavities","Starchy food took a toll, as the list above says"],["DNA (2023 study)","Most of his ancestry came from early farmers whose ancestors lived in Anatolia","Farming people had moved into Europe, as Lesson 2 described"],["Copper axe","A valuable metal tool","Probably useful both as a tool and as a sign of status"],["Arrowhead","A stone arrowhead in his shoulder","He was killed by another person"]]},
+      {h:"A case from North America"},
+      "The same patterns appear far from Europe. At **Dickson Mounds**, in Illinois, researchers compared people buried there before and after their communities turned to intensive farming, between about 950 and 1300 CE. According to their studies, after the change:",
       {list:[
-        "**A list, not an explanation.** It names factors but doesn’t say which matter most or how they combine. The geographer Ronald Skeldon called push–pull theory “a platitude at best”. Hein de Haas argues it can’t explain why the same conditions lead some people to move and others to stay.",
-        "**The poorest rarely move furthest.** If hardship pushed people out, the poorest would migrate most. Usually they don’t: moving costs money, contacts and documents. International migrants more often come from middle-income families and middle-income countries (Lesson 8).",
-        "**Structures are missing.** It treats migration as individuals reacting to conditions. It leaves out the states that recruit or block migrants and the employers who advertise abroad. It leaves out the recruiters and brokers who organize journeys. And it leaves out histories (such as colonial ties) that link particular places."
+        "more teeth showed defects in the enamel;",
+        "more people had anemia (too little iron in the blood);",
+        "more bones showed signs of infection, wear-and-tear disease of the bones and joints became more common, and people died younger on average."
+      ]},
+      {warn:"These are averages. Some regions show little change or even improvement. And the evidence comes from skeletons that survived and were dug up, which may not be a fair sample of everyone."}
+    ]},
+    {h:"Surplus, property and inequality", body:[
+      "Stored food and land can be owned. In many regions, graves from later farming periods show differences: a few people were buried with many valuable objects, and most with few. Many researchers read this as a sign that inequality grew as some families or leaders gained control of land, herds and stored food.",
+      "Other researchers stress that this was not automatic. In their 2021 book *The Dawn of Everything*, the anthropologist David Graeber and the archaeologist David Wengrow argue that early farming communities organized themselves in many different ways. Some stayed fairly equal for a long time. Some foragers, they argue, had strong leaders and big differences in status. In their view, people made choices, and inequality was not simply caused by farming. Other scholars find parts of this argument persuasive and question other parts.",
+      {key:"Farming made large inequality possible, because surpluses can be stored and controlled. Whether it made inequality certain is debated."}
+    ]},
+    {h:"The debate: did farming make life better?", body:[
+      "In 1987, the scientist and writer Jared Diamond published a magazine essay called “The Worst Mistake in the History of the Human Race”. He argued that farming brought poorer health, hard work, famine, disease and inequality, especially between social classes and between men and women. The title was meant to provoke, and it started a long discussion.",
+      "Others answer that this misses much of the story. Farming fed far more people. Without surpluses there would be no cities, writing, mathematics or medicine as we know them. Over thousands of years, health and life expectancy did eventually rise far above forager levels in most places, though mostly in the last 200 years. And people chose farming in their own conditions, often because it gave security when wild food was scarce.",
+      {ex:"**Question:** Was the shift to farming good for people?\n**Evidence that it was costly:** shorter adult height in most studies; more tooth decay, childhood hunger and infection; more risk of famine.\n**Evidence that it brought gains:** far larger populations; stored food for bad seasons; the base for later cities, writing and science.\n**What a careful answer says:** for many individuals in the first farming generations, health probably got worse. For the human population as a whole, farming allowed growth and, much later, great changes. “Better” depends on whose life and which time span you measure.", label:"Example: weighing the evidence"},
+      "The diagram puts both sides of the evidence next to each other. Notice that the gains are mostly about whole populations, while many costs were felt by individual bodies.",
+      {fig:'<svg viewBox="0 0 340 300"><rect class="d-panel" x="90" y="8" width="160" height="36" rx="8" stroke-width="2"/><text x="170" y="31" text-anchor="middle">Early farming</text><rect class="d-sage" x="8" y="56" width="158" height="236" rx="8" stroke-width="2"/><text x="87" y="80" text-anchor="middle">Gains</text><text class="s" x="18" y="108">More food per field</text><text class="s" x="18" y="138">Stored grain for</text><text class="s" x="18" y="154">bad seasons</text><text class="s" x="18" y="184">Many more people</text><text class="s" x="18" y="214">Food for builders,</text><text class="s" x="18" y="230">priests, soldiers</text><text class="s" x="18" y="260">Later: cities, writing</text><rect class="d-rose" x="174" y="56" width="158" height="236" rx="8" stroke-width="2"/><text x="253" y="80" text-anchor="middle">Costs</text><text class="s" x="184" y="108">Narrower diet</text><text class="s" x="184" y="138">Shorter adults,</text><text class="s" x="184" y="154">more tooth decay</text><text class="s" x="184" y="184">Famine if crops fail</text><text class="s" x="184" y="214">Diseases from animals</text><text class="s" x="184" y="244">Stored wealth could</text><text class="s" x="184" y="260">feed inequality</text></svg>', alt:"A box at the top reads early farming. Below it, two columns. Gains: more food per field; stored grain for bad seasons; many more people; food for builders, priests and soldiers; later, cities and writing. Costs: a narrower diet; shorter adults and more tooth decay; famine if crops fail; diseases from animals; stored wealth that could feed inequality.", cap:"Both columns are supported by evidence. The debate is about how to weigh them."},
+      "Historians do not need to declare a winner. They show what the evidence says, who gained and who lost, and over what time span."
+    ]},
+    {h:"Where you’ll see this: the farming deal today", body:[
+      "The gains and costs of early farming are still part of daily life.",
+      {table:[["Where","What you see","Link to the lesson"],["Your plate","More than 6,000 plant species have been grown for food. Yet only 9 crops make up about two-thirds of all crop production, and wheat, rice, maize and barley are part of food supplies almost everywhere","Farmers’ narrow diets, on a world scale"],["The dentist","Sugary and starchy food still causes cavities","The tooth decay in early farmers’ skeletons"],["Health news","Health agencies such as the WHO watch for diseases that pass from animals to people","Zoonotic diseases began with close contact between people and animals"],["Data websites","Researchers publish charts of how average human height has changed","Height is one way researchers measure health"]]},
+      "Ötzi himself is in the South Tyrol Museum of Archaeology in Bolzano, Italy, and the museum’s website explains what researchers have learned from him."
+    ]},
+    {h:"Common misconceptions", body:[
+      {table:[["Misconception","Closer to the truth"],["Farming made everyone healthier right away.","Most skeleton studies show poorer health and shorter adults in early farming populations."],["Foragers were always starving, so they were glad to farm.","Many foragers had varied diets. Farming spread for many reasons, including security and population growth."],["Farming automatically created kings and rich classes.","It made large inequality possible. How fast and how much varied, and researchers debate it."],["The “worst mistake” view is the accepted answer.","It is one side of a debate. Others stress what farming made possible."]]}
+    ]},
+    {h:"Key terms", body:[
+      {terms:["food-surplus","sedentism","pastoralism","bioarchaeology","zoonotic-disease"]}
+    ]}
+   ],
+   try:[
+    {id:"e2u10-l3-x1", after:2, type:"sort", q:"Sort each way of life by how its people mainly got food.", buckets:["Foraging","Farming","Pastoralism"], items:[
+      {t:"A group that moves with its cattle between wet-season and dry-season pastures", b:2, why:"Living mainly from herds is pastoralism."},
+      {t:"A village that plants maize, beans and squash in nearby fields", b:1, why:"Growing crops in fields is farming."},
+      {t:"A band that gathers wild nuts and fish along a river through the year", b:0, why:"Gathering wild food and fishing is foraging."},
+      {t:"Herders who trade camel milk for grain at a market town", b:2, why:"Their main food source is their herd; trading with farmers was common."},
+      {t:"Households that store barley in pits for the winter", b:1, why:"Storing a grown crop is a farming practice."}]},
+    {id:"e2u10-l3-x2", after:3, type:"number", q:"UNESCO dates the farming settlement of **Çatalhöyük** to about **7400–6200 BCE**. For about how many years were people living there?", answer:1200, tol:0, unit:"years", why:"With BCE dates, the bigger number is earlier, so subtract: 7400 − 6200 = **1,200 years**. That is many generations of farmers in one place, which shows how settled life had become.", wrongs:[{v:13600, tol:0, why:"You added the two dates. To find a length of time, subtract the later date from the earlier one: 7400 − 6200."},{v:-1200, tol:0, why:"The length of time cannot be negative. With BCE dates, subtract the smaller number from the bigger one: 7400 − 6200."}]},
+    {id:"e2u10-l3-x3", after:3, type:"mcq", q:"Why did crowded farming villages have more infectious disease than forager camps?", options:[
+      {t:"Farmers were weaker by nature.", why:"There is no such natural difference. Living conditions explain it."},
+      {t:"Crowding, waste and close contact with animals helped diseases spread.", ok:true, why:"Right. Several diseases, such as measles, first came from animals and spread in dense settlements."},
+      {t:"Foragers had modern medicine.", why:"No one had modern medicine then. Foragers’ small, mobile groups made it harder for diseases to spread."},
+      {t:"Grain itself carries infections, so eating more bread made people sick more often.", why:"Grain does not carry these diseases. People and animals living close together do."}]},
+    {id:"e2u10-l3-x4", after:4, type:"match", q:"Match each researcher or work to its argument.", pairs:[
+      ["Cohen and Armelagos (1984)","Most studies, from 19 regions, found health declined after farming","Their edited book compared skeletons before and after farming in many regions."],
+      ["Mummert and colleagues (2011)","Most studies show adult height falling with farming","Their review found this in populations in Africa, Asia, Europe, the Middle East and the Americas."],
+      ["Diamond (1987 essay)","Farming was “the worst mistake” in human history","A deliberately provocative argument about health, work and inequality."],
+      ["Graeber and Wengrow (2021)","Inequality was not an automatic result of farming","They argue early societies organized themselves in many ways."]]},
+    {id:"e2u10-l3-x5", after:5, type:"spot", q:"Tap the claims in this paragraph that go beyond the evidence in the lesson.", ask:"goes beyond the evidence", parts:[
+      "Studies of skeletons ",
+      {t:"show that most early farming populations were shorter than the foragers before them.", flag:false, why:"This matches the 2011 review."},
+      " ",
+      {t:"This proves that every farmer in history was unhealthy.", flag:true, why:"Overgeneralization. The finding is an average for early farming periods, with exceptions, and health later rose a lot."},
+      " Farming also ",
+      {t:"allowed populations to grow much larger.", flag:false, why:"Larger populations are a well-supported result of farming."},
+      " ",
+      {t:"So farming was clearly a mistake, and all historians agree.", flag:true, why:"This is one side of a debate, not a consensus. Others stress what farming made possible."},
+      " ",
+      {t:"Stored surpluses could be controlled by a few families.", flag:false, why:"This is a reasonable reading of grave evidence, which the lesson presents."}]},
+    {id:"e2u10-l3-x6", after:5, type:"explain", q:"Mei asks: “Did farming make people’s lives better or worse?” Give her a balanced answer using the lesson.", size:"3–5 sentences", model:"For many people in the first farming generations, it probably made life harder. Most skeleton studies show shorter adults, more tooth decay, hunger and infection, partly because of narrow diets and crowded villages. But farming fed far more people, gave stored food for bad seasons and made later cities, writing and science possible. Researchers like Diamond stress the costs, while others stress the gains. The answer depends on whose life and which time span you look at.", points:["Gives evidence of health costs from skeletons","Gives at least one gain, such as larger populations or surpluses","Says that researchers disagree","Notes that the answer depends on who and which time span"]}
+   ],
+   apply:{intro:"These tasks help you look at the costs and gains of big changes the way historians do.",
+    tasks:[
+     {t:"Weigh a change in your own time", how:["Choose one big change you have seen, such as smartphones, a new road or a new kind of job.","List who gained and who lost from it, and over what time span.","Note whether your answer changes if you look at five years or fifty years."], write:"Change… who gained… who lost… short-term view… long-term view…"},
+     {t:"Read a museum page about an early farming site", how:["Find a museum or UNESCO World Heritage page about an early farming site, such as Çatalhöyük, Kuk, or a site near where you live.","Note what evidence it uses (houses, bones, seeds, tools).","Note one thing the evidence cannot tell us."], write:"Site… evidence used… one thing it cannot tell us…"},
+     {t:"Compare two views", how:["Find a short summary of Diamond’s “worst mistake” essay. Then find one reply that criticizes it, from a university, a museum or an encyclopedia.","Write one strong point from each side in your own words."], write:"Diamond’s strongest point… the critic’s strongest point… which evidence each one uses…"}
+    ],
+    proof:"Notes weighing one modern change by who gained and who lost. Evidence and limits from one early farming site. One strong point from each side of the farming debate."},
+   read:[{book:"owh1", where:"Chapter 2, section 2.3 “The Neolithic Revolution”", note:"Read it after this lesson. It describes settled life, new technologies and social change with farming. Compare its view of the costs with this lesson."}],
+   sources:[{t:"Mummert, A., Esche, E., Robinson, J. & Armelagos, G. J. (2011), Stature and robusticity during the agricultural transition: Evidence from the bioarchaeological record, Economics & Human Biology 9(3): 284–301", url:"https://doi.org/10.1016/j.ehb.2011.03.004"},{t:"Cohen, M. N. & Armelagos, G. J., eds. (1984; reissued 2013), Paleopathology at the Origins of Agriculture, Academic Press / University Press of Florida", url:"https://ubcpress.ca/paleopathology-at-the-origins-of-agriculture"},{t:"Goodman, A. H. (1989), Dental enamel hypoplasias in prehistoric populations, Advances in Dental Research 3(2): 265–271 (Dickson Mounds data)", url:"https://sites.hampshire.edu/agoodman/files/2019/03/265.full_.pdf"},{t:"Maixner, F. et al. (2018), The Iceman’s last meal consisted of fat, wild meat, and cereals, Current Biology 28(14): 2348–2355", url:"https://doi.org/10.1016/j.cub.2018.05.067"},{t:"Wang, K. et al. (2023), High-coverage genome of the Tyrolean Iceman reveals unusually high Anatolian farmer ancestry, Cell Genomics", url:"https://doi.org/10.1016/j.xgen.2023.100377"},{t:"Bocquet-Appel, J.-P. (2011), When the world’s population took off: The springboard of the Neolithic Demographic Transition, Science 333: 560–561", url:"https://doi.org/10.1126/science.1208880"},{t:"Düx, A. et al. (2020), Measles virus and rinderpest virus divergence dated to the sixth century BCE, Science 368: 1367–1370", url:"https://doi.org/10.1126/science.aba9411"},{t:"Feinman, G. (2022), Reframing historical rhymes from The Dawn of Everything, Cliodynamics", url:"https://journalpub.escholarship.org/cliodynamics/article/38338/galley/28833/download"},{t:"Riley, J. C. (2001), Rising Life Expectancy: A Global History, Cambridge University Press", url:"https://www.cambridge.org/core/books/rising-life-expectancy/5CACDE4BC65980FBFC28337C8F4E2C84"},{t:"UNESCO World Heritage Centre, Neolithic Site of Çatalhöyük (inscribed 2012)", url:"https://whc.unesco.org/en/list/1405"}]
+  },
+  /* ===================== LESSON 4 · First cities, states and writing ===================== */
+  {id:"e2u10-l4", title:"First cities, states and writing", minutes:90,
+   hook:{q:"The oldest known writing, from the city of Uruk in Mesopotamia (today’s Iraq), is mostly about what?", options:["Poems about gods and heroes","Laws for the whole kingdom","Records of goods and rations for workers","Letters between kings"], answer:2, reveal:"**Records of goods and rations.** The first clay tablets from Uruk, from around 3100 BCE, list grain, animals and workers’ rations. Poems, laws and letters came later. Writing began as a tool for managing a city’s wealth. This lesson explains how the first cities and states appeared, and how writing was invented more than once."},
+   goals:[
+     "Explain what historians mean by a city and by an early state, and how surpluses made both possible",
+     "Name early cities and states in Southwest Asia, Africa, South Asia, East Asia and the Americas, with rough dates",
+     "Explain that writing was invented independently at least four times, and name the four places",
+     "Describe what early writing was used for, and what records without writing, such as khipu, could do"
+   ],
+   learn:[
+    {h:"A pattern in the dates", body:[
+      {lead:"In the late 1950s, Tatiana Proskouriakoff, an architect and artist who had become an expert on Maya art, was studying carved stone monuments from Piedras Negras, a Maya city in Guatemala."},
+      "At the time, most experts thought Maya inscriptions were mainly about calendars, gods and the stars.",
+      "Proskouriakoff noticed a pattern in the dates carved on the monuments. She argued that the dates were historical: they marked events in the lives of real rulers. She showed that the monuments formed separate sets, one for each ruler’s reign. Each set began with a date that may mark the ruler’s birth, then a date when the ruler took power, and no set ran longer than one lifetime.",
+      "Her article, published in 1960, showed that Maya texts told the history of real kings and queens. It helped open the way for scholars to read the texts.",
+      "Her discovery raises this lesson’s questions: why did cities and states need writing, and what did people write down?"
+    ]},
+    {h:"From village to city", body:[
+      {lead:"Farming villages could hold a few hundred people. The first cities held thousands, and later tens of thousands."},
+      "Historians use the word **city** for a large, dense settlement where many people do not grow their own food. Instead, they work as specialists: potters, weavers, metalworkers, priests, scribes, soldiers and traders. They live on food that farmers in the surrounding countryside produce. Cities need a [[food-surplus|surplus]], and someone to collect and share it out.",
+      "That “someone” is usually a government. An [[early-state|early state]] is a government that rules a territory and its people from a center. It collects taxes or tribute, often as grain or labor. It organizes big projects, such as walls, temples and canals. It claims the right to use force. Rulers usually claimed support from gods.",
+      "Cities and states appeared in several regions, often near rivers. Rivers gave water for crops, rich soil from floods, and an easy way to move goods by boat.",
+      {key:"Cities depend on surpluses and specialists. Early states organized the collection of surpluses, the labor of many people and the use of force."}
+    ]},
+    {h:"Mesopotamia and the first cities", body:[
+      "Mesopotamia means “land between the rivers”: the Tigris and the Euphrates, in today’s Iraq and parts of Syria and Türkiye. In its southern part, farmers used canals to water their fields.",
+      "The Metropolitan Museum of Art describes **Uruk** as the largest settlement in southern Mesopotamia, “if not the world”, by about 3200 BCE. It had huge mud-brick temples and, later, a massive wall. Estimates of its population differ a lot between researchers, so be careful with any single number.",
+      "Southern Mesopotamia did not become one state at first. It had many [[city-state|city-states]]: each city ruled its own farmland and villages, with its own ruler and its own main god. Cities such as Ur, Lagash and Kish competed and often fought over land and water.",
+      "Mesopotamian cities were unequal. Law collections from the region, such as the laws of King Hammurabi of Babylon (1700s BCE), set different penalties for free people and enslaved people. Rulers and temples owned large estates and controlled much of the labor.",
+      {h:"One injury, three penalties"},
+      "The laws of Hammurabi were carved on a tall stone. A French expedition found it in 1901–1902 at Susa, in today’s Iran. The Elamite king Shutruk-Nahhunte had carried it there as war booty in the 1100s BCE, centuries after it was made. It is now in the Louvre in Paris. Law 196 says that if a man of the upper class blinds the eye of another such man, his own eye shall be blinded. Other laws set different penalties when the person hurt had a lower rank.",
+      "The same injury had different prices. The law itself recorded how unequal the city was.",
+    ]},
+    {h:"Many early centers", body:[
+      "Mesopotamia was not the only place, or the only model. Cities and states appeared in several regions, mostly on their own.",
+      {table:[["Region","Early cities or states","Rough dates"],["Egypt (Nile valley)","Upper and Lower Egypt united under one king; capital at Memphis","About 3100 BCE"],["Indus valley (Pakistan and northwest India)","Harappa, Mohenjo-daro, Dholavira: planned cities","About 2600–1900 BCE"],["Yellow River (north China)","Erlitou, then the Shang state, with its late capital at Anyang","About 1900–1050 BCE"],["Andes (coast of Peru)","Caral and other centers of the Supe valley","About 3000–1800 BCE"],["Mesoamerica (Gulf coast of Mexico)","Olmec centers such as San Lorenzo and La Venta","About 1200–400 BCE"]]},
+      "Each one had its own character. The Indus cities had streets crossing at right angles, wells, public baths and covered drains. UNESCO calls the planning of Mohenjo-daro a sign of an organized civic life. Yet archaeologists have found no clear palaces or royal tombs there, and they still debate how these cities were governed.",
+      "Caral, on the coast of Peru, is about 5,000 years old. UNESCO calls it the “oldest centre of civilization in the Americas”. It had pyramid platforms and sunken circular plazas, and it was one of about 18 settlements in the same area. People there were building monuments at about the same time as the first pyramids in Egypt.",
+      {tip:"Notice the dates. Caral and the first Egyptian state are roughly the same age. The Indus cities are a little younger. The Olmec centers are younger still. These were separate developments, not one civilization spreading from place to place."}
+    ]},
+    {h:"Writing was invented more than once", body:[
+      "Writing means a set of signs that record a spoken language, so a reader can say the words. Researchers call a script [[pristine-writing|pristine]] when its makers had never seen another writing system. The Institute for the Study of Ancient Cultures at the University of Chicago names four pristine inventions: **Mesopotamia, Egypt, China and Mesoamerica**.",
+      {fig:'<svg viewBox="0 0 340 300"><text x="170" y="20" text-anchor="middle">Four inventions of writing</text><rect class="d-gold" x="8" y="34" width="324" height="56" rx="8" stroke-width="2"/><text x="18" y="56">Mesopotamia: about 3300–3100 BCE</text><text class="s" x="18" y="76">clay tablets; later cuneiform</text><rect class="d-sage" x="8" y="100" width="324" height="56" rx="8" stroke-width="2"/><text x="18" y="122">Egypt: about 3200 BCE</text><text class="s" x="18" y="142">hieroglyphs (independence debated)</text><rect class="d-lup" x="8" y="166" width="324" height="56" rx="8" stroke-width="2"/><text x="18" y="188">China: by about 1200 BCE</text><text class="s" x="18" y="208">Shang oracle bones</text><rect class="d-rose" x="8" y="232" width="324" height="56" rx="8" stroke-width="2"/><text x="18" y="254">Mesoamerica: by about 400 BCE</text><text class="s" x="18" y="274">later Maya script; dates debated</text></svg>', alt:"Four boxes. Mesopotamia, about 3300 to 3100 BCE: clay tablets, later cuneiform. Egypt, about 3200 BCE: hieroglyphs, with its independence from Mesopotamia debated. China, by about 1200 BCE: Shang oracle bones. Mesoamerica, by about 400 BCE: later the Maya script, with early dates debated.", cap:"The four pristine writing systems. All dates are approximate, and some are debated."},
+      "Some details are debated. Mesopotamia and Egypt developed writing at about the same time, and they traded. Some researchers think Egyptians knew of Mesopotamian writing. Others point out that the two systems look and work very differently. In Mesoamerica, the earliest examples are few and hard to date, so estimates range over several centuries.",
+      "Other scripts are still a puzzle. The **Indus script** appears on hundreds of small stone seals, but no one has deciphered it. Most inscriptions are very short. Without a longer text or a bilingual one, such as a text in both Indus signs and a known language, it may never be read.",
+      {ex:"**Claim:** “Writing was invented in Mesopotamia and spread to the rest of the world.”\n**Check 1:** Did Chinese writing come from Mesopotamia? No: Shang writing appears about 2,000 years later, thousands of kilometers away, with no sign of contact, and works in its own way.\n**Check 2:** Did Mesoamerican writing come from the Old World? No: there was no contact across the oceans then.\n**Check 3:** Egypt? Debated.\n**Better claim:** “Writing was invented independently at least three times, and probably four.”", label:"Example: testing a claim about writing"}
+    ]},
+    {h:"What early writing was for, and records without writing", body:[
+      "The first Uruk tablets were accounts. The Met describes simple pictures on clay that recorded goods and the rations given to workers. Over centuries, the signs became wedge-shaped marks pressed into clay with a reed. This script is called [[cuneiform]], from the Latin for “wedge-shaped”. It was later used for many languages, for law, letters, medicine, astronomy and literature, such as the *Epic of Gilgamesh*.",
+      "In China, the earliest known writing is on **oracle bones**. Shang kings had questions carved on cattle bones and turtle shells, such as whether a harvest would be good. Then the bones were heated, and the cracks were read as answers. Egyptian [[hieroglyphs]] recorded the names and deeds of kings and offerings to gods. Maya texts recorded rulers, wars and very exact calendars.",
+      "For a long time, experts thought Maya texts were only about time and gods. Tatiana Proskouriakoff’s work, from this lesson’s opening scene, showed that they also told the stories of rulers.",
+      "Some states kept detailed records without writing in this sense. In the Andes, people used a [[khipu]] (also spelled *quipu*): a set of knotted cords. The kind of knot, its position and the color of the cord stored numbers and other information. The archaeologists who dug at Caral report finding one there. Inca officials later used khipu to count people, goods and taxes across a huge empire. Researchers still debate whether some khipu also recorded words.",
+      {key:"Writing was invented in several places, mostly to help states and temples count and control resources. It later carried laws, beliefs, stories and history."}
+    ]},
+    {h:"Where you’ll see this: old scripts on new screens", body:[
+      {table:[["Where","What you see","Link to the lesson"],["Unicode, the standard that lets phones show text","Cuneiform signs and Egyptian hieroglyphs have both been added","Ancient scripts can now be typed and searched like any other text"],["Chinese writing","Modern Chinese characters grew from the writing of the Shang oracle bones","Of the four writing systems invented separately, the only one still in use"],["Online archives","The Cuneiform Digital Library Initiative, run by scholars at universities and research institutes, puts photos and texts of clay tablets online","You can see Uruk’s accounts yourself"],["Your receipts and bank app","Lists of goods, amounts and dates","Much of today’s writing is still record-keeping, as at Uruk"]]},
+      {tip:"Emoji are pictures that stand for things, a little like the earliest signs on clay. But a string of emoji does not record a spoken language word for word, so by this lesson’s definition it is not full writing."}
+    ]},
+    {h:"Common misconceptions", body:[
+      {table:[["Misconception","Closer to the truth"],["Civilization began in one place and spread outward.","Cities and states began in many places, mostly on their own, from Mesopotamia to the Andes."],["Writing was invented for literature.","The first Mesopotamian writing recorded goods and rations. Literature came later."],["A society without writing could not run a state.","The Inca ran a huge empire with khipu records and officials."],["We can read every ancient script.","The Indus script and some others are still undeciphered."]]}
+    ]},
+    {h:"Key terms", body:[
+      {terms:["early-state","city-state","pristine-writing","cuneiform","hieroglyphs","khipu"]}
+    ]}
+   ],
+   try:[
+    {id:"e2u10-l4-x1", after:1, type:"sort", q:"Which description fits a **farming village**, and which fits an early **city**?", buckets:["Farming village","Early city"], items:[
+      {t:"Most households grow their own food in nearby fields.", b:0, why:"Most village households farm."},
+      {t:"Many people work as scribes, potters and priests and eat food grown by others.", b:1, why:"Specialists who do not farm are a mark of a city."},
+      {t:"A large temple, built by thousands of workers, stands at the center.", b:1, why:"Big organized projects need a city-sized surplus and a government."},
+      {t:"A few hundred people live in it.", b:0, why:"Villages were usually small; cities held thousands or more."},
+      {t:"Officials collect grain from the countryside and give out rations.", b:1, why:"Collecting and sharing out surpluses is typical of early cities and states."}]},
+    {id:"e2u10-l4-x2", after:3, type:"match", q:"Match each early center to a feature the lesson describes.", pairs:[
+      ["Uruk","Possibly the world’s largest settlement by about 3200 BCE","The Met describes Uruk this way."],
+      ["Mohenjo-daro","Streets at right angles and covered drains","UNESCO highlights its planning and sanitation."],
+      ["Caral","About 5,000 years old, with pyramid platforms, in Peru","UNESCO calls it the oldest center of civilization in the Americas."],
+      ["Anyang (Shang)","Oracle bones with the earliest known Chinese writing","Shang kings had questions carved on bones and shells."]]},
+    {id:"e2u10-l4-x3", after:4, type:"mcq", q:"Why do researchers call Chinese writing a **pristine** invention?", options:[
+      {t:"It is the oldest writing in the world.", why:"Mesopotamian writing is about 2,000 years older."},
+      {t:"Its makers had no known contact with any other writing system.", ok:true, why:"Right. “Pristine” means invented without having seen another script."},
+      {t:"It has never changed in any way since the Shang kings first carved it on bones.", why:"Chinese characters changed a lot over 3,000 years."},
+      {t:"It was copied from Egyptian hieroglyphs.", why:"There is no evidence of this. That would make it not pristine."}]},
+    {id:"e2u10-l4-x4", after:4, type:"order", q:"Put these in order, from earliest to latest.", items:[
+      {t:"Writing on clay tablets at Uruk", why:"About 3300–3100 BCE, the oldest known writing."},
+      {t:"The Indus cities at their height", why:"About 2600–1900 BCE."},
+      {t:"Shang oracle-bone writing in China", why:"By about 1200 BCE."},
+      {t:"The earliest Mesoamerican writing", why:"By about 400 BCE, perhaps earlier; the dates are debated."}]},
+    {id:"e2u10-l4-x5", after:5, type:"mcq", q:"An Inca official ties a set of colored, knotted cords to record how many people live in a valley. What is this, and what does it show?", options:[
+      {t:"A khipu; states could keep detailed records without a script like cuneiform.", ok:true, why:"Right. Knots, positions and colors stored numbers and other information."},
+      {t:"A decoration with no meaning; the Inca kept no records.", why:"Khipu stored numbers and more. Inca officials used them across the empire."},
+      {t:"A copy of Spanish writing, made by Inca officials after the Spanish arrived in the Andes in the 1530s", why:"Khipu are much older. The archaeologists at Caral report one from thousands of years before the Inca."},
+      {t:"A kind of oracle bone used to ask the gods questions", why:"Oracle bones are Shang Chinese. Khipu were for record-keeping."}]},
+    {id:"e2u10-l4-x6", after:5, type:"explain", q:"Explain to a friend why historians say writing was invented “more than once”, and what early writing was mainly used for.", size:"3–5 sentences", model:"Researchers have found at least four writing systems made by people who had never seen another one: in Mesopotamia, Egypt, China and Mesoamerica. China and Mesoamerica had no contact with the older systems, so their writing must be separate inventions; Egypt’s independence is debated. Early writing was mostly practical. In Uruk it recorded goods and workers’ rations, and in China it recorded kings’ questions to the gods. Laws, letters and literature came later.", points:["Names at least three of the four places","Explains why some cannot be copies (no contact)","Says early writing was mostly for records or state needs","Gives one example of an early use"]}
+   ],
+   apply:{intro:"These tasks use free museum collections to look at early cities and writing.",
+    tasks:[
+     {t:"Examine one early written object online", how:["Search the website of a large museum for “cuneiform tablet”, “oracle bone” or “Maya inscription”. Try the British Museum, the Met, the Louvre or the national museum of a country you choose.","Choose one object and read its page.","Answer: who made it, when, for what purpose, and who could read it?"], write:"Object… museum… who made it… when… purpose… who could read it…"},
+     {t:"Compare two early cities", how:["Choose two early cities from different regions in the lesson.","For each, find one museum or UNESCO page.","Note one thing they share and one way they differ."], write:"City 1… City 2… shared feature… difference…"},
+     {t:"Notice records around you", how:["List three kinds of records you saw this week: receipts, labels, forms, timetables.","For each, note what it counts or controls.","Compare with the first Uruk tablets."], write:"Record 1 and what it counts… Record 2… Record 3… how they compare with Uruk’s ration lists…"}
+    ],
+    proof:"Notes on one early written object (who, when, why, for whom). A comparison of two early cities. Three modern records compared with the first writing."},
+   read:[{book:"owh1", where:"Chapter 3, sections 3.1 “Early Civilizations”, 3.2 “Ancient Mesopotamia”, 3.3 “Ancient Egypt” and 3.4 “The Indus Valley Civilization”", note:"Read it after this lesson. It covers the first cities and states of Southwest Asia, Africa and South Asia in more depth."},{book:"owh1", where:"Chapter 5, section 5.1 “Ancient China” and Chapter 8, section 8.2 “Early Cultures and Civilizations in the Americas”", note:"Optional: the Yellow River and the early Americas, including Caral and the Olmec."}],
+   sources:[{t:"Woods, C., ed., with Teeter, E. & Emberling, G. (2010; 2nd printing 2015), Visible Language: Inventions of Writing in the Ancient Middle East and Beyond, Oriental Institute Museum Publications 32, University of Chicago", url:"https://isac.uchicago.edu/node/3289"},{t:"Houston, S. D., ed. (2004), The First Writing: Script Invention as History and Process, Cambridge University Press (reviewed by R. Wright, Bryn Mawr Classical Review 2005.07.12)", url:"https://bmcr.brynmawr.edu/?p=24326"},{t:"Proskouriakoff, T. (1960), Historical implications of a pattern of dates at Piedras Negras, Guatemala, American Antiquity 25(4): 454–475", url:"https://doi.org/10.2307/276633"},{t:"Saturno, W. A., Stuart, D. & Beltrán, B. (2006), Early Maya writing at San Bartolo, Guatemala, Science 311: 1281–1283", url:"https://doi.org/10.1126/science.1121745"},{t:"OpenStax (2022), World History Volume 1, sections 3.2 Ancient Mesopotamia, 3.3 Ancient Egypt and 3.4 The Indus Valley Civilization (peer-reviewed open textbook)", url:"https://openstax.org/books/world-history-volume-1/pages/3-2-ancient-mesopotamia"},{t:"The Metropolitan Museum of Art, Department of Ancient Near Eastern Art (2003), Uruk: The First City", url:"https://www.metmuseum.org/essays/uruk-the-first-city"},{t:"Musée du Louvre, The Code of Hammurabi", url:"https://www.louvre.fr/en/the-code-of-hammurabi"},{t:"UNESCO World Heritage Centre, Sacred City of Caral-Supe, Archaeological Ruins at Moenjodaro, and Yin Xu", url:"https://whc.unesco.org/en/list/1269"}]
+  },
+  /* ===================== LESSON 5 · Early empires: how they held together ===================== */
+  {id:"e2u10-l5", title:"Early empires: how they held together", minutes:90,
+   hook:{q:"The Greek historian Herodotus described the Persian Royal Road, about 2,500 km long. A traveler on foot needed about three months. How long did royal messages take, using relays of riders?", options:["About three months, the same as walkers","About one year","About a week to ten days","One day"], answer:2, reveal:"**About a week to ten days**, according to most modern estimates based on Herodotus. Fresh riders and horses waited at stations a day’s journey apart, and each one passed the message on. Fast communication was one of the tools that let a single ruler control a huge territory. This lesson looks at those tools, and at the conquest and force behind every empire."},
+   goals:[
+     "Explain what an empire is and name the rulers and armies who built several early empires",
+     "Describe the main tools that held empires together: roads, taxes, armies, officials, law, religion and local leaders",
+     "Compare the Persian, Mauryan, Qin and Han, and Roman empires, with dates",
+     "Explain why empires broke apart, and why historians debate the causes"
+   ],
+   learn:[
+    {h:"An army under a field", body:[
+      {lead:"In 1974, farmers in Lintong, near the city of Xi’an in China, were digging a well."},
+      "A few meters down, they found pieces of a life-sized clay figure.",
+      "Archaeologists soon realized that the farmers had found part of the burial complex of Qin Shi Huang, the First Emperor of China. Pits near his tomb hold an army of clay soldiers, with horses, chariots and real bronze weapons. Researchers count about 7,000 life-sized figures, and thousands more are still in the ground.",
+      "The figures were built from standard parts made in molds, put together in many different combinations. Stamps and inscriptions on some figures point to the workshops that made them.",
+      "The clay army shows the two sides of empire in this lesson: a state that could organize work and set standards on a huge scale, and the forced labor of the many people it made build for one ruler."
+    ]},
+    {h:"What an empire is, and who made them", body:[
+      {lead:"An empire is built when one state conquers many peoples and lands and rules them from a center."},
+      "International Relations, Unit 21, defined an [[empire]] as a large political unit in which one center rules over many different peoples and territories, usually unequally. Empires were not natural growths. Kings and their armies made them by war.",
+      "One of the first was built by **Sargon of Akkad**, who conquered the city-states of Mesopotamia around 2300 BCE. Later, the kings of the **Neo-Assyrian Empire** (900s–600s BCE) conquered lands from Egypt to Iran. Assyrian kings recorded their own campaigns in carved stone. They boasted of destroying cities and of moving whole populations to other parts of the empire, to break resistance and to supply workers.",
+      "Conquest brought death, enslavement and forced moves to the conquered. It also brought taxes and goods to the center. The question for every empire was what came next: how to keep control of millions of people who had not chosen to be ruled.",
+      {key:"Empires were made by rulers and armies through conquest. To last, they needed ways to rule people who often did not want to be ruled."}
+    ]},
+    {h:"Persia: roads, governors and local customs", body:[
+      "The **Achaemenid Persian Empire** began when Cyrus II conquered the Medes, Lydia and Babylon from about 550 BCE. At its height, under Darius I, it stretched from Egypt and the Aegean Sea to the Indus River. It lasted until Alexander of Macedon’s armies conquered it around 330 BCE.",
+      "Darius organized the empire into provinces called [[satrapy|satrapies]]. A governor, the satrap, collected taxes and kept order. Royal officials checked on the satraps. Roads linked the provinces to the center. Herodotus described the **Royal Road** from Sardis (in western Türkiye) to Susa (in Iran): 111 stations over about 2,500 km. He wrote that neither snow, rain, heat nor darkness stopped the royal messengers from finishing their part of the route quickly.",
+      "The Persian kings usually let conquered peoples keep their own languages, gods and many local laws. In return, the people had to obey and pay [[tribute]]: payments from the conquered to the ruler. This made rule cheaper. Persian kings still crushed revolts by force.",
+      {h:"Darius tells his own story"},
+      "Darius left his own account of how he came to power. He had it carved high on a cliff at Bisotun (Behistun), in western Iran, some time after he took power in 522 BCE.",
+      {table:[["Question","Answer"],["Where","On a cliff above the road from Mesopotamia to the Iranian plateau"],["Languages","Three: Old Persian, Elamite and Babylonian, all in cuneiform"],["What it says","How Darius took the throne and defeated the revolts that followed. He claims he fought 19 battles against nine rival kings and rebels in a single year."],["Later use","In the 1830s and 1840s, the British officer Henry Rawlinson climbed the cliff to copy the text. Because it gives the same text in three languages, it helped scholars learn to read cuneiform."]]},
+      "Like Ashoka’s edicts, it is a ruler’s own version of events. It names the rebels he defeated and punished, and it presents every victory as the will of his god, Ahuramazda.",
+      {warn:"You may read that the Cyrus Cylinder, a clay text from 539 BCE, is “the first charter of human rights”. Historians of the period reject this. It is a royal text that praises Cyrus and his god for taking Babylon, in a style that Mesopotamian kings had used before. It shows a policy of tolerance toward local temples, not a statement of rights."},
+      {ex:"Darius’s messengers covered about 2,500 km. A walker covers about 30 km a day.\n**Walking time:** 2,500 ÷ 30 ≈ 83 days, close to three months.\n**Relay riders:** each station was about a day’s walk apart, but a rider covers that distance much faster, and a fresh rider takes over at each station.\n**Result:** news from the edge of the empire reached the king in days, not months. That made it possible to send orders and troops in time.", label:"Example: why roads and relays mattered"}
+    ]},
+    {h:"The Maurya Empire and Ashoka", body:[
+      "In South Asia, Chandragupta Maurya founded the **Maurya Empire** around 321 BCE. At its height it covered most of the Indian subcontinent. It had a large army, officials, spies and taxes on land and trade.",
+      "His grandson **Ashoka** (ruled about 268–232 BCE) conquered the kingdom of Kalinga, on the east coast, around 261 BCE. Ashoka himself described the cost in an inscription carved on rock, known as Rock Edict 13: about 150,000 people were deported, 100,000 were killed, and “many times that number” died. He wrote that he felt deep remorse.",
+      "After Kalinga, Ashoka promoted *dhamma*: a code of good conduct, nonviolence and respect for all religious groups. He supported Buddhism and sent missions abroad. He had his messages carved on rocks and pillars across the empire, in local languages and scripts. They were a way to reach his subjects and to make his rule seem good. He still kept his army.",
+      {tip:"Ashoka’s edicts are a rare case where a conqueror recorded the harm he caused. They are also royal messages, written to shape how people saw him. Use them, but read them as Unit 9 taught: who wrote this, and why?"}
+    ]},
+    {h:"Qin and Han China: one standard for everything", body:[
+      "In 221 BCE, the king of Qin, Ying Zheng, defeated the last rival states and called himself **Qin Shi Huang**, “First Emperor”. The Qin dynasty lasted only until 206 BCE, but it changed China for two thousand years.",
+      "The Metropolitan Museum of Art notes that Qin standardized the written script, the currency and the measurements, and expanded roads and canals. It divided the land into commanderies and counties run by officials appointed from the center, not by local nobles. Its rulers followed [[legalism|Legalism]]: a philosophy of strict laws and harsh punishments. According to the Han historian Sima Qian, in 213 BCE Qin Shi Huang ordered the burning of many books, including Confucian works. Huge numbers of people were forced to work on walls, roads and his tomb.",
+      "The **Han dynasty** (206 BCE–220 CE) kept the Qin system of officials but softened it. Han emperors made Confucian teaching the basis of education for officials. Officials were expected to be loyal, well educated and to set a moral example. This mix of central officials, shared writing and shared values helped hold China together, even through periods of division.",
+      "The clay army found in 1974, from this lesson’s opening scene, shows the Qin system at work: standard parts, made in organized workshops, for one ruler’s tomb.",
+    ]},
+    {h:"Rome: roads, citizenship and enslaved labor", body:[
+      "Rome began as a city-state in Italy. Its armies conquered the Mediterranean world over several centuries. In 27 BCE, Augustus became the first emperor. At its height, the empire stretched from Britain to Egypt and Mesopotamia.",
+      "Rome used roads, a professional army and local city elites to govern. Over time, it extended **Roman citizenship**, first to allies and then, in 212 CE under the emperor Caracalla, to almost all free people in the empire. Citizenship gave legal rights and tied local leaders to Rome.",
+      "Roman wealth also rested on slavery. Roman armies enslaved large numbers of people in their wars, and enslaved people worked in homes, mines, farms and workshops. In the western provinces, Roman rule ended in the 400s CE. In the east, the empire continued, with its capital at Constantinople, until the Ottoman conquest of 1453.",
+      {fig:'<svg viewBox="0 0 340 330"><circle class="d-gold" cx="170" cy="165" r="48" stroke-width="2"/><text x="170" y="160" text-anchor="middle">Holding</text><text x="170" y="178" text-anchor="middle">an empire</text><rect class="d-sage" x="8" y="10" width="150" height="58" rx="8" stroke-width="2"/><text x="83" y="34" text-anchor="middle">Roads, relays</text><text class="s" x="83" y="54" text-anchor="middle">news, troops, trade</text><rect class="d-sage" x="182" y="10" width="150" height="58" rx="8" stroke-width="2"/><text x="257" y="34" text-anchor="middle">Taxes, tribute</text><text class="s" x="257" y="54" text-anchor="middle">pay for the state</text><rect class="d-rose" x="8" y="136" width="100" height="58" rx="8" stroke-width="2"/><text x="58" y="160" text-anchor="middle">Armies</text><text class="s" x="58" y="180" text-anchor="middle">force</text><rect class="d-lup" x="232" y="136" width="100" height="58" rx="8" stroke-width="2"/><text x="282" y="160" text-anchor="middle">Officials</text><text class="s" x="282" y="180" text-anchor="middle">governors</text><rect class="d-soft" x="8" y="262" width="150" height="58" rx="8" stroke-width="2"/><text x="83" y="286" text-anchor="middle">Law, standards</text><text class="s" x="83" y="306" text-anchor="middle">one script, coins</text><rect class="d-soft" x="182" y="262" width="150" height="58" rx="8" stroke-width="2"/><text x="257" y="286" text-anchor="middle">Religion, elites</text><text class="s" x="257" y="306" text-anchor="middle">loyalty, local rulers</text><path class="d-ink" d="M110 68 L140 124 M230 68 L200 124 M108 165 L122 165 M232 165 L218 165 M110 262 L140 206 M230 262 L200 206" stroke-width="2" fill="none"/></svg>', alt:"A circle in the middle labeled holding an empire, joined by lines to six boxes. Roads and relays: news, troops, trade. Taxes and tribute: pay for the state. Armies: force. Officials: governors. Law and standards: one script, coins. Religion and elites: loyalty, local rulers.", cap:"The toolkit of early empires. Each empire used a different mix."}
+    ]},
+    {h:"Comparing the toolkits, and why empires ended", body:[
+      {table:[["Tool","Persia","Qin and Han","Rome"],["Roads and messages","Royal Road with relay stations","Roads, canals, post stations","Paved roads across the empire"],["Officials","Satraps, with royal inspectors","Officials appointed from the center","Governors and local city leaders"],["Shared rules","Local laws allowed; tribute required","One script, currency and measures","Roman law; citizenship widened over time"],["Beliefs","Royal religion; local gods tolerated","Legalism, then Confucian values","Emperor worship and many local gods; later Christianity"]]},
+      "Other empires used similar tools. The kingdom of **Aksum**, in today’s Ethiopia and Eritrea, minted its own coins and controlled Red Sea trade from about the 100s to the 600s CE. The Inca, as Lesson 11 shows, ran an empire in the Andes with about 30,000 km of roads, according to UNESCO.",
+      "Why did empires end? Historians name many causes: costly wars at the edges, revolts, disputes over who would rule next, heavy taxes, epidemics, climate shifts and attacks from outside. They often disagree about which mattered most. For the end of Roman rule in the west, scholars have argued for centuries. Some stress outside invasions, others weak government inside, and others describe a slow **transformation** rather than a sudden “fall”.",
+      {key:"Empires held together through a mix of force, money, roads, officials, shared rules and beliefs. When that mix failed, they broke apart, usually for several reasons at once."}
+    ]},
+    {h:"Where you’ll see this: empires in everyday things", body:[
+      {table:[["Where","What you see","Link to the lesson"],["A post office in New York City","Carved over the James A. Farley Post Office: “Neither snow nor rain nor heat nor gloom of night stays these couriers from the swift completion of their appointed rounds”","Adapted from Herodotus’s description of the Persian royal messengers. It is often called the US Postal Service’s motto, but it is not an official one."],["Your calendar app","July and August","Named after Julius Caesar and the first emperor, Augustus"],["Your phone charger","The European Union now requires many new phones and other devices sold there to use the same USB-C charging port","Like Qin’s one standard for script and measures, a shared standard makes things work across a large area"],["A free website","Some research websites calculate how long a journey across the Roman Empire took, by road, river or sea","Roads and travel time held empires together"]]},
+      "The clay soldiers from this lesson’s opening scene are now part of a UNESCO World Heritage site, and photos of them are easy to find online. When you see them, remember the workers behind them as well as the emperor."
+    ]},
+    {h:"Common misconceptions", body:[
+      {table:[["Misconception","Closer to the truth"],["Empires spread peacefully because people wanted to join.","Empires were made by conquest. Ashoka’s own edict records the deaths and deportations at Kalinga."],["The Cyrus Cylinder was the first human rights charter.","Historians read it as a royal text praising Cyrus, showing tolerance of local temples, not a charter of rights."],["Rome fell in one day in 476 CE.","Roman rule in the west ended over decades, and the eastern empire lasted until 1453. The causes are debated."],["Only Europe and Asia had large empires.","Aksum in Africa, the Inca in South America and others built large states too."]]}
+    ]},
+    {h:"Key terms", body:[
+      {terms:["empire","satrapy","tribute","legalism"]}
+    ]}
+   ],
+   try:[
+    {id:"e2u10-l5-x1", after:2, type:"number", q:"The Royal Road was about **2,500 km** long. If a traveler walks about **30 km a day**, about how many days does the journey take? Round to the nearest whole day.", answer:83, tol:2, unit:"days", why:"Divide the distance by the distance per day: 2,500 ÷ 30 = 83.3, so about **83 days**, close to three months. Relay riders did it far faster.", wrongs:[{v:75000, tol:500, why:"You multiplied instead of dividing. To find time, divide distance by speed."},{v:8, tol:1, why:"This looks like 250 ÷ 30. Check the zeros: the road was 2,500 km."}]},
+    {id:"e2u10-l5-x2", after:3, type:"mcq", q:"What makes Ashoka’s Rock Edict 13 an unusual source?", options:[
+      {t:"It was written by Ashoka’s enemies in Kalinga after his death, to criticize him and his family.", why:"It was carved on Ashoka’s orders, in his own name."},
+      {t:"A conqueror recorded the deaths and deportations his own war caused.", ok:true, why:"Right. It gives 100,000 killed and 150,000 deported at Kalinga, and expresses his remorse."},
+      {t:"It is the oldest writing in India.", why:"It is from the 200s BCE. The Indus script is far older."},
+      {t:"It is a private letter never meant to be read.", why:"It was carved on rock for the public, as royal messaging."}]},
+    {id:"e2u10-l5-x3", after:4, type:"sort", q:"Which empire does each policy belong to?", buckets:["Achaemenid Persia","Qin and Han China","Rome"], items:[
+      {t:"Provinces run by satraps, checked by royal inspectors", b:0, why:"Satrapies were the Persian system of provinces."},
+      {t:"One standard script, currency and set of measures", b:1, why:"The Qin standardized these, and the Han kept them."},
+      {t:"Citizenship extended to almost all free people in 212 CE", b:2, why:"This was a Roman decision."},
+      {t:"Officials trained in Confucian teaching", b:1, why:"Han emperors made Confucian learning the basis for officials."},
+      {t:"A road of 111 stations from Sardis to Susa", b:0, why:"Herodotus describes the Persian Royal Road."},
+      {t:"Paved roads and a professional army across the Mediterranean", b:2, why:"These were key Roman tools."}]},
+    {id:"e2u10-l5-x4", after:5, type:"match", q:"Match each ruler to what the lesson records about them.", pairs:[
+      ["Sargon of Akkad","Conquered the city-states of Mesopotamia around 2300 BCE","One of the first empire builders."],
+      ["Darius I","Organized the Persian Empire into satrapies","Persian provincial government."],
+      ["Ashoka","Recorded the deaths at Kalinga and promoted dhamma","His Rock Edict 13 describes the war’s cost."],
+      ["Qin Shi Huang","Ordered the burning of many books in 213 BCE","Part of the Qin’s harsh Legalist rule."],
+      ["Augustus","Became the first Roman emperor in 27 BCE","He ended the Roman Republic’s system of rule."]]},
+    {id:"e2u10-l5-x5", after:6, type:"mcq", q:"A documentary says: “Rome fell in 476 because of invasions.” What would a careful historian add?", options:[
+      {t:"Nothing; that is the agreed answer.", why:"Historians have debated the causes for centuries."},
+      {t:"Rome never ended at all.", why:"Roman rule in the west did end; the eastern empire lasted until 1453."},
+      {t:"Roman rule in the west ended over decades, the east lasted to 1453, and scholars debate the causes.", ok:true, why:"Right. Some stress invasions, others internal weakness or a slow transformation."},
+      {t:"It was caused only by climate change, because cold winters ruined the harvests and nothing else mattered at all.", why:"Climate is one suggested factor, but no single cause is agreed."}]},
+    {id:"e2u10-l5-x6", after:6, type:"explain", q:"Choose one empire from the lesson. Explain how it held together, and name who paid the costs.", size:"3–5 sentences", model:"The Qin and Han empire held together through officials sent from the center. It had one script, one money and one set of measures, plus roads and canals. The Han added Confucian education, which gave officials shared values. The costs fell on the conquered states and on ordinary people. The Qin ruled with harsh laws and burned books in 213 BCE. They forced huge numbers of people to work on walls, roads and the First Emperor’s tomb.", points:["Names one empire","Gives at least two tools it used","Names who paid the costs (conquered people, forced workers, enslaved people)","Names the ruler or state responsible"]}
+   ],
+   apply:{intro:"These tasks help you see how states hold territory together, then and now.",
+    tasks:[
+     {t:"Read an ancient ruler’s own words critically", how:["Find a translation of one short royal text carved or written for a ruler. Try an Ashoka edict, the Cyrus Cylinder on the British Museum site, or the *Res Gestae* of Augustus.","Read a short part.","Answer: who wrote it, for whom, what it wants readers to believe, and what it leaves out."], write:"Text… who wrote it… for whom… what it wants readers to believe… what it leaves out…"},
+     {t:"Spot an empire’s tools in your country today", how:["List things that help a large country hold together today. Examples are roads, one national money, one official language, national tests and a postal service.","Match each to one of the tools in the lesson.","Note which tools do not use force."], write:"Modern tool… matching ancient tool… uses force or not…"},
+     {t:"Compare two encyclopedia entries on one empire", how:["Choose one empire from the lesson.","Read its entry in two encyclopedias or reference sites.","Note whether each one names who suffered in its conquests."], write:"Empire… source 1: names who suffered?… source 2: …difference…"}
+    ],
+    proof:"Notes on one ruler’s own text and what it leaves out. A list of modern tools that hold a country together, matched to ancient ones. Two encyclopedia entries compared on how they treat conquest."},
+   read:[{book:"owh1", where:"Chapter 4, section 4.3 “The Persian Empire” and Chapter 5, sections 5.1 “Ancient China” and 5.4 “Vedic India to the Fall of the Maurya Empire”", note:"Read it after this lesson. These sections describe Persian, Chinese and Mauryan rule in more detail."},{book:"owh1", where:"Chapter 7, sections 7.2 “Slavery in the Roman Empire” and 7.3 “The Roman Economy: Trade, Taxes, and Conquest”, and Chapter 10, section 10.3 “The Kingdoms of Aksum and Himyar”", note:"Optional: how Rome’s wealth rested on conquest and slavery, and the African kingdom of Aksum."}],
+   sources:[{t:"Schmitt, R. (2000; updated 2016), Bisotun iii. Darius’s inscriptions, Encyclopaedia Iranica IV/3: 299–305", url:"https://www.iranicaonline.org/articles/bisotun-iii"},{t:"Quinn, P. S., Zhang, S., Xia, Y. & Li, X. (2017), Building the Terracotta Army: Ceramic craft technology and organisation of production at Qin Shihuang’s mausoleum complex, Antiquity 91(358): 966–979", url:"https://doi.org/10.15184/aqy.2017.126"},{t:"Valk, J. (2020), Crime and punishment: Deportation in the Levant in the age of Assyrian hegemony, Bulletin of the American Schools of Oriental Research 384: 77–103", url:"https://doi.org/10.1086/710485"},{t:"Imrie, A. (2015), The Constitutio Antoniniana: An Edict for the Caracallan Empire, PhD dissertation, University of Edinburgh", url:"https://era.ed.ac.uk/bitstreams/23fbe908-48cd-425a-a64e-f64fa8b96c81/download"},{t:"Ward-Perkins, B. (2005), The Fall of Rome and the End of Civilization, Oxford University Press (summary, Faculty of History, University of Oxford)", url:"https://www.history.ox.ac.uk/node/112181"},{t:"Dhammika, S., trans., The Edicts of King Asoka (Rock Edict 13), Buddhist Publication Society", url:"https://www.accesstoinsight.org/lib/authors/dhammika/wheel386.html"},{t:"OpenStax (2022), World History Volume 1, sections 4.3 The Persian Empire, 5.1 Ancient China, 5.4 Vedic India to the Fall of the Maurya Empire and 10.3 The Kingdoms of Aksum and Himyar (peer-reviewed open textbook)", url:"https://openstax.org/books/world-history-volume-1/pages/4-3-the-persian-empire"},{t:"The British Museum, The Cyrus Cylinder (object 1880,0617.1941), curator’s comments", url:"https://www.britishmuseum.org/collection/object/W_1880-0617-1941"},{t:"The Metropolitan Museum of Art, Department of Asian Art (2000), Qin Dynasty (221–206 B.C.)", url:"https://www.metmuseum.org/essays/qin-dynasty-221-206-b-c"}]
+  },
+  /* ===================== LESSON 6 · Religions and philosophies spread ===================== */
+  {id:"e2u10-l6", title:"Religions and philosophies on the move", minutes:85,
+   hook:{q:"Buddhism began in northern India. In which of these places did it later have the largest number of followers for many centuries?", options:["Northern India, where it began","East and Southeast Asia","Western Europe","Southern Africa"], answer:1, reveal:"**East and Southeast Asia.** Buddhism began in northern India around the 400s BCE. Monks, traders and rulers carried it to Sri Lanka, Central Asia, China, Korea, Japan and Southeast Asia. In India itself, it later became much smaller. Religions often grew strongest far from where they began. This lesson looks at how they traveled and changed."},
+   goals:[
+     "Describe several religions and schools of thought as a historian would: fairly, with respect, and without ranking them",
+     "Explain the idea of an “Axial Age” and the main criticisms of it",
+     "Explain the main ways religions spread: teachers and missionaries, trade, rulers, conquest and migration",
+     "Explain how religions changed as they spread, and name rulers who persecuted or protected religious groups"
+   ],
+   learn:[
+    {h:"A monk who went west without permission", body:[
+      {lead:"In 629 CE, a young Buddhist monk named Xuanzang left Chang’an, the capital of Tang China, and headed west. Travel out of the country was forbidden, so he went without permission."},
+      "He wanted better copies of Buddhist texts. The Chinese translations he had studied disagreed with each other, and he hoped to find the originals in India, where the Buddha had taught.",
+      "He crossed the deserts and mountains of Central Asia along the Silk Roads. Then he spent years in India, studying at the great monastery of Nalanda.",
+      "In 645 he came home with hundreds of texts; according to Chinese records, there were 657. The emperor welcomed him, and Xuanzang spent the rest of his life translating texts into Chinese with a team of helpers.",
+      "His journey shows the main ideas of this lesson. Religions traveled with people, along trade routes, and they changed as they were translated."
+    ]},
+    {h:"How historians study religion", body:[
+      {lead:"Historians do not ask which religion is true. They ask what people believed and practiced, how traditions changed, and what difference they made."},
+      "Sociology’s Unit 4 introduced {{religion|religion}} as a system of beliefs, values and practices about what people hold sacred. Historians use the same approach. They describe each tradition in terms its followers would recognize, and they also record what states and religious leaders did, good and bad.",
+      "Dates for founders are often uncertain. The earliest texts about many founders were written down years or centuries after their lives. Followers may also hold traditional dates that differ from those of historians. A careful writer says “according to tradition” or gives a range.",
+      {key:"In history, religions are described, not ranked. Believers’ own accounts and historians’ evidence are both reported, and the difference is made clear."}
+    ]},
+    {h:"Many traditions, many beginnings", body:[
+      "Here are some of the traditions that spread most widely before 1500. The table gives rough dates and places of origin. Each tradition has many branches today.",
+      {table:[["Tradition","Origins","Rough dates"],["Hinduism","South Asia; no single founder; the Vedas are its oldest texts","Vedas composed from about 1500 BCE"],["Judaism","The land of Israel; belief in one God; the Hebrew Bible","Texts written over many centuries, mostly in the first millennium BCE"],["Buddhism","Northern India; the teaching of Siddhartha Gautama, the Buddha","He lived in about the 400s BCE (dates debated)"],["Confucianism","China; the teaching of Confucius on ethics and good government","Confucius: 551–479 BCE (traditional dates)"],["Christianity","Judea, in the Roman Empire; the teaching of Jesus","First century CE"],["Islam","Arabia; the revelations to the Prophet Muhammad, recorded in the Qur’an","Revelations from 610 CE; Muhammad died in 632 CE"]]},
+      "Many other traditions mattered too. Zoroastrianism grew in Persia. Jainism and Sikhism grew in South Asia; Sikhism began around 1500 CE. Daoism grew in China and Shinto in Japan. Africa, the Americas and Oceania had many religions of their own. Most did not send out missionaries, but they shaped whole societies."
+    ]},
+    {h:"The “Axial Age”: a useful idea with critics", body:[
+      "In 1949, the German philosopher Karl Jaspers noticed that several great thinkers lived at roughly the same time, about 800 to 200 BCE. They included the Buddha in India, Confucius and the Daoist teachers in China, the Hebrew prophets in Israel, and philosophers such as Socrates and Plato in Greece. Jaspers called this period the [[axial-age|Axial Age]]. He argued that in it, people in several places began to ask new questions about ethics, the individual and the meaning of life.",
+      "The idea is still widely used, but many scholars criticize it. Some say it picks a few famous men from a few regions of Eurasia and ignores the thought of Africa, the Americas and Oceania. Others say the changes happened over a much longer time and for different reasons in each place. Some doubt that one label can fit such different traditions.",
+      {tip:"When a book uses a big label like “the Axial Age”, ask three things. Who is included? Who is left out? What does the label explain that separate histories would not?"}
+    ]},
+    {h:"How religions traveled", body:[
+      "Some traditions stayed mostly with one people or region. Others welcomed anyone who accepted their teaching. Historians sometimes call these [[missionary-religion|missionary religions]]: Buddhism, Christianity and Islam are the best-known examples. They spread in five main ways, often several at once.",
+      {fig:'<svg viewBox="0 0 340 310"><rect class="d-gold" x="110" y="128" width="120" height="54" rx="8" stroke-width="2"/><text x="170" y="151" text-anchor="middle">A religion</text><text x="170" y="169" text-anchor="middle">spreads by…</text><rect class="d-sage" x="8" y="8" width="150" height="50" rx="8" stroke-width="2"/><text x="83" y="30" text-anchor="middle">Teachers and</text><text x="83" y="48" text-anchor="middle">missionaries</text><rect class="d-sage" x="182" y="8" width="150" height="50" rx="8" stroke-width="2"/><text x="257" y="30" text-anchor="middle">Traders and</text><text x="257" y="48" text-anchor="middle">merchant towns</text><rect class="d-lup" x="8" y="252" width="150" height="50" rx="8" stroke-width="2"/><text x="83" y="274" text-anchor="middle">Rulers who</text><text x="83" y="292" text-anchor="middle">convert</text><rect class="d-rose" x="182" y="252" width="150" height="50" rx="8" stroke-width="2"/><text x="257" y="274" text-anchor="middle">Conquest and</text><text x="257" y="292" text-anchor="middle">new rulers</text><rect class="d-soft" x="8" y="130" width="90" height="50" rx="8" stroke-width="2"/><text x="53" y="160" text-anchor="middle">Migration</text><path class="d-ink" d="M110 58 L140 128 M230 58 L200 128 M98 155 L110 155 M110 252 L140 182 M230 252 L200 182" stroke-width="2" fill="none"/></svg>', alt:"A box in the middle reads: a religion spreads by. Lines join it to five boxes: teachers and missionaries; traders and merchant towns; rulers who convert; conquest and new rulers; migration.", cap:"Five ways religions spread. Most spread by several at once."},
+      {list:[
+        "**Teachers and missionaries.** Ashoka sent Buddhist missions to Sri Lanka and beyond in the 200s BCE. Christian missionaries traveled across the Roman world and later into Asia, Africa and northern Europe.",
+        "**Traders.** Muslim merchants and scholars carried Islam along trade routes into West Africa, East Africa and Southeast Asia. Local rulers and traders often converted first, then wider populations over generations.",
+        "**Rulers who convert.** King Ezana of Aksum adopted Christianity in the 300s CE. The Roman emperor Constantine supported Christianity from 312 CE, and in 380 CE the emperor Theodosius I made it the official religion of the empire.",
+        "**Conquest.** In the 600s and 700s, armies sent by the early caliphs conquered lands from Spain to Central Asia and created a huge Muslim-ruled state. Conversion in many of these lands was gradual and took centuries. Christian rulers also spread their faith by force. In his wars against the Saxons (772–804), the Frankish king Charlemagne forced the conquered Saxons to accept baptism.",
+        "**Migration.** People carry their faith when they move, as Jewish communities did across the Mediterranean, the Middle East and beyond."
+      ]},
+      {h:"Coins as evidence"},
+      "Coins show how a ruler’s faith could change. Aksum minted its own coins in gold, silver and copper, and they record King Ezana’s change of religion:",
+      {table:[["","Early in Ezana’s reign","Later in his reign"],["Symbol on his coins","A crescent and disc, linked to the older gods of Aksum","A cross, on his gold coins, the ones used in long-distance trade"]]},
+      "The coins traveled with traders across the Red Sea and the Indian Ocean. So they also announced the king’s new faith far beyond Aksum.",
+    ]},
+    {h:"Changing as they traveled", body:[
+      "Religions did not arrive unchanged. They met local languages, customs and beliefs, and adapted. When traditions blend in this way, scholars call it [[syncretism]]. The word is descriptive, not an insult, though some believers dislike it.",
+      {ex:"**India, about 400s BCE:** the Buddha teaches in northern India.\n**Sri Lanka, 200s BCE:** missions sent in Ashoka’s time bring Buddhism; Sri Lanka keeps early texts in the Pali language.\n**Central Asia and China, from about the first century CE:** monks and merchants carry Buddhist texts along trade routes. Translators use Chinese words, some borrowed from Daoism, to explain new ideas.\n**China, later centuries:** new schools grow, such as Chan, which stresses meditation.\n**Korea and Japan, 300s–500s CE:** Buddhism arrives with teachers, texts and art from China and Korea, and lives alongside local traditions such as Shinto in Japan.\n**Result:** one tradition, many forms, each shaped by the places it passed through.", label:"Example: Buddhism’s long journey east"},
+      "Christianity in Ethiopia developed its own liturgy in the Ge’ez language. Islam in West Africa, Persia and Indonesia took on local forms of art, law and scholarship. Each community saw its practice as true to the original teaching.",
+      "Xuanzang, from this lesson’s opening scene, is part of this story. He translated with a team of more than twenty helpers, and his journey later inspired the famous Chinese novel *Journey to the West*.",
+    ]},
+    {h:"Persecution and protection", body:[
+      "Rulers often decided whether a religious group could live in peace. Their records show both protection and persecution. Here are a few documented cases, with the rulers responsible:",
+      {list:[
+        "From 303 CE, the Roman emperor **Diocletian** ordered attacks on Christians. His officials destroyed churches and scriptures, and they imprisoned and executed many Christians.",
+        "Later, Christian Roman emperors such as **Theodosius I** banned the old sacrifices to the gods. They also closed many temples.",
+        "In 845 CE, the Tang emperor **Wuzong** of China ordered thousands of Buddhist monasteries closed. He forced monks and nuns to return to ordinary life.",
+        "Many rulers also protected minorities. Under many Islamic states, Jews and Christians were recognized as protected communities (*dhimmi*). They could practice their religion but paid a special tax and faced legal limits."
+      ]},
+      {warn:"A whole religion did not persecute anyone: specific rulers, officials and groups did. History names those who acted and avoids blaming all followers of a faith, across all times, for what some of them did."}
+    ]},
+    {h:"Where you’ll see this: faiths on your screen", body:[
+      {table:[["Where","What you see","Link to the lesson"],["Your calendar app","Holidays from many traditions, such as Diwali, Vesak, Hanukkah, Christmas and Eid al-Fitr","Many of these dates follow lunar calendars, so they move. Eid comes earlier each year on the usual calendar."],["Meditation apps","The word “Zen”","It comes, through Japanese, from the Chinese “Chan”, which comes from a Sanskrit word for meditation: one word that traveled with Buddhism"],["Free museum websites","The Diamond Sutra, a Buddhist text printed in China in 868 CE and found in a cave near Dunhuang","The oldest known printed book with a date. The British Library and the International Dunhuang Programme show it online."],["News and data","Reports by research centers on how the world’s religions are changing","Look for charts by region. Such reports are a source for numbers, not for which faith is true."]]},
+      "Xuanzang carried his texts on foot and by horse. Today the same texts can be read on a phone, in many languages."
+    ]},
+    {h:"Common misconceptions", body:[
+      {table:[["Misconception","Closer to the truth"],["Religions stay the same as they spread.","They adapt to new languages and cultures; scholars call blending syncretism."],["Islam spread only by the sword.","Conquest created states with Muslim rulers, but most people changed faith slowly. Traders and scholars also took Islam to many lands that were never conquered."],["Buddhism is mainly an Indian religion today.","For many centuries most Buddhists have lived in East and Southeast Asia and Sri Lanka."],["The Axial Age is an agreed fact.","It is a debated label, criticized for leaving out much of the world."]]}
+    ]},
+    {h:"Key terms", body:[
+      {terms:["religion","axial-age","missionary-religion","syncretism"]}
+    ]}
+   ],
+   try:[
+    {id:"e2u10-l6-x1", after:2, type:"match", q:"Match each tradition to its origins, as the lesson describes them.", pairs:[
+      ["Buddhism","Teaching of Siddhartha Gautama in northern India","He lived in about the 400s BCE; exact dates are debated."],
+      ["Confucianism","Teaching of Confucius on ethics and government in China","Traditional dates: 551–479 BCE."],
+      ["Islam","Revelations to Muhammad in Arabia from 610 CE","Recorded in the Qur’an."],
+      ["Hinduism","No single founder; the Vedas are its oldest texts","Composed from about 1500 BCE in South Asia."],
+      ["Christianity","Teaching of Jesus in Judea, first century CE","Then part of the Roman Empire."]]},
+    {id:"e2u10-l6-x2", after:3, type:"mcq", q:"Which is a main criticism of Karl Jaspers’s idea of the “Axial Age”?", options:[
+      {t:"It covers too short a period to matter.", why:"Critics argue the opposite: the changes took longer than one period."},
+      {t:"It focuses on a few famous thinkers in parts of Eurasia and leaves out much of the world.", ok:true, why:"Right. Critics say it ignores Africa, the Americas and Oceania, and treats different changes as one."},
+      {t:"It claims that religion began in 1949.", why:"1949 is when Jaspers wrote. The idea is about 800–200 BCE."},
+      {t:"It ranks Christianity and Greek philosophy above all other religions and traditions of thought in the world.", why:"The idea covers several traditions; ranking is not its claim."}]},
+    {id:"e2u10-l6-x3", after:4, type:"sort", q:"Which way of spreading does each example show?", buckets:["Missionaries","Trade","Ruler converts","Conquest"], items:[
+      {t:"Buddhist missions sent to Sri Lanka in the 200s BCE", b:0, why:"These were missions sent to teach."},
+      {t:"Muslim merchants settle in East African port towns", b:1, why:"Islam spread with traders and merchant communities."},
+      {t:"King Ezana of Aksum adopts Christianity in the 300s CE", b:2, why:"A ruler’s conversion changed the kingdom’s official religion."},
+      {t:"Arab-Islamic armies create a state from Spain to Central Asia", b:3, why:"This was conquest; conversion of the population took centuries."},
+      {t:"Monks travel with Silk Road caravans to teach in China", b:0, why:"Monks are teachers; they traveled with traders but came to teach."},
+      {t:"Emperor Constantine supports Christianity from 312 CE", b:2, why:"An emperor’s support changed the religion’s position in the empire."}]},
+    {id:"e2u10-l6-x4", after:5, type:"order", q:"Put the steps of Buddhism’s journey in order, from earliest to latest.", items:[
+      {t:"The Buddha teaches in northern India", why:"About the 400s BCE."},
+      {t:"Missions reach Sri Lanka", why:"In the 200s BCE, in Ashoka’s time."},
+      {t:"Monks and merchants bring Buddhist texts to China", why:"From about the first century CE."},
+      {t:"Buddhism reaches Japan from Korea and China", why:"In the 500s CE."}]},
+    {id:"e2u10-l6-x5", after:6, type:"mcq", q:"A post says: “Christians destroyed the old Roman religion.” Which version follows the lesson’s rule on naming responsibility?", options:[
+      {t:"“Christianity caused the end of Roman religion.”", why:"This blames a whole faith, not the people who acted."},
+      {t:"“Christian Roman emperors, such as Theodosius I, banned the old sacrifices and shut many temples.”", ok:true, why:"Right. It names the rulers responsible and what they did."},
+      {t:"“Roman religion just faded away by itself.”", why:"This hides the rulers’ actions, which are documented."},
+      {t:"“All Christians, in every century and every land, fought other religions and tried to wipe them out.”", why:"This blames a whole people across time, which the lesson warns against."}]},
+    {id:"e2u10-l6-x6", after:6, type:"explain", q:"Using one example from the lesson, explain how a religion changed as it spread to a new region.", size:"3–5 sentences", model:"Buddhism began in northern India, and monks and merchants carried it along trade routes to China from about the first century CE. Translators used Chinese words, some borrowed from Daoism, to explain Buddhist ideas, and new schools such as Chan grew, which stressed meditation. Later, Buddhism reached Japan and lived alongside local Shinto traditions. So the same tradition took different forms in different places, which scholars call syncretism.", points:["Names a religion and the regions it moved between","Gives at least one specific change","Explains why it changed (language, local beliefs, culture)","Uses the idea of syncretism or adaptation correctly"]}
+   ],
+   apply:{intro:"These tasks use public sources to look at the history of religions respectfully. They never ask about your own beliefs.",
+    tasks:[
+     {t:"Read a museum page about a religious object", how:["Search a museum website for a religious object from another time and place. Examples are a Buddhist statue, a decorated Qur’an, an Ethiopian book or a carving from a Hindu temple.","Read its page.","Note where it was made, when, and what it shows about how the tradition traveled."], write:"Object… museum… where and when made… what it shows about movement or blending…"},
+     {t:"Map one religion’s journey", how:["Choose one tradition from the lesson.","Use a good encyclopedia or a university page. List four places it reached before 1500, and roughly when.","Note the main way it spread to each place: teachers, trade, rulers, conquest or migration."], write:"Tradition… place and date… how it arrived (×4)…"},
+     {t:"Check a claim about the past", how:["Find one short claim online about how a religion spread, for example in a social media post or an article.","Compare it with one reliable source.","Note whether it names the people who acted or blames a whole faith."], write:"Claim… reliable source says… names actors or blames a whole faith?…"}
+    ],
+    proof:"Notes on one religious object and what it shows. A four-stop journey for one tradition, with how it spread. One online claim checked against a reliable source."},
+   read:[{book:"owh1", where:"Chapter 5, section 5.4 “Vedic India to the Fall of the Maurya Empire” and Chapter 7, section 7.4 “Religion in the Roman Empire”", note:"Read it after this lesson. It covers the Vedic tradition, Buddhism, and religion and Christianity in Rome."},{book:"owh1", where:"Chapter 11, sections 11.1 “The Rise and Message of Islam” and 11.3 “Islamization and Religious Rule under Islam”, and Chapter 12, section 12.2 “East-West Interactions in the Early Middle Ages”", note:"Optional: the rise and spread of Islam, and how Buddhism traveled across Asia."}],
+   sources:[{t:"Mullins, D. A., Hoyer, D., Collins, C. et al. (2018), A systematic assessment of “Axial Age” proposals using global comparative historical evidence, American Sociological Review 83(3): 596–626", url:"https://doi.org/10.1177/0003122418772567"},{t:"Internet Encyclopedia of Philosophy (peer-reviewed), Xuanzang (Hsüan-tsang)", url:"https://iep.utm.edu/xuanzang/"},{t:"Butts, A. M. (2025), Ezana of Aksum: The first Christian African king, Aethiopica 28: 7–38", url:"https://journals.sub.uni-hamburg.de/aethiopica/article/download/2433/2360/7842"},{t:"Jiménez Sánchez, J. A. (2010), Teodosio I, Libanio y la prohibición de los sacrificios, Latomus 69", url:"https://diposit.ub.edu/bitstreams/4e1edee3-dbdd-43eb-b62f-ede35a99d3b2/download"},{t:"Charlemagne, Capitulary for Saxony (775–790), trans. D. C. Munro (1900), Internet Medieval Sourcebook, Fordham University", url:"https://sourcebooks.fordham.edu/source/carol-saxony.asp"},{t:"OpenStax (2022), World History Volume 1, sections 7.4 Religion in the Roman Empire, 11.1 The Rise and Message of Islam, 11.3 Islamization and Religious Rule under Islam and 12.2 East-West Interactions (peer-reviewed open textbook)", url:"https://openstax.org/books/world-history-volume-1/pages/11-3-islamization-and-religious-rule-under-islam"},{t:"International Dunhuang Programme, British Library, Buddhist texts: the Diamond Sutra", url:"https://idp.bl.uk/exhibition/buddhism-on-the-silk-roads/articles/buddhism-on-the-ground/buddhist-texts-the-diamond-sutra"}]
+  },
+  /* ===================== LESSON 7 · Trade networks ===================== */
+  {id:"e2u10-l7", title:"Trade networks: Silk Roads, Indian Ocean and Sahara", minutes:90,
+   hook:{q:"The name “Silk Road” sounds ancient. When was it first used?", options:["By Han Chinese officials, about 100 BCE","By Roman merchants, about 100 CE","By a German geographer in the 1870s","By UNESCO in 2014"], answer:2, reveal:"**By a German geographer in the 1870s.** Ferdinand von Richthofen used the word *Seidenstraße* (“silk road”) in 1877. The traders themselves never used it. They knew many separate routes between towns, and silk was only one of many goods. Historians now often say “Silk Roads”, in the plural. This lesson looks at three great trade networks and what moved along them."},
+   goals:[
+     "Describe the Silk Roads, the Indian Ocean trade and the trans-Saharan routes: where they ran, how they worked and what moved",
+     "Explain how monsoon winds and camels made long-distance trade possible",
+     "Explain that ideas, religions, technologies and diseases moved along trade routes as well as goods",
+     "Name the states and traders who carried enslaved people along these routes"
+   ],
+   learn:[
+    {h:"A town built of salt", body:[
+      {lead:"In February 1352, the traveler Ibn Battuta left Sijilmasa, a market town on the northern edge of the Sahara, with a camel caravan heading south."},
+      "According to his own account, he had already spent more than twenty years traveling in Arabia, East Africa and Asia. Now he wanted to see Mali, the West African empire famous for its gold.",
+      {table:[["Stop","When","What he describes"],["Sijilmasa","February 1352","The caravan sets out south, into the desert."],["Taghaza","About 25 days later","A salt-mining village in the middle of the desert. Its houses and its mosque were built of blocks of salt, with roofs of camel skin. There were no trees, only sand. Enslaved workers dug the salt out of the ground, and caravans carried the slabs south, where they were traded for gold."],["Walata","About two months after leaving Sijilmasa","The caravan reaches the northern edge of the Mali Empire."]]},
+      "His journey raises the questions of this lesson: why people crossed the largest hot desert on Earth, how they did it, and what, and whom, they carried."
+    ]},
+    {h:"Why long-distance trade grew", body:[
+      {lead:"People traded long before cities. Obsidian, a volcanic glass for sharp tools, traveled hundreds of kilometers between foragers."},
+      "With cities and states came more demand for goods that were rare at home: metals, spices, fine cloth, horses, ivory and gold. Rulers wanted luxuries to show their power and to give as gifts. Merchants wanted profit. States wanted taxes on the trade that passed through their lands.",
+      "Most long-distance trade before 1500 was **relay trade**. Few merchants traveled the whole way. Ibn Battuta made the whole journey himself, but most goods did not. Goods passed from trader to trader, town to town. Each one added a profit. A bale of silk might change hands many times between China and the Mediterranean.",
+      {ex:"A merchant buys silk for 10 coins. Five traders carry it onward, one after another. Each adds 20 percent before selling.\n**After trader 1:** 10 × 1.2 = 12 coins.\n**After trader 2:** 12 × 1.2 = 14.4.\n**After trader 3:** 17.28. **After trader 4:** 20.74. **After trader 5:** about 24.88.\n**Result:** the silk costs about 2.5 times its starting price at the end. That is why goods from far away were luxuries.\n(Invented numbers, to show how relay trade raises prices.)", label:"Example: how relay trade raises prices"},
+      {key:"Long-distance trade linked regions that never met directly. Goods moved by relays, and each stop added cost, taxes and contact."}
+    ]},
+    {h:"The Silk Roads", body:[
+      "The [[silk-roads|Silk Roads]] were a network of land routes across Central Asia, linking China with Persia, India, the Middle East and the Mediterranean. The German geographer Ferdinand von Richthofen gave them the name in 1877. UNESCO and many historians now use the plural, to show that there were many routes.",
+      "In the 100s BCE, the Han emperor Wudi sent an envoy, Zhang Qian, to Central Asia to look for allies against the Xiongnu, a powerful steppe confederation. His reports showed Han rulers the riches of the west, including strong horses. Han armies then pushed into the Gansu corridor, and trade along the routes grew.",
+      "Caravans of camels and horses carried goods between oasis towns, such as Dunhuang, Kashgar, Samarkand and Merv. Merchants from many peoples took part. **Sogdian** traders, from the area around Samarkand in today’s Uzbekistan and Tajikistan, were already in China by the early 300s, and they were the main caravan merchants of Central Asia from about the 400s to the 700s CE. They kept trading communities in many Chinese cities.",
+      "A small bundle of Sogdian letters shows what that life was like. In the early 300s CE, Sogdians living in China wrote letters to family and business partners. The letters were never delivered. In 1907, the archaeologist Aurel Stein found them in a ruined watchtower west of Dunhuang. One is from a woman named Miwnay. Her merchant husband had left her and their daughter in Dunhuang years before, and the people she asked for help had refused. In the translation by the scholar Nicholas Sims-Williams, she tells him she would rather be a dog’s or a pig’s wife than his.",
+      "Letters like hers show that the Silk Roads were made of people as well as goods.",
+      "Silk went west. Horses, glass, silver, wool and later cotton went east. Paper-making traveled west from China. It was known in Samarkand by the 700s CE (merchants there were already receiving letters on paper in the 300s), and paper-making spread to Baghdad by the late 700s. Religions traveled too: Buddhism, Manichaeism, Christianity of the Church of the East, and later Islam."
+    ]},
+    {h:"The Indian Ocean: trading on the wind", body:[
+      "The largest sea trade before 1500 crossed the Indian Ocean. It linked East Africa, Arabia, the Persian Gulf, India, Southeast Asia and China.",
+      "It depended on the **monsoon**: winds that blow in one direction for about half the year and the other direction for the other half. In the Arabian Sea, winds blow mostly from the northeast in the winter months and from the southwest in the summer months. Sailors learned to time their voyages: out with one monsoon, home with the next. This [[monsoon-trade|monsoon trade]] made regular long voyages possible with sailing ships, such as the Arab and Indian *dhow* and the Chinese junk.",
+      "Port cities grew all around the ocean: Aden, Hormuz, Calicut, Malacca, Quanzhou. On the East African coast, the [[swahili-coast|Swahili city-states]], such as Kilwa, Mombasa and Malindi, traded gold and ivory from inland Africa for silver, carnelian, perfumes, Persian pottery and Chinese porcelain. Their language, Kiswahili, is a Bantu language with many words borrowed from Arabic. Many of their merchants and rulers were Muslim.",
+      "Pepper, spices and cotton cloth came from India. Porcelain and silk came from China. Horses came from Arabia and Persia, and gold from Africa. People moved too. Merchants settled abroad and married local people, so many ports had mixed communities.",
+      {h:"One merchant’s letters"},
+      "We can follow one merchant on this ocean thanks to the Cairo Geniza. This was a synagogue storeroom where Cairo’s Jewish community kept old papers for centuries instead of throwing them away. Hundreds of thousands of pages survive.",
+      "Among them are letters of Abraham Ben Yiju, a Jewish merchant who lived and traded in India in the 1130s and 1140s. He was one of those merchants who settled abroad. His business partner in Aden, in Yemen, was Madmun ibn Hasan. In letters from about 1145, Madmun wrote about pepper and betel nuts, prices, debts and ships that could not sail. Every plan depended on the monsoon. A letter or a load of pepper could only cross when the wind was right, so news could take months to arrive."
+    ]},
+    {h:"Across the Sahara", body:[
+      "The Sahara is the largest hot desert on Earth. Crossing it took weeks. Camels became common in North Africa in the first centuries CE, and regular trade across the desert grew from the 700s CE. Camels can go many days without water and carry heavy loads.",
+      "Water was the danger. According to Ibn Battuta, his caravan paid a scout, called a *takshif*, to ride ahead to Walata. People there would then bring water out to meet the travelers.",
+      "[[trans-saharan-trade|Trans-Saharan trade]] linked North Africa and the Mediterranean with the states of West Africa’s Sahel, the grassland belt south of the desert. The main exchange was **gold for salt**. West Africa had rich gold fields. Salt, needed for health and food preservation, was mined in the desert at places such as Taghaza. Copper, cloth, horses, books and glass also moved south. Ivory, leather and kola nuts moved north.",
+      "Mali’s gold became famous far away in 1324, when its ruler, **Mansa Musa**, passed through Cairo on his pilgrimage to Mecca. He traveled with a huge following, and he spent and gave away a great deal of gold. According to the Egyptian official al-Umari, who wrote about it some years later, the value of gold in Cairo fell and still had not recovered.",
+      "Powerful states grew by controlling and taxing this trade. **Ghana** (Wagadu) was the first well-known one; Arab writers described it from the 700s CE. **Mali** followed in the 1200s, and **Songhai** in the 1400s. Cities such as **Timbuktu** and **Gao** became centers of trade and of Islamic scholarship, with libraries of manuscripts.",
+      {fig:'<svg viewBox="0 0 340 318"><text x="170" y="18" text-anchor="middle">Three networks (simplified)</text><rect class="d-gold" x="8" y="30" width="324" height="82" rx="8" stroke-width="2"/><text x="18" y="52">Silk Roads (land)</text><text class="s" x="18" y="72">China – oasis towns – Persia – Mediterranean</text><text class="s" x="18" y="92">silk, horses, paper, glass, Buddhism</text><rect class="d-sage" x="8" y="122" width="324" height="82" rx="8" stroke-width="2"/><text x="18" y="144">Indian Ocean (sea, monsoon)</text><text class="s" x="18" y="164">East Africa – Arabia – India – China</text><text class="s" x="18" y="184">spices, cloth, gold, porcelain, Islam</text><rect class="d-lup" x="8" y="214" width="324" height="82" rx="8" stroke-width="2"/><text x="18" y="236">Trans-Saharan (land, camel)</text><text class="s" x="18" y="256">West Africa – Sahara – North Africa</text><text class="s" x="18" y="276">gold, salt, copper, books, Islam</text><text class="s" x="170" y="312" text-anchor="middle">Hubs such as Cairo linked the networks.</text></svg>', alt:"Three stacked boxes. Silk Roads, by land: China, oasis towns, Persia, the Mediterranean; silk, horses, paper, glass, Buddhism. Indian Ocean, by sea with the monsoon: East Africa, Arabia, India, China; spices, cloth, gold, porcelain, Islam. Trans-Saharan, by land with camels: West Africa, the Sahara, North Africa; gold, salt, copper, books, Islam. A note says hubs such as Cairo linked the networks.", cap:"A schematic, not a map. Each network was many routes, and the three were connected."}
+    ]},
+    {h:"Enslaved people on the trade routes", body:[
+      "These networks also carried enslaved people. Historians name who did this where the record allows.",
+      "Ibn Battuta saw this trade himself. At Taghaza, the salt was dug by enslaved workers. And on his way home in 1353, according to his own account, he joined a caravan that was taking about 600 enslaved women north across the desert.",
+      {list:[
+        "Across the Sahara, merchants carried enslaved people north from West and Central Africa to North Africa and beyond. Many were captured in raids or wars by Sahelian states and their rivals, and sold to traders.",
+        "In the Indian Ocean, traders took enslaved East Africans to Arabia, Persia, Iraq and India. In southern Iraq in the 800s CE, enslaved East Africans forced to work on the land, known as the Zanj, led a long revolt (869–883) against the Abbasid state.",
+        "On the Silk Roads and the steppe, armies and raiders took captives and sold them in markets from China to the Mediterranean."
+      ]},
+      "Scholars debate the size of these trades, because records are fragmentary. Estimates for the trans-Saharan trade over many centuries run into millions of people, but historians give them as wide ranges and treat them with care. Unit 11 covers the Atlantic slave trade, which began in the 1400s. It moved more people in a much shorter time, and it tied slavery to race."
+    ]},
+    {h:"What else moved: ideas and diseases", body:[
+      "Trade routes carried far more than goods. Buddhist monks traveled with Silk Road caravans. Muslim scholars, Ibn Battuta among them, traveled with Saharan and Indian Ocean merchants. Numerals, crops, recipes, music, medicine and art moved too.",
+      {ex:"A blue-and-white porcelain bowl is found at Kilwa, on the coast of today’s Tanzania.\n**Where it was made:** in China, probably at Jingdezhen.\n**What made it blue:** cobalt, often brought to China from Persia.\n**How it reached Kilwa:** by ship across the Indian Ocean, through several ports.\n**What it shows:** one object joined China, Persia and East Africa, and a Swahili family that wanted fine imported goods.", label:"Example: one bowl, three regions"},
+      "Diseases moved as well. Crowded caravans and ships carried germs between populations that had never met them. Lesson 10 shows how plague spread along these same routes in the 1300s."
+    ]},
+    {h:"Where you’ll see this: the same routes today", body:[
+      {h:"Cobalt, then and now"},
+      "The blue on the Kilwa bowl came from cobalt. Most phone batteries contain cobalt too. Like a bale of silk, it passes through many hands on its way to you:",
+      {ol:[
+        "**Mined:** according to the US Geological Survey, about three-quarters of the world’s mined cobalt in 2023 came from the Democratic Republic of the Congo.",
+        "**Refined:** much of it is then refined in China.",
+        "**Built in:** it goes into batteries and phones made in other countries.",
+        "**Sold:** the phone reaches a shop, and your pocket."
+      ]},
+      "Those hands are not always safe. In 2016, Amnesty International reported that children and adults were digging cobalt by hand in dangerous small mines in the Congo. It called on battery and phone companies to check where their cobalt came from. Relay trade makes it easy for each buyer to say they did not know.",
+      {h:"Old chokepoints"},
+      "According to UNCTAD, the UN trade agency, more than 80 percent of world trade by volume still travels by sea. Ships still pass through narrow waters that medieval sailors knew:",
+      {table:[["Chokepoint","Medieval port nearby"],["Strait of Malacca","Malacca"],["Bab el-Mandeb","Aden"],["Strait of Hormuz","Hormuz"]]},
+      "A blocked passage slows trade far away. In March 2021, the container ship *Ever Given* got stuck across the Suez Canal for six days, and hundreds of ships waited in line.",
+      {h:"See it yourself"},
+      "Large ships send out their position by radio, using a system called AIS, and several free websites show these signals on a live map. Find the Strait of Malacca on one, and you will see an old monsoon route crowded with ships."
+    ]},
+    {h:"Common misconceptions", body:[
+      {table:[["Misconception","Closer to the truth"],["The Silk Road was one road, named in ancient times.","It was a network of many routes, named in 1877."],["Africa was cut off from world trade before Europeans arrived.","East and West Africa were central to Indian Ocean and trans-Saharan trade for many centuries."],["Trade only moved goods.","It also moved religions, ideas, technologies, crops, people and diseases."],["Merchants traveled the whole way from China to Rome.","Most trade passed from trader to trader in relays."]]}
+    ]},
+    {h:"Key terms", body:[
+      {terms:["silk-roads","monsoon-trade","swahili-coast","trans-saharan-trade"]}
+    ]}
+   ],
+   try:[
+    {id:"e2u10-l7-x1", after:1, type:"number", q:"Using the relay-trade example: a bale of cloth starts at **20 coins**, and **three** traders each add **25 percent**. What does it cost after the third trader? Round to two decimal places.", answer:39.06, tol:0.05, unit:"coins", why:"Multiply by 1.25 three times: 20 × 1.25 = 25; 25 × 1.25 = 31.25; 31.25 × 1.25 = **39.06 coins**. Each trader adds 25 percent of the new, higher price.", wrongs:[{v:35, tol:0.05, why:"This adds 25 percent of the starting price three times (20 + 5 + 5 + 5). Each trader adds 25 percent of the price they paid, which keeps rising."},{v:25, tol:0.05, why:"This is the price after one trader only. There are three."}]},
+    {id:"e2u10-l7-x2", after:3, type:"mcq", q:"Why could Indian Ocean sailors make regular voyages between India and East Africa?", options:[
+      {t:"They used steam engines.", why:"Steam ships came in the 1800s, long after this period."},
+      {t:"The monsoon winds blow one way for part of the year and the other way for the rest.", ok:true, why:"Right. Sailors went out with one monsoon and came home with the next."},
+      {t:"The Indian Ocean has almost no wind, so sailors rowed their ships calmly in every season of the year.", why:"The Indian Ocean has strong seasonal winds; ships used sails."},
+      {t:"They followed the coast of Europe.", why:"These routes ran between Africa, Arabia and Asia, far from Europe."}]},
+    {id:"e2u10-l7-x3", after:4, type:"sort", q:"On which network did each happen?", buckets:["Silk Roads","Indian Ocean","Trans-Saharan"], items:[
+      {t:"Sogdian merchants trade between Samarkand and Chinese cities.", b:0, why:"Sogdians were key traders on the overland Silk Roads."},
+      {t:"Kilwa’s merchants buy Chinese porcelain with gold and ivory.", b:1, why:"Kilwa was a Swahili port on the Indian Ocean."},
+      {t:"Camel caravans carry salt from Taghaza to the Sahel.", b:2, why:"Salt for gold was the core of trans-Saharan trade."},
+      {t:"Ships wait in Calicut for the monsoon to change.", b:1, why:"Monsoon timing ruled Indian Ocean voyages."},
+      {t:"Zhang Qian travels west on a Han mission.", b:0, why:"His journey helped open Han China’s contacts with Central Asia."},
+      {t:"Scholars bring manuscripts to Timbuktu.", b:2, why:"Timbuktu grew as a trans-Saharan trade and scholarship center."}]},
+    {id:"e2u10-l7-x4", after:5, type:"mcq", q:"Which sentence describes the Zanj revolt the way the lesson asks you to name actors?", options:[
+      {t:"“There was some unrest in Iraq in the 800s.”", why:"This hides who revolted and why."},
+      {t:"“Enslaved East Africans forced to work in southern Iraq revolted against the Abbasid state from 869 to 883.”", ok:true, why:"Right. It names who acted, against whom, and when."},
+      {t:"“Africans attacked Iraq.”", why:"This is misleading. The rebels were enslaved people who were already in Iraq. They rose up against their owners and the state."},
+      {t:"“Slavery in Iraq ended peacefully.”", why:"The revolt was long and violent, and slavery did not end."}]},
+    {id:"e2u10-l7-x5", after:6, type:"match", q:"Match each item to what it shows about trade networks.", pairs:[
+      ["Blue-and-white bowl at Kilwa","Goods joined China, Persia and East Africa","Chinese porcelain, Persian cobalt, Swahili buyers."],
+      ["Paper in Samarkand by the 700s","Technologies moved west from China","Paper-making spread to Baghdad soon after."],
+      ["Buddhist monks with caravans","Religions traveled with traders","Monks and merchants used the same routes."],
+      ["Plague in the 1300s","Diseases spread along trade routes","Lesson 10 follows this story."]]},
+    {id:"e2u10-l7-x6", after:6, type:"explain", q:"A textbook map shows only one “Silk Road” from China to Rome. Explain what it leaves out, using the lesson.", size:"3–5 sentences", model:"There was no single road: the Silk Roads were many land routes between oasis towns, and the name was only invented in 1877. Most goods moved in relays, not in one journey from China to Rome. The map also leaves out the Indian Ocean sea routes and the trans-Saharan routes, which linked Africa, Arabia, India and China. And it leaves out what else moved: religions, paper, ideas, enslaved people and diseases.", points:["Says it was many routes, not one","Mentions relay trade or the 1877 name","Names another network left out","Mentions things besides goods that moved"]}
+   ],
+   apply:{intro:"These tasks help you see long-distance exchange in objects and places you can find.",
+    tasks:[
+     {t:"Trace one object in a museum collection", how:["Search a museum website for an object linked to one of the three networks. Examples are Chinese porcelain found in Africa, a Sogdian silver cup, or a West African gold weight.","Note where it was made, where it was found, and the route it probably took."], write:"Object… made in… found in… probable route… what it shows…"},
+     {t:"Follow one modern product’s route", how:["Choose one product near you with a label that says where it was made.","List the steps it probably took to reach you.","Compare with relay trade: how many hands did it pass through?"], write:"Product… made in… steps to reach me… comparison with relay trade…"},
+     {t:"Read about one trading city", how:["Choose Kilwa, Timbuktu, Samarkand, Malacca or Calicut.","Read its UNESCO or museum page.","Note what it traded, which peoples met there, and which religions were present."], write:"City… goods… peoples… religions…"}
+    ],
+    proof:"Notes on one traded object’s route. A modern product’s route compared with relay trade. A short profile of one trading city."},
+   read:[{book:"owh1", where:"Chapter 12, sections 12.1 “The Indian Ocean World in the Early Middle Ages” and 12.2 “East-West Interactions in the Early Middle Ages”", note:"Read it after this lesson. It covers the Indian Ocean trade and the Silk Roads, including the Sogdians in section 12.3."},{book:"owh1", where:"Chapter 9, section 9.4 “North Africa’s Mediterranean and Trans-Saharan Connections” and Chapter 15, section 15.3 “The People of the Sahel”", note:"Optional: the trans-Saharan trade and the Sahel states of Ghana, Mali and Songhai."}],
+   sources:[{t:"Ibn Battuta, Travels in Asia and Africa, 1325–1354, trans. H. A. R. Gibb (1929), Internet Medieval Sourcebook, Fordham University", url:"https://sourcebooks.web.fordham.edu/source/1354-ibnbattuta.asp"},{t:"ORIAS, University of California, Berkeley, The Travels of Ibn Battuta: Journey to Mali (after Dunn 1986 and Hamdun & King 1975)", url:"https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/journey-mali-1350-1351"},{t:"Chin, T. (2013), The invention of the Silk Road, 1877, Critical Inquiry 40(1): 194–219", url:"https://doi.org/10.1086/673232"},{t:"Encyclopaedia Iranica, Sogdian trade (peer-reviewed reference work)", url:"https://www.iranicaonline.org/articles/sogdian-trade"},{t:"Sims-Williams, N., Ancient Letters, Encyclopaedia Iranica; Smithsonian Freer|Sackler, The Sogdians: The Ancient Letters", url:"https://www.iranicaonline.org/articles/ancient-letters"},{t:"Princeton Geniza Project, Letter from Maḍmūn b. Ḥasan (Aden) to Avraham Ben Yijū, c. 1145 (CUL Or.1080 J263 + T-S NS J285)", url:"https://geniza.princeton.edu/en/documents/5483/"},{t:"The Metropolitan Museum of Art, The Empires of the Western Sudan: Mali Empire", url:"https://www.metmuseum.org/essays/the-empires-of-the-western-sudan-mali-empire"},{t:"UNESCO World Heritage Centre, Ruins of Kilwa Kisiwani and Ruins of Songo Mnara", url:"https://whc.unesco.org/en/list/144"},{t:"US Geological Survey (2024), Mineral Commodity Summaries: Cobalt", url:"https://pubs.usgs.gov/periodicals/mcs2024/mcs2024-cobalt.pdf"}]
+  },
+  /* ===================== LESSON 8 · The Mongol Empire ===================== */
+  {id:"e2u10-l8", title:"The Mongol Empire and a connected Eurasia", minutes:90,
+   hook:{q:"In 1206, an assembly of steppe leaders gave Temüjin the title Chinggis Khan. About how long did it take his family to build the largest land empire the world had yet seen?", options:["About 5 years","About 50–70 years","About 300 years","About 1,000 years"], answer:1, reveal:"**About 50 to 70 years.** By the 1260s and 1270s, Chinggis Khan’s sons and grandsons ruled from Korea and China to Russia, Persia and the edge of central Europe. It was built by fast, violent conquest. It also linked Eurasia more closely than ever before. This lesson looks at both sides, and at who was responsible for each."},
+   goals:[
+     "Explain how Chinggis Khan united the steppe peoples and built an army, with dates",
+     "Describe the Mongol conquests and their human cost, naming the commanders responsible",
+     "Explain how the Mongols ruled a huge empire: the yam relay system, local officials and religious policy",
+     "Explain how the empire split into khanates and how the Pax Mongolica linked Eurasia. Say why historians still argue about what the empire left behind"
+   ],
+   learn:[
+    {h:"A silver tree in Karakorum", body:[
+      {lead:"In late 1253, a Flemish friar named William of Rubruck reached the camp of Möngke, the Great Khan and a grandson of Chinggis Khan, in Mongolia."},
+      "He had traveled for months across the steppe from the Black Sea, carrying letters.",
+      "In Karakorum, the Mongol capital, he met a metalsmith from Paris, Guillaume Boucher. Mongol armies had captured Boucher in their invasion of eastern Europe in 1241–1242 and brought him east to work for the khans.",
+      "According to William’s own account, Boucher had built a great silver tree for Möngke’s palace. Pipes inside it poured out wine, fermented mare’s milk and other drinks.",
+      "In May 1254, William took part in a debate that Möngke encouraged between Christians, Muslims and Buddhists, with three judges, one from each faith.",
+      "William saw two sides of the empire: its captives, and its openness to many faiths. Both are part of this lesson."
+    ]},
+    {h:"The steppe and its peoples", body:[
+      {lead:"The Eurasian steppe is a belt of grassland stretching from today’s Hungary and Ukraine to Mongolia and northeast China."},
+      "For thousands of years, the steppe was home to [[pastoralism|pastoralists]] who herded horses, sheep, goats, cattle and camels. They moved between seasonal pastures and lived in felt tents. Children learned to ride very young. Skilled riders using short, powerful bows made formidable armies.",
+      "Steppe peoples traded with, raided and sometimes conquered the farming states around them. The Xiongnu confederation pressured Han China in the 100s BCE, as Lesson 7 mentioned. Turkic peoples built large states from the 500s CE. Steppe and farming worlds were linked by trade in horses, grain, cloth and metal.",
+      "In the late 1100s, the peoples of what is now Mongolia were divided into many rival groups. Alliances shifted, and feuds and raids were common."
+    ]},
+    {h:"From Temüjin to Chinggis Khan", body:[
+      "Temüjin was born in the 1160s: historians give 1162 or 1167, and the exact year is uncertain. His father was poisoned by Tatar enemies when Temüjin was about nine years old, and his family was left poor and isolated. Over decades of alliances and wars, Temüjin defeated his rivals. In 1206, a great assembly of leaders, called a [[kurultai]], proclaimed him **Chinggis Khan** (often written Genghis Khan in English). The title is usually translated as “universal ruler”, but its exact meaning is debated.",
+      "Chinggis reorganized his followers. He divided the army into units of ten, a hundred, a thousand and ten thousand, often mixing men from different groups. This weakened old loyalties to clan and made loyalty to him central. He gave commands to trusted followers who had proved themselves, as well as to relatives.",
+      "He also issued rules known as the **yassa**. Historians debate what the yassa was. Later Persian writers described it as a great code of laws, but the historian David Morgan argues that the evidence no longer allows us to credit Chinggis Khan with one written code of that kind. The OpenStax world history textbook notes that the yassa favored no religion and banned religious discrimination. Chinggis kept worshipping Tengri, the sky god, but he exempted religious leaders of many faiths from taxes and labor."
+    ]},
+    {h:"Conquest and its cost", body:[
+      "Chinggis Khan and his successors led wars of conquest across Eurasia. The record shows that their armies killed very large numbers of people, especially in cities that resisted. Here are some documented examples, with those responsible:",
+      {list:[
+        "**North China:** Chinggis Khan invaded the Jin state from 1211. In 1215 his forces captured the Jin capital, Zhongdu (near today’s Beijing). His soldiers looted and burned the city and killed many of its people.",
+        "**Central Asia and Iran:** a governor of the Khwarazmian state killed the traders of a Mongol caravan. Then the Khwarazmian ruler, Shah Muhammad II, had one of Chinggis Khan’s envoys killed. From 1219, Chinggis led a war of revenge. His armies ruined cities such as Bukhara, Samarkand, Merv, Herat and Nishapur.",
+        "**Baghdad:** in 1258, an army led by Chinggis’s grandson **Hülegü** captured Baghdad, the capital of the Abbasid caliphate. The OpenStax textbook says tens, possibly hundreds, of thousands of people were massacred, and the caliph was killed.",
+        "**Russia and eastern Europe:** from 1237 to 1242, armies under Batu and the general Subutai conquered the Russian states. They also raided Poland and Hungary."
+      ]},
+      "How many died in all? Persian and other chroniclers of the time give enormous numbers, which historians treat as exaggerated. Modern estimates differ widely, because records are poor and famine and disease followed the wars. Historians agree the destruction was massive in many regions; they disagree about the totals.",
+      "The conquests also had limits. In 1260, the Mamluk army of Egypt, led by Sultan Qutuz and the general Baybars, defeated a Mongol force at Ain Jalut, in the Jezreel Valley (in today’s Israel). Kublai Khan’s two invasions of Japan, in 1274 and 1281, failed, partly because of storms that wrecked his fleets.",
+      "The conquerors also took skilled people. Craftspeople from conquered cities, such as the Paris goldsmith Guillaume Boucher in this lesson’s opening scene, were taken east by force to work for the khans.",
+      {key:"The Mongol Empire was built by the wars of Chinggis Khan and his descendants. Their armies destroyed cities and killed and enslaved very many people; the totals are debated, the responsibility is not."}
+    ]},
+    {h:"Ruling a giant empire", body:[
+      "To rule lands of many languages and religions, the Mongols relied on local experts. Uyghur scribes wrote in an adapted script. Persian, Chinese and Central Asian officials ran taxes and records. Merchants, often Muslim, were given contracts to collect taxes and run trade.",
+      "Communication depended on the [[yam-system|yam]], a system of relay stations on the main roads. The OpenStax textbook describes stations about a day apart, with fresh horses, rest areas and supplies. Under Chinggis’s son Ögedei, merchants and envoys could use them too. Official travelers carried metal or wooden passes, called *paiza*, which showed they were under the khan’s protection.",
+      {h:"A pass in the khan’s name"},
+      "The Metropolitan Museum of Art in New York has a paiza from Yuan China, made in the late 1200s.",
+      {table:[["Question","Answer"],["Material","Iron, with letters inlaid in silver"],["Script","Phags-pa, a script made for the Mongol rulers of China"],["What it says","That it is an order of the emperor, given by the strength of Eternal Heaven, and that people must respect it"],["What it did","A holder could demand horses, lodging and supplies at yam stations"]]},
+      {ex:"**Problem:** a governor in Persia needs orders from the Great Khan in Mongolia, thousands of kilometers away.\n**Tool 1, the yam:** a rider changes horses at each station and passes the message to the next rider.\n**Tool 2, the paiza:** the rider shows a pass at each station, so he gets horses and food without delay.\n**Tool 3, local officials:** the governor’s staff are Persian scribes who know local taxes and law.\n**Result:** central orders reached distant provinces fast, while daily rule stayed in local hands. Compare the Persian Royal Road in Lesson 5.", label:"Example: one message across the empire"},
+      "Religious policy was flexible. Mongol rulers patronized Buddhist, Muslim, Christian and Daoist leaders. Over time, many Mongols adopted the religions of the people they ruled. The rulers of the Ilkhanate in Persia became Muslim in the 1290s, and the Golden Horde did so in the 1300s. Kublai Khan in China favored Tibetan Buddhism.",
+      "The debate that William of Rubruck saw in Karakorum, in this lesson’s opening scene, is one example of this patronage.",
+    ]},
+    {h:"One empire becomes four", body:[
+      "After disputes over succession, the empire split. By 1260, four parts had become self-governing [[khanate|khanates]], each ruled by a branch of Chinggis Khan’s family:",
+      {table:[["Khanate","Main lands","End"],["Yuan dynasty","China and Mongolia; Kublai declared it in 1271","Driven from China by the Ming in 1368"],["Ilkhanate","Persia, Iraq and parts of Anatolia","Broke apart in 1335"],["Chagatai Khanate","Central Asia","Split in two in the 1340s; its eastern part lasted much longer"],["Golden Horde","The steppe north of the Black and Caspian Seas; Russian principalities paid tribute","Broke up in the 1400s; its rule over Moscow ended in 1480"]]},
+      {fig:'<svg viewBox="0 0 340 352"><defs><marker id="e2u10-l8-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><rect class="d-gold" x="70" y="8" width="200" height="50" rx="8" stroke-width="2"/><text x="170" y="30" text-anchor="middle">Mongol Empire</text><text class="s" x="170" y="48" text-anchor="middle">from 1206 (Chinggis Khan)</text><path class="d-ink" d="M170 58 L170 84" stroke-width="2" marker-end="url(#e2u10-l8-ar)"/><text class="s" x="182" y="78">split by 1260</text><rect class="d-sage" x="8" y="92" width="324" height="56" rx="8" stroke-width="2"/><text x="18" y="114">Yuan dynasty</text><text class="s" x="18" y="134">China and Mongolia; ended 1368</text><rect class="d-lup" x="8" y="156" width="324" height="56" rx="8" stroke-width="2"/><text x="18" y="178">Ilkhanate</text><text class="s" x="18" y="198">Persia and Iraq; broke apart 1335</text><rect class="d-soft" x="8" y="220" width="324" height="56" rx="8" stroke-width="2"/><text x="18" y="242">Chagatai Khanate</text><text class="s" x="18" y="262">Central Asia; split in the 1340s</text><rect class="d-rose" x="8" y="284" width="324" height="60" rx="8" stroke-width="2"/><text x="18" y="306">Golden Horde</text><text class="s" x="18" y="326">western steppe; broke up in the 1400s</text></svg>', alt:"A box at the top reads Mongol Empire, from 1206, Chinggis Khan. An arrow labeled split by 1260 points down to four boxes. Yuan dynasty: China and Mongolia, ended 1368. Ilkhanate: Persia and Iraq, broke apart 1335. Chagatai Khanate: Central Asia, split in the 1340s. Golden Horde: western steppe, broke up in the 1400s.", cap:"Four khanates, each ruled by a branch of Chinggis Khan’s family."},
+      "The khanates sometimes fought each other. Yet trade and travel across them continued for much of the 1200s and 1300s."
+    ]},
+    {h:"The Pax Mongolica, and a debated legacy", body:[
+      "Historians use the Latin phrase [[pax-mongolica|Pax Mongolica]] (“Mongol peace”) for a time when travel across Eurasia became safer. Under Mongol rule, merchants, envoys and missionaries could move more easily. The OpenStax textbook stresses three limits. The peace was only for those who accepted Mongol rule. It was paid for by taxes. And it rested on brutal force against anyone who resisted.",
+      "Travelers crossed the continent. Rabban Sauma, a Christian monk born near today’s Beijing, traveled as an envoy from the Ilkhanate to Europe in the 1280s. The Venetian Marco Polo described years in Kublai Khan’s China; a few scholars doubt parts of his account, but most accept that he went. The Moroccan scholar Ibn Battuta traveled from 1325 to 1354 through Mongol and other lands. Medicine, astronomy, maps, food and art moved between China, Persia and beyond.",
+      "So how should we judge the Mongol Empire? Some historians stress the destruction and the long recovery of regions such as Iran and Iraq. Others stress the connections it made and its tolerance of many religions. These are not two sides of a scale where good cancels bad. A careful account records both: who was killed, enslaved and ruined, by whose orders, and what connections the empire created.",
+      {warn:"Avoid two opposite myths: that the Mongols were only destroyers, and that they were simply builders of a peaceful world market. The evidence supports neither alone. And modern Mongolians are not responsible for wars waged by thirteenth-century rulers."}
+    ]},
+    {h:"Where you’ll see this: Mongol words and passes", body:[
+      {table:[["Where","What you see","Link to the lesson"],["A passport","A printed request that officials let the holder travel safely","Like a paiza, it asks for safe passage in the name of a government"],["The English word “horde”","Often used for a large crowd","It comes from the Turkic word *ordu* or *orda*, meaning “army”. The name of the Urdu language comes from the same word."],["A flight to Mongolia","The main airport near Ulaanbaatar is named after Chinggis Khaan","Many Mongolians honor him as a founder of their nation, while historians also record the destruction of his wars"],["A free museum website","The Metropolitan Museum of Art shows its paiza online","You can study the object and its inscription yourself"]]},
+      "William of Rubruck’s report, from this lesson’s opening scene, is available free online in English translation. Reading it is a good way to meet the empire through the eyes of someone who was there."
+    ]},
+    {h:"Common misconceptions", body:[
+      {table:[["Misconception","Closer to the truth"],["The Mongols won only because they had huge numbers.","Good order, fast horses, spies, siege experts taken from conquered peoples, and terror all mattered."],["The Mongol Empire stayed one state for centuries.","By 1260, it had split into four khanates."],["The Pax Mongolica was peaceful for everyone.","It was peace for those who submitted, backed by violence against those who resisted."],["The Mongols tried to convert everyone.","They patronized many religions, and many Mongols adopted the faiths of those they ruled."]]}
+    ]},
+    {h:"Key terms", body:[
+      {terms:["kurultai","yam-system","khanate","pax-mongolica"]}
+    ]}
+   ],
+   try:[
+    {id:"e2u10-l8-x1", after:2, type:"mcq", q:"Why did Chinggis Khan mix men from different groups in army units of ten, a hundred and a thousand?", options:[
+      {t:"To weaken old clan loyalties and make loyalty to him central", ok:true, why:"Right. Mixed units bound soldiers to the khan and his commanders, not to their clans."},
+      {t:"Because there were not enough men in any one clan", why:"The goal was loyalty and control rather than numbers."},
+      {t:"To make the whole army speak one foreign language, such as Chinese or Persian", why:"The units were about loyalty and command, not language."},
+      {t:"To let each clan choose its own leaders", why:"The opposite: leaders were appointed by Chinggis."}]},
+    {id:"e2u10-l8-x2", after:3, type:"order", q:"Put these events in order, from earliest to latest.", items:[
+      {t:"A kurultai proclaims Temüjin Chinggis Khan", why:"1206."},
+      {t:"Mongol forces capture the Jin capital, Zhongdu", why:"1215."},
+      {t:"Chinggis Khan begins his war on Khwarazm", why:"From 1219, after the killing of his merchants and an envoy."},
+      {t:"Hülegü’s army captures Baghdad", why:"1258."},
+      {t:"Kublai Khan declares the Yuan dynasty", why:"1271."}]},
+    {id:"e2u10-l8-x3", after:3, type:"spot", q:"Tap the sentences that hide who acted or overstate what is known.", ask:"hides the actor or overstates", parts:[
+      {t:"Baghdad was destroyed in 1258.", flag:true, why:"Passive voice hides the actor. Hülegü’s army captured the city and massacred its people."},
+      " ",
+      {t:"Hülegü, Chinggis Khan’s grandson, led the army that took the city.", flag:false, why:"This names the commander responsible."},
+      " ",
+      {t:"Exactly 2 million people died there.", flag:true, why:"Overstated precision. The OpenStax textbook says tens, possibly hundreds, of thousands; totals are debated."},
+      " ",
+      {t:"The Abbasid caliph was killed.", flag:false, why:"This is documented."}]},
+    {id:"e2u10-l8-x4", after:4, type:"match", q:"Match each tool of Mongol rule to what it did.", pairs:[
+      ["Yam","Relay stations with fresh horses about a day apart","It carried messages and officials across the empire."],
+      ["Paiza","A pass showing a traveler had the khan’s protection","It gave access to yam horses and supplies."],
+      ["Yassa","Rules issued by Chinggis Khan","They included protection for religious leaders of many faiths."],
+      ["Local officials","Persian, Chinese and Uyghur experts who ran taxes and records","The Mongols relied on them to govern."]]},
+    {id:"e2u10-l8-x5", after:6, type:"mcq", q:"Which statement about the Pax Mongolica matches the OpenStax textbook’s view in the lesson?", options:[
+      {t:"It was a peace treaty signed by all Eurasian states.", why:"It was not a treaty. It describes conditions under Mongol rule."},
+      {t:"It made travel safer for those who accepted Mongol rule, and rested on taxes and on repression of resisters.", ok:true, why:"Right. The “peace” depended on submission and force."},
+      {t:"It meant that the Mongols never fought again.", why:"The khanates fought each other and others."},
+      {t:"It ended all trade on the Silk Roads.", why:"It made trade and travel easier for a time."}]},
+    {id:"e2u10-l8-x6", after:6, type:"explain", q:"A friend asks: “Were the Mongols destroyers or connectors?” Give an answer that follows the lesson.", size:"3–5 sentences", model:"Both are part of the record, and one does not cancel the other. Armies led by Chinggis Khan and his family destroyed cities and killed and enslaved very many people. Hülegü’s army at Baghdad in 1258 is one example. The totals are debated, but who was responsible is clear. Under Mongol rule, the yam system and protection of travelers also linked Eurasia, so merchants, envoys, ideas and religions moved more easily. A careful answer names who did what and describes both, without treating the gains as making up for the deaths.", points:["Describes destruction and names who was responsible","Describes connections (yam, travel, trade, ideas)","Says the totals are debated","Avoids a balance-sheet where gains cancel deaths"]}
+   ],
+   apply:{intro:"These tasks help you look at a debated empire through sources and accounts from different places.",
+    tasks:[
+     {t:"Read a short extract from a traveler", how:["Find a short, free passage by Marco Polo, Ibn Battuta or William of Rubruck. University pages and Project Gutenberg have them.","Read one or two paragraphs.","Answer: who wrote it, for whom, what they saw, and what they might have misunderstood."], write:"Traveler… passage… who and for whom… what they saw… possible misunderstandings…"},
+     {t:"Compare two accounts of the Mongols", how:["Find two descriptions of the Mongol Empire from different countries or languages. Use museum pages, encyclopedias or textbooks.","Note what each stresses: destruction, connection or both.","Note whether each names commanders responsible for massacres."], write:"Source 1 stresses… names commanders?… Source 2 stresses… names commanders?…"},
+     {t:"Find the Mongols on a museum page", how:["Search a museum collection for an object from the Mongol period, such as a paiza, Yuan porcelain or an Ilkhanid manuscript.","Note what it shows about exchange between regions."], write:"Object… where made… what it shows about exchange…"}
+    ],
+    proof:"Notes on a traveler’s extract with who, why and possible misunderstandings. Two accounts compared on what they stress and whom they name. One object from the Mongol period and what it shows."},
+   read:[{book:"owh1", where:"Chapter 14 “Pax Mongolica: The Steppe Empire of the Mongols”, sections 14.1 “Song China and the Steppe Peoples”, 14.2 “Chinggis Khan and the Early Mongol Empire” and 14.3 “The Mongol Empire Fragments”", note:"Read it after this lesson. Section 14.2 covers the conquests, the yassa and the yam in detail; section 14.3 covers the four khanates."}],
+   sources:[{t:"Morgan, D. O. (1990), Čengīz Khan, Encyclopaedia Iranica V/2", url:"https://www.iranicaonline.org/articles/chinggis-khan"},{t:"Jackson, P., Golden Horde, Encyclopaedia Iranica", url:"https://www.iranicaonline.org/articles/golden-horde"},{t:"William of Rubruck, The Journey of William of Rubruck to the Eastern Parts of the World, 1253–55 (trans. after W. W. Rockhill, 1900), Silk Road Seattle, University of Washington", url:"https://depts.washington.edu/silkroad/texts/rubruck.html"},{t:"Sasaki, R. J. (2015), The Origins of the Lost Fleet of the Mongol Empire, Texas A&M University Press", url:"https://muse.jhu.edu/book/38210"},{t:"OpenStax (2022), World History Volume 1, sections 14.2 Chinggis Khan and the Early Mongol Empire and 14.3 The Mongol Empire Fragments (peer-reviewed open textbook)", url:"https://openstax.org/books/world-history-volume-1/pages/14-2-chinggis-khan-and-the-early-mongol-empire"},{t:"The Metropolitan Museum of Art, Safe Conduct Pass (Paiza) with Inscription in Phakpa Script, Yuan dynasty, late 13th century", url:"https://www.metmuseum.org/art/collection/search/39624"}]
+  },
+  /* ===================== LESSON 9 · Scholarship in the Islamic world ===================== */
+  {id:"e2u10-l9", title:"Scholarship in the Islamic world, and how knowledge traveled", minutes:85,
+   hook:{q:"The word “algorithm”, used today for computer instructions, comes from what?", options:["A Greek word for “number”","The name of a ninth-century mathematician who worked in Baghdad","A Latin word for “rule”","An English engineer of the 1800s"], answer:1, reveal:"**From the name of a ninth-century mathematician in Baghdad.** Muhammad ibn Musa al-Khwarizmi wrote books on arithmetic and on algebra. When his work was translated into Latin, his name became *Algoritmi*, and the word grew from there. The word “algebra” comes from the title of his book too. This lesson looks at scholarship in the Islamic world and how knowledge moved between regions."},
+   goals:[
+     "Describe the translation movement in Abbasid Baghdad and the debate about what the “House of Wisdom” was",
+     "Name several scholars of the Islamic world and the new things they added to math, science and medicine",
+     "Trace how ideas such as the Indian number system traveled from India through the Islamic world to Europe",
+     "Explain why historians question the words “preserving”, “golden age” and “decline” in this history"
+   ],
+   learn:[
+    {h:"An observatory in Samarkand", body:[
+      {lead:"In the 1420s, Ulugh Beg, the ruler of Samarkand and a grandson of the conqueror Timur, built an observatory on a hill outside his city."},
+      "Its main instrument was a giant curved scale, cut into the ground and lined with stone, for measuring the positions of the Sun, the Moon and the planets.",
+      "Ulugh Beg worked there himself, with a team of astronomers and mathematicians. Their star catalog gave new positions for about a thousand stars. According to historians of astronomy, it was one of the first large star catalogs made from new observations since Ptolemy, about 1,300 years before.",
+      "In 1449, Ulugh Beg was murdered on the orders of his own son, Abd al-Latif, and the observatory was later destroyed. Nobody knew exactly where it had been until 1908, when the archaeologist Vasily Vyatkin found its remains.",
+      "All this happened almost two centuries after 1258, the year many books say science in the Islamic world ended. This lesson explains why historians question that story."
+    ]},
+    {h:"Baghdad: a new capital for a new empire", body:[
+      {lead:"In 762 CE, the Abbasid caliph al-Mansur founded a new capital on the Tigris River: Baghdad."},
+      "The Abbasid dynasty ruled a vast state, from North Africa to Central Asia, from 750 CE. Its subjects spoke Arabic, Persian, Aramaic and Syriac, Greek, Coptic and many other languages. They were Muslims, Christians, Jews, Zoroastrians and others. Baghdad grew into one of the largest cities in the world.",
+      "The city had two advantages for scholarship. First, it was connected: merchants and travelers arrived from India, China, Persia, Byzantium and Africa. Second, it had **paper**. Paper-making had reached the Islamic world from China by the 700s CE (Lesson 7). It was much cheaper than parchment or papyrus, so books could be copied in large numbers. Baghdad had a busy market of booksellers and copyists."
+    ]},
+    {h:"The translation movement", body:[
+      "From the late 700s to the late 900s, scholars in Baghdad and other cities translated a huge body of texts into Arabic. Historians call this the [[translation-movement|translation movement]]. They translated Greek works on philosophy, medicine, mathematics and astronomy, such as those of Aristotle, Galen, Euclid and Ptolemy. They also translated Persian works on government and Sanskrit works on mathematics and astronomy.",
+      "The translators came from many communities. One of the most famous was **Hunayn ibn Ishaq** (809–873), a Christian doctor. He translated many books on medicine and philosophy. The people who paid for this work included caliphs, ministers, doctors and rich families. They paid well because the knowledge was useful. It helped with medicine, with sums for taxes and inheritance, with the stars and the calendar, and with debates about faith.",
+      "You may read about the [[house-of-wisdom|House of Wisdom]] (*Bayt al-Hikma*) as a great research academy where all this happened. Historians debate this picture. The historian Dimitri Gutas and others argue that it was mainly a palace library and office. In their view, many private patrons across the city paid for most of the translation. The movement was real and large; the single famous building may have been smaller than legend suggests.",
+      {key:"The translation movement brought Greek, Persian and Indian learning into Arabic, paid for by many patrons and done by scholars of several faiths."}
+    ]},
+    {h:"More than preserving: new work", body:[
+      "Older textbooks often said that scholars in the Islamic world “preserved” Greek learning until Europe was ready for it. Historians now see this as misleading. Scholars there read old texts critically, corrected them and made major new contributions. Here are a few:",
+      {table:[["Scholar","Dates","Contribution"],["Muhammad ibn Musa al-Khwarizmi","about 780–850","A book on solving equations, whose title gave us “algebra”; a book on Indian numerals"],["Ibn al-Haytham (Alhazen)","about 965–1040","*Book of Optics*: tested ideas about light and vision with experiments"],["Ibn Sina (Avicenna)","980–1037","*The Canon of Medicine*, used in teaching for centuries, including in Europe"],["Al-Biruni","973–about 1050","Studies of India, astronomy and the size of the Earth"],["Nasir al-Din al-Tusi","1201–1274","Led the observatory at Maragha, built under the Mongol Ilkhan Hülegü"]]},
+      "Women took part too, though fewer are recorded. Tradition says that **Fatima al-Fihri** founded the al-Qarawiyyin mosque in Fez, Morocco, in 859 CE. It grew into a major center of learning. Claims that it is the world’s oldest university depend on how “university” is defined, and historians debate them.",
+      "Notice the link to Lesson 8. Hülegü’s army destroyed much of Baghdad in 1258. A year later, Hülegü supported al-Tusi’s new observatory at Maragha. The same conqueror caused great destruction and paid for new science. History often holds both."
+    ]},
+    {h:"How the numbers you use traveled", body:[
+      "The digits 0 to 9 and place value (where a digit’s position shows its value) came from India. The Indian mathematician Brahmagupta wrote rules for calculating with zero in 628 CE. Scholars in Baghdad learned this system and wrote about it in Arabic.",
+      "The diagram shows the main steps of that journey. At each step, people adapted the system: digit shapes changed, and new methods of calculation were added.",
+      {fig:'<svg viewBox="0 0 340 368"><defs><marker id="e2u10-l9-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><rect class="d-gold" x="20" y="8" width="300" height="52" rx="8" stroke-width="2"/><text x="170" y="30" text-anchor="middle">India, by 628 CE</text><text class="s" x="170" y="49" text-anchor="middle">zero and place value</text><rect class="d-sage" x="20" y="80" width="300" height="52" rx="8" stroke-width="2"/><text x="170" y="102" text-anchor="middle">Baghdad, about 820s CE</text><text class="s" x="170" y="121" text-anchor="middle">al-Khwarizmi explains them</text><rect class="d-lup" x="20" y="152" width="300" height="52" rx="8" stroke-width="2"/><text x="170" y="174" text-anchor="middle">North Africa and Spain</text><text class="s" x="170" y="193" text-anchor="middle">merchants and scholars use them</text><rect class="d-soft" x="20" y="224" width="300" height="52" rx="8" stroke-width="2"/><text x="170" y="246" text-anchor="middle">Italy, 1202 CE</text><text class="s" x="170" y="265" text-anchor="middle">Fibonacci’s Liber Abaci</text><rect class="d-panel" x="20" y="296" width="300" height="52" rx="8" stroke-width="2"/><text x="170" y="318" text-anchor="middle">Europe, 1200s–1500s</text><text class="s" x="170" y="337" text-anchor="middle">slowly replace Roman numerals</text><path class="d-ink" d="M170 60 L170 78" stroke-width="2" marker-end="url(#e2u10-l9-ar)"/><path class="d-ink" d="M170 132 L170 150" stroke-width="2" marker-end="url(#e2u10-l9-ar)"/><path class="d-ink" d="M170 204 L170 222" stroke-width="2" marker-end="url(#e2u10-l9-ar)"/><path class="d-ink" d="M170 276 L170 294" stroke-width="2" marker-end="url(#e2u10-l9-ar)"/></svg>', alt:"Five boxes in a column, joined by downward arrows. India, by 628 CE: zero and place value. Baghdad, about 820s CE: al-Khwarizmi explains them. North Africa and Spain: merchants and scholars use them. Italy, 1202 CE: Fibonacci’s Liber Abaci. Europe, 1200s to 1500s: they slowly replace Roman numerals.", cap:"The journey of our numerals. Each step took decades or centuries."},
+      {ex:"**India, by 628 CE:** Brahmagupta writes rules for zero and negative numbers. Indian mathematicians use place value with nine digits and a sign for zero.\n**Baghdad, about 820s CE:** al-Khwarizmi writes a book explaining calculation with Indian numerals.\n**North Africa and Spain:** merchants and scholars use the system; the digit shapes develop into the forms called *ghubar* numerals.\n**Italy, 1202 CE:** Leonardo of Pisa (Fibonacci), who learned the numerals in North Africa, explains them in his book *Liber Abaci*.\n**Europe, 1200s–1500s:** the system slowly replaces Roman numerals for calculation.\n**Name today:** [[hindu-arabic-numerals|Hindu-Arabic numerals]], which credits both stages of the journey.", label:"Example: the journey of zero"},
+      {h:"A book that survived in translation"},
+      "Al-Khwarizmi’s book on Indian numerals is lost in Arabic. It survives only in Latin versions made in Europe in the 1100s. One Latin version is titled *Algoritmi de numero Indorum*: “Al-Khwarizmi on the Indian numbers”. Readers took his name for the method itself, which is how “algorithm” began. Without the translators, we would not have the book at all.",
+      "In the 1100s, scholars in Toledo, in Spain, and in Sicily put many Arabic books into Latin. Gerard of Cremona alone translated dozens. They included Ptolemy’s book on the stars and Ibn Sina’s *Canon*. European universities used these books for centuries."
+    ]},
+    {h:"Many centers of learning", body:[
+      "The Islamic world was one great center of learning, but not the only one. Others were linked to it and to each other:",
+      {list:[
+        "**Nalanda**, in northeast India, was a large Buddhist monastery and center of learning from the 400s CE. Students came from China, Korea and Southeast Asia. It declined after attacks around 1200. Many historians link these to raids by forces under the general Bakhtiyar Khalji, but the written sources are thin, and the details are debated.",
+        "**Song China** (960–1279) printed many books from carved wooden blocks. Its scholars did new work in math, the study of the stars and medicine.",
+        "**Timbuktu**, in Mali, became a center of Islamic scholarship from the 1300s. Families there built up collections of manuscripts on law, astronomy, medicine and religion. Hundreds of thousands of manuscripts survive in the region today, many copied in later centuries.",
+        "**Constantinople** kept and copied Greek texts throughout the Byzantine period."
+      ]},
+      {tip:"When you read that one region “gave” knowledge to another, look for the chain. Most ideas passed through several places and were changed at each step."}
+    ]},
+    {h:"Golden age and decline? A debate", body:[
+      "Many books speak of an “Islamic Golden Age”, usually from the 700s to 1258, followed by “decline”. Historians increasingly question this.",
+      "First, learning went on long after 1258. It continued at Maragha, at Ulugh Beg’s observatory in Samarkand in the 1420s, in the Ottoman, Safavid and Mughal empires, and in West Africa. Second, the “golden age” idea often came from European writers of the 1800s. They judged other societies by what they had given to Europe. Third, the idea hides how varied the Islamic world was. It stretched across three continents and many centuries.",
+      "Ulugh Beg’s star catalog, from this lesson’s opening scene, is one piece of this evidence. It was finished almost two centuries after the fall of Baghdad.",
+      "This does not mean nothing changed. Centers of science did shift over time, and historians study why. The point is to describe those shifts with evidence, region by region, instead of one story of rise and fall."
+    ]},
+    {h:"Where you’ll see this: words and stars from Arabic", body:[
+      {table:[["Where","What you see","Where it comes from"],["Computer science","“Algorithm” and “algebra”","Al-Khwarizmi’s name and the title of his book, as this lesson explained"],["Your phone’s keypad","0 to 9","India, through the Islamic world: Hindu-Arabic numerals"],["Math and security","“Cipher”","It comes from the Arabic *sifr*, which came from a Sanskrit word for zero"],["Stargazing apps","Star names such as Aldebaran, Altair and Betelgeuse","Arabic names, used by astronomers in the Islamic world and later in Europe"],["Your phone’s camera","An image formed by light passing through a small opening","Ibn al-Haytham studied how light through a small hole forms an image in a dark room"]]},
+      "The International Year of Light, which the United Nations General Assembly proclaimed for 2015, marked 1,000 years since Ibn al-Haytham’s works on optics. Ulugh Beg’s observatory, from this lesson’s opening scene, can still be visited in Samarkand, with part of its giant curved scale."
+    ]},
+    {h:"Common misconceptions", body:[
+      {table:[["Misconception","Closer to the truth"],["Islamic scholars only preserved Greek books for Europe.","They fixed errors, built on old ideas and added new work in algebra, light, medicine and the study of the stars."],["All translators and scholars were Muslim.","Christians, Jews, Zoroastrians and others took part, such as the Christian translator Hunayn ibn Ishaq."],["Our numbers are “Arabic” only.","They came from India and passed through the Islamic world; “Hindu-Arabic” is more accurate."],["Science in the Islamic world ended in 1258.","Scholarship continued in many centers for centuries after."]]}
+    ]},
+    {h:"Key terms", body:[
+      {terms:["translation-movement","house-of-wisdom","hindu-arabic-numerals"]}
+    ]}
+   ],
+   try:[
+    {id:"e2u10-l9-x1", after:2, type:"mcq", q:"What do historians such as Dimitri Gutas argue about the House of Wisdom?", options:[
+      {t:"It never existed.", why:"They accept that it existed; they question how big a role it played."},
+      {t:"It was probably mostly a palace library and office. Many private patrons across the city paid for the translations.", ok:true, why:"Right. The translation movement was large, but it did not all happen in one famous academy."},
+      {t:"It was in Cairo, not Baghdad.", why:"It was in Baghdad, linked to the Abbasid court."},
+      {t:"It was founded in the 1800s by European scholars who wanted to collect Arabic books for their own universities.", why:"It belongs to the Abbasid period, from the late 700s and 800s."}]},
+    {id:"e2u10-l9-x2", after:3, type:"match", q:"Match each scholar to a contribution.", pairs:[
+      ["Al-Khwarizmi","A book on equations whose title gave us “algebra”","He worked in Baghdad in the 800s."],
+      ["Ibn al-Haytham","Experiments on light and vision in the *Book of Optics*","About 965–1040."],
+      ["Ibn Sina","*The Canon of Medicine*, taught for centuries","980–1037."],
+      ["Hunayn ibn Ishaq","Translating Greek medical works into Arabic","A Christian physician, 809–873."],
+      ["Nasir al-Din al-Tusi","Leading the Maragha observatory","Built under the Ilkhan Hülegü."]]},
+    {id:"e2u10-l9-x3", after:4, type:"order", q:"Put the journey of our number system in order, from earliest to latest.", items:[
+      {t:"Brahmagupta writes rules for zero in India", why:"628 CE."},
+      {t:"Al-Khwarizmi explains Indian numerals in Baghdad", why:"About the 820s CE."},
+      {t:"Fibonacci’s *Liber Abaci* explains the numerals in Italy", why:"1202 CE, after he learned them in North Africa."},
+      {t:"The numerals slowly replace Roman numerals for calculation in Europe", why:"Over the 1200s to 1500s."}]},
+    {id:"e2u10-l9-x4", after:5, type:"sort", q:"Was each place mainly a center of learning **within** the Islamic world, or **outside** it, before 1500?", buckets:["Within the Islamic world","Outside it"], items:[
+      {t:"Baghdad under the Abbasids", b:0, why:"The Abbasid capital and home of the translation movement."},
+      {t:"Nalanda in northeast India", b:1, why:"A Buddhist center of learning."},
+      {t:"Timbuktu in Mali", b:0, why:"A center of Islamic scholarship in West Africa."},
+      {t:"Song China", b:1, why:"A Chinese dynasty with printing and new science."},
+      {t:"Maragha observatory", b:0, why:"In Ilkhanid Persia, led by al-Tusi."},
+      {t:"Byzantine Constantinople", b:1, why:"The Christian Byzantine capital, which kept Greek texts."}]},
+    {id:"e2u10-l9-x5", after:6, type:"mcq", q:"Why do many historians question the phrase “Islamic Golden Age, followed by decline”?", options:[
+      {t:"Because nothing important happened in the Islamic world.", why:"The opposite: a great deal happened, in many places and periods."},
+      {t:"Because learning went on after 1258 in many places. And the idea partly came from judging others by what they gave Europe.", ok:true, why:"Right. It hides variety and later achievements."},
+      {t:"Because the Abbasid period did not exist.", why:"The Abbasid dynasty is well documented."},
+      {t:"Because all science stopped everywhere in 1258.", why:"Science continued, for example at Maragha and Samarkand."}]},
+    {id:"e2u10-l9-x6", after:6, type:"explain", q:"A textbook says: “Muslim scholars preserved Greek knowledge until Europe rediscovered it.” Explain why this is incomplete.", size:"3–5 sentences", model:"Scholars in the Islamic world did translate Greek books. But they also used Persian and Indian sources and added important new work. Examples are al-Khwarizmi’s algebra, Ibn al-Haytham’s tests on light and Ibn Sina’s medicine. The translators and scholars were not all Muslim; Christians, Jews and others took part. The sentence also makes Europe the end point, as if the knowledge mattered only once Europe used it. Scholarship in the Islamic world continued for centuries after 1258.", points:["Mentions original contributions, with at least one example","Mentions sources beyond Greek (Persian, Indian)","Notes that scholars came from several faiths","Questions treating Europe as the end point"]}
+   ],
+   apply:{intro:"These tasks help you look at the history of knowledge through objects and texts you can find online.",
+    tasks:[
+     {t:"Examine a scientific manuscript or instrument", how:["Search a library or museum website for an astrolabe, a medical book or a book on the stars from the Islamic world. The British Library and the Library of Congress have many; so do museums in other countries.","Read its page.","Answer: who made it, when, for whom, and what it was used for."], write:"Object… who made it… when… for whom… use…"},
+     {t:"Find the borrowed words", how:["Look up where five words came from, in English or another language you know. Try algebra, algorithm, zero, alcohol, coffee or sugar.","Note the languages each word passed through.","Note which ones came through Arabic."], write:"Word… route through languages (×5)… which came through Arabic…"},
+     {t:"Compare how two sources describe the period", how:["Find two short descriptions of science in the Islamic world: for example an encyclopedia entry and a museum page.","Note whether each uses “golden age” or “decline”, and whether each names scholars after 1258."], write:"Source 1: words used… scholars after 1258?… Source 2: …"}
+    ],
+    proof:"Notes on one manuscript or instrument (who, when, for whom, use). Five words traced through languages. Two sources compared on how they frame the period."},
+   read:[{book:"owh1", where:"Chapter 11, sections 11.2 “The Arab-Islamic Conquests and the First Islamic States” and 11.3 “Islamization and Religious Rule under Islam”", note:"Read it after this lesson. It covers the Abbasid state and the setting for its scholarship."},{book:"owh1", where:"Chapter 12, section 12.2 “East-West Interactions in the Early Middle Ages”", note:"Optional: how goods and ideas moved between the Islamic world, Asia and Europe."}],
+   sources:[{t:"D’Ancona, C., Greek Sources in Arabic and Islamic Philosophy, Stanford Encyclopedia of Philosophy (peer-reviewed reference work)", url:"https://plato.stanford.edu/entries/arabic-islamic-greek/"},{t:"van Dalen, B. (2007), Ulugh Beg, in T. Hockey et al. (eds.), The Biographical Encyclopedia of Astronomers, Springer, pp. 1157–1159", url:"https://islamsci.mcgill.ca/RASI/BEA/Ulugh_Beg_BEA.htm"},{t:"O’Connor, J. J. & Robertson, E. F., Abu Ja’far Muhammad ibn Musa Al-Khwarizmi, MacTutor History of Mathematics, University of St Andrews", url:"https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/"},{t:"O’Connor, J. J. & Robertson, E. F., Leonardo Pisano Fibonacci, MacTutor History of Mathematics, University of St Andrews", url:"https://mathshistory.st-andrews.ac.uk/Biographies/Fibonacci/"},{t:"UNESCO World Heritage Centre, Archaeological Site of Nalanda Mahavihara at Nalanda, Bihar", url:"https://whc.unesco.org/en/list/1502"},{t:"UNESCO World Heritage Centre, Timbuktu", url:"https://whc.unesco.org/en/list/119"},{t:"Internet Encyclopedia of Philosophy (peer-reviewed), Xuanzang (study at Nalanda)", url:"https://iep.utm.edu/xuanzang/"}]
+  },
+  /* ===================== LESSON 10 · The Black Death and pandemics in history ===================== */
+  {id:"e2u10-l10", title:"The Black Death and pandemics in history", minutes:90,
+   hook:{q:"The word “quarantine” comes from Italian. What does it originally mean?", options:["“Closed city”","“Forty days”","“Sick ship”","“Doctor’s order”"], answer:1, reveal:"**“Forty days”** (*quaranta giorni*). After the Black Death, some Mediterranean ports made ships and travelers wait before entering, at first for 30 days and later for 40. The idea of keeping people apart to stop a disease grew from this terrible pandemic. This lesson looks at the Black Death, how it spread along trade routes, how people responded, and who was blamed."},
+   goals:[
+     "Explain what a pandemic is, and name the three great plague pandemics",
+     "Describe how the Black Death spread from Central Asia across Asia, the Middle East, North Africa and Europe in the 1340s, with dates and death-toll ranges",
+     "Describe how people responded to the plague, including quarantine. Name those who murdered Jewish communities",
+     "Explain the debated consequences of the Black Death and compare it with later pandemics"
+   ],
+   learn:[
+    {h:"Graves by a lake", body:[
+      {lead:"Two old Christian cemeteries lie in the Chüy Valley, near Lake Issyk-Kul, in today’s Kyrgyzstan. Scholars have long studied their gravestones."},
+      "The stones were carved mostly in Syriac, the church language of the Church of the East (Lesson 7). Many of them dated to 1338 and 1339, and many said the person had died of a “pestilence”.",
+      "Each stone gives a name, a year of death and often the cause. Some mark husbands and wives who died of the pestilence together.",
+      "For more than a century, no one could say what the pestilence was.",
+      "In 2022, a team including the geneticist Maria Spyrou tested teeth from people buried in these cemeteries. They found the DNA of the plague germ. According to the team, these people may have been among the first victims of the Black Death."
+    ]},
+    {h:"Diseases and history", body:[
+      {lead:"Lesson 3 showed that settled farming and close contact with animals helped diseases spread. Lesson 7 showed how trade routes joined distant regions. Put those together, and you have the conditions for a pandemic."},
+      "An **epidemic** is a sudden rise in cases of a disease in one area. A [[pandemic]] is an epidemic that spreads across many countries or continents. Pandemics have changed the course of history many times: they killed large shares of populations, weakened states and armies, and changed economies and beliefs.",
+      "Historians of disease use written records, such as chronicles, tax lists and letters. Since about 2010, they have also used [[ancient-dna|ancient DNA]] from skeletons. This has confirmed which germ caused several past pandemics."
+    ]},
+    {h:"The disease and its three pandemics", body:[
+      "Plague is caused by a bacterium called [[yersinia-pestis|*Yersinia pestis*]]. It lives mainly in wild rodents, such as marmots, gerbils and rats, and is carried by their fleas. When a flea bites a person, the person may get **bubonic plague**, with painful swollen glands. If the infection reaches the lungs, it becomes **pneumonic plague**, which can spread from person to person through coughing. Without modern antibiotics, most people with pneumonic plague died.",
+      "Historians count three great plague pandemics:",
+      {table:[["Pandemic","When","Main regions"],["First (“Plague of Justinian”)","From 541 CE, returning for about two centuries","The Mediterranean, the Middle East, Europe"],["Second (beginning with the Black Death)","From the 1340s, returning until the 1700s and later","Central Asia, the Middle East, North Africa, Europe"],["Third","From the mid-1800s in China; spread worldwide from Hong Kong in the 1890s","China, India, ports on every continent"]]},
+      "During the third pandemic, in Hong Kong in 1894, the scientist Alexandre Yersin identified the bacterium, which was later named after him. Ancient DNA studies have since confirmed *Yersinia pestis* in victims of the first and second pandemics too."
+    ]},
+    {h:"How the Black Death spread", body:[
+      "The [[black-death|Black Death]] is the name later given to the plague of the 1340s and early 1350s. It probably began in Central Asia. Researchers have studied gravestones near Lake Issyk-Kul, in today’s Kyrgyzstan, that record many deaths in 1338–1339 from a “pestilence”. A study published in 2022 found *Yersinia pestis* DNA in people buried there. Some historians argue that the disease emerged even earlier, during the Mongol conquests.",
+      "The gravestones from this lesson’s opening scene come from these cemeteries.",
+      {fig:'<svg viewBox="0 0 340 340"><path class="d-soft" d="M30 18 L30 300" stroke-width="3"/><circle class="d-rose" cx="30" cy="24" r="8" stroke-width="2"/><text x="50" y="29">1338–1339</text><text class="s" x="50" y="46">deaths near Lake Issyk-Kul</text><circle class="d-rose" cx="30" cy="80" r="8" stroke-width="2"/><text x="50" y="85">1346–1347</text><text class="s" x="50" y="102">Caffa on the Black Sea</text><circle class="d-rose" cx="30" cy="136" r="8" stroke-width="2"/><text x="50" y="141">1347</text><text class="s" x="50" y="158">Constantinople, Alexandria, Sicily</text><circle class="d-rose" cx="30" cy="192" r="8" stroke-width="2"/><text x="50" y="197">1348</text><text class="s" x="50" y="214">Cairo, Damascus, Italy, France</text><circle class="d-rose" cx="30" cy="248" r="8" stroke-width="2"/><text x="50" y="253">1348–1351</text><text class="s" x="50" y="270">most of Europe and North Africa</text><circle class="d-rose" cx="30" cy="304" r="8" stroke-width="2"/><text x="50" y="309">later outbreaks</text><text class="s" x="50" y="326">for about 400 years</text></svg>', alt:"A timeline from top to bottom. First, in 1338 to 1339, deaths near Lake Issyk-Kul. Next, in 1346 to 1347, Caffa on the Black Sea. In 1347, Constantinople, Alexandria and Sicily. In 1348, Cairo, Damascus, Italy and France. From 1348 to 1351, most of Europe and North Africa. After that, new outbreaks for about 400 years.", cap:"The Black Death moved along trade routes by land and sea."},
+      "The disease moved west with caravans and armies along the routes of the Mongol khanates (Lessons 7 and 8). In 1346–1347 it reached **Caffa**, a Genoese trading port in Crimea, which the army of the Golden Horde under Khan Janibeg was besieging. A writer of the time, Gabriele de’ Mussis, claimed the besiegers threw plague-infected bodies into the town. Historians debate this story: he was probably not there, and plague could have spread through rats and fleas anyway.",
+      "Ships then carried the plague across the Black Sea and Mediterranean: to Constantinople, Alexandria and Sicily in 1347, and to Cairo, Damascus and much of Italy and France in 1348. By 1351 it had swept most of Europe, North Africa and the Middle East."
+    ]},
+    {h:"How many died?", body:[
+      "No one counted the dead exactly. Historians estimate from tax records, church records and later population counts, so they give ranges.",
+      {list:[
+        "**Europe:** the OpenStax world history textbook gives perhaps 24 million deaths, roughly 30 percent of the population. Some historians, such as Ole Benedictow, argue for much higher shares, up to about 60 percent. Many give a range of about 30 to 50 percent.",
+        "**Egypt and Syria under the Mamluks:** about one person in three died, according to the OpenStax textbook.",
+        "**China:** Chinese records describe deadly epidemics in the 1330s, but whether they were plague is uncertain."
+      ]},
+      {ex:"A town has **8,000** people before the plague. Historians estimate it lost between **30 and 50 percent**.\n**Low estimate:** 8,000 × 0.30 = 2,400 deaths, leaving 5,600 people.\n**High estimate:** 8,000 × 0.50 = 4,000 deaths, leaving 4,000 people.\n**How to report it:** “between about 2,400 and 4,000 deaths”, not one exact number.\n(Invented town, to show how a range works.)", label:"Example: turning a percentage range into numbers"},
+      {key:"Death tolls for the Black Death are estimates. Report them as ranges, with whose estimate it is."}
+    ]},
+    {h:"How people responded, and who was blamed", body:[
+      "Doctors of the time had no idea of germs. Many blamed “bad air” (miasma), the position of the planets, or God’s punishment. Some responses still helped. In 1377 the port of Ragusa (today’s Dubrovnik) made travelers from plague areas wait 30 days before entering. Venice and other ports later used 40 days. This was the beginning of [[quarantine]]. Cities also set up health boards and isolated the sick.",
+      "In many parts of Europe, people blamed Jews for the plague. False rumors claimed they had poisoned wells. Christian townspeople, guilds and city authorities in many towns in the German lands, Switzerland and France tortured and murdered Jewish residents. In **Strasbourg** in February 1349, after the city council was replaced, the city’s authorities and townspeople killed much of the Jewish community. Townspeople and authorities in Basel, Mainz, Cologne and many other towns also murdered or drove out their Jewish neighbors. Pope Clement VI issued orders in 1348 that condemned the attacks and pointed out that Jews were dying of plague too, but local authorities often ignored them.",
+      "Blaming a group for a disease is called [[scapegoating]]. It shows how fear can be turned against minorities. The people responsible were specific authorities, mobs and leaders in specific towns. It was not “the people of Europe” as a whole, and many authorities did not take part."
+    ]},
+    {h:"What changed afterward? A debate", body:[
+      "With so many dead, there were fewer workers. In parts of western Europe, surviving laborers could demand higher wages and better terms. Rulers tried to stop this. In England, the Ordinance of Labourers (1349) tried to hold wages at pre-plague levels. Tension over wages, taxes and labor contributed to revolts, such as the English Rising of 1381.",
+      {h:"A survivor in Tunis"},
+      "One North African scholar lived through the plague and later wrote about it. **Ibn Khaldun** was a teenager in Tunis when the plague arrived in 1348. Both his parents died, along with many of his teachers.",
+      {table:[["Question","Answer"],["Who","Ibn Khaldun (1332–1406), a scholar and official born in Tunis"],["What he lost","His parents and many teachers, in 1348–1349"],["What he wrote later","In the *Muqaddimah*, he wrote of the plague years: “Civilization decreased with the decrease of mankind.” Some historians argue that it shaped his ideas about cities and states"],["Why it matters","A survivor’s view from North Africa, showing that the Black Death was not only a European event"]]},
+      "Historians debate how far the plague changed society in the long run. Some argue it weakened serfdom (unfree farm labor) in western Europe and helped raise living standards for survivors. Others point out that in eastern Europe, landowners tightened control over peasants, and in Mamluk Egypt, the landholding system meant that peasants gained less. The same shock had different effects in different places, depending on who held power.",
+      {tip:"Later pandemics include the flu pandemic of 1918–1920 and COVID-19. The World Health Organization called COVID-19 a pandemic in March 2020. Look for patterns that repeat. Travel and trade spread disease. Rumors blame outsiders. And the poor suffer most."}
+    ]},
+    {h:"Where you’ll see this: plague and pandemics today", body:[
+      {table:[["Where","What you see","Link to the lesson"],["Health news","Plague bacteria are still found in wild rodents in parts of Africa, Asia and the Americas.","The same germ as the Black Death. Today antibiotics can cure it if it is treated early."],["Online outbreak news","The WHO publishes reports on new disease outbreaks","Modern health boards, like those cities set up after the Black Death"],["Data dashboards","During COVID-19, Our World in Data published open data on testing, vaccinations and deaths around the world","Today’s numbers are counted, but they are still estimates, with ranges"],["Social media","In February 2020, the WHO warned of an “infodemic”: too much information, some of it false","The false rumors of 1348, now online"]]},
+      "The gravestones from this lesson’s opening scene were carved by people who did not know what was killing their families. Today, scientists can identify a new germ within weeks. Rumors and blame, however, still spread fast."
+    ]},
+    {h:"Common misconceptions", body:[
+      {table:[["Misconception","Closer to the truth"],["The Black Death was only a European event.","It began in Central Asia and struck the Middle East and North Africa as hard as Europe."],["We know exactly how many died.","Death tolls are estimates, given as ranges; scholars disagree."],["The attacks on Jews happened “because of the plague”.","Specific townspeople and authorities chose to murder their neighbors, based on false rumors."],["Medieval people did nothing useful.","Quarantine and health boards were developed in response."]]}
+    ]},
+    {h:"Key terms", body:[
+      {terms:["pandemic","yersinia-pestis","black-death","quarantine","scapegoating","zoonotic-disease"]}
+    ]}
+   ],
+   try:[
+    {id:"e2u10-l10-x1", after:2, type:"sort", q:"Which plague pandemic does each fact belong to?", buckets:["First","Second","Third"], items:[
+      {t:"Began in 541 CE, in the Mediterranean world", b:0, why:"This is the Plague of Justinian."},
+      {t:"Alexandre Yersin identifies the bacterium in Hong Kong in 1894", b:2, why:"Yersin worked during the third pandemic."},
+      {t:"Reached Caffa in 1346–1347", b:1, why:"Caffa was an early stop of the Black Death."},
+      {t:"Gravestones near Lake Issyk-Kul record deaths in 1338–1339", b:1, why:"These may mark the start of the Black Death."},
+      {t:"Spread to ports on every continent from the 1890s", b:2, why:"Steamships carried the third pandemic worldwide."}]},
+    {id:"e2u10-l10-x2", after:3, type:"mcq", q:"Why do historians treat the story of plague bodies thrown into Caffa with caution?", options:[
+      {t:"Because there was no siege of Caffa.", why:"The siege by the Golden Horde is documented."},
+      {t:"Because the writer was probably not there, and plague could have spread through rats and fleas anyway.", ok:true, why:"Right. The story may be true, but it rests on one distant source and is not needed to explain the spread."},
+      {t:"Because plague can never spread from dead bodies, so the story could not happen and someone must have made it up.", why:"The issue is the evidence for the story, not whether it was possible."},
+      {t:"Because Caffa was in Italy.", why:"Caffa was a Genoese port in Crimea, on the Black Sea."}]},
+    {id:"e2u10-l10-x3", after:4, type:"number", q:"A region had **2,000,000** people before the plague. Historians estimate it lost **one-third**. About how many people died? Round to the nearest thousand.", answer:667000, tol:1000, unit:"people", why:"Divide by three: 2,000,000 ÷ 3 = 666,667, so about **667,000** people. In a report, you would add that it is an estimate.", wrongs:[{v:1333000, tol:1000, why:"This is the number who survived (two-thirds). The question asks how many died."},{v:600000, tol:1000, why:"This uses 30 percent, not one-third. One-third is about 33.3 percent."}]},
+    {id:"e2u10-l10-x4", after:5, type:"spot", q:"Tap the sentences that hide who acted or blame a whole people.", ask:"hides the actor or blames a whole people", parts:[
+      {t:"In February 1349, Strasbourg’s leaders and townspeople killed many of the Jews who lived in the city.", flag:false, why:"This names who acted."},
+      " ",
+      {t:"Many Jews died in the plague years.", flag:true, why:"This hides that many were murdered, and by whom."},
+      " ",
+      {t:"Pope Clement VI condemned the attacks in 1348.", flag:false, why:"This is documented and names the actor."},
+      " ",
+      {t:"Europeans killed the Jews.", flag:true, why:"This blames a whole people. Specific townspeople and authorities acted, and many did not."}]},
+    {id:"e2u10-l10-x5", after:6, type:"mcq", q:"Why do historians say the Black Death had different long-term effects in different places?", options:[
+      {t:"Because the disease was different in each country.", why:"It was the same bacterium. Social systems differed."},
+      {t:"Because who held power shaped whether survivors gained, as in western Europe, or lost ground, as in eastern Europe.", ok:true, why:"Right. Landowners in some places tightened control; in others, laborers won higher wages."},
+      {t:"Because the plague killed no one in eastern Europe.", why:"Eastern Europe was affected too, though the pattern varied."},
+      {t:"Because laws had no effect on wages.", why:"Rulers did try to control wages with laws, such as England’s in 1349."}]},
+    {id:"e2u10-l10-x6", after:6, type:"explain", q:"Compare the Black Death with one later pandemic you know about. Name two patterns they share, using the lesson.", size:"3–5 sentences", model:"The Black Death spread along trade routes by land and sea in the 1340s. COVID-19 spread along air routes in 2020. In both, people looked for someone to blame. In the 1300s, townspeople and leaders murdered Jewish communities after false rumors. During COVID-19, some people harassed people of East Asian origin. In both, death and hardship fell unequally. One difference is that we now know the germ that causes a disease.", points:["Names a later pandemic","Gives the travel or trade pattern","Gives the blame or scapegoating pattern, naming who acted in the 1300s","Notes one difference"]}
+   ],
+   apply:{intro:"These tasks help you look at pandemics through records and public health sources.",
+    tasks:[
+     {t:"Read a primary source from the plague years", how:["Find a short passage, in translation, written during the Black Death. Try Giovanni Boccaccio in Florence, Ibn al-Wardi in Aleppo, or a town record. University and library pages often have them.","Read one paragraph.","Answer: who wrote it, where, for whom, and what it shows about how people understood the disease."], write:"Writer… place… audience… how they explained the disease…"},
+     {t:"Find quarantine in your world", how:["Look up the public health rules for travelers or for one infectious disease on your country’s official health website or the WHO site.","Note how long isolation or quarantine lasts and why.","Compare with the 30 and 40 days of the 1300s and 1400s."], write:"Rule… length… reason given… comparison with Ragusa and Venice…"},
+     {t:"Check a claim about past pandemics", how:["Find one claim online about the Black Death, such as a death toll or the Caffa story.","Check it against two reliable sources.","Note whether it gives a range and names the source of the estimate."], write:"Claim… source 1 says… source 2 says… range or exact number?…"}
+    ],
+    proof:"Notes on one plague-era source. A modern quarantine rule compared with the first quarantines. One claim about the Black Death checked against two sources."},
+   read:[{book:"owh1", where:"Chapter 16, sections 16.2 “Famine, Climate Change, and Migration”, 16.3 “The Black Death from East to West” and 16.4 “The Long-Term Effects of Global Transformation”", note:"Read it after this lesson. Section 16.3 gives the origin debate, the spread, the death tolls and the persecution of Jews in detail."}],
+   sources:[{t:"Spyrou, M. A. et al. (2022), The source of the Black Death in fourteenth-century central Eurasia, Nature 606: 718–724", url:"https://doi.org/10.1038/s41586-022-04800-3"},{t:"Tognotti, E. (2013), Lessons from the history of quarantine, from plague to influenza A, Emerging Infectious Diseases 19(2): 254–259", url:"https://pmc.ncbi.nlm.nih.gov/articles/PMC3559034"},{t:"Dols, M. W., The comparative communal responses to the Black Death in Muslim and Christian societies (course reading copy, Stanford University)", url:"https://web.stanford.edu/class/history13/Readings/MichaelDol.htm"},{t:"Rosenthal, F. (1997), Ebn Kaldun, Encyclopaedia Iranica VIII/1: 32–35", url:"https://www.iranicaonline.org/articles/ebn-kaldun"},{t:"OpenStax (2022), World History Volume 1, section 16.3 The Black Death from East to West (peer-reviewed open textbook)", url:"https://openstax.org/books/world-history-volume-1/pages/16-3-the-black-death-from-east-to-west"},{t:"World Health Organization, Plague (fact sheet)", url:"https://www.who.int/news-room/fact-sheets/detail/plague"}]
+  },
+  /* ===================== LESSON 11 · The Americas and Africa before 1500 ===================== */
+  {id:"e2u10-l11", title:"States and societies in the Americas and Africa before 1500", minutes:90,
+   hook:{q:"Great Zimbabwe, in southern Africa, has stone walls up to about 11 meters high, built without mortar. For a long time, some European writers claimed that Africans could not have built it. What does the evidence show?", options:["It was built by ancient Phoenicians","It was built by Arab traders","It was built by the ancestors of the Shona people, from about the 1100s","Nobody knows who built it"], answer:2, reveal:"**It was built by the ancestors of the Shona people**, from about the 1100s to the 1400s. Archaeologists showed this clearly in the early 1900s and since. The false claims came from colonial-era writers, who used them to justify white rule. In 1970, the white-minority Rhodesian Front government told its employees that no official publication could say plainly that Africans built it. This lesson looks at states and societies of the Americas and Africa on their own terms."},
+   goals:[
+     "Explain what it means to study societies “on their own terms”, and name the kinds of sources historians use",
+     "Describe the main states and peoples of the Americas before 1500, with dates. Cover Mexico, the Andes and North America",
+     "Describe major states and societies of Africa before 1500, with dates",
+     "Spot and correct language that treats these societies only as “before Europeans”"
+   ],
+   learn:[
+    {h:"A griot tells the story of Mali", body:[
+      {lead:"The historian Djibril Tamsir Niane listened to a griot named Djeli Mamoudou Kouyaté tell the story of Sundiata, the founder of Mali."},
+      "Griots are West African keepers of history, poetry and music. In Niane’s version, Kouyaté begins by saying who he is: one of a long line of griots who have kept the history of the Mande kings.",
+      "Then he tells how Sundiata, a boy who could not walk as a child, grew up in exile, came home and defeated the Soso king Sumanguru.",
+      "Niane wrote the story down and published it in French in 1960. Its English translation has since been read in schools around the world.",
+      "Kouyaté’s words were a source, just like a stone wall or a carved text. This lesson asks how historians use sources like these to study societies on their own terms."
+    ]},
+    {h:"On their own terms", body:[
+      {lead:"Many older books told the story of the Americas and Africa before 1500 only as a lead-up to the arrival of Europeans. This lesson does the opposite."},
+      "Studying a society **on its own terms** means asking what mattered to its people, how they organized their lives, and how they explained their world. It means comparing them with their neighbors and with their own past, rather than only with Europe.",
+      "Historians use several kinds of sources:",
+      {list:[
+        "**[[archaeology|Archaeology]]**: buildings, tools, art, bones and seeds.",
+        "**Their own writing**: Maya texts carved in stone, Aztec painted books, Ge’ez texts in Ethiopia and Arabic books in Timbuktu.",
+        "**[[oral-tradition|Oral traditions]]**: histories passed down by speaking and performing. In West Africa, griots (*jeliw*) have recited the epic of Sundiata, founder of Mali, for centuries.",
+        "**Outside accounts**: writings by visitors, such as Ibn Battuta in Mali in the 1350s, and later Spanish and Portuguese records. These are useful, but written by outsiders with their own aims."
+      ]},
+      {fig:'<svg viewBox="0 0 340 370"><rect class="d-sage" x="8" y="8" width="324" height="174" rx="8" stroke-width="2"/><text x="18" y="30">The Americas</text><text class="s" x="18" y="56">Classic Maya</text><text class="s" x="322" y="56" text-anchor="end">about 250–900 CE</text><text class="s" x="18" y="92">Cahokia (peak)</text><text class="s" x="322" y="92" text-anchor="end">about 1050–1150</text><text class="s" x="18" y="128">Mexica, Tenochtitlan</text><text class="s" x="322" y="128" text-anchor="end">from 1325 (tradition)</text><text class="s" x="18" y="164">Tawantinsuyu (Inca)</text><text class="s" x="322" y="164" text-anchor="end">1400s–1530s</text><rect class="d-gold" x="8" y="188" width="324" height="174" rx="8" stroke-width="2"/><text x="18" y="210">Africa</text><text class="s" x="18" y="236">Ghana (Wagadu)</text><text class="s" x="322" y="236" text-anchor="end">known from 700s CE</text><text class="s" x="18" y="272">Great Zimbabwe</text><text class="s" x="322" y="272" text-anchor="end">about 1100–1450</text><text class="s" x="18" y="308">Mali</text><text class="s" x="322" y="308" text-anchor="end">from early 1200s</text><text class="s" x="18" y="344">Kongo</text><text class="s" x="322" y="344" text-anchor="end">from late 1300s</text></svg>', alt:"Two panels. The Americas: Classic Maya, about 250 to 900 CE; Cahokia at its peak, about 1050 to 1200; the Mexica at Tenochtitlan, from 1325 by tradition; Tawantinsuyu, the Inca state, 1400s to 1530s. Africa: Ghana or Wagadu, known from the 700s CE; Great Zimbabwe, about 1100 to 1450; Mali, from the early 1200s; Kongo, from the late 1300s.", cap:"Some of the states in this lesson, with rough dates. Each had its own long history before and after these dates."},
+      "Niane’s *Sundiata*, from this lesson’s opening scene, is one written version of the epic. Other griots tell it in other ways, so historians compare versions, and they compare them with archaeology and with Arabic writers.",
+      {key:"Societies in the Americas and Africa had long, changing histories of their own. Contact with Europe after 1492 was one event in those histories, not their starting point."}
+    ]},
+    {h:"Mesoamerica", body:[
+      "Mesoamerica means central and southern Mexico and northern Central America. After the Olmec centers (Lesson 4), several great cities and states rose there.",
+      {list:[
+        "**Teotihuacan**, near today’s Mexico City, was one of the largest cities in the world in the first centuries CE, with huge pyramids and planned avenues. It declined in the 500s and 600s CE.",
+        "**The Maya** built many city-states in southern Mexico, Guatemala and Belize. In the Classic period (about 250–900 CE), cities such as Tikal and Calakmul were ruled by kings who recorded their deeds in a full writing system. Maya scholars used a number system with a sign for zero and kept very exact calendars. Many southern lowland cities were abandoned in the 800s and 900s; historians debate why (Lesson 12). Maya cities continued in the north, and millions of Maya people live in the region today.",
+        "**The Mexica** (often called Aztecs) founded Tenochtitlan on an island in Lake Texcoco, by tradition in 1325. In 1428 they formed the Triple Alliance with Texcoco and Tlacopan. The alliance’s armies conquered much of central Mexico and forced conquered towns to pay heavy tribute in food, cloth, feathers and captives. Tenochtitlan had causeways, canals, markets and raised fields called *chinampas*."
       ]}
     ]},
-    {h:"Two more critiques", body:[
-      "Two further critiques are about the words “push” and “pull” themselves.",
+    {h:"The Andes", body:[
+      "In the Andes, states had to work with steep mountains, deserts and very different climates at different heights. Earlier states included **Tiwanaku**, near Lake Titicaca, and **Wari**, in today’s Peru (both about 500–1000 CE), and the **Chimú** kingdom on the north coast.",
+      "The largest was the Inca state, which its people called [[tawantinsuyu|Tawantinsuyu]], “the four parts together”. From the 1400s, Inca rulers made it larger by conquest and by alliances, ruling from their capital, Cusco. In the end it stretched along the Andes from today’s Ecuador to Chile and Argentina. Older accounts say fast growth began under the ruler Pachacuti around 1438. New [[radiocarbon-dating|radiocarbon dates]] suggest it began some decades earlier. So historians now treat the old dates with care.",
+      "The Inca state used many of the tools of Lesson 5:",
+      {table:[["Tool","How the Inca used it"],["Roads","The Qhapaq Ñan, about 30,000 km of roads with way stations and runners, according to UNESCO"],["Taxes","*Mit’a*: households owed labor in turns, on farms, roads, armies and buildings, not money"],["Records","Khipu kept by trained officials counted people, goods and labor"],["Storage","Thousands of storehouses held food and cloth for armies and hard years"],["Moving people","Inca rulers moved whole communities, called *mitmaqkuna*, to new places to control them and to farm new land"]]},
+      "Those forced moves and the conquests behind them were decisions of Inca rulers, and many conquered peoples resented them. Some later allied with the Spanish against the Inca."
+    ]},
+    {h:"North America", body:[
+      "North America had no empire on the Inca scale, but it had towns, chiefdoms and confederations.",
       {list:[
-        "**Push and pull blur together.** Low wages at home are a “push” only because higher wages exist somewhere else. The same fact can be described either way.",
-        "**People as billiard balls.** The language of forces pushing and pulling can make migrants sound passive. Real migrants choose, plan, hesitate, bargain with their families and change their minds."
+        "**Cahokia**, near today’s St. Louis, was the largest town north of Mexico. At its height, roughly 1050–1150 CE, it may have had 10,000 to 20,000 people, by archaeologists’ estimates. Its Monks Mound is one of the largest earthen structures in the Americas.",
+        "**Ancestral Puebloans** built tall stone “great houses” at Chaco Canyon, in today’s New Mexico, from about 850 to 1150 CE. Long, straight roads linked them.",
+        "The **Haudenosaunee** (Iroquois) Confederacy united five nations in today’s New York state under a shared law, the Great Law of Peace. Its founding date is debated. Some scholars link an eclipse in Haudenosaunee oral tradition to the year 1142; others place the founding around 1450 or later."
+      ]}
+    ]},
+    {h:"Africa", body:[
+      "Africa had a wide range of states and societies before 1500, from great kingdoms to self-governing villages.",
+      {list:[
+        "**Mali** (from the early 1200s): founded, according to the Sundiata epic and Arab writers, after Sundiata defeated the Soso king. Its ruler **Mansa Musa** made the pilgrimage to Mecca in 1324–1325. The Metropolitan Museum of Art notes that he gave away so much gold in Cairo that its value fell. Timbuktu grew as a center of trade and Islamic learning.",
+        "**Great Zimbabwe** (about 1100–1450): a capital of stone enclosures on the Zimbabwe plateau. Its rulers controlled gold and cattle and traded with the Swahili coast; Chinese porcelain and Persian pottery have been found there.",
+        "**Ife and Benin** (in today’s Nigeria): Ife’s artists made lifelike heads in copper alloy and terracotta, mostly from about the 1100s to the 1400s. The kingdom of Benin grew powerful from about the 1200s–1400s, with a royal court and guilds of brass casters.",
+        "**Ethiopia**: kings of the Zagwe dynasty had churches carved out of solid rock at Lalibela in the 1100s–1200s. The Solomonic dynasty took power in 1270.",
+        "**Kongo** (from the late 1300s): a kingdom near the mouth of the Congo River, with a capital at Mbanza Kongo and a currency of shells.",
+        "**The Swahili coast** (Lesson 7): city-states such as Kilwa traded across the Indian Ocean."
       ]},
-      "Each of the theories in the next lessons tries to fill one of these gaps.",
-      {key:"Lee’s model is a useful checklist. It names the factors, but it doesn’t say how they combine, who helps or blocks a move, or why many people with reasons to leave stay."}
+      {h:"Who made the Ife heads?"},
+      "Great Zimbabwe was not the only case. Ife’s art was also credited to outsiders:",
+      {table:[["When","What happened"],["Before 1938","European visitors saw Ife’s sculpture and compared it with ancient Greek and Roman art. Some claimed that work this fine could not be African, and some even suggested that Ife was the lost city of Atlantis."],["1938","Workers digging foundations for a house in Ife found a group of copper-alloy heads."],["Since then","Archaeologists and art historians agree that they belong to an African tradition at Ife. The most famous head was probably made in the 1300s or 1400s."]]},
+      "Those writers had no evidence for their claim. They started from the belief that Africans could not have made great art, and they looked for someone else.",
+      {warn:"The false claims about Great Zimbabwe are a well-documented case of history being bent to serve colonial rule. Colonial-era writers who could not accept African builders invented outside builders. The evidence never supported them."}
     ]},
-    {h:"Push and pull in public debate", body:[
-      "The words “push” and “pull” are common in news and politics. A claim that a policy is a “pull factor” is a claim about **cause and effect**: if the policy changed, fewer (or more) people would come. Whether that is true for a particular policy is an empirical question. It needs evidence; a label is not enough.",
-      "Researchers have tested such claims, and the results depend on the policy and the place. For example, the economist Timothy Hatton studied asylum applications to rich countries. He found that tougher asylum policies reduced applications somewhat, and that conditions in origin countries, such as conflict and repression, also mattered a great deal. Other studies look at single policies, such as work permits or welfare rules, with mixed results.",
-      "So when you meet a push–pull claim, ask three questions. What exactly is the claimed cause? What evidence is given: a comparison over time, between places, or just a story? And what else changed at the same time?",
-      {h:"Your turn 3"},
-      "Read two invented statements about the same new rule, which lets asylum seekers work after six months. In your notes, write 3–4 sentences: what evidence would help you decide between them? Use this checklist: (1) name the cause each person claims; (2) say what you would compare; (3) name one other thing that could change the numbers. A model answer is at the start of the next part.",
-      {ex:"Speaker A: “The new work rule is a pull factor. It will bring many more applicants.”\n\nSpeaker B: “People flee because of danger at home. A work rule makes little difference to how many come.”", label:"Your turn 3: two views"}
+    {h:"Writing about these societies fairly", body:[
+      "Words shape how readers see the past. Here is one way to check your own writing.",
+      {ex:"**Original:** “Before Columbus discovered America, primitive tribes lived in the jungle.”\n**Problem 1:** “discovered” ignores the millions of people already there. Use “reached” or “arrived in”.\n**Problem 2:** “primitive” ranks peoples. Describe what they did instead.\n**Problem 3:** “tribes” lumps very different societies together. Use their own names or a precise word: city-state, kingdom, confederacy.\n**Problem 4:** “the jungle” is vague and often wrong. Name the place.\n**Revised:** “Before 1492, the Maya lived in city-states in southern Mexico and Guatemala, with kings, writing and exact calendars.”", label:"Example: rewriting a biased sentence"},
+      "Also watch for dates that make 1492 the center of everything, such as calling all earlier periods “pre-Columbian”. Historians still use this term, but many prefer to name periods by the societies themselves, as in “the Classic Maya period”."
     ]},
-    {h:"Check Your turn 3", body:[
-      "**Answer to Your turn 3 (a model).** Speaker A claims the rule causes more applications; Speaker B claims conditions at home matter more. To decide, I would compare applications before and after the rule. I would also compare with a similar country that didn’t change its rule. A war or a new route could change the numbers at the same time, so I would check for those too."
+    {h:"Where you’ll see this: words, maps and world heritage", body:[
+      {table:[["Where","What you see","Link to the lesson"],["Your kitchen","The words chocolate, tomato, avocado and chili","They come from Nahuatl, the language of the Mexica"],["The same kitchen","The words llama and jerky","They come from Quechua, the main language of Tawantinsuyu"],["A map app","Search for “Cahokia Mounds” or “Qhapaq Ñan”","Both are UNESCO World Heritage sites. The Qhapaq Ñan is listed as one site across several countries."],["UNESCO’s free website","Pages on Great Zimbabwe, Lalibela, Timbuktu and Teotihuacan","Short, reliable descriptions with photos and dates"],["Music and radio","Griots still perform today, on stage, on radio and online","An oral tradition that continues"]]},
+      "Kouyaté, from this lesson’s opening scene, said that griots keep history alive by speaking it. Today some of that history also travels as recordings and videos."
     ]},
     {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["Poverty is the main cause of migration, so the poorest move most.","Moving costs money and needs contacts and documents. The very poorest often can’t move far."],["Calling a policy a “pull factor” proves that it attracts migrants.","It is a claim about cause and effect. It needs evidence, such as a comparison before and after the policy."],["Push–pull is a full theory of migration.","It is a useful checklist, but it doesn’t explain how factors combine or why most people stay."],["Places of origin only push people away.","Lee showed that origins also hold people, through land, family, community and what is familiar."]]}
+      {table:[["Misconception","Closer to the truth"],["Africa had no states or history before Europeans.","Mali, Great Zimbabwe, Ethiopia, Kongo, Benin and others had long histories that we know from evidence."],["The Americas were empty wilderness.","Millions of people lived in cities, towns and farming regions, from Tenochtitlan to Cahokia."],["Peoples without alphabets had no history.","They kept history in writing systems, khipu, art and oral traditions."],["Outsiders must have built great monuments.","The evidence shows local peoples built Great Zimbabwe, Cahokia and the Maya cities."]]}
     ]},
     {h:"Key terms", body:[
-      {terms:["push-pull","intervening-obstacles","migrant-selection"]}
+      {terms:["oral-tradition","tawantinsuyu","khipu"]}
     ]}
    ],
    try:[
-    {id:"e2u10-l1-x2", after:0, type:"sort", q:"Sort each part of Riverbend’s story into the right part of Lee’s model.", buckets:["Factor at the origin","Factor at the destination","Intervening obstacle","Personal factor"], items:[
-      {t:"Riverbend’s harvests have failed three years running.", b:0, why:"A condition in the place where people live now: a minus at the origin."},
-      {t:"Riverbend has a good primary school.", b:0, why:"Also a factor at the origin, but a plus: something that holds people in place. Lee’s model includes these."},
-      {t:"A garment factory in the capital is hiring.", b:1, why:"An attraction at the place someone might go: a plus at the destination."},
-      {t:"Rents in the capital are very high.", b:1, why:"A minus at the destination. Destinations have drawbacks as well as attractions."},
-      {t:"Sami can’t afford the bus fare and a month’s rent in advance.", b:2, why:"The cost of getting there and getting started stands between the two places: an intervening obstacle."},
-      {t:"A neighboring country’s work visa takes months to get.", b:2, why:"Border rules and paperwork are classic intervening obstacles."},
-      {t:"Sami is 22, unmarried and enjoys new experiences.", b:3, why:"Age, family situation and personality belong to the person, not the place."},
-      {t:"Nadia is 68 and has never wanted to live in a city.", b:3, why:"Her age and preferences are personal factors: they shape how she weighs the same conditions differently from Sami."}
-    ]},
-    {id:"e2u10-l1-x4", after:0, type:"mcq", q:"Which of these is an **intervening obstacle** in Lee’s model?", options:[
-      {t:"A passport fee and a long wait for a visa", ok:true, why:"Right. Costs and rules that stand between origin and destination are intervening obstacles."},
-      {t:"Low wages in the home village", why:"That is a factor at the origin (a minus), not something between the two places."},
-      {t:"Being 22 and unmarried", why:"That is a personal factor: it belongs to the person."},
-      {t:"A factory in the city that is hiring", why:"That is a factor at the destination (a plus)."}
-    ]},
-    {id:"e2u10-l1-x5", after:1, type:"mcq", q:"A rich country starts recruiting nurses abroad with signed job offers. According to Lee’s idea of selection, the nurses who go will probably be…", options:[
-      {t:"more educated and skilled than the average person in their home country", ok:true, why:"Right. People responding to strong attractions at the destination tend to be positively selected, and these jobs require a nursing qualification."},
-      {t:"a random sample of the home population", why:"Lee’s point is that migrants are almost never a random sample; selection depends on why and how people move."},
-      {t:"less educated than average, because only people with no options leave", why:"Lee expected negative or weak selection when people react mainly to minuses at home, such as war. A recruitment scheme with job offers for qualified nurses selects the other way."},
-      {t:"mostly people over 65", why:"Recruitment targets working-age people, and Lee noted people move most at life transitions such as starting work."}
-    ]},
-    {id:"e2u10-l1-x7", after:2, type:"mcq", q:"Omar is among the poorest people in Riverbend. Conditions at home are hard and he would like to leave, but he hasn’t. Which critique of push–pull thinking does his situation show?", options:[
-      {t:"Strong push conditions don’t mean someone can afford to move.", ok:true, why:"Right. Migration needs resources such as money, contacts and documents. Push–pull predicts the worst-off should move most, but moving has costs that the poorest often can’t meet."},
-      {t:"Ravenstein’s step migration only applies to people moving to cities.", why:"Step migration is about moving in stages; it isn’t the issue in Omar’s case."},
-      {t:"Lee’s model ignores destinations.", why:"Lee’s model includes destination factors explicitly. The gap Omar shows is about resources to move."},
-      {t:"Personal factors never matter.", why:"Lee’s model says personal factors do matter. The critique here is about the cost of moving."}
-    ]},
-    {id:"e2u10-l1-x6", after:3, type:"spot", q:"A student wrote this summary. Tap each claim that is **inaccurate or misleading**.", ask:"inaccurate or misleading", parts:[
-      {t:"Push–pull thinking explains every migration completely.", flag:true, why:"Misleading. Critics argue push–pull lists factors without explaining how they combine or why many people stay."},
+    {id:"e2u10-l11-x1", after:1, type:"sort", q:"What kind of source is each one?", buckets:["Archaeology","Own writing","Oral tradition","Outside account"], items:[
+      {t:"A griot performs the epic of Sundiata.", b:2, why:"A history passed on by speaking and performance."},
+      {t:"A Maya king’s deeds carved on a stone monument", b:1, why:"Written by the society itself, in Maya script."},
+      {t:"Ibn Battuta’s description of Mali in the 1350s", b:3, why:"Written by a visitor from North Africa."},
+      {t:"Chinese porcelain found at Great Zimbabwe", b:0, why:"An object found by excavation."},
+      {t:"Excavated house floors at Cahokia", b:0, why:"Physical remains studied by archaeologists."},
+      {t:"A Spanish soldier’s letter about Tenochtitlan", b:3, why:"Written by an outsider with his own aims."}]},
+    {id:"e2u10-l11-x2", after:2, type:"match", q:"Match each place to its region and a key fact.", pairs:[
+      ["Teotihuacan","Mesoamerica; one of the world’s largest cities in the first centuries CE","Near today’s Mexico City."],
+      ["Tenochtitlan","Mesoamerica; Mexica capital founded, by tradition, in 1325","On an island in Lake Texcoco."],
+      ["Cusco","Andes; capital of Tawantinsuyu","The Inca center of rule."],
+      ["Cahokia","North America; largest town north of Mexico, about 1050–1150","Near today’s St. Louis."],
+      ["Lalibela","Ethiopia; churches carved from rock, 1100s–1200s","Built under the Zagwe dynasty."]]},
+    {id:"e2u10-l11-x3", after:3, type:"mcq", q:"Why do historians now treat 1438 as an uncertain start date for rapid Inca expansion?", options:[
+      {t:"Because the Inca never expanded.", why:"Inca expansion is well documented."},
+      {t:"Because new dating tests suggest the growth began some decades before the old accounts say.", ok:true, why:"Right. New dating evidence challenges the traditional chronology."},
+      {t:"Because the Inca used the Islamic calendar, which counts years differently, so 1438 must be converted to a later year.", why:"The Inca had their own calendar; the issue is the evidence for the date."},
+      {t:"Because khipu show the exact year 1500.", why:"Khipu have not given such a date; radiocarbon is the new evidence."}]},
+    {id:"e2u10-l11-x4", after:4, type:"order", q:"Put these in order of their beginnings or peak, from earliest to latest.", items:[
+      {t:"Teotihuacan at its height", why:"First centuries CE."},
+      {t:"Classic Maya city-states", why:"About 250–900 CE."},
+      {t:"Cahokia at its height", why:"About 1050–1150 CE."},
+      {t:"Mansa Musa’s pilgrimage", why:"1324–1325."},
+      {t:"The Triple Alliance formed", why:"1428."}]},
+    {id:"e2u10-l11-x5", after:6, type:"spot", q:"Tap the words or phrases in this museum label that need rewriting.", ask:"needs rewriting", parts:[
+      {t:"Before Europeans discovered Africa,", flag:true, why:"“Discovered” ignores the people already there and centers Europe."},
       " ",
-      {t:"Lee’s 1966 model adds intervening obstacles, such as distance and borders,", flag:false, why:"Accurate. Obstacles between origin and destination are one of Lee’s four sets of factors."},
+      {t:"the Shona people’s ancestors built Great Zimbabwe", flag:false, why:"This is accurate and names the builders."},
       " ",
-      {t:"and personal factors, such as age and family situation.", flag:false, why:"Accurate. These are Lee’s fourth set of factors."},
-      " Because hardship pushes people out, ",
-      {t:"the poorest people in any country always migrate the most.", flag:true, why:"Inaccurate. Moving costs money, contacts and documents, so the very poorest often can’t move far."},
+      {t:"from about the 1100s.", flag:false, why:"This date matches the evidence."},
       " ",
-      {t:"Places of origin only push; nothing holds people back home.", flag:true, why:"Inaccurate. Lee marks pluses at the origin too: land, family and community hold people in place."},
+      {t:"These primitive tribes", flag:true, why:"“Primitive” ranks peoples, and “tribes” lumps societies together. Name the state or people."},
       " ",
-      {t:"Ravenstein’s “laws” were generalizations from 19th-century census data.", flag:false, why:"Accurate. He compared birthplaces and residences in the 1881 census of the United Kingdom, and later data from other countries."}
-    ]},
-    {id:"e2u10-l1-x8", after:4, type:"explain", q:"If hardship simply pushed people out, the poorest people would migrate the most. Explain why this usually isn’t the case, and what it suggests about push–pull models.", size:"3–5 sentences", model:"Moving costs money, contacts and documents: the journey, fees, a passport and perhaps a visa. The poorest households often can’t afford these, so they are rarely the ones who move furthest. Lee’s model does include intervening obstacles and personal factors. But critics say push–pull thinking is a list, not an explanation. It names factors without saying which matter most or how they combine. It also leaves out the states and employers that recruit or block migrants. It can make migrants sound like billiard balls, not people who plan and bargain with their families.", points:["Explains that moving costs money, contacts and documents", "Concludes that the poorest often can’t move far", "Gives the critique that push–pull is a list, not an explanation", "Mentions another critique, such as missing structures or migrants’ agency"]},
+      {t:"traded gold with the Swahili coast.", flag:false, why:"This is supported by finds of imported goods."}]},
+    {id:"e2u10-l11-x6", after:6, type:"explain", q:"Choose one state from the lesson. Describe it “on its own terms”: how it was organized and what mattered to its people, without comparing it to Europe.", size:"3–5 sentences", model:"Tawantinsuyu, the Inca state, was ruled from Cusco and stretched along the Andes from Ecuador to Chile. Instead of money taxes, households owed labor in turns, called mit’a, on farms, roads and armies. Officials kept records on khipu and filled thousands of storehouses with food and cloth for hard years. About 30,000 km of roads linked its regions. Its rulers also expanded it by conquest and moved whole communities to secure control.", points:["Names the state and where and when it was","Describes how it was organized (rule, taxes, records)","Describes something that mattered to its people","Names a harm or conflict, without comparing to Europe"]}
    ],
-   apply:{
-    intro:"Try Lee’s checklist and its limits on a real life. Keep your notes private unless you choose to share them, and only include other people’s stories if they are happy for you to.",
+   apply:{intro:"These tasks use free museum and UNESCO pages to study societies on their own terms.",
     tasks:[
-     {t:"Map one move with Lee’s model", how:[
-       "Choose one move you know about: your own, a relative’s or friend’s (only if they’re happy to talk about it), or a character’s in a novel or film. It can be a move within a country.",
-       "List the factors at the origin (pluses and minuses). List the factors at the destination. Then list the intervening obstacles and the personal factors.",
-       "Mark which one or two factors seem to have mattered most. Note anything important that doesn’t fit the four boxes, for example a recruiter, a law or a family decision."
-     ], write:"The move… Origin + / −… Destination + / −… Obstacles… Personal factors… What mattered most… What does not fit…"},
+     {t:"Study one object from Africa or the Americas", how:["Search a museum website for an object made before 1500 by a society in the lesson. Examples are an Ife head, a carved Maya stone, an Inca khipu or a pot from Cahokia’s region.","Read its page.","Answer: who made it, when, for what purpose, and how the museum got it."], write:"Object… made by… when… purpose… how the museum got it…"},
+     {t:"Read a UNESCO page critically", how:["Choose one site: Great Zimbabwe, Cahokia, Lalibela, Teotihuacan or Timbuktu. Open its page on the UNESCO World Heritage website.","Note who it says built the site and when.","Note one thing the page does not explain that you would like to know."], write:"Site… builders… dates… one unanswered question…"},
+     {t:"Rewrite a sentence", how:["Find one sentence in a book, website or video that uses “discovered”, “primitive” or “tribe” about a society in this lesson.","Rewrite it using the lesson’s checklist."], write:"Original… problems… revised sentence…"}
     ],
-    proof:"Notes mapping one real or fictional move onto Lee’s four sets of factors, with the one or two factors that mattered most and anything that didn’t fit."
-   },
-   read:[
-    {book:"imis", where:"Chapter 3 “Migration Drivers: Why Do People Migrate?” (Mathias Czaika and Constantin Reinprecht)", note:"Read it after this lesson: it explains why researchers moved from lists of push and pull factors to the idea of migration drivers and how they combine."}
-   ]
+    proof:"Notes on one object, including how the museum got it. One UNESCO page read critically. One biased sentence rewritten."},
+   read:[{book:"owh1", where:"Chapter 8, sections 8.2 “Early Cultures and Civilizations in the Americas” and 8.3 “The Age of Empires in the Americas”", note:"Read it after this lesson. It covers Teotihuacan, the Maya, the Mexica and the Inca in more depth."},{book:"owh1", where:"Chapter 15, sections 15.1 “Culture and Society in Medieval Africa”, 15.2 “Medieval Sub-Saharan Africa” and 15.3 “The People of the Sahel”", note:"Read it after this lesson for Mali, Great Zimbabwe, Ethiopia and other African states."}],
+   sources:[{t:"Kaarsholm, P., The past as battlefield in Rhodesia and Zimbabwe: The struggle of competing nationalisms over history from colonization to independence, School of Advanced Study, University of London (SAS-Space)", url:"https://sas-space.sas.ac.uk/4213/1/Preben_Kaarsholm_-_The_past_as_battlefield_in_Rhodesia_and_Zimbabwe.pdf"},{t:"Marsh, E. J., Kidd, R., Ogburn, D. & Durán, V. (2017), Dating the expansion of the Inca empire: Bayesian models from Ecuador and Argentina, Radiocarbon 59(1): 117–140", url:"https://doi.org/10.1017/RDC.2016.118"},{t:"Mann, B. A. & Fields, J. L. (1997), A sign in the sky: Dating the League of the Haudenosaunee, American Indian Culture and Research Journal 21(2)", url:"https://escholarship.org/uc/item/27g1b5px"},{t:"OpenStax (2022), World History Volume 1, sections 8.2, 8.3 and 15.2 (peer-reviewed open textbook)", url:"https://openstax.org/books/world-history-volume-1/pages/8-3-the-age-of-empires-in-the-americas"},{t:"UNESCO World Heritage Centre, Great Zimbabwe National Monument", url:"https://whc.unesco.org/en/list/364"},{t:"UNESCO World Heritage Centre, Qhapaq Ñan, Andean Road System", url:"https://whc.unesco.org/en/list/1459"},{t:"UNESCO World Heritage Centre, Cahokia Mounds State Historic Site", url:"https://whc.unesco.org/en/list/198"},{t:"The British Museum, Ife head (Af1939,34.1), curator’s comments", url:"https://www.britishmuseum.org/collection/object/E_Af1939-34-1"}]
   },
-
-  /* ===================== LESSON 3 · Wage gaps and expected income ===================== */
-  {id:"e2u10-l2", title:"Wage gaps and expected income", minutes:70,
-   hook:{q:"Factory jobs in a city pay three times the farm wage. But only 4 in 10 newcomers find one in their first year; the rest earn almost nothing. On average, is moving still a better bet than staying?", options:["No: most newcomers don’t find a job","Yes: on average a newcomer can expect 1.2 times the farm wage","Yes: every newcomer earns three times as much","There is no way to compare the two"], answer:1, reveal:"**Yes, on average.** Three times the farm wage, multiplied by a 4-in-10 chance, gives 1.2 times the farm wage. Economists call this **expected income**. It helps explain why people keep moving to cities where many are unemployed. This lesson explains the oldest economic theory of migration, which starts from wage gaps, and how to calculate expected income."},
+  /* ===================== LESSON 12 · Looking back: patterns, debates and what comes next ===================== */
+  {id:"e2u10-l12", title:"Looking back: big patterns, big debates, and what comes next", minutes:85,
+   hook:{q:"A famous story says the people of Rapa Nui (Easter Island) cut down all their trees, starved and collapsed long before Europeans came. What have studies published in 2024 found?", options:["They confirmed the story in every detail","They found no sign of a population collapse before European contact","They showed that no one ever lived on Rapa Nui","They proved the statues were made by outsiders"], answer:1, reveal:"**They found no sign of a collapse before contact.** A study of ancient DNA and a study of farming land, both published in 2024, suggest the population stayed fairly stable until the 1860s. The great loss came in the 1860s, after Peruvian slave raiders kidnapped many islanders and diseases spread. This lesson draws the unit together: its big patterns, its big debates, and how to test the stories we are told."},
    goals:[
-     "Explain the wage-gap (neoclassical) view of migration at the level of whole economies",
-     "Explain migration as an investment in human capital",
-     "Calculate expected income and the break-even chance in the simple Harris–Todaro model",
-     "Say what the wage-gap view explains well and what it misses"
+     "Name five big patterns that connect the lessons of this unit",
+     "Explain one big theory of why history went differently in different places, and the main problems critics see in it",
+     "Explain why historians take care with words such as “civilization”, “collapse” and “medieval”",
+     "Explain how Unit 11 continues the story after about 1450"
    ],
    learn:[
-    {h:"The wage-gap view", body:[
-      {lead:"Imagine water in two connected tanks at different levels. Open the valve and water flows from the higher tank to the lower one until the levels are even. The oldest economic theory of migration pictures workers and wages in much the same way."},
-      "**[[neoclassical-migration-theory|Neoclassical migration theory]]** starts from differences in wages. Where workers are plentiful and capital (machines, factories, money to invest) is scarce, wages are low. Where workers are scarce and capital is plentiful, wages are high. So workers move from low-wage to high-wage places, and capital tends to move the other way.",
-      "At the big-picture (**macro**) level, the economist W. Arthur Lewis described in 1954 how developing economies grow. Workers move from a large, low-productivity farming sector into a modern industrial sector. Later models built on this to explain rural-to-urban and international migration.",
-      "The theory predicts that as workers leave, wages at the origin rise (fewer workers). It also predicts that wages at the destination fall or grow more slowly (more workers). In theory, migration should continue until the wage gap is no bigger than the cost of moving, and then stop.",
-      {h:"Your turn 1"},
-      "Region A pays farm workers 50 a day. Region B, a few hours away, pays 150 a day for similar work. Nothing stops people from moving. In your notes, write one sentence for each: what does the theory predict will happen to wages in A, to wages in B, and to the number of people moving over the years? The answer is at the start of the next part."
+    {h:"Yali’s question", body:[
+      {lead:"The American scientist Jared Diamond was working in what is now Papua New Guinea."},
+      "There he talked with a local politician named Yali.",
+      "According to Diamond, Yali finally asked: “Why is it that you white people developed so much cargo and brought it to New Guinea, but we black people had little cargo of our own?” By “cargo” he meant manufactured goods, such as steel axes, matches, medicines and clothes.",
+      "Diamond spent many years working on an answer. It became his book *Guns, Germs, and Steel* (1997).",
+      "Yali’s question is a fair one, and it is still asked. This lesson looks at Diamond’s answer, at why many historians find it incomplete, and at how to test big answers like his."
     ]},
-    {h:"The individual as investor", body:[
-      "**Answer to Your turn 1.** Wages in A should rise, because fewer workers stay. Wages in B should rise more slowly, or fall, because more workers arrive. The gap narrows, so fewer people find it worth moving, and in theory the flow stops once the gap is no bigger than the cost of moving.",
-      "At the level of the individual (**micro**), neoclassical economists treat migration as an **investment in [[human-capital]]**. Human capital is the skills, knowledge and health that let a person earn. Larry Sjaastad (1962) argued that people move when the expected future returns (higher earnings over the years) are bigger than the costs. The costs include the journey, the time without work, learning a new language, and the pain of leaving people behind.",
-      "That explains why young adults move most: they have the most working years ahead in which to earn back the cost. It also predicts that people head for places where their own skills are paid best.",
-      {ex:"Moving costs Kenji, 25, about 3,000 (the journey, a deposit on a room, two months without pay). In the city he expects to earn 100 a month more than at home.\n\nMonths to earn back the cost: 3,000 ÷ 100 = 30 months, or 2.5 years.\n\nKenji has about 40 working years ahead. His uncle, 58, faces the same cost but has only about 7 working years left. The same move is a much better investment for Kenji.", label:"Example: why young adults move most (invented numbers)"}
+    {h:"Five patterns across the unit", body:[
+      {lead:"This unit covered about 300,000 years. Here are five patterns that run through it."},
+      {list:[
+        "**Many centers, not one.** Farming, cities, states and writing began independently in several regions (Lessons 2 and 4). No single region invented “civilization” and gave it to the rest.",
+        "**Surpluses and power.** Stored food made cities and states possible. Whoever controlled surpluses, through taxes, tribute or labor, gained power (Lessons 3–5).",
+        "**Force and its victims.** Empires were built by named rulers and their armies, through conquest, enslavement and forced moves (Lessons 5, 8 and 11).",
+        "**Connection.** Trade routes and empires moved goods, religions, ideas and people across long distances (Lessons 6–9).",
+        "**Disease and environment.** Farming, crowding and trade created the conditions for epidemics, and climate shaped what was possible (Lessons 3, 10 and 11)."
+      ]},
+      {key:"Across this unit, big changes began in many places, rested on surpluses and power, spread through connection and conquest, and carried costs that fell on specific people."}
     ]},
-    {h:"Expected income: Harris and Todaro", body:[
-      "Michael Todaro (1969), and then John Harris and Todaro (1970), added a twist. Rural people kept moving to cities even where many city dwellers had no job. Their explanation: people compare the wage they **expect**, not just the wage on offer. **[[expected-income|Expected income]]** is the city wage multiplied by the chance of actually getting a job.",
-      {ex:"In Riverbend, Sami earns about **100** a month on the farm. Factory jobs in the capital pay **300** a month, but only **40%** of newcomers find one in their first year (the rest earn almost nothing).\n\nExpected city income = 300 × 0.40 = **120** a month.\n\nBecause 120 is more than 100, the simple model predicts Sami will move, even though most newcomers end up without a factory job. Raise the chance to 50% and the expected income becomes 150; cut it to 30% and it becomes 90, so he would stay.", label:"Example: expected income (the numbers are invented)"},
-      {fig:'<svg viewBox="0 0 340 226"><text x="8" y="44">Farm wage</text><rect class="d-sage" x="120" y="28" width="70" height="24" rx="4" stroke-width="1.5"/><text x="198" y="45">100</text><text x="8" y="92">City wage</text><rect class="d-lup" x="120" y="76" width="210" height="24" rx="4" stroke-width="1.5"/><text x="322" y="93" text-anchor="end">300</text><text x="8" y="134">Expected</text><text x="8" y="150">city income</text><rect class="d-gold" x="120" y="126" width="84" height="24" rx="4" stroke-width="1.5"/><text x="212" y="143">120</text><text class="s" x="170" y="190" text-anchor="middle">Expected income = 300 × 0.4 = 120</text><text class="s" x="170" y="210" text-anchor="middle">120 is more than 100, so the model predicts a move</text></svg>', alt:"Three horizontal bars. Farm wage: 100. City wage: 300. Expected city income: 120. Notes below: expected income equals 300 times 0.4, which is 120; 120 is more than 100, so the model predicts a move.", cap:"Sami compares the farm wage with his expected city income, not with the city wage."},
-      "The chance at which moving and staying give the same income is the **break-even chance**. Divide the farm wage by the city wage. For Sami: 100 ÷ 300 = 0.33, or about 33%. If more than about a third of newcomers find a job, the model predicts a move.",
-      {h:"Your turn 2"},
-      "A farm worker earns **120** a month. City jobs pay **400** a month. In your notes, work out the expected city income if the chance of a job is 0.25, 0.35 and 0.5. Say for each one whether the model predicts a move. Then work out the break-even chance. The answer is at the start of the next part.",
-      "Use a calculator, or open the practice sheet. If it isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=400*0.25` and tap **Enter**. In A2 type `=400*0.35`, and in A3 type `=400*0.5`. In A4 type `=120/400` for the break-even chance. Tap **Back to the lesson** to return.",
-      {lab:"practice", t:"Formula Lab: Practice sheet"}
+    {h:"One big theory and its critics", body:[
+      "Why did some societies develop large states, writing or metal weapons earlier than others? In his 1997 book *Guns, Germs, and Steel*, Jared Diamond gave a mainly geographical answer. He argued that Eurasia had more plants and animals that could be domesticated, and that its long east–west shape let crops and animals spread across similar climates. Over thousands of years, he argued, this gave some Eurasian societies earlier farming, larger populations, more diseases they had become resistant to, and more technology.",
+      "The book was very popular. It took the question seriously and did not claim that any people were born better than others. But many historians and anthropologists criticize it:",
+      {list:[
+        "It leans toward [[environmental-determinism|environmental determinism]]: the idea that geography decides history. Critics say it leaves too little room for people’s choices, politics and chance.",
+        "It tends to treat whole continents as single units, hiding differences inside them.",
+        "It tries to explain why European states conquered others after 1500. But it can make conquest seem certain to happen. That takes attention away from the rulers, companies and soldiers who chose to do it.",
+        "Specialists say some of its regional details are out of date."
+      ]},
+      "Notice how Yali’s question, in this lesson’s opening scene, was framed: it asked about whole peoples. Critics say an answer about whole continents can hide the choices of particular rulers, companies and soldiers.",
+      "Historians do not ignore geography. Rivers, weather and crops clearly mattered, as this unit showed. What they reject is the idea that geography alone decides what happens."
     ]},
-    {h:"What the wage-gap view misses", body:[
-      "**Answer to Your turn 2.** 400 × 0.25 = **100**: below 120, so the model predicts staying. 400 × 0.35 = **140**: above 120, so it predicts a move. 400 × 0.5 = **200**: a move. Break-even chance: 120 ÷ 400 = **0.3**, or 30%.",
-      {tip:"This is a simplification. Real people also weigh living costs, informal work, help from relatives and how long they may wait for a job. But the core idea, that people move on **expected** gains, helps explain why cities keep growing despite high unemployment."},
-      "Wage and income gaps do predict a lot of migration, and the model remains a useful baseline. But critics point out that the poorest countries don’t send the most migrants. Many people stay even where wages abroad are far higher. Migration often continues after wage gaps shrink. And the theory pictures lone individuals in free markets, with little room for families, states, borders, recruiters or networks.",
-      {h:"Your turn 3"},
-      "Read this invented report. Then write 3 sentences in your notes: (1) what the wage-gap view predicts here; (2) whether the evidence fits; (3) one other reason the flow might continue. A model answer is at the start of the next part.",
-      {ex:"Between 2005 and 2025, the average wage gap between Country X and its rich neighbor fell by half. Over the same years, the number of people moving each year from X to the neighbor kept rising.", label:"Your turn 3: a report"}
+    {h:"Words that carry judgments", body:[
+      "Some common words in history books carry hidden rankings. Historians use them carefully, or not at all. Choosing period names is part of [[periodization]] (Unit 9).",
+      {table:[["Word","Why care is needed","Alternatives"],["Civilization","In the 1800s, Europeans used it to rank peoples and to defend colonial rule. International Relations, Unit 22, called this the “standard of civilization”.","City, state, society, or the society’s own name"],["Prehistory","It can suggest that people without writing had no history.","Before writing; the deep past"],["Primitive, tribe","They rank peoples or lump different societies together.","Describe what people did; use their own names"],["Medieval, Middle Ages","These fit European history; they fit other regions badly.","Name the period by region and dates"]]},
+      "The habit of treating Europe’s history as the normal pattern for everyone is called [[eurocentrism|Eurocentrism]]. It is not the same as studying Europe, which is a normal part of world history. It means judging every other region by Europe’s path."
     ]},
-    {h:"Check Your turn 3", body:[
-      "**Answer to Your turn 3 (a model).** The wage-gap view predicts that a smaller gap means fewer people find it worth moving, so the flow should slow. The evidence doesn’t fit: the flow kept rising. Other things may keep it going, such as relatives already abroad who help newcomers, or employers who keep recruiting. The next lessons look at these."
+    {h:"Collapse, or transformation?", body:[
+      "Popular books and videos love stories of sudden “collapse”. Historians and archaeologists are more cautious. Two examples:",
+      {ex:"**The story:** the Classic Maya “collapsed” and disappeared around 900 CE.\n**What the evidence shows:** many southern lowland cities were abandoned in the 800s and 900s. Researchers link this to several causes together: long droughts, cleared and worn-out land, warfare between city-states, and rulers who could no longer deliver what they had promised.\n**What the story leaves out:** Maya cities continued in the north, such as Chichén Itzá. Maya people did not disappear; millions live in the region today and speak Maya languages.\n**Better word:** a political transformation, with real suffering, but not the end of a people.", label:"Example: the Classic Maya"},
+      "The second example is **Rapa Nui** (Easter Island). A well-known story, made popular by Diamond’s 2005 book *Collapse*, says the islanders cut down their forests. Then, it says, their numbers crashed before Europeans arrived in 1722. Two studies published in 2024 suggest something else. One used ancient DNA, and one mapped farming land. They suggest the population was smaller than once thought and stayed fairly stable until the 1860s.",
+      {h:"The 2024 studies"},
+      {table:[["Study","Evidence","What it found"],["A genetic study","Ancient DNA from islanders","No genetic sign of a population crash before contact; also signs of contact with Indigenous Americans long before 1722"],["A farming study","Satellite images of “rock gardens”, a way of farming with stones","Less farmland than once thought, so a smaller population than some older estimates"]]},
+      "The documented disaster came later. In 1862–1863, Peruvian slave raiders kidnapped many islanders and forced them to work in Peru; most died there. Survivors who were sent home brought smallpox, which killed many more. Historians name the slave traders responsible. The “ecocide” story, by blaming the islanders, had drawn attention away from them.",
+      {warn:"Debates about Rapa Nui’s past are still going on, and the 2024 studies have critics too. The point is not that one side is certainly right. It is that a famous story was tested against new evidence, and the evidence changed the picture."}
+    ]},
+    {h:"How to test a big claim", body:[
+      "You can use the tools of Unit 9 and this unit on any big claim about the deep past. Ask five questions:",
+      {ol:[
+        "**What is the evidence?** Bones, objects, DNA, texts, oral traditions? Who made it, and when?",
+        "**Is it a range or an exact number?** Exact numbers for the deep past are a warning sign.",
+        "**Who acted?** If people were killed, enslaved or moved, does the claim say who did it?",
+        "**Which regions are included?** Does it treat one region as the model for all?",
+        "**Is it a debate?** Do other experts disagree, and why?"
+      ]},
+      {fig:'<svg viewBox="0 0 340 318"><text x="170" y="20" text-anchor="middle">Testing a big claim</text><rect class="d-panel" x="8" y="34" width="324" height="46" rx="8" stroke-width="2"/><circle class="d-gold" cx="34" cy="57" r="14" stroke-width="2"/><text x="34" y="62" text-anchor="middle">1</text><text x="60" y="62">What is the evidence?</text><rect class="d-panel" x="8" y="90" width="324" height="46" rx="8" stroke-width="2"/><circle class="d-gold" cx="34" cy="113" r="14" stroke-width="2"/><text x="34" y="118" text-anchor="middle">2</text><text x="60" y="118">A range or an exact number?</text><rect class="d-panel" x="8" y="146" width="324" height="46" rx="8" stroke-width="2"/><circle class="d-gold" cx="34" cy="169" r="14" stroke-width="2"/><text x="34" y="174" text-anchor="middle">3</text><text x="60" y="174">Who acted?</text><rect class="d-panel" x="8" y="202" width="324" height="46" rx="8" stroke-width="2"/><circle class="d-gold" cx="34" cy="225" r="14" stroke-width="2"/><text x="34" y="230" text-anchor="middle">4</text><text x="60" y="230">Which regions are included?</text><rect class="d-panel" x="8" y="258" width="324" height="46" rx="8" stroke-width="2"/><circle class="d-gold" cx="34" cy="281" r="14" stroke-width="2"/><text x="34" y="286" text-anchor="middle">5</text><text x="60" y="286">Is it a debate?</text></svg>', alt:"A checklist titled testing a big claim, with five numbered questions. One: what is the evidence? Two: a range or an exact number? Three: who acted? Four: which regions are included? Five: is it a debate?", cap:"Five questions to ask about any big claim on the deep past."},
+      {tip:"These questions work for claims in news, museums, films and textbooks. You will use them again in Units 11 and 12."}
+    ]},
+    {h:"What comes next", body:[
+      "This unit ended around 1450–1500. By then, Afro-Eurasia was linked by land and sea, and the Americas and Oceania had their own large networks. But the two hemispheres had little or no contact with each other.",
+      "Unit 11, “The modern world: revolutions, industry and global trade”, begins there. It starts with the ocean voyages that linked the world after 1450. Plants, animals and diseases crossed between the two halves of the world, and huge numbers of Indigenous people in the Americas died. Then it covers new empires, the Atlantic slave trade and resistance to it, new ideas and political revolutions, and the Industrial Revolution. It ends with nationalism, the new imperialism and the first globalization before 1914.",
+      {table:[["Lesson","Main idea of this unit"],["1–3","Our species spread across the world; farming began in many centers, with gains and costs"],["4–5","Cities, states and writing began in many places; empires held land by force and good organization"],["6–9","Religions, trade, the Mongols and scholars connected distant regions"],["10–11","Plague followed the trade routes; the Americas and Africa had long histories of their own"],["12","Patterns, debates and how to test big claims"]]},
+      "The patterns from this unit continue: connection and conquest, surpluses and power, disease and environment. Keep asking who acted, what the evidence shows and who is left out.",
+    ]},
+    {h:"Where you’ll see this: big claims on your screen", body:[
+      "Big stories about the past are popular online and on streaming services. Some are careful; some are not.",
+      {table:[["Where","Example","Use the five questions"],["Streaming series","In 2022, the series *Ancient Apocalypse* suggested that a lost advanced civilization taught ancient peoples to build. In December 2022, the Society for American Archaeology wrote an open letter to Netflix saying the series disparaged archaeologists, echoed racist ideas, and should be labeled science fiction, not a documentary.","What is the evidence? Who is left out? Compare the false claims about Great Zimbabwe in Lesson 11."],["Short videos","“The civilization that destroyed itself”","Is it a range or an exact story? Do experts disagree?"],["Wikipedia","Each article has a history page and a talk page, where editors argue about sources","You can see a debate as it happens."],["Google Scholar","A free search engine for research papers","Check whether a famous study has later critics, as the 2024 Rapa Nui studies do."]]},
+      "Yali’s question, from this lesson’s opening scene, still appears online in many forms. When it does, ask who gives the answer, what evidence they use, and who is left out."
     ]},
     {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["People compare only the wage on offer.","In the Harris–Todaro model they compare expected income: the wage times the chance of getting a job."],["The bigger the wage gap, the more people move, always.","Wage gaps predict a lot, but the poorest rarely move most, and many people with a large gap available stay."],["Migration stops as soon as wages become equal.","In theory it stops when the gap is no bigger than the cost of moving. In practice it often continues for other reasons."],["The theory says migrants are greedy.","It says people weigh costs and gains, as anyone does when they choose a job or a course."]]}
+      {table:[["Misconception","Closer to the truth"],["Geography alone explains why some societies conquered others.","Geography mattered. So did choices, politics and chance. And those who conquer are responsible for it."],["“Civilization” is a neutral word.","It was used to rank peoples and justify colonial rule; historians use it with care."],["Societies often collapsed and vanished.","Many “collapses” were transformations; peoples usually continued."],["Famous stories about the past are settled.","New evidence, such as the 2024 Rapa Nui studies, can change them."]]}
     ]},
     {h:"Key terms", body:[
-      {terms:["neoclassical-migration-theory","human-capital","expected-income"]}
+      {terms:["environmental-determinism","eurocentrism","historiography"]}
     ]}
    ],
    try:[
-    {id:"e2u10-l2-x1", after:0, type:"mcq", q:"Neoclassical theory predicts that if many workers leave a low-wage region for a high-wage one, wages will…", options:[
-      {t:"tend to rise in the origin and grow more slowly in the destination", ok:true, why:"Right. This narrows the gap. Fewer workers at the origin push wages up; more workers at the destination slow wage growth. In theory, migration stops when the gap is no bigger than the cost of moving."},
-      {t:"fall in the origin and rise in the destination, widening the gap further", why:"That is the opposite of the theory’s prediction. Losing workers makes labor scarcer at the origin, which pushes wages up."},
-      {t:"stay the same everywhere, because migration doesn’t affect wages", why:"In neoclassical theory, migration changes the supply of workers, and supply affects wages."},
-      {t:"rise everywhere by the same amount", why:"The theory predicts a narrowing gap, not equal rises everywhere."}
-    ]},
-    {id:"e2u10-l2-x10", after:1, type:"mcq", q:"According to the human-capital view, why are young adults more likely to move than people near retirement, even when both face the same wage gap?", options:[
-      {t:"They have more working years ahead to earn back the cost of moving.", ok:true, why:"Right. Sjaastad treated migration as an investment. The cost is paid once, and the gains arrive every year, so a longer working life makes the investment pay off better."},
-      {t:"The wage gap is always bigger for young people.", why:"The question says both face the same gap. The difference is how long each can earn the extra pay."},
-      {t:"Older people are not allowed to move.", why:"Nothing stops older people moving. They have fewer working years in which to earn back the cost."},
-      {t:"Young adults never care about family ties.", why:"Young adults care about family too. The human-capital view explains the age pattern through costs and years of returns."}
-    ]},
-    {id:"e2u10-l2-x2", after:2, type:"number", q:"In the simple Harris–Todaro model, a farm worker earns 100 a month. City jobs pay 250 a month, but only half of newcomers (0.5) find one. What is the **expected** monthly income in the city?", answer:125, tol:0, unit:"a month", why:"Expected income = city wage × chance of getting a job = 250 × 0.5 = **125**. That is more than the 100 earned on the farm, so the model predicts a move, even though half of newcomers won’t find a job.", wrongs:[
-      {v:250, tol:0, why:"250 is the wage on offer. The model multiplies it by the chance of actually getting the job (0.5)."},
-      {v:150, tol:0, why:"150 is the gap between the city wage and the farm wage (250 − 100). The question asks for expected city income: 250 × 0.5."},
-      {v:25, tol:0, why:"25 is the expected **gain** over the farm (125 − 100). The question asks for the expected city income itself, 125."},
-      {v:50, tol:0, why:"This looks like 100 × 0.5, applying the chance to the farm wage. The chance of finding a job applies to the city wage: 250 × 0.5."}
-    ], hint2:"Multiply the city wage by the chance of getting a job."},
-    {id:"e2u10-l2-x9", after:2, type:"number", q:"A farm worker earns 90 a month. City jobs pay 300 a month. In the simple Harris–Todaro model, what is the **break-even chance** of finding a city job, as a percentage? (At this chance, expected city income equals the farm wage.)", answer:30, tol:0, unit:"%", why:"Break-even chance = farm wage ÷ city wage = 90 ÷ 300 = 0.3, or **30%**. Check: 300 × 0.3 = 90, the same as the farm wage. Above 30%, the model predicts a move.", wrongs:[
-      {v:300, tol:0, why:"300 is the city wage. Divide the farm wage by it: 90 ÷ 300."},
-      {v:27, tol:0, why:"27 is 300 × 0.09, or 90 × 0.3: a multiplication instead of a division. The break-even chance is 90 ÷ 300 = 0.3, or 30%."},
-      {v:333, tol:1, why:"About 333 is 300 ÷ 90 × 100: the division is upside down. Divide the farm wage by the city wage."},
-      {v:70, tol:0, why:"70% is the chance of **not** finding a job at the break-even point. The break-even chance itself is 90 ÷ 300 = 30%."}
-    ], hint2:"Farm wage ÷ city wage, then × 100."},
-    {id:"e2u10-l2-x11", after:3, type:"sort", q:"Does the evidence in this lesson **support** each prediction of the simple wage-gap view, or **not**?", buckets:["Supported","Not well supported"], items:[
-      {t:"Wage and income gaps predict a lot of migration.", b:0, why:"The lesson says wage gaps do predict a lot, and the model remains a useful baseline."},
-      {t:"Young adults move more than older people.", b:0, why:"This fits the human-capital view: young people have more years to earn back the cost."},
-      {t:"People keep moving to cities with high unemployment when expected income is higher.", b:0, why:"Harris and Todaro built their model to explain exactly this."},
-      {t:"The poorest countries send the most migrants.", b:1, why:"They usually don’t: moving costs money, contacts and documents."},
-      {t:"Migration stops once wage gaps shrink.", b:1, why:"Migration often continues after wage gaps shrink. Later lessons show why."}
-    ]},
+    {id:"e2u10-l12-x1", after:1, type:"sort", q:"Which of the unit’s five patterns does each example show best?", buckets:["Many centers","Surpluses and power","Force","Connection","Disease"], items:[
+      {t:"Writing invented in Mesopotamia, China and Mesoamerica separately", b:0, why:"Separate inventions show many centers."},
+      {t:"Uruk’s temples hand out grain rations to workers", b:1, why:"Controlling stored grain gave power."},
+      {t:"Ashoka’s war on Kalinga", b:2, why:"Conquest by a named ruler, with recorded deaths."},
+      {t:"Chinese porcelain at Kilwa", b:3, why:"Trade linked distant regions."},
+      {t:"Plague moving along caravan and sea routes", b:4, why:"Disease followed connection."},
+      {t:"Maize domesticated in Mesoamerica on its own", b:0, why:"An independent center of farming."}]},
+    {id:"e2u10-l12-x2", after:2, type:"mcq", q:"Which is a main criticism of Diamond’s *Guns, Germs, and Steel*?", options:[
+      {t:"It claims some peoples are naturally superior.", why:"Diamond argued the opposite; critics focus on other problems."},
+      {t:"It gives geography too much weight and leaves too little room for choices, politics and chance.", ok:true, why:"Right. Critics call this environmental determinism."},
+      {t:"It ignores geography completely.", why:"Geography is its main explanation."},
+      {t:"It covers only the 1900s.", why:"It covers about 13,000 years."}]},
+    {id:"e2u10-l12-x3", after:3, type:"match", q:"Match each word to a better alternative from the lesson.", pairs:[
+      ["Prehistory","Before writing, or the deep past","“Prehistory” can suggest people without writing had no history."],
+      ["Primitive tribes","The society’s own name, with what they did","Avoids ranking and lumping peoples together."],
+      ["The Middle Ages (for China)","A period named by region and dates, such as “Song China, 960–1279”","European period names fit other regions badly."],
+      ["Discovered (for a place where people lived)","Reached, or arrived in","People already lived there."]]},
+    {id:"e2u10-l12-x4", after:4, type:"mcq", q:"What did the 2024 studies suggest about Rapa Nui?", options:[
+      {t:"That the population crashed long before 1722 because the islanders cut down every tree to move their statues, as the old story says.", why:"This is the older story the studies challenged."},
+      {t:"That the population stayed fairly stable until the 1860s, when Peruvian slave raids and disease caused great losses.", ok:true, why:"Right. They point to the documented disaster after 1862, with named perpetrators."},
+      {t:"That no one lived there before 1722.", why:"People settled Rapa Nui centuries earlier."},
+      {t:"That the statues were built by Europeans.", why:"The islanders’ ancestors made the statues."}]},
+    {id:"e2u10-l12-x5", after:5, type:"order", q:"Use the lesson’s five questions on a claim. Put the questions in the lesson’s order.", items:[
+      {t:"What is the evidence?", why:"Start with the sources behind the claim."},
+      {t:"Is it a range or an exact number?", why:"Then check whether it shows false precision."},
+      {t:"Who acted?", why:"Then check whether it names those responsible."},
+      {t:"Which regions are included?", why:"Then check whether one region is treated as the model."},
+      {t:"Is it a debate?", why:"Last, check whether other experts disagree."}]},
+    {id:"e2u10-l12-x6", after:6, type:"explain", q:"Choose one claim from this unit that you used to believe, or that you have heard often. Explain how the unit’s evidence changes it.", size:"3–5 sentences", model:"I used to think farming was invented in the Middle East and spread from there. The unit shows that people in at least about 11 regions, including China, New Guinea, Mesoamerica, Africa and eastern North America, domesticated plants or animals on their own. The evidence comes from seeds, bones and dating at sites such as Kuk Swamp and Xihuatoxtla. So the better claim is that farming began in many centers, with the Fertile Crescent as one early one.", points:["States the original claim","Gives the evidence from the unit","States a better, revised claim","Uses at least one specific example or date"]}
    ],
-   apply:{
-    intro:"Try the wage-gap view on numbers and on real lives. Keep notes private unless you choose to share them.",
+   apply:{intro:"These tasks pull the unit together and prepare you for Unit 11.",
     tasks:[
-     {t:"Try the expected-income model", how:[
-       "Invent two numbers: a monthly wage in a village and a wage in a city.",
-       "Try three different chances of finding a city job (for example 0.3, 0.5 and 0.7) and calculate the expected city income each time.",
-       "Find the chance at which the expected city income equals the village wage, and write one thing the model leaves out."
-     ], write:"Village wage… City wage… Expected income at 0.3 / 0.5 / 0.7… Break-even chance… What the model leaves out…"},
-     {t:"Why didn’t they move?", how:[
-       "Think of someone who could earn more somewhere else but has stayed. It can be you, someone who is happy to talk about it, or a character in a book or film. You can come back to this task after a conversation.",
-       "Write the wage gap as you understand it, and the costs of moving (money, time, people left behind).",
-       "Write what the wage-gap view would predict, and what actually kept them where they are."
-     ], write:"The person… The wage gap… The costs… What the theory predicts… What kept them…"}
+     {t:"Test one famous story", how:["Choose a well-known story from before 1500: for example the fall of Rome, Easter Island’s collapse, the Silk Road, or Mansa Musa’s gold.","Find two reliable sources about it, one at least from the last ten years.","Use the lesson’s five questions and note what changes."], write:"Story… evidence… range or exact… who acted… regions… debate?… what changed…"},
+     {t:"Make a one-page timeline of the unit", how:["On one page, draw a line from 300,000 years ago to 1500 CE. Make the last 12,000 years much larger.","Mark at least eight events from the unit, with dates or ranges, from at least four continents."], write:"My eight events and their dates… continents covered…"},
+     {t:"Find a word that ranks peoples", how:["Look through a museum page, film description or older book about the ancient world.","Find one use of “civilization”, “primitive”, “tribe” or “discovered”.","Rewrite the sentence more precisely."], write:"Original… problem… rewrite…"}
     ],
-    proof:"A note with two things. First, three expected-income calculations with the break-even chance. Second, one case of someone who stayed despite a wage gap, with what the wage-gap view misses."
-   },
-   read:[
-    {book:"imis", where:"Chapter 7 “Labour Migration” (Laura Oso, Paweł Kaczmarczyk and Justyna Salamońska)", note:"Read it for more on labor markets and labor migration policies."}
-   ]
-  },
-  /* ===================== LESSON 4 · Households and risk ===================== */
-  {id:"e2u10-l7", title:"Households and risk: the new economics of labor migration", minutes:65,
-   hook:{q:"A farming family earns enough to live on in a normal year. According to an influential 1985 theory, why might they still send one member to work in a city far away?", options:["Because the person who leaves always earns more than the whole family put together","To spread risk: if the harvest fails, money from the city keeps the family going","Because the theory says everyone in a village wants to leave","Because the government orders them to"], answer:1, reveal:"**To spread risk.** Oded Stark and David Bloom set out the “new economics of labor migration” (1985). It treats the household, not the individual, as the decision-maker. Think of a farmer planting several crops. In the same way, a family can place members in different jobs and places, so a bad harvest doesn’t ruin everyone. This lesson explains the idea, and what it adds to the wage-gap view of Lesson 3."},
-   goals:[
-     "Explain why the new economics of labor migration (NELM) treats the household as the decision-maker",
-     "Explain how remittances work like insurance and a loan, and calculate their share of a household’s income",
-     "Explain relative deprivation and how it can spread migration",
-     "Compare NELM with the wage-gap view, and give one critique"
-   ],
-   learn:[
-    {h:"The household decides", body:[
-      "In 1985 the economists **Oded Stark and David Bloom** published “The New Economics of Labor Migration” in the *American Economic Review*. Their approach, often shortened to **NELM**, changed the question. They argued that decisions to migrate are usually not made by isolated individuals. Instead, **households and families** make them together.",
-      "Families aren’t only trying to raise income; they are also trying to **spread risk**. In many rural areas there is no crop insurance, no unemployment benefit and no bank that will lend to a small farmer. A drought, a fall in crop prices or an illness can ruin a family. Placing one member in a city or abroad works like an insurance policy. There, income doesn’t depend on the same weather or the same market.",
-      {fig:'<svg viewBox="0 0 340 244"><defs><marker id="e2u10-l7-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-sage" x="6" y="10" width="156" height="70" rx="10" stroke-width="2"/><text x="84" y="40" text-anchor="middle">Farm income</text><text class="s" x="84" y="62" text-anchor="middle">falls in a drought</text><rect class="d-lup" x="178" y="10" width="156" height="70" rx="10" stroke-width="2"/><text x="256" y="40" text-anchor="middle">Money from Lina</text><text class="s" x="256" y="62" text-anchor="middle">still arrives</text><path class="d-ink" d="M84 82L150 140" fill="none" stroke-width="2" marker-end="url(#e2u10-l7-a)"/><path class="d-ink" d="M256 82L190 140" fill="none" stroke-width="2" marker-end="url(#e2u10-l7-a)"/><rect class="d-gold" x="60" y="144" width="220" height="62" rx="10" stroke-width="2"/><text x="170" y="170" text-anchor="middle">The household</text><text class="s" x="170" y="192" text-anchor="middle">food, school fees, seed</text><text class="s" x="170" y="234" text-anchor="middle">Two incomes that don’t fail together</text></svg>', alt:"Two boxes at the top. Farm income, which falls in a drought. Money from Lina, which still arrives. Arrows from both lead down to a box labeled the household: food, school fees, seed. A note says two incomes that don’t fail together.", cap:"NELM: a migrant’s income works like insurance, because it doesn’t depend on the same weather as the farm."},
-      {h:"Your turn 1"},
-      "In your notes, list three risks a farming family like Nadia’s faces. For each one, write one sentence on how money from a family member working in a city or abroad would help. A model answer is at the start of the next part."
-    ]},
-    {h:"Remittances: insurance and a loan", body:[
-      "**Answer to Your turn 1 (a model).** A drought: money from the city still arrives, so the family can buy food. Illness: the money pays a doctor or hospital. A fall in crop prices: the family can still pay school fees and buy seed for next year. In each case the city income doesn’t depend on the same weather or market as the farm.",
-      "The money migrants send home, [[remittances]] (Unit 26), is central to NELM. Remittances can pay for school fees, medical bills, seeds, a water pump or a small business. They do the job of the bank loan the family couldn’t get.",
-      {ex:"After two bad harvests, Nadia’s family talks it through. Lina has childcare experience and a contact abroad, so the family borrows from relatives to pay her recruitment fee. Each month Lina sends part of her wage home. When the next drought comes, the family can still buy food and keep the children in school. Through NELM’s lens, Lina’s move was a **family strategy** to spread risk, more than a personal choice.", label:"Riverbend through the NELM lens"},
-      {ex:"Nadia’s farm earns 1,500 in a good year and only 300 in a drought year. Lina sends home 900 a year.\n\nGood year: 1,500 + 900 = 2,400. Share from Lina: 900 ÷ 2,400 × 100 = 37.5%\nDrought year: 300 + 900 = 1,200. Share from Lina: 900 ÷ 1,200 × 100 = 75%\n\nIn the bad year, Lina’s money is three quarters of what the family has.", label:"Example: how much remittances matter (invented numbers)", mono:true},
-      {h:"Your turn 2"},
-      "Omar’s cousin’s family farm earns 1,600 in a good year and 400 in a drought year. A daughter working in the capital sends 1,000 a year. In your notes, work out the share of the family’s income that comes from her in each year. Round to one decimal place. The answer is at the start of the next part.",
-      "Use a calculator, or open the practice sheet. If it isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=1000/(1600+1000)*100` and tap **Enter**. In A2 type `=1000/(400+1000)*100`. Tap **Back to the lesson** to return.",
-      {lab:"practice", t:"Formula Lab: Practice sheet"}
-    ]},
-    {h:"Feeling poorer than the neighbors", body:[
-      "**Answer to Your turn 2.** Good year: 1,000 ÷ 2,600 × 100 = **38.5%**. Drought year: 1,000 ÷ 1,400 × 100 = **71.4%**. The money matters most exactly when the farm fails, which is NELM’s point.",
-      "NELM adds one more idea. In 1989 Oded Stark and J. Edward Taylor asked what makes a household decide to send a migrant. They argued that it is often not how poor the household is in absolute terms. It is how poor it **feels compared with others** in the same community. This is **[[relative-deprivation-migration|relative deprivation]]**.",
-      "Some families in a village receive remittances and build new houses. The families without migrants may feel left behind, even if their own income hasn’t changed. That feeling can encourage them to send someone too. Migration can therefore spread through a community as income gaps open up inside it.",
-      {ex:"Three families on Nadia’s street have built brick houses with money from abroad. Omar’s family hasn’t, and his mother says the street makes her feel poor for the first time. Their income is the same as five years ago. What has changed is the comparison.", label:"Riverbend"},
-      {key:"In NELM, migration is a family strategy: it spreads risk, replaces missing insurance and loans, and can respond to feeling poorer than the neighbors."}
-    ]},
-    {h:"What NELM adds, and its critics", body:[
-      "NELM explains things neoclassical theory struggles with. Why do people migrate even without a big wage gap? Why do many migrants send money home and plan to return? And why might better local insurance or credit reduce the need to migrate?",
-      "Its critics, especially researchers who study gender, point out that it can make households sound like happy, united teams. In real families, men and women, parents and children, older and younger siblings may want different things. They may also have very different power to decide (Lesson 10). The theory has also mostly been applied to rural areas of lower-income countries.",
-      {h:"Your turn 3"},
-      "Compare two views of Lina’s move. In your notes, write 3–5 sentences. Checklist: (1) say who decides in each view; (2) say what each view thinks the move is for; (3) say which view explains why Lina sends money home; (4) name one thing neither view explains. A model answer is at the start of the next part."
-    ]},
-    {h:"Check Your turn 3", body:[
-      "**Answer to Your turn 3 (a model).** In the wage-gap view, Lina decides alone, and the move is an investment to earn more. In NELM, the family decides together, and the move spreads risk as well as raising income. NELM explains why she sends money home: the money is the point of the move for the family. Neither view explains why employers abroad wanted a childcare worker, or how she found the job."
-    ]},
-    {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["Only the poorest families send migrants.","Families that feel poorer than their neighbors, or face big risks, may send someone even if they aren’t the poorest."],["Remittances are just gifts.","In NELM they work like insurance and a loan the family couldn’t get from a bank."],["Better local insurance has nothing to do with migration.","NELM predicts that insurance and credit at home can reduce one reason to migrate."],["Households always agree.","Family members may want different things and have different power to decide."]]}
-    ]},
-    {h:"Key terms", body:[
-      {terms:["new-economics-of-labour-migration","remittances","relative-deprivation-migration"]}
-    ]}
-   ],
-   try:[
-    {id:"e2u10-l7-x2", after:1, type:"number", q:"A family farm earns 600 in a bad year. A son working in the city sends home 900 a year. What percentage of the family’s income in the bad year comes from the son?", answer:60, tol:0, unit:"%", why:"Total income = 600 + 900 = 1,500. Share from the son = 900 ÷ 1,500 × 100 = **60%**.", wrongs:[
-      {v:150, tol:0, why:"150 is 900 ÷ 600 × 100: you compared the son’s money with the farm income only. Divide by the family’s **total** income, 1,500."},
-      {v:40, tol:0, why:"40% is the farm’s share (600 ÷ 1,500). The question asks for the son’s share."},
-      {v:67, tol:1, why:"About 67% is 600 ÷ 900 × 100. Divide the son’s money by the total: 900 ÷ 1,500."}
-    ], hint2:"Son’s money ÷ (farm income + son’s money) × 100."},
-    {id:"e2u10-l7-x1", after:2, type:"sort", q:"Is each family’s reason for sending a migrant mainly about **absolute** poverty or about **relative** deprivation?", buckets:["Absolute poverty","Relative deprivation"], items:[
-      {t:"The family can’t afford enough food this year.", b:0, why:"Not having enough to live on is absolute poverty, whatever the neighbors have."},
-      {t:"The children have had to leave school because there is no money for fees.", b:0, why:"A lack of money for basic needs: absolute poverty."},
-      {t:"Their income hasn’t changed, but most families on the street now have new brick houses.", b:1, why:"The change is in the comparison, not in their own income: relative deprivation."},
-      {t:"They feel left behind since neighbors with migrants bought motorbikes.", b:1, why:"Feeling poorer than others in the same community is relative deprivation."}
-    ]},
-    {id:"e2u10-l2-x4", after:3, type:"mcq", q:"In Riverbend, the government introduces cheap, reliable crop insurance and a rural bank that lends to small farmers. What would **NELM** predict?", options:[
-      {t:"Some households would feel less need to send a migrant.", ok:true, why:"Right. The insurance and credit do part of the job migration did. NELM sees migration partly as a way around missing insurance and credit markets. Fill those gaps and one reason to migrate weakens."},
-      {t:"Migration would rise sharply, because insured farmers can afford to leave their land.", why:"NELM’s logic runs the other way: if risk is already covered, the household needs a migrant less. (Other effects are possible, but this isn’t NELM’s main prediction.)"},
-      {t:"Nothing would change, because NELM only looks at wage gaps.", why:"Wage gaps are the neoclassical focus. NELM looks at household risk and missing markets, which this policy changes directly."},
-      {t:"Employers abroad would stop recruiting.", why:"Recruitment is about demand at the destination (Lesson 5). The policy changes conditions in Riverbend, not abroad."}
-    ]},
-    {id:"e2u10-l7-x3", after:3, type:"mcq", q:"Which criticism of NELM did researchers who study gender raise?", options:[
-      {t:"It pictures households as united teams, though members have unequal power.", ok:true, why:"Right. Members may also disagree. Who decides that a daughter goes abroad, and who spends her money, are questions of power inside the family."},
-      {t:"It ignores families completely and looks only at single workers deciding alone.", why:"The opposite: NELM puts the household at the center."},
-      {t:"It says remittances don’t matter.", why:"Remittances are central to NELM."},
-      {t:"It only studies rich cities.", why:"NELM has mostly been applied to rural areas of lower-income countries."}
-    ]},
-    {id:"e2u10-l2-x8", after:3, type:"explain", q:"After two bad harvests, the Tran family pays for their eldest daughter to take a job abroad, though they are not the poorest family in their village. Explain this using the new economics of labor migration (NELM), and say how NELM differs from the neoclassical view.", size:"4–5 sentences", model:"Neoclassical theory sees migration as an individual’s investment: a person moves when expected income elsewhere, minus the costs, beats income at home. NELM, from Stark and Bloom (1985), says the household decides, and it aims to spread risk as well as raise income. With no crop insurance or bank loans, the family places one member in work whose pay doesn’t depend on the harvest, and her remittances act like insurance. NELM also points to relative deprivation: a family may send a migrant because it feels poorer than neighbors who receive money from abroad. Critics add that households aren’t always united teams.", points:["Describes the neoclassical view as an individual weighing expected income", "Explains that in NELM the household decides to spread risk", "Explains how remittances act like insurance or credit", "Uses relative deprivation to explain why a family that isn’t the poorest sends a migrant"]},
-   ],
-   apply:{
-    intro:"Look at migration as a family decision. Keep notes private unless you choose to share them, and never ask anyone about their legal status.",
-    tasks:[
-     {t:"Who decided, who paid, who received?", how:[
-       "Choose one move: your own, one in your family (only if the people are happy to talk about it), or one in a novel or film. You can come back to this task after a conversation.",
-       "Write who took part in the decision, who paid for the move, and who received money or help afterward.",
-       "Write whether NELM’s picture of a family spreading risk fits, and where the family disagreed or had unequal power."
-     ], write:"The move… Who decided… Who paid… Who received money or help… Does NELM fit?… Disagreements…"},
-     {t:"Insurance and loans where you live", how:[
-       "Choose one country you know. Find out from a reliable source, such as a government or development bank page, whether small farmers or small store owners can get insurance or small loans.",
-       "Note the source and its date.",
-       "Write one sentence on what NELM would predict if such insurance became cheaper."
-     ], write:"Country… What insurance or loans exist… Source and date… NELM’s prediction…"}
-    ],
-    proof:"A note with two things. First, one move described as a family decision, with who decided, paid and received, and where NELM fits or doesn’t. Second, one dated source on insurance or loans in a country you know, with NELM’s prediction."
-   },
-   read:[
-    {book:"imis", where:"Chapter 3 “Migration Drivers: Why Do People Migrate?” (Mathias Czaika and Constantin Reinprecht)", note:"Read it after this lesson for a researcher’s overview of how economic, social and political drivers combine."}
-   ]
-  },
-  /* ===================== LESSON 5 · Labor demand and the world economy ===================== */
-  {id:"e2u10-l8", title:"Jobs and history: employers’ demand and the world economy", minutes:80,
-   hook:{q:"West Germany recruited “guest workers” from abroad from 1955 and stopped in 1973. Many people expected the workers to go home. What happened to the number of foreign residents in the following years?", options:["It fell sharply as the workers left","It stayed high, and later grew as families joined them","It fell to almost zero","It doubled within a year"], answer:1, reveal:"**It stayed high, and later grew.** Many workers stayed, and their families joined them. “Temporary” workers often settle. This lesson looks at two views that start from the destination and from history, not from the migrant: employers’ demand for workers, and the unequal world economy."},
-   goals:[
-     "Explain Piore’s dual labor market theory and why rich economies recruit migrant workers",
-     "Give examples of recruitment schemes from several regions",
-     "Recall world-systems theory from Unit 3 and say what historical-structural views add about migration",
-     "Compare the four economic and structural lenses on one case"
-   ],
-   learn:[
-    {h:"Rich economies need workers", body:[
-      "The first theories looked mostly at why people leave. The economist **Michael Piore** turned attention to destinations. In *Birds of Passage: Migrant Labor and Industrial Societies* (1979) he argued that international migration is driven largely by **demand**. In his view, rich economies have a permanent need for workers in certain jobs. Employers and governments recruit migrants to fill them.",
-      "Piore’s **[[dual-labour-market|dual labor market]]** theory says that the labor market in industrial economies is split ([[segmented-labour-market|segmented]]) into two parts:",
-      {table:[["Primary sector","Secondary sector"],["Secure, well-paid jobs with careers","Insecure, low-paid jobs with few prospects"],["Skilled office, professional and technical work","Farm work, cleaning, care, construction, food processing"],["High social status","Low social status"]]},
-      {h:"Your turn 1"},
-      "In your notes, put each job in the primary or the secondary sector, with a few words on why. The answer is at the start of the next part.",
-      {ol:["A hospital surgeon","A fruit picker on a three-month contract","A bank manager","A night-shift office cleaner paid by the hour","A software engineer with a permanent contract","A care-home assistant with no fixed hours"]}
-    ]},
-    {h:"Why employers recruit abroad", body:[
-      "**Answer to Your turn 1.** Primary: (1), (3) and (5), which are secure, well paid and have careers. Secondary: (2), (4) and (6), which are insecure, low paid and have few prospects.",
-      "Why don’t employers just raise wages in the secondary sector? Piore gave three reasons. Wages signal status, so raising pay at the bottom would push up pay all the way up the ladder. Local workers often avoid low-status jobs, because in their own society the work they do shapes how others see them. In many rich countries, these jobs were once filled by groups such as young people and women earning a second income. These groups became fewer as education lengthened and more women took careers.",
-      "Some migrants see their stay as temporary and aim to earn and save for life back home (Piore’s “birds of passage”). They may accept such jobs because they measure status by their home community, not the host society.",
-      "West Germany signed recruitment agreements for [[guest-worker|“guest workers”]] with Italy (1955) and then with other countries, including Turkey (1961). Recruitment stopped in 1973. Gulf states recruit large numbers of workers from South and Southeast Asia and Africa. Many of these workers come under sponsorship systems such as [[kafala]] (Unit 26). Canada, New Zealand and Australia run seasonal farm-worker schemes with workers from Mexico, the Caribbean and the Pacific.",
-      "Critics note that Piore’s theory explains demand but not which countries migrants come from. They add that many “temporary” workers settle. They also say that similar economies have very different levels of immigration because of their policies.",
-    ]},
-    {h:"The world economy: a reminder from Unit 3", body:[
-      "A last group of theories looks at the whole world. In Unit 3 of the Social Science Primers you met [[dependency-theory|dependency theory]] and Immanuel Wallerstein’s [[world-systems-theory|world-systems theory]] ({{theories-global-inequality}}). As a reminder: the world economy has a **core** of rich countries, a **periphery** of poorer ones and a **semi-periphery** in between. **Historical-structural** approaches to migration build on these ideas. They see migration as a result of that unequal structure and of history, especially [[colonialism]].",
-      "In this view, migration isn’t mainly about individual choice. When [[capitalism]] spreads into rural areas, commercial farms buy up land, machines replace farm workers and local crafts lose out to imports. This uproots people from older ways of making a living and creates a mobile pool of workers.",
-      "Old colonial ties left behind shared languages, schools and transport routes. That is part of why many migrants from Algeria, Morocco and Senegal went to France. It is also part of why many went from India, Pakistan and the Caribbean to the United Kingdom, and from Suriname and Indonesia to the Netherlands. The sociologist Saskia Sassen (1988) added that foreign investment and trade build links that later carry people. In her later work on “global cities” (1991), she argued that such cities need both highly paid professionals and many low-paid service workers.",
-      "Stephen Castles and Godula Kosack’s *Immigrant Workers and Class Structure in Western Europe* (1973) took a similar line. They argued that recruited migrants were used as a flexible labor reserve.",
-      "The critique: these views can make migrants look like pawns moved by global forces, with no choices of their own. They are hard to test. They struggle to explain why most people in the periphery never migrate, or why migrants come from some regions much more than others.",
-    ]},
-    {h:"Four lenses compared", body:[
-      {fig:'<svg viewBox="0 0 340 372"><rect class="d-lup" x="8" y="8" width="324" height="80" rx="10" stroke-width="2"/><text x="20" y="32">The individual</text><text class="s" x="20" y="54">Neoclassical: is the expected gain</text><text class="s" x="20" y="72">bigger than the cost of moving?</text><rect class="d-sage" x="8" y="98" width="324" height="80" rx="10" stroke-width="2"/><text x="20" y="122">The household</text><text class="s" x="20" y="144">NELM: how can the family spread</text><text class="s" x="20" y="162">risk and pay for what it needs?</text><rect class="d-gold" x="8" y="188" width="324" height="80" rx="10" stroke-width="2"/><text x="20" y="212">Labor markets</text><text class="s" x="20" y="234">Dual labor market: which jobs do</text><text class="s" x="20" y="252">employers need filled, and by whom?</text><rect class="d-rose" x="8" y="278" width="324" height="80" rx="10" stroke-width="2"/><text x="20" y="302">The world economy</text><text class="s" x="20" y="324">Historical-structural: how do capital,</text><text class="s" x="20" y="342">colonial ties and trade link places?</text></svg>', alt:"Four stacked boxes from small scale to large. The individual: neoclassical theory asks whether the expected gain is bigger than the cost of moving. The household: NELM asks how the family can spread risk and pay for what it needs. Labor markets: dual labor market theory asks which jobs employers need filled and by whom. The world economy: historical-structural views ask how capital, colonial ties and trade link places.", cap:"Each economic theory looks at a different scale and asks a different question."},
-      "The four theories aren’t simply rivals. Each looks at a different scale, so one migration can involve all of them at once. The table below sums up each theory’s main cause, its key thinkers and the main critique of it.",
-      {table:[["Theory","Main cause of migration","Key thinkers","Main critique"],["Neoclassical","Wage gaps; expected income","Lewis, Sjaastad, Todaro, Harris","The poorest rarely move most; ignores families and states"],["NELM","Household risk-spreading and income","Stark, Bloom, Taylor","Pictures households as united teams"],["Dual labor market","Employers’ demand for low-status jobs","Piore","Says little about origins or policies"],["Historical-structural","Unequal world economy and colonial links","Wallerstein, Sassen, Castles","Migrants look like pawns; hard to test"]]}
-    ]},
-    {h:"One move, four lenses", body:[
-      "The lenses become clearer when you use them on one person. Here is Lina’s move through each one in turn.",
-      {ex:"Lina earns several times more abroad than at home (neoclassical). Her family planned her move to protect itself from failed harvests (NELM). She works in childcare, a low-status job that local workers in the rich city rarely take (dual labor market). She speaks the destination’s language because of an old colonial tie, and the land her family once rented was sold to an export farm (historical-structural).", label:"Lina through all four lenses"},
-      {h:"Your turn 2"},
-      "Use the four lenses on an invented case. In your notes, write one sentence per lens: the wage-gap view, NELM, the dual labor market and the historical-structural view. A model answer is at the start of the next part.",
-      {ex:"Rafi, 27, from a farming district, works on building sites in a rich Gulf city. He earns about five times what he could at home. His parents borrowed to pay a recruiter, and he sends money home every month. Local citizens rarely take building-site jobs there. Workers from his country have gone to the Gulf since the 1970s, when oil wealth created demand and recruitment agencies opened.", label:"Your turn 2: Rafi (invented)"}
-    ]},
-    {h:"Reading a jobs table", body:[
-      "**Answer to Your turn 2 (a model).** Wage-gap view: Rafi moved because he expects to earn about five times as much. NELM: his parents paid the recruiter as a family plan, and his remittances support them. Dual labor market: employers in the city need building workers, and local citizens avoid these jobs. Historical-structural: oil wealth and decades of recruitment built a link between his country and the Gulf.",
-      "Researchers often test Piore’s idea with tables like the one below. If he is right, migrants should be concentrated in secondary-sector jobs.",
-      "Here is an invented table for one rich city:",
-      {table:[["Kind of job","Foreign-born share of workers"],["Office cleaning","41%"],["Care homes","38%"],["Building sites","29%"],["Banking","9%"],["School teaching","6%"]]},
-      {h:"Your turn 3"},
-      "Use the table above. In your notes, answer: (1) which two kinds of job have the highest share of foreign-born workers? (2) Does the table fit Piore’s theory? (3) What else would you want to know before you decide? The answer is at the start of the next part."
-    ]},
-    {h:"Check Your turn 3", body:[
-      "**Answer to Your turn 3.** (1) Office cleaning (41%) and care homes (38%). (2) Mostly yes: the high shares are in insecure, low-paid jobs, and the low shares in secure, well-paid ones. (3) You would want to know whether these jobs really differ in pay and security in this city. You would also want to know whether rules such as language tests or licenses keep migrants out of some jobs. A table shows where migrants work, not why."
-    ]},
-    {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["Migrants take jobs from local workers.","Piore argued that many migrants fill jobs that local workers avoid. Effects on local workers are studied case by case (Unit 27)."],["Temporary workers always go home.","Many “temporary” workers settle, and families often join them."],["Colonial history is over and has no effect.","Old ties left shared languages, schools and routes that still guide migration."],["One of the four lenses must be the right one.","They work at different scales, and one move can show all four at once."]]}
-    ]},
-    {h:"Key terms", body:[
-      {terms:["dual-labour-market","segmented-labour-market","guest-worker","world-systems-theory"]}
-    ]}
-   ],
-   try:[
-    {id:"e2u10-l8-x1", after:1, type:"mcq", q:"Why, according to Piore, may some migrants accept low-status jobs that local workers avoid?", options:[
-      {t:"They plan to earn and save for life back home, so they measure status by their home community.", ok:true, why:"Right. Piore’s “birds of passage” see their stay as temporary. A low-status job abroad can still raise their standing at home."},
-      {t:"Migrants don’t care about status at all.", why:"Piore said they care about status, but measure it by their home community, not the host society."},
-      {t:"The jobs are secure and well paid.", why:"Secondary-sector jobs are insecure and low paid. That is why local workers avoid them."},
-      {t:"The law requires migrants to take these jobs.", why:"Some visa schemes are tied to certain jobs, but Piore’s argument is about status and plans, not a law."}
-    ]},
-    {id:"e2u10-l2-x7", after:2, type:"mcq", q:"Which is a fair criticism of **historical-structural** (world-systems) theories of migration?", options:[
-      {t:"They can make migrants look like pawns of global forces.", ok:true, why:"Right. They also struggle to explain why most people in poorer regions never move. Critics say these theories are strong on structures but weak on individual choice and on variation between people and places."},
-      {t:"They ignore colonial history.", why:"The opposite: colonial history is central to them."},
-      {t:"They assume every migrant is a rational individual maximizing income.", why:"That assumption belongs to neoclassical theory, not historical-structural views."},
-      {t:"They only study households in rural villages.", why:"That focus is closer to NELM. Historical-structural theories look at the whole world economy."}
-    ]},
-    {id:"e2u10-l2-x3", after:4, type:"sort", q:"Which theory does each statement come from?", buckets:["Neoclassical","NELM","Dual labor market","Historical-structural"], items:[
-      {t:"People move when the expected gain beats the cost of moving.", b:0, why:"Migration as an investment in human capital, weighed up by one person: the neoclassical micro view (Sjaastad, Todaro)."},
-      {t:"Workers flow to where labor is scarce until wage gaps close.", b:0, why:"The macro neoclassical picture of wages evening out between regions."},
-      {t:"A family spreads risk by sending one member abroad.", b:1, why:"Risk-spreading by the household is the core of NELM (Stark and Bloom)."},
-      {t:"Neighbors with remittances make a family feel poorer.", b:1, why:"Relative deprivation (Stark and Taylor) is part of NELM."},
-      {t:"Employers recruit migrants for jobs local workers avoid.", b:2, why:"Demand from the secondary sector of a segmented labor market is Piore’s argument."},
-      {t:"Employers hire migrants rather than raise wages all the way up.", b:2, why:"This “structural inflation” is one of Piore’s reasons why demand for migrant labor persists."},
-      {t:"Colonial-era languages and routes still guide migrants.", b:3, why:"Historical links between core and periphery are central to historical-structural views."},
-      {t:"Commercial farms buy up land and uproot rural workers.", b:3, why:"Capitalism spreads into the periphery and pushes out older ways of making a living. This is a world-systems argument."}
-    ]},
-    {id:"e2u10-l2-x5", after:4, type:"match", q:"Match each thinker to the idea they are best known for in this unit.", pairs:[
-      ["Michael Todaro (with John Harris)","People move on expected income: the city wage times the chance of a job","Their models explained why rural–urban migration continues despite urban unemployment."],
-      ["Oded Stark and David Bloom","The household spreads risk by placing members in different labor markets","Their 1985 article launched the new economics of labor migration."],
-      ["Michael Piore","Rich economies have a permanent demand for workers in a secondary sector","*Birds of Passage* (1979) set out dual labor market theory."],
-      ["Saskia Sassen","Investment and trade build links that later carry people; global cities need low-paid service workers","Her 1988 book linked capital flows and labor migration."],
-      ["Larry Sjaastad","Migration is an investment in human capital, with costs and returns","His 1962 article framed moving as a cost–benefit decision over a lifetime."]
-    ]},
-    {id:"e2u10-l2-x6", after:4, type:"spot", q:"Tap each claim in this study note that is **inaccurate or misleading**.", ask:"inaccurate or misleading", parts:[
-      {t:"NELM treats the household, not only the individual, as the unit that decides.", flag:false, why:"Accurate. That is NELM’s main move away from neoclassical theory."},
-      " ",
-      {t:"In NELM, the only goal of migration is to earn the highest possible wage.", flag:true, why:"Inaccurate. NELM stresses spreading risk and getting around missing credit and insurance markets, not only maximizing income."},
-      " ",
-      {t:"Piore argued that demand in rich economies drives much international migration.", flag:false, why:"Accurate. Dual labor market theory is a demand-side theory."},
-      " ",
-      {t:"Historical-structural theories see migrants mainly as free individuals making market choices.", flag:true, why:"Inaccurate. That describes neoclassical theory. Historical-structural views stress global inequality and history. Critics say these views give too little weight to individual choice."},
-      " ",
-      {t:"Harris and Todaro used expected income to explain why people keep moving to cities where unemployment is high.", flag:false, why:"Accurate. Expected income is the city wage times the chance of finding a job."},
-      " ",
-      {t:"Neoclassical theory correctly predicts that the poorest countries send the most emigrants.", flag:true, why:"Inaccurate. That is a well-known failure of simple wage-gap thinking: the poorest countries usually don’t have the highest emigration (Lesson 8)."}
-    ]},
-   ],
-   apply:{
-    intro:"Use the economic lenses on real jobs and real lives. Keep notes private unless you choose to share them.",
-    tasks:[
-     {t:"Who does these jobs?", how:[
-       "Think about three kinds of work in your area that are often low-paid or insecure, such as cleaning, farm work, care work, delivery or construction.",
-       "Do not ask anyone about their legal status or private life. Note what you already know about who usually does this work, or what you can find in a reliable public source. A national statistics office or a labor ministry report is a good example.",
-       "Write whether Piore’s dual labor market idea seems to fit your area, and note the source and year of any figure you use."
-     ], write:"Job 1… Job 2… Job 3… What the source says, with year… Does Piore’s idea fit?"},
-     {t:"Four lenses on one move", how:[
-       "Take the move you mapped in Lesson 2, or choose another. It can be your own, a family member’s who is happy to talk about it, or a character’s in a book or film.",
-       "Write one sentence about it through each lens. Neoclassical: wages and expected gains. NELM: family strategy and risk. Dual labor market: what jobs were waiting. Historical-structural: wider links such as colonial history, trade or investment.",
-       "Note which lens seems most useful for this move, and what none of them captures."
-     ], write:"The move… Neoclassical… NELM… Dual labor market… Historical-structural… Most useful lens… What is missing…"},
-    ],
-    proof:"A note with two things. First, notes on who does three kinds of low-paid work in your area, with a source and year for any figure. Second, one move described through all four lenses, with what none of them captures."
-   },
-   read:[
-    {book:"soc", where:"Chapter 10 “Global Inequality”, Section 10.3 “Theoretical Perspectives on Global Stratification”", note:"Background reading on dependency and world-systems theory, the roots of historical-structural views of migration. LibreTexts numbers it 10.4."},
-    {book:"imis", where:"Chapter 7 “Labour Migration” (Laura Oso, Paweł Kaczmarczyk and Justyna Salamońska)", note:"Read it for more on labor markets and labor migration policies."}
-   ]
-  },
-
-  /* ===================== LESSON 6 · Networks ===================== */
-  {id:"e2u10-l3", title:"Who you know: networks, chains and migration systems", minutes:70,
-   hook:{q:"In the 1980s researchers found that people from one Mexican town often worked in the same US city, and even in the same trade. What explains this best?", options:["Wages were higher in that city than anywhere else","Personal ties to earlier migrants from the same town","A government sent each town to a different city","It was chance"], answer:1, reveal:"**Personal ties.** Earlier migrants passed on news of jobs, lent money for the journey and offered a place to stay. Each move made the next one easier, so people from one town ended up in the same places. This lesson explains these networks, how migration can feed itself, its limits, and how whole regions become linked."},
-   goals:[
-     "Explain what migration networks are and the kinds of help they carry",
-     "Describe chain migration and cumulative causation, and calculate how fast a village’s share of migrant households grows",
-     "Explain the limits of network theories, and how phones, brokers and border technology change networks",
-     "Explain what a migration system is, with examples from several regions"
-   ],
-   learn:[
-    {h:"Who you know: migration networks", body:[
-      {lead:"Think about moving to a city where you know nobody. Now imagine your cousin already lives there, has a spare mattress, knows which employers are hiring and can explain the bus system. The move is suddenly cheaper, safer and less frightening."},
-      "That is the core of **network theory**. In their 1993 review of migration theories, Douglas Massey and colleagues described [[migration-network|migration networks]]. These are sets of personal ties of family, friendship and a shared home community. They connect migrants, former migrants and non-migrants in places of origin and destination.",
-      "These ties are a kind of **[[social-capital|social capital]]**: resources that come from relationships. The French sociologist Pierre Bourdieu developed this idea. Information flows through them: where the jobs are, which recruiters to trust. So do practical help (a place to stay, a loan for the fare, help with forms) and emotional support. Each of these lowers the costs and risks of moving.",
-      "Networks explain something wage-gap theories can’t. Why do migrants from one village end up concentrated in one city abroad, or even one neighborhood or trade? Massey’s team found this in Mexican communities and their migrants in the United States in the 1980s. Similar patterns link particular districts of Kerala in India with particular Gulf cities. They link villages in Senegal with towns in Italy and Spain, and islands in the Pacific with suburbs of Auckland and Sydney.",
-      {h:"Your turn 1"},
-      "Here is the help Lina had before and after her move. In your notes, write for each one whether it is **information**, **practical help** or **emotional support**: (1) Rosa told her which agencies were honest; (2) an uncle lent her the recruitment fee; (3) a cousin abroad sent voice messages every night in her first weeks; (4) Rosa let her share a room; (5) a friend explained how to send money home cheaply. The answer is at the start of the next part."
-    ]},
-    {h:"Chain migration", body:[
-      "**Answer to Your turn 1.** Information: (1) and (5). Practical help: (2) and (4). Emotional support: (3). Each kind lowers a different cost: not knowing, not having money or a room, and loneliness.",
-      "When each move makes the next one easier, migration forms a chain. In 1964 John and Leatrice MacDonald defined **[[chain-migration|chain migration]]**. In it, people learn of opportunities and get help with the journey through personal relationships with earlier migrants. The same contacts arrange their first housing and job.",
-      {ex:"Lina found her childcare job through Rosa, a woman from the next village who had worked in the same city for five years. Rosa met her at the airport and let her share a room for her first month. A year later Lina helps her cousin get a job in a neighboring household, and recommends a trusted recruiter to Omar’s sister. One link has become a chain.", label:"Riverbend"},
-      {warn:"“Chain migration” has two meanings. In research, it describes how personal ties carry migration along. In some countries’ political debates the phrase is also used for family reunification visas, often with a negative tone. When you see it, check which meaning is intended."},
-    ]},
-    {h:"Cumulative causation: migration that feeds itself", body:[
-      "The economist Gunnar Myrdal (1957) used the term **cumulative causation** for processes that reinforce themselves. Douglas Massey (1990) applied it to migration. In his account, each act of migration changes the social context in which later migration decisions are made. Usually the change makes further migration more likely. This is **[[cumulative-causation|cumulative causation]]**.",
-      {fig:'<svg viewBox="0 0 340 384"><rect class="d-sage" x="10" y="36" width="96" height="56" rx="8" stroke-width="2"/><text x="58" y="69" text-anchor="middle">Riverbend</text><rect class="d-lup" x="234" y="36" width="96" height="56" rx="8" stroke-width="2"/><text class="s" x="170" y="22" text-anchor="middle">1. One pioneer moves</text><path class="d-ink" d="M106 64L274 64" fill="none" stroke-width="1.5"/><circle class="d-inkf" cx="282" cy="64" r="7"/><rect class="d-sage" x="10" y="148" width="96" height="56" rx="8" stroke-width="2"/><text x="58" y="181" text-anchor="middle">Riverbend</text><rect class="d-lup" x="234" y="148" width="96" height="56" rx="8" stroke-width="2"/><text class="s" x="170" y="134" text-anchor="middle">2. Relatives and friends follow</text><path class="d-ink" d="M106 176L256 162M106 176L302 162M106 176L256 190M106 176L302 190" fill="none" stroke-width="1.5"/><circle class="d-inkf" cx="262" cy="162" r="6"/><circle class="d-inkf" cx="308" cy="162" r="6"/><circle class="d-inkf" cx="262" cy="190" r="6"/><circle class="d-inkf" cx="308" cy="190" r="6"/><rect class="d-sage" x="10" y="260" width="96" height="72" rx="8" stroke-width="2"/><text x="58" y="301" text-anchor="middle">Riverbend</text><rect class="d-lup" x="234" y="260" width="96" height="72" rx="8" stroke-width="2"/><text class="s" x="170" y="246" text-anchor="middle">3. A network forms</text><path class="d-ink" d="M106 296L250 274M106 296L276 274M106 296L302 274M106 296L250 296M106 296L276 296M106 296L302 296M106 296L250 318M106 296L276 318M106 296L302 318" fill="none" stroke-width="1.2"/><circle class="d-inkf" cx="254" cy="274" r="5"/><circle class="d-inkf" cx="280" cy="274" r="5"/><circle class="d-inkf" cx="306" cy="274" r="5"/><circle class="d-inkf" cx="254" cy="296" r="5"/><circle class="d-inkf" cx="280" cy="296" r="5"/><circle class="d-inkf" cx="306" cy="296" r="5"/><circle class="d-inkf" cx="254" cy="318" r="5"/><circle class="d-inkf" cx="280" cy="318" r="5"/><circle class="d-inkf" cx="306" cy="318" r="5"/><text class="s" x="170" y="356" text-anchor="middle">Along each tie: news, loans, jobs, housing</text><text class="s" x="170" y="374" text-anchor="middle">Each tie lowers the cost for the next mover</text></svg>', alt:"Three rows, each with a Riverbend box on the left and a city box on the right. Row 1: one pioneer moves, a single line to one dot. Row 2: relatives and friends follow, four lines to four dots. Row 3: a network forms, nine lines to nine dots. Notes at the bottom: along each tie flow news, loans, jobs and housing; each tie lowers the cost for the next mover.", cap:"Network growth: each migrant makes the next move cheaper and safer, so flows can grow faster than wage gaps alone would predict."},
-    ]},
-    {h:"How migration feeds itself", body:[
-      "Massey and colleagues described several ways this happens:",
-      {list:[
-        "**Networks grow**: every new migrant gives more people at home a contact abroad.",
-        "**Relative deprivation spreads**: houses built with remittances make families without migrants feel poorer (Lesson 4).",
-        "**A [[culture-of-migration|culture of migration]]**: in some communities, going abroad becomes a normal step into adult life, and staying can seem like a failure.",
-        "**Land and farming change**: migrants may buy land but farm it less, or switch to machines, which reduces local jobs.",
-        "**Jobs get labeled**: at the destination, some jobs become known as “migrant jobs”. So local workers avoid them and demand for migrants grows."
-      ]},
-      "But migration doesn’t grow for ever. Elizabeth Fussell and Douglas Massey (2004) found that cumulative causation was much weaker in large Mexican cities than in rural towns. The reason, they found, was that city people had other networks and options. Hein de Haas (2010) argued that network theories explain why migration continues but not why it slows or stops. Networks can also exclude: established migrants may act as gatekeepers, charge newcomers, or decide that their community abroad is “full”.",
-      {h:"Your turn 2"},
-      "In an invented village, 40 of 200 households had a member working abroad in 2010. In 2025, 90 of 210 households did. In your notes, work out the share in each year, rounded to one decimal place. Then write one sentence: which mechanism of cumulative causation could explain the change? The answer is at the start of the next part.",
-      "Use a calculator, or open the practice sheet. If it isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=40/200*100` and tap **Enter**. In A2 type `=90/210*100`. Tap **Back to the lesson** to return.",
-      {lab:"practice", t:"Formula Lab: Practice sheet"}
-    ]},
-    {h:"Phones, brokers and border technology", body:[
-      "**Answer to Your turn 2.** 2010: 40 ÷ 200 × 100 = **20%**. 2025: 90 ÷ 210 × 100 = **42.9%**. More than twice as many households now have a migrant. Network growth fits: each migrant gives more people at home a contact abroad. Relative deprivation could also play a part.",
-      "Networks today run through phones. News of jobs, photos of rooms, warnings about bad employers and money transfers now travel through messaging apps, social media groups and money-transfer apps. This makes information faster and cheaper. It also spreads rumors and false job offers faster.",
-      "Researchers also look beyond family and friends. Recruiters, brokers, travel agents, lawyers, transport companies and online platforms all help people move, and many charge for it. Xiang Biao and Johan Lindquist (2014) called this whole set of people, firms, rules and technology **[[migration-infrastructure|migration infrastructure]]**. It can replace a family network, or take advantage of people who don’t have one.",
-      "States use technology too. Many countries take fingerprints and photos at the border and run online visa systems. The European Union’s Entry/Exit System began in October 2025 and was fully running in April 2026; it records the fingerprints and facial images of most non-EU travelers. Some governments also use computer programs to sort visa applications by risk. Supporters say these tools make checks faster and more secure. Critics worry about mistakes, privacy, and whether automated scoring treats some groups unfairly. Researchers are still studying how these tools change who can move.",
-      {h:"Your turn 3"},
-      "Here are three invented messages from a migrants’ group chat. In your notes, write for each one: what is the claim, and what evidence does it give? Which one would you trust most, and why? The answer is at the start of the next part.",
-      {ex:"Message 1: “Agency Star guarantees a factory job in two weeks! Pay the 5,000 fee now, places are limited!!”\n\nMessage 2: “I worked for Green Farm for two seasons. They paid on time. Here is the labor ministry page that lists them as a licensed employer.”\n\nMessage 3: “Everyone says the new visa is easy now.”", label:"Your turn 3: three messages"}
-    ]},
-    {h:"Migration systems", body:[
-      "**Answer to Your turn 3.** Message 1 claims a guaranteed job but gives no evidence, and the pressure to pay fast is a common warning sign of fraud. Message 2 gives the writer’s own experience and an official page you can check: trust this one most. Message 3 is a rumor (“everyone says”) with no source. Networks carry both good and bad information.",
-      "Zoom out from one village to whole regions and you get **[[migration-system|migration systems]]**. The Nigerian geographer **Akin Mabogunje** (1970) studied rural–urban migration in Africa as a system. In his model, villages and cities are linked by people and also by flows of money, goods, information and ideas, with **feedback**. News from city migrants shapes who leaves next.",
-      "Later researchers applied the idea to groups of countries tied together by migration, trade, history and politics. An example is Mary Kritz, Lin Lean Lim and Hania Zlotnik’s *International Migration Systems* (1992). Examples include:",
-      {list:[
-        "**The Gulf and South and Southeast Asia**: workers from India, Nepal, Bangladesh, Pakistan, Sri Lanka and the Philippines, and money that flows back.",
-        "**Southern Africa**: a long history of workers from Lesotho, Mozambique, Malawi and other places who go to the mines and farms of South Africa.",
-        "**West Africa**: dense movement between neighboring countries, much of it seasonal or [[circular-migration|circular]].",
-        "**North and Central America**: Mexico, Central America and the United States.",
-        "**The Pacific**: Pacific Island countries are linked with New Zealand and Australia through family, church, work schemes and visas."
-      ]},
-      "The systems idea reminds you that migration is never one-way traffic. It also connects with policy: states shape systems with visas, recruitment deals and free-movement zones (Unit 26).",
-      "Critics such as Oliver Bakewell, Hein de Haas and Agnieszka Kubal (2012) say systems theory is better at describing systems that already exist than at explaining how they begin. They add that it overlooks the pioneer migrants who open new routes.",
-    ]},
-    {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["Once migration starts, it grows for ever.","Cumulative causation can weaken, especially where people have other options. Networks can also leave some people out."],["Networks only matter for [[irregular-migration|irregular migration]].","Networks matter for every kind of move, from students and nurses to seasonal workers and family migrants."],["Information in a network is always reliable.","Networks pass on rumors and false offers as well as good advice. Check claims against an official source."],["“Chain migration” always means family visas.","In research it means migration carried along by personal ties. Check which meaning a writer uses."]]}
-    ]},
-    {h:"Key terms (1 of 2)", body:[
-      {terms:["migration-network","social-capital","chain-migration","cumulative-causation"]}
-    ]},
-    {h:"Key terms (2 of 2)", body:[
-      {terms:["culture-of-migration","migration-infrastructure","migration-system"]}
-    ]}
-   ],
-   try:[
-    {id:"e2u10-l3-x9", after:1, type:"sort", q:"What kind of help does each network tie give?", buckets:["Information","Practical help","Emotional support"], items:[
-      {t:"A cousin explains which employers pay on time.", b:0, why:"Knowing which employers to trust is information."},
-      {t:"A friend shares the address of a cheap, safe hostel.", b:0, why:"Passing on where to stay is information."},
-      {t:"An aunt lends money for the bus fare and the first month’s rent.", b:1, why:"Money for the journey is practical help."},
-      {t:"An old neighbor gives a newcomer a mattress in his room.", b:1, why:"A place to sleep is practical help."},
-      {t:"A sister calls every Sunday in the lonely first months.", b:2, why:"Regular calls that ease loneliness are emotional support."}
-    ]},
-    {id:"e2u10-l3-x1", after:0, type:"mcq", q:"Two villages are equally poor and equally far from the same city. Village A has 40 former residents working there; village B has none. What does network theory predict?", options:[
-      {t:"More people will move from village A, because contacts lower the costs and risks of moving.", ok:true, why:"Right. Contacts provide information, housing and job leads, so the next move is cheaper and safer."},
-      {t:"Equal numbers will move from both, because wages are the same.", why:"That is what a pure wage-gap view might predict. Network theory says who you know changes the costs and risks."},
-      {t:"More people will move from village B, because it has more people left to go.", why:"Network theory predicts the opposite: lacking contacts makes moving harder."},
-      {t:"Nobody will move from village A, because the city is already full of its people.", why:"Networks can sometimes become full. But the basic prediction is that existing ties make further moves more likely."}
-    ]},
-    {id:"e2u10-l3-x2", after:3, type:"order", q:"Put these steps of **cumulative causation** in Riverbend in a typical order.", items:[
-      {t:"A few pioneers leave for jobs in one city abroad.", why:"Someone has to go first, usually facing high costs and risks without contacts."},
-      {t:"They send money and news home, and help the next people find work and housing.", why:"Remittances and information flow back along the new ties."},
-      {t:"Moving becomes cheaper and less risky, so relatives and friends follow.", why:"The network lowers the cost for each new migrant."},
-      {t:"As more families receive remittances, those without a migrant feel poorer by comparison and send someone too.", why:"Relative deprivation spreads the motive through the village."},
-      {t:"Going abroad becomes a normal step into adult life in Riverbend.", why:"A culture of migration develops once many people have gone; it comes late in the process."}
-    ]},
-    {id:"e2u10-l3-x5", after:3, type:"mcq", q:"What did Fussell and Massey (2004) find about cumulative causation in Mexico?", options:[
-      {t:"It was weaker in big cities than in rural towns.", ok:true, why:"Right. City people had other networks and options. Their study showed limits to cumulative causation: in urban areas, migration networks mattered less."},
-      {t:"It worked equally strongly in cities and rural towns.", why:"Their finding was precisely that it didn’t: it was weaker in large urban areas."},
-      {t:"It only applied to refugees.", why:"Their study was about labor migration from Mexican communities, not refugees."},
-      {t:"Networks had no effect anywhere.", why:"Networks mattered, especially in rural towns. The finding was about where their effect weakened."}
-    ]},
-    {id:"e2u10-l3-x10", after:4, type:"mcq", q:"What do Xiang and Lindquist mean by **migration infrastructure**?", options:[
-      {t:"The people, firms, rules and technology that help people move", ok:true, why:"Right. It goes beyond family and friends to recruiters, brokers, transport firms, lawyers, online platforms and state rules."},
-      {t:"Roads, bridges and border crossings built especially for migrants to use", why:"Roads can play a part, but the term covers people, firms, rules and technology as well as buildings."},
-      {t:"A migrant’s family ties", why:"Family ties are the migration network. Infrastructure is the wider set of people, firms, rules and technology."},
-      {t:"A UN agency for migration", why:"It isn’t an organization. It is a way of describing everything that makes moving possible."}
-    ]},
-   ],
-   apply:{
-    intro:"Look for the networks behind moves. Keep notes private unless you choose to share them, and never ask anyone about their legal status.",
-    tasks:[
-     {t:"Draw a network", how:[
-       "Pick one move you know about (your own, a family member’s who is happy to talk about it, or a character’s in a book or film).",
-       "Draw the person in the middle and the people who helped them: with information, money, housing, a job or emotional support. Draw a line for each tie.",
-       "Note which tie mattered most, and whether that person later helped someone else move."
-     ], write:"The move… Who helped, and how… The most important tie… Did the chain continue?"},
-     {t:"Spot a migration system", how:[
-       "Choose a pair or group of places linked by migration (for example, using the examples in this lesson, or a corridor you read about).",
-       "List four kinds of flow between them besides people: money, goods, ideas, media, visas, flights, religious or sports ties.",
-       "Note one source you used and its date."
-     ], write:"The places… Flow 1… 2… 3… 4… Source and date…"},
-    ],
-    proof:"A note with two things. First, a drawn network of the ties behind one move. Second, a list of four flows besides people that link places in one migration system, with a dated source."
-   },
-   read:[
-    {book:"imis", where:"Chapter 4 “Migration Infrastructures: How Do People Migrate?” (Düvell and Preiss)", note:"Read it for how networks, brokers, transport and technology make migration possible."}
-   ]
-  },
-  /* ===================== LESSON 7 · Aspirations and capabilities ===================== */
-  {id:"e2u10-l9", title:"Wanting and being able: aspirations and capabilities", minutes:75,
-   hook:{q:"In Gallup’s 2023 world survey, about 16% of adults said they would like to move to another country permanently if they could. That is over 900 million people. Roughly how many international migrants are there in total (UN DESA, mid-2024), counting children and people who moved long ago?", options:["About 30 million","About 304 million","About 900 million","About 2 billion"], answer:1, reveal:"**About 304 million**, or 3.7% of the world’s people (UN DESA, International Migrant Stock 2024). The 900 million figure is Gallup World Poll’s estimate from its 2023 surveys (published 2024). The comparison is rough: a wish to move today against everyone already living abroad. But the point is clear: far more people wish to move than actually do. Lesson 6 showed that who you know matters. This lesson looks at the gap between what people want and what they are able to do."},
-   goals:[
-     "Explain de Haas’s aspirations–capabilities framework",
-     "Place people in its four types of mobility and immobility",
-     "Calculate the gap between wanting to move and moving, and say why surveys of wishes need care",
-     "Explain why staying is as important to explain as moving"
-   ],
-   learn:[
-    {h:"Wanting and being able", body:[
-      "Why do hundreds of millions of adults say they would like to move abroad while far fewer do? The sociologist **Hein de Haas** offers a framework that puts two things at the center. He sets out his view in “A theory of migration: the aspirations-capabilities framework” (*Comparative Migration Studies*, 2021). He argues that human mobility is best understood as people’s **capability (freedom) to choose where to live, including the option to stay**.",
-      {list:[
-        "**Migration aspirations** depend on people’s general life aspirations (what they want from life) and on what they believe they could find elsewhere. Education, media and the stories of migrants all shape these.",
-        "**Migration capabilities** depend on two kinds of freedom, an idea from the philosopher Isaiah Berlin. **Negative liberty** is freedom *from* obstacles such as visa rules or exit bans. **Positive liberty** is the ability *to* act: money, skills, health, contacts and documents. Take Omar. A visa rule that stops him is a lack of negative liberty. Having no money is a lack of positive liberty."
-      ]},
-      "The idea of capability comes from the economist **Amartya Sen**. He defined development as expanding people’s freedom to live the lives they have reason to value. De Haas applies this to mobility. Combining high or low aspirations with high or low capabilities gives four types. The next part shows all four. First, here are two of them in Riverbend.",
-      {ex:"Two cousins in Riverbend both dream of working abroad. Lina has finished school, has a contact abroad and can borrow the fee: her aspirations and her capabilities are both high. Omar has the same dream, but no passport, no savings and no contacts: high aspirations, low capabilities. The same wish leads to different outcomes.", label:"Riverbend: same wish, different means"}
-    ]},
-    {h:"Four types of mobility and immobility", body:[
-      {fig:'<svg viewBox="0 0 340 330"><text x="88" y="22" text-anchor="middle">Low capabilities</text><text x="252" y="22" text-anchor="middle">High capabilities</text><text class="s" x="170" y="44" text-anchor="middle">HIGH aspirations to move</text><rect class="d-rose" x="10" y="52" width="156" height="96" rx="10" stroke-width="2"/><text x="88" y="86" text-anchor="middle">Involuntary</text><text x="88" y="104" text-anchor="middle">immobility</text><text class="s" x="88" y="126" text-anchor="middle">(feeling trapped)</text><rect class="d-sage" x="174" y="52" width="156" height="96" rx="10" stroke-width="2"/><text x="252" y="86" text-anchor="middle">Voluntary</text><text x="252" y="104" text-anchor="middle">mobility</text><text class="s" x="252" y="126" text-anchor="middle">(most migration)</text><text class="s" x="170" y="172" text-anchor="middle">LOW aspirations to move</text><rect class="d-panel" x="10" y="180" width="156" height="110" rx="10" stroke-width="2"/><text x="88" y="218" text-anchor="middle">Acquiescent</text><text x="88" y="236" text-anchor="middle">immobility</text><text class="s" x="88" y="260" text-anchor="middle">(not able, not wanting)</text><rect class="d-lup" x="174" y="180" width="156" height="110" rx="10" stroke-width="2"/><text x="252" y="210" text-anchor="middle">Voluntary</text><text x="252" y="228" text-anchor="middle">immobility, and</text><text class="s" x="252" y="252" text-anchor="middle">involuntary mobility</text><text class="s" x="252" y="270" text-anchor="middle">(e.g. refugees)</text><text class="s" x="170" y="316" text-anchor="middle">After de Haas (2021), Table 1</text></svg>', alt:"A two by two grid. Columns: low capabilities and high capabilities. Rows: high and low aspirations to move. High aspirations with low capabilities: involuntary immobility, which means feeling trapped. High aspirations with high capabilities: voluntary mobility, which is most migration. Low aspirations with low capabilities: acquiescent immobility, which means not able and not wanting. Low aspirations with high capabilities: voluntary immobility, and also involuntary mobility such as refugees.", cap:"De Haas’s four types. Refugees are in the bottom-right cell: they had no real option to remain, so they moved without wanting to. “High capabilities” here only means that they did manage to move."},
-      {list:[
-        "**Voluntary mobility**: people who want to move and can. Most migration fits here.",
-        "**[[involuntary-immobility|Involuntary immobility]]**: people who want to move but can’t. Jørgen Carling (2002) coined the term from research in Cape Verde. There, many young people wished to emigrate but couldn’t get visas or money.",
-        "**Acquiescent immobility**: people who neither want to move nor could (a term from Kerilyn Schewel).",
-        "**Voluntary immobility**: people who could move but choose to stay. De Haas puts **involuntary mobility** in the same cell. Refugees and others forced to leave had no real option to remain, though they didn’t aspire to move."
-      ]},
-      "Why are refugees in the “high capabilities” column? Only in a narrow sense: they did manage to leave. Many refugees lose money, papers and contacts as they flee, so this placement is a simplification. What puts them in this cell is that the move wasn’t chosen.",
-      {h:"Your turn 1"},
-      "Place each invented person in one of the four cells. In your notes, write the cell and a few words on why. (1) Ana, a nurse with an offer abroad, decides to stay near her parents. (2) Tomás wants to study abroad but can’t afford the fees. (3) Mei wants to join her brother abroad, and her visa is approved. (4) An old fisherman has never wanted to leave his island and has no money to do so. The answer is at the start of the next part."
-    ]},
-    {h:"Staying is part of the story", body:[
-      "**Answer to Your turn 1.** (1) Ana: voluntary immobility (able, chooses to stay). (2) Tomás: involuntary immobility (wants to, can’t). (3) Mei: voluntary mobility (wants to, can). (4) The fisherman: acquiescent immobility (neither wants to nor could).",
-      "The framework’s biggest lesson is that **staying needs explaining too**. Most people never migrate across a border, and many who could choose not to. Earlier theories often treated staying as the normal case and moving as the puzzle. De Haas treats both as outcomes of the same aspirations and capabilities.",
-      "It also explains a pattern you will meet in Lesson 8: development often **increases** migration at first. That is because education, roads and incomes raise both what people aspire to and what they are able to do.",
-      {ex:"**Lina** wanted to move and had a contact and a loan: voluntary mobility. **Omar** wants to leave but has no money, no passport and no contacts: involuntary immobility. **Nadia** could move in with Sami in the city, and chooses to stay: voluntary immobility. An old farmer up the valley has never thought of leaving and couldn’t afford to: acquiescent immobility. If a flood forced families out of their homes, their move would be involuntary mobility.", label:"Riverbend through the aspirations–capabilities lens"},
-      "Critics of the framework say aspirations are hard to measure, because people tell surveys different things at different times. They add that the four boxes can hide degrees of choice: many moves are partly chosen and partly forced. De Haas himself treats the categories as a way to think, not a rigid classification.",
-      {key:"Migration happens when people both **want** to move and **are able** to. Change either one and you change who moves and who stays."},
-    ]},
-    {h:"Wishes and moves in numbers", body:[
-      "Surveys are one way to study aspirations. Gallup’s world surveys ask adults whether they would like to move to another country permanently if they could. Researchers compare such answers with what people actually do later.",
-      "Two cautions. First, a wish in a survey is not a plan: people answer differently on different days, and few have taken any step toward moving. Jørgen Carling and Kerilyn Schewel (2018) discuss how to measure aspirations more carefully, for example by asking about plans and preparations as well as wishes. Second, the people who moved later are a smaller group than those who wished, so you must divide by the right number.",
-      {ex:"An invented survey asked 1,000 adults in 2020. 250 said they would like to move abroad. By 2025, 30 of those 250 had moved.\n\nShare who wished to move: 250 ÷ 1,000 × 100 = 25%\nShare of the wishers who moved: 30 ÷ 250 × 100 = 12%\n\nMost people who wanted to move had not moved five years later.", label:"Example: wishes and moves (invented numbers)", mono:true},
-      {h:"Your turn 2"},
-      "Another invented survey asked 2,000 adults. 380 said they would like to move abroad. Five years later, 46 of those 380 had moved. In your notes, work out (a) the share who wished to move and (b) the share of the wishers who moved. Round to one decimal place. Then write one sentence on what could explain the gap. The answer is at the start of the next part.",
-      "Use a calculator, or open the practice sheet. If it isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=380/2000*100` and tap **Enter**. In A2 type `=46/380*100`. Tap **Back to the lesson** to return.",
-      {lab:"practice", t:"Formula Lab: Practice sheet"}
-    ]},
-    {h:"Two views of Omar", body:[
-      "**Answer to Your turn 2.** (a) 380 ÷ 2,000 × 100 = **19%**. (b) 46 ÷ 380 × 100 = **12.1%**. Most people who wished to move had not moved. Many may lack capabilities (money, documents, visas, contacts). Others may have changed their minds, or never had a firm plan.",
-      "The aspirations–capabilities framework and the push–pull model look at the same people in different ways. Comparing them is a good test of what each one adds.",
-      {h:"Your turn 3"},
-      "Omar wants to leave Riverbend but has no money, passport or contacts. In your notes, write 3–5 sentences comparing how the push–pull model and the aspirations–capabilities framework explain why he hasn’t moved. Checklist: (1) what push–pull would list; (2) what it struggles to explain; (3) which cell de Haas would put him in; (4) what could change his situation. A model answer is at the start of the next part."
-    ]},
-    {h:"Check Your turn 3", body:[
-      "**Answer to Your turn 3 (a model).** Push–pull would list his reasons: poor harvests at home and jobs abroad. It struggles to explain why, with the same pushes and pulls, Lina left and Omar didn’t. De Haas would put Omar in involuntary immobility: high aspirations, low capabilities. A loan, a passport, a contact abroad or a recruitment scheme could raise his capabilities and change the outcome."
-    ]},
-    {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["People who stay are those who lack initiative.","Many stay by choice; others want to move but can’t. Both are “immobility”, for very different reasons."],["Aspirations are the same as push factors.","Aspirations are what people want from life and believe they could find elsewhere. They rise with education and information, not only with hardship."],["Everyone who tells a survey they want to move will move.","A wish isn’t a plan. Most people who say they want to move haven’t moved years later."],["Refugees chose to move, like other migrants.","De Haas calls their move involuntary mobility: they had no real option to stay."]]}
-    ]},
-    {h:"Key terms", body:[
-      {terms:["aspirations-capabilities","involuntary-immobility"]}
-    ]}
-   ],
-   try:[
-    {id:"e2u10-l3-x3", after:1, type:"sort", q:"Sort each person into de Haas’s types of mobility and immobility.", buckets:["Voluntary mobility","Involuntary immobility","Voluntary immobility","Acquiescent immobility"], items:[
-      {t:"Cheska wins a scholarship and chooses to study abroad.", b:0, why:"She wants to move and is able to: voluntary mobility."},
-      {t:"Lina wanted work abroad, had the means, and went.", b:0, why:"High aspirations and high capabilities: voluntary mobility."},
-      {t:"Omar wants to work abroad but can’t pay the fees.", b:1, why:"He wants to move but can’t: involuntary immobility (Carling’s term)."},
-      {t:"A young woman longs to join her sister abroad but has no passport.", b:1, why:"High aspirations, low capabilities: involuntary immobility."},
-      {t:"Nadia could join her son in the city but prefers Riverbend.", b:2, why:"She is able to move and chooses not to: voluntary immobility."},
-      {t:"A doctor with a job offer abroad chooses to stay home.", b:2, why:"High capabilities, low aspirations: voluntary immobility."},
-      {t:"An old farmer has never wanted to leave, and couldn’t afford to.", b:3, why:"Low aspirations and low capabilities: acquiescent immobility (Schewel’s term)."},
-      {t:"A man has never thought of moving, and has no money.", b:3, why:"Neither wanting nor able to move: acquiescent immobility."}
-    ]},
-    {id:"e2u10-l3-x6", after:1, type:"mcq", q:"In de Haas’s framework, why does he place refugees in the same cell as people who choose to stay (low aspirations, high capabilities)?", options:[
-      {t:"Because they didn’t want to move but had to.", ok:true, why:"Right. Refugees did not aspire to move but had no real option to remain, so they moved involuntarily. De Haas calls this involuntary mobility: the person moved, but not because they wanted to. They count as “high capability” only in the narrow sense that they did manage to leave; the grid simplifies here."},
-      {t:"Because refugees don’t really need protection.", why:"Nothing in the framework says that. It only describes the mix of aspiration and capability, and stresses that refugees were forced."},
-      {t:"Because refugees are usually rich.", why:"The framework isn’t about wealth. Refugees come from every income group; the point is that they had no option to stay."},
-      {t:"Because all migrants are voluntary.", why:"The framework explicitly includes involuntary mobility and involuntary immobility."}
-    ]},
-    {id:"e2u10-l3-x4", after:2, type:"match", q:"Match each concept to the example that shows it best.", pairs:[
-      ["Chain migration","Lina’s first job and room abroad were arranged by Rosa, who came from the next village","Housing and work arranged through personal ties with an earlier migrant."],
-      ["Cumulative causation","After many leave, going abroad becomes a normal step into adulthood in the village","Each act of migration changes the context so that more migration follows."],
-      ["Migration system","Workers, money, goods and news flow back and forth between South Asia and the Gulf","A set of places linked by flows of people and much else, with feedback."],
-      ["Involuntary immobility","A young man wants to emigrate but can’t get a visa or raise the fare","Wanting to move but lacking the capability to do so."],
-      ["Relative deprivation","A family sends a son abroad after neighbors build houses with remittances","Feeling poorer compared with others, not poorer in absolute terms."]
-    ]},
-    {id:"e2u10-l3-x7", after:2, type:"spot", q:"Tap each claim in this summary that is **inaccurate or misleading**.", ask:"inaccurate or misleading", parts:[
-      {t:"Migration networks are ties of family, friendship and community that link migrants and non-migrants.", flag:false, why:"Accurate. This follows Massey and colleagues’ 1993 description."},
-      " ",
-      {t:"Networks lower the costs and risks of moving.", flag:false, why:"Accurate. They provide information, housing, job leads and loans."},
-      " ",
-      {t:"Once a network exists, migration from that place always keeps growing.", flag:true, why:"Misleading. Research shows cumulative causation can weaken (for example in big cities), networks can exclude, and flows slow or stop."},
-      " De Haas argues that ",
-      {t:"staying is the normal case and needs no explanation.", flag:true, why:"Inaccurate. De Haas argues that staying needs explaining just as much as moving: both come from aspirations and capabilities."},
-      " ",
-      {t:"Mabogunje studied rural–urban migration in Africa as a system with feedback.", flag:false, why:"Accurate. His 1970 article is a founding text of migration systems theory."},
-      " ",
-      {t:"Carling’s term “involuntary immobility” describes people who want to move but cannot.", flag:false, why:"Accurate. Carling (2002) developed it from research in Cape Verde."}
-    ]},
-    {id:"e2u10-l3-x8", after:2, type:"explain", q:"In one village, Omar wants to leave but has no money, passport or contacts. Nadia, in the same village, could easily move in with her son in the city but chooses to stay. Explain both cases using de Haas’s aspirations–capabilities framework. Also explain why the framework says staying needs explaining too.", size:"4–5 sentences", model:"De Haas argues that migration happens when people both want to move (aspirations) and are able to (capabilities). Capabilities depend on freedom from obstacles, such as visa rules, and on the ability to act: money, skills, contacts and documents. Omar has the aspiration but not the capabilities, so he is in involuntary immobility, a term from Jørgen Carling. Nadia has the capabilities but not the aspiration, so she shows voluntary immobility. Earlier theories often treated staying as the default. But most people never migrate across a border, so explaining who stays, and why, is part of explaining migration.", points:["Defines aspirations and capabilities", "Places Omar in involuntary immobility and explains why", "Places Nadia in voluntary immobility and explains why", "Explains why staying needs explaining too"]},
-   ],
-   apply:{
-    intro:"Look at staying as well as moving. Keep notes private unless you choose to share them, and never ask anyone about their legal status.",
-    tasks:[
-     {t:"Place people in de Haas’s grid", how:[
-       "Think of four people you know of (real people, described only in general terms, or characters from fiction).",
-       "For each, ask: do they want to move? Are they able to? Place each one in a cell of the grid.",
-       "Note one case that doesn’t fit neatly, and why."
-     ], write:"Person 1… cell… Person 2… cell… Person 3… cell… Person 4… cell… The case that doesn’t fit…"},
-     {t:"Ask someone who stayed", how:[
-       "Find one person who could have moved away from their hometown or country but stayed, and who is happy to talk about it. Ask only what they are comfortable sharing; they can skip any question. You can come back to this task after the conversation.",
-       "Ask two questions: “Did you ever want to move away?” and “What made it possible or impossible?”",
-       "Place their answer in de Haas’s grid, and note anything the grid misses."
-     ], write:"Who (described in general terms)… Did they want to move?… Could they?… Cell in the grid… What the grid misses…"}
-    ],
-    proof:"A note with two things. First, four people placed in the aspirations–capabilities grid, with one awkward case explained. Second, one conversation with someone who stayed, placed in the grid."
-   },
-   read:[
-    {book:"imis", where:"Chapter 3 “Migration Drivers: Why Do People Migrate?” (Mathias Czaika and Constantin Reinprecht)", note:"Read its discussion of aspirations, capabilities and drivers after this lesson."}
-   ]
-  },
-  /* ===================== LESSON 8 · Development and the migration hump ===================== */
-  {id:"e2u10-l4", title:"Development and the migration hump", minutes:60,
-   hook:{q:"Compare countries at different income levels today. Which group tends to have the largest share of its people living abroad?", options:["The poorest countries","Middle-income countries","The richest countries","There is no pattern at all"], answer:1, reveal:"**Middle-income countries.** Across countries, emigration is usually highest not in the poorest places but in those at middle levels of income. It is lower again in the richest. Researchers call this shape the **migration hump**. Moving costs money and needs education and contacts, which the poorest often lack. This lesson explains the idea and the evidence. It also covers a live debate about what the pattern means for any one country over time."},
-   goals:[
-     "Describe Zelinsky’s mobility transition and how it links to the demographic transition",
-     "Explain the migration hump and the reasons behind it",
-     "Calculate emigrant shares and read a hump pattern in a small table",
-     "Tell evidence that compares countries from evidence that follows countries over time"
-   ],
-   learn:[
-    {h:"A puzzle: does development reduce migration?", body:[
-      {lead:"Many people assume that if poorer countries became richer, fewer of their people would leave. It sounds like common sense. Migration research suggests the story is more complicated."},
-      "Think about what moving abroad requires. You need money for the journey and the fees, a passport, perhaps a visa, and some education. You need information about where to go, and often a contact who is already there. The poorest households and countries are least likely to have these. As incomes, schooling and roads improve, more people gain the **capability** to move, and often the **aspiration** too (Lesson 7).",
-      "So development can increase migration before it reduces it. This lesson looks at two ideas that describe that pattern: Zelinsky’s mobility transition and the migration hump. It also looks at the evidence and the arguments about them.",
-    ]},
-    {h:"Zelinsky’s mobility transition (1971)", body:[
-      "The geographer **Wilbur Zelinsky** proposed “The Hypothesis of the Mobility Transition” in the *Geographical Review* in 1971. He linked changes in mobility to the [[demographic-transition|demographic transition]] you met in Unit 4 of the Social Science Primers. As societies modernize, the kinds of movement change in a regular sequence. This is the **[[mobility-transition|mobility transition]]**.",
-      {table:[["Phase","What happens to mobility"],["I. Pre-modern traditional society","Little permanent migration; mostly local movement for farming, trade or religion"],["II. Early transitional society","Large moves from countryside to cities, to farming frontiers, and abroad"],["III. Late transitional society","Rural–urban migration and emigration slow down; short, repeated trips grow"],["IV. Advanced society","Most moves are between and within cities; immigrants arrive to fill jobs; lots of circulation"],["V. Future “super-advanced” society","Better communication may replace some trips; most moves are between cities"]]},
-      "The model fits the history of countries such as those of western Europe in the 19th and 20th centuries reasonably well. There was mass emigration during industrialization, then immigration later. Several countries went from sending many emigrants to receiving many immigrants within a few decades. Examples are Italy, Spain, Ireland and the Republic of Korea.",
-      "Like the demographic transition, it is a broad pattern, not a fixed law. Critics say it is based mainly on European history and suggests every country follows one path. They add that it says little about forced migration or about how policies shape each phase.",
-      {h:"Your turn 1"},
-      "Here are four invented facts about Country K at different times. In your notes, write which phase of Zelinsky’s transition each one fits best. (1) Huge numbers leave farms for new factory towns, and many sail abroad. (2) Most people live and die near the village where they were born. (3) Most moves are between cities, and employers recruit workers from abroad. (4) Moves from the countryside slow down, and short work trips become common. The answer is at the start of the next part."
-    ]},
-    {h:"The migration hump", body:[
-      "**Answer to Your turn 1.** (1) Phase II, early transitional. (2) Phase I, pre-modern. (3) Phase IV, advanced. (4) Phase III, late transitional.",
-      "In the 1990s the economist **Philip Martin** studied how freer trade between Mexico and the United States might affect migration. He used the term **[[migration-hump|migration hump]]**. By this he meant that development and trade could increase emigration in the short run, before reducing it in the long run.",
-      {fig:'<svg viewBox="0 0 340 310"><defs><marker id="e2u10-l4-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><path class="d-ink" d="M40 236L40 40" fill="none" stroke-width="2" marker-end="url(#e2u10-l4-a)"/><path class="d-ink" d="M40 236L326 236" fill="none" stroke-width="2" marker-end="url(#e2u10-l4-a)"/><text x="48" y="34">Emigration</text><text x="183" y="258" text-anchor="middle">Income per person</text><path class="d-rose" d="M48 226C110 218 140 76 182 76C224 76 254 176 318 204" fill="none" stroke-width="3"/><circle class="d-inkf" cx="182" cy="76" r="5"/><text x="182" y="62" text-anchor="middle">Middle income: peak</text><text class="s" x="52" y="176">Poorest: few</text><text class="s" x="52" y="192">can afford to go</text><text class="s" x="322" y="158" text-anchor="end">Richer: fewer</text><text class="s" x="322" y="174" text-anchor="end">leave, more arrive</text><text class="s" x="170" y="284" text-anchor="middle">A pattern across countries; what happens</text><text class="s" x="170" y="300" text-anchor="middle">inside one country over time is debated</text></svg>', alt:"A graph with emigration on the vertical axis and income per person on the horizontal axis. A curve starts low on the left (poorest: few can afford to go). It rises to a peak in the middle (middle income). It falls on the right (richer: fewer leave, more arrive). A note says this is a pattern across countries. What happens inside one country over time is debated.", cap:"The migration hump: emigration tends to be highest at middle incomes."},
-      "The evidence for the hump comes mostly from comparing countries. The economist **Michael Clemens** has studied it in detail. In a 2020 paper, “The Emigration Life Cycle”, he found that emigration tends to rise as income per person grows in poor countries. It tends to slow after roughly US$5,000 a year and to fall after roughly US$10,000. These figures use [[purchasing-power-parity|purchasing power parity]] (PPP): dollars adjusted for what money can buy in each country. He reported the same pattern in historical data from before 1914, at lower income levels.",
-      "Why the hump? Researchers point to several things that change together as poorer countries develop:",
-      {list:[
-        "**Capabilities rise**: more households can afford the journey and fees.",
-        "**Aspirations rise**: education, media and links abroad widen what people hope for and know about.",
-        "**Demography**: first fewer children die, and later fewer babies are born. This creates a large generation of young adults, the age group most likely to move.",
-        "**Structural change**: as farming modernizes, fewer workers are needed on the land, and many move to cities or abroad.",
-        "**Later, the gap narrows**: as incomes at home approach those abroad, fewer people find it worth leaving."
-      ]},
-      {h:"Your turn 2"},
-      "Read this invented table. In your notes, work out each country’s emigrants as a share of its population, rounded to one decimal place. Then write one sentence: do the three countries show a hump shape? The answer is at the start of the next part.",
-      {table:[["Country","Income per person (PPP)","Population","People living abroad"],["A","1,500","20 million","0.6 million"],["B","7,000","15 million","1.8 million"],["C","30,000","30 million","1.2 million"]]},
-      "Use a calculator, or open the practice sheet. If it isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=0.6/20*100` and tap **Enter**. In A2 type `=1.8/15*100`, and in A3 type `=1.2/30*100`. Tap **Back to the lesson** to return.",
-      {lab:"practice", t:"Formula Lab: Practice sheet"}
-    ]},
-    {h:"The debate: across countries or over time?", body:[
-      "**Answer to Your turn 2.** A: 0.6 ÷ 20 × 100 = **3.0%**. B: 1.8 ÷ 15 × 100 = **12.0%**. C: 1.2 ÷ 30 × 100 = **4.0%**. Yes: the share is low at low income, highest at middle income and lower again at high income. That is a hump.",
-      "There is a catch. A pattern **across countries** at one moment doesn’t automatically tell you what will happen **within one country** as it grows over time. A [[cross-sectional|cross-sectional study]] is like a snapshot: it compares many countries at one moment. It is not a record of change.",
-      "Assuming that a pattern between groups also holds inside each group is a common mistake. Researchers call it the [[ecological-fallacy|ecological fallacy]].",
-      "Researchers disagree here. Clemens (2020) argued that the hump also appears within countries over time. Claas Schneiderheinze and David Benček, in *World Development* (2024), found the hump in cross-country data. They also used **panel data**, which follow the same countries over many years. There, emigration to rich OECD countries **fell** as incomes rose, whatever the starting level. They added that slower changes, such as more education and demographic change, might still raise migration over the long run.",
-      "Why does this matter? Some governments and aid programs aim to reduce migration by addressing its “root causes” through development. If the hump holds within countries, faster growth in poor countries may increase emigration for some years. If the panel results are right, higher incomes may reduce it. Either way, the effects found are gradual. Many researchers stress that development matters for its own sake, not only for any effect on migration.",
-      {tip:"You may read “aid will stop migration” or “development will increase migration”. Ask: is the evidence a comparison of countries, or does it follow countries over time? Over how many years?"},
-      {h:"Your turn 3"},
-      "Read two invented news claims. In your notes, write for each one: does its evidence compare countries at one time, or follow countries over time? Then write one sentence on why the difference matters. The answer is at the start of the next part.",
-      {ex:"Claim 1: “Countries with middle incomes send the most emigrants, so our aid to poor countries will raise emigration.” (Evidence: a chart of 150 countries in 2024.)\n\nClaim 2: “Emigration from 40 poor countries fell as their incomes rose between 1990 and 2020.” (Evidence: yearly data for each country.)", label:"Your turn 3: two claims"}
-    ]},
-    {h:"Check Your turn 3", body:[
-      "**Answer to Your turn 3.** Claim 1 compares countries at one time (a cross-sectional chart). Claim 2 follows the same countries over time. The difference matters because a pattern across countries doesn’t prove what one country will do as it grows, and researchers disagree on exactly this point."
-    ]},
-    {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["Development always reduces emigration.","In poor countries, rising income often goes with more emigration at first. What happens over time inside each country is debated."],["The hump is a law every country must follow.","It is a pattern across countries. Studies that follow countries over time disagree."],["The poorest countries send the most emigrants.","Emigration is usually highest at middle incomes."],["Zelinsky’s phases are fixed stages.","They are a hypothesis based mostly on European history. Countries follow different paths."]]}
-    ]},
-    {h:"Key terms", body:[
-      {terms:["mobility-transition","demographic-transition","migration-hump","purchasing-power-parity","cross-sectional"]}
-    ]}
-   ],
-   try:[
-    {id:"e2u10-l4-x1", after:1, type:"order", q:"Put Zelinsky’s phases of the mobility transition in order, earliest first.", items:[
-      {t:"Little permanent migration; mostly local movement", why:"Phase I, the pre-modern traditional society."},
-      {t:"Large moves from countryside to cities and abroad", why:"Phase II, the early transitional society, when emigration and rural–urban migration rise fast."},
-      {t:"Rural–urban migration and emigration slow; short repeated trips grow", why:"Phase III, the late transitional society."},
-      {t:"Most moves are between cities; immigrants arrive to fill jobs", why:"Phase IV, the advanced society."},
-      {t:"Better communication may replace some trips", why:"Phase V, Zelinsky’s speculative future “super-advanced” society."}
-    ]},
-    {id:"e2u10-l4-x2", after:2, type:"mcq", q:"A low-income country builds roads and schools, and incomes rise steadily for twenty years. According to the **migration hump** idea, what is likely in the first years?", options:[
-      {t:"Emigration rises, because more people can afford to move and more aspire to.", ok:true, why:"Right. At low incomes, development raises both capabilities and aspirations. So emigration usually goes up before it goes down."},
-      {t:"Emigration falls immediately, because people are better off at home.", why:"That is the common assumption the hump challenges. For poor countries, rising incomes often increase emigration at first."},
-      {t:"Emigration stops completely.", why:"No theory predicts that. Even in the richest countries, some people emigrate."},
-      {t:"Only immigration changes; emigration stays the same.", why:"The hump is about emigration rising and later falling as incomes grow."}
-    ]},
-    {id:"e2u10-l4-x9", after:2, type:"number", q:"An invented country has 24 million people, and 1.8 million of its citizens live abroad. What percentage of its population lives abroad? Round to one decimal place.", answer:7.5, tol:0.05, unit:"%", why:"1.8 ÷ 24 × 100 = **7.5%**. Both numbers are in millions, so you can divide them directly.", wrongs:[
-      {v:1333.3, tol:1, why:"About 1,333 is 24 ÷ 1.8 × 100: the division is upside down. Divide the people abroad by the population."},
-      {v:0.075, tol:0.001, why:"0.075 is the share as a decimal. Multiply by 100 to get a percentage: 7.5%."},
-      {v:43.2, tol:0.1, why:"43.2 is 1.8 × 24. Divide the people abroad by the population: 1.8 ÷ 24 × 100."}
-    ], hint2:"People abroad ÷ population × 100."},
-    {id:"e2u10-l4-x3", after:3, type:"mcq", q:"A chart shows that middle-income countries today have higher emigration than poor or rich ones. Kenji concludes: “So when any poor country gets richer, its emigration will definitely rise for a while.” What is the best response?", options:[
-      {t:"Not necessarily: a cross-country pattern isn’t a forecast.", ok:true, why:"Right. A pattern across countries doesn’t prove what happens within one country over time, and researchers disagree on this point. Clemens (2020) argued the hump holds over time too, but Schneiderheinze and Benček (2024) found emigration falling with income in panel data. Reading within-country change off a cross-country chart is a mistake of levels, like the ecological fallacy."},
-      {t:"Yes: a cross-country chart proves exactly what each country will do.", why:"Cross-country patterns can differ from what happens inside each country over time. That is why researchers also use panel data."},
-      {t:"No: the chart proves emigration will fall immediately.", why:"The chart shows a pattern across countries; it can’t prove a single country’s future in either direction."},
-      {t:"Charts can’t say anything about migration.", why:"The chart is real evidence about differences between countries. The issue is what it can and can’t tell you."}
-    ]},
-    {id:"e2u10-l4-x8", after:3, type:"explain", q:"A government says, ‘If we fund development in poorer countries, fewer people will migrate.’ Explain why the migration hump suggests this may not be true in the short run. Also explain why researchers still debate the evidence.", size:"4–5 sentences", model:"The migration hump, Philip Martin’s term, is the idea that development can increase emigration in the short run before reducing it in the long run. As poorer countries develop, capabilities rise, because more households can afford the journey and fees. Aspirations rise too, through education, media and links abroad, and falling child deaths create a large generation of young adults. Only later, as incomes at home approach those abroad, do fewer people find it worth leaving. But the evidence comes mostly from comparing countries. When Schneiderheinze and Benček (2024) followed countries over time, emigration to rich OECD countries fell as incomes rose, so the debate is open.", points:["Defines the migration hump", "Gives at least two reasons emigration can rise with development", "Explains that much of the evidence compares countries at one moment", "Notes that studies following countries over time disagree"]},
-   ],
-   apply:{
-    intro:"Look at real figures and place a country on the hump. Keep notes private unless you choose to share them.",
-    tasks:[
-     {t:"Look up one migration statistic", how:[
-       "Go to the Migration Data Portal (migrationdataportal.org) or UN DESA’s International Migrant Stock pages. Choose one country you are curious about.",
-       "Note how many of its people live abroad, or how many immigrants live there, with the source and year.",
-       "Where would you place the country on the migration hump? Write why, and what else you would need to know to be sure."
-     ], write:"Country… Figure… Source and year… Where on the hump, and why… What else I’d need…"},
-    ],
-    proof:"One migration figure with its source and year, and a reasoned place on the migration hump, with what else you would need to know."
-   },
-   read:[
-    {book:"imis", where:"Chapter 19 “Migration and Development” (AKM Ahsan Ullah)", note:"Read it after this lesson for more on the migration–development debate."},
-    {book:"wmr", where:"Part I “Key data and information on migration and migrants”", note:"Use it to look up current figures for the countries you are curious about; check the year of each figure."}
-   ]
-  },
-  /* ===================== LESSON 9 · Brain drain and brain gain ===================== */
-  {id:"e2u10-l10", title:"Brain drain, brain waste and brain gain", minutes:65,
-   hook:{q:"When it became easier for nurses from the Philippines to get US work visas, what happened to the number of nurses trained in the Philippines?", options:["It fell, because trained nurses left","It rose sharply","It stayed the same","Nursing schools closed"], answer:1, reveal:"**It rose sharply.** The economists Paolo Abarcar and Caroline Theoharides (2024) found that many more young people trained as nurses, because a nursing license could lead to a well-paid job abroad. Not all of them left. This lesson weighs the losses and gains when skilled people emigrate."},
-   goals:[
-     "Explain brain drain, brain waste, brain gain and brain circulation",
-     "Calculate the change in a country’s stock of skilled workers",
-     "Describe the WHO code on recruiting health workers",
-     "Explain why researchers say the effect of skilled emigration “depends”"
-   ],
-   learn:[
-    {h:"Brain drain", body:[
-      "**[[brain-drain|Brain drain]]** means the emigration of highly skilled or educated people, seen as a loss for the country they leave. The phrase became popular in Britain in the 1960s, when many scientists left for North America. Today it is used most often about poorer countries losing doctors, nurses, engineers and teachers.",
-      "The concern is real. Training a doctor costs a country a great deal, and if many leave, clinics may have no one to staff them. Small states, and countries with few health workers to begin with, feel it most. The World Health Assembly adopted the voluntary **WHO Global Code of Practice on the International Recruitment of Health Personnel** in 2010. It encourages ethical recruitment and support for health systems. WHO also publishes a list of countries with severe health-worker shortages: the Health Workforce Support and Safeguards List. Active international recruitment from these countries is discouraged. The 2023 edition named 55 countries. WHO reviews the list every three years, and a 2026 update has been prepared, so check the latest edition.",
-      {ex:"Country S has 120 specialist doctors. Over five years, 35 leave for jobs abroad and 25 newly trained specialists start work.\n\nDoctors now: 120 − 35 + 25 = 110\nChange: 110 − 120 = −10\nPercentage change: −10 ÷ 120 × 100 = −8.3%", label:"Example: counting the loss (invented numbers)", mono:true},
-      {h:"Your turn 1"},
-      "Country T has 400 nurses in its public clinics. Over three years, 90 leave for jobs abroad and 60 new nurses start work. In your notes, work out how many nurses there are now and the percentage change, rounded to one decimal place. The answer is at the start of the next part.",
-      "Use a calculator, or open the practice sheet. If it isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=400-90+60` and tap **Enter**. In A2 type `=(A1-400)/400*100`. Tap **Back to the lesson** to return.",
-      {lab:"practice", t:"Formula Lab: Practice sheet"}
-    ]},
-    {h:"Brain waste", body:[
-      "**Answer to Your turn 1.** 400 − 90 + 60 = **370** nurses. (370 − 400) ÷ 400 × 100 = **−7.5%**.",
-      "There is also **[[brain-waste|brain waste]]**: skilled migrants working in jobs far below their training. This happens when their qualifications aren’t recognized or they can’t get a work permit in their field. A surgeon cleaning offices is a loss to both the country she left and the one she lives in.",
-      "Brain waste has many causes. Some countries take years to recognize a foreign degree or license. Some jobs need a local exam in the local language. And some migrants have no right to work in their field while their visa or asylum claim is decided. Several countries now run faster recognition schemes for professions they need, such as nursing.",
-      {h:"Your turn 2"},
-      "In your notes, write whether each case is **brain drain**, **brain waste**, or **neither**, with a few words on why. (1) A trained engineer abroad works as a delivery driver while his degree is checked. (2) A small island loses four of its six surgeons to jobs abroad. (3) A nurse moves abroad and works as a nurse. The answer is at the start of the next part."
-    ]},
-    {h:"Brain gain", body:[
-      "**Answer to Your turn 2.** (1) Brain waste: his skills are unused. (2) Brain drain: a big loss of scarce skills for the island. (3) Neither on its own: she uses her skills abroad. Whether her country lost out depends on how many nurses it has and trains.",
-      "Since the late 1990s, economists have argued that the picture isn’t only one of loss. **[[brain-gain|Brain gain]]** is the idea that the chance to emigrate can increase the skills available at home.",
-      {list:[
-        "**The incentive effect.** If some people can earn far more abroad with a qualification, more people study for it. Not all of them leave, so the home country can end up with more skilled people than before. Andrew Mountford (1997) and Michel Beine, Frédéric Docquier and Hillel Rapoport (2001) set out this argument.",
-        "**Evidence from nursing.** Paolo Abarcar and Caroline Theoharides (2024) studied how changes in US visa rules for nurses affected the Philippines. Nursing enrollment and graduation rose sharply. They estimated that about nine additional nurses were licensed for each nurse who emigrated. But the quality of training, measured by licensing-exam pass rates, fell."
-      ]},
-      {ex:"In an invented country, 1,000 nurses emigrate over ten years. Over the same years, the chance of working abroad leads 4,000 more young people than before to qualify as nurses. Most of them stay.\n\nExtra nurses trained: 4,000\nNurses who left: 1,000\nNet change at home: 4,000 − 1,000 = +3,000\n\nHere the country ends up with more nurses, not fewer. With other numbers, it could end up with fewer.", label:"Example: drain and gain together (invented numbers)", mono:true}
-    ]},
-    {h:"Brain circulation", body:[
-      "The gains don’t only come from people who stay. Migrants who leave can add to them too.",
-      {list:[
-        "**Remittances and knowledge.** Skilled migrants send money home, and may send ideas, contacts and investment too.",
-        "**[[brain-circulation|Brain circulation]].** Many skilled migrants return, or move back and forth. The economic geographer AnnaLee Saxenian described engineers who worked in the United States. Later they helped build technology industries in places such as Taiwan, India and China."
-      ]},
-      {fig:'<svg viewBox="0 0 340 214"><text x="86" y="24" text-anchor="middle">Losses</text><text x="254" y="24" text-anchor="middle">Gains</text><rect class="d-rose" x="6" y="34" width="160" height="146" rx="10" stroke-width="2"/><text class="s" x="86" y="62" text-anchor="middle">Skilled people leave</text><text class="s" x="86" y="88" text-anchor="middle">Clinics short of staff</text><text class="s" x="86" y="114" text-anchor="middle">Skills unused abroad</text><text class="s" x="86" y="132" text-anchor="middle">(brain waste)</text><rect class="d-sage" x="174" y="34" width="160" height="146" rx="10" stroke-width="2"/><text class="s" x="254" y="62" text-anchor="middle">More people train</text><text class="s" x="254" y="88" text-anchor="middle">Money and ideas</text><text class="s" x="254" y="104" text-anchor="middle">sent home</text><text class="s" x="254" y="130" text-anchor="middle">Migrants return</text><text class="s" x="254" y="148" text-anchor="middle">(brain circulation)</text><text class="s" x="170" y="204" text-anchor="middle">The balance depends on the case</text></svg>', alt:"Two boxes side by side. Losses: skilled people leave; clinics short of staff; skills unused abroad, called brain waste. Gains: more people train; money and ideas sent home; migrants return, called brain circulation. A note says the balance depends on the case.", cap:"Skilled emigration brings losses and gains for the country of origin."}
-    ]},
-    {h:"So is skilled emigration good or bad?", body:[
-      "So is skilled emigration good or bad for the country of origin? Researchers broadly agree that **it depends**. It depends on how many skilled people leave compared with those who stay. It depends on the sector: losing half of a small country’s surgeons is different from losing a share of a large country’s engineers. And it depends on whether migrants return or stay connected, and on policies in both countries.",
-      {ex:"A new paved road and a secondary school reach Riverbend. Over the next decade, more young people finish school, and more of them leave for the capital and abroad, not fewer: the start of a hump. Hana trains as a nurse, partly because she knows nurses can find work abroad. Three of her classmates emigrate; she and four others stay and staff the new district clinic. For Riverbend, is that brain drain or brain gain? The honest answer is: some of each.", label:"Riverbend"},
-      {h:"Your turn 3"},
-      "Compare two invented views. In your notes, write 3–5 sentences. Checklist: (1) state each view in one sentence; (2) name one piece of evidence that supports each; (3) say what you would need to know about this country to decide. A model answer is at the start of the next part.",
-      {ex:"A health minister: “Rich countries are taking our doctors. Every doctor who leaves is a loss we paid to train.”\n\nAn economist: “The chance to work abroad makes more young people train as doctors, and many come back with new skills.”", label:"Your turn 3: two views"}
-    ]},
-    {h:"Check Your turn 3", body:[
-      "**Answer to Your turn 3 (a model).** The minister sees skilled emigration as a loss of people the country paid to train. The economist sees a gain, because emigration chances raise training and some migrants return. Evidence for the minister: clinics in small countries can be left without staff. Evidence for the economist: the Philippine nursing study found many more nurses licensed. To decide, I would need to know how many doctors leave compared with how many are trained, and how many return."
-    ]},
-    {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["Skilled emigration is always a pure loss.","Studies find losses and gains. The balance depends on numbers, sector, returns and policies."],["Skilled emigration is always a gain.","Losing many of a small country’s doctors or nurses can harm health services."],["The WHO code bans health workers from moving.","It is voluntary and guides recruiters and governments. Health workers keep the right to move."],["A migrant in a low-skilled job has low skills.","Often their qualifications aren’t recognized: that is brain waste."]]}
-    ]},
-    {h:"Key terms", body:[
-      {terms:["brain-drain","brain-waste","brain-gain","brain-circulation","human-capital"]}
-    ]}
-   ],
-   try:[
-    {id:"e2u10-l4-x7", after:0, type:"mcq", q:"What is the **WHO Global Code of Practice on the International Recruitment of Health Personnel**?", options:[
-      {t:"A voluntary code on ethical recruitment of health workers (2010)", ok:true, why:"Right. The World Health Assembly adopted it in 2010; it promotes ethical recruitment and support for health systems with shortages. It is voluntary, not a treaty, and WHO publishes a list of countries with severe shortages from which active international recruitment is discouraged."},
-      {t:"A binding treaty that bans nurses and doctors from working abroad", why:"The Code doesn’t ban anyone from migrating; health workers keep the right to move. It guides recruiters and governments."},
-      {t:"A rule that only applies to doctors in Europe", why:"The Code is global and covers health personnel of all kinds."},
-      {t:"A 1951 agreement about refugee doctors", why:"It dates from 2010 and is about recruitment of health workers generally, not refugees."}
-    ]},
-    {id:"e2u10-l4-x4", after:3, type:"sort", q:"Is each situation an example of brain drain, brain gain (or circulation), or brain waste?", buckets:["Brain drain","Brain gain or circulation","Brain waste"], items:[
-      {t:"A small country loses most of its few specialist doctors to jobs abroad.", b:0, why:"Skilled people leaving faster than they can be replaced is the classic brain drain worry."},
-      {t:"Rural clinics lose nurses to foreign recruiters and can’t replace them.", b:0, why:"A loss of skilled workers that harms services at home: brain drain."},
-      {t:"The chance of work abroad leads more young people to train as nurses, and many stay.", b:1, why:"The incentive effect: migration prospects raise the stock of skills at home."},
-      {t:"Engineers who worked abroad return and start companies at home.", b:1, why:"Brain circulation: skills and contacts gained abroad come back."},
-      {t:"Migrant scientists keep working with universities back home.", b:1, why:"Knowledge and contacts flowing back, even without return, are part of the gain side."},
-      {t:"A trained surgeon works as a cleaner abroad because her qualification is not recognized.", b:2, why:"Her skills are unused in both countries: brain waste."},
-      {t:"A qualified teacher drives a taxi abroad while he waits for his certificate to be accepted.", b:2, why:"Skilled work lost while qualifications go unrecognized: brain waste."}
-    ]},
-    {id:"e2u10-l10-x1", after:3, type:"number", q:"In an invented country, 2,000 engineers emigrate over ten years. The chance of working abroad leads 3,500 more young people than before to qualify as engineers, and they stay. What is the **net change** in the number of engineers at home?", answer:1500, tol:0, unit:"engineers", why:"Extra engineers trained minus engineers who left: 3,500 − 2,000 = **+1,500**. Here the incentive effect is bigger than the loss, so the country gains engineers.", wrongs:[
-      {v:-2000, tol:0, why:"−2,000 counts only the engineers who left. Add the 3,500 extra engineers who trained because of the chance to work abroad."},
-      {v:5500, tol:0, why:"5,500 adds the two numbers. The 2,000 who left are a loss, so subtract them: 3,500 − 2,000."},
-      {v:-1500, tol:0, why:"The sign is the wrong way round: more engineers trained (3,500) than left (2,000), so the change is a gain of 1,500."}
-    ], hint2:"Extra trained − emigrated."},
-    {id:"e2u10-l4-x5", after:3, type:"match", q:"Match each researcher to the idea or finding. Some come from this lesson and some from the last one (Lesson 8).", pairs:[
-      ["Wilbur Zelinsky","The mobility transition: types of movement change as societies modernize","His 1971 hypothesis linked mobility to the demographic transition."],
-      ["Philip Martin","The term “migration hump” for a short-run rise in emigration with development and trade","He used it in the 1990s, writing about trade between Mexico and the United States."],
-      ["Michael Clemens","Emigration rises with income in poor countries, slows and later falls","His 2020 “Emigration Life Cycle” paper put the turning points at roughly PPP$5,000 and PPP$10,000."],
-      ["Schneiderheinze and Benček","Panel data showing emigration to the OECD falling as incomes rise","Their 2024 study challenged reading the cross-country hump as a within-country path."],
-      ["Abarcar and Theoharides","More nurses were licensed in the Philippines when US demand for nurses grew","Their 2024 study found about nine additional licensed nurses for each emigrant, with lower exam pass rates."]
-    ]},
-    {id:"e2u10-l4-x6", after:4, type:"spot", q:"Tap each claim in this opinion column that is **inaccurate or unsupported** by the research in this lesson and the last one (Lesson 8).", ask:"inaccurate or unsupported", parts:[
-      {t:"Sending more aid will quickly stop people from emigrating.", flag:true, why:"Unsupported. The hump suggests development can raise emigration at first in poor countries; even studies that find a fall over time describe slow effects."},
-      " ",
-      {t:"Across countries, emigration tends to be highest at middle incomes.", flag:false, why:"Accurate. That cross-country pattern is the migration hump."},
-      " ",
-      {t:"Skilled emigration is always pure loss for the country of origin.", flag:true, why:"Overstated. Evidence on incentive effects, remittances and circulation shows gains as well as losses; researchers say “it depends”."},
-      " ",
-      {t:"The WHO has a voluntary code on the ethical international recruitment of health workers.", flag:false, why:"Accurate. The World Health Assembly adopted it in 2010."},
-      " ",
-      {t:"Zelinsky’s model proves every country must follow the same five phases.", flag:true, why:"Inaccurate. It is a hypothesis based mostly on European history; critics stress that countries follow different paths."}
-    ]},
-   ],
-   apply:{
-    intro:"Weigh losses and gains for one real profession. Keep notes private unless you choose to share them.",
-    tasks:[
-     {t:"Weigh brain drain and brain gain for one profession", how:[
-       "Choose one skilled job (for example nursing, medicine, engineering or teaching) and one country or region.",
-       "List two possible losses and two possible gains from skilled emigration in that case, using the ideas in this lesson.",
-       "Write what evidence would help decide which side is bigger."
-     ], write:"Profession and place… Losses… Gains… Evidence that would help…"},
-     {t:"How long does recognition take?", how:[
-       "Choose one profession (for example nursing, teaching or engineering) and one country.",
-       "Find that country’s official page on recognizing a qualification from abroad. Note the steps, any exams, the cost and the time it says it takes. Note the page’s date.",
-       "Write one sentence on how these rules could cause brain waste, and one on why a country might keep them."
-     ], write:"Profession and country… Steps… Exams… Cost and time… Date of page… How this could cause brain waste… Why a country might keep the rules…"}
-    ],
-    proof:"A note with two things. First, a balanced list of losses and gains from skilled emigration in one profession. Second, the official steps to recognize a foreign qualification in one country, with the page’s date."
-   },
-   read:[
-    {book:"imis", where:"Chapter 19 “Migration and Development” (AKM Ahsan Ullah)", note:"Read it after this lesson for more on remittances, brain drain and the migration–development debate."}
-   ]
-  },
-
-  /* ===================== LESSON 10 · Gender and care ===================== */
-  {id:"e2u10-l5", title:"Gender, care and migration", minutes:70,
-   hook:{q:"Are women most of the world’s international migrants today?", options:["Yes, about three quarters","Yes, just over half","No, just under half","No, about a quarter"], answer:2, reveal:"**Just under half.** UN DESA counted women and girls as 48% of international migrants in mid-2024. Yet you may read about a “feminization of migration”. This lesson explains what that phrase does and doesn’t mean, how gender shapes who moves and why, and how care work links families across borders."},
-   goals:[
-     "Explain how gender shapes who migrates, why and how",
-     "Explain what the “feminization of migration” does and doesn’t mean, and calculate a share from counts",
-     "Describe global care chains and their critiques",
-     "Avoid two common stereotypes about women migrants"
-   ],
-   learn:[
-    {h:"Gender shapes who moves, how and why", body:[
-      {lead:"Ask who leaves a village, who stays, who decides and who looks after whom. You quickly find that gender is part of every answer."},
-      "[[gender|Gender]] means the social roles, expectations and power that societies attach to being a woman, a man or another gender (Social Science Primers, Unit 3). It shapes migration at every step. Who is expected to provide for a family, and who to care for it? Which jobs do recruiters offer to whom? Who controls the household’s money? And which visas and labor laws apply to which jobs?",
-      "Some examples:",
-      {list:[
-        "**Marriage and family.** In India’s census, marriage is the reason most women give for having moved, usually within the country.",
-        "**Gendered jobs.** Construction recruitment to the Gulf is overwhelmingly of men. Domestic and care work, there and in East Asia, Europe and the Americas, employs many women. They come from the Philippines, Indonesia, Sri Lanka, Ethiopia, Latin America and elsewhere. Many migrating nurses are women too (Lesson 9).",
-        "**Those who stay.** When men migrate, women who stay often run farms and households and make decisions they didn’t make before. Migration can change gender roles at home, though not always in the same direction."
-      ]},
-      "Gender research also challenged NELM’s picture of the united household (Lesson 4). Who decides that a daughter will go abroad, and who spends the money she sends? Researchers found that households are places of negotiation, and sometimes conflict, as well as cooperation.",
-      {warn:"Avoid two stereotypes: women migrants as passive followers of husbands, and women migrants as victims. Many women migrate on their own, as workers, students and family heads, and make bold decisions. Some face serious risks; both are true."},
-      {h:"Your turn 1"},
-      "In your notes, write which part of migration each fact is about: **who moves**, **which jobs**, **who decides**, or **who stays and cares**. (1) A recruiter offers building jobs only to men. (2) A grandmother looks after three grandchildren while their parents work abroad. (3) An uncle decides which daughter will go and controls the money she sends. (4) Most people who move for marriage within a country are women. The answer is at the start of the next part."
-    ]},
-    {h:"“Feminization” of migration, with nuance", body:[
-      "**Answer to Your turn 1.** (1) Which jobs. (2) Who stays and cares. (3) Who decides. (4) Who moves.",
-      "From the 1990s, books described a **[[feminisation-of-migration|feminization of migration]]** as one of the big trends of the age. An example is Stephen Castles and Mark Miller’s *The Age of Migration* (first edition 1993).",
-      "It does **not** mean that women suddenly became most international migrants. According to UN DESA, women and girls were just under half (48%) of all international migrants in mid-2024. Globally, the number of male migrants has recently grown faster than the number of women. This is mainly because of men moving for work to Northern Africa and Western Asia. In Europe, Northern America and Latin America and the Caribbean, their share has stayed at about half since 1990.",
-      "What researchers mean is mostly a change in **how** women migrate and in **who notices**. More women migrate independently as workers, often as the main earner for their family, in jobs such as care, domestic work and nursing. And the research field stopped treating migrants as men by default.",
-      {tip:"When you see “feminization of migration”, ask what the writer means. Is it women’s share of migrants, which has stayed close to half for decades? Or is it women’s growing role as independent labor migrants, the better-supported meaning?"},
-      {h:"Your turn 2"},
-      "Read these invented figures for one region. In 2000 it had 8.5 million international migrants, of whom 4.1 million were women and girls. In 2024 it had 13.2 million, of whom 6.0 million were women and girls. In your notes, work out the share of women and girls in each year, rounded to one decimal place. Then write one sentence: did the **number** of women rise? Did their **share** rise? The answer is at the start of the next part.",
-      "Use a calculator, or open the practice sheet. If it isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=4.1/8.5*100` and tap **Enter**. In A2 type `=6.0/13.2*100`. Tap **Back to the lesson** to return.",
-      {lab:"practice", t:"Formula Lab: Practice sheet"}
-    ]},
-    {h:"Global care chains", body:[
-      "**Answer to Your turn 2.** 2000: 4.1 ÷ 8.5 × 100 = **48.2%**. 2024: 6.0 ÷ 13.2 × 100 = **45.5%**. The number of women and girls rose by almost 2 million, but their share fell, because the number of men rose faster. A rising number and a rising share are different things.",
-      "The sociologist **Arlie Russell Hochschild** coined the term **[[global-care-chain|global care chain]]** in a 2000 essay, “Global Care Chains and Emotional Surplus Value”. She described a series of personal links between people across the globe based on the paid or unpaid work of caring.",
-      "Her example drew on the research of Rhacel Salazar Parreñas. Parreñas studied Filipina domestic workers in Rome and Los Angeles (*Servants of Globalization*, 2001). A woman migrates to care for a family’s children in a rich city. Her own children are cared for by a relative, or by a poorer woman she pays at home. That woman may in turn leave her own children with an older daughter. Hochschild argued that the benefits of this care are unequally shared.",
-      {ex:"In the rich city, Lina looks after two children so their parents can work long hours. In Riverbend, Nadia looks after Lina’s two children. Lina pays a neighbor’s teenage daughter to help Nadia with the farm. Three women, two countries, one chain of care, much of it unpaid or low-paid.", label:"Riverbend’s care chain"},
-      {fig:'<svg viewBox="0 0 340 296"><defs><marker id="e2u10-l5-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="8" y="8" width="324" height="72" rx="10" stroke-width="2"/><text x="170" y="32" text-anchor="middle">Rich city abroad</text><text class="s" x="170" y="52" text-anchor="middle">Lina cares for another family’s children</text><text class="s" x="170" y="68" text-anchor="middle">paid</text><path class="d-ink" d="M60 82L60 108" fill="none" stroke-width="2" marker-end="url(#e2u10-l5-a)"/><text class="s" x="74" y="100">her own children stay at home</text><rect class="d-sage" x="8" y="112" width="324" height="72" rx="10" stroke-width="2"/><text x="170" y="136" text-anchor="middle">Riverbend</text><text class="s" x="170" y="156" text-anchor="middle">Nadia cares for Lina’s children</text><text class="s" x="170" y="172" text-anchor="middle">unpaid</text><path class="d-ink" d="M60 186L60 212" fill="none" stroke-width="2" marker-end="url(#e2u10-l5-a)"/><text class="s" x="74" y="204">Nadia needs help on the farm</text><rect class="d-gold" x="8" y="216" width="324" height="72" rx="10" stroke-width="2"/><text x="170" y="240" text-anchor="middle">Riverbend</text><text class="s" x="170" y="260" text-anchor="middle">A neighbor’s daughter helps Nadia</text><text class="s" x="170" y="276" text-anchor="middle">paid a little</text></svg>', alt:"Three stacked boxes linked by arrows. Rich city abroad: Lina cares for another family’s children, paid. Arrow: her own children stay at home. Riverbend: Nadia cares for Lina’s children, unpaid. Arrow: Nadia needs help on the farm. Riverbend: a neighbor’s daughter helps Nadia, paid a little.", cap:"A global care chain: care passes from person to person across a border, much of it unpaid or low-paid."},
-      "Critics and later researchers broadened the idea. Eleonore Kofman and Parvati Raghuram argued that care chains are wider than mothers and nannies. They include nurses, care-home workers and teachers, and men as well as women. They also include care for older people as well as children. Others warned that focusing on “left-behind” children can make migrant mothers sound like bad mothers. They noted that fathers’ absence is rarely judged the same way.",
-      {h:"Your turn 3"},
-      "Map an invented care chain. In your notes, list each person, where they are, whom they care for, and whether they are paid. A model answer is at the start of the next part.",
-      {ex:"Amara works as a live-in carer for an elderly man in a rich city abroad. Back home, her husband works long hours, so her mother looks after their two children. Amara pays a neighbor to cook for her mother twice a week.", label:"Your turn 3: Amara’s chain (invented)"}
-    ]},
-    {h:"Check Your turn 3", body:[
-      "**Answer to Your turn 3 (a model).** (1) Amara, abroad: cares for an elderly man; paid. (2) Her mother, at home: cares for Amara’s children; unpaid. (3) The neighbor, at home: cooks for Amara’s mother; paid, probably little. The chain links three women in two countries, and it includes care for an older person, as Kofman and Raghuram stress. The husband’s role is small, which shows how gender shapes the chain."
-    ]},
-    {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["Women are now most of the world’s migrants.","UN DESA put women and girls at 48% in 2024. “Feminization” mostly means how women migrate, and that research now notices them."],["Women migrate only to follow husbands.","Many women migrate on their own, as workers, students and family heads."],["Women migrants are all victims.","Some face serious risks, but many make bold, independent decisions. Both are true."],["Care chains are only about nannies and mothers.","They include nurses, care homes, teachers, men, and care for older people."]]}
-    ]},
-    {h:"Key terms", body:[
-      {terms:["gender","feminisation-of-migration","global-care-chain"]}
-    ]}
-   ],
-   try:[
-    {id:"e2u10-l5-x10", after:0, type:"sort", q:"Is each statement a **stereotype** the lesson warns against, or **supported** by research?", buckets:["Stereotype","Supported by research"], items:[
-      {t:"Women migrants are passive followers of their husbands.", b:0, why:"A stereotype: many women migrate on their own as workers, students and family heads."},
-      {t:"Every woman who migrates is a victim.", b:0, why:"A stereotype: some face serious risks, but many make bold, independent decisions."},
-      {t:"Recruitment for construction work in the Gulf is overwhelmingly of men.", b:1, why:"Supported: jobs are often gendered, and these jobs mostly go to men."},
-      {t:"When men migrate, women who stay often take on new decisions at home.", b:1, why:"Supported: migration can change gender roles at home, though not always in the same direction."},
-      {t:"Marriage is a common reason women give for moving within India.", b:1, why:"Supported: in India’s census, marriage is the reason most women give for having moved."}
-    ]},
-    {id:"e2u10-l5-x11", after:0, type:"mcq", q:"How did gender research change the picture of the household in the new economics of labor migration (NELM)?", options:[
-      {t:"It showed households as places of negotiation and conflict, not only cooperation.", ok:true, why:"Right. Researchers asked who decides that a daughter goes abroad and who spends the money she sends."},
-      {t:"It showed that households never make migration decisions; individuals always decide alone.", why:"Households often do decide. The point is that members can disagree and have unequal power."},
-      {t:"It proved that households always agree.", why:"It showed the opposite: households are not always united teams."},
-      {t:"It showed that only men send remittances.", why:"Women send remittances too, often as the main earner for their family."}
-    ]},
-    {id:"e2u10-l5-x9", after:1, type:"number", q:"An invented country has 2.5 million immigrants, of whom 1.3 million are women and girls. What percentage are women and girls? Round to the nearest whole number.", answer:52, tol:0.5, unit:"%", why:"1.3 ÷ 2.5 × 100 = **52%**. In this country, women and girls are just over half of immigrants, above the world figure of 48%.", wrongs:[
-      {v:48, tol:0.5, why:"48% is the world figure from UN DESA for 2024. Work out this country’s share: 1.3 ÷ 2.5 × 100."},
-      {v:192, tol:1, why:"192 is 2.5 ÷ 1.3 × 100: the division is upside down. Divide women and girls by all immigrants."},
-      {v:1.3, tol:0.01, why:"1.3 is the number of women and girls in millions, not a percentage. Divide by 2.5 and multiply by 100."}
-    ], hint2:"Women and girls ÷ all immigrants × 100."},
-    {id:"e2u10-l5-x1", after:1, type:"mcq", q:"Which statement about women in international migration is best supported by the UN DESA figures for 2024?", options:[
-      {t:"Women and girls were just under half of all migrants.", ok:true, why:"Right. UN DESA reports 48% women and girls among international migrants in 2024, with male migration growing faster, mainly to Northern Africa and Western Asia."},
-      {t:"Women are now a large majority of international migrants.", why:"Not according to UN DESA: women and girls were 48% in 2024. “Feminization” mostly refers to how women migrate, not a majority."},
-      {t:"Women migrate almost only as wives following husbands.", why:"Many women migrate on their own as workers, students and family heads. This change is what “feminization” usually describes."},
-      {t:"Women’s share of international migrants has doubled since 1990.", why:"It has stayed close to half for decades; it hasn’t doubled."}
-    ]},
-    {id:"e2u10-l5-x2", after:2, type:"mcq", q:"Priya works abroad as a nurse in a care home. Her mother looks after Priya’s son at home, and pays a neighbor to help with the cooking. Which concept fits best?", options:[
-      {t:"A global care chain", ok:true, why:"Right. Care work passes along a chain of people across borders: Priya cares abroad, her mother cares at home, and a neighbor is paid to help. Kofman and Raghuram stress that chains include nurses and care homes, not only nannies."},
-      {t:"Brain gain", why:"Brain gain is about skills increasing at home because of migration prospects. This scenario is about who provides care, and where."},
-      {t:"Step migration", why:"Step migration is moving in stages, village to town to city. This scenario is about who provides care, and where."},
-      {t:"Relative deprivation", why:"Relative deprivation is feeling poorer than neighbors. This scenario is about who cares for whom."}
-    ]},
-   ],
-   apply:{
-    intro:"Look at gender in real figures and real families. Keep your notes private unless you choose to share them. Only talk to someone who agrees, who can skip any question, and do not record anyone unless they consent.",
-    tasks:[
-     {t:"Women and men in one country’s migration figures", how:[
-       "Open the Migration Data Portal (migrationdataportal.org) or UN DESA’s International Migrant Stock pages. Choose one country.",
-       "Note the share of women and girls among its immigrants, with the year and source. If you can, note the share for an earlier year too.",
-       "Write one sentence: did the share change? Then write what the share alone can’t tell you, for example which jobs women and men do."
-     ], write:"Country… Share of women and girls… Year and source… Earlier share (if found)… What the share can’t tell me…"},
-     {t:"Map a care chain (optional, with consent)", how:[
-       "Map who cares for whom when someone moves for work. Do this with a friend or family member who agrees to talk about it, or use a family from a novel, film or documentary.",
-       "Draw the chain: who does paid care, who does unpaid care, and where each person is.",
-       "Note how gender shapes the chain, and one way it could be organized differently."
-     ], write:"The family (real with consent, or fictional)… The chain… Paid and unpaid care… How gender shapes it…"},
-    ],
-    proof:"A note with two things. First, one country’s share of women and girls among its immigrants, with the source and year. Second, a care chain map, either fictional or shared with consent, with how gender shapes it."
-   },
-   read:[
-    {book:"imis", where:"Chapter 18 “Gender and Migration” (Eleonore Kofman and Parvati Raghuram)", note:"Read it after this lesson for a fuller account of gender, care and social reproduction in migration."}
-   ]
-  },
-  /* ===================== LESSON 11 · Environment and climate ===================== */
-  {id:"e2u10-l11", title:"Environment, climate and mobility", minutes:50,
-   hook:{q:"Is “climate refugee” a legal status under the 1951 Refugee Convention?", options:["Yes, it has been since 1951","Yes, it was added by the Paris Agreement in 2015","No, the Convention’s reasons do not include it","Only for people from small island states"], answer:2, reveal:"**No.** The 1951 Convention protects people outside their country who fear persecution. The persecution must be for reasons of race, religion, nationality, membership of a particular social group or political opinion. Environmental change isn’t on that list. So “climate refugee” is not a legal category, even though the phrase is common in the news. Some people fleeing disasters may still qualify, for example where persecution or conflict is also involved. And most people who move because of environmental change stay inside their own country. This lesson explains how environmental change shapes movement, and what protection exists."},
-   goals:[
-     "Explain how environmental change shapes mobility, and why most of it is internal",
-     "Read displacement figures, and explain why they count movements, not people",
-     "Explain why “climate refugee” is not a legal category, and what protection exists",
-     "Explain what planned relocation is and why consultation matters"
-   ],
-   learn:[
-    {h:"Environment and climate: how they shape movement", body:[
-      "Droughts, floods, storms, rising seas, land degradation and heat all affect where people can live and work. **[[environmental-migration|Environmental migration]]** is IOM’s term for people moving, temporarily or permanently, within their country or abroad. The main reason is that sudden or gradual changes in the environment harm their lives or living conditions. **[[climate-mobility|Climate mobility]]** is a broad umbrella for movement linked to climate change.",
-      "Three points matter most:",
-      {list:[
-        "**Environment rarely acts alone.** A drought becomes a reason to move when it combines with poverty, debt, lack of irrigation, insecure land rights or conflict. It is one driver among several.",
-        "**Most movement is internal and short-distance.** People usually move to a nearby town or region, often temporarily. The Internal Displacement Monitoring Centre (IDMC) counted 29.9 million internal displacements caused by disasters in 2025, most of them from storms (GRID 2026). That figure counts movements, so one person displaced twice counts twice.",
-        "**Some can’t move at all.** The UK government’s Foresight report (2011) warned of **[[trapped-population|trapped populations]]**. These are people too poor or too constrained to leave places that are becoming more dangerous. This is involuntary immobility again (Lesson 7)."
-      ]},
-      {fig:'<svg viewBox="0 0 340 236"><defs><marker id="e2u10-l11-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-panel" x="4" y="4" width="332" height="118" rx="12" stroke-width="1.5"/><rect class="d-rose" x="12" y="12" width="154" height="46" rx="8" stroke-width="2"/><text x="89" y="40" text-anchor="middle">Drought or flood</text><rect class="d-gold" x="174" y="12" width="154" height="46" rx="8" stroke-width="2"/><text x="251" y="40" text-anchor="middle">Poverty and debt</text><rect class="d-sage" x="12" y="66" width="154" height="46" rx="8" stroke-width="2"/><text x="89" y="94" text-anchor="middle">Land and water</text><rect class="d-lup" x="174" y="66" width="154" height="46" rx="8" stroke-width="2"/><text x="251" y="94" text-anchor="middle">Conflict, contacts</text><path class="d-ink" d="M170 124L170 156" fill="none" stroke-width="2" marker-end="url(#e2u10-l11-a)"/><rect class="d-panel" x="30" y="160" width="280" height="48" rx="10" stroke-width="2"/><text x="170" y="189" text-anchor="middle">Move nearby, go far, or stay</text><text class="s" x="170" y="228" text-anchor="middle">The environment is one driver among several</text></svg>', alt:"Four boxes grouped together: drought or flood; poverty and debt; land and water; conflict, contacts. One arrow leads from the group to a box that reads move nearby, go far, or stay. A note says the environment is one driver among several.", cap:"Environmental change shapes movement together with other conditions."},
-      "Some people do move across borders after disasters, and low-lying atolls face very serious long-term threats. But the picture of huge waves of “climate refugees” crossing oceans is misleading. Most climate-related mobility happens close to home.",
-      {h:"Your turn 1"},
-      "IDMC counted 29.9 million disaster displacements in 2025, and storms caused about 60% of them. In your notes, work out roughly how many displacements storms caused, in millions, rounded to one decimal place. Then write one sentence: why is this number **not** the number of people who had to leave home? The answer is at the start of the next part.",
-      "Use a calculator, or open the practice sheet. If it isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=29.9*0.6` and tap **Enter**. Tap **Back to the lesson** to return.",
-      {lab:"practice", t:"Formula Lab: Practice sheet"}
-    ]},
-    {h:"Why “climate refugee” isn’t a legal category", body:[
-      "**Answer to Your turn 1.** 29.9 × 0.6 = about **17.9 million** displacements caused by storms. It isn’t the number of people, because the figure counts movements: one person forced to leave twice in a year counts twice.",
-      "A [[refugee]] under the [[refugee-convention|1951 Refugee Convention]] is a person outside their country who has a well-founded fear of being persecuted. The reasons must be race, religion, nationality, membership of a particular social group or political opinion. Environmental change isn’t one of those reasons, and a flood or drought is not usually persecution. That is why the Migration Data Portal calls “climate refugee” “not a legally valid term”. This definition is all you need here. Unit 26 looks at refugee law in detail. Agencies prefer phrases such as “people displaced in the context of disasters and climate change”.",
-      "That doesn’t mean such people have no protection. Some may qualify as refugees where a disaster combines with persecution or conflict. Regional definitions are wider. The [[oau-refugee-convention|1969 OAU Convention]] in Africa and the [[cartagena-declaration|1984 Cartagena Declaration]] in Latin America include events that seriously disturb public order. (OAU stands for the Organization of African Unity, now the African Union.) Some lawyers argue that this can cover some disaster situations. Human rights law also limits returning people to serious harm.",
-      "In 2020 the UN Human Rights Committee published its views on the case of Ioane Teitiota, a man from Kiribati. New Zealand had returned him home. The Committee found that New Zealand hadn’t violated his right to life in his case. But it added a warning. Without strong national and international action, it said, the effects of climate change could expose people to rights violations that would make sending them back unlawful.",
-      {h:"Your turn 2"},
-      "Rewrite this invented headline so that it is accurate. In your notes, write the new headline and one sentence on what you changed and why. Checklist: (1) don’t use a legal term that doesn’t apply; (2) say where people went, if the story says; (3) keep it short. A model answer is at the start of the next part.",
-      {ex:"“Thousands of climate refugees flee floods in the north”\n(The story says most families moved to relatives in a nearby city in the same country.)", label:"Your turn 2: a headline"}
-    ]},
-    {h:"Moving whole communities, and new pathways", body:[
-      "**Answer to Your turn 2 (a model).** “Floods force thousands from their homes in the north; most stay with relatives in a nearby city.” I removed “climate refugees”, because it isn’t a legal category and the people didn’t leave their country. I added where most of them went.",
-      "The Falepili Union treaty between Australia and Tuvalu was signed in 2023 and has been in force since August 2024. Under it, a ballot offers Tuvaluans a pathway to permanent residence in Australia. The first ballot, in 2025, offered up to 280 places, and a second ballot for up to 280 places ran in May and June 2026.",
-      "**[[planned-relocation|Planned relocation]]** is the organized move of a whole community, usually as a last resort. In 2014 the village of Vunidogoloa in Fiji moved about two kilometers inland and uphill. Seawalls had failed to stop erosion and saltwater. In 2018 Fiji adopted national Planned Relocation Guidelines. Researchers have documented hundreds of planned relocations around the world. If they are done badly, they can break communities apart. So consultation and consent matter.",
-      {h:"Your turn 3"},
-      "Compare two invented views about a coastal village that is losing land to the sea. In your notes, write 3–5 sentences. Checklist: (1) state what each side wants; (2) give one reason each side has; (3) say what a fair process would include. A model answer is at the start of the next part.",
-      {ex:"A village elder: “Our ancestors are buried here. We want a stronger seawall, not a new village.”\n\nA government engineer: “Seawalls here have failed twice. Moving the village inland is the only safe long-term option.”", label:"Your turn 3: two views"}
-    ]},
-    {h:"Check Your turn 3", body:[
-      "**Answer to Your turn 3 (a model).** The elder wants to stay and protect the village; the engineer wants to move it inland. The elder’s reason is the community’s ties to the land and its ancestors. The engineer’s reason is that seawalls have failed. A fair process would include real consultation, the community’s consent, and help to keep the community together at the new site. Fiji’s guidelines and research on planned relocation stress these points."
-    ]},
-    {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["Climate change will send huge waves of refugees across oceans.","Most climate-related movement is internal and short-distance."],["“Climate refugee” is a legal status.","Environmental change isn’t a ground in the 1951 Convention. Other protection may apply."],["Everyone in danger leaves.","Some people are too poor or constrained to move: trapped populations."],["Environment alone decides who moves.","It combines with poverty, land rights, debt and conflict."]]}
-    ]},
-    {h:"Key terms", body:[
-      {terms:["environmental-migration","climate-mobility","trapped-population","planned-relocation","refugee-convention"]}
-    ]}
-   ],
-   try:[
-    {id:"e2u10-l11-x1", after:0, type:"number", q:"An invented country records 400,000 disaster displacements in one year. Researchers find that about 100,000 people were each displaced twice. Every other displacement was a different person displaced only once. About how many **different people** were displaced?", answer:300000, tol:0, unit:"people", why:"The 100,000 people displaced twice account for 200,000 displacements. The other 400,000 − 200,000 = 200,000 displacements are people displaced once. People: 100,000 + 200,000 = **300,000**. Displacement figures count movements, so they can be higher than the number of people.", wrongs:[
-      {v:400000, tol:0, why:"400,000 is the number of displacements (movements), not people. People displaced twice are counted twice."},
-      {v:500000, tol:0, why:"500,000 adds the 100,000 people displaced twice to the 400,000 displacements. They are already counted in the 400,000 (twice each)."},
-      {v:200000, tol:0, why:"200,000 is only the people displaced once. Add the 100,000 people displaced twice."}
-    ], hint2:"People displaced twice account for two displacements each."},
-    {id:"e2u10-l5-x5", after:0, type:"mcq", q:"Riverbend suffers a severe drought. Based on research on environmental mobility, which outcome is **most likely**?", options:[
-      {t:"Some people move, mostly nearby and often temporarily.", ok:true, why:"Right. Some of the poorest can’t move at all. Most environment-related movement is internal and short-distance, environmental stress combines with other drivers, and some people are trapped."},
-      {t:"The whole village emigrates to another continent within weeks.", why:"Long-distance international moves are the exception. Most people move nearby, if they move."},
-      {t:"Nobody moves, because the environment never affects migration.", why:"Environmental change clearly affects mobility, usually alongside other factors."},
-      {t:"Everyone who leaves becomes a refugee under the 1951 Convention.", why:"A drought isn’t a Convention ground, and people who stay in their own country can’t be Convention refugees."}
-    ]},
-    {id:"e2u10-l5-x4", after:1, type:"mcq", q:"A headline says: “Thousands of climate refugees granted refugee status under the 1951 Convention because of rising seas.” What is the main problem with it?", options:[
-      {t:"The 1951 Convention doesn’t list environmental reasons.", ok:true, why:"Right. Rising seas alone don’t make someone a refugee under it, and “climate refugee” isn’t a legal category. Some people displaced in such contexts may qualify for other reasons, such as persecution or conflict. Others may get other forms of protection. But this is not because of rising seas alone."},
-      {t:"Nothing: the Paris Agreement added climate refugees to the Convention.", why:"The Paris Agreement didn’t change the refugee definition."},
-      {t:"The problem is only the number; the legal claim is correct.", why:"The legal claim is the problem: environmental change isn’t a Convention ground."},
-      {t:"Only internally displaced people can be refugees.", why:"The opposite: a refugee under the Convention must be outside their country. People displaced within their country are IDPs."}
-    ]},
-    {id:"e2u10-l11-x3", after:1, type:"mcq", q:"What did the UN Human Rights Committee decide in Ioane Teitiota’s case (2020)?", options:[
-      {t:"No violation in his case, but climate effects could make some future returns unlawful.", ok:true, why:"Right. New Zealand hadn’t violated his right to life. The Committee rejected his complaint, but warned that without strong action, climate change could expose people to rights violations that would make sending them back unlawful."},
-      {t:"He was a refugee under the 1951 Convention because of rising seas, so New Zealand had to let him stay.", why:"The Committee didn’t say that. Environmental change isn’t a Convention ground."},
-      {t:"New Zealand must accept everyone from Kiribati.", why:"The Committee made no such ruling. It looked only at his case."},
-      {t:"Climate change can never affect whether a return is lawful.", why:"The Committee said the opposite: in the future it could."}
-    ]},
-    {id:"e2u10-l11-x2", after:2, type:"match", q:"Match each term to the example that shows it.", pairs:[
-      ["Planned relocation","Vunidogoloa in Fiji moved inland and uphill in 2014 after seawalls failed","An organized move of a whole community, usually as a last resort."],
-      ["Trapped population","The poorest farmers stay in a drying district because they can’t afford to leave","People too poor or constrained to leave a place that is becoming dangerous."],
-      ["A new legal pathway","A treaty ballot offers Tuvaluans permanent residence in Australia","The Falepili Union treaty created a pathway through a yearly ballot."],
-      ["Human rights limits on return","A UN committee warns that climate effects could one day make returning someone unlawful","The UN Human Rights Committee said this in the Teitiota case (2020)."]
-    ]},
-   ],
-   apply:{
-    intro:"Look at real displacement data for one place. Keep notes private unless you choose to share them.",
-    tasks:[
-     {t:"One disaster, in the data", how:[
-       "Choose one country you know. Open IDMC’s country pages (internal-displacement.org) and find its disaster displacement figure for a recent year. Note the year.",
-       "Note what kind of hazard caused most displacements (for example floods or storms).",
-       "Write two sentences: were these moves mostly within the country? What does the figure not tell you, for example how long people stayed away?"
-     ], write:"Country… Year… Disaster displacements… Main hazard… Within the country?… What the figure doesn’t tell me…"}
-    ],
-    proof:"One country’s disaster displacement figure with its year and main hazard, and two sentences on what the figure does and doesn’t show."
-   },
-   read:[
-    {book:"wmr", where:"Chapter 1 “Report overview: migration during a time of increasing disruption and distortion”", note:"IOM’s 2026 overview, which includes displacement linked to disasters and climate change."}
-   ]
-  },
-  /* ===================== LESSON 12 · Trafficking and smuggling ===================== */
-  {id:"e2u10-l12", title:"Trafficking and smuggling, and every lens together", minutes:65,
-   hook:{q:"A man pays someone to help him cross a border without papers. On arrival he is free to go wherever he likes. Under the international definitions, what has the helper done?", options:["Human trafficking","Migrant smuggling","Nothing illegal","Both trafficking and smuggling"], answer:1, reveal:"**Migrant smuggling.** Arranging someone’s illegal entry into a country for money is smuggling. It becomes trafficking only if people are exploited, for example held and forced to work. This lesson explains the legal difference, and then brings all the lenses of this unit together."},
-   goals:[
-     "Break a case into the three elements of trafficking: act, means and purpose",
-     "Tell human trafficking from migrant smuggling using the two 2000 Palermo Protocols",
-     "Explain how smuggling can turn into trafficking",
-     "Explain one move with several lenses from this unit"
-   ],
-   learn:[
-    {h:"Trafficking: act, means and purpose", body:[
-      "Trafficking and smuggling are different crimes. They are defined in two protocols that the UN General Assembly adopted on November 15, 2000, together with the UN Convention against Transnational Organized Crime. These are often called the **Palermo Protocols**.",
-      "**[[human-trafficking|Trafficking in persons]]** has three elements. The first is an **act**: recruiting, transporting, transferring, harboring or receiving people. The second is a **means**: threat or use of force or other coercion, abduction, fraud, deception, abuse of power or of a position of vulnerability, or payments to someone who controls the person. The third is a **purpose**, which is **exploitation**. Examples are sexual exploitation, forced labor, slavery or the removal of organs.",
-      {fig:'<svg viewBox="0 0 340 412"><defs><marker id="e2u10-l5-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-panel" x="4" y="4" width="332" height="236" rx="12" stroke-width="1.5"/><text x="170" y="28" text-anchor="middle">Human trafficking</text><rect class="d-rose" x="12" y="42" width="94" height="132" rx="8" stroke-width="2"/><text x="59" y="64" text-anchor="middle">Act</text><text class="s" x="59" y="86" text-anchor="middle">recruit,</text><text class="s" x="59" y="102" text-anchor="middle">transport,</text><text class="s" x="59" y="118" text-anchor="middle">transfer,</text><text class="s" x="59" y="134" text-anchor="middle">harbor or</text><text class="s" x="59" y="150" text-anchor="middle">receive</text><rect class="d-gold" x="123" y="42" width="94" height="132" rx="8" stroke-width="2"/><text x="170" y="64" text-anchor="middle">Means</text><text class="s" x="170" y="86" text-anchor="middle">force,</text><text class="s" x="170" y="102" text-anchor="middle">coercion,</text><text class="s" x="170" y="118" text-anchor="middle">fraud,</text><text class="s" x="170" y="134" text-anchor="middle">deception,</text><text class="s" x="170" y="150" text-anchor="middle">abuse of</text><text class="s" x="170" y="166" text-anchor="middle">vulnerability</text><rect class="d-lup" x="234" y="42" width="94" height="132" rx="8" stroke-width="2"/><text x="281" y="64" text-anchor="middle">Purpose</text><text class="s" x="281" y="102" text-anchor="middle">exploitation</text><path class="d-ink" d="M106 108L121 108" fill="none" stroke-width="2" marker-end="url(#e2u10-l5-a)"/><path class="d-ink" d="M217 108L232 108" fill="none" stroke-width="2" marker-end="url(#e2u10-l5-a)"/><text class="s" x="170" y="198" text-anchor="middle">For children, no “means” is needed</text><text class="s" x="170" y="218" text-anchor="middle">Can happen inside one country</text><rect class="d-panel" x="4" y="252" width="332" height="156" rx="12" stroke-width="1.5"/><text x="170" y="276" text-anchor="middle">Migrant smuggling</text><rect class="d-sage" x="12" y="288" width="316" height="62" rx="8" stroke-width="2"/><text class="s" x="170" y="310" text-anchor="middle">Procuring someone’s illegal entry into a</text><text class="s" x="170" y="326" text-anchor="middle">country they aren’t a national or resident of,</text><text class="s" x="170" y="342" text-anchor="middle">for a financial or other material benefit</text><text class="s" x="170" y="374" text-anchor="middle">Always crosses a border</text><text class="s" x="170" y="394" text-anchor="middle">Not defined by exploitation</text></svg>', alt:"Two panels. Human trafficking: three boxes linked by arrows. Act: recruit, transport, transfer, harbor or receive. Means: force, coercion, fraud, deception, abuse of vulnerability. Purpose: exploitation. Notes: for children, no means is needed; can happen inside one country. Migrant smuggling: procuring someone’s illegal entry into a country they aren’t a national or resident of, for a financial or other material benefit. Notes: always crosses a border; not defined by exploitation.", cap:"The two Palermo Protocols (2000) define trafficking by act, means and purpose, and smuggling by illegal entry for profit."},
-      "Where any of those means is used, the victim’s **consent** to the intended exploitation is irrelevant. For **children** (anyone under 18), no means is needed at all: recruiting or moving a child for exploitation is trafficking. And trafficking **doesn’t require crossing a border**; it can happen entirely inside one country.",
-      {h:"Your turn 1"},
-      "In your notes, write the act, the means and the purpose in this invented case. Is it trafficking? Does it matter that no border was crossed? The answer is at the start of the next part.",
-      {ex:"A man offers teenage boys from a poor district paid work on fishing boats. He takes them to a port in the same country, takes their phones and makes them work for no pay.", label:"Your turn 1: the case"}
-    ]},
-    {h:"Smuggling: illegal entry for profit", body:[
-      "**Answer to Your turn 1.** Act: recruiting and transporting the boys. Means: deception (a false promise of paid work), and control by taking their phones. Purpose: exploitation through forced labor. It is trafficking. No border is needed, and because the boys are under 18, no means would even be needed.",
-      "The Smuggling Protocol defines **[[migrant-smuggling|migrant smuggling]]** as procuring someone’s illegal entry into a country of which they are not a national or permanent resident. The smuggler does it to obtain a financial or other material benefit. It always involves crossing a border, and the migrant usually agrees to it. The Protocol says migrants shall not become liable to criminal prosecution **under the Protocol** for having been smuggled. It asks states to protect smuggled migrants’ rights, including the right to life.",
-      {table:[["","Trafficking","Smuggling"],["Core of the crime","Exploiting a person","Procuring illegal entry for profit"],["Border crossing","Not required","Always"],["Consent","Irrelevant if means are used; never relevant for children","The migrant usually agrees"]]},
-      {h:"Your turn 2"},
-      "In your notes, write **trafficking**, **smuggling**, **both** or **neither** for each invented case, with a few words on why. (1) A woman pays a driver to take her across a border at night; he leaves her in the next town. (2) A woman is promised a hotel job abroad, travels on a real visa, and is then locked in and forced to work. (3) A man is driven across a border without papers for a fee, then held in a house until his family pays more. (4) A student flies abroad with a valid study visa. The answer is at the start of the next part."
-    ]},
-    {h:"When smuggling becomes trafficking", body:[
-      "**Answer to Your turn 2.** (1) Smuggling: illegal entry for payment, then she is free. (2) Trafficking: deception and force for exploitation; the legal entry doesn’t change that. (3) Both: smuggling, then holding him to extract more money and control him. (4) Neither: a legal move.",
-      "The two can overlap. A journey that starts as smuggling can turn into trafficking. This happens if, on arrival, people are held, deceived or forced to work off an inflated debt. Neither protocol changes the right to seek asylum. The Trafficking Protocol states that it doesn’t affect states’ obligations under international law, including the principle of [[non-refoulement]]. This principle says that no one may be sent back to a place where they would face persecution or other serious harm. Unit 26 covers it in detail; you don’t need more for this lesson.",
-      {warn:"Don’t call a person “illegal”, and don’t assume every irregular migrant was trafficked or every smuggled migrant is a criminal. Use the precise term. If you or someone you know may be in danger, contact local emergency services or a trusted support organization."},
-    ]},
-    {h:"Riverbend through every lens", body:[
-      "Each lens in this unit is true to part of Riverbend’s story; none tells all of it. Here are the first five lenses, from the opening lessons of the unit.",
-      {table:[["Lens","What it sees in Riverbend","What it can miss"],["Ravenstein and Lee","Sami’s short, step-by-step move; pluses and minuses","How factors combine; why Omar can’t go"],["Neoclassical","Wage gaps and expected income","Families, states, networks"],["NELM","Lina’s move as family risk-spreading","Conflict and power inside the family"],["Dual labor market","Demand for care workers abroad","Why Riverbend, and not elsewhere"],["Historical-structural","Land sold to an export farm; old colonial ties","People’s own choices"]]}
-    ]},
-    {h:"Four more lenses, and combining them", body:[
-      "The later lessons added four more lenses.",
-      {table:[["Lens","What it sees in Riverbend","What it can miss"],["Networks and systems","Rosa’s help; the chain that follows","Why flows slow or stop"],["Aspirations and capabilities","Who wants to go, who can, who stays","Moves that are partly chosen, partly forced"],["Gender and care","Lina’s care chain; Nadia’s unpaid work","Needs other lenses for causes"],["Environment","Droughts as one driver among many","Why one family leaves in a drought and another stays"]]},
-      {key:"Good explanations of migration combine lenses. They show people with hopes and abilities, inside families and networks. And they show how labor markets, history, gender, environment and the law shape those people."}
-    ]},
-    {h:"Use the lenses on Hana", body:[
-      {h:"Your turn 3"},
-      "Explain Hana’s move with three lenses from this unit. In your notes, write 3–5 sentences. Checklist: (1) use three different lenses and name each one; (2) give one fact from her story for each lens; (3) end with one sentence on what combining them shows. A model answer is at the start of the next part.",
-      {ex:"Hana trained as a nurse in the capital and has worked at the district clinic for three years. Now she has an offer from a hospital abroad that recruits nurses. Her family helped pay her fees and expects her to send money home. Two classmates already work at the same hospital and have offered her a room.", label:"Your turn 3: Hana (invented)"}
-    ]},
-    {h:"Check Your turn 3", body:[
-      "**Answer to Your turn 3 (a model).** Dual labor market: the hospital abroad recruits nurses, so there is demand at the destination. NELM: her family invested in her training and expects remittances, so the move is a family strategy. Networks: two classmates offer her a room and inside knowledge, which lowers her costs and risks. Combining the lenses shows that the job, the family and the friends all had to be in place; any one alone wouldn’t explain the move."
-    ]},
-    {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["Trafficking and smuggling are the same crime.","Trafficking is about exploiting a person; smuggling is about illegal entry for profit."],["Trafficking always crosses a border.","It can happen entirely inside one country."],["A person who agreed to the journey can’t be trafficked.","Consent doesn’t count where force, deception or abuse of vulnerability is used, and never for children."],["Smuggled migrants are criminals under the Protocol.","The Smuggling Protocol says migrants shall not be prosecuted under it for having been smuggled."]]}
-    ]},
-    {h:"Key terms", body:[
-      {terms:["human-trafficking","migrant-smuggling","non-refoulement"]}
-    ]}
-   ],
-   try:[
-    {id:"e2u10-l12-x1", after:0, type:"mcq", q:"An adult woman answers an advertisement for restaurant work in a city in her own country. On arrival, her employer takes her ID card and forces her to work long hours for no pay. Under the Trafficking Protocol, is this trafficking?", options:[
-      {t:"Yes: there is an act, a means (deception and control) and a purpose (exploitation).", ok:true, why:"Right. Recruiting her is the act, the false job offer and taking her ID are means, and forced labor is the purpose. No border is needed."},
-      {t:"No: she crossed no border.", why:"Trafficking can happen entirely inside one country."},
-      {t:"No: she agreed to take the job.", why:"She agreed to a real restaurant job, not to forced labor. Where deception is used, consent to the exploitation doesn’t count."},
-      {t:"No: trafficking only applies to children.", why:"Trafficking applies to adults too. For children, no means is needed; for adults, a means such as deception is needed, and here there is one."}
-    ]},
-    {id:"e2u10-l5-x3", after:1, type:"sort", q:"Under the two 2000 Palermo Protocols, is each statement true of **trafficking** (not smuggling) or of **smuggling** (not trafficking)?", buckets:["Trafficking","Smuggling"], items:[
-      {t:"It can happen entirely inside one country.", b:0, why:"Trafficking doesn’t require crossing a border."},
-      {t:"It always involves crossing an international border.", b:1, why:"Smuggling is defined around illegal entry into another country."},
-      {t:"Its purpose is always exploitation.", b:0, why:"Exploitation is the purpose element of trafficking."},
-      {t:"It is defined as procuring someone’s illegal entry in order to get money or another material benefit.", b:1, why:"That is the Smuggling Protocol’s definition."},
-      {t:"For a child, it applies even if no force, fraud or deception was used.", b:0, why:"Under the Trafficking Protocol, no means is needed when the victim is under 18."},
-      {t:"Exploitation is not part of its legal definition.", b:1, why:"The Smuggling Protocol defines smuggling by illegal entry for profit. Trafficking, by contrast, always has exploitation as its purpose."},
-      {t:"Its protocol says migrants shall not be prosecuted under it for having been its object.", b:1, why:"That is Article 5 of the Smuggling Protocol. (Other rules protect trafficking victims, but this wording is the Smuggling Protocol’s.)"}
-    ]},
-    {id:"e2u10-l5-x8", after:2, type:"explain", q:"Explain the difference between migrant smuggling and human trafficking under the 2000 Palermo Protocols. Also explain how a journey that starts as smuggling could become trafficking.", size:"4–5 sentences", model:"Migrant smuggling is procuring someone’s illegal entry into a country where they are not a national or permanent resident, for a financial or other material benefit. It always involves crossing a border, and the migrant usually agrees. Trafficking is about exploiting a person. It has three elements. The first is an act, such as recruiting or transporting. The second is a means, such as force, deception or abuse of vulnerability. The third is a purpose of exploitation. It needs no border crossing, and where those means are used, consent is irrelevant. A smuggling journey becomes trafficking if, on arrival, people are held, deceived or forced to work off an inflated debt.", points:["Defines smuggling as procuring illegal entry for profit, always across a border", "Gives the three elements of trafficking (act, means, purpose)", "Notes that trafficking needs no border and consent is irrelevant when the means are used", "Explains how smuggling can turn into trafficking"]},
-    {id:"e2u10-l5-x6", after:4, type:"match", q:"Match each lens to what it notices most in Riverbend.", pairs:[
-      ["NELM","Lina’s family planned her move to protect itself from failed harvests","The household spreading risk is NELM’s focus."],
-      ["Dual labor market","Families in the rich city need care workers that local workers rarely become","Demand for low-status jobs at the destination is Piore’s focus."],
-      ["Networks","Rosa found Lina her first job and room","Personal ties lowering costs and risks are network theory’s focus."],
-      ["Aspirations and capabilities","Omar wants to go but can’t; Nadia could go but stays","Wanting and being able, including staying, are de Haas’s focus."],
-      ["Gender and care","Nadia looks after Lina’s children while Lina cares for others’ children","Care chains and gendered roles are the focus of gender research."]
-    ]},
-    {id:"e2u10-l5-x7", after:4, type:"spot", q:"Tap each claim in this news paragraph that is **inaccurate or misleading**.", ask:"inaccurate or misleading", parts:[
-      {t:"Human trafficking can take place without anyone crossing a border.", flag:false, why:"Accurate. Trafficking can happen entirely within one country."},
-      " ",
-      {t:"Smuggling and trafficking are just two words for the same crime.", flag:true, why:"Inaccurate. They are defined separately. Trafficking is defined by an act, means and an exploitative purpose. Smuggling is defined by procuring illegal entry for profit."},
-      " ",
-      {t:"Most people who move because of environmental change stay within their own country.", flag:false, why:"Accurate. Most environment-related movement is internal and short-distance."},
-      " ",
-      {t:"Under the 1951 Convention, anyone fleeing a flood is automatically a refugee.", flag:true, why:"Inaccurate. Environmental reasons are not among the grounds in the Convention. Some people may qualify for other reasons, but not automatically."},
-      " ",
-      {t:"Fiji adopted national guidelines on planned relocation in 2018.", flag:false, why:"Accurate. Fiji’s Planned Relocation Guidelines date from 2018."},
-      " ",
-      {t:"Women have recently become a large majority of the world’s international migrants.", flag:true, why:"Inaccurate. UN DESA puts women and girls at 48% in 2024."}
-    ]},
-   ],
-   apply:{
-    intro:"Bring the whole unit together. Keep your notes private unless you choose to share them. Never ask anyone about their legal status.",
-    tasks:[
-     {t:"Spot the framing in one migration story", how:[
-       "Find one news story about climate and migration, or about trafficking or smuggling.",
-       "Check its words: does it say “climate refugee”, “illegal”, or mix up trafficking and smuggling? Note each term and whether it is used precisely.",
-       "Write which theory or theories from this unit the story seems to assume, and one voice or fact it leaves out."
-     ], write:"The story… Terms used and whether they’re precise… Theories it assumes… What’s missing…"},
-     {t:"Explain one move with three lenses", how:[
-       "Choose one migration you know well (from your notes in earlier lessons, a real case you read about, or fiction).",
-       "Explain it in three short paragraphs, each using a different lens from this unit.",
-       "Finish with one sentence on what you understand now that one lens alone would have missed."
-     ], write:"The move… Lens 1… Lens 2… Lens 3… What combining them shows…"},
-    ],
-    proof:"A note with two things. First, one migration news story, checked for precise terms and assumed theories. Second, one migration explained through three lenses, with a sentence on what combining them adds."
-   },
-   read:[
-    {book:"imis", where:"Chapter 12 “Irregular Migration” (Sarah Spencer and Anna Triandafyllidou)", note:"Read it for how irregularity is produced by rules and how smuggling fits in."}
-   ]
+    proof:"One famous story tested with the five questions. A timeline of at least eight events from at least four continents. One sentence rewritten without ranking words."},
+   read:[{book:"owh1", where:"Chapter 1, sections 1.1 “Developing a Global Perspective” and 1.3 “Causation and Interpretation in History”", note:"Read it after this lesson. It explains why world historians look at many regions and how they weigh causes."},{book:"owh1", where:"Chapter 16, section 16.4 “The Long-Term Effects of Global Transformation”", note:"Optional: how the 1300s set the stage for the world after 1450, which Unit 11 begins."}],
+   sources:[{t:"Moreno-Mayar, J. V. et al. (2024), Ancient Rapanui genomes reveal resilience and pre-European contact with the Americas, Nature 633: 389–397", url:"https://doi.org/10.1038/s41586-024-07881-4"},{t:"Davis, D. S., DiNapoli, R. J., Pakarati, G., Hunt, T. L. & Lipo, C. P. (2024), Island-wide characterization of agricultural production challenges the demographic collapse hypothesis for Rapa Nui (Easter Island), Science Advances 10(25): eado1459", url:"https://doi.org/10.1126/sciadv.ado1459"},{t:"Turner, B. L. II & Sabloff, J. A. (2012), Classic Period collapse of the Central Maya Lowlands: Insights about human–environment relationships for sustainability, PNAS", url:"https://pmc.ncbi.nlm.nih.gov/articles/PMC3435155"},{t:"Blaut, J. M. (1999), Environmentalism and Eurocentrism (review essay on Guns, Germs, and Steel), Geographical Review", url:"https://doi.org/10.1111/j.1931-0846.1999.tb00225.x"},{t:"Society for American Archaeology (2022), SAA sends letter to Netflix concerning “Ancient Apocalypse” series", url:"https://saa.org/quick-nav/saa-media-room/saa-news/2022/12/01/saa-sends-letter-to-netflix-concerning-ancient-apocalypse-series"}]
   }
   ],
-  checkpoint:["e2u10-q02","e2u10-q05","e2u10-q11","e2u10-q14","e2u10-q16","e2u10-q20","e2u10-q26","e2u10-q31","e2u10-q34","e2u10-q38","e2u10-q41","e2u10-q44"],
+  checkpoint:["e2u10-q02","e2u10-q08","e2u10-q15","e2u10-q20","e2u10-q27","e2u10-q33","e2u10-q40","e2u10-q45","e2u10-q51","e2u10-q57","e2u10-q63","e2u10-q69"],
   cpBank:[
-   {id:"e2u10-cp01", lesson:"e2u10-l6", level:1, q:"Ilse is thinking about a job in the city. But her mountain village has a close community where everyone helps each other, and she doesn’t want to lose that. In Lee’s model, the community is…", options:[
-     {t:"an intervening obstacle", why:"Intervening obstacles stand between origin and destination, such as distance, cost or visa rules. The community is part of where Ilse lives now."},
-     {t:"a plus at the origin", ok:true, why:"Right. Lee showed that origins also hold people. A close community is a factor at the origin that makes staying attractive."},
-     {t:"a minus at the destination", why:"The community is in her village, not in the city she might move to."},
-     {t:"a counter-stream", why:"A counter-stream is a smaller flow of people moving in the opposite direction. It isn’t a reason one person stays."}]},
-   {id:"e2u10-cp02", lesson:"e2u10-l9", level:1, q:"Mariam has saved enough for the journey and has a job offer abroad. She very much wants to go, but her government refuses to give her an exit permit. In de Haas’s framework, Mariam is an example of…", options:[
-     {t:"voluntary immobility", why:"Voluntary immobility is choosing to stay when you could move. Mariam wants to go, and a rule stops her."},
-     {t:"acquiescent immobility", why:"Acquiescent immobility is neither wanting to move nor being able to. Mariam does want to move."},
-     {t:"involuntary immobility", ok:true, why:"Correct. She has money and an offer, but a rule blocks her: a lack of negative liberty. Wanting to move without being able to is involuntary immobility, Carling’s term."},
-     {t:"voluntary mobility", why:"Voluntary mobility means wanting to move and being able to. The exit rule means she isn’t able to go."}]},
-   {id:"e2u10-cp03", lesson:"e2u10-l12", level:1, q:"A 16-year-old girl is recruited in her country’s capital with a false promise of a store job. She is taken to a factory in another city of the same country and forced to work without pay. How is this best described?", options:[
-     {t:"Migrant smuggling", why:"Smuggling is procuring someone’s illegal entry into another country for profit. No border was crossed here."},
-     {t:"Not a crime under the Palermo Protocols, because no border was crossed", why:"Trafficking doesn’t require crossing a border. It can happen entirely inside one country."},
-     {t:"Irregular migration", why:"Irregular migration is about moving outside the rules on entry or exit. This case is about exploiting a person."},
-     {t:"Trafficking in persons", ok:true, why:"Yes. She was recruited and moved (act), by deception (means), for forced labor (purpose). For a child, no means is even needed, and no border is required."}]},
-   {id:"e2u10-cp04", lesson:"e2u10-l2", level:2, q:"Invented figures. Arturo earns 150 a month on a farm. City jobs pay 500 a month, but only 25% of newcomers find one. Using the simple Harris–Todaro model, what is his expected city income, and what does the model predict?", options:[
-     {t:"125; he stays, because 125 is less than his farm income", ok:true, why:"Correct. Expected income = 500 × 0.25 = 125. Since 125 is below 150, the simple model predicts he stays."},
-     {t:"125; he moves, because city wages are higher than farm wages", why:"The calculation is right, but the model compares expected income (125) with his current income (150), not the city wage itself."},
-     {t:"500; he moves, because 500 is more than 150", why:"The model uses expected income: the wage multiplied by the chance of getting a job, not the wage alone."},
-     {t:"375; he moves, because 375 is more than 150", why:"375 is 500 − 125. Expected income is the wage times the chance of a job: 500 × 0.25 = 125."}]},
-   {id:"e2u10-cp05", lesson:"e2u10-l8", level:2, q:"In a rich city, local graduates compete for secure, well-paid hospital posts. Meanwhile, food-processing plants can’t find local workers for insecure, low-paid night shifts, so they recruit abroad. Which theory explains this best?", options:[
-     {t:"The new economics of labor migration", why:"NELM explains migration as household risk-spreading at the origin. This case is about employers’ demand at the destination."},
-     {t:"Cumulative causation", why:"Cumulative causation is migration feeding itself through networks and other changes. It doesn’t explain why employers need migrants for certain jobs."},
-     {t:"Dual labor market theory", ok:true, why:"Right. Piore argued that rich economies split into a secure primary sector and an insecure secondary sector that local workers avoid, so employers recruit migrants."},
-     {t:"Zelinsky’s mobility transition", why:"The mobility transition describes how types of movement change as societies modernize. It doesn’t explain demand for particular jobs."}]},
-   {id:"e2u10-cp06", lesson:"e2u10-l3", level:2, q:"A researcher studies a region where news and money from city migrants shape who leaves the villages next. Goods and ideas flow both ways between villages and cities. Which approach is she using?", options:[
-     {t:"A migration systems approach", ok:true, why:"Yes. Mabogunje described villages and cities linked by flows of people, money, goods and information, with feedback shaping later migration."},
-     {t:"Ravenstein’s idea of step migration", why:"Step migration is people moving in stages, village to town to city. It doesn’t focus on two-way flows and feedback."},
-     {t:"Neoclassical micro theory", why:"Neoclassical micro theory pictures individuals weighing costs and returns. It doesn’t look at feedback across a whole region."},
-     {t:"The trapped-population idea", why:"Trapped populations are people too poor or constrained to leave places becoming dangerous. That isn’t this study’s focus."}]},
-   {id:"e2u10-cp07", lesson:"e2u10-l10", level:2, q:"After a rich country opens visas for software graduates, enrollment in software degrees in Country C doubles. Only a small share of the new graduates leave. Which idea does this support?", options:[
-     {t:"Brain drain", why:"Brain drain stresses loss of skilled people. Here the chance to emigrate has increased the number of skilled people, and most stay."},
-     {t:"Brain gain (the incentive effect)", ok:true, why:"Correct. When a qualification can pay well abroad, more people study for it. If not all leave, the home country can end up with more skilled people."},
-     {t:"Brain waste", why:"Brain waste is skilled migrants working far below their training. Nothing here describes graduates in the wrong jobs."},
-     {t:"The migration hump at middle incomes", why:"The migration hump describes emigration rising and then falling as incomes grow. This case is about how emigration chances change education choices."}]},
-   {id:"e2u10-cp08", lesson:"e2u10-l11", level:2, q:"As droughts grow worse in a district, better-off families move to nearby towns. The poorest households cannot afford to leave, though staying is becoming dangerous. What do researchers call the poorest households?", options:[
-     {t:"Climate refugees under the 1951 Convention", why:"They haven’t left, and “climate refugee” isn’t a legal category under the 1951 Convention."},
-     {t:"A planned relocation", why:"Planned relocation is an organized move of a whole community. These households are unable to move at all."},
-     {t:"Circular migrants", why:"Circular migrants move back and forth repeatedly. These households can’t move."},
-     {t:"A trapped population", ok:true, why:"Right. The Foresight report (2011) warned of trapped populations: people too poor or constrained to leave places becoming more dangerous."}]},
-   {id:"e2u10-cp09", lesson:"e2u10-l9", level:3, q:"Two equally poor villages suffer the same drought. Many people leave Village X; almost nobody leaves Village Y. Village X has a new road to the city and many relatives already living there. What explains the difference best?", options:[
-     {t:"The push factors must have been stronger in Village X", why:"The drought and poverty were the same. Push–pull can’t explain why the same push leads to different outcomes."},
-     {t:"People in Village Y lack initiative", why:"Staying isn’t a sign of lacking initiative. Many people want to move but can’t, and others choose to stay."},
-     {t:"Ravenstein’s laws say drought always causes migration", why:"Ravenstein’s patterns are generalizations, not laws of nature. He did not say that drought always causes migration."},
-     {t:"The road and contacts give people in X the capability to move, which push–pull alone can’t explain", ok:true, why:"Correct. Networks lower costs and risks, and roads make moving possible. Migration needs capabilities as well as reasons, the gap in simple push–pull thinking."}]},
-   {id:"e2u10-cp10", lesson:"e2u10-l3", level:3, q:"In a village, families with migrants abroad build brick houses. Families without migrants begin to feel poor and send someone too. Within a decade, going abroad has become the normal step after school. Which pair of ideas describes this?", options:[
-     {t:"Neoclassical wage convergence, and the migration hump", why:"Nothing here is about wages evening out or national income levels. The change comes from comparisons and changing norms inside the village."},
-     {t:"Relative deprivation, feeding cumulative causation and a culture of migration", ok:true, why:"Right. Stark and Taylor’s relative deprivation explains why non-migrant families feel poorer. Massey’s cumulative causation explains how each move makes later moves more likely, until migration becomes a normal step."},
-     {t:"The dual labor market, and brain gain", why:"The dual labor market is about employers’ demand at the destination, and brain gain is about education incentives. Neither describes this village process."},
-     {t:"Push–pull, and step migration", why:"Push–pull lists factors but doesn’t explain how migration feeds itself. Step migration is about moving in stages."}]},
-   {id:"e2u10-cp11", lesson:"e2u10-l4", level:3, q:"A low-income country builds roads and schools. Over 15 years, average income rises from about US$2,000 to US$4,000 a year (PPP), and emigration rises too. Which interpretation is most careful?", options:[
-     {t:"Development has failed in this country, so people are leaving to escape it", why:"Rising emigration at low incomes does not mean that development failed. It often comes with rising incomes and education."},
-     {t:"It disproves the migration hump, which says emigration falls as incomes rise", why:"The hump says emigration first rises with income in poor countries and slows only after about US$5,000 (PPP). A rise between US$2,000 and US$4,000 is what it predicts."},
-     {t:"Emigration rose because the poorest people are the most likely to move abroad", why:"The poorest rarely move furthest, because moving costs money and needs contacts and documents."},
-     {t:"It fits the hump’s rising side, but a cross-country pattern can’t forecast one country", ok:true, why:"Yes. At low incomes, development raises both capabilities (what people can do) and aspirations (what they hope for). But the hump comes mostly from comparing countries, and a pattern across countries doesn’t automatically show what one country will do over time."}]},
-   {id:"e2u10-cp12", lesson:"e2u10-l11", level:3, q:"After floods destroy their crops, a family sends one son to work in the capital while the others stay and rebuild. The money he sends pays for repairs and seed. Which combination of ideas fits best?", options:[
-     {t:"The environment as one driver among several, with the household spreading risk (NELM)", ok:true, why:"Right. The floods combined with the family’s need for income. Sending one member to earn elsewhere, with remittances supporting those who stay, is NELM’s household strategy. And the move is internal, as most such moves are."},
-     {t:"He is a climate refugee under the 1951 Convention", why:"Floods are not persecution for a Convention reason, and he hasn’t left his country. “Climate refugee” isn’t a legal category."},
-     {t:"A neoclassical choice in which the floods played no part", why:"The floods clearly shaped the decision. Neoclassical theory also pictures a lone individual, while here the family planned the move together."},
-     {t:"A planned relocation of the whole community", why:"Planned relocation moves a whole community. Here one person moved while the family stayed."}]}
+    {id:"e2u10-cp01", lesson:"e2u10-l1", level:1, q:"A new fossil site is dated “about 120,000 years ago, plus or minus 15,000 years”. What does the range tell you?", options:[
+      {t:"The scientists made a mistake.", why:"A range is normal for the deep past; it shows the method’s uncertainty."},
+      {t:"The true age is probably between 105,000 and 135,000 years.", ok:true, why:"Right. Dates from physical evidence are estimates with margins."},
+      {t:"The fossil is exactly 120,000 years old, and the other numbers are only printing errors.", why:"The “plus or minus” shows it is not exact."},
+      {t:"The site is from after farming began.", why:"Farming began about 12,000 years ago, far later."}]},
+    {id:"e2u10-cp02", lesson:"e2u10-l2", level:2, q:"Hana finds seeds of a plant that cannot spread its own seeds, in a layer dated 4,800 years ago, in a region with no earlier contact with other farmers. What is the most reasonable conclusion?", options:[
+      {t:"The region was probably an independent center of domestication.", ok:true, why:"Right. A domesticated local plant with no outside contact points to independent domestication."},
+      {t:"Farming must have come from the Fertile Crescent.", why:"With no contact, a local origin is more likely."},
+      {t:"The seeds are wild, because they are old.", why:"Age does not make seeds wild; the seed shape shows domestication."},
+      {t:"People there must have been foragers who never planted anything, since farming came later.", why:"Domesticated seeds show people were planting."}]},
+    {id:"e2u10-cp03", lesson:"e2u10-l3", level:2, q:"In a cemetery, skeletons from the farming period show more tooth decay and signs of childhood hunger than earlier forager skeletons nearby. Which explanation fits the unit best?", options:[
+      {t:"Farmers had better medicine, so they lived long enough to get cavities.", why:"Early farmers had no better medicine; the pattern fits diet and hunger."},
+      {t:"Foragers ate only sugar.", why:"Foragers usually had more varied diets, not sugary ones."},
+      {t:"A starchy, narrow diet and bad harvests affected the farmers.", ok:true, why:"Right. Bioarchaeologists link these signs to starchy crops and food shortages."},
+      {t:"The skeletons must be in the wrong layers.", why:"This pattern is common across many regions, so a dating error is unlikely."}]},
+    {id:"e2u10-cp04", lesson:"e2u10-l4", level:2, q:"Archaeologists find a set of clay tablets in an early city. Most list sheep, barley and the names of workers. What were they most likely used for?", options:[
+      {t:"Poems for religious festivals", why:"Lists of goods and workers point to accounts, not poems."},
+      {t:"Records of goods and rations for a temple or palace", ok:true, why:"Right. The first Mesopotamian writing was mainly this kind of record."},
+      {t:"Letters between two traders", why:"Letters would have messages, not long lists."},
+      {t:"Children’s school exercises for learning the letters of the alphabet", why:"Early scripts were not alphabets, and the content is accounts."}]},
+    {id:"e2u10-cp05", lesson:"e2u10-l5", level:3, q:"An empire collects grain from farmers, keeps a road network with runners, and moves conquered villages to new lands. Which pair of lessons best explains it, and what must a careful writer add?", options:[
+      {t:"Lessons 4 and 5: surpluses fund the state; the writer must name which rulers ordered the forced moves.", ok:true, why:"Right. Surpluses and imperial tools explain it; responsibility for forced moves must be named."},
+      {t:"Lessons 1 and 2: it is about foragers; nothing more is needed.", why:"Foragers did not collect taxes or build road networks."},
+      {t:"Lesson 9 only: it is about scholarship.", why:"Nothing here is about scholarship."},
+      {t:"Lessons 4 and 5: the writer should simply say “villages were moved to new lands” without naming anyone, to stay neutral and fair.", why:"Passive voice hides the actor, which the unit avoids."}]},
+    {id:"e2u10-cp06", lesson:"e2u10-l6", level:1, q:"A ruler adopts a new religion, and over the next two centuries most of the population gradually follows. Which way of spreading does this show?", options:[
+      {t:"Migration", why:"No group moved; the ruler changed faith."},
+      {t:"A ruler’s conversion, followed by slow change", ok:true, why:"Right. Rulers’ choices often started a long process, as with Ezana or Constantine."},
+      {t:"Missionaries only, working without any help from rulers", why:"Missionaries may help, but the key step here is the ruler’s choice."},
+      {t:"Syncretism", why:"Syncretism is blending; the question describes adoption."}]},
+    {id:"e2u10-cp07", lesson:"e2u10-l7", level:2, q:"A merchant in Malacca waits several months before sailing west to India. Why?", options:[
+      {t:"He is waiting for a new road to be built across the mountains to India.", why:"He is going by sea."},
+      {t:"He is waiting for the monsoon winds to change direction.", ok:true, why:"Right. Indian Ocean voyages were timed to the seasonal winds."},
+      {t:"Ships could only sail at night.", why:"Ships sailed in daylight too; the season mattered."},
+      {t:"Camels needed to rest.", why:"Camels belong to desert routes, not sea voyages."}]},
+    {id:"e2u10-cp08", lesson:"e2u10-l8", level:3, q:"A plague moved quickly from Central Asia to the Black Sea in the 1340s. Which two lessons together best explain why?", options:[
+      {t:"Lessons 1 and 4: early humans and writing", why:"Neither explains fast movement across Eurasia in the 1340s."},
+      {t:"Lessons 2 and 6: farming centers and religion", why:"These do not explain the routes the disease used."},
+      {t:"Lessons 8 and 10: Mongol rule kept routes busy, and plague traveled along them.", ok:true, why:"Right. Mongol-era trade, travel and armies helped carry the disease west."},
+      {t:"Lessons 11 and 12: Africa and the Americas", why:"The plague of the 1340s did not reach the Americas."}]},
+    {id:"e2u10-cp09", lesson:"e2u10-l9", level:1, q:"Which word came into English from the name of a scholar who worked in Baghdad?", options:[
+      {t:"Algorithm", ok:true, why:"Right. It comes from al-Khwarizmi, through the Latin form Algoritmi."},
+      {t:"Zero", why:"Zero came through Arabic *sifr*, but not from a scholar’s name."},
+      {t:"Quarantine", why:"Quarantine comes from Italian for “forty days”."},
+      {t:"Caravan", why:"Caravan comes from Persian, not from a scholar’s name."}]},
+    {id:"e2u10-cp10", lesson:"e2u10-l10", level:2, q:"A town council in 1349 blames a minority group for the plague and allows a mob to attack them. How would the unit describe this?", options:[
+      {t:"As an unavoidable result of the disease, which no one in the town could have prevented", why:"The disease did not choose violence; people did."},
+      {t:"As scapegoating, with responsibility on the council and the mob", ok:true, why:"Right. The unit names the authorities and townspeople who acted."},
+      {t:"As a medical response, like quarantine", why:"Attacking people is not a health measure."},
+      {t:"As something all Europeans did", why:"This blames a whole people; specific authorities and groups acted."}]},
+    {id:"e2u10-cp11", lesson:"e2u10-l11", level:3, q:"A museum label calls Cahokia “a primitive village before America was discovered.” Which revision follows Lessons 11 and 12 best?", options:[
+      {t:"“Cahokia was a primitive tribe’s village.”", why:"Still uses ranking words."},
+      {t:"“Cahokia was a European colony.”", why:"Cahokia was built by Indigenous Mississippian peoples, centuries before Europeans."},
+      {t:"“Little is known, so it should not be described.”", why:"Archaeology tells a great deal about Cahokia."},
+      {t:"“Cahokia, near today’s St. Louis, was the largest town north of Mexico, at its height about 1050–1150 CE.”", ok:true, why:"Right. It removes ranking words and uses evidence and dates."}]},
+    {id:"e2u10-cp12", lesson:"e2u10-l12", level:3, q:"A video claims: “Because of its geography, Eurasia was always going to dominate the world.” Using Lessons 2 and 12, what is the best critique?", options:[
+      {t:"Geography played no role at all in history.", why:"The unit shows that geography and crops mattered; the problem is treating them as deciding everything."},
+      {t:"It treats geography as fate. Farming began in many places, and people’s choices, politics and luck also shaped what happened.", ok:true, why:"Right. Independent centers and human decisions undercut a geography-only story."},
+      {t:"Eurasia had no domesticated plants.", why:"The Fertile Crescent and China were early centers."},
+      {t:"The video is right, because Diamond proved it in 1997 and no historian has disagreed with him since then.", why:"Diamond’s argument is influential but strongly debated."}]}
   ],
   codex:[
-   {id:"why-people-move", title:"Why people move: theories of migration", aka:["migration theory","theories of migration","migration drivers"], tags:["migration","theory","foundations"],
-    summary:"A map of the main theories of why people migrate and why most stay, each working at a different scale, and why researchers combine them.",
-    levels:{
-     starter:[
-      "People move for many reasons: work, family, study, safety, love, adventure. **Theories of migration** look for the patterns behind those reasons, so we can explain who moves, where they go, and why most people stay.",
-      "Think of the theories as lenses. One looks at a single person weighing up wages. Another looks at a family sharing risks. Others look at employers who need workers, at friends and relatives who help each other move, at the history that links countries, or at what people hope for and are able to do.",
-      "No single theory explains every migration. A nurse recruited abroad, a student, a family fleeing a war and a farmer moving to a nearby town after a drought all need different explanations, and one move often needs several.",
-      {key:"Migration theories are lenses, not rivals: each answers a different question at a different scale."}
-     ],
-     builder:[
-      "The main families of theory, roughly in the order they were developed:",
-      {table:[["Theory","Main idea","Scale"],["Ravenstein, Lee (push–pull)","Factors at origin and destination, obstacles, personal factors","Individual"],["Neoclassical","Wage gaps and expected income","Individual and economy"],["NELM","Households spread risk and raise income","Household"],["Dual labor market","Rich economies’ demand for low-status jobs","Labor market"],["Historical-structural","Unequal world economy, colonial links","World system"],["Networks, cumulative causation","Ties lower costs; migration feeds itself","Community"],["Migration systems","Places linked by many flows, with feedback","Region"],["Aspirations–capabilities","Wanting and being able, including staying","Individual in context"]]},
-      "Cross-cutting lenses add gender (who moves, who cares, who decides), environment (one driver among many) and coercion (trafficking, forced displacement).",
-      "**How to use them.** Start with one real move and ask a question at each scale: what did the person want and what could they do; what did the family decide and why; which jobs or rules were waiting at the destination; what history or network linked the two places. Then ask what none of the answers covers. A good explanation usually needs two or three lenses, and says which one carries most weight in that case.",
-      "Researchers today often speak of **migration drivers**: conditions that combine to shape aspirations and capabilities. The open-access *Introduction to Migration Studies* (2022), Chapter 3, by Mathias Czaika and Constantin Reinprecht, is a good overview."
-     ],
-     pro:[
-      "Douglas Massey and colleagues’ “Theories of International Migration: A Review and Appraisal” (*Population and Development Review*, 1993) is the classic comparison. It separates theories of **initiation** (why migration starts: neoclassical, NELM, dual labor market, world-systems) from theories of **perpetuation** (why it continues: networks, institutions, cumulative causation, migration systems) and argues they are complementary.",
-      "Later work criticized the field for treating staying as the default and for separating “economic” from “forced” migration too sharply. Hein de Haas’s aspirations–capabilities framework (2021) and the drivers approach respond to both problems, and stress that development, states and labor markets shape mobility as much as individual choices do.",
-      "Three cautions for professionals. Theories developed from one corridor (often Mexico–United States or Europe) may not travel. Cross-country patterns don’t automatically describe change within one country (the migration hump debate). And causal claims in policy (“pull factors”, “root causes”) need evidence, not only a theory that makes them plausible."
-     ]
-    },
-    related:["push-pull-theories","economic-migration-theories","migration-networks","aspirations-capabilities","migration-and-development-hump","gender-and-migration","climate-and-mobility","trafficking-and-smuggling"],
-    read:[{book:"imis", where:"Chapter 3 “Migration Drivers: Why Do People Migrate?”"}],
-    sources:[{t:"Massey et al., “Theories of International Migration: A Review and Appraisal”, Population and Development Review 19(3), 1993 (DOI)", url:"https://doi.org/10.2307/2938462"},{t:"Czaika and Reinprecht, “Migration Drivers: Why Do People Migrate?”, in Introduction to Migration Studies (Springer, 2022, CC BY 4.0) (DOI)", url:"https://doi.org/10.1007/978-3-030-92377-8_3"},{t:"de Haas, “A theory of migration: the aspirations-capabilities framework”, Comparative Migration Studies 9, 8 (2021)", url:"https://pmc.ncbi.nlm.nih.gov/articles/PMC7902564/"}],
-    checked:"2026-11"},
-
-   {id:"push-pull-theories", title:"Ravenstein’s laws and Lee’s push–pull model", aka:["push and pull","laws of migration","Ravenstein","Everett Lee","intervening obstacles"], tags:["migration","theory","thinkers"],
-    summary:"Ravenstein’s 19th-century generalizations from census data and Lee’s 1966 model of origin and destination factors, intervening obstacles and personal factors, with their critiques.",
-    levels:{
-     starter:[
-      "In 1885 the geographer **E. G. Ravenstein** used the United Kingdom’s 1881 census, which recorded where people were born and where they lived, to find patterns in migration. He called them “laws”: most people move only short distances, they often move in steps (village to town to city), long-distance migrants head for big cities, every flow has a smaller counter-flow, and the main motive is to better oneself.",
-      "In 1966 **Everett Lee** turned these ideas into a simple model. Every move involves factors at the **origin** (some holding people, some repelling them), factors at the **destination**, **intervening obstacles** in between (distance, cost, borders) and **personal factors** (age, family, skills).",
-      "This is the classic “push and pull” picture. It is a useful checklist, but researchers say it lists causes without explaining how they work together."
-     ],
-     builder:[
-      "**Ravenstein’s papers.** “The Laws of Migration” appeared in the *Journal of the Statistical Society of London* (1885) and, with data from more countries, in the *Journal of the Royal Statistical Society* (1889). Summaries number the laws differently; the main ones concern distance, steps, streams and counter-streams, rural people moving more than town people, women moving more over short distances and men more often abroad, migration growing with industry and transport, and the dominance of economic motives.",
-      "**Lee’s model** (“A Theory of Migration”, *Demography*, 1966) marks factors at origin and destination as **+** (holding or attracting), **−** (repelling) or **0** (neutral). Two points are often missed: origins hold people as well as pushing them, and what matters is what people **perceive** about a destination.",
-      "**Lee’s hypotheses** cover volume (more migration with greater differences between places and people, lower obstacles and good economic times), streams and counter-streams, and **selection**: migrants answering strong attractions tend to be positively selected; those escaping strong minuses less so.",
-      "**Using it well.** Treat it as a checklist for one case, then ask what it leaves out: who decided, who helped, what rules applied, and why others in the same situation stayed."
-     ],
-     pro:[
-      "**Critiques.** Ronald Skeldon called push–pull theory “a platitude at best”, and Hein de Haas argues that push–pull models list static factors without specifying how they interact, and can’t explain why the same factors produce migration in some cases and not others. Push and pull are often two descriptions of the same gap. The model is individualistic: it leaves out states, recruiters, employers and the history linking places. And it predicts that the poorest should move most, which evidence contradicts: migration needs resources.",
-      "**What survives.** Several Ravenstein patterns remain well supported: internal migration far outnumbers international, short moves outnumber long ones, and counter-streams (return and onward migration) are common. Step migration is harder to pin down: Ravenstein described it partly as a population-level ripple (people near a growing town move in, and their places are filled from farther away), while later writers often read it as individuals moving in stages; historical studies test both readings.",
-      "**Language.** “Pull factor” is common in policy debate as a claim that a policy attracts migrants. Treat it as a causal hypothesis that needs evidence on that policy, not as an established finding of migration theory."
-     ]
-    },
-    related:["why-people-move","economic-migration-theories","aspirations-capabilities","demography"],
-    read:[{book:"soc", where:"Chapter 20, Section 20.1 “Demography and Population”"}],
-    sources:[{t:"Ravenstein, “The Laws of Migration”, Journal of the Statistical Society of London 48(2), 1885 (DOI)", url:"https://doi.org/10.2307/2979181"},{t:"Ravenstein, “The Laws of Migration”, Journal of the Royal Statistical Society 52(2), 1889 (DOI)", url:"https://doi.org/10.2307/2979333"},{t:"Lee, “A Theory of Migration”, Demography 3(1), 1966, pp. 47–57 (DOI)", url:"https://doi.org/10.2307/2060063"}],
-    checked:"2026-11"},
-
-   {id:"economic-migration-theories", title:"Economic and structural theories of migration", aka:["neoclassical migration theory","NELM","new economics of labor migration","dual labor market","Harris–Todaro","world-systems and migration","historical-structural theory"], tags:["migration","theory","economics"],
-    summary:"Four ways of explaining labor migration: wage gaps and expected income, household risk strategies, rich economies’ demand for workers, and the unequal world economy.",
-    levels:{
-     starter:[
-      "Four big theories explain why people move for work.",
-      {list:[
-        "**Neoclassical theory**: people move from low-wage to high-wage places, if the expected gain is bigger than the cost.",
-        "**The new economics of labor migration (NELM)**: families send a member away to spread risk, like planting several crops, and to raise money for things they need.",
-        "**Dual labor market theory**: rich economies have jobs local workers avoid (insecure, low-paid, low-status), so employers recruit migrants.",
-        "**Historical-structural views**: an unequal world economy, shaped by colonial history and trade, uproots people and links particular places."
-      ]},
-      "Each looks at a different level: the individual, the family, the labor market and the world. Together they explain much more than any one alone.",
-      "A simple test: if you can only explain a move by saying “wages are higher there”, you are using one lens. Ask also who decided, who was hiring, and what linked the two places."
-     ],
-     builder:[
-      "**Neoclassical.** At the macro level, W. Arthur Lewis (1954) modeled workers moving from a low-productivity farm sector into industry. At the micro level, Larry Sjaastad (1962) treated migration as an investment in human capital. Michael Todaro (1969) and John Harris and Todaro (1970) explained continued rural–urban migration despite urban unemployment with **expected income**: city wage × probability of finding a job. Example: a wage of 300 with a 40% chance gives 120.",
-      "**NELM.** Oded Stark and David Bloom (*American Economic Review*, 1985) made the household the decision-maker, with migration as a response to risk and to missing insurance and credit markets. Remittances are central. Stark and J. Edward Taylor (1989) added **relative deprivation**: households compare themselves with others in their community.",
-      "**Dual labor market.** Michael Piore’s *Birds of Passage* (1979) argued that demand drives migration: segmented labor markets have a secondary sector of insecure, low-status jobs. Employers avoid raising bottom wages because wages signal status (raising them pushes up the whole ladder), and the groups who once filled such jobs became fewer. Target-earning migrants may accept them.",
-      "**Historical-structural.** Building on dependency and world-systems theory (Wallerstein), these views see capitalist penetration of rural areas uprooting people, and colonial, trade and investment links channeling them. Saskia Sassen’s *The Mobility of Labor and Capital* (1988) and Castles and Kosack (1973) are key works."
-     ],
-     pro:[
-      "**Critiques.** Neoclassical theory can’t explain why the poorest rarely move most, why migration persists after wage convergence, or why most people with large wage gains available stay; it underplays states and networks. NELM can idealize the household, ignoring gendered and generational power, and has been tested mostly in rural, lower-income settings. Dual labor market theory explains demand but not origins, and “temporary” migrants often settle; immigration levels also vary across similar economies because of policy. Historical-structural approaches risk structural determinism (migrants as pawns) and are hard to test.",
-      "**Testing and synthesis.** Massey and colleagues (1993) argued the theories work at different levels and are not necessarily contradictory. A single corridor can show wage gaps, household strategy, sectoral demand and colonial ties all at once. Empirical work tests specific predictions: for example NELM’s claim that better local insurance or credit reduces migration, or Harris–Todaro’s claim about expected income.",
-      "**Terminology.** “Neoclassical” here refers to economic theory based on individual optimization in markets; it is not the same as neoclassical realism in international relations. Some textbooks group dual labor market and world-systems theory together as “structural” theories."
-     ]
-    },
-    related:["why-people-move","push-pull-theories","migration-networks","theories-global-inequality","remittances"],
-    read:[{book:"imis", where:"Chapter 7 “Labour Migration”"}],
-    sources:[{t:"Massey et al., “Theories of International Migration: A Review and Appraisal”, Population and Development Review, 1993 (DOI)", url:"https://doi.org/10.2307/2938462"},{t:"Czaika and Reinprecht, “Migration Drivers: Why Do People Migrate?” (2022, CC BY 4.0) (DOI)", url:"https://doi.org/10.1007/978-3-030-92377-8_3"}],
-    checked:"2026-11"},
-
-   {id:"migration-networks", title:"Networks, chain migration, cumulative causation and migration systems", aka:["migrant networks","chain migration","cumulative causation","migration systems","social capital"], tags:["migration","theory","networks"],
-    summary:"How personal ties lower the costs and risks of moving, how migration can feed itself, its limits, and how places are linked into migration systems.",
-    levels:{
-     starter:[
-      "Moving is easier when someone you know has gone before. A cousin abroad can tell you where the jobs are, lend you money, and give you a place to sleep. These links are called **migration networks**.",
-      "Each person who moves makes it easier for the next. This is **chain migration**: one person helps a relative, who helps a friend, and soon many people from one village live in the same city abroad.",
-      "Over time, migration can **feed itself**. Money sent home builds houses that make other families want to send someone too, and going abroad can become a normal part of growing up. Researchers call this **cumulative causation**.",
-      "But it doesn’t go on for ever: networks can weaken, exclude newcomers, or stop mattering when people have other options."
-     ],
-     builder:[
-      "**Networks.** Massey and colleagues (1993) described migrant networks as sets of interpersonal ties of kinship, friendship and shared community origin linking migrants, former migrants and non-migrants. They are a form of social capital that lowers the costs and risks of moving, which is why migrants from one place cluster in particular destinations and jobs.",
-      "**Chain migration.** John and Leatrice MacDonald (1964) defined it as movement in which prospective migrants learn of opportunities, get transport and have initial housing and work arranged through personal relationships with earlier migrants. In some political debates the phrase is used for family reunification; check the meaning.",
-      "**Cumulative causation.** Gunnar Myrdal (1957) developed the idea of circular and cumulative causation in development economics; Douglas Massey (1990, *Population Index*) applied it to migration: each act of migration alters the social context of later decisions. Mechanisms include network growth, relative deprivation, a culture of migration, changes in land use and farming, the spread of education, and the labeling of “migrant jobs” at destination.",
-      "**Migration systems.** Akin Mabogunje (1970) analyzed rural–urban migration in Africa as a system linking places through flows of people, money, goods and information, with feedback. Kritz, Lim and Zlotnik’s *International Migration Systems* (1992) extended the idea to groups of countries, for example the Gulf with South and Southeast Asia, or Pacific Island countries with New Zealand and Australia."
-     ],
-     pro:[
-      "**Limits.** Elizabeth Fussell and Douglas Massey (2004) found cumulative causation much weaker in large Mexican cities than in rural towns, as urban dwellers had alternative networks and resources. Hein de Haas (2010, “The Internal Dynamics of Migration Processes”) argued network theories explain perpetuation but not decline, and that networks can produce negative feedback: established migrants may discourage or exploit newcomers, and information about hardship can deter.",
-      "**Beyond kinship.** Later work stresses the **migration industry** and **migration infrastructure**: recruiters, brokers, lawyers, transport firms, digital platforms and smugglers who facilitate (and profit from) moves. These can substitute for kin networks or prey on those without them.",
-      "**Systems critiques.** Oliver Bakewell, Hein de Haas and Agnieszka Kubal (2012) (“Migration systems, pioneer migrants and the role of agency”, *Journal of Critical Realism*) argued that migration systems theory explains how established systems continue better than how they start, and neglects the agency of pioneer migrants. Systems thinking remains useful for tracing feedback between flows of people, money and information, and for seeing policy (visas, recruitment agreements, free-movement areas) as part of the system."
-     ]
-    },
-    related:["why-people-move","economic-migration-theories","aspirations-capabilities","transnationalism","remittances"],
-    read:[{book:"imis", where:"Chapter 4 “Migration Infrastructures: How Do People Migrate?”"}],
-    sources:[{t:"Massey, “Social Structure, Household Strategies, and the Cumulative Causation of Migration”, Population Index 56(1), 1990 (DOI)", url:"https://doi.org/10.2307/3644186"},{t:"Fussell and Massey, “The limits to cumulative causation: International migration from Mexican urban areas”, Demography 41(1), 2004 (DOI)", url:"https://doi.org/10.1353/dem.2004.0003"},{t:"Massey et al., “Theories of International Migration: A Review and Appraisal”, 1993 (DOI)", url:"https://doi.org/10.2307/2938462"}],
-    checked:"2026-11"},
-
-   {id:"aspirations-capabilities", title:"Aspirations and capabilities", aka:["aspirations-capabilities framework","involuntary immobility","acquiescent immobility","voluntary immobility","de Haas 2021"], tags:["migration","theory"],
-    summary:"De Haas’s framework: migration depends on both wanting to move and being able to, which explains moving and staying, and why development can increase migration.",
-    levels:{
-     starter:[
-      "Many more people say they would like to move abroad than actually do. Why? The sociologist **Hein de Haas** says migration needs two things: the **aspiration** (wanting to move) and the **capability** (being able to, with money, documents, skills and contacts).",
-      "Put those together and you get four situations:",
-      {list:[
-        "Want to move and can: **voluntary mobility** (most migration).",
-        "Want to move but can’t: **involuntary immobility** (feeling trapped).",
-        "Don’t want to and couldn’t: **acquiescent immobility**.",
-        "Could move but don’t want to: **voluntary immobility**. Refugees, forced to leave though they didn’t want to, are placed in this same cell as **involuntary mobility**."
-      ]},
-      "The big lesson: staying needs explaining just as much as moving.",
-      "It also explains why development often brings **more** migration at first: schooling, roads and income raise both what people hope for and what they can do."
-     ],
-     builder:[
-      "De Haas set out the framework in “A theory of migration: the aspirations-capabilities framework” (*Comparative Migration Studies* 9, article 8, 2021, open access under CC BY 4.0). He defines human mobility as people’s capability (freedom) to choose where to live, including the option to stay.",
-      "**Aspirations** are a function of people’s general life aspirations and their perceptions of opportunities elsewhere. Education, media and migrants’ stories shape both.",
-      "**Capabilities** draw on Isaiah Berlin’s two liberties: **negative liberty** (freedom from constraints such as visa rules, exit bans or border controls) and **positive liberty** (the ability to act: money, skills, health, social networks). Removing barriers isn’t enough if people lack resources. The idea of capability comes from Amartya Sen’s view of development as expanding the freedoms people have reason to value.",
-      "**Using it.** For any group, ask two separate questions: how many want to move, and what stops or enables them. Policies affect both: a visa rule changes capabilities; a new local university may change aspirations. Changing one without the other may have little effect.",
-      "**Origins of the cells.** Jørgen Carling (2002) developed “involuntary immobility” from research in Cape Verde; Kerilyn Schewel developed “acquiescent immobility”. De Haas also treats migration as having intrinsic value (freedom of movement as a good in itself) as well as instrumental value (a way to reach other goals)."
-     ],
-     pro:[
-      "**Development and migration.** Because development tends to raise both capabilities and aspirations, de Haas argues it initially increases emigration, a “migration transition” drawing on Zelinsky (1971) and Skeldon. This challenges policies premised on reducing migration by reducing poverty (see the migration hump debate).",
-      "**Against push–pull.** The framework replaces lists of factors with a mechanism: structural conditions shape aspirations and capabilities, which shape (im)mobility. It also bridges “voluntary” and “forced” migration by treating degrees of choice as variable.",
-      "**Critiques and limits.** Aspirations are hard to measure and unstable; survey answers about wanting to emigrate don’t translate neatly into behavior. The four-cell typology simplifies continuous variation and mixed motives. Carling and Kerilyn Schewel (*Journal of Ethnic and Migration Studies*, 2018) discuss how to study aspiration and ability empirically. The placement of refugees (low aspirations, high capabilities) surprises many readers; de Haas’s point is that refugees moved though they had no wish to, because they had no option to remain."
-     ]
-    },
-    related:["hein-de-haas","why-people-move","migration-networks","migration-and-development-hump","push-pull-theories"],
-    sources:[{t:"de Haas, “A theory of migration: the aspirations-capabilities framework”, Comparative Migration Studies 9, 8 (2021), full text", url:"https://pmc.ncbi.nlm.nih.gov/articles/PMC7902564/"},{t:"Czaika and Reinprecht, “Migration Drivers: Why Do People Migrate?” (2022) (DOI)", url:"https://doi.org/10.1007/978-3-030-92377-8_3"}],
-    checked:"2026-11"},
-
-   {id:"migration-and-development-hump", title:"The mobility transition, the migration hump and brain drain", aka:["migration hump","mobility transition","Zelinsky","emigration life cycle","brain drain","brain gain","brain circulation","brain waste"], tags:["migration","development"],
-    summary:"Why development often increases emigration before reducing it, the debate over the evidence, and the arguments about skilled emigration.",
-    levels:{
-     starter:[
-      "You might expect that as poor countries get richer, fewer people leave. Often the opposite happens at first. Moving costs money and needs education and contacts, so as incomes rise, more people **can** move, and more **want** to.",
-      "Comparing countries, emigration tends to be highest at **middle** incomes and lower in both the poorest and the richest. This shape is called the **migration hump**. Researchers still debate whether every country follows it over time.",
-      "A related debate is about skilled people. **Brain drain** means a country losing doctors, nurses or engineers to jobs abroad. **Brain gain** means the chance of working abroad encourages more people to train, and some of them stay. **Brain waste** is when skilled migrants can’t use their skills. Which effect is bigger depends on the case."
-     ],
-     builder:[
-      "**Mobility transition.** Wilbur Zelinsky (“The Hypothesis of the Mobility Transition”, *Geographical Review*, 1971) linked phases of mobility to the demographic transition: from little permanent migration in pre-modern societies, through mass rural–urban movement and emigration in early transition, to urban-to-urban movement, circulation and immigration in advanced societies.",
-      "**Migration hump.** Philip Martin used the term in the 1990s for a short-run rise in emigration with trade liberalization between Mexico and the United States. Michael Clemens (“The Emigration Life Cycle”, IZA Discussion Paper 13614, 2020) found emigration rising with income per person in poor countries, slowing after roughly PPP$5,000 and falling after roughly PPP$10,000, and argued the pattern holds within countries over time.",
-      "**The debate.** Claas Schneiderheinze and David Benček (*World Development* 182, 2024) found the hump across countries, but their panel estimates showed emigration to OECD countries falling as incomes rise within countries, while noting slower forces such as education and demographic change could still raise migration. The lesson: distinguish cross-sectional patterns from within-country change.",
-      "**Skilled emigration.** The World Health Assembly adopted the voluntary WHO Global Code of Practice on the International Recruitment of Health Personnel in 2010. On the brain-gain side, Mountford (1997) and Beine, Docquier and Rapoport (2001) modeled incentive effects; Abarcar and Theoharides (*Review of Economics and Statistics*, 2024) found that rising US demand for Filipino nurses increased nursing enrollment and licensing (about nine additional licensed nurses per emigrant), though licensing-exam pass rates fell."
-     ],
-     pro:[
-      "**Mechanisms of the hump.** Credit constraints (capabilities), rising aspirations through education and information, demographic transition (large young cohorts), structural transformation of agriculture, and networks that build up during the rising phase. De Haas frames this as a “migration transition” within broader social transformation.",
-      "**Policy relevance.** Programs aimed at reducing emigration through development (“root causes” approaches) rest on assumptions this debate tests. Evidence on any short-run reduction is weak in either direction for poorer countries, and effects found are gradual. Many researchers argue development should be judged on its own goals rather than on migration outcomes.",
-      "**Brain drain evidence.** Effects vary by country size, the share of the skilled who leave, the sector, return and diaspora links, and recognition of qualifications. Small states and health systems with acute shortages are most exposed; large countries may gain from incentive effects and circulation (AnnaLee Saxenian’s work on returning engineers). WHO publishes a health workforce support and safeguards list of countries from which active international recruitment is discouraged; check the current edition."
-     ]
-    },
-    related:["aspirations-capabilities","why-people-move","demographic-transition","remittances","diaspora"],
-    read:[{book:"imis", where:"Chapter 19 “Migration and Development”"}],
-    sources:[{t:"Clemens, “The Emigration Life Cycle: How Development Shapes Emigration from Poor Countries”, IZA DP 13614, 2020", url:"https://docs.iza.org/dp13614.pdf"},{t:"Schneiderheinze and Benček, “Higher economic growth in poor countries, lower migration flows to the OECD”, World Development 182, 2024 (DOI)", url:"https://doi.org/10.1016/j.worlddev.2024.106655"},{t:"WHO Global Code of Practice on the International Recruitment of Health Personnel (2010)", url:"https://www.who.int/publications/i/item/wha6316"}],
-    checked:"2026-11"},
-
-   {id:"climate-and-mobility", title:"Environment, climate and mobility", aka:["climate migration","environmental migration","climate refugees","disaster displacement","planned relocation","trapped populations"], tags:["migration","environment","climate"],
-    summary:"How environmental change shapes movement: mostly internal and short-distance, alongside other drivers. Also why “climate refugee” isn’t a legal category, and what planned relocation and trapped populations mean.",
-    levels:{
-     starter:[
-      "Floods, droughts, storms, rising seas and heat can make it harder to live and work in a place, so they affect who moves and who stays.",
-      "Three facts help. First, the environment rarely acts alone: a drought usually leads people to move when it combines with poverty, debt or conflict. Second, most people who move for environmental reasons stay **within their own country**, often close to home and often for a short time. Third, some people **can’t** move at all, because they are too poor or constrained: researchers call them trapped populations.",
-      "You often hear the phrase “climate refugee”, but it isn’t a legal category. The 1951 Refugee Convention protects people fleeing persecution, not environmental change. Some people displaced by disasters can still get protection in other ways.",
-      "Sometimes governments help whole communities move to safer ground: this is **planned relocation**."
-     ],
-     builder:[
-      "**Definitions.** IOM describes environmental migrants as people who move, within their country or abroad, temporarily or permanently, predominantly because sudden or progressive changes in the environment adversely affect their lives or living conditions. “Climate mobility” is used as an umbrella for movement (including displacement, migration and planned relocation) linked to climate change.",
-      "**Data.** IDMC’s Global Report on Internal Displacement 2026 counted 29.9 million disaster displacements in 2025 (down 35% from 2024’s very high figure), with storms about 60% of the total, and about 13.6 million people living in disaster displacement at the end of 2025. Displacements count movements, so one person can be counted more than once.",
-      "**Legal status.** Environmental factors aren’t among the 1951 Convention’s grounds (race, religion, nationality, membership of a particular social group, political opinion). The Migration Data Portal calls “climate refugee” not a legally valid term. Protection may come from refugee law where disasters interact with persecution or conflict, from broader regional definitions (OAU 1969, Cartagena 1984), from human rights law on non-refoulement, or from national and bilateral arrangements.",
-      "**Planned relocation.** Vunidogoloa in Fiji moved about two kilometers inland in 2014; Fiji adopted Planned Relocation Guidelines in 2018 and standard operating procedures in 2023. Researchers have documented hundreds of planned relocations in every world region."
-     ],
-     pro:[
-      "**Teitiota.** In views published in 2020, the UN Human Rights Committee found New Zealand had not violated Ioane Teitiota’s right to life by returning him to Kiribati, but recognized that, without strong national and international efforts, climate change effects may expose people to violations that trigger non-refoulement obligations.",
-      "**Bilateral arrangements.** The Australia–Tuvalu Falepili Union treaty (signed November 9, 2023, in force August 28, 2024) recognizes Tuvalu’s continuing statehood despite sea-level rise and created the Falepili Mobility Pathway to permanent residence; the first ballot (opened June 16, 2025) offered up to 280 places, and a second ballot (May–June 2026) offered up to 280 more. Numbers in later years are agreed between the two countries.",
-      "**Research cautions.** Projections of future “climate migrants” vary enormously with assumptions and definitions and should be read as scenarios, not forecasts. Attribution is hard: environmental stress works through livelihoods, prices and conflict. Mobility can be adaptation (diversifying income) as well as a failure to adapt, and immobility can be a risk. The UK Government Office for Science Foresight report *Migration and Global Environmental Change* (2011) popularized the concern for trapped populations.",
-      "**Regional definitions.** Whether the OAU and Cartagena wording on events seriously disturbing public order covers disasters is debated; check current UNHCR guidance before relying on it."
-     ]
-    },
-    related:["climate-politics","refugees-and-displacement","aspirations-capabilities","why-people-move","human-security"],
-    sources:[{t:"Migration Data Portal: Environmental migration (definitions and data)", url:"https://www.migrationdataportal.org/themes/environmental_migration_and_statistics"},{t:"IDMC, Global Report on Internal Displacement 2026: summary", url:"https://api.internal-displacement.org/sites/default/files/publications/documents/2026-idmc-global-report-on-internal-displacement-2026-summary-en.pdf"},{t:"Australian Government DFAT: Australia–Tuvalu Falepili Union treaty", url:"https://www.dfat.gov.au/geo/tuvalu/australia-tuvalu-falepili-union-treaty"}],
-    checked:"2026-11"},
-
-   {id:"gender-and-migration", title:"Gender and migration", aka:["feminization of migration","global care chains","care work","women and migration"], tags:["migration","gender"],
-    summary:"How gender shapes who moves, why and how; what the “feminization of migration” does and doesn’t mean; and global care chains.",
-    levels:{
-     starter:[
-      "Gender, the roles and expectations societies attach to being a woman, a man or another gender, shapes migration at every step: who is expected to earn and who to care, which jobs are offered to whom, and who decides in a family.",
-      "You may hear about the **feminization of migration**. It doesn’t mean women are now most migrants: UN DESA counted women and girls as just under half (48%) of international migrants in 2024. It mostly means that more women migrate **on their own as workers**, often as the main earners for their families, and that researchers stopped assuming migrants are men.",
-      "A **global care chain** is a chain of care across borders: a woman cares for a family’s children abroad, while her own children are cared for by a relative or a paid helper at home."
-     ],
-     builder:[
-      "**Patterns.** Gender shapes migration through family norms (marriage is the reason most women give for moving in India’s census), labor markets (male-dominated construction recruitment to the Gulf; female-dominated domestic, care and nursing work in many destinations), and law (some visa categories and labor protections exclude domestic work).",
-      "**Feminization, with nuance.** Castles and Miller’s *The Age of Migration* (first edition 1993) listed feminization as a general trend. UN DESA’s 2024 estimates show women and girls at 48% globally, with male migration growing faster recently, mainly to Northern Africa and Western Asia; in Europe, Northern America and Latin America and the Caribbean the share has been about half since 1990. The better-supported meaning concerns women’s independent labor migration and their visibility in research.",
-      "**Care chains.** Arlie Russell Hochschild introduced global care chains in “Global Care Chains and Emotional Surplus Value” (2000), drawing on Rhacel Salazar Parreñas’s *Servants of Globalization* (2001) on Filipina domestic workers in Rome and Los Angeles. Eleonore Kofman and Parvati Raghuram broadened the frame to social reproduction: nurses, care homes, teachers, men in care work, and care for older people.",
-      "**Households.** Feminist research challenged NELM’s unified household, showing negotiation and conflict over who migrates and who controls remittances."
-     ],
-     pro:[
-      "**Intersectionality.** Gender combines with class, race, nationality, age and legal status: a highly skilled woman doctor and a domestic worker on a tied visa face very different conditions. Researchers use [[intersectionality|intersectional]] analysis to avoid treating “women migrants” as one group.",
-      "**Changing roles.** Migration can shift gender relations at origin (women managing farms and money when men leave; men taking on care when women leave) and at destination, but effects are not uniform and can reinforce norms as well as loosen them.",
-      "**Cautions.** Avoid two stereotypes: women as passive dependants and women as victims. The language of “left-behind” children can stigmatize migrant mothers while fathers’ absence goes unremarked. And trafficking concerns, though real, shouldn’t be used to frame all women’s migration as dangerous, which can justify restrictions on women’s mobility; researchers debate where protection becomes paternalism.",
-      "**Data.** Sex-disaggregated data are better for stocks than for flows, reasons for moving or outcomes; check what a source actually measures."
-     ]
-    },
-    related:["sex-gender","gender-stratification","economic-migration-theories","why-people-move"],
-    read:[{book:"imis", where:"Chapter 18 “Gender and Migration”"}],
-    sources:[{t:"UN DESA Population Division: International Migrant Stock (2024 estimates and key facts)", url:"https://www.un.org/development/desa/pd/content/international-migrant-stock"},{t:"Kofman and Raghuram, “Gender and Migration”, in Introduction to Migration Studies (2022) (DOI)", url:"https://doi.org/10.1007/978-3-030-92377-8_18"}],
-    checked:"2026-11"},
-
-   {id:"trafficking-and-smuggling", title:"Human trafficking and migrant smuggling", aka:["Palermo Protocols","trafficking in persons","smuggling of migrants","act means purpose"], tags:["migration","law"],
-    summary:"Two different crimes under the 2000 Palermo Protocols: trafficking (act, means, exploitative purpose; no border needed) and smuggling (procuring illegal entry for profit; always cross-border).",
-    levels:{
-     starter:[
-      "People often mix up trafficking and smuggling, but they are different crimes.",
-      "**Human trafficking** is about **exploiting a person**: recruiting or moving someone by force, threats, fraud or deception, in order to exploit them, for example in forced labor or sexual exploitation. It can happen without crossing any border. For children, it counts as trafficking even without force or deception.",
-      "**Migrant smuggling** is about **crossing a border illegally**: someone arranges another person’s illegal entry into a country, for money or another benefit. The migrant usually agrees, and the arrangement usually ends on arrival.",
-      "The two can overlap: a smuggling journey can turn into trafficking if people are held or forced to work on arrival.",
-      {key:"Trafficking is a crime against a person. Smuggling is a crime about crossing a border."}
-     ],
-     builder:[
-      "Both are defined in protocols supplementing the UN Convention against Transnational Organized Crime, adopted by the UN General Assembly in resolution 55/25 on November 15, 2000 (the Palermo Protocols).",
-      "**Trafficking Protocol, Article 3.** Trafficking in persons is the recruitment, transportation, transfer, harboring or receipt of persons (**act**), by means of the threat or use of force or other forms of coercion, abduction, fraud, deception, abuse of power or of a position of vulnerability, or giving or receiving payments to a person having control over another (**means**), for the purpose of exploitation (**purpose**), which includes at a minimum sexual exploitation, forced labor or services, slavery or similar practices, servitude or the removal of organs. Consent to intended exploitation is irrelevant where any means is used; for a child (under 18), no means is required.",
-      "**Smuggling Protocol, Article 3.** Smuggling of migrants is the procurement, to obtain a financial or other material benefit, of the illegal entry of a person into a State Party of which the person is not a national or permanent resident. Article 5: migrants shall not become liable to criminal prosecution under the Protocol for having been the object of smuggling. Article 16 requires measures to protect smuggled migrants’ rights, including the right to life.",
-      {table:[["","Trafficking","Smuggling"],["Border","Not required","Always"],["Exploitation","Always the purpose","Not part of the definition"],["Consent","Irrelevant if means used","Usually given"]]}
-     ],
-     pro:[
-      "**Entry into force.** The Trafficking Protocol entered into force on December 25, 2003, and the Smuggling Protocol on January 28, 2004. The parent Convention entered into force on September 29, 2003, and had 195 parties as of August 2026 (UNODC). Check the UN Treaty Collection for current party numbers of each protocol.",
-      "**Saving clauses.** Article 14(1) of the Trafficking Protocol states that nothing in it affects rights and obligations under international law, including international humanitarian law, human rights law and, where applicable, the 1951 Convention, the 1967 Protocol and the principle of non-refoulement. The Smuggling Protocol has a similar saving clause. Being trafficked or smuggled doesn’t remove anyone’s right to seek asylum.",
-      "**In practice.** Cases blur: debts, deception and coercion may arise mid-journey. Non-punishment of trafficking victims for offenses they were compelled to commit is recognized in other instruments and guidance rather than in the Trafficking Protocol’s text. Researchers also caution that anti-smuggling and anti-trafficking measures can push people onto more dangerous routes if safe pathways are scarce; governments and researchers disagree on how to balance enforcement and protection.",
-      "**Words.** Use “trafficked person”, “victim of trafficking” or “survivor of trafficking”, and “smuggled migrant”; avoid “illegal” for people."
-     ]
-    },
-    related:["refugees-and-displacement","non-refoulement","gender-and-migration","why-people-move"],
-    sources:[{t:"UNODC: Human trafficking FAQs (elements, consent, difference from smuggling)", url:"https://www.unodc.org/unodc/en/human-trafficking/faqs.html"},{t:"Protocol against the Smuggling of Migrants by Land, Sea and Air (text, University of Minnesota Human Rights Library)", url:"https://hrlibrary.umn.edu/instree/smuggling.html"},{t:"Protocol to Prevent, Suppress and Punish Trafficking in Persons (text, University of Minnesota Human Rights Library)", url:"https://hrlibrary.umn.edu/instree/trafficking.html"}],
-    checked:"2026-11"},
-
-   {id:"hein-de-haas", title:"Hein de Haas", aka:["de Haas"], tags:["migration","thinkers"],
-    summary:"Dutch sociologist and geographer of migration, known for the aspirations–capabilities framework, work on migration and development, and *How Migration Really Works* (2023).",
-    levels:{
-     starter:[
-      "**Hein de Haas** is a Dutch migration researcher, a sociologist and geographer. He is Professor of Sociology at the University of Amsterdam.",
-      "His big idea is that migration depends on two things: whether people **want** to move (aspirations) and whether they **can** (capabilities). That explains why so many people who would like to move never do, why many who could move choose to stay, and why countries often see **more** emigration as they first become richer.",
-      "He also writes for the general public. His book *How Migration Really Works* (2023) tests common beliefs about migration against evidence, and he is the lead author of a widely used textbook, *The Age of Migration*.",
-      "Much of his research is on migration from Morocco, and he has lived and worked in the Netherlands, Morocco and the United Kingdom."
-     ],
-     builder:[
-      "**Positions.** Professor of Sociology at the University of Amsterdam (Amsterdam Institute for Social Science Research) and Professor of Migration and Development at Maastricht University / UNU-MERIT. He was a founding member and co-director of the International Migration Institute (IMI) at the University of Oxford (2006–2015), which he now directs at the University of Amsterdam.",
-      "**Key works.**",
-      {list:[
-        "“A theory of migration: the aspirations-capabilities framework”, *Comparative Migration Studies* 9, 8 (2021), open access.",
-        "*How Migration Really Works: A Factful Guide to the Most Divisive Issue in Politics* (Penguin, 2023; US edition Basic Books).",
-        "*The Age of Migration: International Population Movements in the Modern World*, 6th edition (2020), with Stephen Castles and Mark J. Miller; the book’s first edition, by Castles and Miller, appeared in 1993.",
-        "*Revisiting Moroccan Migrations* (2016), co-edited with Mohamed Berriane and Katharina Natter."
-      ]},
-      "**Other contributions.** His 2010 article “The Internal Dynamics of Migration Processes” asked why migration flows decline as well as grow, and his empirical work tests the migration transition across countries. He often stresses the role of labor demand in destination countries.",
-      "**How researchers use his work.** The aspirations–capabilities framework is widely used to study immobility, migration intentions and the migration–development link, and to move beyond push–pull lists."
-     ],
-     pro:[
-      "**Arguments.** De Haas argues that development and social transformation tend to increase emigration initially (a migration transition); that network and systems theories explain the perpetuation but not the decline of migration (2010); and that many migration policies have limited or unintended effects because they ignore labor demand and the structural drivers of migration. *How Migration Really Works* sets out these claims for a general audience.",
-      "**Reception and critique.** Supporters value the framework’s ability to explain staying and its bridge between voluntary and forced migration. Critics note that aspirations are hard to measure, that the four-cell typology simplifies mixed motives, and that some of his policy conclusions are contested by researchers and policymakers who read the evidence differently. His public writing is sometimes described as myth-busting; readers should check each claim against the evidence he cites, as with any author.",
-      "**Lineage.** His work builds on Zelinsky, Skeldon, Sen, Berlin and Carling, and on the Castles–Miller tradition of linking migration to global social change."
-     ]
-    },
-    related:["aspirations-capabilities","migration-and-development-hump","migration-networks","why-people-move"],
-    sources:[{t:"University of Amsterdam: profile of Prof. dr. H.G. (Hein) de Haas", url:"https://www.uva.nl/profiel/h/a/h.g.dehaas/h.g.dehaas.html"},{t:"Guilford Press: The Age of Migration, 6th edition (2020), authors", url:"https://www.guilford.com/books/The-Age-of-Migration/Haas-Castles-Miller/9781462542895/authors"},{t:"de Haas (2021), Comparative Migration Studies, full text", url:"https://pmc.ncbi.nlm.nih.gov/articles/PMC7902564/"}],
-    checked:"2026-11"}
+    {id:"early-human-journeys", title:"Early humans and their journeys", aka:["Homo sapiens origins","out of Africa","peopling of the world"], tags:["history","deep past"], summary:"Homo sapiens appears in Africa about 300,000 years ago and spread to every continent except Antarctica, meeting and mixing with other humans. Every date is a debated range.",
+     levels:{
+      starter:["Our species, *Homo sapiens*, first appears in Africa about **300,000 years ago**. The oldest fossils found so far come from Jebel Irhoud in Morocco. For most of our history, other kinds of human lived at the same time, such as Neanderthals in Europe and western Asia and Denisovans in Asia.","From Africa, people slowly spread across the world. They reached Australia by boat at least 45,000 to 50,000 years ago, the Americas at least about 21,000 years ago (a debated date), and the far Pacific islands only in the last thousand years.","On the way, our ancestors had children with Neanderthals and Denisovans. Many people today carry a little of their DNA.",{key:"Our species began in Africa and spread everywhere over tens of thousands of years. The exact dates keep changing as new evidence is found."}],
+      builder:["**How dates are found.** Fossils, stone tools and the earth layers around them are dated by scientific methods, such as luminescence and radiocarbon dating (Unit 9). Ancient DNA shows how groups were related and when they mixed.",{table:[["Event","Current range","Status"],["Homo sapiens in Africa","about 300,000 years ago","Well supported (Jebel Irhoud, 2017)"],["Main spread out of Africa","about 70,000–45,000 years ago","Broadly agreed; exact timing debated"],["Neanderthal mixing","about 50,000–43,500 years ago","2024 genome study"],["Australia","at least 45,000–50,000; possibly 65,000","65,000 debated (Madjedbebe)"],["Americas","at least about 21,000–23,000 years ago","White Sands footprints; debated"]]},"**Foragers.** For almost all of this time, everyone lived as hunter-gatherers. Their lives varied a lot: some moved often, others settled near rich coasts. They made tools, ornaments and art, and crossed seas."],
+      pro:["**Pan-African origin.** The Jebel Irhoud finds (Hublin and colleagues, *Nature*, 2017) moved the earliest *Homo sapiens* back by about 100,000 years and supported a model in which modern features developed across many African populations, not in one small region. Some researchers question how “modern” the Irhoud skulls are; the model is widely discussed, not settled.","**Gene flow.** People with ancestry from outside Africa carry about 1–2 percent Neanderthal DNA. A 2024 study of ancient genomes dated the main mixing to roughly 50,000–43,500 years ago, which also sets a latest date for the main dispersal. Some Oceanian populations carry substantial Denisovan ancestry.","**Contested arrival dates.** For Australia, the Madjedbebe excavators (Clarkson and colleagues, 2017) argue for about 65,000 years; critics point to possible movement of artifacts through the soil. For the Americas, the White Sands footprints were dated to 21,000–23,000 years ago in 2021 and supported by pollen and quartz dating in 2023; some archaeologists still argue the dates are too old. Teach these as debates, with each side’s evidence."]},
+     related:["origins-of-farming","migration-in-history"], read:[{book:"owh1", where:"Chapter 2, sections 2.1 “Early Human Evolution and Migration” and 2.2 “People in the Paleolithic Age”"}],
+     sources:[{t:"Max Planck Institute for Evolutionary Anthropology: The first of our kind (Jebel Irhoud)", url:"https://www.eva.mpg.de/homo-sapiens.html"},{t:"Max Planck Society: New timeline for Neandertal gene flow event (2024)", url:"https://www.mpg.de/23832006/new-timeline-for-neandertal-gene-flow-event"},{t:"US Geological Survey: Study confirms age of oldest fossil human footprints in North America (2023)", url:"https://www.usgs.gov/news/national-news-release/study-confirms-age-oldest-fossil-human-footprints-north-america"}], checked:"2026-12"},
+    {id:"origins-of-farming", title:"The origins of farming", aka:["Neolithic Revolution","agricultural revolution","domestication"], tags:["history","farming"], summary:"People in at least about 11 regions domesticated plants or animals on their own, starting about 12,000–11,000 years ago. Farming brought surpluses and growth, and health costs that researchers still debate.",
+     levels:{
+      starter:["**Farming** means growing plants and raising animals for food. Over many generations, people changed wild plants and animals until they depended on people. This is **domestication**.","Farming did not begin in one place. People in at least about 11 regions began on their own: wheat and barley in the Fertile Crescent, rice and millet in China, maize and squash in Mesoamerica, potatoes in the Andes, taro and bananas in New Guinea, sorghum and pearl millet in Africa, sunflowers in eastern North America, and more.","Farming fed more people, but early farmers were often less healthy than the foragers before them.",{key:"Farming began independently in many regions. It made larger populations possible and also brought new costs."}],
+      builder:[{table:[["Center","Example crops or animals","Earliest good evidence (approx.)"],["Fertile Crescent","wheat, barley; sheep, goats","about 11,000 years ago"],["China","millet, rice; pigs","about 10,000–8,000 years ago"],["Mesoamerica","squash, maize","at least 8,700 years ago"],["Andes and Amazonia","squash, potato, manioc; llama","by about 9,000 years ago"],["New Guinea","taro, banana","7,000, possibly 10,000 years ago"],["Sahel and Sudan","sorghum, pearl millet","about 5,500–4,500 years ago"],["Eastern North America","squash, sunflower","about 5,000 years ago"]]},"**Costs and gains.** Most skeleton studies show early farmers were shorter and had more tooth decay, hunger and infection than earlier foragers (Cohen and Armelagos 1984; Mummert and colleagues 2011). But farming supported far larger populations, and stored surpluses later fed cities and states.","**Spread.** Farming spread both by farmers moving (as ancient DNA shows for Europe) and by foragers adopting crops and methods."],
+      pro:["**Slow domestication.** Larson and colleagues (*PNAS*, 2014) note that fixing traits such as non-shattering seed heads in wheat and barley took about 2,000–4,000 years, after a long period of cultivating wild plants. They count at least 11 independent centers; the number depends on definitions.","**Why then?** Explanations include post-glacial climate stability (the Holocene began about 11,700 years ago), population pressure, social demands such as feasting, and gradual co-evolution. Most researchers combine them. Göbekli Tepe (9600–8200 BCE, built by hunter-gatherers according to UNESCO) shows large-scale cooperation before full farming.","**The welfare debate.** Diamond’s 1987 essay called farming “the worst mistake in the history of the human race”. Critics stress population growth, security and what farming made possible later. Graeber and Wengrow (2021) argue inequality did not follow automatically. Present each position with its evidence; avoid declaring a winner."]},
+     related:["early-human-journeys","first-cities-and-writing","black-death-and-pandemics"], read:[{book:"owh1", where:"Chapter 2, section 2.3 “The Neolithic Revolution”"}],
+     sources:[{t:"Larson et al., Current perspectives and the future of domestication studies, PNAS (2014)", url:"https://pmc.ncbi.nlm.nih.gov/articles/PMC4035915/"},{t:"UNESCO World Heritage: Kuk Early Agricultural Site", url:"https://whc.unesco.org/en/list/887"},{t:"UNESCO World Heritage: Göbekli Tepe", url:"https://whc.unesco.org/en/list/1572"}], checked:"2026-12"},
+    {id:"first-cities-and-writing", title:"First cities, states and writing", aka:["early civilizations","urban revolution","invention of writing"], tags:["history","cities","writing"], summary:"Cities and early states appeared in several river valleys and coasts, mostly independently, and writing was invented at least four times, first for keeping records.",
+     levels:{
+      starter:["A **city** is a large settlement where many people are specialists who do not grow their own food. An **early state** is a government that rules a territory, collects taxes or tribute, organizes labor and uses force.","Cities and states began in several places: Mesopotamia (Uruk, about 3200 BCE), Egypt (about 3100 BCE), the Indus valley (about 2600–1900 BCE), the coast of Peru (Caral, about 3000–1800 BCE), north China and Mesoamerica.","Writing was invented on its own at least four times: in Mesopotamia, Egypt, China and Mesoamerica. The first Mesopotamian writing recorded goods and workers’ rations.",{key:"Cities and writing began in several places. Early writing was mostly a tool for counting and control."}],
+      builder:["**Surpluses and specialists.** Cities depended on food grown by farmers in the countryside. States collected that surplus as taxes, tribute or labor and used it to feed workers, priests, soldiers and officials.","**The four pristine scripts.** The University of Chicago’s Institute for the Study of Ancient Cultures names Mesopotamia, Egypt, China and Mesoamerica. Mesopotamian proto-cuneiform tablets from about 3300–3000 BCE record goods and rations. Chinese writing is known from Shang oracle bones (by about 1200 BCE). Mesoamerican writing appears by about 400 BCE, perhaps earlier. Whether Egyptian writing was fully independent of Mesopotamia is debated.","**Undeciphered and non-script records.** The Indus script remains undeciphered. In the Andes, knotted-cord khipu stored numbers and other information; the excavators of Caral report one there."],
+      pro:["**Comparing early centers.** Not all early cities fit one model. The Indus cities show careful planning (grid streets, drains, wells) but no clear palaces or royal tombs, and their government is debated. Caral built monuments without pottery or known writing. Mesopotamia had competing city-states before larger states.","**Dating cautions.** Dates for early dynasties (Egypt’s unification, Erlitou and Shang, the Olmec) come from a mix of radiocarbon, king lists and later texts; ranges differ between textbooks. Quote them as approximate.","**Population figures.** Estimates for early cities such as Uruk, Harappa and Mohenjo-daro vary widely between scholars because they depend on assumptions about house density. Present them as ranges, with whose estimate it is."]},
+     related:["origins-of-farming","how-early-empires-held-together"], read:[{book:"owh1", where:"Chapter 3 “Early Civilizations and Urban Societies”, sections 3.1–3.4"}],
+     sources:[{t:"The Metropolitan Museum of Art: Uruk, the first city", url:"https://www.metmuseum.org/essays/uruk-the-first-city"},{t:"ISAC, University of Chicago: Visible Language: Inventions of Writing in the Ancient Middle East and Beyond", url:"https://isac.uchicago.edu/node/3289"},{t:"UNESCO World Heritage: Sacred City of Caral-Supe", url:"https://whc.unesco.org/en/list/1269"}], checked:"2026-12"},
+    {id:"how-early-empires-held-together", title:"How early empires held together", aka:["ancient empires","imperial rule"], tags:["history","empires"], summary:"Empires were built by named rulers through conquest and held together by roads, taxes, armies, officials, shared standards, law, religion and local elites.",
+     levels:{
+      starter:["An **empire** is a large state in which one center rules many peoples and lands, usually unequally. Early empires were made by conquest. Kings and their armies killed, enslaved and moved many people.","To keep control, empires used a toolkit: roads and messengers, taxes and tribute, armies, officials, shared standards such as one script or currency, law, religion, and alliances with local leaders.","Examples include Achaemenid Persia (about 550–330 BCE), the Maurya Empire in South Asia (from about 321 BCE), Qin and Han China (221 BCE–220 CE), Rome, Aksum in northeast Africa and, later, the Inca.",{key:"Empires were built by force and held together by organization. Different empires used different mixes of tools."}],
+      builder:[{table:[["Empire","Key tools"],["Achaemenid Persia","Satrapies; the Royal Road (about 2,500 km, 111 stations, per Herodotus); tribute; tolerance of local customs"],["Maurya","Army, officials, taxes; Ashoka’s edicts carved across the empire"],["Qin and Han","Standard script, currency and measures; officials appointed from the center; Legalism, then Confucian education"],["Rome","Roads, a professional army, local city elites, citizenship (widened in 212 CE), enslaved labor"]]},"**Naming responsibility.** Ashoka’s Rock Edict 13 records 100,000 killed and 150,000 deported in his war on Kalinga. Qin Shi Huang ordered the burning of books in 213 BCE. Assyrian kings boasted of deporting whole populations. Use rulers’ own records, and read them critically."],
+      pro:["**Royal texts as sources.** Inscriptions such as Ashoka’s edicts, the Cyrus Cylinder and Augustus’s *Res Gestae* are propaganda as well as evidence. The popular claim that the Cyrus Cylinder is the first human rights charter is rejected by historians of the period, who read it as a Babylonian-style royal text.","**Why empires end.** Historians name many causes (fiscal strain, succession disputes, revolts, epidemics, climate, outside attack) and weigh them differently. The end of Roman rule in the west is the classic debate: invasion, internal weakness, or gradual transformation.","**Comparison.** Comparative historians often contrast centralizing empires (Qin) with tributary ones that left local rulers in place (Persia, the Mexica). Many empires mixed both."]},
+     related:["first-cities-and-writing","mongol-empire","americas-and-africa-before-1500"], read:[{book:"owh1", where:"Chapter 4, section 4.3 “The Persian Empire”; Chapter 5, sections 5.1 and 5.4; Chapter 7, sections 7.2–7.3"}],
+     sources:[{t:"Livius.org: The Royal Road (Herodotus, Histories 5.52–53)", url:"https://livius.org/articles/concept/royal-road"},{t:"The Metropolitan Museum of Art: Qin dynasty (221–206 B.C.)", url:"https://www.metmuseum.org/essays/qin-dynasty-221-206-b-c"},{t:"Oregon State University open textbook: The Edicts of Ashoka", url:"https://open.oregonstate.education/ancientcivilizations/chapter/edicts-of-ashoka/"}], checked:"2026-12"},
+    {id:"religions-on-the-move", title:"Religions and philosophies on the move", aka:["spread of religions","Axial Age","missionary religions"], tags:["history","religion"], summary:"How major traditions began and spread before 1500, through teachers, trade, rulers, conquest and migration, and how they changed as they traveled.",
+     levels:{
+      starter:["Historians study religions by describing what people believed and did, not by deciding which is true.","Several traditions spread far from where they began. Buddhism began in northern India and became strongest in East and Southeast Asia. Christianity began in Judea and spread across the Roman world, Ethiopia and beyond. Islam began in Arabia in the 600s CE and spread from Spain to Indonesia.","Religions spread through teachers and missionaries, traders, rulers who converted, conquest and migration. As they traveled, they adapted to new languages and customs.",{key:"Religions traveled with people and changed as they went. History describes them without ranking them, and names who protected or persecuted believers."}],
+      builder:["**Five ways of spreading.** Missions (Ashoka’s Buddhist missions in the 200s BCE); trade (Muslim merchants in West Africa and Southeast Asia); rulers converting (Ezana of Aksum, 300s CE; Constantine from 312 CE; Theodosius I making Christianity the official religion in 380 CE); conquest (the Arab-Islamic conquests of the 600s–700s, followed by gradual conversion); migration (Jewish communities across many regions).","**Syncretism.** Scholars use this word for the blending of traditions, such as Chinese Buddhism using Daoist words. It describes; it does not judge.","**Persecution and protection.** Name rulers: Diocletian’s persecution of Christians (from 303 CE), Theodosius I’s bans on traditional sacrifice, the Tang emperor Wuzong’s closure of Buddhist monasteries (845 CE). Many Islamic states gave Jews and Christians protected but unequal status (*dhimmi*)."],
+      pro:["**The Axial Age debate.** Karl Jaspers (1949) proposed that about 800–200 BCE saw new ethical and reflective thought in China, India, Israel and Greece. Critics argue the label selects a few Eurasian figures, ignores other regions, and forces different long processes into one frame. Some sociologists and historians still find it useful as a comparative question.","**Dating founders.** Traditional dates for the Buddha, Confucius and others differ from historians’ ranges because the earliest texts were written later. Report both, clearly labeled.","**Conversion is slow.** Studies of conversion in the early Islamic world, medieval Europe and Southeast Asia show that a ruler’s new faith often took generations to become the faith of most subjects."]},
+     related:["premodern-trade-networks","scholarship-islamic-world","religion"], read:[{book:"owh1", where:"Chapter 5, section 5.4; Chapter 7, section 7.4 “Religion in the Roman Empire”; Chapter 11 “The Rise of Islam and the Caliphates”"}],
+     sources:[{t:"OpenStax, World History Volume 1, Chapter 11 introduction (The Rise of Islam and the Caliphates)", url:"https://openstax.org/books/world-history-volume-1/pages/11-introduction"},{t:"Oregon State University open textbook: The Edicts of Ashoka", url:"https://open.oregonstate.education/ancientcivilizations/chapter/edicts-of-ashoka/"}], checked:"2026-12"},
+    {id:"premodern-trade-networks", title:"Trade networks before 1500", aka:["Silk Roads","Indian Ocean trade","trans-Saharan trade"], tags:["history","trade"], summary:"The Silk Roads, the Indian Ocean and the trans-Saharan routes linked Afro-Eurasia, moving goods, religions, technologies, enslaved people and diseases.",
+     levels:{
+      starter:["Long before modern globalization, trade linked distant regions. Three great networks stood out.","The **Silk Roads** were land routes across Central Asia, linking China with Persia, India and the Mediterranean. The **Indian Ocean** trade used the seasonal monsoon winds to link East Africa, Arabia, India and China by sea. The **trans-Saharan** routes used camel caravans to link West Africa’s gold with North Africa’s markets and desert salt.","Most goods moved in relays, from trader to trader. Along with goods, religions, ideas, technologies such as paper, enslaved people and diseases also traveled.",{key:"Trade networks connected Afro-Eurasia long before 1500, and carried far more than goods."}],
+      builder:[{table:[["Network","How","Main goods"],["Silk Roads","Camel and horse caravans between oasis towns","silk, horses, glass, silver, paper"],["Indian Ocean","Ships timed to the monsoon","spices, cotton cloth, porcelain, gold, ivory"],["Trans-Saharan","Camel caravans across the desert","gold, salt, copper, books, kola nuts"]]},"**Key players.** Sogdian merchants on the Silk Roads; Swahili city-states such as Kilwa on the East African coast; the Sahel states of Ghana, Mali and Songhai, which grew by taxing trade.","**The name.** Ferdinand von Richthofen coined *Seidenstraße* in 1877. Historians now often use the plural."],
+      pro:["**Enslavement on the routes.** Trans-Saharan, Indian Ocean and steppe networks carried enslaved people. Name actors where records allow: raiding states and traders, buyers in North Africa, Arabia, Iraq and India. The Zanj revolt (869–883) was a long rising of enslaved East Africans in southern Iraq against the Abbasid state. Volume estimates are wide and contested; give them as ranges with sources.","**Relay economics.** Each intermediary added profit and tolls, so distant goods were luxuries. States competed to control chokepoints.","**Disease.** The same connections carried plague in the 1340s, linking this topic to the Black Death."]},
+     related:["mongol-empire","black-death-and-pandemics","religions-on-the-move","global-trade"], read:[{book:"owh1", where:"Chapter 12, sections 12.1–12.3; Chapter 9, section 9.4; Chapter 15, section 15.3"}],
+     sources:[{t:"OpenStax, World History Volume 1, Chapter 12 introduction (India, the Indian Ocean Basin, and East Asia)", url:"https://openstax.org/books/world-history-volume-1/pages/12-introduction"},{t:"The Metropolitan Museum of Art: The Empires of the Western Sudan: Mali Empire", url:"https://www.metmuseum.org/essays/the-empires-of-the-western-sudan-mali-empire"}], checked:"2026-12"},
+    {id:"mongol-empire", title:"The Mongol Empire", aka:["Chinggis Khan","Genghis Khan","Pax Mongolica"], tags:["history","empires","Eurasia"], summary:"Built by the conquests of Chinggis Khan and his descendants from 1206, split into four khanates by 1260, it caused immense destruction and also linked Eurasia.",
+     levels:{
+      starter:["In **1206**, an assembly of steppe leaders proclaimed Temüjin **Chinggis Khan**. He and his descendants conquered lands from Korea and China to Persia and Russia within about 50 to 70 years.","Their armies destroyed many cities and killed and enslaved very many people. Under Mongol rule, travel and trade across Eurasia also became easier for those who accepted it: historians call this the **Pax Mongolica**.","By 1260 the empire had split into four khanates. The Yuan dynasty ruled China until 1368.",{key:"The Mongol Empire was built by violent conquest and also connected Eurasia. Historians describe both, and name who did what."}],
+      builder:["**Organization.** Chinggis divided his army into units of 10, 100, 1,000 and 10,000, mixing groups to build loyalty to him. The *yassa* rules banned religious favoritism. The *yam* relay stations carried messages and officials; *paiza* passes showed the khan’s protection.","**Conquests with named commanders.** Zhongdu (1215) under Chinggis; Khwarazm (from 1219) after its ruler had a Mongol envoy killed; Russia and eastern Europe (1237–1242) under Batu and Subutai; Baghdad (1258) under Hülegü.",{table:[["Khanate","Region","End"],["Yuan","China, Mongolia","1368"],["Ilkhanate","Persia, Iraq","1335"],["Chagatai","Central Asia","Split in the 1340s"],["Golden Horde","Western steppe, tribute from Russia","1400s; rule over Moscow ended 1480"]]}],
+      pro:["**Death tolls.** Contemporary chroniclers give very large numbers, which historians regard as inflated. Modern estimates vary widely because famine, disease and flight followed the wars. State that the destruction was massive and the totals are debated; never let the debate about numbers blur responsibility.","**Legacy debate.** Some historians stress demographic and economic damage, especially in Iran and Iraq; others stress connection, religious pluralism and administrative borrowing. Avoid balance-sheet framing in which trade offsets massacres.","**Sources.** Persian historians such as Juvayni and Rashid al-Din served Mongol rulers; Chinese, Russian, Armenian and Arabic sources often wrote as victims. *The Secret History of the Mongols* gives a Mongol view. Read each for its position."]},
+     related:["premodern-trade-networks","black-death-and-pandemics","how-early-empires-held-together"], read:[{book:"owh1", where:"Chapter 14 “Pax Mongolica: The Steppe Empire of the Mongols”, sections 14.1–14.3"}],
+     sources:[{t:"OpenStax, World History Volume 1, 14.2 Chinggis Khan and the Early Mongol Empire", url:"https://openstax.org/books/world-history-volume-1/pages/14-2-chinggis-khan-and-the-early-mongol-empire"},{t:"Morgan, D. O. (1990), Čengīz Khan, Encyclopaedia Iranica V/2", url:"https://www.iranicaonline.org/articles/chinggis-khan"}], checked:"2026-12"},
+    {id:"scholarship-islamic-world", title:"Scholarship in the Islamic world", aka:["translation movement","House of Wisdom","Islamic Golden Age"], tags:["history","science","knowledge"], summary:"From Abbasid Baghdad onward, scholars of several faiths translated Greek, Persian and Indian works into Arabic and made major new contributions, which later reached Europe and other regions.",
+     levels:{
+      starter:["In Baghdad, founded in 762 CE, scholars translated many Greek, Persian and Indian works into Arabic from the late 700s to the late 900s. This is the **translation movement**.","They also made new discoveries. Al-Khwarizmi’s book gave us the word “algebra”, and his name gave us “algorithm”. Ibn al-Haytham tested ideas about light with experiments. Ibn Sina’s *Canon of Medicine* was used for centuries.","The number system we use came from India, passed through the Islamic world, and reached Europe around 1200. That is why it is called **Hindu-Arabic**.",{key:"Scholars in the Islamic world did much more than preserve old books. They corrected them and added new knowledge."}],
+      builder:["**Who and why.** Patrons included caliphs, officials and wealthy families. Translators included Christians such as Hunayn ibn Ishaq (809–873). The knowledge served medicine, astronomy, calendars, tax and inheritance calculations, and philosophy.","**The House of Wisdom debate.** Historians such as Dimitri Gutas argue that the *Bayt al-Hikma* was mainly a palace library and office, and that translation was funded by many private patrons, not one academy.","**Transmission.** Arabic works were translated into Latin in Toledo and Sicily in the 1100s (Gerard of Cremona translated dozens). Fibonacci’s *Liber Abaci* (1202) introduced Hindu-Arabic numerals to Italian readers."],
+      pro:["**Against “preservation”.** Framing Islamic scholarship as a storehouse for Europe underrates original work (algebra, optics, astronomy at Maragha, medicine) and treats Europe as the end point.","**Against “golden age and decline”.** Scholarship continued after 1258: Maragha under the Ilkhanate, Ulugh Beg’s observatory in Samarkand (1420s), Ottoman, Safavid and Mughal scholarship, and Timbuktu. The decline narrative owes much to nineteenth-century European writers.","**Other centers.** Nalanda in India (from the 400s CE), Song China’s printing and science, Byzantine Constantinople. Knowledge moved among them; most ideas changed at each step."]},
+     related:["religions-on-the-move","premodern-trade-networks","mongol-empire"], read:[{book:"owh1", where:"Chapter 11, sections 11.2–11.3; Chapter 12, section 12.2"}],
+     sources:[{t:"OpenStax, World History Volume 1, Chapter 11 introduction (The Rise of Islam and the Caliphates)", url:"https://openstax.org/books/world-history-volume-1/pages/11-introduction"},{t:"OpenStax, World History Volume 1, Chapter 12 introduction", url:"https://openstax.org/books/world-history-volume-1/pages/12-introduction"}], checked:"2026-12"},
+    {id:"black-death-and-pandemics", title:"The Black Death and pandemics in history", aka:["plague","Yersinia pestis","quarantine"], tags:["history","disease"], summary:"The Black Death spread from Central Asia along trade routes in the 1340s, killing perhaps 30–50 percent of Europe’s people and about a third in Egypt and Syria, and led to quarantine and to murderous scapegoating.",
+     levels:{
+      starter:["A **pandemic** is an epidemic that spreads across many countries. The **Black Death** was a plague pandemic in the 1340s and early 1350s. It was caused by the bacterium *Yersinia pestis*, carried mainly by fleas on rodents.","It probably began in Central Asia and moved along trade and military routes to the Black Sea, then by ship to the Mediterranean, the Middle East, North Africa and Europe.","Death tolls are estimates: roughly 30 to 50 percent of Europe’s people, and about a third in Mamluk Egypt and Syria. In many towns, townspeople and authorities murdered Jewish residents after false rumors.",{key:"The Black Death followed trade routes, killed a huge share of people, and was answered with both quarantine and scapegoating."}],
+      builder:[{table:[["Pandemic","Start","Notes"],["First (Justinian)","541 CE","Recurred for about two centuries"],["Second","1340s","Black Death; recurred into the 1700s"],["Third","mid-1800s, China","Yersin identified the bacterium in Hong Kong, 1894"]]},"**Responses.** Ragusa (1377) required 30 days of isolation; later ports used 40 (*quaranta*), the origin of “quarantine”. In Strasbourg in February 1349, the city’s authorities and townspeople killed much of the Jewish community; Pope Clement VI had condemned such attacks in 1348.","**Consequences.** Labor shortages raised wages in parts of western Europe; rulers tried to cap them (England’s Ordinance of Labourers, 1349)."],
+      pro:["**Origins.** Gravestones near Lake Issyk-Kul record many deaths in 1338–1339; a 2022 ancient-DNA study identified *Y. pestis* there. Others argue for earlier emergence during the Mongol conquests. The Caffa siege story (de’ Mussis) is treated cautiously.","**Mortality.** OpenStax gives perhaps 24 million deaths in Europe (about 30 percent); Benedictow argues for about 60 percent. Use ranges and name whose estimate it is.","**Divergent outcomes.** Western European wages rose; eastern European landowners tightened serfdom; in Mamluk Egypt, the landholding system limited peasants’ gains. The same shock produced different results depending on who held power."]},
+     related:["premodern-trade-networks","mongol-empire","origins-of-farming"], read:[{book:"owh1", where:"Chapter 16, sections 16.2–16.4"}],
+     sources:[{t:"OpenStax, World History Volume 1, 16.3 The Black Death from East to West", url:"https://openstax.org/books/world-history-volume-1/pages/16-3-the-black-death-from-east-to-west"},{t:"OpenStax, World History Volume 1, 14.2 Chinggis Khan and the Early Mongol Empire", url:"https://openstax.org/books/world-history-volume-1/pages/14-2-chinggis-khan-and-the-early-mongol-empire"}], checked:"2026-12"},
+    {id:"americas-and-africa-before-1500", title:"The Americas and Africa before 1500", aka:["pre-Columbian Americas","medieval Africa","Inca","Mali","Great Zimbabwe"], tags:["history","Americas","Africa"], summary:"States and societies of the Americas and Africa studied on their own terms: the Maya, Mexica and Inca, Cahokia and the Haudenosaunee, Mali, Great Zimbabwe, Ethiopia, Ife, Benin and Kongo.",
+     levels:{
+      starter:["The Americas and Africa had long histories before 1500. In Mesoamerica, the Maya built city-states with writing and exact calendars, and the Mexica ruled from Tenochtitlan. In the Andes, the Inca state, **Tawantinsuyu**, stretched along the mountains with about 30,000 km of roads. In North America, Cahokia was a large town and the Haudenosaunee formed a confederacy.","In Africa, Mali grew rich on gold and trade, Great Zimbabwe built great stone walls, Ethiopia carved churches from rock at Lalibela, and Ife and Benin made famous sculptures.",{key:"These societies are studied on their own terms, using archaeology, their own writing, oral traditions and outside accounts."}],
+      builder:[{table:[["Society","Region","Rough dates"],["Classic Maya","Southern Mexico, Guatemala, Belize","about 250–900 CE"],["Mexica (Aztec) Triple Alliance","Central Mexico","1428–1521"],["Tawantinsuyu (Inca)","Andes","1400s–1530s"],["Cahokia","Mississippi valley","peak about 1050–1150"],["Mali","West Africa","from the early 1200s"],["Great Zimbabwe","Zimbabwe plateau","about 1100–1450"]]},"**Naming harms.** The Triple Alliance demanded heavy tribute and captives from conquered towns; Inca rulers conquered neighbors and forcibly resettled communities (*mitmaqkuna*). These were decisions of rulers, and many subject peoples resented them."],
+      pro:["**Debated dates.** The traditional 1438 start of Inca expansion is challenged by radiocarbon dates suggesting earlier growth; the Haudenosaunee Confederacy’s founding is placed anywhere from the 1100s to about 1450.","**Bent history.** Colonial-era writers claimed outsiders built Great Zimbabwe; archaeology (from the early 1900s) showed local builders, but Rhodesia’s white-minority government promoted the myth in the 1960s–70s. A clear case of history serving power.","**Language.** Prefer peoples’ own names and specific political terms (city-state, kingdom, confederacy) over “tribe”; prefer period names tied to the societies themselves over “pre-Columbian” where practical."]},
+     related:["first-cities-and-writing","how-early-empires-held-together","premodern-trade-networks"], read:[{book:"owh1", where:"Chapter 8, sections 8.2–8.3; Chapter 15, sections 15.1–15.3"}],
+     sources:[{t:"UNESCO World Heritage: Qhapaq Ñan, Andean Road System", url:"https://whc.unesco.org/en/list/1459"},{t:"The Metropolitan Museum of Art: The Empires of the Western Sudan: Mali Empire", url:"https://www.metmuseum.org/essays/the-empires-of-the-western-sudan-mali-empire"}], checked:"2026-12"}
   ],
   terms:[
-   {id:"ravensteins-laws", term:"Ravenstein’s laws of migration", def:"Generalizations about migration that E. G. Ravenstein drew from census data in 1885 and 1889. They say that most migrants move short distances, often in steps, and that each stream has a counter-stream. Long-distance migrants, he found, head for big centers, and economic motives dominate.", codex:"push-pull-theories"},
-   {id:"step-migration", term:"Step migration", def:"Moving in stages, for example from a village to a nearby town and later to a big city, rather than in one long move.", codex:"push-pull-theories"},
-   {id:"intervening-obstacles", term:"Intervening obstacles", def:"In Everett Lee’s 1966 model, the things between origin and destination that make moving harder, such as distance, cost, borders, visa rules or a dangerous route.", codex:"push-pull-theories"},
-   {id:"neoclassical-migration-theory", term:"Neoclassical migration theory", def:"The economic theory that people move from low-wage to high-wage places when the expected gain is bigger than the cost of moving. The theory adds that, over time, this narrows wage gaps.", codex:"economic-migration-theories"},
-   {id:"human-capital", term:"Human capital", def:"The skills, knowledge, education and health that let a person earn a living. Economists treat education, training and sometimes migration as investments in it.", codex:"economic-migration-theories"},
-   {id:"new-economics-of-labour-migration", term:"New economics of labor migration (NELM)", def:"The theory, launched by Oded Stark and David Bloom in 1985, that households rather than individuals decide on migration. They do so to spread risk and raise income where insurance and credit are missing.", codex:"economic-migration-theories"},
-   {id:"relative-deprivation-migration", term:"Relative deprivation (in migration)", def:"Feeling poorer compared with others in one’s own community. Stark and Taylor (1989) argued it can motivate households to send a migrant even when their absolute income hasn’t fallen.", codex:"economic-migration-theories"},
-   {id:"dual-labour-market", term:"Dual labor market theory", def:"Michael Piore’s theory (1979) that rich economies have a permanent demand for workers in a secondary sector of insecure, low-paid, low-status jobs. Employers, it says, fill these jobs by recruiting migrants.", codex:"economic-migration-theories"},
-   {id:"segmented-labour-market", term:"Segmented labor market", def:"A labor market split into parts with different pay, security and status, such as a primary sector of good jobs and a secondary sector of insecure ones. There is little movement between them.", codex:"economic-migration-theories"},
-   {id:"migration-network", term:"Migration network", def:"Ties of family, friendship and shared home community linking migrants, former migrants and non-migrants. They pass on information, money and help, lowering the costs and risks of moving.", codex:"migration-networks"},
-   {id:"chain-migration", term:"Chain migration", def:"Migration in which people learn of opportunities and get help with travel, housing and work through personal ties with earlier migrants. Each move makes the next easier. In some political debates the term is also used for family reunification visas.", codex:"migration-networks"},
-   {id:"cumulative-causation", term:"Cumulative causation", def:"The idea (Massey, 1990) that each act of migration changes conditions in ways that make further migration more likely. It works through networks, relative deprivation and a culture of migration. It has limits.", codex:"migration-networks"},
-   {id:"migration-system", term:"Migration system", def:"A group of places linked by flows of people together with money, goods, information and ideas, with feedback between them. An example is the Gulf and South Asia.", codex:"migration-networks"},
-   {id:"aspirations-capabilities", term:"Aspirations–capabilities framework", def:"Hein de Haas’s theory (2021) that migration depends on both wanting to move (aspirations) and being able to (capabilities), which explains moving and staying.", codex:"aspirations-capabilities"},
-   {id:"involuntary-immobility", term:"Involuntary immobility", def:"Wanting to migrate but being unable to, for lack of money, documents, visas or contacts. Jørgen Carling (2002) coined the term.", codex:"aspirations-capabilities"},
-   {id:"mobility-transition", term:"Mobility transition", def:"Wilbur Zelinsky’s 1971 hypothesis that the kinds and amounts of movement change in regular phases as societies modernize, alongside the demographic transition.", codex:"migration-and-development-hump"},
-   {id:"migration-hump", term:"Migration hump", def:"The pattern in which emigration rises as poor countries develop and falls only at higher incomes, so emigration is highest at middle incomes. Clear across countries; debated within countries over time.", codex:"migration-and-development-hump"},
-   {id:"brain-drain", term:"Brain drain", def:"The emigration of highly skilled or educated people, seen as a loss to the country they leave. An example is doctors and nurses leaving health systems with shortages.", codex:"migration-and-development-hump"},
-   {id:"brain-gain", term:"Brain gain", def:"The idea that the chance to emigrate can increase skills at home, because more people train and not all leave. Returns, remittances and links abroad can add to this.", codex:"migration-and-development-hump"},
-   {id:"brain-waste", term:"Brain waste", def:"When skilled migrants work in jobs far below their training, for example because their qualifications aren’t recognized, so their skills are lost to both countries.", codex:"migration-and-development-hump"},
-   {id:"environmental-migration", term:"Environmental migration", def:"Movement, within a country or abroad, temporary or permanent, mainly because sudden or gradual environmental change harms people’s lives or living conditions. This is IOM’s working definition.", codex:"climate-and-mobility"},
-   {id:"climate-mobility", term:"Climate mobility", def:"An umbrella term for movement linked to climate change, including displacement, migration and planned relocation. It is not a legal status.", codex:"climate-and-mobility"},
-   {id:"trapped-population", term:"Trapped population", def:"People who are too poor or constrained to leave places affected by environmental harm, even though they may face serious risks by staying.", codex:"climate-and-mobility"},
-   {id:"planned-relocation", term:"Planned relocation", def:"The organized move of a whole community to a new place, usually as a last resort against environmental risk, ideally with consultation and consent.", codex:"climate-and-mobility"},
-   {id:"feminisation-of-migration", term:"Feminization of migration", def:"The growing visibility of women as independent migrants, especially as workers and main earners. It doesn’t mean women are most migrants: UN DESA put women and girls at 48% in 2024.", codex:"gender-and-migration"},
-   {id:"global-care-chain", term:"Global care chain", def:"Arlie Russell Hochschild’s term (2000) for a series of links between people across borders based on paid or unpaid care. An example is a migrant nanny whose own children are cared for by relatives at home.", codex:"gender-and-migration"},
-   {id:"human-trafficking", term:"Human trafficking", def:"Recruiting, moving, harboring or receiving people by force, coercion, fraud, deception or abuse of vulnerability, for the purpose of exploitation. No border crossing is required; for children no such means is needed.", codex:"trafficking-and-smuggling"},
-   {id:"migrant-smuggling", term:"Migrant smuggling", def:"Procuring someone’s illegal entry into a country of which they are not a national or permanent resident, for a financial or other material benefit. It always involves crossing a border.", codex:"trafficking-and-smuggling"},
-{id:"counter-stream", term:"Counter-stream", def:"A smaller flow of people moving the opposite way to a main migration stream, such as people returning home or moving from the city to the countryside. Ravenstein and Lee both described it.", codex:"push-pull-theories"},
-   {id:"migrant-selection", term:"Selection (of migrants)", def:"The idea, from Everett Lee, that migrants are not a random sample of people. Those who answer strong attractions, such as job offers, tend to be more educated or skilled than average.", codex:"push-pull-theories"},
-   {id:"expected-income", term:"Expected income", def:"In the Harris–Todaro model, the wage on offer multiplied by the chance of actually getting the job. For example, a wage of 300 with a 40% chance gives an expected income of 120.", codex:"economic-migration-theories"},
-   {id:"culture-of-migration", term:"Culture of migration", def:"A situation in which going abroad has become a normal step into adult life in a community, so that staying can seem like a failure. It is one way migration feeds itself.", codex:"migration-networks"},
-   {id:"migration-infrastructure", term:"Migration infrastructure", def:"The people, firms, rules and technology that make moving possible: recruiters, brokers, transport firms, lawyers, online platforms and state rules. Xiang Biao and Johan Lindquist used the term in 2014.", codex:"migration-networks"},
-   {id:"brain-circulation", term:"Brain circulation", def:"Skilled migrants returning home, or moving back and forth, so that skills, contacts and ideas gained abroad flow back to their country of origin.", codex:"migration-and-development-hump"}
+    {id:"hominin", term:"Hominin", def:"A human or a close human relative, after our line split from the line of chimpanzees. Neanderthals and *Homo erectus* are hominins.", codex:"early-human-journeys"},
+    {id:"homo-sapiens", term:"Homo sapiens", def:"Our own species. It first appears in Africa about 300,000 years ago and is now the only living kind of human.", codex:"early-human-journeys"},
+    {id:"paleolithic", term:"Paleolithic", def:"The Old Stone Age: the very long period when all people lived by foraging and made tools of stone, bone and wood, before farming.", codex:"early-human-journeys"},
+    {id:"hunter-gatherer", term:"Hunter-gatherers (foragers)", def:"People who get their food by gathering wild plants, fishing and hunting, not by farming. All humans lived this way until about 12,000 years ago.", codex:"early-human-journeys"},
+    {id:"ancient-dna", term:"Ancient DNA", def:"Genetic material recovered from old bones or teeth. It shows how past groups were related and how they moved and mixed.", codex:"early-human-journeys"},
+    {id:"domestication", term:"Domestication", def:"A slow process, over many generations, in which people shape wild plants or animals until those species depend on people and people depend on them.", codex:"origins-of-farming"},
+    {id:"neolithic-revolution", term:"Neolithic Revolution", def:"The shift from foraging to farming that began in several regions after about 12,000 years ago. It took thousands of years, so “revolution” is a loose word.", codex:"origins-of-farming"},
+    {id:"fertile-crescent", term:"Fertile Crescent", def:"A curved band of land in southwest Asia, from the Levant through southeast Türkiye to Iraq and western Iran, where wheat, barley, sheep and goats were domesticated.", codex:"origins-of-farming"},
+    {id:"center-of-domestication", term:"Center of domestication", def:"A region where people domesticated local plants or animals on their own. Researchers count at least about 11 of them.", codex:"origins-of-farming"},
+    {id:"food-surplus", term:"Food surplus", def:"Stored food beyond what people need right away. It can carry people through bad seasons, be traded, or feed people who do not farm.", codex:"origins-of-farming"},
+    {id:"sedentism", term:"Sedentism", def:"Living in one place for most or all of the year, instead of moving between camps.", codex:"origins-of-farming"},
+    {id:"bioarchaeology", term:"Bioarchaeology", def:"The study of human bones and teeth from archaeological sites, to learn about past people’s health, diet, work and injuries.", codex:"origins-of-farming"},
+    {id:"zoonotic-disease", term:"Zoonotic disease", def:"A disease that passes from animals to people. Measles and plague are examples.", codex:"black-death-and-pandemics"},
+    {id:"early-state", term:"Early state", def:"A government that rules a territory and its people from a center, collects taxes or tribute, organizes labor and claims the right to use force.", codex:"first-cities-and-writing"},
+    {id:"city-state", term:"City-state", def:"A city that governs itself and the farmland and villages around it, with its own ruler, as in early southern Mesopotamia.", codex:"first-cities-and-writing"},
+    {id:"pristine-writing", term:"Pristine writing system", def:"A writing system invented by people who had never seen another one. Mesopotamia, Egypt, China and Mesoamerica are the usual four.", codex:"first-cities-and-writing"},
+    {id:"cuneiform", term:"Cuneiform", def:"The wedge-shaped script pressed into clay with a reed, developed in Mesopotamia from about 3300–3100 BCE and used for many languages.", codex:"first-cities-and-writing"},
+    {id:"hieroglyphs", term:"Hieroglyphs", def:"The picture-based script of ancient Egypt, used from about 3200 BCE for royal, religious and official texts.", codex:"first-cities-and-writing"},
+    {id:"khipu", term:"Khipu (quipu)", def:"A record made of knotted, colored cords, used in the Andes for many centuries and by Inca officials to count people, goods and taxes.", codex:"first-cities-and-writing"},
+    {id:"satrapy", term:"Satrapy", def:"A province of the Achaemenid Persian Empire, run by a governor called a satrap, who collected taxes and kept order.", codex:"how-early-empires-held-together"},
+    {id:"tribute", term:"Tribute", def:"Payments in goods, money or labor that conquered or weaker peoples had to make to a ruler or empire.", codex:"how-early-empires-held-together"},
+    {id:"legalism", term:"Legalism", def:"A Chinese philosophy of government, used by the Qin, that relied on strict written laws and harsh punishments to control people.", codex:"how-early-empires-held-together"},
+    {id:"axial-age", term:"Axial Age", def:"Karl Jaspers’s 1949 label for about 800–200 BCE, when major thinkers in India, China, Israel and Greece raised new ethical questions. The label is debated.", codex:"religions-on-the-move"},
+    {id:"missionary-religion", term:"Missionary religion", def:"A religion that seeks followers from any people, beyond its own community. Buddhism, Christianity and Islam are the best-known examples.", codex:"religions-on-the-move"},
+    {id:"syncretism", term:"Syncretism", def:"The blending of religious or cultural traditions when they meet, such as Buddhist teaching using Daoist words in China.", codex:"religions-on-the-move"},
+    {id:"silk-roads", term:"Silk Roads", def:"A network of overland trade routes across Central Asia linking China with Persia, India, the Middle East and the Mediterranean. The name dates from 1877.", codex:"premodern-trade-networks"},
+    {id:"monsoon-trade", term:"Monsoon trade", def:"Sea trade across the Indian Ocean timed to the monsoon winds, which blow one way for about half the year and the other way for the rest.", codex:"premodern-trade-networks"},
+    {id:"swahili-coast", term:"Swahili coast", def:"The East African coast of self-governing trading cities, such as Kilwa and Mombasa, whose people speak Kiswahili, a Bantu language with many Arabic words.", codex:"premodern-trade-networks"},
+    {id:"trans-saharan-trade", term:"Trans-Saharan trade", def:"Trade by camel caravan across the Sahara, linking West Africa’s Sahel with North Africa; mainly gold for salt, plus books, cloth, copper and enslaved people.", codex:"premodern-trade-networks"},
+    {id:"kurultai", term:"Kurultai", def:"A great assembly of Mongol and other steppe leaders that chose rulers and decided major matters. One proclaimed Chinggis Khan in 1206.", codex:"mongol-empire"},
+    {id:"yam-system", term:"Yam", def:"The Mongol Empire’s system of relay stations on main roads, with fresh horses and supplies for messengers, officials and, later, merchants.", codex:"mongol-empire"},
+    {id:"khanate", term:"Khanate", def:"A state ruled by a khan. By 1260 the Mongol Empire had split into four khanates: the Yuan, the Ilkhanate, the Chagatai Khanate and the Golden Horde.", codex:"mongol-empire"},
+    {id:"pax-mongolica", term:"Pax Mongolica", def:"Latin for “Mongol peace”: the period in the 1200s and 1300s when Mongol rule made travel across Eurasia safer for those who accepted it, backed by force against those who resisted.", codex:"mongol-empire"},
+    {id:"translation-movement", term:"Translation movement", def:"The large-scale translation of Greek, Persian and Indian works into Arabic, mainly in Abbasid Baghdad from the late 700s to the late 900s.", codex:"scholarship-islamic-world"},
+    {id:"house-of-wisdom", term:"House of Wisdom", def:"*Bayt al-Hikma*, a library and office linked to the Abbasid court in Baghdad. Historians debate whether it was a large research academy.", codex:"scholarship-islamic-world"},
+    {id:"hindu-arabic-numerals", term:"Hindu-Arabic numerals", def:"The digits 0–9 with place value. They developed in India, spread through the Islamic world, and reached Europe from about 1200.", codex:"scholarship-islamic-world"},
+    {id:"pandemic", term:"Pandemic", def:"An epidemic that spreads across many countries or continents, such as the Black Death or COVID-19.", codex:"black-death-and-pandemics"},
+    {id:"yersinia-pestis", term:"Yersinia pestis", def:"The bacterium that causes plague. It lives mainly in wild rodents and is spread by their fleas; it was identified by Alexandre Yersin in 1894.", codex:"black-death-and-pandemics"},
+    {id:"black-death", term:"Black Death", def:"The plague pandemic of the 1340s and early 1350s, which spread from Central Asia across the Middle East, North Africa and Europe.", codex:"black-death-and-pandemics"},
+    {id:"quarantine", term:"Quarantine", def:"Keeping people or goods that may carry a disease apart for a set time. The word comes from the Italian for “forty days”.", codex:"black-death-and-pandemics"},
+    {id:"scapegoating", term:"Scapegoating", def:"Blaming a group of people, often a minority, for a problem they did not cause, such as the false accusations against Jews during the Black Death.", codex:"black-death-and-pandemics"},
+    {id:"tawantinsuyu", term:"Tawantinsuyu", def:"The Inca name for their state, meaning “the four parts together”. From the 1400s it stretched along the Andes from today’s Ecuador to Chile.", codex:"americas-and-africa-before-1500"}
   ],
   bank:[
-   /* ---- Lesson 1 (e2u10-l1) ---- */
-   {id:"e2u10-q01", lesson:"e2u10-l1", level:1, q:"What data did Ravenstein use for his 1885 “laws of migration”?", options:[
-     {t:"The 1881 UK census of birthplaces and residences", ok:true, why:"Correct. Comparing where people were born and where they lived let him see who had moved and how far."},
-     {t:"Surveys asking people why they wanted to emigrate", why:"He worked from census records, not surveys of intentions."},
-     {t:"Passenger lists from ships crossing the Atlantic", why:"His 1885 paper was about movement within the United Kingdom, using census data."},
-     {t:"UN migration statistics", why:"The UN didn’t exist until 1945; Ravenstein wrote in the 1880s."}]},
-   {id:"e2u10-q02", lesson:"e2u10-l1", level:2, q:"Mei moves from her village to the county town, and three years later from the town to the capital. Which of Ravenstein’s patterns does this show?", options:[
-     {t:"Step migration", ok:true, why:"Right. She moves in stages, village to town to city."},
-     {t:"A counter-stream", why:"A counter-stream is a flow back the other way. Mei keeps moving toward bigger centers."},
-     {t:"Town people moving more than country people", why:"Ravenstein found the reverse: rural people moved more. And this is about one person’s stages, not a comparison."},
-     {t:"The economic motive coming first", why:"That pattern is about why people move. The question is about the stages of her move."}]},
-   {id:"e2u10-q06", lesson:"e2u10-l1", level:2, q:"For decades, young people have moved from a mountain region to a coastal city. Recently, some retired city workers have moved to the mountain villages. In Ravenstein’s terms this is…", options:[
-     {t:"a counter-stream", ok:true, why:"Right. Each main stream tends to produce a smaller flow in the opposite direction."},
-     {t:"step migration", why:"Step migration is moving in stages toward bigger places; this is a flow back the other way."},
-     {t:"long-distance migrants heading for big centers", why:"These retirees are moving away from the big center, not toward it."},
-     {t:"migration growing with transport", why:"That pattern is about better transport making moves more common. Nothing here is about transport."}]},
-   {id:"e2u10-q46", lesson:"e2u10-l1", level:2, q:"In an invented town, 300 of 1,000 residents were born elsewhere. Of those 300 newcomers, 210 were born in the same county. What share of the newcomers came from the same county?", options:[
-     {t:"70%", ok:true, why:"Right. 210 ÷ 300 × 100 = 70%. Divide by the newcomers, not by all residents."},
-     {t:"21%", why:"21% is 210 ÷ 1,000: you divided by all residents. The question asks about newcomers only."},
-     {t:"30%", why:"30% is the share of residents who are newcomers (300 ÷ 1,000)."},
-     {t:"90%", why:"90 is the number of newcomers from farther away (300 − 210), not a share."}]},
-   {id:"e2u10-q47", lesson:"e2u10-l1", level:1, q:"Why do researchers today call Ravenstein’s “laws” generalizations rather than laws of nature?", options:[
-     {t:"They are patterns found in data, and some don’t hold in every time and place.", ok:true, why:"Right. Several still fit well, such as short moves outnumbering long ones, but others vary by region and period."},
-     {t:"Ravenstein made them up without any data.", why:"He drew them from census data on birthplace and residence."},
-     {t:"They have all been proven wrong.", why:"Several still fit well today, such as most moves being short."},
-     {t:"They only describe animals, not people.", why:"They describe human migration in census data."}]},
-   {id:"e2u10-q48", lesson:"e2u10-l1", level:3, q:"Dmitri notes that most newcomers to one big port city were born abroad. He says this proves Ravenstein wrong about short moves. What is the best reply?", options:[
-     {t:"One city doesn’t test a general pattern; look at moves across the whole country.", ok:true, why:"Right. Ravenstein himself said long-distance migrants head for big centers. The pattern is about all moves, most of which are short and inside the country."},
-     {t:"He is right: one city is enough to disprove a pattern.", why:"A general pattern describes most moves. One unusual place doesn’t show what most movers do."},
-     {t:"Ravenstein only studied people born abroad.", why:"He studied everyone in the census, comparing birthplace and residence."},
-     {t:"Big cities never attract long-distance migrants.", why:"Ravenstein found the opposite: long-distance migrants head for big centers."}]},
-   /* ---- Lesson 2 (e2u10-l6) ---- */
-   {id:"e2u10-q03", lesson:"e2u10-l6", level:1, q:"Which are the four sets of factors in Everett Lee’s 1966 model?", options:[
-     {t:"Origin, destination, intervening obstacles and personal factors", ok:true, why:"Correct. These are Lee’s four sets of factors."},
-     {t:"Wages, prices, taxes and interest rates", why:"These are economic numbers, not Lee’s categories."},
-     {t:"Distance, steps, streams and counter-streams", why:"These come from Ravenstein’s patterns, not Lee’s four sets of factors."},
-     {t:"Age, health, family and skills", why:"These are examples of just one of Lee’s sets: personal factors."}]},
-   {id:"e2u10-q04", lesson:"e2u10-l6", level:2, q:"Which change would **lower an intervening obstacle** between a village and a city?", options:[
-     {t:"A new, cheaper bus route between them", ok:true, why:"Right. The cost and difficulty of the journey stand between the two places. A cheaper route lowers that obstacle."},
-     {t:"Higher wages in the city", why:"That changes a factor at the destination, not an obstacle between the places."},
-     {t:"A villager turning 30", why:"Age is a personal factor."},
-     {t:"A failed harvest in the village", why:"That is a minus at the origin."}]},
-   {id:"e2u10-q05", lesson:"e2u10-l6", level:3, q:"In a poor rural district, the poorest families migrate least, and middle-income families migrate most. What does this suggest about simple push–pull thinking?", options:[
-     {t:"It misses that moving needs resources, not just a push.", ok:true, why:"Right. The strongest “push” doesn’t mean people are able to move. This is one of the main critiques: moving costs money, contacts and documents."},
-     {t:"It proves push–pull is exactly right, because poverty pushes people out.", why:"If poverty alone pushed people out, the poorest would move most. Here they move least."},
-     {t:"It shows that poverty has nothing to do with migration.", why:"Poverty matters, but through both motives and constraints. The pattern shows constraints, not irrelevance."},
-     {t:"It shows Ravenstein’s step migration is wrong.", why:"The pattern is about who moves, not whether people move in steps."}]},
-   {id:"e2u10-q07", lesson:"e2u10-l6", level:1, q:"What does Lee’s model add by marking **pluses at the origin**?", options:[
-     {t:"That places of origin also hold people", ok:true, why:"Correct. Land, family, community and familiarity hold people. Origins don’t only push; they also keep people, which helps explain why most people stay."},
-     {t:"That everyone wants to leave home", why:"The pluses at origin show the opposite: things that make people want to stay."},
-     {t:"That destinations have no drawbacks at all", why:"Lee marks minuses at destinations too, such as high rents."},
-     {t:"That only rich people migrate", why:"The pluses describe places, not who is rich."}]},
-   {id:"e2u10-q08", lesson:"e2u10-l6", level:3, q:"An earthquake destroys most homes in a town, and thousands of people leave. According to Lee’s idea of selection, how will the people who leave compare with the town’s population?", options:[
-     {t:"Fairly similar: when the minuses are overwhelming, there is little selection.", ok:true, why:"Right. Lee expected little selection when whole groups have to leave because of disaster or war."},
-     {t:"Much more educated, because only the most skilled people leave after a disaster", why:"Strong positive selection is what Lee expected for people answering attractions such as job offers, not for a disaster."},
-     {t:"Only people over 65", why:"Nothing in Lee’s model predicts that. A disaster affects all ages."},
-     {t:"Nobody will leave, because origins only hold people", why:"Origins have pluses and minuses. Here the minuses are overwhelming."}]},
-   {id:"e2u10-q09", lesson:"e2u10-l6", level:1, q:"What is the main critique researchers such as Skeldon and de Haas make of push–pull models?", options:[
-     {t:"They list factors without explaining how they combine.", ok:true, why:"Correct. Nor do they explain why some people move and others stay. Skeldon called push–pull “a platitude at best”; de Haas says it lacks a mechanism."},
-     {t:"They ignore distance completely.", why:"Distance is central to both Ravenstein and Lee."},
-     {t:"They only apply to refugees.", why:"Push–pull models are applied to all kinds of migration."},
-     {t:"They are far too mathematical for most readers to follow.", why:"Push–pull is usually criticized for being too simple, not too mathematical."}]},
-   /* ---- Lesson 3 (e2u10-l2) ---- */
-   {id:"e2u10-q10", lesson:"e2u10-l2", level:1, q:"According to neoclassical migration theory, what mainly drives labor migration?", options:[
-     {t:"Differences in wages between places", ok:true, why:"Correct. Workers move from low-wage to high-wage places when the expected gain outweighs the cost."},
-     {t:"The distance between birthplace and home", why:"Distance is one of Ravenstein’s patterns. The neoclassical view starts from wages."},
-     {t:"Personal factors such as age, on their own", why:"Age matters in the theory, because young people have more years to earn back the cost. But the main driver is the wage gap."},
-     {t:"Obstacles such as borders", why:"Obstacles add to the cost of moving. The driver in this theory is the wage gap."}]},
-   {id:"e2u10-q11", lesson:"e2u10-l2", level:2, q:"In the Harris–Todaro model, a city job pays 400 a month and 25% of newcomers find one. A farm worker earns 120. What is the expected city income, and what does the model predict?", options:[
-     {t:"100; the worker stays, because 100 is less than 120", ok:true, why:"Right. 400 × 0.25 = 100, which is below the farm wage of 120."},
-     {t:"400; the worker moves, because 400 is more than 120", why:"400 is the wage on offer. The model multiplies it by the 25% chance of getting a job."},
-     {t:"280; the worker moves", why:"280 is the wage gap (400 − 120), not the expected income."},
-     {t:"30; the worker stays", why:"30 is 120 × 0.25: the chance has been applied to the farm wage instead of the city wage."}]},
-   {id:"e2u10-q49", lesson:"e2u10-l2", level:1, q:"What do economists mean by **human capital**?", options:[
-     {t:"The skills, knowledge and health that let a person earn", ok:true, why:"Correct. Sjaastad treated migration as an investment in human capital, with costs now and higher earnings later."},
-     {t:"The money a person keeps in a bank", why:"That is financial savings, not human capital."},
-     {t:"The number of people living in a capital city", why:"The term is about a person’s skills and health, not a city’s population."},
-     {t:"Machines and factories", why:"That is physical capital. Human capital is what a person can do."}]},
-   {id:"e2u10-q50", lesson:"e2u10-l2", level:2, q:"Invented figures. Lucía earns 140 a month in her village. City jobs pay 250 a month, and 60% of newcomers find one. In the simple Harris–Todaro model, what is her expected city income, and what does the model predict?", options:[
-     {t:"150; she moves, because 150 is more than 140", ok:true, why:"Right. 250 × 0.6 = 150, which is a little above her village income of 140."},
-     {t:"250; she moves, because the city wage is higher", why:"The model uses expected income: the wage times the chance of a job, not the wage alone."},
-     {t:"84; she stays", why:"84 is 140 × 0.6: the chance was applied to the village wage instead of the city wage."},
-     {t:"110; she moves", why:"110 is the wage gap (250 − 140), not the expected income."}]},
-   {id:"e2u10-q51", lesson:"e2u10-l2", level:3, q:"City jobs pay 500 and farm work pays 150, so the break-even chance is 30%. In one year, only 20% of newcomers find a city job. What does the simple model predict, and why?", options:[
-     {t:"Fewer people move, because expected city income (100) is below the farm wage", ok:true, why:"Right. 500 × 0.2 = 100, which is below 150. The chance is below the break-even point, so the model predicts staying."},
-     {t:"More people move, because 500 is far above 150", why:"The model compares expected income, not the wage on offer."},
-     {t:"Nothing changes, because the chance of finding a job doesn’t matter in the model", why:"In the Harris–Todaro model the chance of a job is half of the calculation."},
-     {t:"Everyone moves, because 20% is above zero", why:"Any chance above zero isn’t enough. It must be above the break-even chance of 30%."}]},
-   {id:"e2u10-q52", lesson:"e2u10-l2", level:2, q:"In the wage-gap view, workers move from low-wage to high-wage places. Which way does the theory say capital (money to invest, machines, factories) tends to move?", options:[
-     {t:"The other way: toward places where workers are plentiful and wages are low", ok:true, why:"Right. Capital is scarce in low-wage places, so it can earn more there. Workers and capital move in opposite directions."},
-     {t:"In the same direction as the workers", why:"The theory says capital tends to move the other way, toward low-wage places."},
-     {t:"Nowhere: capital never moves", why:"The theory expects capital to move, toward places where it is scarce."},
-     {t:"Only to rural villages in rich countries", why:"The theory is about scarce and plentiful capital, not about villages in rich countries."}]},
-   /* ---- Lesson 4 (e2u10-l7) ---- */
-   {id:"e2u10-q12", lesson:"e2u10-l7", level:1, q:"Who launched the “new economics of labor migration” in 1985?", options:[
-     {t:"Oded Stark and David Bloom", ok:true, why:"Correct. Their 1985 article in the American Economic Review set out NELM."},
-     {t:"John Harris and Michael Todaro", why:"They built the expected-income model (1970), part of the wage-gap view."},
-     {t:"Everett Lee", why:"Lee wrote “A Theory of Migration” (1966), the push–pull model."},
-     {t:"Larry Sjaastad", why:"Sjaastad treated migration as an investment in human capital (1962)."}]},
-   {id:"e2u10-q13", lesson:"e2u10-l7", level:2, q:"Amara’s family farms cocoa. Prices swing wildly and there is no crop insurance, so the family pays for her brother to work in a city. Which theory fits best?", options:[
-     {t:"NELM: the household spreads its risk", ok:true, why:"Right. The household places a member in a different labor market. Missing insurance and risk-spreading are NELM’s central ideas."},
-     {t:"The wage-gap view, with one person deciding alone", why:"Here the family decides and pays, and the aim is to spread risk as well as to earn more."},
-     {t:"Ravenstein’s step migration", why:"Step migration is about moving in stages. This is about why a family sends someone."},
-     {t:"Ravenstein’s counter-stream of returning migrants", why:"A counter-stream is a return flow; this is a family strategy for sending someone out."}]},
-   {id:"e2u10-q14", lesson:"e2u10-l7", level:3, q:"Researchers find that households in a village are more likely to send a migrant after neighbors build houses with remittances, even when their own income hasn’t changed. Which idea explains this?", options:[
-     {t:"Relative deprivation", ok:true, why:"Right. Stark and Taylor argued that feeling poorer compared with others can motivate migration."},
-     {t:"Absolute poverty", why:"Their income hasn’t changed, so it isn’t absolute poverty that has shifted, but the comparison."},
-     {t:"Expected income", why:"Expected income is the city wage times the chance of a job. Nothing about jobs changed here."},
-     {t:"Step migration", why:"Step migration is about moving in stages, not about why households decide to send someone."}]},
-   {id:"e2u10-q53", lesson:"e2u10-l7", level:1, q:"According to NELM, which missing things in many rural areas make migration a useful family strategy?", options:[
-     {t:"Crop insurance, unemployment benefits and bank loans for small farmers", ok:true, why:"Right. Without these, one bad year can ruin a family. A member earning elsewhere does the job of insurance and a loan."},
-     {t:"Roads and buses", why:"Transport affects the cost of moving, but NELM’s point is about missing insurance and credit."},
-     {t:"Schools and teachers", why:"Remittances can pay school fees, but NELM’s argument is about missing insurance and credit."},
-     {t:"Census records", why:"Census records measure migration. They aren’t part of NELM’s argument."}]},
-   {id:"e2u10-q54", lesson:"e2u10-l7", level:2, q:"Invented figures. In a drought year a family farm earns 500, and a daughter abroad sends 1,500. What share of the family’s income comes from her that year?", options:[
-     {t:"75%", ok:true, why:"Right. 1,500 ÷ (500 + 1,500) × 100 = 1,500 ÷ 2,000 × 100 = 75%."},
-     {t:"300%", why:"300% is 1,500 ÷ 500 × 100: you divided by the farm income only, not the total."},
-     {t:"25%", why:"25% is the farm’s share. The question asks for the daughter’s share."},
-     {t:"33%", why:"33% is 500 ÷ 1,500 × 100. Divide her money by the total income."}]},
-   {id:"e2u10-q55", lesson:"e2u10-l7", level:3, q:"Why can relative deprivation make migration spread through a village over time?", options:[
-     {t:"Each family that gains makes others feel poorer, so they send someone too.", ok:true, why:"Right. As income gaps open inside the village, more families feel left behind, and the motive spreads."},
-     {t:"Remittances make everyone in the village equally rich.", why:"The opposite: remittances open gaps between families with and without migrants."},
-     {t:"Families stop comparing themselves with neighbors.", why:"The idea depends on families comparing themselves with neighbors."},
-     {t:"Families without migrants become poorer in absolute terms, so they have to leave.", why:"Their income may not change at all. What changes is the comparison."}]},
-   /* ---- Lesson 5 (e2u10-l8) ---- */
-   {id:"e2u10-q15", lesson:"e2u10-l8", level:1, q:"In Piore’s dual labor market theory, what is the **secondary sector**?", options:[
-     {t:"Insecure, low-paid, low-status jobs", ok:true, why:"Correct. These jobs offer few prospects. Piore argued rich economies have a permanent demand for workers in these jobs."},
-     {t:"The farming sector in poor countries", why:"Piore’s sectors are inside the labor markets of rich industrial economies."},
-     {t:"Secure, well-paid professional jobs", why:"That describes the primary sector."},
-     {t:"Jobs in government", why:"The split is by security, pay and status, not by public versus private employer."}]},
-   {id:"e2u10-q16", lesson:"e2u10-l8", level:2, q:"Why, according to Piore, don’t employers simply raise wages in low-status jobs to attract local workers?", options:[
-     {t:"Wages signal status, so pay would rise all up the ladder.", ok:true, why:"Right. Raising pay at the bottom would push up pay all the way up the job ladder. Piore called this structural inflation; recruiting migrants avoids it."},
-     {t:"Because the law forbids raising wages", why:"Piore’s argument is about the structure of pay and status, not a legal ban."},
-     {t:"Because local workers don’t need money", why:"Local workers need income; they avoid low-status jobs for reasons of status and identity."},
-     {t:"Because migrants always demand higher wages than local workers", why:"Piore argued the opposite: target-earning migrants may accept low-status jobs."}]},
-   {id:"e2u10-q17", lesson:"e2u10-l8", level:2, q:"Large numbers of migrants from one country move to the country that once ruled it as a colony, sharing its language. Which theory gives this the most weight?", options:[
-     {t:"Historical-structural (world-systems) theory", ok:true, why:"Right. These views stress colonial ties, language, trade and investment as links that channel migration."},
-     {t:"Neoclassical micro theory", why:"It focuses on individual wage calculations, not historical links between countries."},
-     {t:"NELM", why:"NELM focuses on household risk and income, not colonial history."},
-     {t:"Ravenstein’s step migration", why:"Step migration is about stages of movement, not colonial links."}]},
-   {id:"e2u10-q56", lesson:"e2u10-l8", level:1, q:"Which is an example of a state recruiting migrant workers, as described in this lesson?", options:[
-     {t:"West Germany’s recruitment agreements with Italy (1955) and Turkey (1961)", ok:true, why:"Correct. West Germany recruited “guest workers” from 1955 and stopped in 1973."},
-     {t:"Ravenstein’s 1885 paper", why:"That was a study of census data, not a recruitment scheme."},
-     {t:"A family paying for a son’s journey to the city", why:"That is a household decision, not a state recruiting workers."},
-     {t:"A village sending news to a city through a network", why:"That describes a network, not state recruitment."}]},
-   {id:"e2u10-q57", lesson:"e2u10-l8", level:2, q:"Many migrants from Algeria, Morocco and Senegal went to France. What does the historical-structural view point to as part of the reason?", options:[
-     {t:"Colonial ties that left a shared language, schools and transport routes", ok:true, why:"Right. Historical links between places guide where migrants go."},
-     {t:"France being the nearest country to each of them", why:"Distance alone doesn’t explain it. The shared colonial history does much of the work."},
-     {t:"Each migrant’s personal calculation of expected income, and nothing else", why:"That is the wage-gap view. The historical-structural view looks at history and the world economy."},
-     {t:"Families spreading risk", why:"That is NELM’s focus, not the historical-structural view."}]},
-   {id:"e2u10-q58", lesson:"e2u10-l8", level:2, q:"In her work on “global cities”, what did Saskia Sassen argue such cities need?", options:[
-     {t:"Both highly paid professionals and many low-paid service workers", ok:true, why:"Right. Finance and business create top jobs, and also demand for cleaners, cooks, carers and couriers, many of them migrants."},
-     {t:"Only highly paid professionals", why:"Sassen stressed that the same economy also creates many low-paid service jobs."},
-     {t:"No migrant workers at all", why:"She argued global cities draw in migrant workers at both ends of the job ladder."},
-     {t:"Only farm workers", why:"Her argument was about service and professional work in big cities."}]},
-   /* ---- Lesson 6 (e2u10-l3) ---- */
-   {id:"e2u10-q18", lesson:"e2u10-l3", level:3, q:"A critic says: “Neoclassical theory predicts that migration should stop once wages are equal, yet migration often continues after wage gaps shrink.” Which theories in this unit help explain continued migration?", options:[
-     {t:"Network and cumulative causation theories", ok:true, why:"Right. Ties built up over time keep lowering the cost of moving. Once networks exist, migration can continue even when the original wage gap has narrowed (Lesson 6)."},
-     {t:"Only Ravenstein’s laws, because they are laws of nature", why:"Ravenstein’s patterns are generalizations, not laws, and don’t explain persistence."},
-     {t:"No theory can explain it", why:"Network theory and cumulative causation were developed partly to explain persistence."},
-     {t:"The Harris–Todaro model, because it says wages never matter", why:"Harris–Todaro is about expected wages; it says wages matter a great deal."}]},
-   {id:"e2u10-q19", lesson:"e2u10-l3", level:1, q:"What is a migration network?", options:[
-     {t:"Personal ties linking migrants and non-migrants", ok:true, why:"Correct. Ties of family, friendship and shared community link migrants, former migrants and non-migrants. This follows Massey and colleagues’ 1993 description."},
-     {t:"A government database of migrants", why:"A network here means personal ties, not a database."},
-     {t:"A computer network used by border agencies to track people", why:"The term is about social ties, not technology."},
-     {t:"An international treaty on migration", why:"Treaties are legal agreements between states, not personal ties."}]},
-   {id:"e2u10-q20", lesson:"e2u10-l3", level:2, q:"Sione moves to Auckland and stays with his aunt, who found him a job at her workplace. Next year he helps his friend do the same. This is an example of…", options:[
-     {t:"chain migration", ok:true, why:"Right. Housing and work arranged through personal ties with earlier migrants, then passed on."},
-     {t:"step migration", why:"Step migration is moving in stages, village to town to city. This is about how the move was arranged."},
-     {t:"a counter-stream", why:"A counter-stream is a flow back the other way. Sione and his friend move in the same direction."},
-     {t:"relative deprivation", why:"Relative deprivation is feeling poorer than neighbors. Nothing here is about comparison."}]},
-   {id:"e2u10-q21", lesson:"e2u10-l3", level:1, q:"Who applied the idea of cumulative causation to migration in 1990?", options:[
-     {t:"Douglas Massey", ok:true, why:"Correct. Massey (1990, *Population Index*) built on Gunnar Myrdal’s 1957 concept."},
-     {t:"E. G. Ravenstein", why:"Ravenstein wrote in the 1880s, about distance and steps."},
-     {t:"Oded Stark", why:"Stark is known for the new economics of labor migration and relative deprivation."},
-     {t:"Everett Lee", why:"Lee wrote the 1966 push–pull model."}]},
-   {id:"e2u10-q22", lesson:"e2u10-l3", level:2, q:"Which of these is a mechanism of **cumulative causation**?", options:[
-     {t:"In a village where many have left, going abroad becomes a normal step into adulthood.", ok:true, why:"Right. A culture of migration is one of the mechanisms Massey and colleagues describe."},
-     {t:"A government builds a seawall that lets a village stay.", why:"That reduces the need to move; it isn’t migration feeding itself."},
-     {t:"The wage gap between two places narrows.", why:"That would reduce one reason to move. It isn’t migration feeding itself."},
-     {t:"A census records birthplaces.", why:"That is a way of measuring migration, not a cause of more migration."}]},
-   {id:"e2u10-q23", lesson:"e2u10-l3", level:3, q:"Hein de Haas (2010) agreed that network theories explain a lot. What did he argue they are weaker at explaining?", options:[
-     {t:"Why migration slows down or stops", ok:true, why:"Right. Networks explain why migration continues, but not why it declines. Networks can also exclude newcomers or pass on news of hardship."},
-     {t:"Why migrants from one village go to the same city", why:"That is exactly what network theories explain well."},
-     {t:"Why contacts lower the cost of moving", why:"That is the core of network theory, and it explains it well."},
-     {t:"Why migration continues after the first pioneers", why:"Network theories explain this well. Their weakness is explaining decline."}]},
-   {id:"e2u10-q24", lesson:"e2u10-l3", level:1, q:"Which geographer studied rural–urban migration in Africa as a system with feedback (1970)?", options:[
-     {t:"Akin Mabogunje", ok:true, why:"Correct. His 1970 article is a founding text of migration systems theory."},
-     {t:"Douglas Massey", why:"Massey applied cumulative causation to migration (1990)."},
-     {t:"Everett Lee", why:"Lee wrote the 1966 push–pull model."},
-     {t:"Michael Piore", why:"Piore developed dual labor market theory."}]},
-   /* ---- Lesson 7 (e2u10-l9) ---- */
-   {id:"e2u10-q25", lesson:"e2u10-l9", level:1, q:"In de Haas’s framework, what are **migration capabilities**?", options:[
-     {t:"People’s freedom to move: no obstacles, and the means to act", ok:true, why:"Correct. Freedom from obstacles is negative liberty; the means to act is positive liberty. De Haas draws on Isaiah Berlin’s two liberties and on Sen’s capabilities."},
-     {t:"People’s wish to move", why:"That is aspirations, the other half of the framework."},
-     {t:"A country’s border controls", why:"Border rules affect capabilities. But capabilities are about people’s freedom and means to move."},
-     {t:"The number of migrants a country accepts through its visa system each year", why:"That is a policy outcome, not the concept of capability."}]},
-   {id:"e2u10-q26", lesson:"e2u10-l9", level:2, q:"Two neighbors both stay in their village. Ana has a job offer abroad but loves her life at home. Kofi dreams of leaving but has no passport or savings. In de Haas’s framework, how do their cases differ?", options:[
-     {t:"Ana shows voluntary immobility; Kofi shows involuntary immobility.", ok:true, why:"Right. Both stay, but Ana could leave and chooses not to, while Kofi wants to leave and can’t."},
-     {t:"Both show acquiescent immobility.", why:"Acquiescent immobility means neither wanting to move nor being able to. Ana is able, and Kofi wants to."},
-     {t:"Ana shows involuntary immobility; Kofi shows voluntary immobility.", why:"That is the wrong way round. Ana chooses to stay; Kofi is unable to leave."},
-     {t:"Both show voluntary mobility.", why:"Neither has moved, so neither shows mobility."}]},
-   {id:"e2u10-q27", lesson:"e2u10-l9", level:3, q:"Surveys suggest far more people would like to emigrate than actually do. Which explanation best uses the aspirations–capabilities framework?", options:[
-     {t:"Many want to move but lack the means.", ok:true, why:"Right. Many have aspirations to move but lack capabilities such as money, documents, visas or contacts. This gap is what Carling called involuntary immobility."},
-     {t:"People who say they want to move are lying.", why:"Survey answers can be unstable, but the framework explains the gap through constraints, not dishonesty."},
-     {t:"Push factors are too weak everywhere.", why:"Push–pull language misses the issue: the gap is between wanting and being able."},
-     {t:"Migration networks prevent everyone from moving.", why:"Networks usually make moving easier; lacking them is one capability constraint."}]},
-   {id:"e2u10-q59", lesson:"e2u10-l9", level:1, q:"In de Haas’s framework, what is **acquiescent immobility**?", options:[
-     {t:"Neither wanting to move nor being able to", ok:true, why:"Correct. Kerilyn Schewel’s term describes people with low aspirations and low capabilities."},
-     {t:"Wanting to move but being unable to", why:"That is involuntary immobility."},
-     {t:"Being able to move but choosing to stay", why:"That is voluntary immobility."},
-     {t:"Being forced to move", why:"That is involuntary mobility, as with refugees."}]},
-   {id:"e2u10-q60", lesson:"e2u10-l9", level:2, q:"Invented figures. In a survey of 3,000 adults, 600 say they would like to move abroad. Five years later, 72 of those 600 have moved. What share of the people who wished to move actually moved?", options:[
-     {t:"12%", ok:true, why:"Right. 72 ÷ 600 × 100 = 12%. Divide by the people who wished to move."},
-     {t:"2.4%", why:"2.4% is 72 ÷ 3,000: you divided by everyone surveyed."},
-     {t:"20%", why:"20% is the share who wished to move (600 ÷ 3,000)."},
-     {t:"88%", why:"88% is the share of wishers who did **not** move."}]},
-   {id:"e2u10-q61", lesson:"e2u10-l9", level:3, q:"A report uses one survey question (“Would you like to move abroad?”) to claim that 40% of a country’s adults will soon emigrate. What is the main problem?", options:[
-     {t:"A wish isn’t a plan; many who wish to move never prepare or lack the means.", ok:true, why:"Right. Carling and Schewel suggest asking about plans and preparations as well. The gap between aspirations and capabilities is the whole point of de Haas’s framework."},
-     {t:"Surveys can never tell us anything about migration.", why:"Surveys are useful evidence about aspirations. The problem is reading a wish as a forecast."},
-     {t:"40% is too low to matter.", why:"The size isn’t the problem. Wishes don’t predict who will actually move."},
-     {t:"People who want to move always do so within a year, so the 40% figure is right.", why:"Most people who say they want to move haven’t moved years later."}]},
-   /* ---- Lesson 8 (e2u10-l4) ---- */
-   {id:"e2u10-q28", lesson:"e2u10-l4", level:1, q:"What did Zelinsky’s 1971 “mobility transition” propose?", options:[
-     {t:"That mobility changes in phases as societies modernize", ok:true, why:"Correct. The kinds and amounts of movement change in regular phases. Zelinsky linked mobility phases to the demographic transition."},
-     {t:"That migration always falls steadily as countries develop", why:"His phases include a rise in rural–urban migration and emigration during early transition."},
-     {t:"That refugees should be resettled", why:"His hypothesis is about patterns of mobility, not refugee policy."},
-     {t:"That households spread risk through migration", why:"That is NELM (Stark and Bloom, 1985)."}]},
-   {id:"e2u10-q29", lesson:"e2u10-l4", level:1, q:"Across countries today, where is emigration usually highest?", options:[
-     {t:"In middle-income countries", ok:true, why:"Correct. This is the migration hump: lower in the poorest and the richest countries."},
-     {t:"In the poorest countries", why:"The poorest often lack the money, education and contacts to emigrate in large numbers."},
-     {t:"In the richest countries", why:"Emigration tends to be lower in rich countries, which usually receive more immigrants."},
-     {t:"Equally everywhere", why:"Cross-country data show a clear hump shape, not an even spread."}]},
-   {id:"e2u10-q30", lesson:"e2u10-l4", level:2, q:"Why might rising incomes in a poor country increase emigration at first?", options:[
-     {t:"More households can afford to move, and aspirations rise.", ok:true, why:"Right. Education and information raise aspirations. Development raises both capabilities and aspirations."},
-     {t:"Because richer people always come to dislike their home country", why:"The explanation is about resources and aspirations, not dislike of home."},
-     {t:"Because rich countries stop accepting migrants", why:"That would reduce emigration, not increase it."},
-     {t:"Because development makes travel more expensive", why:"Development usually makes travel more affordable."}]},
-   {id:"e2u10-q31", lesson:"e2u10-l4", level:3, q:"Which evidence would best test whether **one** poor country’s emigration follows the hump as its income grows?", options:[
-     {t:"Yearly data that follow that country, and similar ones, over several decades", ok:true, why:"Right. To learn what happens inside a country over time, you need data that follow countries over time. Researchers disagree on what such data show."},
-     {t:"A chart comparing 150 countries in a single year", why:"That shows a pattern across countries. It can’t prove what one country will do as it grows."},
-     {t:"A survey asking people whether they would like to emigrate", why:"Wishes are not moves, and one survey doesn’t follow change over time."},
-     {t:"The story of one family that emigrated", why:"One family can’t show what happens to a whole country’s emigration."}]},
-   {id:"e2u10-q36", lesson:"e2u10-l4", level:2, q:"Which countries are often cited as having moved from mainly sending emigrants to receiving many immigrants within a few decades? Zelinsky’s model suggests this pattern.", options:[
-     {t:"Italy, Spain, Ireland and the Republic of Korea", ok:true, why:"Right. Each went from large emigration to significant immigration as its economy grew."},
-     {t:"Only countries that never had any emigration", why:"The point is that these countries did have large emigration before."},
-     {t:"No country has ever made this change", why:"Several have, which is why the model is discussed."},
-     {t:"The poorest countries, as soon as their incomes began to rise", why:"The hump suggests emigration from the poorest countries often rises at first as incomes grow. These four changed from emigration to immigration as they became high-income economies."}]},
-   {id:"e2u10-q62", lesson:"e2u10-l4", level:2, q:"In his 2020 paper “The Emigration Life Cycle”, where did Michael Clemens find that emigration tends to slow and then fall, in income per person (PPP)?", options:[
-     {t:"It slows after roughly US$5,000 and falls after roughly US$10,000.", ok:true, why:"Correct. Below these levels, emigration tends to rise with income across countries."},
-     {t:"It falls as soon as income rises above US$500.", why:"Clemens found emigration rising with income in poor countries before it slows."},
-     {t:"It never slows, at any income.", why:"He found a hump: emigration slows and then falls at higher incomes."},
-     {t:"It slows only above US$100,000.", why:"The turning points he reported are far lower: about US$5,000 and US$10,000."}]},
-   /* ---- Lesson 9 (e2u10-l10) ---- */
-   {id:"e2u10-q32", lesson:"e2u10-l10", level:1, q:"What is **brain waste**?", options:[
-     {t:"Skilled migrants working in jobs below their training", ok:true, why:"Correct. This often happens because qualifications aren’t recognized. Their skills are lost to both the origin and the destination."},
-     {t:"Skilled people leaving their country", why:"That is brain drain."},
-     {t:"More people training at home because they might emigrate", why:"That is the incentive effect behind brain gain."},
-     {t:"Skilled migrants returning home", why:"That is part of brain circulation."}]},
-   {id:"e2u10-q33", lesson:"e2u10-l10", level:2, q:"Abarcar and Theoharides (2024) studied nurses in the Philippines. What did they find when US demand for nurses rose?", options:[
-     {t:"Enrollment and licensing rose, but pass rates fell", ok:true, why:"Correct. There were about nine extra licensed nurses per emigrant, though exam pass rates fell. Evidence of an incentive (brain gain) effect, with a cost in measured quality."},
-     {t:"Nursing schools closed because so many students emigrated", why:"Enrollment and the number of nursing programs rose, not fell."},
-     {t:"Nothing changed in the Philippines", why:"They found large changes in nursing education."},
-     {t:"Quality of training rose sharply", why:"Measured quality (licensing-exam pass rates) fell."}]},
-   {id:"e2u10-q34", lesson:"e2u10-l10", level:3, q:"Fatima asks whether skilled emigration is good or bad for countries of origin. What is the best summary of the research?", options:[
-     {t:"It depends on how many leave, the sector, links with home, and policies.", ok:true, why:"Right. Links with home mean whether migrants return or stay connected, and policies matter in both countries. Researchers find both losses (brain drain, brain waste) and gains (incentive effects, remittances, circulation)."},
-     {t:"It is always a pure loss for the country of origin, whatever the policies.", why:"Evidence on incentive effects, remittances and circulation shows gains as well as losses."},
-     {t:"It is always a pure gain.", why:"Losing many of a small country’s doctors or nurses can harm health services."},
-     {t:"It has no effect either way.", why:"Studies find real effects in both directions."}]},
-   {id:"e2u10-q35", lesson:"e2u10-l10", level:1, q:"What is WHO’s Health Workforce Support and Safeguards List?", options:[
-     {t:"A list of countries with severe shortages, where active recruitment is discouraged", ok:true, why:"Correct. It supports the voluntary WHO Global Code of Practice (2010). The 2023 edition named 55 countries; WHO reviews the list every three years."},
-     {t:"A list of nurses and doctors who are banned from leaving their own country to work abroad", why:"The list names countries, not people, and nobody is banned from moving."},
-     {t:"A list of rich countries that must hire foreign doctors", why:"It names countries with shortages, to protect them from active recruitment."},
-     {t:"A treaty that ranks hospitals", why:"It is a list linked to a voluntary code, not a treaty, and it doesn’t rank hospitals."}]},
-   {id:"e2u10-q63", lesson:"e2u10-l10", level:2, q:"AnnaLee Saxenian described engineers who worked in the United States and later helped build technology industries in places such as Taiwan and India. Which idea does this show?", options:[
-     {t:"Brain circulation", ok:true, why:"Right. Skills and contacts gained abroad came back home through returns and back-and-forth links."},
-     {t:"Brain waste", why:"Brain waste is skills going unused. These engineers used their skills in both places."},
-     {t:"Brain drain only", why:"Their skills returned home, so it isn’t only a loss."},
-     {t:"Relative deprivation", why:"That is about households feeling poorer than neighbors, not about skills."}]},
-   {id:"e2u10-q64", lesson:"e2u10-l10", level:2, q:"Invented figures. Over ten years, 300 doctors emigrate from Country V. The chance of working abroad leads 450 more people than before to qualify as doctors, and they stay. What is the net change in doctors at home?", options:[
-     {t:"A gain of 150", ok:true, why:"Right. 450 − 300 = 150. The incentive effect is bigger than the loss."},
-     {t:"A loss of 300", why:"That counts only the doctors who left. Add the 450 extra doctors trained."},
-     {t:"A gain of 750", why:"750 adds both numbers. The 300 who left are a loss, so subtract them."},
-     {t:"A loss of 150", why:"The sign is the wrong way round: more doctors trained than left."}]},
-   /* ---- Lesson 10 (e2u10-l5) ---- */
-   {id:"e2u10-q37", lesson:"e2u10-l5", level:2, q:"In one region, the number of women migrants rose over 20 years, but their share of all migrants fell. How is this possible?", options:[
-     {t:"The number of men migrants rose faster than the number of women.", ok:true, why:"Right. A share compares women with the total. If men increase faster, the women’s share falls even while their number grows."},
-     {t:"It isn’t possible: a rising number of women always means a rising share.", why:"A share depends on the total too. If the total grows faster, the share can fall."},
-     {t:"Women stopped migrating altogether.", why:"The number of women rose, so they didn’t stop."},
-     {t:"The region counted only men in the later year.", why:"Nothing suggests that. The pattern follows from men increasing faster."}]},
-   {id:"e2u10-q38", lesson:"e2u10-l5", level:2, q:"What does “feminization of migration” most accurately describe?", options:[
-     {t:"More women migrating independently as workers and earners", ok:true, why:"Right. It also means greater attention to women in research. It is about how women migrate and how visible they are, not a female majority."},
-     {t:"Women becoming a large majority of all the world’s migrants", why:"UN DESA puts women and girls at 48%; male migration has recently grown faster."},
-     {t:"Migration laws written only for women", why:"The term describes patterns of migration, not laws."},
-     {t:"Men no longer migrating", why:"Men are still just over half of international migrants."}]},
-   {id:"e2u10-q39", lesson:"e2u10-l5", level:1, q:"Who coined the term “global care chain” (2000)?", options:[
-     {t:"Arlie Russell Hochschild", ok:true, why:"Correct. In “Global Care Chains and Emotional Surplus Value” (2000)."},
-     {t:"Hein de Haas", why:"De Haas developed the aspirations–capabilities framework."},
-     {t:"Douglas Massey", why:"Massey is known for cumulative causation and network theory."},
-     {t:"Michael Piore", why:"Piore developed dual labor market theory."}]},
-   {id:"e2u10-q65", lesson:"e2u10-l5", level:1, q:"Hochschild’s example of a care chain drew on Rhacel Salazar Parreñas’s research. Whom did Parreñas study?", options:[
-     {t:"Filipina domestic workers in Rome and Los Angeles", ok:true, why:"Correct. Her book *Servants of Globalization* (2001) studied them."},
-     {t:"Engineers returning to Taiwan", why:"That was AnnaLee Saxenian’s research on brain circulation."},
-     {t:"Mexican migrants in US cities", why:"That was Douglas Massey’s research on networks."},
-     {t:"Nurses in the Philippines training for US jobs", why:"That was Abarcar and Theoharides’s study of brain gain."}]},
-   {id:"e2u10-q66", lesson:"e2u10-l5", level:2, q:"How did Eleonore Kofman and Parvati Raghuram broaden the idea of global care chains?", options:[
-     {t:"They added nurses, care-home workers, teachers, men and elder care.", ok:true, why:"Right. Care chains are wider than mothers and nannies."},
-     {t:"They limited it to nannies caring for young children.", why:"They did the opposite: they widened it beyond nannies."},
-     {t:"They argued that care work has nothing at all to do with international migration.", why:"They argued that care is central to many migrations."},
-     {t:"They replaced it with the idea of brain drain.", why:"They kept the care idea and widened it."}]},
-   {id:"e2u10-q67", lesson:"e2u10-l5", level:3, q:"In a village, fathers decide which daughters go abroad for domestic work and control the money they send. Which critique of NELM does this support?", options:[
-     {t:"Households aren’t always united; members have unequal power.", ok:true, why:"Right. Gender research showed households as places of negotiation and conflict as well as cooperation."},
-     {t:"Families never send migrants.", why:"These families clearly do send migrants. The question is who decides."},
-     {t:"Remittances don’t exist.", why:"The daughters send money. The question is who controls it."},
-     {t:"Migration is always an individual choice made by each daughter alone.", why:"Here others decide for the daughters, which is the opposite of an individual choice."}]},
-   /* ---- Lesson 11 (e2u10-l11) ---- */
-   {id:"e2u10-q40", lesson:"e2u10-l11", level:1, q:"Why is “climate refugee” not a legal category under the 1951 Refugee Convention?", options:[
-     {t:"Environmental change isn’t one of its five grounds.", ok:true, why:"Correct. The definition covers persecution for reasons of race, religion, nationality, membership of a particular social group or political opinion. Environmental reasons are not among these grounds."},
-     {t:"Because the Convention only applies to Europe today", why:"The 1967 Protocol removed the original geographic and time limits."},
-     {t:"Because climate change didn’t exist in 1951", why:"The issue is the definition’s grounds, not when the climate began to change."},
-     {t:"Because people displaced by disasters never get any protection", why:"They may get protection in other ways, such as human rights law, regional instruments or national schemes."}]},
-   {id:"e2u10-q41", lesson:"e2u10-l11", level:2, q:"A news story says “2 million people were displaced by floods this year”, but the figure is IDMC’s count of displacements. What should a careful reader note?", options:[
-     {t:"It counts movements, so one person displaced twice counts twice; fewer people may be involved.", ok:true, why:"Right. IDMC counts displacements (movements), not people, so the number of people can be lower."},
-     {t:"The figure must be too low, because IDMC counts only people who left their country.", why:"IDMC counts internal displacements, inside countries. The issue is that it counts movements, not people."},
-     {t:"All 2 million are refugees under the 1951 Convention.", why:"Floods aren’t a Convention ground, and people displaced inside their country aren’t Convention refugees."},
-     {t:"Nothing: displacements and people are always the same number.", why:"They differ whenever someone is displaced more than once."}]},
-   {id:"e2u10-q42", lesson:"e2u10-l11", level:2, q:"What is **planned relocation**?", options:[
-     {t:"The organized move of a whole community to a safer place", ok:true, why:"Correct. It is usually a last resort against environmental risk. Vunidogoloa in Fiji (2014) is a well-known example."},
-     {t:"A visa lottery for individual workers", why:"That is an individual migration pathway, not a community relocation."},
-     {t:"Deporting migrants back to their country of origin by force", why:"Planned relocation is about moving communities away from hazards, not deportation."},
-     {t:"A person’s step-by-step move to a city", why:"That is step migration."}]},
-   {id:"e2u10-q68", lesson:"e2u10-l11", level:1, q:"What does the Falepili Union treaty between Australia and Tuvalu (in force since 2024) offer Tuvaluans?", options:[
-     {t:"A ballot-based pathway to permanent residence in Australia", ok:true, why:"Correct. The ballots in 2025 and 2026 each offered up to 280 places."},
-     {t:"Automatic refugee status under the 1951 Convention", why:"The treaty creates its own pathway. It doesn’t make anyone a Convention refugee."},
-     {t:"Free seawalls for every island", why:"The treaty includes cooperation on climate, but its migration part is the ballot pathway."},
-     {t:"Citizenship of Australia for every Tuvaluan at once", why:"It offers a limited number of places each year through a ballot."}]},
-   {id:"e2u10-q69", lesson:"e2u10-l11", level:2, q:"Which regional instruments have refugee definitions that include events seriously disturbing public order, which some lawyers argue can cover some disasters?", options:[
-     {t:"The 1969 OAU Convention and the 1984 Cartagena Declaration", ok:true, why:"Correct. The first is African; the second is from Latin America. Their wider definitions go beyond the five grounds of the 1951 Convention."},
-     {t:"The 2000 Palermo Protocols", why:"Those are about trafficking and smuggling, not refugee definitions."},
-     {t:"The WHO Global Code of Practice", why:"That is about recruiting health workers."},
-     {t:"Fiji’s Planned Relocation Guidelines and the Paris Agreement", why:"Those guide community moves inside Fiji; they don’t define refugees."}]},
-   {id:"e2u10-q70", lesson:"e2u10-l11", level:3, q:"Two districts face the same drought. In District A, where farmers have irrigation and secure land, few people leave. In District B, where farmers are in debt and have no irrigation, many leave. What does this show?", options:[
-     {t:"The environment rarely acts alone; poverty, debt and land rights matter too.", ok:true, why:"Right. The same drought led to different outcomes because other conditions differed."},
-     {t:"Drought has no effect on migration.", why:"Drought clearly mattered in District B. Its effect depended on other conditions."},
-     {t:"Everyone in District B is a climate refugee.", why:"“Climate refugee” isn’t a legal category, and these moves are probably within the country."},
-     {t:"District A’s farmers are a trapped population, too poor to leave the drought.", why:"They stay because they can cope, not because they are too poor to leave."}]},
-   /* ---- Lesson 12 (e2u10-l12) ---- */
-   {id:"e2u10-q43", lesson:"e2u10-l12", level:1, q:"Which is true of human trafficking under the 2000 Trafficking Protocol?", options:[
-     {t:"It can happen entirely within one country.", ok:true, why:"Correct. Trafficking doesn’t require crossing a border."},
-     {t:"It always involves illegal entry into another country.", why:"That describes smuggling. Trafficking may involve no border at all."},
-     {t:"A victim’s consent always makes it legal.", why:"Consent is irrelevant where any of the listed means is used, and for children."},
-     {t:"It only concerns adults.", why:"For children, no means is needed: moving a child for exploitation is trafficking."}]},
-   {id:"e2u10-q44", lesson:"e2u10-l12", level:3, q:"Dmitri pays a man to get him across a border without papers. On arrival he is locked in a house and forced to work to pay off a debt that keeps growing. How should this be described?", options:[
-     {t:"It began as smuggling and became trafficking once he was held and forced to work.", ok:true, why:"Right. The journey fits smuggling; the coercion for exploitation on arrival fits trafficking. The two can overlap."},
-     {t:"Only smuggling, because he agreed to the journey", why:"His agreement to the journey doesn’t cover the exploitation; once force and debt bondage are used, it is trafficking."},
-     {t:"Neither, because he chose to travel", why:"Choosing to travel doesn’t remove the crimes committed against him."},
-     {t:"Only planned relocation", why:"Planned relocation is an organized community move, unrelated to this case."}]},
-   {id:"e2u10-q45", lesson:"e2u10-l12", level:2, q:"What does the Smuggling Protocol (2000) say about the criminal liability of smuggled migrants?", options:[
-     {t:"Migrants shall not be prosecuted for having been smuggled.", ok:true, why:"Correct. Article 5 says migrants shall not become liable to criminal prosecution under the Protocol for this; the Protocol targets the smugglers."},
-     {t:"Migrants must always be prosecuted as smugglers.", why:"Article 5 says the opposite."},
-     {t:"Migrants lose the right to seek asylum.", why:"Its saving clause keeps obligations under refugee law, including non-refoulement."},
-     {t:"Only migrants who pay more than a set amount are protected.", why:"The Protocol sets no such threshold."}]},
-   {id:"e2u10-q71", lesson:"e2u10-l12", level:2, q:"A 15-year-old is recruited by a family friend and taken to another city to work in a workshop for no pay. No force, threat or deception was used. Under the Trafficking Protocol, is this trafficking?", options:[
-     {t:"Yes: for anyone under 18, an act for exploitation is enough.", ok:true, why:"Right. For children, the “means” element isn’t required."},
-     {t:"No: no means was used.", why:"For children, no means is needed."},
-     {t:"No: no border was crossed.", why:"Trafficking doesn’t require crossing a border."},
-     {t:"No: it is migrant smuggling, because a family friend arranged the move.", why:"Smuggling is about illegal entry into another country. This is exploitation inside one country."}]},
-   {id:"e2u10-q72", lesson:"e2u10-l12", level:1, q:"Which feature is part of the legal definition of migrant smuggling, but not of trafficking?", options:[
-     {t:"Getting someone into another country without permission, for money", ok:true, why:"Correct. Smuggling is defined as procuring illegal entry for a financial or other material benefit. Trafficking is defined by act, means and an exploitative purpose, and needs no border."},
-     {t:"Recruiting or moving someone in order to exploit them", why:"That is the act and purpose of trafficking."},
-     {t:"Using deception or force", why:"These are “means” in the definition of trafficking."},
-     {t:"Taking place only inside one country", why:"Smuggling always crosses a border. Trafficking may or may not."}]},
-   {id:"e2u10-q73", lesson:"e2u10-l12", level:3, q:"A student writes: “Lina moved only because wages abroad were higher.” Using this unit, what is the strongest improvement?", options:[
-     {t:"Add other lenses: the family’s risk strategy, demand abroad and Rosa’s help.", ok:true, why:"Right. Good explanations combine lenses: the wage gap is part of her story, but the family, employers and network all mattered."},
-     {t:"Remove the wage gap completely, because wages never matter to anyone who migrates.", why:"Wages do matter. The problem is using only one lens."},
-     {t:"Say she was trafficked.", why:"Nothing in her story involves force, deception for exploitation or abuse of vulnerability."},
-     {t:"Say she is a climate refugee.", why:"Drought played a part in her family’s decision, but “climate refugee” isn’t a legal category, and she moved for work."}]}
+
+    {id:"e2u10-q01", lesson:"e2u10-l1", level:1, q:"What is a **hominin**?", options:[
+      {t:"A human or close human relative after our line split from chimpanzees", ok:true, why:"Correct. The word covers our species and extinct relatives such as Neanderthals and *Homo erectus*."},
+      {t:"Any ape, including gorillas, orangutans and chimpanzees, living or extinct", why:"Apes are a wider group. Hominins are only the human branch after the split from chimpanzees."},
+      {t:"A member of our own species only", why:"That is *Homo sapiens*. Hominins include many other species too."},
+      {t:"An early farmer of the Neolithic period", why:"Farming is much later. Hominins appear millions of years before any farming."}]},
+    {id:"e2u10-q02", lesson:"e2u10-l1", level:1, q:"Where do all current fossil and genetic studies place the origin of *Homo sapiens*?", options:[
+      {t:"In western Asia", why:"Some early groups reached western Asia, but our species began earlier, in Africa."},
+      {t:"In Africa", ok:true, why:"Correct. Fossils such as those at Jebel Irhoud (about 300,000 years ago) and genetic studies point to Africa."},
+      {t:"In several continents at the same time", why:"This is an older idea. The evidence points to Africa as the start, with mixing outside Africa later."},
+      {t:"In Europe, where Neanderthals lived", why:"Neanderthals lived in Europe and western Asia, but they are a different group. Our species began in Africa."}]},
+    {id:"e2u10-q03", lesson:"e2u10-l1", level:2, q:"Which evidence shows that our ancestors had children with Neanderthals?", options:[
+      {t:"Cave paintings in Europe that show both groups living and hunting together", why:"No painting shows this. The evidence comes from DNA."},
+      {t:"Written accounts by early farmers", why:"Writing appears tens of thousands of years after Neanderthals died out."},
+      {t:"Neanderthal DNA in people whose ancestors lived outside Africa", ok:true, why:"Correct. Genome studies since 2010 show about 1 to 2 percent Neanderthal DNA in these populations."},
+      {t:"Stone tools made in the same style", why:"Similar tools could come from learning or copying. Only DNA shows shared ancestry."}]},
+    {id:"e2u10-q04", lesson:"e2u10-l1", level:2, q:"A news headline says: “Humans reached Australia 65,000 years ago.” What is the most accurate comment?", options:[
+      {t:"That date is one team’s finding and is debated; “at least 45,000 to 50,000 years ago” is widely accepted.", ok:true, why:"Correct. The Madjedbebe date has support and critics. The safer, widely accepted claim is the earlier minimum."},
+      {t:"The headline is wrong: people reached Australia only about 10,000 years ago, after farming began in Asia and spread south by sea.", why:"People were in Australia tens of thousands of years earlier, long before farming."},
+      {t:"The headline is proven: all scientists agree on 65,000 years.", why:"Some researchers question the dating at Madjedbebe, so not all agree."},
+      {t:"It can’t be known, because there are no written records.", why:"Dating methods on tools and layers give evidence, even without writing."}]},
+    {id:"e2u10-q05", lesson:"e2u10-l1", level:3, q:"Amara visits a museum label that says: “The first humans appeared 300,000 years ago in Morocco.” What is the main problem with it?", options:[
+      {t:"The date is far too old for any hominin.", why:"Hominins are millions of years old. The 300,000 date is for our species."},
+      {t:"Morocco is not in Africa.", why:"Morocco is in North Africa."},
+      {t:"It mixes up “humans” in general with our species, and turns one oldest find into a single birthplace.", ok:true, why:"Correct. Jebel Irhoud has the oldest known *Homo sapiens* fossils, not the first hominins. Researchers also suggest our species formed across much of Africa."},
+      {t:"It should say about 30,000 years ago instead, because that is when the first cave art and the first real humans appeared.", why:"Our species is much older than 30,000 years. Art does not mark its start."}]},
+    {id:"e2u10-q06", lesson:"e2u10-l1", level:3, q:"A student writes: “Foraging was the first stage of history, and every people moved on from it to farming.” Which response is best?", options:[
+      {t:"Correct: foragers all became farmers within a few centuries.", why:"Many peoples kept foraging for thousands of years after farming began elsewhere, and some still do."},
+      {t:"Partly wrong: farming came first, then foraging.", why:"Foraging is far older. Farming began only about 12,000 years ago."},
+      {t:"Correct, because foraging cannot support people in cold places.", why:"Foragers lived successfully in cold places, such as the Arctic, for thousands of years."},
+      {t:"Misleading: many peoples kept foraging, and it was a successful way of life, not a step on a ladder.", ok:true, why:"Correct. Historians avoid “stage” thinking that ranks peoples. Foraging lasted in many regions and still exists."}]},
+
+    {id:"e2u10-q07", lesson:"e2u10-l2", level:1, q:"What does **domestication** mean?", options:[
+      {t:"Collecting wild plants from forests for food", why:"That is gathering. Domestication changes the plants or animals over generations."},
+      {t:"A long process in which people shape plants or animals until they depend on people", ok:true, why:"Correct. Domesticated wheat, for example, cannot spread its own seeds."},
+      {t:"Keeping one wild animal in a cage or a pen for a season, then letting it go free again", why:"Taming one animal does not change the species. Domestication works over many generations."},
+      {t:"Moving from the countryside to a city", why:"That is urbanization, a much later change."}]},
+    {id:"e2u10-q08", lesson:"e2u10-l2", level:1, q:"Which was domesticated **before** any farming began?", options:[
+      {t:"Wheat", why:"Wheat was among the first crops, about 11,000 years ago, after farming had begun."},
+      {t:"Maize", why:"Maize was domesticated in Mesoamerica at least 8,700 years ago."},
+      {t:"The dog", ok:true, why:"Correct. Dogs were domesticated while all people were still foragers."},
+      {t:"The llama", why:"Llamas were domesticated in the Andes after plant farming had begun there."}]},
+    {id:"e2u10-q09", lesson:"e2u10-l2", level:2, q:"Why is Göbekli Tepe important for the history of farming?", options:[
+      {t:"It shows that foragers built large monuments before farming was fully established.", ok:true, why:"Correct. UNESCO dates it to 9600–8200 BCE and says hunter-gatherer groups built it."},
+      {t:"It is where wheat was first domesticated, according to the written records that its builders left on the pillars.", why:"There are no written records from this time. Göbekli Tepe is known for its monuments."},
+      {t:"It was the first city, with tens of thousands of people.", why:"It was a ritual site, not a city. The first cities came thousands of years later."},
+      {t:"It shows farming began in the Americas.", why:"Göbekli Tepe is in southeast Türkiye, in southwest Asia."}]},
+    {id:"e2u10-q10", lesson:"e2u10-l2", level:2, q:"Hana reads that a 2014 review counted “at least 11” independent centers, while an older book says “three”. What is the best explanation?", options:[
+      {t:"The older book is about a different planet’s history.", why:"Both are about Earth. The difference comes from evidence and definitions."},
+      {t:"The review is wrong, because new research is always less reliable than older books written by experts with more experience.", why:"New research often uses better methods. It should be checked, not dismissed."},
+      {t:"Farming began in more places after the older book was written.", why:"The past did not change. Our evidence about it did."},
+      {t:"Newer evidence found more centers, and the count depends on how strict the definition is.", ok:true, why:"Correct. Research since the 1990s found independent centers in places like New Guinea, Africa and eastern North America."}]},
+    {id:"e2u10-q11", lesson:"e2u10-l2", level:3, q:"In one valley, archaeologists find that the farmers’ DNA is mostly from local foragers, but their crops came from a distant center. How did farming most likely reach this valley?", options:[
+      {t:"Farmers from the distant center moved in and replaced the locals.", why:"Then the DNA would mostly come from the newcomers."},
+      {t:"Local people adopted crops and methods from neighbors.", ok:true, why:"Correct. Local ancestry with outside crops points to ideas and crops spreading, not people."},
+      {t:"The crops were domesticated independently in the valley.", why:"The crops came from a distant center, so they were not local domesticates."},
+      {t:"Farming could not have reached the valley at all.", why:"The crops show it did. The question is how."}]},
+    {id:"e2u10-q12", lesson:"e2u10-l2", level:3, q:"A writer says: “The end of the Ice Age caused farming.” What is the strongest criticism?", options:[
+      {t:"The Ice Age ended after farming began.", why:"The Ice Age ended about 11,700 years ago, around the start of farming in the Fertile Crescent."},
+      {t:"Climate has no effect on plants.", why:"Climate clearly affects plants. The problem is giving it as the only cause."},
+      {t:"It ignores the fact that farming started only in cold places, where the end of the Ice Age changed the land the most.", why:"Farming began in many climates, from tropical New Guinea to dry southwest Asia."},
+      {t:"Climate made farming possible but does not explain where or why each region began; several causes worked together.", ok:true, why:"Correct. Most researchers see a multicausal story: climate plus local plants, population and social choices."}]},
+
+    {id:"e2u10-q13", lesson:"e2u10-l3", level:1, q:"What is a **food surplus**?", options:[
+      {t:"Food that a household needs to eat on a single day", why:"A surplus is food beyond immediate needs, kept or traded."},
+      {t:"Stored food beyond what people need right away", ok:true, why:"Correct. Surpluses could feed people in bad seasons, be traded, or support people who did not farm."},
+      {t:"Food that is thrown away", why:"A surplus is valuable stored food, not waste."},
+      {t:"Wild food gathered by foragers", why:"Foragers usually stored little. Surpluses became common with farming."}]},
+    {id:"e2u10-q14", lesson:"e2u10-l3", level:1, q:"What does **bioarchaeology** study?", options:[
+      {t:"Ancient plants only", why:"Plant remains are studied too, but bioarchaeology focuses on human remains."},
+      {t:"The DNA of living people, collected in hospitals and clinics", why:"Bioarchaeology works with remains from archaeological sites."},
+      {t:"Human bones and teeth from archaeological sites", ok:true, why:"Correct. They show height, diet, disease, injury and childhood hunger."},
+      {t:"Written records about doctors", why:"Bioarchaeology is most useful where there are no written records."}]},
+    {id:"e2u10-q15", lesson:"e2u10-l3", level:2, q:"Which is the best explanation for why many early farming populations grew even though health often got worse?", options:[
+      {t:"Farmers lived longer than foragers in every region.", why:"Most evidence shows health getting worse, not longer lives, in early farming."},
+      {t:"Settled life and grain foods allowed more births, and land fed more people.", ok:true, why:"Correct. Shorter gaps between births and more food per area let populations grow."},
+      {t:"Farmers stopped getting sick from animals.", why:"The opposite: living with animals spread zoonotic diseases."},
+      {t:"Foragers moved into farming villages in large numbers because they were forced to by written laws.", why:"There were no such laws then. Population growth came mainly from births."}]},
+    {id:"e2u10-q16", lesson:"e2u10-l3", level:2, q:"Graves from a later farming period show a few people buried with many valuable objects and most with few. What is a reasonable reading?", options:[
+      {t:"Everyone in the village was equally rich.", why:"The differences in grave goods suggest the opposite."},
+      {t:"The graves prove the village had a king.", why:"Differences suggest inequality, but a king is a much stronger claim needing more evidence."},
+      {t:"Some people or families probably had more wealth or status.", ok:true, why:"Correct. This is the usual reading, though how it happened is debated."},
+      {t:"The rich graves must belong to foragers who lived there long before the farmers came.", why:"Dating would show this. The question says the graves are from the farming period."}]},
+    {id:"e2u10-q17", lesson:"e2u10-l3", level:3, q:"Oluwaseun says: “Farming caused inequality. Once people farmed, kings and classes always followed.” Which reply reflects the lesson best?", options:[
+      {t:"Farming made big gaps between rich and poor possible, but experts disagree on whether they had to follow.", ok:true, why:"Correct. Graeber and Wengrow, among others, argue that early farmers organized themselves in many ways."},
+      {t:"He is right: every farming society in every region had a king and a ruling class within about a century.", why:"Some farming communities stayed fairly equal for a long time."},
+      {t:"He is wrong: farming reduced inequality everywhere.", why:"Grave goods and stored wealth show inequality often grew."},
+      {t:"Inequality existed only among foragers, never among farmers.", why:"Inequality appears among both, in different forms."}]},
+    {id:"e2u10-q18", lesson:"e2u10-l3", level:3, q:"A study of one valley finds early farmers there were *taller* than the foragers before them. How should a historian treat this?", options:[
+      {t:"As proof that the 2011 review was completely wrong", why:"One case does not overturn a pattern from many studies."},
+      {t:"As a mistake to ignore", why:"Exceptions are real evidence. The reviews themselves say not every case declined."},
+      {t:"As proof that farming improved people’s health everywhere, so the earlier studies can be set aside", why:"One valley cannot show what happened everywhere."},
+      {t:"As a real exception that fits a general pattern with regional variation", ok:true, why:"Correct. The reviews describe a majority trend. Local diets and conditions differed."}]},
+
+    {id:"e2u10-q19", lesson:"e2u10-l4", level:1, q:"Which feature best marks a settlement as an early **city** rather than a village?", options:[
+      {t:"It has many houses made of mud brick, close together along narrow lanes.", why:"Villages also had mud-brick houses."},
+      {t:"It is near a river.", why:"Many villages were near rivers too."},
+      {t:"It keeps animals.", why:"Villages kept animals as well."},
+      {t:"Many residents are specialists who eat food grown by others.", ok:true, why:"Correct. Specialists living on others’ surplus are a key mark of a city."}]},
+    {id:"e2u10-q20", lesson:"e2u10-l4", level:1, q:"A University of Chicago institute names four places where writing was invented independently. Which four?", options:[
+      {t:"Mesopotamia, Egypt, China and Mesoamerica", ok:true, why:"Correct. These are the four places where writing was invented without contact with another script."},
+      {t:"Greece, Rome, India and Persia", why:"These used scripts that came from or were influenced by older ones."},
+      {t:"Mesopotamia, the Indus valley, Peru and Japan", why:"No one can read the Indus script yet. Khipu are a different kind of record. Japanese writing came from Chinese."},
+      {t:"Egypt, Ethiopia, Mali and Kongo", why:"Egypt is on the list; the others are not among the four pristine inventions."}]},
+    {id:"e2u10-q21", lesson:"e2u10-l4", level:2, q:"Why can’t researchers read the Indus script yet?", options:[
+      {t:"All the inscriptions were destroyed long ago.", why:"Hundreds of inscribed seals survive."},
+      {t:"Most texts are very short, and no bilingual text has been found.", ok:true, why:"Correct. Short texts and no known translation make decipherment very hard."},
+      {t:"It is a late copy of Mesopotamian cuneiform that no one has studied closely.", why:"It is a separate script and has been studied for a century."},
+      {t:"The Indus people did not use any signs.", why:"They used many signs, mostly on seals."}]},
+    {id:"e2u10-q22", lesson:"e2u10-l4", level:2, q:"An early state collects grain from farmers, uses workers to build a temple, and claims the gods support its ruler. Which features of an early state does this show?", options:[
+      {t:"Free trade between cities, regular elections and a written constitution", why:"None of these is in the description."},
+      {t:"Taxes or tribute, organized labor, and religious claims to rule", ok:true, why:"Correct. These are typical features of early states."},
+      {t:"Foraging, moving camps and small bands", why:"These describe foragers, not states."},
+      {t:"Independence from any religion", why:"The ruler claims the gods’ support."}]},
+    {id:"e2u10-q23", lesson:"e2u10-l4", level:3, q:"A video says: “Civilization started in Mesopotamia and then spread to Egypt, India, China and the Americas.” Which evidence best challenges it?", options:[
+      {t:"Uruk was the largest city of its time.", why:"This supports Mesopotamia’s importance, not the idea of separate starts."},
+      {t:"Mesopotamia traded with Egypt.", why:"Trade does not show that one created the other, and it says nothing about the Americas."},
+      {t:"The Indus script is undeciphered.", why:"This is true but does not show whether the Indus cities developed independently."},
+      {t:"Caral in Peru built monuments about 5,000 years ago with no contact with Mesopotamia.", ok:true, why:"Correct. Independent early centers in the Americas show that cities and states arose more than once."}]},
+    {id:"e2u10-q24", lesson:"e2u10-l4", level:3, q:"Lucía says: “The Inca had no writing, so they could not have run a big state.” What is the best reply?", options:[
+      {t:"She is right: states need alphabetic writing.", why:"Many states did not use an alphabet, and the Inca ran a huge state."},
+      {t:"She is right, which is why the Inca state stayed small and was run by local village chiefs without any records at all.", why:"The Inca state stretched along much of western South America."},
+      {t:"The Inca used khipu, knotted-cord records, to count people, goods and taxes across their empire.", ok:true, why:"Correct. Khipu let officials keep detailed records without a script like cuneiform."},
+      {t:"The Inca used Chinese characters brought across the Pacific.", why:"There is no evidence of this. Khipu were an Andean invention."}]},
+
+    {id:"e2u10-q25", lesson:"e2u10-l5", level:1, q:"What was a **satrapy**?", options:[
+      {t:"A Roman army unit", why:"Satrapies were Persian, not Roman."},
+      {t:"A province of the Persian Empire, run by a governor", ok:true, why:"Correct. Darius I organized the empire into satrapies, each run by a satrap."},
+      {t:"A Chinese book of laws", why:"That is not a satrapy. Satrapies were Persian provinces."},
+      {t:"A yearly religious festival held in the city of Aksum", why:"Satrapies were units of Persian government."}]},
+    {id:"e2u10-q26", lesson:"e2u10-l5", level:1, q:"Which dynasty standardized China’s script, currency and measures, from 221 to 206 BCE?", options:[
+      {t:"The Han", why:"The Han kept the Qin system but came after it, from 206 BCE."},
+      {t:"The Shang", why:"The Shang came much earlier and left oracle-bone writing."},
+      {t:"The Qin", ok:true, why:"Correct. Qin Shi Huang’s government standardized these."},
+      {t:"The Maurya", why:"The Maurya ruled in South Asia, not China."}]},
+    {id:"e2u10-q27", lesson:"e2u10-l5", level:2, q:"Why did Persian kings usually allow conquered peoples to keep their own gods and many local laws?", options:[
+      {t:"Because they believed in modern human rights and wanted every people to have equal freedom", why:"That idea came much later. Tolerance was a practical policy."},
+      {t:"Because it made rule cheaper, as long as people paid tribute and obeyed", ok:true, why:"Correct. Tolerance reduced resistance; revolts were still crushed by force."},
+      {t:"Because they had no army", why:"Persia had large armies and used them against revolts."},
+      {t:"Because the conquered peoples voted for it", why:"There were no such votes. It was a royal policy."}]},
+    {id:"e2u10-q28", lesson:"e2u10-l5", level:2, q:"Roman citizenship was extended to almost all free people in 212 CE. How did this help hold the empire together?", options:[
+      {t:"It ended slavery across the empire.", why:"It applied to free people; slavery continued."},
+      {t:"It gave legal rights and tied local elites more closely to Rome.", ok:true, why:"Correct. Shared citizenship made local leaders part of the Roman system."},
+      {t:"It replaced the army with elected officials chosen in every province of the empire.", why:"The army stayed. Citizenship was a legal status."},
+      {t:"It made Latin the only language allowed.", why:"Many languages, especially Greek, were still widely used."}]},
+    {id:"e2u10-q29", lesson:"e2u10-l5", level:3, q:"Priya reads: “The Maurya Empire spread through Ashoka’s message of peace.” Which correction is most accurate?", options:[
+      {t:"Correct: Ashoka never fought a war.", why:"Ashoka conquered Kalinga, and his own edict records the deaths."},
+      {t:"The empire was built by conquest; Ashoka turned to dhamma only after his war on Kalinga, and kept his army.", ok:true, why:"Correct. Chandragupta built the empire by war, and Ashoka’s remorse came after Kalinga."},
+      {t:"The empire was built by Persian kings.", why:"It was founded by Chandragupta Maurya in South Asia."},
+      {t:"Ashoka’s edicts are fiction, written by Buddhist monks centuries later to praise him, so they cannot be used as sources.", why:"They are real inscriptions from his reign, carved on rocks and pillars."}]},
+    {id:"e2u10-q30", lesson:"e2u10-l5", level:3, q:"Tomás compares two empires. In one, officials appointed from the center ran every county under one script and one set of measures. In the other, local rulers kept their own laws and paid tribute. Which pair matches best?", options:[
+      {t:"First: Rome; second: Qin", why:"Qin is the clearest example of central standardization, not local laws."},
+      {t:"First: Achaemenid Persia; second: Qin", why:"Persia allowed local laws; Qin did not."},
+      {t:"First: Aksum; second: Han", why:"The Han, like the Qin, ruled through central officials."},
+      {t:"First: Qin; second: Achaemenid Persia", ok:true, why:"Correct. Qin standardized and centralized; Persia allowed local customs in return for tribute."}]},
+
+    {id:"e2u10-q31", lesson:"e2u10-l6", level:1, q:"What does **syncretism** mean?", options:[
+      {t:"Forcing people to change their religion", why:"That is forced conversion. Syncretism is the blending of traditions."},
+      {t:"The blending of religious traditions as they meet", ok:true, why:"Correct. Buddhism in China, for example, borrowed some Daoist words and ideas."},
+      {t:"A religion with no founder", why:"Some religions have no single founder, but that is not syncretism."},
+      {t:"A period when many great thinkers lived at the same time", why:"That describes the Axial Age idea."}]},
+    {id:"e2u10-q32", lesson:"e2u10-l6", level:1, q:"Which ruler adopted Christianity in the 300s CE in northeast Africa?", options:[
+      {t:"Ashoka", why:"Ashoka was a Mauryan emperor in South Asia who supported Buddhism."},
+      {t:"Wuzong", why:"Wuzong was a Tang emperor who persecuted Buddhism in 845."},
+      {t:"Diocletian", why:"Diocletian persecuted Christians from 303 CE."},
+      {t:"Ezana of Aksum", ok:true, why:"Correct. King Ezana made Aksum one of the earliest Christian kingdoms."}]},
+    {id:"e2u10-q33", lesson:"e2u10-l6", level:2, q:"Islam became the main religion in parts of West Africa and Southeast Asia that Arab armies never conquered. How did it mainly spread there?", options:[
+      {t:"Through merchants, scholars and local rulers who converted", ok:true, why:"Correct. Trade networks carried Islam; rulers and traders often converted first."},
+      {t:"Through conquest by Arab armies that crossed the desert and the ocean", why:"The question says these regions were not conquered by Arab armies."},
+      {t:"Through Roman missionaries", why:"Roman missionaries spread Christianity, not Islam."},
+      {t:"Through the Axial Age", why:"The Axial Age is a label for 800–200 BCE, long before Islam began."}]},
+    {id:"e2u10-q34", lesson:"e2u10-l6", level:2, q:"Why do careful writers say “according to tradition” for the dates of some founders?", options:[
+      {t:"Because traditions are always wrong", why:"Traditions can be right. The phrase marks the source of a date."},
+      {t:"Because the founders never existed", why:"The phrase does not deny a founder’s existence; it marks uncertain dates."},
+      {t:"Because the earliest records were often written long after their lives, so dates are uncertain", ok:true, why:"Correct. Believers’ traditional dates and historians’ estimates can differ."},
+      {t:"Because religion is not a proper subject for historians, so they avoid giving exact dates on purpose", why:"Historians study religion; they describe it rather than judge it."}]},
+    {id:"e2u10-q35", lesson:"e2u10-l6", level:3, q:"Fatima reads a sentence: “Buddhism was destroyed in China in 845.” What would make it more accurate?", options:[
+      {t:"Nothing: Buddhism disappeared from China in 845.", why:"Buddhism survived in China and remains important there."},
+      {t:"Replace it with “Buddhism was never attacked in China, and every emperor gave Buddhist monks the same help and money.”", why:"The persecution of 845 is documented."},
+      {t:"Say that in 845 the Tang emperor Wuzong had thousands of monasteries closed, but Buddhism survived.", ok:true, why:"Correct. It names the ruler responsible and does not overstate the result."},
+      {t:"Say that Chinese people as a whole rejected Buddhism.", why:"This blames a whole people for an emperor’s policy."}]},
+    {id:"e2u10-q36", lesson:"e2u10-l6", level:3, q:"A friend says the Axial Age proves that only Eurasia produced deep ideas about ethics. What is the best response?", options:[
+      {t:"Agree: Jaspers showed this in 1949.", why:"Jaspers made a proposal; critics say it leaves much of the world out."},
+      {t:"Disagree: Jaspers placed the Axial Age in the Americas and in Africa, not in Eurasia, so the friend has it backward.", why:"The label as Jaspers used it covers parts of Eurasia only."},
+      {t:"The label is debated. Critics say it leaves out the thinkers and traditions of Africa, the Americas and Oceania.", ok:true, why:"Correct. The label describes a selection, not proof about the rest of the world."},
+      {t:"Ethics did not exist before 800 BCE anywhere.", why:"People everywhere had ethical traditions long before. The label is about a particular kind of change."}]},
+
+    {id:"e2u10-q37", lesson:"e2u10-l7", level:1, q:"What was the main exchange in trans-Saharan trade?", options:[
+      {t:"Silk for horses", why:"That was typical of the Silk Roads."},
+      {t:"Indian spices for Chinese porcelain and silk", why:"That was typical of the Indian Ocean."},
+      {t:"West African gold for desert salt", ok:true, why:"Correct. Gold from the south met salt from desert mines such as Taghaza."},
+      {t:"Oil for machines", why:"These were not traded in this period."}]},
+    {id:"e2u10-q38", lesson:"e2u10-l7", level:1, q:"What is **relay trade**?", options:[
+      {t:"Goods passing from trader to trader along a route, each adding a profit", ok:true, why:"Correct. Few merchants traveled the whole distance."},
+      {t:"A race between two merchants", why:"Relay trade is not a race; it is a chain of exchanges."},
+      {t:"Trade only by sea", why:"Relay trade happened on land and sea."},
+      {t:"Trade in which goods are swapped at the same price at every stop, so no one makes a profit", why:"Each trader adds a profit, which raises prices."}]},
+    {id:"e2u10-q39", lesson:"e2u10-l7", level:2, q:"The Swahili city-states’ language has many Arabic words. What does this suggest?", options:[
+      {t:"The Swahili coast was ruled straight from Arabia for its whole history, so everyone there was made to speak Arabic.", why:"The cities mostly ruled themselves. Borrowed words show that people met and traded, not that one ruled the other."},
+      {t:"Kiswahili is an Arabic dialect.", why:"Kiswahili is a Bantu language with borrowed words."},
+      {t:"Long contact and trade between East Africa and Arabic-speaking merchants", ok:true, why:"Correct. Trade, intermarriage and Islam brought many Arabic words."},
+      {t:"East Africans had no language before Arab traders came.", why:"Bantu languages were spoken there long before."}]},
+    {id:"e2u10-q40", lesson:"e2u10-l7", level:2, q:"Why did Sahel states such as Ghana, Mali and Songhai grow rich?", options:[
+      {t:"They controlled and taxed trans-Saharan trade in gold and salt.", ok:true, why:"Correct. Controlling trade routes and gold fields brought wealth and power."},
+      {t:"They got gold and silver each year from the lands Europeans ruled in the Americas.", why:"European colonies in the region came much later."},
+      {t:"They mined salt in their own forests.", why:"Most salt came from desert mines to the north."},
+      {t:"They were isolated from other regions.", why:"Their wealth came from connections, not isolation."}]},
+    {id:"e2u10-q41", lesson:"e2u10-l7", level:3, q:"A website says: “Before 1500, Africa had no part in world trade.” Which evidence from the lesson best refutes it?", options:[
+      {t:"The Sahara is the largest hot desert.", why:"A fact about geography, not about trade."},
+      {t:"Zhang Qian traveled to Central Asia.", why:"This is about China and Central Asia, not Africa."},
+      {t:"The Silk Road was named in 1877.", why:"This is about a name, not about Africa’s role."},
+      {t:"West African gold crossed the Sahara and Chinese porcelain reached Kilwa.", ok:true, why:"Correct. Africa was central to both trans-Saharan and Indian Ocean trade."}]},
+    {id:"e2u10-q42", lesson:"e2u10-l7", level:3, q:"Kenji writes: “Slavery on these trade routes just happened.” How should he revise it?", options:[
+      {t:"Keep it: the record names no one.", why:"The record often names raiding states, traders and markets."},
+      {t:"Name who captured and sold people, such as raiding states and traders, and where the record shows it.", ok:true, why:"Correct. History names the actors where the evidence allows, and gives estimates as ranges."},
+      {t:"Say that the enslaved people chose to travel.", why:"Enslaved people were captured and sold; they did not choose."},
+      {t:"Remove the topic. The numbers are not certain, and historians should only write about events when they have exact figures.", why:"Uncertain numbers are given as ranges; the topic is not left out."}]},
+
+    {id:"e2u10-q43", lesson:"e2u10-l8", level:1, q:"What was a **kurultai**?", options:[
+      {t:"A Mongol relay station", why:"That was a yam station."},
+      {t:"A great assembly of steppe leaders", ok:true, why:"Correct. A kurultai proclaimed Temüjin Chinggis Khan in 1206."},
+      {t:"A type of bow", why:"Mongol bows were powerful, but a kurultai was an assembly."},
+      {t:"A Mongol tax paid by merchants on the Silk Roads", why:"A kurultai was a political meeting."}]},
+    {id:"e2u10-q44", lesson:"e2u10-l8", level:1, q:"Which khanate ruled China from 1271 to 1368?", options:[
+      {t:"The Golden Horde", why:"The Golden Horde ruled the western steppe and took tribute from Russian principalities."},
+      {t:"The Ilkhanate", why:"The Ilkhanate ruled Persia and Iraq."},
+      {t:"The Chagatai Khanate", why:"The Chagatai Khanate ruled Central Asia."},
+      {t:"The Yuan dynasty", ok:true, why:"Correct. Kublai declared it in 1271; the Ming drove it from China in 1368."}]},
+    {id:"e2u10-q45", lesson:"e2u10-l8", level:2, q:"Why did the Mongols rely on Persian, Chinese and Uyghur officials?", options:[
+      {t:"They needed experts in local languages, taxes and records to govern many peoples.", ok:true, why:"Correct. Local experts made rule over huge, varied lands possible."},
+      {t:"The Mongols had no leaders of their own.", why:"The khans and commanders were Mongol. Officials handled administration."},
+      {t:"Those officials had conquered the Mongols.", why:"The Mongols were the conquerors."},
+      {t:"It was required by a treaty signed with the Ming dynasty after the Mongols lost a war.", why:"No such treaty existed."}]},
+    {id:"e2u10-q46", lesson:"e2u10-l8", level:2, q:"What started Chinggis Khan’s war against Khwarazm, according to the lesson?", options:[
+      {t:"A dispute over religion", why:"The yassa favored no religion; the war began over the killing of merchants and an envoy."},
+      {t:"A Khwarazmian invasion of Mongolia that burned Chinggis Khan’s home pastures", why:"Khwarazm did not invade Mongolia."},
+      {t:"The killing of a Mongol trade caravan and of one of Chinggis’s envoys", ok:true, why:"Correct. Chinggis then led a war of revenge from 1219."},
+      {t:"A famine on the steppe", why:"The sources give the killings as the cause."}]},
+    {id:"e2u10-q47", lesson:"e2u10-l8", level:3, q:"A chronicle written in the 1200s says that over a million people were killed in one city. How should a historian use this figure?", options:[
+      {t:"Accept it, because it was written close to the time.", why:"Being close in time does not make a number accurate. Chroniclers often exaggerated."},
+      {t:"Reject the chronicle entirely.", why:"The chronicle still shows that a massacre happened and how it was remembered."},
+      {t:"Use it to show that a massacre took place. But treat the number as probably too high, and compare other evidence.", ok:true, why:"Correct. Historians accept that massacres happened and debate the totals."},
+      {t:"Replace it with a smaller number without explanation.", why:"Historians explain their estimates and sources."}]},
+    {id:"e2u10-q48", lesson:"e2u10-l8", level:3, q:"Ana writes: “The Mongols killed millions, but the trade they created made up for it.” What is the main problem?", options:[
+      {t:"It treats gains as cancelling deaths, a balance-sheet that the lesson rejects.", ok:true, why:"Correct. A careful account describes both, and names who did what, without one excusing the other."},
+      {t:"The Mongols created no trade at all, because they destroyed every road and market they conquered.", why:"The Pax Mongolica did help trade and travel."},
+      {t:"The Mongols killed no one.", why:"Massacres are well documented; only the totals are debated."},
+      {t:"Trade is not a subject for historians.", why:"Trade is a central subject in history."}]},
+
+    {id:"e2u10-q49", lesson:"e2u10-l9", level:1, q:"What was the **translation movement**?", options:[
+      {t:"The moving of the Abbasid capital, with all its offices and books, to a new city on the Tigris River", why:"Baghdad was founded in 762, but the translation movement was about texts."},
+      {t:"Translating Greek, Persian and Indian works into Arabic, mainly from the late 700s to the late 900s", ok:true, why:"Correct. Scholars of several faiths, paid by many patrons, did this work."},
+      {t:"Translating the Qur’an into Latin", why:"The movement translated other works into Arabic."},
+      {t:"A modern program to translate textbooks", why:"It happened over a thousand years ago."}]},
+    {id:"e2u10-q50", lesson:"e2u10-l9", level:1, q:"Where did the digits 0–9 and place value first develop?", options:[
+      {t:"In Rome", why:"Romans used letters as numerals, without zero."},
+      {t:"In Baghdad", why:"Baghdad scholars learned and spread the system, but it came from India."},
+      {t:"In India", ok:true, why:"Correct. Brahmagupta wrote rules for zero in 628 CE."},
+      {t:"In Italy", why:"Fibonacci explained the system in Italy in 1202, long after it developed."}]},
+    {id:"e2u10-q51", lesson:"e2u10-l9", level:2, q:"Why did paper matter for scholarship in Baghdad?", options:[
+      {t:"It was cheaper than parchment or papyrus, so books could be copied in large numbers.", ok:true, why:"Correct. Cheap paper supported a large market of books and copyists."},
+      {t:"It allowed printing with movable metal type, so every book in Baghdad was printed, not copied by hand.", why:"Printing was used in China, but Baghdad’s books were mainly copied by hand."},
+      {t:"It was invented in Baghdad.", why:"Paper-making came from China."},
+      {t:"It replaced the need for translators.", why:"Paper made copying cheaper; translators were still needed."}]},
+    {id:"e2u10-q52", lesson:"e2u10-l9", level:2, q:"In 1258 Hülegü’s army destroyed much of Baghdad. In 1259 Hülegü supported a new observatory at Maragha. What does this pair of facts show?", options:[
+      {t:"That the destruction of Baghdad did not really happen", why:"Both events are documented."},
+      {t:"That the same ruler could cause great destruction and also pay for new science", ok:true, why:"Correct. History often holds both kinds of action by one actor."},
+      {t:"That all science ended in the Islamic world in 1258, and the observatory was only for show and astrology", why:"Maragha shows scholarship continuing."},
+      {t:"That Hülegü was a scientist himself", why:"He was a patron; al-Tusi led the observatory."}]},
+    {id:"e2u10-q53", lesson:"e2u10-l9", level:3, q:"Dmitri reads: “Europe got algebra from the Arabs.” What would make the sentence more accurate?", options:[
+      {t:"Say that Europe invented algebra itself.", why:"The word and key early texts came from al-Khwarizmi’s work in Baghdad."},
+      {t:"Say that Greeks invented all of algebra.", why:"Al-Khwarizmi’s systematic method was new, though it built on older traditions."},
+      {t:"Say that al-Khwarizmi’s work in Baghdad, building on Greek, Indian and earlier sources, reached Europe through Latin translations.", ok:true, why:"Correct. It names the scholar, his sources and the route."},
+      {t:"Say that algebra came from China only.", why:"Chinese mathematics was strong, but this word and book came from Baghdad."}]},
+    {id:"e2u10-q54", lesson:"e2u10-l9", level:3, q:"A website says Fatima al-Fihri founded “the world’s first university” in 859. How should a careful reader treat this?", options:[
+      {t:"Accept it fully; the date proves it.", why:"The claim depends on how “university” is defined, and the founding story comes from tradition."},
+      {t:"Reject the whole story as invented.", why:"Al-Qarawiyyin is a real and ancient center of learning; only the label is debated."},
+      {t:"Say it was founded in Europe instead. The first universities were in Italy and France, so the story about Fez must be made up.", why:"Al-Qarawiyyin is in Fez, Morocco."},
+      {t:"Say that, by tradition, she founded a mosque that grew into a place of learning. Add that the “oldest university” label is debated.", ok:true, why:"Correct. This keeps the well-supported part and flags the debated label."}]},
+
+    {id:"e2u10-q55", lesson:"e2u10-l10", level:1, q:"What is a **pandemic**?", options:[
+      {t:"An outbreak of disease in one village", why:"That is a local outbreak."},
+      {t:"A disease that only affects animals", why:"Pandemics affect people across many regions."},
+      {t:"An epidemic that spreads across many countries or continents", ok:true, why:"Correct. The Black Death and COVID-19 are examples."},
+      {t:"A law that closes ports", why:"That is a response, such as quarantine, not the disease."}]},
+    {id:"e2u10-q56", lesson:"e2u10-l10", level:1, q:"What causes plague?", options:[
+      {t:"Bad air from swamps", why:"This “miasma” idea was common at the time but wrong."},
+      {t:"The bacterium *Yersinia pestis*, usually carried by rodent fleas", ok:true, why:"Correct. Alexandre Yersin identified it in 1894."},
+      {t:"A virus carried by mosquitoes", why:"Plague is a bacterial disease spread mainly by fleas."},
+      {t:"Eating too much grain", why:"Diet does not cause plague."}]},
+    {id:"e2u10-q57", lesson:"e2u10-l10", level:2, q:"How did the Black Death travel from Central Asia to the Mediterranean?", options:[
+      {t:"Along trade and military routes, then by ship across the Black Sea and Mediterranean", ok:true, why:"Correct. Caravans, armies and ships carried infected rodents, fleas and people."},
+      {t:"Only by wind blowing west", why:"The disease moved with people, animals and goods."},
+      {t:"By European sailors coming home from the Americas, whose ships brought the disease to Italian ports", why:"Contact with the Americas came 150 years later."},
+      {t:"It started separately in every city at once.", why:"The dates show it moving from place to place."}]},
+    {id:"e2u10-q58", lesson:"e2u10-l10", level:2, q:"Why did the port of Ragusa make travelers wait 30 days in 1377?", options:[
+      {t:"To collect higher taxes", why:"The aim was to keep plague out of the city."},
+      {t:"To keep people from plague areas apart until it was clear they were not sick", ok:true, why:"Correct. This was an early form of quarantine."},
+      {t:"Because ships could not sail safely in winter storms, so travelers had to wait in port anyway", why:"The waiting rule was about disease, not weather."},
+      {t:"Because doctors understood germs", why:"Germs were not understood until the 1800s; the rule came from experience."}]},
+    {id:"e2u10-q59", lesson:"e2u10-l10", level:3, q:"A video says: “The Black Death killed exactly 50 percent of everyone in the world.” What is wrong with it?", options:[
+      {t:"Nothing; that is the agreed figure.", why:"There is no agreed world figure."},
+      {t:"It should say 5 percent.", why:"Estimates for affected regions are far higher than 5 percent."},
+      {t:"It gives false precision and a world total, when historians give regional ranges such as 30–50 percent for Europe.", ok:true, why:"Correct. Estimates are ranges, and many regions have no reliable figures."},
+      {t:"It should say the plague killed no one outside Europe, because Asia and Africa have no records from the 1300s at all.", why:"The Middle East and North Africa lost about a third of their people too."}]},
+    {id:"e2u10-q60", lesson:"e2u10-l10", level:3, q:"Mei is writing about Strasbourg in 1349. Which sentence follows the lesson’s rule on responsibility?", options:[
+      {t:"“Many Jews in Strasbourg, like many Christians, died during the plague years of 1348 and 1349, and the city suffered greatly.”", why:"This hides that they were murdered and by whom."},
+      {t:"“The plague caused violence against Jews.”", why:"A disease cannot choose to kill. People did."},
+      {t:"“Christians have always attacked Jews.”", why:"This blames a whole people across time."},
+      {t:"“After a new council took power, Strasbourg’s leaders and townspeople killed much of the Jewish community.”", ok:true, why:"Correct. It names who acted, where and when."}]},
+
+    {id:"e2u10-q61", lesson:"e2u10-l11", level:1, q:"What is an **oral tradition**?", options:[
+      {t:"A history passed down by speaking and performance", ok:true, why:"Correct. Griots’ recitations of the Sundiata epic are an example."},
+      {t:"A religious rule about food", why:"That is not what the term means."},
+      {t:"A written chronicle kept by kings and their scribes", why:"Written chronicles are written sources, not oral ones."},
+      {t:"A modern recording of a song", why:"A recording can keep an oral tradition safe. But the tradition is the history people speak and pass on."}]},
+    {id:"e2u10-q62", lesson:"e2u10-l11", level:1, q:"What did the Inca call their state?", options:[
+      {t:"Tenochtitlan", why:"Tenochtitlan was the Mexica capital in central Mexico."},
+      {t:"Cahokia", why:"Cahokia was a town in North America."},
+      {t:"Tawantinsuyu", ok:true, why:"Correct. It means “the four parts together”."},
+      {t:"Teotihuacan", why:"Teotihuacan was an earlier city in central Mexico."}]},
+    {id:"e2u10-q63", lesson:"e2u10-l11", level:2, q:"How did the Inca state collect most of its taxes?", options:[
+      {t:"In gold coins", why:"The Inca did not use coins."},
+      {t:"As labor owed in turns, called mit’a", ok:true, why:"Correct. Households worked on farms, roads, armies and buildings."},
+      {t:"As a share of all the trade with Europe and Asia, collected in silver", why:"There was no trade with Europe before the 1530s."},
+      {t:"In shells", why:"Shell currency was used in Kongo, not by the Inca."}]},
+    {id:"e2u10-q64", lesson:"e2u10-l11", level:2, q:"Why are Ibn Battuta’s writings about Mali useful but needing care?", options:[
+      {t:"They were written by Mali’s kings and court historians, so they show only the official view.", why:"He was a visitor from Morocco."},
+      {t:"They are oral traditions.", why:"They are written accounts."},
+      {t:"They are a visitor’s account, with his own views and aims.", ok:true, why:"Correct. Outside accounts add detail but reflect the writer’s viewpoint."},
+      {t:"They were written after 1700.", why:"He visited in the 1350s."}]},
+    {id:"e2u10-q65", lesson:"e2u10-l11", level:3, q:"A tour guide says: “Africans could not have built Great Zimbabwe.” What is the best response?", options:[
+      {t:"Agree, because it is too large.", why:"Size is not evidence of foreign builders. The evidence shows local builders."},
+      {t:"Say that the question cannot be answered, because no written records survive and the stones have never been dated by scientists.", why:"Archaeologists have answered it clearly."},
+      {t:"Say it was built by Europeans.", why:"There is no evidence of this."},
+      {t:"Explain that archaeology shows the Shona people’s ancestors built it, and that the claim came from colonial-era writers.", ok:true, why:"Correct. The false claim served politics. Rhodesia’s white-minority government spread it, for example."}]},
+    {id:"e2u10-q66", lesson:"e2u10-l11", level:3, q:"Sione is writing about Inca rule. Which sentence best follows the lesson?", options:[
+      {t:"“The Inca were a peaceful people who never fought.”", why:"Inca rulers expanded the state by conquest."},
+      {t:"“Inca rulers built roads and storehouses. They also conquered their neighbors and forced whole communities to move.”", ok:true, why:"Correct. It names the rulers and records both achievements and harms."},
+      {t:"“The Andes had no organized state before the Spanish.”", why:"Tawantinsuyu and earlier states such as Wari were highly organized."},
+      {t:"“All Andean people were Inca and supported the state.”", why:"Many conquered peoples resented Inca rule, and some later allied with the Spanish."}]},
+
+    {id:"e2u10-q67", lesson:"e2u10-l12", level:1, q:"What is **environmental determinism**?", options:[
+      {t:"The study of climate today", why:"That is climate science."},
+      {t:"The idea that geography and environment decide how societies develop", ok:true, why:"Correct. Most historians reject strong versions."},
+      {t:"A law that protects forests", why:"It is an idea about history, not a law."},
+      {t:"The belief that people control the weather", why:"That is not what the term means."}]},
+    {id:"e2u10-q68", lesson:"e2u10-l12", level:1, q:"What does **Eurocentrism** mean?", options:[
+      {t:"Studying European history at all", why:"Studying Europe is a normal part of world history."},
+      {t:"Treating Europe’s history as the normal pattern for everyone", ok:true, why:"Correct. It judges other regions by Europe’s path."},
+      {t:"The currency of the European Union", why:"That is the euro, not Eurocentrism."},
+      {t:"A theory from old maps that Europe is at the center of the Earth", why:"The term is about how history is told, not geography."}]},
+    {id:"e2u10-q69", lesson:"e2u10-l12", level:2, q:"Why do historians often prefer “transformation” to “collapse” for the Classic Maya?", options:[
+      {t:"Because nothing important happened in the 800s and 900s, and the cities were never abandoned at all", why:"Many southern cities were abandoned; something serious happened."},
+      {t:"Because cities in the north continued, and Maya people still live in the region today", ok:true, why:"Correct. Political systems changed, but the people did not vanish."},
+      {t:"Because there was no drought", why:"Droughts are part of the evidence; the issue is what “collapse” implies."},
+      {t:"Because the Maya had no cities", why:"The Maya built many large cities."}]},
+    {id:"e2u10-q70", lesson:"e2u10-l12", level:2, q:"Why do historians use the word “civilization” carefully?", options:[
+      {t:"Because it is too long for textbooks", why:"Length is not the reason."},
+      {t:"Because it was used in the 1800s to rank peoples and justify colonial rule", ok:true, why:"Correct. International Relations, Unit 22, described this as the “standard of civilization”."},
+      {t:"Because the word was only invented in the year 2000, so older writers could not have used it in that sense", why:"The word is centuries old."},
+      {t:"Because it only applies to Rome", why:"It was applied to many societies, often to rank them."}]},
+    {id:"e2u10-q71", lesson:"e2u10-l12", level:3, q:"Kenji reads: “Geography made European conquest of the Americas inevitable.” What is the strongest criticism?", options:[
+      {t:"Geography had no effect on history.", why:"Geography mattered; the problem is treating it as deciding everything."},
+      {t:"There was no European conquest of the Americas, only peaceful trade and treaties, so there is nothing to explain.", why:"The conquests are documented; Unit 11 covers them."},
+      {t:"Calling it inevitable hides the choices of the rulers, companies and soldiers who carried it out.", ok:true, why:"Correct. Explanations should not remove responsibility from those who acted."},
+      {t:"It should say the Americas conquered Europe.", why:"That did not happen."}]},
+    {id:"e2u10-q72", lesson:"e2u10-l12", level:3, q:"A documentary says Rapa Nui’s people “destroyed themselves”. Using the lesson, which response is best?", options:[
+      {t:"Agree: the 2024 studies proved it.", why:"The 2024 studies challenged that story."},
+      {t:"Say that no one lived on the island before 1722, so the story is about European sailors, not islanders.", why:"People settled it centuries before 1722."},
+      {t:"Say nothing can be known.", why:"Evidence exists and is debated; that is different from knowing nothing."},
+      {t:"Note that 2024 studies found no collapse before contact, and that Peruvian slave raiders and disease caused great losses in the 1860s.", ok:true, why:"Correct. It uses new evidence and names those responsible, while noting the debate continues."}]}
   ]
 });

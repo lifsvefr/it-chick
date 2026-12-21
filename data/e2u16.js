@@ -1,6 +1,6 @@
-/* Social Science Primers · Economics primer Unit 12 (e2u16) · Money, banks and government budgets (Dec 2026: 12 lessons, one idea each) */
+/* Social Science Primers · Economics primer Unit 16 (e2u16) · Money, banks and government budgets (Dec 2026: 12 lessons, one idea each) */
 ICA.addUnit({
-  id:"e2u16", track:"e2", n:12, title:"Money, banks and government budgets", icon:"🏦",
+  id:"e2u16", track:"e2", n:16, title:"Money, banks and government budgets", icon:"🏦",
   blurb:"How money works, and how governments raise and spend it, one idea per lesson. Start with what money is and how banks create most of it when they lend. Then work through interest, central banks and their tools, stocks and bonds, and why banks sometimes fail. Finish with taxes, budgets, deficits and debt, the debates about stimulus and austerity, and how taxes and transfers change who gets what. No financial advice: the unit explains how things work.",
   goals:[
     "Explain what money does, how its forms have changed, and what crypto-assets are and are not",
@@ -42,7 +42,7 @@ ICA.addUnit({
       "Something can do one job well and another badly. A cow in a herding community can be a good store of value and a rough unit of account. But it is a poor medium of exchange: you can’t pay for a cup of tea with a part of a cow."
     ]},
     {h:"When money stops storing value", body:[
-      "Money is a good store of value only when prices are fairly stable. **[[inflation|Inflation]]** is a general rise in prices. When prices rise, the same amount of money buys less. You studied how inflation is measured in Unit 11.",
+      "Money is a good store of value only when prices are fairly stable. **[[inflation|Inflation]]** is a general rise in prices. When prices rise, the same amount of money buys less. You studied how inflation is measured in Unit 15.",
       {ex:"Lucía keeps 10,000 pesos in a drawer for one year. Over the year, prices rise by 5%.\n\nThe notes still say 10,000 pesos.\nBut a basket that cost 10,000 now costs:\n10,000 × 1.05 = 10,500 pesos.\n\nWhat her 10,000 buys, in last year’s prices:\n10,000 ÷ 1.05 = 9,523.81 pesos\n\nShe has lost about 476 pesos of buying power.\nAfter two years at 5%:\n10,000 ÷ 1.05 ÷ 1.05 = 9,070.29 pesos", label:"Example: inflation and saved money", mono:true},
       "Notice that you **divide** by 1.05. You don’t subtract 5% of 10,000. The difference is small at low inflation and large at high inflation. At 25% inflation, 200,000 naira buys what 200,000 ÷ 1.25 = 160,000 naira bought a year earlier, not 150,000.",
       "In [[hyperinflation]], money can stop doing all three jobs. Prices change so fast that people stop stating them in the local currency. They switch to a foreign currency, to goods, or to barter. Money that fails as a store of value soon fails as a unit of account and a medium of exchange too."
@@ -272,7 +272,7 @@ ICA.addUnit({
     {h:"What interest is", body:[
       {lead:"An [[interest-rate|interest rate]] is the price of borrowing money, stated as a percentage of the amount borrowed, per year."},
       "For a borrower, interest is a cost: you pay it for using someone else’s money now. For a lender or saver, it is a reward: you receive it for giving up the use of your money for a while.",
-      "Why should waiting earn a reward? In Unit 9 you met the idea that people usually value money now more than the same money later ([[discounting]]). The lender also takes a risk that the money won’t come back, and inflation may reduce what the money buys. Interest pays for all three: waiting, risk and expected inflation.",
+      "Why should waiting earn a reward? In Unit 13 you met the idea that people usually value money now more than the same money later ([[discounting]]). The lender also takes a risk that the money won’t come back, and inflation may reduce what the money buys. Interest pays for all three: waiting, risk and expected inflation.",
       "Interest rates connect almost everything in this unit. Banks earn the gap between loan and deposit rates (Lesson 2). Central banks steer the economy by changing a key interest rate (Lessons 4 and 5). Bond prices move when interest rates move (Lesson 6). And governments pay interest on their debt (Lessons 9 and 10).",
       {tip:"Some people don’t charge or pay interest for religious reasons. Islamic finance, for example, avoids interest (riba) and uses other structures, such as sharing profits and losses or buying and reselling goods at an agreed markup. The economics of risk and waiting still applies; the contracts are designed differently."}
     ]},
@@ -286,7 +286,7 @@ ICA.addUnit({
       {ex:"The same 100,000 rupees at 8% a year, compounded once a year:\n\nYear 1: 100,000 × 1.08 = 108,000\nYear 2: 108,000 × 1.08 = 116,640\nYear 3: 116,640 × 1.08 = 125,971.20\n\nShort way: 100,000 × 1.08³ = 125,971.20\n\nCompared with simple interest (124,000),\ncompound interest adds 1,971.20 more.", label:"Example: compound interest", mono:true},
       "Over three years the difference is small. Over long periods it becomes large, because the balance grows faster every year.",
       {fig:'<svg viewBox="0 0 340 290"><text class="s" x="170" y="18" text-anchor="middle">100,000 at 8% a year: total after each period</text><line class="d-ink" x1="40" y1="240" x2="330" y2="240" stroke-width="1.5"/><line class="d-ink" x1="40" y1="40" x2="40" y2="240" stroke-width="1.5"/><text class="s" x="34" y="244" text-anchor="end">0</text><text class="s" x="34" y="158" text-anchor="end">200k</text><line class="d-soft" x1="40" y1="154" x2="330" y2="154" stroke-width="1" stroke-dasharray="4 4"/><text class="s" x="34" y="72" text-anchor="end">400k</text><line class="d-soft" x1="40" y1="68" x2="330" y2="68" stroke-width="1" stroke-dasharray="4 4"/><rect class="d-sage" x="58" y="187" width="34" height="53" stroke-width="1.5"/><rect class="d-gold" x="96" y="186" width="34" height="54" stroke-width="1.5"/><rect class="d-sage" x="158" y="163" width="34" height="77" stroke-width="1.5"/><rect class="d-gold" x="196" y="147" width="34" height="93" stroke-width="1.5"/><rect class="d-sage" x="256" y="128" width="34" height="112" stroke-width="1.5"/><rect class="d-gold" x="294" y="40" width="34" height="200" stroke-width="1.5"/><text class="s" x="94" y="258" text-anchor="middle">3 years</text><text class="s" x="194" y="258" text-anchor="middle">10 years</text><text class="s" x="292" y="258" text-anchor="middle">20 years</text><rect class="d-sage" x="60" y="270" width="12" height="12"/><text class="s" x="78" y="281">simple</text><rect class="d-gold" x="170" y="270" width="12" height="12"/><text class="s" x="188" y="281">compound</text></svg>', alt:"A bar chart of 100,000 at 8% a year. After 3 years, simple and compound totals are almost equal (124,000 and 125,971). After 10 years, simple is 180,000 and compound about 215,900. After 20 years, simple is 260,000 and compound about 466,100, so the compound bar is much taller.", cap:"Compound interest grows slowly at first and much faster later. After 20 years: simple 260,000; compound about 466,100."},
-      "A quick way to see compounding is the **[[rule-of-70]]**, which you may know from Unit 11 or from International Studies, Unit 14. Divide 70 by the yearly rate to estimate how many years it takes to double. At 8%: 70 ÷ 8 = about 8.75 years. (The exact answer is about 9 years.) At 2%, doubling takes about 35 years.",
+      "A quick way to see compounding is the **[[rule-of-70]]**, which you may know from Unit 15 or from International Studies, Unit 14. Divide 70 by the yearly rate to estimate how many years it takes to double. At 8%: 70 ÷ 8 = about 8.75 years. (The exact answer is about 9 years.) At 2%, doubling takes about 35 years.",
       "How often interest is added also matters. A rate of 12% a year added as 1% each month grows to 1.01¹² − 1 = about 12.68% over the year. That is why many countries require lenders to state an annual rate that includes compounding, so that people can compare loans. The names of these rates differ between countries.",
       "Compounding also works backward. If money grows by 10% a year, then 110,000 pesos received in one year is worth 110,000 ÷ 1.10 = 100,000 pesos today. This is how [[discounting]] puts a value today on money that arrives later. Banks, firms and governments use it to compare payments that happen at different times, for example when they decide whether a bridge or a factory is worth building.",
       {h:"Your turn 1"},
@@ -391,7 +391,7 @@ ICA.addUnit({
     {h:"Lender of last resort", body:[
       "Lesson 2 showed that banks lend for long periods but owe deposits that people can take out at any time. If many depositors want their money at once, even a healthy bank can run short of cash. The central bank can then lend to it, so that the panic doesn’t spread.",
       "In 1873 the British writer Walter Bagehot described the classic rule in his book *Lombard Street*. In a panic, the central bank should lend freely to sound banks, against good collateral, at a high rate. The high rate discourages banks from relying on this help in normal times. The collateral protects the central bank.",
-      "Critics point to a risk: if banks expect help, they may take more risks. This is [[moral-hazard|moral hazard]], which you may know from International Studies, Unit 16. Lesson 7 shows how deposit insurance and capital rules try to manage it."
+      "Critics point to a risk: if banks expect help, they may take more risks. This is [[moral-hazard|moral hazard]], which you may know from International Studies, Unit 15. Lesson 7 shows how deposit insurance and capital rules try to manage it."
     ]},
     {h:"Mandates: what central banks are told to do", body:[
       "A central bank’s **mandate** is the goal that the law gives it. Most mandates put **price stability** first: low and stable inflation. Some add other goals, such as jobs or growth. Many central banks state a number, an inflation target, so that the public can judge their work. This is [[inflation-targeting|inflation targeting]], which New Zealand began in 1990.",
@@ -520,7 +520,7 @@ ICA.addUnit({
       "In Lesson 4 you met [[inflation-targeting|inflation targets]]. Here is how they guide decisions. If the central bank forecasts inflation above target, it usually raises the policy rate. If it forecasts inflation below target, or a deep downturn, it usually cuts.",
       "What matters for spending is mostly the **real** rate (Lesson 3). If inflation is 5% and the policy rate is 4%, the real policy rate is about −1%. Money is still cheap in real terms. To cool demand, the central bank may need a nominal rate above inflation.",
       {ex:"Inflation is 5%. The policy rate is 4%.\nReal policy rate ≈ 4 − 5 = −1%   (still loose)\n\nThe bank raises the policy rate to 6%.\nReal policy rate ≈ 6 − 5 = +1%   (now tighter)\n\nThe nominal rate rose by 2 percentage points;\nthe real rate moved from −1% to +1%.", label:"Example: real policy rates", mono:true},
-      "Central banks also face **trade-offs**. If prices rise because of a supply shock, such as a jump in world energy prices, raising rates can lower inflation but also cost jobs and output. Central banks must judge how quickly to bring inflation back to target. People disagree about the right speed, and Unit 11’s discussion of inflation and unemployment applies here."
+      "Central banks also face **trade-offs**. If prices rise because of a supply shock, such as a jump in world energy prices, raising rates can lower inflation but also cost jobs and output. Central banks must judge how quickly to bring inflation back to target. People disagree about the right speed, and Unit 15’s discussion of inflation and unemployment applies here."
     ]},
     {h:"When rates are near zero: QE and other tools", body:[
       "After the 2008 crisis, many central banks cut their policy rates close to zero. They couldn’t cut much further: if banks charged very negative rates, people could take their money out as cash, which pays 0%. This limit is called the **zero lower bound**.",
@@ -751,7 +751,7 @@ ICA.addUnit({
         "**Panic.** On 15 September 2008 the US investment bank Lehman Brothers filed for bankruptcy. Lending between banks almost stopped worldwide.",
         "**Recession.** World trade and output fell sharply in 2008–09. Governments rescued banks, central banks cut rates and began QE (Lesson 5), and many governments used stimulus (Lesson 11)."
       ]},
-      "Economists still debate how much each cause mattered. The list includes loose lending, complex securities, weak rules and very low interest rates. It also includes large flows of savings between countries, and the belief that big banks would be rescued. For the international side of the crisis, see {{financial-crises-ipe}} in International Studies, Unit 16."
+      "Economists still debate how much each cause mattered. The list includes loose lending, complex securities, weak rules and very low interest rates. It also includes large flows of savings between countries, and the belief that big banks would be rescued. For the international side of the crisis, see {{financial-crises-ipe}} in International Studies, Unit 15."
     ]},
     {h:"Deposit insurance", body:[
       "**[[deposit-insurance|Deposit insurance]]** promises that depositors will get their money back up to a limit, even if their bank fails. If people know their deposits are safe, they have less reason to run. The United States created its federal scheme in 1933, after thousands of banks failed in the early 1930s.",
@@ -765,7 +765,7 @@ ICA.addUnit({
       "After the 2007–09 crisis, the Committee agreed **Basel III**. It raised the amount and quality of capital banks must hold. The core rule, announced in 2010, asks for common equity of at least 4.5% of **risk-weighted assets**, plus a buffer of 2.5%, so 7% in total. It also added a **leverage ratio** of at least 3%, which counts all assets without risk weights, and new rules on holding enough cash-like assets.",
       "**Risk-weighted** means that riskier assets need more capital. A loan to a new business counts in full; a loan backed by a house may count only partly; some government bonds may count as zero. The exact weights are set in the rules and differ by type of asset.",
       {ex:"An invented bank has 1,000 million in assets.\nThe weights below are invented for practice.\n\nGovernment bonds  400 × 0%   =   0\nHome loans        300 × 50%  = 150\nBusiness loans    300 × 100% = 300\nRisk-weighted assets         = 450\n\nCommon equity capital: 36 million.\nCapital ratio = 36 ÷ 450 = 0.08 = 8%. This is above 7%.\nLeverage ratio = 36 ÷ 1,000 = 3.6%. This is above 3%.", label:"Example: a capital ratio", mono:true},
-      "Supporters of stronger rules say more capital makes crises less likely and less costly. Critics, often banks, say that higher rules make loans cost more. They also say lending moves to firms with fewer rules. Many studies after 2010 found that the long-run benefits outweigh the costs, but people still disagree about how high the requirements should be. For the related debate about development banks’ capital rules, see [[capital-adequacy-framework]] in International Studies, Unit 16.",
+      "Supporters of stronger rules say more capital makes crises less likely and less costly. Critics, often banks, say that higher rules make loans cost more. They also say lending moves to firms with fewer rules. Many studies after 2010 found that the long-run benefits outweigh the costs, but people still disagree about how high the requirements should be. For the related debate about development banks’ capital rules, see [[capital-adequacy-framework]] in International Studies, Unit 15.",
       {key:"Banks are fragile because they turn short-term deposits into long-term loans. Central bank lending, deposit insurance and capital rules are the main defenses."}
     ]},
     {h:"Common misconceptions", body:[
@@ -882,7 +882,7 @@ ICA.addUnit({
       "Suppose the government adds a tax of 10 rupees per liter on fuel, paid by sellers. Sellers will try to raise the price by 10. If buyers can’t easily cut their use (they still need to get to work), the price rises by most of the 10, and buyers bear most of the tax. If buyers can easily switch, sellers can raise the price only a little, and they bear more of it. The split depends on how strongly each side responds to price changes (see [[price-elasticity-of-demand]]), not on who writes the check.",
       "The same idea applies to company taxes. A tax on profits may in the end be borne partly by shareholders, partly by workers through lower wages and partly by customers through higher prices. Economists disagree about the shares, and studies give different answers for different countries and periods.",
       {h:"What makes a good tax?"},
-      "In *The Wealth of Nations* (1776), Adam Smith proposed four maxims: taxes should be fair (in line with ability to pay), certain, convenient to pay, and cheap to collect. Economists today also ask how much a tax changes behavior. Taxes on work or saving can discourage them, while taxes on harmful things, such as pollution, can change behavior in a useful way (see [[pigouvian-tax]] in Unit 10). People weigh these aims differently, which is why tax debates are often about values as well as evidence.",
+      "In *The Wealth of Nations* (1776), Adam Smith proposed four maxims: taxes should be fair (in line with ability to pay), certain, convenient to pay, and cheap to collect. Economists today also ask how much a tax changes behavior. Taxes on work or saving can discourage them, while taxes on harmful things, such as pollution, can change behavior in a useful way (see [[pigouvian-tax]] in Unit 14). People weigh these aims differently, which is why tax debates are often about values as well as evidence.",
       {key:"Classify taxes by average rates. The marginal rate applies to the next unit of income. Who bears a tax depends on how buyers and sellers respond."}
     ]},
     {h:"Common misconceptions", body:[
@@ -1004,7 +1004,7 @@ ICA.addUnit({
         "**the central bank**, which bought large amounts during QE (Lesson 5), usually from the market rather than directly from the government;",
         "**foreign investors and governments**, and international lenders such as the [[imf|IMF]] or the [[world-bank|World Bank]]."
       ]},
-      "Who holds the debt and in which currency matter a great deal. Debt owed to local savers in the country’s own money is usually easier to manage. Debt owed to foreigners in a foreign currency is harder. It grows heavier if the local currency falls. International Studies, Unit 16 discusses this under [[sovereign-debt]] and [[original-sin-debt]].",
+      "Who holds the debt and in which currency matter a great deal. Debt owed to local savers in the country’s own money is usually easier to manage. Debt owed to foreigners in a foreign currency is harder. It grows heavier if the local currency falls. International Studies, Unit 15 discusses this under [[sovereign-debt]] and [[original-sin-debt]].",
       {h:"Some dated figures"},
       "The IMF’s *Fiscal Monitor* (April 2026) gives gross general government debt for 2025:",
       {table:[["","Gross government debt, 2025 (% of GDP)"],["World (IMF estimate)","93.9%"],["Japan","206.5%"],["United States","123.9%"],["China","99.2%"],["Brazil","above 93%"],["India","above 84%"]]},
@@ -1112,7 +1112,7 @@ ICA.addUnit({
     {h:"Why countries differ", body:[
       "Japan’s experience doesn’t mean every country can carry debt of 200% of GDP. Several things make debt easier or harder to carry:",
       {table:[["Factor","Easier to carry when…","Harder to carry when…"],["Currency","The debt is in the country’s own currency","The debt is in a foreign currency, which grows heavier if the local currency falls"],["Who lends","Domestic savers, banks and pension funds hold most of it","Foreign investors who can leave quickly hold much of it"],["r and g","Interest rates are below nominal growth","Interest rates are above growth"],["Trust","The government has a long record of paying and strong institutions","Lenders fear default, inflation or sudden policy changes"],["Tax base","The government can raise revenue easily","Revenue is a small share of GDP"]]},
-      "Some countries have faced crises at much lower debt ratios than Japan’s, often with debt in foreign currency. Sri Lanka stopped paying its external debt in April 2022, for example. Zambia and Ghana also went through restructurings. International Studies, Unit 16 discusses these cases in {{sovereign-debt-restructuring}}.",
+      "Some countries have faced crises at much lower debt ratios than Japan’s, often with debt in foreign currency. Sri Lanka stopped paying its external debt in April 2022, for example. Zambia and Ghana also went through restructurings. International Studies, Unit 15 discusses these cases in {{sovereign-debt-restructuring}}.",
       {h:"Your turn"},
       "A government has debt of 60% of GDP. It pays an average interest rate of 4%, nominal GDP grows by 8%, and its primary balance is zero. In your notes, estimate next year’s ratio with the formula. Then try a 10% interest rate and 4% growth on a ratio of 50%. The answer is at the start of the next part."
     ]},
@@ -1122,7 +1122,7 @@ ICA.addUnit({
       {h:"A famous study and its critics"},
       "In 2010, Carmen Reinhart and Kenneth Rogoff published “Growth in a Time of Debt”. They reported that countries with government debt above 90% of GDP had much slower average growth. The paper was widely cited in debates about cutting deficits after the 2008 crisis.",
       "In April 2013, Thomas Herndon, Michael Ash and Robert Pollin re-examined the data. They found a spreadsheet coding error, some data left out, and an unusual way of averaging. With these corrected, average growth for countries above 90% was 2.2%, not −0.1% as published. Reinhart and Rogoff accepted the coding error but said its effect was small. They also said the 90% figure was never meant as a sudden cliff, and that their later, fuller paper still found slower growth at high debt.",
-      "A deeper question remains: does high debt cause slow growth, or does slow growth cause high debt? Both can happen, so a correlation alone can’t settle it (Unit 9 discussed correlation and causation).",
+      "A deeper question remains: does high debt cause slow growth, or does slow growth cause high debt? Both can happen, so a correlation alone can’t settle it (Unit 13 discussed correlation and causation).",
       {h:"Two broad views"},
       {table:[["Some economists stress the risks","Others stress more room to borrow"],["Interest payments take money from schools, health and investment.","When r is below g, debt can be carried at lower cost than many feared (Olivier Blanchard, 2019)."],["High debt leaves less room to respond to the next crisis.","Borrowing for investment with high returns can pay for itself over time."],["Lenders can lose trust suddenly, raising rates fast.","Countries borrowing in their own currency from domestic lenders face less risk of a sudden crisis."],["Future generations inherit the bill.","Cutting deficits during a recession can make the downturn worse (Lesson 11)."]]},
       "Blanchard also noted that interest rates could rise again. After 2022, interest rates rose in many countries, and the IMF warned in 2026 that global debt was on track to reach 100% of GDP by 2029. The debate is about weighing these risks for a particular country at a particular time, not finding one magic number."
@@ -1215,7 +1215,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Fiscal policy and the business cycle", body:[
-      {lead:"In Unit 11 you met the [[business-cycle|business cycle]]: periods of growth followed by slowdowns and [[recession|recessions]]. Fiscal policy can make these swings smaller or larger."},
+      {lead:"In Unit 15 you met the [[business-cycle|business cycle]]: periods of growth followed by slowdowns and [[recession|recessions]]. Fiscal policy can make these swings smaller or larger."},
       "When total spending in the economy ([[aggregate-demand]]) falls, firms sell less, cut jobs and invest less. Government taxes and spending can push in the other direction. There are two ways this happens:",
       {table:[["","Automatic stabilizers","Discretionary fiscal policy"],["What it is","Taxes and spending that change by themselves with the economy","New decisions to change taxes or spending"],["Example","Unemployment benefits rise as jobs are lost","A new program to build roads, or a temporary tax cut"],["Speed","Immediate","Slow: it needs a plan, a vote and time to spend"]]}
     ]},
@@ -1345,15 +1345,15 @@ ICA.addUnit({
     {h:"The debate: does redistribution cost growth?", body:[
       "In 1975 the economist Arthur Okun wrote *Equality and Efficiency: The Big Tradeoff*. He compared redistribution to carrying water in a **leaky bucket**. Some income is lost on the way through administration costs and weaker incentives to work, save and invest. Society must decide how much leakage is worth accepting for more equality.",
       {table:[["Some economists stress the costs","Others stress the benefits"],["High tax rates on extra income can reduce work, saving and investment. OECD research (Johansson and others, 2008) found that high top income tax rates can slow productivity growth, and that taxes on company profits harm growth most.","IMF staff (Ostry, Berg and Tsangarides, 2014) found little sign that sharing income harmed growth, except in extreme cases."],["Benefits withdrawn quickly as income rises can trap people in low work.","Lower inequality was linked with faster and longer-lasting growth in the same study."],["Complex systems are costly to run and may be misused.","Help with health and schooling builds skills ([[human-capital]]). That raises future incomes."]]},
-      "Both sides use evidence. Studies of single programs often find real effects on work when benefits are withdrawn sharply. Studies across countries often find no clear harm to growth from usual levels of redistribution. How much equality to aim for is also a question of values, which economics alone can’t answer. Unit 9 called these normative questions."
+      "Both sides use evidence. Studies of single programs often find real effects on work when benefits are withdrawn sharply. Studies across countries often find no clear harm to growth from usual levels of redistribution. How much equality to aim for is also a question of values, which economics alone can’t answer. Unit 13 called these normative questions."
     ]},
     {h:"Looking back: what the Economics primer covered", body:[
       "You have now finished the four units of the Economics primer. Here is the path you followed:",
       {list:[
-        "**Unit 9** showed how economists think. It covered scarcity, trade-offs, the cost of choices, incentives and models.",
-        "**Unit 10** looked inside markets: supply, demand, prices and what happens when markets fail.",
-        "**Unit 11** stepped back to the whole economy: GDP, growth, inflation, jobs and the business cycle.",
-        "**Unit 12**, this unit, covered money, banks, central banks, markets and crises. Then it covered taxes, budgets, debt and sharing income."
+        "**Unit 13** showed how economists think. It covered scarcity, trade-offs, the cost of choices, incentives and models.",
+        "**Unit 14** looked inside markets: supply, demand, prices and what happens when markets fail.",
+        "**Unit 15** stepped back to the whole economy: GDP, growth, inflation, jobs and the business cycle.",
+        "**Unit 16**, this unit, covered money, banks, central banks, markets and crises. Then it covered taxes, budgets, debt and sharing income."
       ]},
       {h:"How to keep reading economic news"},
       "Economic news is full of numbers. A few habits from this primer will help you read it with care:",
@@ -1367,7 +1367,7 @@ ICA.addUnit({
         "**Whose view?** On contested questions, look for the strongest version of the other side."
       ]},
       {h:"Where next"},
-      "Want to go further? **International Studies, Unit 14** (Economics for international affairs) uses these tools for trade, exchange rates and the balance of payments. **International Studies, Unit 16** (International political economy) looks at the dollar, the IMF, financial crises and debt between countries. The Political Science primer (Units 13–16 of the Social Science Primers) comes next. It looks at how the governments that make fiscal policy are chosen and held to account.",
+      "Want to go further? **International Studies, Unit 14** (Economics for international affairs) uses these tools for trade, exchange rates and the balance of payments. **International Studies, Unit 15** (International political economy) looks at the dollar, the IMF, financial crises and debt between countries. The Political Science primer (Units 17–20 of the Social Science Primers) comes next. It looks at how the governments that make fiscal policy are chosen and held to account.",
       "Economics can seem like a world of experts and charts. But its basic questions are ones everyone faces: what to give up, what to save, who pays, and who benefits. You now have the words and the tools to follow those debates, check the numbers, and form your own views. Well done.",
       {key:"Taxes and transfers can greatly change who gets what. How much they should do is partly a question of evidence and partly a question of values."}
     ]},
@@ -1672,7 +1672,7 @@ ICA.addUnit({
       "**Basel III**, agreed by the Basel Committee on Banking Supervision after the 2007–09 crisis, raised the quantity and quality of capital. The core calibration announced in 2010: common equity of at least 4.5% of risk-weighted assets plus a 2.5% conservation buffer (7% in total), and a leverage ratio of at least 3% of all exposures without risk weights, plus liquidity standards. Countries implement the standards in their own laws, at different speeds.",
       {ex:"Risk-weighted assets = Σ (asset × risk weight).\nCapital ratio = common equity ÷ risk-weighted assets.\nLeverage ratio = capital ÷ total exposures.", label:"Two ratios", mono:true},
       "**Trade-offs.** Higher capital lowers the chance and cost of crises; critics, often banks, argue it raises lending costs and pushes lending to less regulated firms. Many post-2010 studies found net long-run benefits, but the right level is debated.",
-      "**Moral hazard.** Insurance and expected rescues can encourage risk-taking; limits, fees based on risk and supervision try to contain it. For crises across borders, see International Studies, Unit 16."
+      "**Moral hazard.** Insurance and expected rescues can encourage risk-taking; limits, fees based on risk and supervision try to contain it. For crises across borders, see International Studies, Unit 15."
      ]},
     related:["how-banks-create-money","central-banks","stocks-and-bonds"],
     read:[{book:"osecon", where:"Chapter 28 “Monetary Policy and Bank Regulation”, section 28.2 “Bank Regulation”"}],
@@ -1696,7 +1696,7 @@ ICA.addUnit({
      pro:[
       "**Definitions change numbers.** Gross versus net debt, general versus central government, face value versus market value, and the fiscal year used all matter. The IMF noted that Japan’s series was revised to a consolidated face-value basis, so it isn’t directly comparable with earlier editions.",
       "**Why borrow?** Common arguments: spreading the cost of long-lived investment, cushioning recessions, meeting emergencies (wars, disasters, pandemics) and smoothing tax rates. Critics note that borrowing often funds current spending and that emergency debt is rarely paid down.",
-      "**Who lends** matters: domestic banks, pension funds and households; the central bank (through QE, usually in the secondary market); and foreign investors and official lenders. Debt in foreign currency is riskier, as International Studies, Unit 16 explains under sovereign debt.",
+      "**Who lends** matters: domestic banks, pension funds and households; the central bank (through QE, usually in the secondary market); and foreign investors and official lenders. Debt in foreign currency is riskier, as International Studies, Unit 15 explains under sovereign debt.",
       "For the debate on how much debt is sustainable, see the public debt entry."
      ]},
     related:["public-debt-debate","taxes-and-redistribution","stocks-and-bonds"],

@@ -1,1588 +1,1647 @@
-/* International Studies · Unit 18 · The SDGs and the politics of global development */
+/* International Studies · Unit 17 · Environment and climate governance */
 ICA.addUnit({
-  id:"e4u17", track:"e4", n:18, title:"The SDGs and the politics of global development", icon:"🎯",
-  blurb:"This is the last unit of the sustainable development cluster. It covers how the world moved from the Millennium Development Goals to the 2030 Agenda, and who shaped it. It shows how progress is measured, reviewed and localized, and what the latest UN and independent reports say. It looks at gender and development, from WID to GAD, with empowerment, unpaid care and the microfinance evidence. It treats food, water and health as development issues. Last, it shows how development work and research are done, from logframes and evaluation to participation, ethics and the policy brief.",
+  id:"e4u17", track:"e4", n:17, title:"Environment and climate governance", icon:"🌍",
+  blurb:"This unit covers environmental politics at seminar level. It starts with the ideas that frame the field: the commons, sustainable development, the Anthropocene, planetary boundaries and environmental justice. It covers the UN climate regime from Rio to Paris and the IPCC. It covers climate justice, finance, loss and damage, and the 2025 ICJ advisory opinion. It covers ozone, biodiversity, oceans and plastics. It ends with the contested politics of the energy transition, and a method for analyzing a climate negotiation. Figures and treaty status are as of November 2026.",
   goals:[
-    "Explain how the MDGs were made, how the SDGs were negotiated, what changed between them, and the main critiques of global goal-setting",
-    "Read SDG progress figures critically. Look at targets, indicators, data gaps and composite indices. Explain how the HLPF and the voluntary national and local reviews check progress",
-    "Trace gender and development thinking from WID to GAD, use Kabeer’s framework of empowerment, and weigh the evidence on unpaid care and microfinance",
-    "Analyze famine, food security, water and health as development problems. Use Sen’s entitlement approach. Follow the debates over the Green Revolution and the humanitarian–development nexus",
-    "Describe the project cycle, logframes and the OECD-DAC evaluation criteria. Discuss participation, localization and the ethics of working in other countries",
-    "Link the four units of the sustainable development cluster in a seminar argument or a development policy brief"
+    "Use the commons literature (Hardin, Ostrom, polycentric governance) accurately. Use the ideas of sustainable development, the Anthropocene, planetary boundaries and environmental justice accurately too, with their critics",
+    "Explain how the climate regime’s design changed from the UNFCCC and the Kyoto Protocol to Copenhagen and Paris, and how the IPCC links science and policy",
+    "Describe the main arguments about climate justice, the state of climate finance and loss and damage, and what the ICJ’s 2025 advisory opinion actually says",
+    "Compare the ozone, biodiversity, ocean and plastics regimes. Explain why some environmental treaties work better than others",
+    "Set out the competing positions on the energy transition, critical minerals and green industrial policy neutrally. Attribute each one",
+    "Analyze a climate negotiation step by step and argue a position in a seminar, with a counter-argument"
   ],
   read:[
-    {book:"sdgr26", where:"Foreword, Overview and the progress chart, then the goal chapters that match each lesson", note:"The UN’s own annual assessment, released on July 7, 2026. Free, short chapters with charts."},
-    {book:"sdr26", where:"Executive Summary and Part 2 “The SDG Index and Dashboards”", note:"An independent assessment by the UN Sustainable Development Solutions Network (SDSN). Read it next to the UN report and compare the methods."},
-    {book:"eir", where:"Chapter 10 “Global Poverty and Wealth” (James Arvanitakis & David J. Hornsby)", note:"A short, free background chapter. The lessons go further."},
-    {book:"ospol", where:"Section 16.6 “Considering Poverty, Inequality, and the Environmental Crisis”", note:"A gentle introduction to the same debates from a political science textbook."}
+    {book:"eir", where:"Chapter 15 “The Environment” (Raul Pacheco-Vega)", note:"A short, free overview of global environmental politics. The lessons go further; read it as a second voice."},
+    {book:"eirt", where:"Chapter 11 “Green Theory” (Hugh C. Dyer)", note:"The theory behind Lesson 1, in a few pages."},
+    {book:"pilmpa", where:"Chapter 16 “International Environmental Law” and Chapter 17 “International Climate Change Law”", note:"Open-access law chapters written from several perspectives, including Global South and critical ones. Use them for Lessons 2–4."},
+    {book:"ipccsyr", where:"Summary for Policymakers, sections A “Current Status and Trends”, B “Future Climate Change, Risks, and Long-Term Responses” and C “Responses in the Near Term”", note:"The governments-approved summary of the IPCC’s Sixth Assessment Report. Short headline statements in bold make it skimmable."},
+    {book:"wced87", where:"Chapter 2 “Towards Sustainable Development” and Chapter 10 “Managing the Commons”", note:"The Brundtland Report: the source of the most quoted definition of sustainable development."}
   ],
   lessons:[
   /* ===================== LESSON 1 ===================== */
-  {id:"e4u17-l1", title:"From the MDGs to the SDGs: how the 2030 Agenda was made", minutes:60,
-   hook:{q:"The UN working group that drafted the Sustainable Development Goals had 30 seats. How many countries took part as members?", options:["30, one per seat","54","70","All 193 UN members"], answer:2, reveal:"**Seventy.** Countries shared most of the 30 seats in pairs, trios and one group of four. This creative fix let far more governments into a small room. The Open Working Group agreed its proposal of **17 goals and 169 targets** on July 19, 2014, after an all-night session. This lesson follows how the goals were made and what changed from the Millennium Development Goals. It also asks why some scholars think the result is too big to steer anything."},
+  {id:"e4u17-l1", title:"Ideas: commons, sustainability, the Anthropocene and justice", minutes:60,
+   hook:{q:"Elinor Ostrom’s *Governing the Commons* (1990) showed that communities can manage shared resources for centuries. Alongside a Swiss Alpine village, which country’s mountain villages did she use as a leading example of long-lasting common land?", options:["Japan","Norway","Peru","Kenya"], answer:0, reveal:"**Japan.** Drawing on Margaret McKean’s research, Ostrom described the villages of Hirano, Nagaike and Yamanoka. Their households shared forests and meadows (*iriai* land) under detailed village rules for generations. Like Törbel in Switzerland, they showed that a commons need not end in tragedy. This lesson starts there, then turns to sustainable development, the Anthropocene, planetary boundaries and environmental justice."},
    goals:[
-     "Explain why governments and UN agencies set global goals, and what “governing by goals” means",
-     "Describe how the MDGs were made, what they achieved by 2015 and why their record is debated",
-     "Trace the SDG negotiations from Rio+20 through the Open Working Group to the 2030 Agenda",
-     "Compare the MDGs and SDGs on scope, universality, integration and “leave no one behind”",
-     "Weigh the main critiques of the SDGs and the replies of their defenders"
+     "Classify resources by rivalry and excludability. Separate open access from common property",
+     "Explain Ostrom’s design principles and polycentric governance, and their limits at the global scale",
+     "Trace the idea of sustainable development from Stockholm (1972) to Rio (1992), and compare weak and strong sustainability",
+     "Describe the Anthropocene debate and the planetary boundaries framework as of 2026, with critiques",
+     "Use the three dimensions of environmental justice to analyze a real case"
    ],
    learn:[
-    {h:"Governing by goals", body:[
-      {lead:"A treaty binds governments; a goal only names a destination. Why would anyone bother?"},
-      "The IR primer introduced the [[millennium-development-goals|Millennium Development Goals]] and the [[sustainable-development-goals|Sustainable Development Goals]] in a few lines (see {{development-ir}}). This lesson asks the seminar questions: who wrote them, how, and with what effects.",
-      "Global goals are a form of governance without law. They are not enforced by any court. Instead they work in three ways. They **set the agenda** (what counts as a development problem). They **create numbers** that let people compare countries. And they **mobilize money and attention**. Scholars call this “governing by goals”.",
-      "Sakiko Fukuda-Parr and David Hulme (“International Norm Dynamics and the ‘End of Poverty’”, *Global Governance*, 2011) read the MDGs through Finnemore and Sikkink’s [[norm-life-cycle|norm life cycle]] (Unit 2). In their reading, ending poverty became a global norm, and the MDGs were the moment it “cascaded” into donors’ and governments’ plans. The numbers, they argue, helped it stick.",
-      {key:"Goals have no legal force. Their power is to frame problems, set yardsticks and steer money, which is exactly why their wording is fought over."}
+    {h:"Not every commons is a tragedy", body:[
+      {lead:"A village forest, a fishing ground and the atmosphere are all “shared”. Are they the same kind of problem?"},
+      "The IR primer told Garrett Hardin’s story of the [[tragedy-of-the-commons|tragedy of the commons]] (*Science*, 1968) and Ostrom’s answer (see {{collective-action-problems}}). At seminar level, the first step is to be precise about **what kind of good** is at stake. Economists sort goods by two questions: does my use reduce yours (**rivalry**)? And can people be kept out (**excludability**)?",
+      {fig:'<svg viewBox="0 0 340 296"><text class="s" x="113" y="20" text-anchor="middle">Easy to exclude</text><text class="s" x="263" y="20" text-anchor="middle">Hard to exclude</text><text class="s" x="16" y="92" text-anchor="middle" transform="rotate(-90 16 92)">Rival</text><text class="s" x="16" y="222" text-anchor="middle" transform="rotate(-90 16 222)">Non-rival</text><rect class="d-soft" x="34" y="30" width="148" height="122" rx="8" stroke-width="2"/><text x="108" y="64" text-anchor="middle">Private goods</text><text class="s" x="108" y="92" text-anchor="middle">a bag of rice,</text><text class="s" x="108" y="108" text-anchor="middle">a bicycle</text><rect class="d-rose" x="190" y="30" width="144" height="122" rx="8" stroke-width="3"/><text x="262" y="56" text-anchor="middle">Common-pool</text><text x="262" y="74" text-anchor="middle">resources</text><text class="s" x="262" y="98" text-anchor="middle">fish, pastures,</text><text class="s" x="262" y="114" text-anchor="middle">groundwater, the</text><text class="s" x="262" y="130" text-anchor="middle">air as a waste sink</text><rect class="d-gold" x="34" y="160" width="148" height="122" rx="8" stroke-width="2"/><text x="108" y="194" text-anchor="middle">Club goods</text><text class="s" x="108" y="222" text-anchor="middle">a toll road,</text><text class="s" x="108" y="238" text-anchor="middle">a subscription</text><rect class="d-sage" x="190" y="160" width="144" height="122" rx="8" stroke-width="2"/><text x="262" y="194" text-anchor="middle">Public goods</text><text class="s" x="262" y="222" text-anchor="middle">a weather forecast,</text><text class="s" x="262" y="238" text-anchor="middle">a stable climate</text></svg>', alt:"A two-by-two grid. Columns: easy to exclude, hard to exclude. Rows: rival, non-rival. Private goods (rival, excludable): a bag of rice, a bicycle. Common-pool resources (rival, hard to exclude), highlighted: fish, pastures, groundwater, the air as a waste sink. Club goods (non-rival, excludable): a toll road, a subscription. Public goods (non-rival, hard to exclude): a weather forecast, a stable climate.", cap:"Environmental problems are mostly on the right. The atmosphere’s capacity to absorb greenhouse gases behaves like a common-pool resource. The stable climate that results is a public good."},
+      "Hardin’s pasture is a [[common-pool-resource|common-pool resource]] left as [[open-access-resource|open access]]: anyone may enter and no one makes rules. Each herder’s extra animal imposes an [[externality]] on the others, a cost that falls outside his own decision. Siegfried Ciriacy-Wantrup and Richard Bishop (1975) pointed out that historic commons were usually **common property**: a defined group owned them and policed them. Hardin had described the absence of property, not common property. A 1990 review by Feeny, Berkes, McCay and Acheson, “The Tragedy of the Commons: Twenty-Two Years Later”, drew the same line across many cases.",
+      {warn:"Hardin’s article was mainly about population growth, and it argued for coercive limits on having children. Many scholars who use the term today reject that argument. Cite the article for the metaphor, and say so if the context matters."}
     ]},
-    {h:"The MDGs: made in a small room", body:[
-      "At the Millennium Summit, the General Assembly adopted the **Millennium Declaration** (September 8, 2000). From it, a small group of officials drew up eight goals with numerical targets. They came from the UN Secretariat, UN agencies, the World Bank, the IMF and the OECD. Most targets were for 2015, measured against a 1990 baseline. Several came from targets the OECD’s donor committee had set in 1996.",
-      "The eight goals covered poverty and hunger, primary schooling, gender equality, and child and maternal mortality. They also covered HIV, malaria and other diseases, the environment, and a “global partnership” for aid, trade and debt. They were short, countable and easy to put on a poster.",
-      "The UN’s final *Millennium Development Goals Report 2015* recorded large gains. The number of people in extreme poverty fell from **1.9 billion in 1990 to 836 million in 2015**. The share of people in developing regions living in extreme poverty fell from **47% to 14%**. Under-five mortality fell from **90 to 43 deaths per 1,000 live births**. The report also said progress had been “uneven across regions and countries”.",
-      "Three debates surround that record:",
-      {list:[
-        "**Attribution.** Much of the fall in poverty came from growth in China and India, driven by policies that owed little to the MDGs. Did the goals cause progress, or count it? (This is the [[attribution-problem|attribution problem]] from Unit 8.)",
-        "**Fairness.** William Easterly (“How the Millennium Development Goals are Unfair to Africa”, *World Development*, 2009) argued that the targets were framed as proportional cuts from 1990. In his view, this made many African countries look like failures even when they improved fast, because they started from worse positions (higher child mortality, deeper poverty).",
-        "**Narrowness.** Critics, including many feminist scholars, said the goals left out inequality, human rights, jobs and governance. They also said the goals treated development as something rich countries fund for poor ones."
-      ]},
-      {ex:"**Task.** Test Easterly’s fairness argument with two invented countries and MDG target 4.A, which asked for a cut of two thirds in the under-five mortality rate between 1990 and 2015.\n\n1. **First I write down the starting points**, because a proportional target depends on them. Norland: 180 deaths per 1,000 live births in 1990. Westmark: 30.\n2. **Then I work out each target.** Two thirds off 180 leaves 60; two thirds off 30 leaves 10.\n3. **Next I compare the 2015 results.** Norland reached 105, a fall of 75 deaths per 1,000 (42%). Westmark reached 10, a fall of 20 (67%).\n4. **I check the yardstick itself.** Meeting the target needed a fall of about 4.3% a year for 25 years. Norland managed about 2.1% a year; Westmark about 4.3%.\n5. **Finally I say what the numbers show and what they don’t.** Norland saved far more lives per 1,000 births, yet it is scored “off track”.\n\n**Finished paragraph:** “A proportional target rewards countries that start from low levels. In this example, Norland cut child deaths by 75 per 1,000 births but missed the target, while Westmark cut them by 20 and met it. This supports Easterly’s (2009) claim that the MDG design made many African countries look like failures. It does not show that the target caused worse policy, only that it judged progress unevenly.”\n\n**Common mistake:** reading “off track” as “did not improve”. Always check the absolute change as well as the percentage.", label:"Example: is a proportional target fair?"}
+    {h:"Ostrom’s design principles and polycentric governance", body:[
+      "{{elinor-ostrom|Elinor Ostrom}} compared long-lasting commons. They included the Swiss village of Törbel and the Japanese villages in the hook. Others were the *huerta* irrigation systems of Valencia and Murcia in Spain and the *zanjera* irrigation societies of the Philippines. She drew out eight [[ostrom-design-principles|design principles]] that the lasting ones shared:",
+      {ol:["Clearly defined boundaries of users and resource","Rules that fit local conditions","Users take part in making the rules","Monitoring by users or people accountable to them","Graduated sanctions for rule-breakers","Cheap, quick ways to settle conflicts","Outside authorities recognize the users’ right to organize","For large systems, nested layers of organization"]},
+      "In 2009 she shared the Nobel Prize in economics with Oliver Williamson, “for her analysis of economic governance, especially the commons”.",
+      "Late in her career she applied the work to climate change. In “Polycentric systems for coping with collective action and global environmental change” (*Global Environmental Change*, 2010), she argued against waiting for one global treaty. [[polycentric-governance|Polycentric governance]] means many overlapping centers of decision (cities, states, firms, regional bodies) that experiment, learn from each other and build trust. Andrew Jordan and colleagues’ open-access book *Governing Climate Change: Polycentricity in Action?* (2018) read the Paris Agreement in this light.",
+      "Critics raise two points. First, **scale**: the principles came from small groups with clear boundaries and face-to-face monitoring, which the atmosphere lacks. Second, **power**: some studies of community resource management found that village rules can exclude women, migrants or lower castes. Ostrom herself warned against treating the principles as a blueprint.",
+      {ex:"**Task:** fishing families around the fictional Lake Varn have shared its fish for a century. Since a road opened, outside boats arrive and catches are falling. Use the eight [[ostrom-design-principles|design principles]] to diagnose the problem.\n1. First I write down how the commons **works now**, because the principles are a checklist against facts. A village council sets net sizes and a closed season; members watch each other’s catches; first offenses bring a warning, repeat offenses a ban; disputes go to the council elders.\n2. Next I code each principle as present, weak or absent.\n• Boundaries: **weak**. The council knows its members, but nothing excludes outside boats.\n• Rules fit local conditions: present (closed season during spawning).\n• Users make the rules: present.\n• Monitoring: present for members; **absent** for outsiders.\n• Graduated sanctions: present.\n• Cheap conflict resolution: present.\n• Outside recognition of the right to organize: **absent**. The district government says the lake is state property, open to all licensed boats.\n• Nested layers: absent, but probably not needed for one lake.\n3. Then I link the gaps to the decline. Principles 1 and 7 fail together: without recognition, the council cannot exclude outsiders, so the lake drifts toward [[open-access-resource|open access]], Hardin’s case.\n4. Then I check **power**, as critics advise: does the council give women who process fish, or newer migrant families, a say? If not, a fix that strengthens the council could also strengthen exclusion.\n**Result:** “Lake Varn’s internal rules match most of Ostrom’s principles, but the commons is failing at its boundary: the state does not recognize the council’s authority, so outsiders cannot be excluded. Legal recognition of a co-management body, with seats for all user groups, addresses the actual gap.”\n**Common mistake:** concluding from falling catches that the community has failed. The diagnosis shows that outside authorities are responsible for the failing principle.", label:"Example: coding a commons with Ostrom’s principles"}
     ]},
-    {h:"Negotiating the SDGs", body:[
-      "The successor process was very different. At the Rio+20 conference (June 2012), governments agreed to develop **sustainable development goals**. Colombia and Guatemala had first pushed the idea. Governments gave the job to an [[open-working-group|Open Working Group]] of the General Assembly.",
-      "Its membership was set by General Assembly decision 67/555 (January 22, 2013). The five regional groups divided **30 seats among 70 countries**. Single countries held 6 seats, pairs held 9 and trios (often called “troikas”) held 14. Four North African states shared the last one. The co-chairs were the ambassadors of Kenya (Macharia Kamau) and Hungary (Csaba Kőrösi). Sessions were open to other states and to civil society.",
-      "Other processes ran around it. A High-level Panel of Eminent Persons, co-chaired by the leaders of Indonesia, Liberia and the United Kingdom, reported in 2013. There were also UN-led national and thematic consultations, and an online global survey. The OWG adopted its proposal by acclamation on **July 19, 2014**: 17 goals and 169 targets, 62 of them on the [[means-of-implementation|means of implementation]] (money, technology, trade, capacity).",
-      "As the *Earth Negotiations Bulletin* reported, the hardest fights were over four issues. The first was over Goal 16 on peaceful societies and institutions, which some governments thought did not belong in a development agenda. The second was over how far [[cbdr-rc|common but differentiated responsibilities]] should apply beyond climate. The third was over where to put the means of implementation. The fourth was over sexual and reproductive rights, settled by a compromise in target 5.6.",
-      "After another year of talks, all UN members adopted resolution 70/1, *Transforming our world: the 2030 Agenda for Sustainable Development*, on **September 25, 2015**. Kamau, Pamela Chasek and David O’Connor tell the inside story in *Transforming Multilateral Diplomacy* (2018).",
-      {fig:'<svg viewBox="0 0 340 420"><path class="d-ink" d="M70,24 V398" stroke-width="2"/><circle class="d-soft" cx="70" cy="30" r="8" stroke-width="2"/><text x="54" y="35" text-anchor="end">2000</text><text x="88" y="30">Millennium Declaration</text><text class="s" x="88" y="48">8 MDGs, mostly for 2015</text><circle class="d-soft" cx="70" cy="90" r="8" stroke-width="2"/><text x="54" y="95" text-anchor="end">2012</text><text x="88" y="90">Rio+20 conference</text><text class="s" x="88" y="108">launches an SDG process</text><circle class="d-gold" cx="70" cy="150" r="8" stroke-width="2"/><text x="54" y="155" text-anchor="end">2013</text><text x="88" y="150">Open Working Group</text><text class="s" x="88" y="168">30 seats shared by 70 countries</text><circle class="d-gold" cx="70" cy="210" r="8" stroke-width="2"/><text x="54" y="215" text-anchor="end">2014</text><text x="88" y="210">OWG proposal (July)</text><text class="s" x="88" y="228">17 goals, 169 targets</text><circle class="d-sage" cx="70" cy="270" r="8" stroke-width="2"/><text x="54" y="275" text-anchor="end">2015</text><text x="88" y="270">2030 Agenda adopted</text><text class="s" x="88" y="288">September 25, all UN members</text><circle class="d-sage" cx="70" cy="330" r="8" stroke-width="2"/><text x="54" y="335" text-anchor="end">2017</text><text x="88" y="330">Indicator framework</text><text class="s" x="88" y="348">adopted by the General Assembly</text><circle class="d-rose" cx="70" cy="390" r="8" stroke-width="2"/><text x="54" y="395" text-anchor="end">2030</text><text x="88" y="390">Deadline</text><text class="s" x="88" y="408">debate on what comes next</text></svg>', alt:"A vertical timeline. 2000: Millennium Declaration, eight MDGs mostly for 2015. 2012: Rio+20 conference launches an SDG process. 2013: Open Working Group, 30 seats shared by 70 countries. 2014: the OWG proposal in July, 17 goals and 169 targets. 2015: all UN members adopt the 2030 Agenda on September 25. 2017: the General Assembly adopts the indicator framework. 2030: the deadline, with debate on what comes next.", cap:"Fifteen years from a short list drafted by officials to a long agenda negotiated by governments."}
-    ]},
-    {h:"What changed: universality, integration, leaving no one behind", body:[
+    {h:"Sustainable development: Stockholm to Rio", body:[
+      "The 1972 UN Conference on the Human Environment in Stockholm created the UN Environment Programme (UNEP), based in Nairobi. Developing countries feared that environmental rules would block their growth. India’s prime minister Indira Gandhi asked the conference: “Are not poverty and need the greatest polluters?” The same year, *The Limits to Growth* (Meadows and colleagues, for the Club of Rome) used computer models to argue that exponential growth would hit physical limits. This was the start of the [[limits-to-growth|limits to growth]] debate.",
+      "The World Commission on Environment and Development was chaired by Norway’s Gro Harlem Brundtland. It tried to join the two concerns. Its report *Our Common Future* (1987) defined [[sustainable-development|sustainable development]] as development “that meets the needs of the present without compromising the ability of future generations to meet their own needs”. Two ideas are built into it. One is priority to the needs of the world’s poor. The other is limits set by technology and social organization.",
+      "The 1992 Earth Summit in Rio de Janeiro turned this into texts: the climate and biodiversity conventions, Agenda 21 and the Rio Declaration. The Declaration’s Principle 7 states common but differentiated responsibilities. Principle 15 states the [[precautionary-principle|precautionary approach]]. Twenty years later, Rio+20 (2012) launched the process that produced the Sustainable Development Goals (see [[sustainable-development-goals]] and Unit 18).",
       {table:[
-        ["","MDGs (2000–2015)","SDGs (2015–2030)"],
-        ["Made by","Mainly officials of the UN, the World Bank, the IMF and the OECD","Member states in an open working group, with wide consultation"],
-        ["Scope","8 goals, mainly social","17 goals and 169 targets: social, economic, environmental, institutional"],
-        ["Who must act","Developing countries, with donor aid","Every country: [[universality-sdgs|universality]]"],
-        ["Inequality","Averages; no inequality goal","Goal 10 on inequality and the pledge to [[leave-no-one-behind|leave no one behind]]"]
+        ["Position","Core claim","Associated with"],
+        ["[[weak-sustainability|Weak sustainability]]","Natural capital can be replaced by human-made capital if total capital does not fall","Neoclassical environmental economics"],
+        ["[[strong-sustainability|Strong sustainability]]","Some natural capital (a stable climate, key ecosystems) has no substitute","Herman Daly; ecological economics"],
+        ["[[green-growth|Green growth]]","Growth can be decoupled from environmental harm","OECD *Towards Green Growth* (2011); South Korea’s 2008 strategy"],
+        ["[[degrowth|Degrowth]]","Rich economies must shrink material use, and so output, by design","Tim Jackson (2009); Jason Hickel (2020)"]
       ]},
-      "The preamble groups the agenda under [[five-ps|five Ps]]: people, planet, prosperity, peace and partnership. It calls the goals “integrated and indivisible”: progress on one depends on others, a feature called [[sdg-integration|integration]]. Måns Nilsson, Dave Griggs and Martin Visbeck (*Nature*, 2016) proposed a seven-point scale to map such links, from **+3 “indivisible”** through **0 “consistent”** to **−3 “canceling”**.",
-      "The 2015 agenda came in a package. It included the Sendai Framework for disaster risk reduction (March) and the Addis Ababa Action Agenda on financing (July; see {{financing-for-development}} in Unit 16). It also included the Paris Agreement (December; see {{unfccc-regime}} in Unit 17). Fukuda-Parr (2016) argued that the shift was political as well as bigger. In her view, it moved from an aid agenda that donors steered to a universal agenda that developing countries had shaped."
+      "Post-development critics add that “sustainable development” can carry one model of the good life to the whole world (see {{post-development}} and [[buen-vivir]])."
     ]},
-    {h:"Too many goals? The critiques", body:[
-      "The SDGs drew criticism from several directions, and each critic wanted something different:",
-      {list:[
-        "**Too many to prioritize.** *The Economist* called them “The 169 commandments” (March 28, 2015). The Copenhagen Consensus Center, led by Bjørn Lomborg, used cost–benefit studies to argue for a short list of the best-value targets.",
-        "**Hard to measure.** Many targets lacked agreed indicators or data in 2015 (Lesson 2), and vague wording such as “substantially reduce” makes success hard to judge.",
-        "**Growth versus ecology.** Target 8.1 asks for at least 7% annual GDP growth in the least developed countries, while other goals ask for less resource use. Jason Hickel (“The contradiction of the sustainable development goals”, *Sustainable Development*, 2019) argued that the goals cannot all be met without abandoning growth as a target. Supporters of [[green-growth|green growth]] reply that growth can be decoupled from environmental damage. Unit 17 covers the [[degrowth]] debate.",
-        "**Voluntary and easy to claim.** Nothing obliges anyone to act, and firms and governments can attach SDG logos to business as usual, sometimes called [[sdg-washing|SDG-washing]]."
-      ]},
-      "Defenders answer that the length is the price of legitimacy. In their view, 193 states wrote the list together, so they own it in a way they never owned the MDGs. They add that integration is the point, since poverty, climate and institutions really are linked. A good seminar answer separates the critiques. Some attack the **content** (growth), some the **form** (too many, vague), some the **politics** (who decides, who pays).",
-      {terms:["open-working-group","agenda-2030","means-of-implementation","universality-sdgs","leave-no-one-behind","five-ps","sdg-integration","sdg-washing"]}
+    {h:"The Anthropocene and planetary boundaries", body:[
+      "In 2000 the atmospheric chemist Paul Crutzen and the biologist Eugene Stoermer proposed that Earth had entered the [[anthropocene|Anthropocene]]. In their view, this is an age in which humans are the main force changing the planet. A working group of geologists later proposed a formal epoch starting in the mid-20th century. In March 2024 the relevant stratigraphy body voted the proposal down. So the Anthropocene is **not** a formal unit of the geological time scale. The geologists’ own statement says the term will remain an invaluable descriptor of human impact.",
+      "Social scientists debate the word itself. Andreas Malm and Alf Hornborg (2014) argued that “humanity” is the wrong subject, because a small part of humanity caused most of the damage. Jason W. Moore proposed “Capitalocene”. Dipesh Chakrabarty’s “The Climate of History: Four Theses” (2009) asked historians to think of humans as a geological force and a political community at once.",
+      "In 2009 Johan Rockström and colleagues proposed nine [[planetary-boundaries|planetary boundaries]] (*Nature*): limits on Earth-system processes that define a “safe operating space for humanity”. Updates followed in 2015 and 2023. The Planetary Health Check run by the Potsdam Institute for Climate Impact Research reported in September 2025, and again in September 2026, that seven of the nine had been transgressed:",
+      {fig:'<svg viewBox="0 0 340 352"><text x="170" y="22" text-anchor="middle">Planetary Health Check 2026</text><g stroke-width="2"><circle class="d-rose" cx="34" cy="56" r="10"/><circle class="d-rose" cx="34" cy="88" r="10"/><circle class="d-rose" cx="34" cy="120" r="10"/><circle class="d-rose" cx="34" cy="152" r="10"/><circle class="d-gold" cx="34" cy="184" r="10"/><circle class="d-gold" cx="34" cy="216" r="10"/><circle class="d-gold" cx="34" cy="248" r="10"/><circle class="d-sage" cx="34" cy="280" r="10"/><circle class="d-sage" cx="34" cy="312" r="10"/></g><text x="56" y="61">Climate change</text><text x="56" y="93">Biosphere integrity</text><text x="56" y="125">Biogeochemical flows</text><text x="56" y="157">Novel entities</text><text x="56" y="189">Land-system change</text><text x="56" y="221">Freshwater change</text><text x="56" y="253">Ocean acidification</text><text x="56" y="285">Aerosol loading</text><text x="56" y="317">Stratospheric ozone</text><text class="s" x="330" y="61" text-anchor="end">high risk</text><text class="s" x="330" y="189" text-anchor="end">increasing</text><text class="s" x="330" y="205" text-anchor="end">risk</text><text class="s" x="330" y="285" text-anchor="end">within</text><text class="s" x="330" y="301" text-anchor="end">the boundary</text><path class="d-ink" d="M244,44 V164 M244,172 V260 M244,268 V324" stroke-width="2"/></svg>', alt:"A list of the nine planetary boundaries with colored markers. High-risk zone: climate change, biosphere integrity, biogeochemical flows and novel entities. Increasing-risk zone, still transgressed: land-system change, freshwater change and ocean acidification. Within the boundary: aerosol loading and stratospheric ozone.", cap:"Status as reported by the Planetary Health Check 2026 (Potsdam Institute for Climate Impact Research, September 2026). Aerosols still show regional breaches, for example in South Asia."},
+      "The framework is influential and contested. Critics say global averages hide local thresholds (a river basin can collapse while the global freshwater figure looks fine). They add that choosing where to set a boundary is a political judgment, and that “planetary management” can sideline the poor. Kate Raworth’s [[doughnut-economics|doughnut]] (2012 Oxfam paper; book 2017) adds an inner ring. This is a **social foundation** of needs such as food, water and housing, below which, she argues, no one should fall."
     ]},
-    {h:"Example: one target, two readings", body:[
-      {ex:"Target 8.1: “Sustain per capita economic growth in accordance with national circumstances and, in particular, at least 7 percent gross domestic product growth per annum in the least developed countries.”\n\n• **Reading as reinforcing (+2):** growth raises tax revenue for schools and clinics (Goals 3 and 4) and jobs that reduce poverty (Goal 1).\n• **Reading as constraining (−1) or worse:** growth without new technology raises emissions and material use, which works against Goals 12 and 13.\n• **What decides it:** the kind of growth (energy mix, who gains). That is a policy choice and a question for evidence, not a matter of definition.", label:"Example"},
-      "This is the habit graduate seminars expect. Do not ask whether the SDGs are good or bad in general. Ask how a particular target interacts with others in a particular place, and what evidence would settle it.",
-      {h:"Common misconceptions"},
-      {list:[
-        "“The SDGs are a treaty.” They are a General Assembly resolution: politically weighty, legally non-binding.",
-        "“The SDGs are for poor countries.” They are universal; rich countries report on them too, and often score badly on consumption and climate.",
-        "“The MDGs were a success, so the SDGs will be.” The MDG record is debated (attribution, fairness), and the SDGs are far broader.",
-        "“Everyone wanted fewer goals.” Many developing countries and civil society groups fought to add goals on inequality, institutions and the environment."
-      ]}
+    {h:"Environmental justice, from Warren County to the world", body:[
+      "The sociology primer covered [[environmental-racism|environmental racism]]. It also covered the US movement that began with protests in Warren County, North Carolina, in 1982 (see {{environmental-sociology}}). International studies looks at a wider picture.",
+      "Ramachandra Guha and Joan Martínez-Alier wrote *Varieties of Environmentalism* (1997), and Martínez-Alier wrote *The Environmentalism of the Poor* (2002). They argued that the poor often defend nature as a source of livelihood, not as wilderness or leisure. They called this the [[environmentalism-of-the-poor|environmentalism of the poor]]. Examples include the Chipko movement of village women hugging trees in the Indian Himalaya (from 1973). Another is the Ogoni campaign against oil pollution in Nigeria’s Niger Delta. Its leader, Ken Saro-Wiwa, was executed by the military government in 1995. Rob Nixon’s *Slow Violence and the Environmentalism of the Poor* (2011) named harms that unfold over years and so escape the news: [[slow-violence|slow violence]].",
+      "Japan offers a defining case. Minamata disease is mercury poisoning from a chemical factory’s wastewater. It was officially identified in 1956, and victims spent decades seeking recognition in court. The global treaty on mercury was adopted in 2013 at a conference in Kumamoto Prefecture. It is named the Minamata Convention (in force 2017).",
+      "David Schlosberg’s *Defining Environmental Justice* (2007) gives a toolkit with three dimensions. They are **distribution** (who bears harms and benefits), **recognition** (whose identity and knowledge are respected) and **participation** (who has a say). [[environmental-justice|Environmental justice]] research uses all three. Unit 6 discussed [[indigenous-peoples|Indigenous peoples’]] rights, which touch all three."
+    ]},
+    {h:"Example: one mangrove coast, four lenses", body:[
+      {ex:"A mangrove coast in Southeast Asia shelters fish nurseries, protects villages from storms and stores carbon. Shrimp farms and a port want the land.\n\n• **Commons:** the fishery is a common-pool resource. Is it open access or governed by village rules? Which of Ostrom’s principles hold?\n• **Sustainability:** weak sustainability might accept mangrove loss offset by investment elsewhere; strong sustainability treats the storm protection as irreplaceable.\n• **Planetary boundaries:** land-system change and biosphere integrity, at a local scale the global indicators may miss.\n• **Environmental justice:** who loses fish and safety, who gains profits (distribution); whose knowledge counts (recognition); who was consulted (participation).", label:"Example"},
+      "Each lens asks a different question, and a strong seminar paper says which one it uses and why.",
+      {terms:["common-pool-resource","open-access-resource","externality","ostrom-design-principles","polycentric-governance","limits-to-growth","sustainable-development","precautionary-principle","weak-sustainability","strong-sustainability","green-growth","degrowth","anthropocene","planetary-boundaries","doughnut-economics","environmentalism-of-the-poor","slow-violence","environmental-justice"]}
     ]}
    ],
    try:[
-    {id:"e4u17-l1-x1", type:"order", q:"Put these steps in time order, earliest first.", items:[
-      {t:"The General Assembly adopts the Millennium Declaration", why:"September 2000; the MDGs were drawn from it."},
-      {t:"Rio+20 agrees to develop sustainable development goals", why:"June 2012."},
-      {t:"General Assembly decision 67/555 sets the Open Working Group’s membership", why:"January 22, 2013: 30 seats, 70 countries."},
-      {t:"The Open Working Group adopts its proposal of 17 goals and 169 targets", why:"July 19, 2014, by acclamation."},
-      {t:"All UN members adopt the 2030 Agenda (resolution 70/1)", why:"September 25, 2015."},
-      {t:"The General Assembly adopts the global indicator framework", why:"July 6, 2017 (resolution 71/313), the subject of Lesson 2."}
+    {id:"e4u17-l1-x1", type:"sort", q:"Sort each resource by type of good.", buckets:["Common-pool resource","Public good","Club good","Private good"], items:[
+      {t:"A groundwater aquifer pumped by many farms", b:0, why:"Rival (water one farm pumps is gone for others) and hard to exclude: a classic common-pool resource."},
+      {t:"Tuna on the high seas", b:0, why:"Rival and, beyond national waters, hard to exclude: a common-pool resource, often open access."},
+      {t:"A free public weather forecast", b:1, why:"One person’s use does not reduce anyone else’s, and no one is excluded: a public good."},
+      {t:"A members-only irrigation data service with a password", b:2, why:"Non-rival (data can be shared without being used up) but excludable by password: a club good."},
+      {t:"A sack of fertilizer bought by one farmer", b:3, why:"Rival and excludable: a private good."},
+      {t:"A stable global climate", b:1, why:"Everyone benefits and no one can be shut out. (The atmosphere’s limited capacity to absorb emissions, by contrast, behaves like a common-pool resource.)"}
     ]},
-    {id:"e4u17-l1-x2", type:"sort", q:"Does each feature describe the **MDGs**, the **SDGs**, or **both**?", buckets:["MDGs","SDGs","Both"], items:[
-      {t:"Drafted mainly by officials of the UN, the World Bank, the IMF and the OECD", b:0, why:"The MDGs were drawn from the Millennium Declaration by a small group of officials."},
-      {t:"Apply to every country, rich and poor", b:1, why:"Universality is one of the SDGs’ main innovations."},
-      {t:"Include a goal on reducing inequality within and among countries", b:1, why:"Goal 10; the MDGs had no inequality goal."},
-      {t:"Are a political commitment, not a binding treaty", b:2, why:"Neither set has legal force."},
-      {t:"Have numerical targets with a deadline", b:2, why:"Both use time-bound targets: 2015 for most MDGs, 2030 for the SDGs."},
-      {t:"Eight goals, mainly social", b:0, why:"The SDGs have 17, covering economic, environmental and institutional issues too."}
+    {id:"e4u17-l1-x2", type:"mcq", q:"Why did Ciriacy-Wantrup and Bishop (1975) say Hardin’s “tragedy of the commons” was mislabeled?", options:[
+      {t:"Hardin described open access, not common property", ok:true, why:"Right: open access has no rules or owners; historic commons were usually common property governed by a defined group. This distinction is the starting point of the later commons literature, including Ostrom’s."},
+      {t:"Hardin got the date of the enclosure movement wrong", why:"Their critique was conceptual, about property regimes, not historical dating."},
+      {t:"Pastures are not rival goods", why:"Pastures are rival: grass one animal eats is not available to another."},
+      {t:"Only private property can protect a commons", why:"That was close to Hardin’s own conclusion, which their critique questioned."}
     ]},
-    {id:"e4u17-l1-x3", type:"mcq", q:"Why did the Open Working Group share most of its 30 seats among pairs and trios of countries?", options:[
-      {t:"To keep the group small enough to negotiate while letting far more governments (70) take part as members", ok:true, why:"Right. Seat-sharing within the regional groups let 70 countries in, and sessions were also open to other states and civil society."},
-      {t:"Because the UN Charter limits working groups to 30 states", why:"There is no such Charter rule; the size was a political choice made at Rio+20."},
-      {t:"Because only countries that had met the MDGs were allowed a seat of their own", why:"Seats were allocated through the regional groups, not by MDG performance."},
-      {t:"To give the permanent members of the Security Council a veto over the goals", why:"The OWG was a General Assembly body with no veto; it adopted its proposal by acclamation."}
+    {id:"e4u17-l1-x3", type:"match", q:"Match each feature of a fishing cooperative to Ostrom’s design principle.", pairs:[
+      ["Only registered households from three villages may fish the lagoon","Clearly defined boundaries","Who may use the resource is clear."],
+      ["Fishers take turns patrolling the lagoon at night","Monitoring by users","The users monitor, so cheating is visible."],
+      ["A first offense brings a warning, a second a one-week ban","Graduated sanctions","Penalties rise step by step rather than starting at the maximum."],
+      ["Disputes go to an elders’ meeting held every new moon","Cheap conflict resolution","Low-cost, local ways to settle disputes."],
+      ["The provincial government recognizes the cooperative’s rules in law","Recognition of the right to organize","Outside authorities do not override the users’ rules."]
     ]},
-    {id:"e4u17-l1-x4", type:"match", q:"Match each work to its argument.", pairs:[
-      ["Fukuda-Parr & Hulme (2011)","The MDGs show how a global norm against poverty spread and stuck through numbers and targets","They used the norm life cycle to explain the MDGs’ influence."],
-      ["Easterly (2009)","Proportional targets from a 1990 baseline made African progress look like failure","His “unfair to Africa” argument about how targets were framed."],
-      ["Hickel (2019)","The goals’ growth target conflicts with their ecological goals","“The contradiction of the sustainable development goals”."],
-      ["The Economist (2015)","169 targets are too many to set priorities","“The 169 commandments”."],
-      ["Kamau, Chasek & O’Connor (2018)","An insider account of how the SDGs were negotiated","*Transforming Multilateral Diplomacy*, by a co-chair and two close observers."]
+    {id:"e4u17-l1-x4", type:"order", q:"Put these steps in the history of “sustainable development” in order.", items:[
+      {t:"UN Conference on the Human Environment in Stockholm; UNEP is created", why:"1972: the first UN environment conference."},
+      {t:"*Our Common Future* (the Brundtland Report) defines sustainable development", why:"1987: the definition still quoted today."},
+      {t:"The Earth Summit in Rio adopts the Rio Declaration and Agenda 21", why:"1992: the climate and biodiversity conventions were opened for signature there too."},
+      {t:"Rio+20 launches the process that leads to the Sustainable Development Goals", why:"2012: the SDGs followed in 2015."}
     ]},
-    {id:"e4u17-l1-x5", type:"mcq", q:"Use Nilsson, Griggs and Visbeck’s scale. How would you score this link? Irrigated farmland is expanded to end hunger (Goal 2). The basin’s groundwater is already falling (Goal 6, sustainable water use).", options:[
-      {t:"Negative (constraining or worse): progress on one target makes the other harder", ok:true, why:"Right. More irrigation from a falling aquifer works against sustainable water withdrawals. The exact score depends on context, which is the scale’s point."},
-      {t:"+3, indivisible: one cannot happen without the other", why:"Ending hunger does not require depleting groundwater; other paths exist (rain-fed yields, efficiency, imports)."},
-      {t:"0, consistent: there is no link", why:"There is a clear link through water use."},
-      {t:"It cannot be scored, because the SDGs are indivisible by definition", why:"The Agenda calls the goals indivisible as a principle; Nilsson and colleagues show that in practice specific targets can conflict."}
+    {id:"e4u17-l1-x5", type:"mcq", q:"A government argues: “Clearing this wetland is fine, because the timber revenue will be invested in schools, so the country’s total capital rises.” Which position is this, and who would object most strongly?", options:[
+      {t:"Weak sustainability. Supporters of strong sustainability would object that wetland functions such as flood control have no full substitute", ok:true, why:"Right. Weak sustainability accepts swapping natural capital for human-made capital. Strong sustainability says some natural capital is critical."},
+      {t:"Strong sustainability; degrowth scholars would agree", why:"Strong sustainability rejects this kind of substitution."},
+      {t:"Degrowth; green growth advocates would object", why:"The argument is about substituting capital, not shrinking the economy."},
+      {t:"The precautionary principle; ecological economists would agree", why:"The precautionary principle points the other way. It says to avoid serious, irreversible harm even under uncertainty."}
     ]},
-    {id:"e4u17-l1-x6", type:"spot", q:"A student blog summarizes the SDGs. Tap each sentence that is **wrong**.", ask:"wrong", parts:[
-      {t:"The 2030 Agenda was adopted by all UN members on September 25, 2015.", flag:false, why:"Correct."},
+    {id:"e4u17-l1-x6", type:"spot", q:"A student summary of the Anthropocene and planetary boundaries. Tap each sentence that is **wrong**.", ask:"is wrong", parts:[
+      {t:"Crutzen and Stoermer proposed the term “Anthropocene” in 2000.", flag:false, why:"Correct."},
       " ",
-      {t:"Like the MDGs, the SDGs apply only to developing countries.", flag:true, why:"Wrong: universality is a key difference. The SDGs apply to every country."},
+      {t:"In 2024 geologists formally added the Anthropocene epoch to the geological time scale.", flag:true, why:"Wrong. In March 2024 the proposal for a formal Anthropocene epoch was rejected; the term remains in informal use."},
       " ",
-      {t:"Countries that miss their targets can be taken to the International Court of Justice.", flag:true, why:"Wrong: the SDGs are a political commitment in a General Assembly resolution, not a treaty, and there is no court enforcement."},
+      {t:"Rockström and colleagues proposed nine planetary boundaries in 2009.", flag:false, why:"Correct: *Nature*, 2009, with later updates."},
       " ",
-      {t:"The Open Working Group proposed 17 goals and 169 targets.", flag:false, why:"Correct (July 19, 2014)."},
+      {t:"The 2026 Planetary Health Check found all nine boundaries transgressed.", flag:true, why:"Wrong. It reported seven of nine; aerosol loading and stratospheric ozone were within their boundaries."},
       " ",
-      {t:"Goal 16 on peaceful societies and institutions was one of the most contested.", flag:false, why:"Correct: some governments argued it did not belong in a development agenda."}
+      {t:"Critics argue that global boundaries can hide local thresholds.", flag:false, why:"Correct: a common critique."}
     ]},
-    {id:"e4u17-l1-x7", type:"mcq", q:"Tomás argues in a seminar: “The SDGs failed because there are too many of them.” Which reply is the most precise?", options:[
-      {t:"He must show that the number of targets, not other factors, slowed progress", ok:true, why:"Right. He mixes a critique of form with a claim about outcomes. He would need to show that the number of targets caused slow progress, and not money, conflict or growth. That causal claim needs evidence."},
-      {t:"He is wrong, because the SDGs are on track", why:"The UN’s own 2026 report says most targets are off track (Lesson 2); the issue is whether the number of goals explains it."},
-      {t:"He is right, because the MDGs had only eight goals and all of them were met", why:"Not all MDG targets were met, and their record is itself debated."},
-      {t:"The number of goals is irrelevant because the goals are integrated", why:"Integration is a reason to have many goals, but prioritization is still a fair question."}
+    {id:"e4u17-l1-x7", type:"sort", q:"Which dimension of environmental justice (Schlosberg) does each complaint mainly raise?", buckets:["Distribution","Recognition","Participation"], items:[
+      {t:"Toxic waste sites are concentrated in poorer districts", b:0, why:"Who bears the harm: distribution."},
+      {t:"Officials dismissed fishers’ knowledge of the river as “anecdotal”", b:1, why:"Whose knowledge counts: recognition."},
+      {t:"The hearing on the new mine was held in a language most villagers do not speak", b:2, why:"Who can take part in decisions: participation."},
+      {t:"Mercury victims waited decades to be officially acknowledged as patients", b:1, why:"Being recognized as harmed is a recognition issue. (It also had distributional consequences.)"},
+      {t:"Most of a dam’s electricity goes to a distant city while upstream farmers lose land", b:0, why:"Benefits and burdens fall on different people: distribution."}
     ]},
-    {id:"e4u17-l1-x8", type:"explain", q:"Global goals have no legal force. Explain how goals such as the SDGs can still shape what governments do, and why their wording is fought over. Then give one difference between how the MDGs and the SDGs were made.", size:"3–5 sentences", hint:"Think of three things goals do without a court: agenda, numbers, money.", model:"Global goals work without courts in three ways. They set the agenda by deciding what counts as a development problem. They create numbers that let people compare countries. They also mobilize money and attention. Fukuda-Parr and Hulme argue that the MDGs helped ending poverty spread as a global norm. Goals frame problems and steer money, so governments fight over their wording. They did this over Goal 16 on institutions. The MDGs were drawn up by a small group of officials from the UN, the World Bank, the IMF and the OECD. The SDGs were negotiated by member states in an open working group, with wide consultation.", points:["Explains agenda-setting: goals decide what counts as a problem", "Explains that goals create numbers for comparison", "Explains that goals mobilize money and attention", "Links these effects to why wording is contested", "Contrasts who made the MDGs with who made the SDGs"]}
+    {id:"e4u17-l1-x8", type:"explain", q:"Hardin argued that shared resources end in tragedy. Explain why Ostrom and others disagreed, using the difference between open access and common property. Then say why her design principles are harder to apply to the atmosphere.", size:"3–5 sentences", hint:"Ask who could enter Hardin’s pasture, and who made the rules.", model:"Hardin’s pasture was open access: anyone could enter and no one made rules, so each herder’s extra animal imposed a cost on the others. Ciriacy-Wantrup and Bishop pointed out that historic commons were usually common property, owned and policed by a defined group. Ostrom studied long-lasting commons, from a Swiss village to Philippine irrigation societies, and found shared design principles, such as clear boundaries, users making the rules, monitoring and graduated sanctions. But those principles came from small groups with face-to-face monitoring, which the atmosphere lacks. So for climate she argued for polycentric governance rather than waiting for one global treaty.", points:["Defines open access: anyone may enter and no one makes rules", "Defines common property: a defined group owns and polices the resource", "Names some of Ostrom’s design principles", "Explains the scale problem: the atmosphere has no small group or clear boundary", "Mentions polycentric governance as her answer for climate"]}
    ],
    apply:{
-    intro:"Go to the primary sources. Everything here is free on the UN’s websites.",
+    intro:"Use the lesson’s concepts on real cases. A browser and a notebook are enough.",
     tasks:[
-     {t:"Read the 2030 Agenda’s opening", how:[
-       "Open resolution 70/1, *Transforming our world*, on the UN’s SDG website or the UN Digital Library.",
-       "Read the preamble and the first ten paragraphs of the Declaration.",
-       "Copy the sentences that express universality, integration and “leave no one behind”, and note one thing the text leaves vague."
-     ], write:"Universality is in… Integration is in… Leave no one behind is in… What is vague…"},
-     {t:"One MDG, its SDG successors", how:[
-       "Pick one MDG (for example, MDG 3 on gender equality or MDG 7 on the environment).",
-       "Find the SDG goals and targets that took its place.",
-       "List what was added, what was dropped, and what that shows about the politics of the negotiation."
-     ], write:"The MDG… Its SDG successors… Added… Dropped… What it shows…"},
+     {t:"Test Ostrom’s principles on a global commons", how:[
+       "Choose one global commons: high-seas fisheries, the atmosphere as a waste sink, Antarctica, or orbits around Earth (space debris).",
+       "For each of Ostrom’s eight principles, write one line: present, partly present or absent at the global level, with an example.",
+       "Finish with two sentences: which missing principle matters most, and could a polycentric approach supply it?"
+     ], write:"The commons I chose… Principle 1… 2… 3… 4… 5… 6… 7… 8… The missing principle that matters most… Could polycentricity help?…"},
+     {t:"Read one environmental justice conflict", how:[
+       "Open the Environmental Justice Atlas (ejatlas.org, free) and choose a conflict outside your own region.",
+       "Note the place, the resource, the actors and the outcome.",
+       "Analyze it with Schlosberg’s three dimensions: distribution, recognition, participation."
+     ], write:"Conflict and place… Resource… Actors… Distribution… Recognition… Participation… What surprised me…"},
      {t:"Seminar questions", how:[
        "Choose one and write 150–250 words with a position and a counter-argument.",
-       "1. Was the SDGs’ length the price of legitimacy, or a failure of priority-setting?",
-       "2. Can the growth target (8.1) and the environmental goals be reconciled? On what evidence?",
-       "3. Did the MDGs change outcomes, or only measure them?"
-     ], write:"My question… My position… Evidence… Counter-argument…"}
+       "1. Can Ostrom’s design principles work for the atmosphere, or only for village-scale commons?",
+       "2. Is “sustainable development” a useful compromise or a contradiction in terms?",
+       "3. Does the word “Anthropocene” hide who caused environmental change?"
+     ], write:"My question… My position… Evidence… Counter-argument… My reply…"}
     ],
-    proof:"Notes that quote the Agenda’s key principles. A comparison of one MDG with its SDG successors. A seminar paragraph with a counter-argument."
+    proof:"Notes testing Ostrom’s principles on one global commons, an environmental justice case analyzed in three dimensions, and a seminar paragraph with a counter-argument."
    },
    read:[
-    {book:"eir", where:"Chapter 10 “Global Poverty and Wealth” (James Arvanitakis & David J. Hornsby)", note:"Background on poverty and global goals."},
-    {book:"sdgr26", where:"Foreword and Overview", note:"How the UN itself sums up ten years of the SDGs, with the progress chart."},
-    {book:"ospol", where:"Section 16.6 “Considering Poverty, Inequality, and the Environmental Crisis”", note:"A gentle second voice on the same debates."}
+    {book:"eirt", where:"Chapter 11 “Green Theory” (Hugh C. Dyer)", note:"Read after this lesson: how green thinkers question growth and the state."},
+    {book:"wced87", where:"Chapter 2 “Towards Sustainable Development”", note:"The definition and its two key concepts (needs and limitations) in the original."},
+    {book:"eir", where:"Chapter 15 “The Environment” (Raul Pacheco-Vega)", note:"A short overview of global environmental politics."}
    ]
   },
   /* ===================== LESSON 2 ===================== */
-  {id:"e4u17-l2", title:"Measuring progress: indicators, data, review and localization", minutes:60,
-   hook:{q:"The UN’s *Sustainable Development Goals Report 2026* assessed the 139 targets that have enough trend data. What share were on track or already met?", options:["About 15%","About 36%","About 50%","About 70%"], answer:0, reveal:"**About 15%.** Another 21% showed moderate progress, so the UN’s headline is that 36% are on track or moving moderately. Of the rest, 32% show marginal progress, 17% have stagnated and 15% have gone backward. An independent report by the UN Sustainable Development Solutions Network, using a different method, projected that only about 16% of targets will be achieved by 2030. This lesson shows where such numbers come from, why they differ, and how governments are held to account for them."},
+  {id:"e4u17-l2", title:"The climate regime: from Rio to Paris, and the IPCC", minutes:60,
+   hook:{q:"The World Meteorological Organization published a consolidated analysis. In it, which was the first calendar year in which the global average temperature was more than 1.5 °C above the 1850–1900 average?", options:["2016","2020","2024","No year has yet passed 1.5 °C"], answer:2, reveal:"**2024**, at about 1.55 °C (± 0.13 °C), the warmest year on record. But the Paris Agreement’s 1.5 °C goal refers to long-term warming averaged over about two decades. So one hot year does not by itself mean the goal is missed. This lesson explains how the climate regime was built, why its design changed, and how the IPCC turns science into texts governments approve."},
    goals:[
-     "Explain how goals, targets and indicators fit together, and who produces SDG data",
-     "Summarize the headline findings of the UN SDG Report 2026 and the Sustainable Development Report 2026, and explain why they differ",
-     "Identify the main data gaps and why disaggregated data matter for “leave no one behind”",
-     "Evaluate composite indices such as the SDG Index",
-     "Describe the HLPF, voluntary national reviews and SDG localization, with their strengths and critiques"
+     "Explain the UNFCCC’s objective, principles and annexes, and why the annex “firewall” mattered",
+     "Compare the Kyoto Protocol’s top-down targets with Paris’s bottom-up pledges, and judge Copenhagen fairly",
+     "Describe the Paris cycle: NDCs, the transparency framework and the global stocktake",
+     "Explain how the IPCC works and why its AR7 timeline is contested",
+     "State the latest WMO and Copernicus temperature figures correctly, with what they do and do not mean"
    ],
    learn:[
-    {h:"Goals, targets, indicators", body:[
-      {lead:"“End poverty” is a goal. “How many people live on less than $3.00 a day?” is a measurement. Between the two comes a long chain of choices."},
-      "Each of the 17 goals breaks into [[sdg-target|targets]] (169 in all), and each target is tracked by one or more [[sdg-indicator|indicators]]. The **global indicator framework** was adopted by the General Assembly on July 6, 2017 (resolution 71/313). As of 2026 it lists **234 unique indicators** (251 in total, because some appear under more than one target).",
-      "The [[iaeg-sdgs|Inter-agency and Expert Group on SDG Indicators (IAEG-SDGs)]] maintains the framework under the UN Statistical Commission. Its members are national statistical offices. It refines the framework every year, with larger comprehensive reviews (the latest in 2025). Each indicator has a [[custodian-agency|custodian agency]] that sets the method and compiles national data. Examples are the World Bank for extreme poverty, the FAO for undernourishment, WHO and UNICEF for drinking water.",
-      "Indicators are classed into [[indicator-tier|tiers]]. **Tier I** means an agreed method and regular data for at least half of countries and people in every region. **Tier II** means an agreed method but irregular data. In 2015 many indicators had no agreed method at all (the old Tier III); since 2020 none remain in that group. As of March 30, 2026, 165 indicators were Tier I, 61 Tier II and 8 mixed.",
-      {fig:'<svg viewBox="0 0 340 400"><defs><marker id="e4u17l2a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 Z"/></marker></defs><text x="82" y="22" text-anchor="middle">Measuring</text><text x="258" y="22" text-anchor="middle">Reviewing</text><rect class="d-lup" x="8" y="34" width="148" height="50" rx="8" stroke-width="2"/><text x="82" y="55" text-anchor="middle">Surveys, censuses</text><text class="s" x="82" y="73" text-anchor="middle">and admin records</text><rect class="d-lup" x="8" y="106" width="148" height="50" rx="8" stroke-width="2"/><text x="82" y="127" text-anchor="middle">National statistics</text><text class="s" x="82" y="145" text-anchor="middle">office</text><rect class="d-lup" x="8" y="178" width="148" height="50" rx="8" stroke-width="2"/><text x="82" y="199" text-anchor="middle">Custodian agency</text><text class="s" x="82" y="217" text-anchor="middle">e.g. FAO, WHO</text><rect class="d-lup" x="8" y="250" width="148" height="50" rx="8" stroke-width="2"/><text x="82" y="271" text-anchor="middle">Global SDG</text><text class="s" x="82" y="289" text-anchor="middle">database</text><rect class="d-gold" x="8" y="322" width="148" height="50" rx="8" stroke-width="2"/><text x="82" y="343" text-anchor="middle">UN SDG Report</text><text class="s" x="82" y="361" text-anchor="middle">each July</text><rect class="d-sage" x="184" y="34" width="148" height="50" rx="8" stroke-width="2"/><text x="258" y="55" text-anchor="middle">Government, cities,</text><text class="s" x="258" y="73" text-anchor="middle">civil society</text><rect class="d-sage" x="184" y="106" width="148" height="50" rx="8" stroke-width="2"/><text x="258" y="127" text-anchor="middle">Voluntary national</text><text class="s" x="258" y="145" text-anchor="middle">or local review</text><rect class="d-gold" x="184" y="178" width="148" height="50" rx="8" stroke-width="2"/><text x="258" y="199" text-anchor="middle">HLPF, New York</text><text class="s" x="258" y="217" text-anchor="middle">each July</text><rect class="d-sage" x="184" y="250" width="148" height="50" rx="8" stroke-width="2"/><text x="258" y="271" text-anchor="middle">Ministerial</text><text class="s" x="258" y="289" text-anchor="middle">declaration</text><rect class="d-rose" x="184" y="322" width="148" height="50" rx="8" stroke-width="2"/><text x="258" y="343" text-anchor="middle">SDG Summit</text><text class="s" x="258" y="361" text-anchor="middle">every four years</text><path class="d-ink" d="M82,85 V102" stroke-width="2" marker-end="url(#e4u17l2a)"/><path class="d-ink" d="M82,157 V174" stroke-width="2" marker-end="url(#e4u17l2a)"/><path class="d-ink" d="M82,229 V246" stroke-width="2" marker-end="url(#e4u17l2a)"/><path class="d-ink" d="M82,301 V318" stroke-width="2" marker-end="url(#e4u17l2a)"/><path class="d-ink" d="M258,85 V102" stroke-width="2" marker-end="url(#e4u17l2a)"/><path class="d-ink" d="M258,157 V174" stroke-width="2" marker-end="url(#e4u17l2a)"/><path class="d-ink" d="M258,229 V246" stroke-width="2" marker-end="url(#e4u17l2a)"/><path class="d-ink" d="M258,301 V318" stroke-width="2" marker-end="url(#e4u17l2a)"/><path class="d-ink" d="M157,340 L181,212" stroke-width="2" fill="none" marker-end="url(#e4u17l2a)"/><text class="s" x="170" y="392" text-anchor="middle">Data feed the review; no court enforces it</text></svg>', alt:"Two columns. Measuring, on the left: surveys, censuses and administrative records feed the national statistics office. Then comes a custodian agency such as FAO or WHO, then the global SDG database, then the UN SDG Report each July. Reviewing, on the right: governments, cities and civil society prepare a voluntary national or local review. It is presented at the HLPF in New York each July, which ends with a ministerial declaration. An SDG Summit meets every four years. An arrow runs from the UN SDG Report to the HLPF.", cap:"The two chains of SDG follow-up. Data feed the review; no court enforces it."}
+    {h:"A framework built for a hard problem", body:[
+      {lead:"Cutting emissions costs each country now; the benefits are shared by all and arrive later. How do you design a treaty for that?"},
+      "The primer set out the basics (see {{climate-politics}}). Scholars such as Scott Barrett (*Environment and Statecraft*, 2003) and David Victor (*Global Warming Gridlock*, 2011) argue that climate is close to the hardest kind of [[collective-action-problem|collective action problem]]. In their account, every economy emits, and the costs of cutting are concentrated and immediate. And, they note, no one can enforce a deal on sovereign states.",
+      "The [[unfccc|UN Framework Convention on Climate Change]] (1992; in force 1994) followed the **framework–protocol** model used for ozone. Under this model, parties first agree on goals and institutions. They add commitments later. The Article 2 objective is to stabilize greenhouse gas concentrations at a level that would prevent “dangerous anthropogenic interference with the climate system”. Article 3 sets out [[cbdr-rc|common but differentiated responsibilities and respective capabilities]] (CBDR-RC) and a precautionary approach.",
+      "The Convention also split the world. [[annex-i-parties|Annex I]] listed industrialized countries and economies in transition, expected to lead. Annex II, the richer subset, was to pay for developing countries’ efforts. Everyone else was “non-Annex I”. This binary, later called the **firewall**, shaped every negotiation for twenty years."
     ]},
-    {h:"What the reports say, as of November 2026", body:[
-      "Two annual reports dominate the debate, and a seminar paper should know which one it is citing.",
+    {h:"The Kyoto Protocol: binding targets for some", body:[
+      "The [[kyoto-protocol|Kyoto Protocol]] (1997; in force 2005) gave the industrialized countries listed in its Annex B binding targets: together, emissions at least 5 percent below 1990 levels over 2008–2012. To lower costs it created three market mechanisms: emissions trading, joint implementation and the [[clean-development-mechanism|Clean Development Mechanism]] (CDM). Under the CDM, projects in developing countries, many in China and India, earned credits that rich countries could buy.",
+      "Politics undercut the design. Months before the Kyoto Protocol was adopted, the US Senate voted 95–0 for the Byrd–Hagel resolution, opposing any treaty that excluded binding commitments for developing countries. The United States signed but never ratified. The Protocol entered into force only after Russia ratified in 2004. Canada withdrew in 2011, and Japan, Russia and New Zealand took no targets in the second period (2013–2020).",
+      "Assessments differ. Victor and other critics call the Kyoto Protocol a dead end: binding targets for a shrinking share of global emissions. Defenders reply that it built the accounting and reporting systems and carbon markets that later designs relied on."
+    ]},
+    {h:"Copenhagen 2009: failure or turning point?", body:[
+      "COP15 in Copenhagen was meant to agree a successor. It ended with the Copenhagen Accord. A small group of leaders negotiated this short text in the final hours. They included the United States and the [[basic-group|BASIC]] countries (Brazil, South Africa, India, China). Several parties objected to the process, and because UNFCCC decisions need consensus, the COP only “took note” of the Accord.",
+      "Yet the Accord contained the seeds of Paris. It had a 2 °C goal and national pledges submitted by each country, including developing ones. It also set a goal for developed countries to mobilize 100 billion US dollars a year by 2020. Daniel Bodansky’s “The Copenhagen Climate Change Conference: A Postmortem” (*American Journal of International Law*, 2010) argued that it marked a shift from top-down targets to [[pledge-and-review|pledge and review]]. The Cancún Agreements (2010) brought its content into the formal process. The Durban Platform (2011) launched talks for a new agreement “applicable to all” by 2015."
+    ]},
+    {h:"Who sits at the table", body:[
+      "Almost 200 parties negotiate. They mostly work through coalitions that pool expertise and bargaining power (see {{climate-negotiating-coalitions}}):",
       {table:[
-        ["","UN *SDG Report 2026*","*Sustainable Development Report 2026*"],
-        ["Who","UN DESA with the UN statistical system (released July 7, 2026)","The SDSN, an independent network (Sachs, Lafortune, Fuller & Iablonovski; released June 23, 2026)"],
-        ["Unit","Each target, worldwide","Each country, through an index"],
-        ["Headline","Of 139 assessable targets: 15% on track or met, 21% moderate, 32% marginal, 17% stagnant, 15% regressed","Only 16% of targets projected to be met by 2030; Finland, Sweden and Denmark top the index"]
+        ["Coalition","Members (examples)","Typical priorities"],
+        ["[[g77-and-china|G77 and China]]","More than 130 developing countries","Finance, CBDR-RC, development"],
+        ["[[aosis|AOSIS]]; Least Developed Countries","Small island states; the poorest countries","1.5 °C, adaptation, loss and damage"],
+        ["[[basic-group|BASIC]]; Like-Minded Developing Countries","Brazil, South Africa, India, China; the LMDC includes China, India and Saudi Arabia","Differentiation, policy space"],
+        ["EU; Umbrella Group; Environmental Integrity Group","The EU; Australia, Canada, Japan, Norway and others; Switzerland, the Republic of Korea, Mexico and others","Ambition from all major emitters, transparency"]
       ]},
-      "The UN report adds figures that show the stakes. About **826 million people** (10% of the world) were still in extreme poverty in 2026 at the [[international-poverty-line|$3.00-a-day line]] (see Unit 15). **645 million** were chronically undernourished in 2025. Official aid fell by a record **23.1% in 2025**, to $174.3 billion or 0.26% of donors’ combined national income, and a further fall is projected for 2026.",
-      "The SDSN report finds that East and South Asia have progressed fastest since 2015, and it ranks 169 countries. It also adds an index of support for UN-based multilateralism, which in 2026 ranked Barbados first and the United States last. Any such index reflects its authors’ choice of what counts as support, so cite it as their judgment, not a neutral fact."
+      "Groups overlap and split. The G77 contains both oil exporters and low-lying islands. So it often speaks with one voice on finance and with several on emission cuts. Latin American groups such as AILAC (2012) and the African Group of Negotiators add further positions.",
+      {ex:"**Task:** a fictional draft decision says: “All Parties shall reduce emissions by at least 40% below 2019 levels by 2035, and developed country Parties shall provide new finance for this purpose.” Predict how four coalitions will respond, then check by reading their statements.\n1. First I break the draft into its **elements**, because coalitions react to parts, not to whole texts: (a) a shared target for **all** parties; (b) a number and a date; (c) finance from developed countries.\n2. Next I predict each coalition’s view from its **typical priorities** in the table above.\n• [[aosis|AOSIS]] and the Least Developed Countries: welcome (a) and (b) as ambition consistent with 1.5 °C; want (c) strengthened with grants and adaptation money.\n• [[basic-group|BASIC]] and the Like-Minded Developing Countries: object to (a), because a uniform target for all ignores [[cbdr-rc|CBDR-RC]]; want (c) made binding and larger.\n• EU and the Environmental Integrity Group: support (a) and (b), especially for all major emitters; cautious on open-ended (c).\n• Umbrella Group: support (a) as covering all major emitters; resist binding numbers in (b) and new finance obligations in (c).\n3. Then I mark the likely **brackets**: “all Parties”, “40%”, “shall” and the finance clause.\n4. Finally I **test** my predictions against the groups’ actual statements in the *Earth Negotiations Bulletin*, because coalitions sometimes split; the G77, for instance, holds both oil exporters and low-lying islands.\n**Result:** a short prediction table plus one sentence: “The fight will center on differentiation in (a) and finance in (c); the 40% figure is likely to be softened into ‘deep reductions’ before consensus is possible.”\n**Common mistake:** treating predictions as findings. The method gives expectations; the negotiation record tells you what happened.", label:"Example: predicting coalition positions on a draft"}
     ]},
-    {h:"The data gap", body:[
-      "Behind every global figure are national statistics, and many are thin. The UN report looks at the goals on gender equality, cities, climate action, and peace and justice. It says that for these, **fewer than one third** of indicators have enough trend data. Of 135 national statistical plans being implemented, only **80 were fully funded**, down from 95 the year before, and the aid cuts threaten more. This is the [[sdg-data-gap|SDG data gap]].",
-      "The gap matters most for the pledge to leave no one behind. National averages hide who is left out. So the framework calls for [[data-disaggregation|disaggregated data]]: by income, sex, age, race and ethnicity, migratory status, disability and location. Small groups are exactly where surveys are weakest.",
-      "Statistics are also political. Morten Jerven’s *Poor Numbers* (2013) showed that GDP estimates for many African countries rested on old base years and guesswork. As a result, he showed, a technical revision could move a country into a new income group overnight. Indicators also shape behavior. [[goodharts-law|Goodhart’s law]] warns that when a measure becomes a target, it stops being a good measure. Fukuda-Parr and others have shown how the choice of targets and indicators can narrow a goal. Goal 10 promises to reduce inequality. But its first target (10.1) and that target’s indicator track income growth of the poorest 40%, not the gap between the richest and the poorest."
-    ]},
-    {h:"Indices and rankings", body:[
-      "A composite index such as the SDSN’s [[sdg-index|SDG Index]] turns about a hundred indicators into one score per country. It rescales each indicator to 0–100 and averages them, with equal weight for each goal. Rankings are easy to report, which is why governments and media quote them.",
-      "Three cautions, all familiar from Unit 8’s discussion of soft power indices:",
-      {list:[
-        "**Weights are choices.** Equal weighting assumes a point of clean water matters as much as a point of press freedom.",
-        "**Averages hide trade-offs.** A country can score high overall while failing on climate and consumption. The SDSN reports exactly this pattern for its top-ranked countries on Goals 12–15.",
-        "**Borders hide spillovers.** Rich countries’ consumption can cause deforestation, emissions or unsafe work elsewhere. The SDSN’s separate [[international-spillovers|spillover index]] tries to capture this. The SDSN reports that rich countries, which top the main index, generate the lion’s share of the negative spillovers it records."
+    {h:"Paris 2015: the bottom-up design", body:[
+      "The [[paris-agreement|Paris Agreement]] (adopted December 2015; in force November 2016) aims to hold warming “well below 2 °C” and to pursue efforts to limit it to 1.5 °C. It also has goals on adaptation and on making finance flows consistent with low emissions.",
+      {table:[
+        ["","Kyoto Protocol (1997)","Paris Agreement (2015)"],
+        ["Who commits","Annex B industrialized countries","Every party"],
+        ["Targets","Negotiated, legally binding","Self-chosen [[nationally-determined-contribution|NDCs]]; the targets are not binding, the duties to submit, explain and report are"],
+        ["Differentiation","Fixed annexes","CBDR-RC “in the light of different national circumstances”"],
+        ["Raising ambition","Renegotiate the next period","A five-year cycle that should ratchet up"]
       ]},
-      {ex:"**Task.** See how a composite index is built, and how much its ranking depends on weights. Use two invented countries and three goals.\n\n1. **First I rescale one raw indicator to 0–100**, because indicators come in different units. Safe drinking water reaches 60% of people in Norland. If the index sets the lower bound at 20% and the target at 100%, the score is (60 − 20) ÷ (100 − 20) × 100 = **50**.\n2. **I do the same for every indicator.** Then I average them within each goal. Norland: water 50, schooling 80, climate 40. Southmark: water 70, schooling 60, climate 45.\n3. **Then I average the goals with equal weights**, as the SDG Index does. Norland: (50 + 80 + 40) ÷ 3 = 56.7. Southmark: (70 + 60 + 45) ÷ 3 = 58.3. Southmark ranks higher.\n4. **Now I test the weights.** If schooling counted twice as much as each other goal, Norland would score 62.5 and Southmark 58.75. The order flips.\n5. **Finally I write only what the ranking can carry.**\n\n**Finished sentence for a paper:** “Southmark ranks just above Norland on an equally weighted index (58.3 against 56.7). The order reverses if schooling is weighted more heavily. Both countries score lowest on climate action.”\n\n**Common mistake:** treating a small gap in rank as a real difference. Check how close the scores are and whether another reasonable weighting would change the order.", label:"Example: how weights can flip a ranking"}
+      "The phrase “in the light of different national circumstances” came from the US–China joint announcement of November 2014. That bilateral deal made Paris possible by softening the firewall without abolishing it.",
+      "The heart of Paris is a cycle, sometimes called the [[ratchet-mechanism|ratchet]]:",
+      {fig:'<svg viewBox="0 0 340 330"><defs><marker id="e4u17l2a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 Z"/></marker></defs><rect class="d-gold" x="90" y="10" width="160" height="66" rx="10" stroke-width="2"/><text x="170" y="34" text-anchor="middle">NDC submitted</text><text class="s" x="170" y="52" text-anchor="middle">every five years</text><text class="s" x="170" y="67" text-anchor="middle">(2020, 2025, 2030…)</text><rect class="d-soft" x="190" y="130" width="144" height="70" rx="10" stroke-width="2"/><text x="262" y="154" text-anchor="middle">Implement</text><text x="262" y="172" text-anchor="middle">and report</text><text class="s" x="262" y="190" text-anchor="middle">transparency rules</text><rect class="d-rose" x="90" y="254" width="160" height="66" rx="10" stroke-width="2"/><text x="170" y="278" text-anchor="middle">Global stocktake</text><text class="s" x="170" y="296" text-anchor="middle">2023, then 2028…</text><text class="s" x="170" y="311" text-anchor="middle">collective progress</text><rect class="d-sage" x="6" y="130" width="144" height="70" rx="10" stroke-width="2"/><text x="78" y="154" text-anchor="middle">Next NDC</text><text class="s" x="78" y="172" text-anchor="middle">a progression,</text><text class="s" x="78" y="188" text-anchor="middle">highest ambition</text><path class="d-ink" d="M232,78 Q262,98 262,126" fill="none" stroke-width="2" marker-end="url(#e4u17l2a)"/><path class="d-ink" d="M262,204 Q262,234 234,252" fill="none" stroke-width="2" marker-end="url(#e4u17l2a)"/><path class="d-ink" d="M106,252 Q78,234 78,204" fill="none" stroke-width="2" marker-end="url(#e4u17l2a)"/><path class="d-ink" d="M78,126 Q78,98 108,78" fill="none" stroke-width="2" marker-end="url(#e4u17l2a)"/></svg>', alt:"A cycle of four boxes joined by arrows. NDC submitted every five years (2020, 2025, 2030 and so on) leads to implement and report under transparency rules, which leads to the global stocktake (2023, then 2028) of collective progress, which leads to the next NDC, a progression reflecting highest possible ambition, which leads back to a new NDC.", cap:"The Paris cycle. Each party’s NDC should be a progression on the last (Article 4.3), informed by the stocktake (Article 14)."},
+      "Under the [[enhanced-transparency-framework|enhanced transparency framework]] (Article 13) parties report emissions and progress under common rules. The first [[global-stocktake|global stocktake]] concluded at COP28 in Dubai (2023). Its decision called on parties to contribute to tripling renewable energy capacity and doubling energy efficiency by 2030. It also called on them to contribute to “transitioning away from fossil fuels in energy systems”. Article 6 allows countries to trade emission reductions ([[article-6-carbon-markets|Article 6 carbon markets]]). Its rules were completed at COP29 in 2024. Japan’s Joint Crediting Mechanism is one example of trading under Article 6.2. It is a bilateral scheme with partner countries in Asia, Africa and Latin America.",
+      "Robert Falkner (*International Affairs*, 2016) called this a “new logic”. In his account, it combines universal participation through national pledges with ambition raised by transparency and peer pressure. Skeptics answer that the sum of pledges still falls far short (see below). Others, following William Nordhaus’s “Climate Clubs” (*American Economic Review*, 2015), argue that a small group of ambitious states imposing penalties on outsiders would do better than universal pledges. Such groups are called [[climate-club|climate clubs]] (see also [[club-governance]]).",
+      "Participation shifts. The United States left Paris again with effect from January 27, 2026. Its notice of withdrawal from the UNFCCC itself takes effect, under the Convention’s one-year rule, on February 27, 2027."
     ]},
-    {h:"Follow-up and review: the HLPF and voluntary reviews", body:[
-      "The 2030 Agenda has no enforcement, only **follow-up and review**. Its center is the [[hlpf|High-level Political Forum on Sustainable Development (HLPF)]], created in 2013 to replace the Commission on Sustainable Development. It meets every July under the Economic and Social Council. Every four years it also meets at summit level under the General Assembly (the SDG Summits of 2019 and 2023).",
-      "At each forum, governments present [[voluntary-national-review|voluntary national reviews (VNRs)]] of their progress. In 2026 (July 7–15), **36 countries** presented, and the forum reviewed Goals 6, 7, 9, 11 and 17 in depth. UN DESA counts **437 reviews since 2016** by 190 countries and the European Union.",
-      "Supporters see peer learning and a reason for ministries to talk to each other and to statisticians. Critics call it “soft” accountability: governments choose what to report, presentations are short, and no one is sanctioned. Civil society groups therefore publish their own “spotlight” or shadow reports, the same move that human rights NGOs make before treaty bodies (Unit 11)."
+    {h:"The IPCC: science that governments sign off", body:[
+      "The [[ipcc|Intergovernmental Panel on Climate Change]] (IPCC), set up in 1988 by the WMO and UNEP, does no new research. Volunteer authors assess published studies in three working groups (physical science; impacts and adaptation; mitigation). Each report has a Summary for Policymakers that government delegates approve line by line with the authors. So the summary is both scientific and diplomatic. Peter Haas’s idea of an [[epistemic-community|epistemic community]] (Unit 13) fits it well.",
+      "The Sixth Assessment Report (AR6, 2021–2023) concluded that it is “unequivocal” that human influence has warmed the atmosphere, ocean and land. Its 2018 special report on 1.5 °C helped make 1.5 °C the regime’s reference point. Its [[carbon-budget|carbon budget]] concept (how much more CO₂ can be emitted for a given chance of staying below a temperature limit) became a standard tool.",
+      "The seventh cycle (AR7) shows the politics. Governments failed six times between 2024 and October 2026 to agree when the working-group reports should be delivered. Many developed countries, small island states and least developed countries want them by 2028 to inform the second global stocktake. Saudi Arabia, India and Russia, among others, favor a later schedule. They argue that haste would harm rigor and the inclusion of Global South authors. The 65th session (Addis Ababa, October 2026) was suspended without agreement. When it resumed online in December 2026, governments agreed a budget but still not the timeline. A special report on cities is due in March 2027 and the AR7 Synthesis Report by late 2029."
     ]},
-    {h:"Localization: cities and regions", body:[
-      "Much of the agenda (water, transport, housing, waste) is delivered by local governments. [[sdg-localisation|SDG localization]] means adapting the goals to local plans and data. Its signature tool is the [[voluntary-local-review|voluntary local review (VLR)]], which has no official status but copies the VNR format.",
-      "The first VLRs were released in 2018 by three Japanese municipalities, **Kitakyushu, Toyama and Shimokawa**, and by **New York City**. UN DESA’s online collection now lists over 400. Japan’s Cabinet Office has selected “SDGs FutureCities” every year since fiscal 2018 to model local SDG strategies. India’s government think tank NITI Aayog has ranked all states and union territories in an SDG India Index since 2018. Cities in every region, from Bristol in the United Kingdom to Buenos Aires, have followed with their own reviews.",
-      "Supporters say local ownership makes the goals concrete. Critics warn of rebranding existing plans and of cherry-picking easy goals. They also warn of a gap between well-resourced cities and the many municipalities with no statisticians at all."
-    ]},
-    {h:"Example: reading one headline number", body:[
-      {ex:"“About 826 million people still live in extreme poverty.” (UN, *SDG Report 2026*)\n\n• **Which line?** Under $3.00 a day in 2021 purchasing-power-parity dollars, the World Bank line since June 2025 (Unit 15). An older line gives a different number.\n• **Which year?** 2026, so the UN calls it an estimate. Few countries have survey data that recent, so the figure is projected forward from older surveys.\n• **Which unit?** The world. Regional and national figures can move in the opposite direction.\n• **Who measured it?** The World Bank, as custodian agency, from national household surveys of varying age and quality.\n• **What does it hide?** Who is poor within countries, by gender, age, disability or location.", label:"Example"},
-      "Asking these five questions before quoting any SDG figure is the quickest way to sound like a graduate student rather than a press release. When the figure is a trend, add one more: is the change in percent or percentage points, and over how many years? {{growth-arithmetic}} (Unit 14) shows the calculations.",
-      {terms:["sdg-target","sdg-indicator","iaeg-sdgs","custodian-agency","indicator-tier","sdg-data-gap","data-disaggregation","goodharts-law","sdg-index","international-spillovers","hlpf","voluntary-national-review","sdg-localisation","voluntary-local-review"]}
+    {h:"1.5 °C: where the numbers stand (November 2026)", body:[
+      {table:[
+        ["Period","WMO (vs 1850–1900)","Copernicus ERA5"],
+        ["2024","1.55 °C ± 0.13 (record)","1.60 °C (record)"],
+        ["2025","1.43 °C","1.47 °C"],
+        ["Jan–Sep 2026","1.47 °C ± 0.13","—"]
+      ]},
+      "WMO’s update for COP31 (November 2026) expects 2026 to be one of the four warmest years on record and says 2015–2026 are the twelve warmest. Copernicus reported in January 2026 that 2023–2025 was the first three-year period to average more than 1.5 °C. It added that at the current rate the long-term 1.5 °C level “could be reached by the end of this decade”.",
+      {warn:"Datasets differ slightly, so always name the source and the year. And keep years and long-term averages apart: “2024 exceeded 1.5 °C” is correct; “2024 broke the Paris Agreement” is not."},
+      {ex:"**Task:** a news headline says: “The world has breached the Paris 1.5 °C limit.” Check it using Copernicus’s figures (ERA5, above 1850–1900).\n1. First I collect the **annual** figures and their source: 2023, about 1.48 °C; 2024, 1.60 °C; 2025, 1.47 °C.\n2. Next I compute the **three-year average**: (1.48 + 1.60 + 1.47) ÷ 3 ≈ **1.52 °C**. Copernicus reported that 2023–2025 was the first three-year period above 1.5 °C. So far the headline has support.\n3. Then I check **what Paris means** by 1.5 °C. The goal refers to long-term warming, which scientists measure over about twenty years, so that one hot year, or a few, from natural swings such as El Niño, do not count as crossing the limit.\n4. Then I find the **long-term estimate**. Copernicus put current long-term warming at about **1.4 °C** in January 2026, and said that at the current rate the 1.5 °C level could be reached by the end of this decade.\n5. Finally I write a sentence that is accurate and still alarming, if the evidence is alarming.\n**Result:** “According to Copernicus, 2024 was the first calendar year above 1.5 °C, and 2023–2025 the first three-year period to average above it (about 1.52 °C). Long-term warming, which is what the Paris goal refers to, was about 1.4 °C at the start of 2026, and could reach 1.5 °C by around 2030 at the current rate.”\n**Common mistake:** mixing short and long averages. “2024 exceeded 1.5 °C” is correct; “the world breached the Paris limit in 2024” confuses a single year with the long-term level.", label:"Example: has the world passed 1.5 °C?"},
+      "Looking forward, UNEP’s *Emissions Gap Report 2026* (October 2026) projects about 2.6–2.7 °C of warming this century if current NDCs are fully delivered. Under current policies it projects about 2.8 °C. The report says the chance of holding warming below 1.5 °C with no or limited [[temperature-overshoot|overshoot]] is gone. Many countries have [[net-zero|net-zero]] targets for mid-century. The gap between those long-term targets and near-term action is a standard seminar topic.",
+      {terms:["unfccc","cbdr-rc","annex-i-parties","kyoto-protocol","clean-development-mechanism","g77-and-china","basic-group","climate-club","pledge-and-review","ratchet-mechanism","enhanced-transparency-framework","global-stocktake","article-6-carbon-markets","ipcc","carbon-budget","temperature-overshoot","net-zero"]}
     ]}
    ],
    try:[
-    {id:"e4u17-l2-x1", type:"order", q:"Put the chain from household to headline in order.", items:[
-      {t:"A household survey records income, food and water use", why:"Most social indicators start with surveys, censuses or administrative records."},
-      {t:"The national statistics office compiles and validates the data", why:"National systems are the primary producers."},
-      {t:"A custodian agency applies the agreed method and builds comparable series", why:"For example, FAO for undernourishment."},
-      {t:"The figures enter the global SDG database", why:"The UN Statistics Division hosts it."},
-      {t:"The UN SDG Report states how many targets are on track", why:"The global aggregate is the last step, and every weakness upstream carries into it."}
+    {id:"e4u17-l2-x1", type:"match", q:"Match each text to its defining feature.", pairs:[
+      ["UNFCCC (1992)","Objective of avoiding dangerous interference with the climate system. Annexes of countries","The framework convention set goals and institutions."],
+      ["Kyoto Protocol (1997)","Binding emission targets for industrialized countries only","Annex B targets for 2008–2012."],
+      ["Copenhagen Accord (2009)","Leaders’ text of which the COP only “took note”","Some parties objected, so it was not adopted by consensus."],
+      ["Paris Agreement (2015)","Every party submits a nationally determined contribution every five years","The bottom-up design."],
+      ["First global stocktake decision (2023)","Call to contribute to transitioning away from fossil fuels in energy systems","COP28, Dubai."]
     ]},
-    {id:"e4u17-l2-x2", type:"number", q:"In the UN’s 2026 assessment of 139 targets, 15% were on track or met and 21% showed moderate progress. Roughly how many **targets** is that combined? (Round to the nearest whole target.)", answer:50, tol:1, unit:"targets", why:"15% + 21% = 36%. 36% of 139 = 0.36 × 139 = 50.04, so about 50 targets. The rest, about 89, were marginal, stagnant or regressing.", wrongs:[
-      {v:36, tol:0, why:"36 is the percentage, not the number of targets. Multiply 0.36 by 139."},
-      {v:21, tol:0, why:"That uses only the 15% on track (15% of 139 ≈ 21). Add the 21% with moderate progress."},
-      {v:61, tol:1, why:"That would be 36% of 169, all targets. The UN assessed only the 139 with enough trend data."}
-    ], hint2:"Add the two percentages, then multiply by 139."},
-    {id:"e4u17-l2-x3", type:"mcq", q:"A newspaper says: “The UN says 15% of SDG targets are on track; a think tank says 16%. The two reports confirm each other.” What is the best correction?", options:[
-      {t:"They measure different things in different ways", ok:true, why:"Right. The UN assesses global trends target by target; the SDSN projects country-level progress with its own index, so similar figures are partly coincidence. Always check the unit (world or country), the method and the denominator before comparing figures."},
-      {t:"The SDSN report is unreliable because it is not from the UN", why:"Independence is not unreliability; the point is that the methods differ, not that one is wrong."},
-      {t:"The UN figure is 36%, so the newspaper is wrong", why:"36% includes targets with moderate progress; 15% on track or met is also correct. The real issue is comparability."},
-      {t:"Both reports measure the same 169 targets in the same way", why:"The UN assessed only 139 targets with trend data, and the SDSN uses a country index."}
+    {id:"e4u17-l2-x2", type:"mcq", q:"Why is the Copenhagen Accord often described as a turning point, despite the conference’s reputation as a failure?", options:[
+      {t:"It brought in pledges from developing countries too", ok:true, why:"Right: pledges from developed and developing countries alike, the approach Paris later formalized. Bodansky and others see it as the move from top-down targets to pledge and review."},
+      {t:"It was adopted unanimously as a binding treaty text", why:"The COP only took note of it; it was neither adopted by consensus nor binding."},
+      {t:"It created the IPCC", why:"The IPCC dates from 1988."},
+      {t:"It set binding targets for China and India", why:"No such targets were set; pledges were voluntary."}
     ]},
-    {id:"e4u17-l2-x4", type:"match", q:"Match each term to its meaning.", pairs:[
-      ["Custodian agency","The international agency that sets how an indicator is measured and collects comparable data","For example, WHO and UNICEF for drinking water."],
-      ["Tier II indicator","An agreed method exists, but countries do not produce the data regularly","Tier I also requires regular data for at least half of countries and people."],
-      ["Data disaggregation","Breaking figures down by sex, age, income, disability, location and other groups","Needed to see who is left behind."],
-      ["Voluntary local review","A city’s or region’s self-assessment of SDG progress, with no official status","First released in 2018 by Kitakyushu, Toyama, Shimokawa and New York City."],
-      ["Spillover","Effects of one country’s actions, such as consumption, on other countries’ ability to meet the goals","Measured separately by the SDSN."]
+    {id:"e4u17-l2-x3", type:"sort", q:"Does each feature belong to the Kyoto Protocol design or the Paris design?", buckets:["Kyoto Protocol","Paris Agreement"], items:[
+      {t:"Targets negotiated internationally and legally binding", b:0, why:"The Kyoto Protocol’s Annex B targets were binding commitments."},
+      {t:"Each party decides its own contribution", b:1, why:"NDCs are nationally determined."},
+      {t:"Only industrialized countries had emission targets", b:0, why:"Developing countries had no Kyoto Protocol targets."},
+      {t:"A collective stocktake every five years", b:1, why:"Article 14 of Paris."},
+      {t:"Differentiation by fixed annexes", b:0, why:"The Kyoto Protocol kept the Convention’s annex firewall."},
+      {t:"Differentiation “in the light of different national circumstances”", b:1, why:"Paris’s softened formula, from the 2014 US–China announcement."}
     ]},
-    {id:"e4u17-l2-x5", type:"sort", q:"Is each statement a **strength** that supporters claim for the VNR and HLPF system, or a **weakness** that critics point to?", buckets:["Strength claimed by supporters","Weakness raised by critics"], items:[
-      {t:"Preparing a review makes ministries and statisticians work together", b:0, why:"A common finding: the process itself builds coordination."},
-      {t:"Governments choose what to report and what to leave out", b:1, why:"Self-reporting invites selective, positive accounts."},
-      {t:"Countries learn from each other’s policies in an open forum", b:0, why:"Peer learning is the stated purpose."},
-      {t:"No one is sanctioned for going backward", b:1, why:"Accountability is soft; that is why shadow reports exist."},
-      {t:"Civil society can comment and publish shadow reports", b:0, why:"Openness to non-state actors is a claimed strength."},
-      {t:"Presentations are short and the questions are rarely hard", b:1, why:"A common critique of the forum’s format."}
+    {id:"e4u17-l2-x4", type:"order", q:"Put the Paris cycle in order, starting with a party’s NDC.", items:[
+      {t:"A party submits its NDC", why:"Every five years each party communicates a contribution."},
+      {t:"It implements policies and reports progress under the transparency framework", why:"Article 13 reporting shows what is actually happening."},
+      {t:"The global stocktake assesses collective progress", why:"Article 14: the first concluded in 2023."},
+      {t:"The party submits a new NDC, informed by the stocktake, that should be a progression", why:"Articles 4.3 and 4.9: the ratchet."}
     ]},
-    {id:"e4u17-l2-x6", type:"mcq", q:"Mei’s country ranks fifth in the SDG Index. Which question would most improve her seminar paper?", options:[
-      {t:"How does it score on spillovers and Goals 12–15?", ok:true, why:"Right. A high average can hide poor performance on consumption and climate and harm abroad; she could also test how sensitive the rank is to the weights."},
-      {t:"Which country ranked first?", why:"The rank of others says nothing about the strengths and weaknesses behind her country’s score."},
-      {t:"Has the government publicized the ranking abroad?", why:"Publicity is about politics, not about what the index measures."},
-      {t:"Is the index produced every year?", why:"Frequency matters less than what the index includes and how it weights it."}
+    {id:"e4u17-l2-x5", type:"number", q:"Invented figures for practice: suppose the remaining carbon budget for a temperature goal were 120 billion tonnes of CO₂, and the world emitted 40 billion tonnes a year at a constant rate. How many **years** would the budget last?", answer:3, tol:0, unit:"years", why:"120 ÷ 40 = 3 years. The point of the carbon budget idea is that cumulative emissions, not the rate in any one year, set the warming, so a fixed budget is used up faster the higher annual emissions stay.", wrongs:[
+      {v:80, tol:0, why:"That is 120 − 40, the budget left after one year, not the number of years."},
+      {v:0.33, tol:0.01, why:"That is 40 ÷ 120: the share of the budget used each year. Invert it to get years."},
+      {v:160, tol:0, why:"That adds the two numbers; budgets are divided by the annual rate."}
     ]},
-    {id:"e4u17-l2-x7", type:"spot", q:"A ministry press release. Tap each claim that is **wrong or misleading**.", ask:"wrong or misleading", parts:[
-      {t:"Our voluntary national review, presented at the HLPF in July, shows our progress on the SDGs.", flag:false, why:"Fine as a description of what a VNR is."},
+    {id:"e4u17-l2-x6", type:"mcq", q:"Mei is writing about why the IPCC could not agree its AR7 timeline. Which summary is accurate and neutral?", options:[
+      {t:"Many wanted reports by 2028; others, including India and Russia, wanted later ones, citing rigor", ok:true, why:"Right. Many developed and vulnerable countries wanted reports by 2028 to inform the second global stocktake. Some governments favored a later schedule, citing scientific rigor and inclusiveness. They included Saudi Arabia, India and Russia. The answer gives both positions and reasons without endorsing either."},
+      {t:"Scientists refused to write the reports on time", why:"The disagreement was among governments in the plenary, not a refusal by authors."},
+      {t:"All governments agreed but the budget ran out", why:"Funding pressures exist, but the core problem was the lack of consensus on the timeline."},
+      {t:"Oil-producing states blocked the reports because their governments reject the science of climate change", why:"That attributes motives rather than reporting stated positions; a neutral summary says what each side argues."}
+    ]},
+    {id:"e4u17-l2-x7", type:"spot", q:"A news paragraph about climate figures. Tap each sentence that is **wrong or misleading**.", ask:"is wrong or misleading", parts:[
+      {t:"WMO estimates that 2024 was about 1.55 °C warmer than the 1850–1900 average.", flag:false, why:"Correct, with an uncertainty of ± 0.13 °C."},
       " ",
-      {t:"The UN has certified that we are fully on track on all 17 goals.", flag:true, why:"Misleading: the UN does not certify countries; VNRs are self-assessments."},
+      {t:"That means the Paris Agreement’s 1.5 °C goal was officially breached in 2024.", flag:true, why:"Misleading. The Paris goal refers to long-term warming averaged over about two decades; a single year above 1.5 °C does not by itself breach it."},
       " ",
-      {t:"Our national average poverty rate fell, so no group has been left behind.", flag:true, why:"Wrong inference: averages can fall while some groups fall behind. That is why disaggregated data are needed."},
+      {t:"Copernicus reported that 2023–2025 was the first three-year period to average above 1.5 °C.", flag:false, why:"Correct, per its January 2026 release."},
       " ",
-      {t:"We report on the indicators for which we have data and list the gaps.", flag:false, why:"Good practice: transparency about data gaps."},
+      {t:"The IPCC itself carries out the temperature measurements each year.", flag:true, why:"Wrong. The IPCC assesses published research; annual temperature figures come from datasets such as those combined by WMO, including Copernicus ERA5."},
       " ",
-      {t:"Our rise in an SDG index proves our new policy worked.", flag:true, why:"An index rise can come from data revisions, other policies or other countries’ changes: the attribution problem."}
+      {t:"WMO expects 2026 to be one of the four warmest years on record.", flag:false, why:"Correct, per its November 2026 update."}
     ]},
-    {id:"e4u17-l2-x8", type:"explain", q:"A newspaper says Country A is “more sustainable” than Country B because it ranks two places higher on the SDG Index. Explain why you should be careful with this claim, and what you would check.", size:"3–5 sentences", hint:"Think about how the index is built: rescaling, weights and averages.", model:"The SDG Index rescales about a hundred indicators to 0–100 and averages them, with equal weight for each goal. But weights are choices. Equal weighting assumes a point of clean water matters as much as a point of press freedom. Another reasonable weighting can flip the order of two close countries. Averages also hide trade-offs. A country can score high overall while failing on climate and consumption, as the SDSN reports for its own top-ranked countries. Borders also hide spillovers, such as harm caused abroad by rich countries’ consumption. So I would check how close the scores are and look at the separate goals.", points:["Explains that the index averages rescaled indicators", "Says the weights are a choice that can change the ranking", "Says an average can hide poor scores on some goals", "Mentions spillovers that a country’s own score leaves out", "Says what to check, such as the score gap or the separate goals"]}
+    {id:"e4u17-l2-x8", type:"explain", q:"Compare the Kyoto Protocol’s top-down design with the Paris Agreement’s bottom-up design. Why did the change make it possible for every country to take part, and what do skeptics say about the result?", size:"3–5 sentences", hint:"Who had to commit under each treaty, and who chose the targets?", model:"The Kyoto Protocol gave negotiated, legally binding targets only to the industrialized countries in its Annex B, following the Convention’s firewall between developed and developing countries. The US Senate opposed any treaty without commitments from developing countries, and the United States never ratified. Paris asks every party to set its own target, a nationally determined contribution. The targets are not binding, but the duties to submit, explain and report are, and a five-year cycle with a global stocktake should ratchet ambition up. Self-chosen pledges let everyone join. Skeptics answer that the pledges still fall far short: UNEP projects about 2.6–2.7 °C of warming even if current NDCs are delivered.", points:["Says the Kyoto Protocol set binding, negotiated targets for industrialized countries only", "Says Paris has every party set its own target (NDC)", "Notes that NDC targets are not binding, but submitting and reporting are", "Explains the five-year cycle or ratchet meant to raise ambition", "Gives the skeptics’ point that the sum of pledges falls short"]}
    ],
    apply:{
-    intro:"Work with the real reports and databases. All are free; none needs an account.",
+    intro:"Read primary documents of the climate regime. All are free online.",
     tasks:[
-     {t:"Two reports, one goal", how:[
-       "Choose one goal. Read its chapter in the UN *SDG Report 2026* and its global or regional dashboard in the *Sustainable Development Report 2026*.",
-       "Note each report’s headline for that goal, its indicators, its years and its method.",
-       "Write three sentences on why they agree or differ."
-     ], write:"Goal… UN report says… SDSN report says… Why they differ…"},
-     {t:"Read one VNR or VLR", how:[
-       "Open the HLPF website’s list of voluntary national reviews, or UN DESA’s collection of voluntary local reviews. Pick a country or city outside your own region.",
-       "Read the main messages or summary.",
-       "List what it measures, what data it admits are missing, and one claim you would want to check."
-     ], write:"Country or city… What it measures… Data gaps it admits… A claim to check…"},
+     {t:"Read one NDC", how:[
+       "Open the UNFCCC’s NDC Registry and choose the latest NDC of a country outside your own region (for example Indonesia, Kenya, Chile, Viet Nam or Fiji).",
+       "Record these items: target type (absolute, intensity, below business-as-usual), base or reference year, target year, conditional and unconditional parts, sectors covered, adaptation section, finance needs.",
+       "Write two sentences on how it reflects “different national circumstances”."
+     ], write:"Country and date… Target type… Base year… Target year… Conditional part… Sectors… Adaptation… Finance needs… National circumstances…"},
+     {t:"From science to summary", how:[
+       "Open the IPCC AR6 Synthesis Report Summary for Policymakers and read the bold headline statements of section A.",
+       "Find one news article that reports the IPCC. Compare one claim in it with the matching headline statement.",
+       "Note any difference in wording, certainty or emphasis."
+     ], write:"Headline statement… What the article says… Difference… Why it might matter…"},
      {t:"Seminar questions", how:[
        "Choose one and write 150–250 words with a position and a counter-argument.",
-       "1. Is soft accountability through the HLPF a weakness, or the only realistic option for a universal agenda?",
-       "2. Do indicators distort the goals they measure? Use one target as an example.",
-       "3. Should rich countries be ranked on their spillovers as well as their domestic progress?"
-     ], write:"My question… My position… Evidence… Counter-argument…"}
+       "1. Was the shift from the Kyoto Protocol’s binding targets to Paris’s pledges a necessary compromise or a loss of ambition?",
+       "2. Is CBDR-RC still a fair basis for differentiation in a world where some developing countries are among the largest emitters?",
+       "3. Should the IPCC’s schedule follow the needs of the global stocktake, or should science set its own pace?"
+     ], write:"My question… My position… Evidence… Counter-argument… My reply…"}
     ],
-    proof:"Notes comparing two reports on one goal, a short critical reading of one VNR or VLR, and a seminar paragraph with a counter-argument."
+    proof:"Notes on one country’s NDC, a comparison of an IPCC headline statement with its news coverage, and a seminar paragraph with a counter-argument."
    },
    read:[
-    {book:"sdgr26", where:"The progress chart and the “Note to the reader” on data and methods", note:"How the UN assesses targets, and what it says about data gaps."},
-    {book:"sdr26", where:"Part 2 “The SDG Index and Dashboards” and the Methodology section", note:"How the SDSN builds its index, weights and spillover measures."},
-    {book:"datafem", where:"Chapter 1, “The Power Chapter”", note:"Background on who collects data and whose lives go uncounted."}
+    {book:"pilmpa", where:"Chapter 17 “International Climate Change Law”", note:"Read after this lesson: the legal design of the UNFCCC, the Kyoto Protocol and Paris, from several perspectives."},
+    {book:"ipccsyr", where:"Summary for Policymakers, section A “Current Status and Trends”", note:"The approved headline findings on observed warming and its causes."},
+    {book:"eir", where:"Chapter 15 “The Environment” (Raul Pacheco-Vega)", note:"Background on how environmental regimes are negotiated."}
    ]
   },
   /* ===================== LESSON 3 ===================== */
-  {id:"e4u17-l3", title:"Gender and development: from WID to GAD, care and microfinance", minutes:65,
-   hook:{q:"In 2018 the International Labour Organization estimated how much **unpaid** care work (cooking, cleaning, looking after children and older people) is done worldwide each day. Roughly how many hours?", options:["About 1.6 billion hours","About 16.4 billion hours","About 164 billion hours","About 4 billion hours"], answer:1, reveal:"**About 16.4 billion hours a day**, based on time-use data from 64 countries, with women doing **76.2%** of it, more than three times as much as men. Valued at an hourly minimum wage, the ILO put it at about 9% of global GDP, yet GDP does not count it. Making that kind of work visible is one thread of this lesson, which follows how development thinking learned to see gender."},
+  {id:"e4u17-l3", title:"Climate justice, finance and the law", minutes:60,
+   hook:{q:"On July 23, 2025, the International Court of Justice gave its advisory opinion on states’ obligations in respect of climate change. How did the judges divide on its main conclusions?", options:["They were unanimous","9 votes to 6","12 votes to 3","There was no vote: the Court declined to answer"], answer:0, reveal:"**Unanimous.** The request came from the UN General Assembly in 2023. Law students from Pacific island countries had begun a campaign for it in 2019, and Vanuatu’s government took it up. The opinion is not binding, but a unanimous statement of the law by the world court carries great weight. This lesson covers who should pay for climate change, how climate finance and loss and damage evolved, and what the Court actually said."},
    goals:[
-     "Distinguish Women in Development (WID), Women and Development (WAD) and Gender and Development (GAD), with their key thinkers",
-     "Use Molyneux’s and Moser’s distinction between practical and strategic gender needs",
-     "Apply Kabeer’s framework of resources, agency and achievements to a real case",
-     "Explain why unpaid care work matters for development and how the SDGs address it",
-     "Weigh the evidence on microfinance, including the 2015 randomized evaluations"
+     "Distinguish four views of responsibility: historical, current, per-person and consumption-based. Distinguish the principles built on them",
+     "Trace climate finance from the 100 billion dollar goal to the New Collective Quantified Goal and the COP30 outcome",
+     "Explain how loss and damage moved from taboo to a fund, and the debate over compensation",
+     "Describe the diplomacy of small island states, especially in the Pacific",
+     "Summarize what the ICJ’s 2025 advisory opinion says, and what it does not say"
    ],
    learn:[
-    {h:"Women in Development: making women visible", body:[
-      {lead:"A 1960s farm project trains men to use new seeds and tools. In the region, most of the farming is done by women. What happens?"},
-      "That was the pattern the Danish economist {{wid-wad-gad|Ester Boserup}} documented in *Woman’s Role in Economic Development* (1970). Colonial administrators and development planners, she argued, assumed that men were the farmers. So they gave men the land titles, training and technology. In her account, modernization therefore often lowered women’s status, especially in parts of Africa where women grew much of the food.",
-      "Her book helped launch [[women-in-development|Women in Development (WID)]]. In the 1970s donors created WID offices. The UN held its first world conference on women in Mexico City (1975) and declared a Decade for Women (1976–1985). WID’s argument was largely about **efficiency**. Development fails if it ignores half the workforce, WID argued, so bring women in through projects for income, credit and skills.",
-      "Critics answered that WID added women to a model it never questioned. They said “women’s projects” often became small side-activities with too little money."
-    ]},
-    {h:"From WAD to GAD: gender relations and power", body:[
-      "Two responses followed. [[women-and-development|Women and Development (WAD)]], influenced by Marxist feminism, argued that women had always been integrated into development, but on unequal terms. In this view, they were cheap labor in a global economy that also exploited poor men. In 1984 women researchers and activists from the Global South founded DAWN (Development Alternatives with Women for a New Era). Gita Sen and Caren Grown’s *Development, Crises, and Alternative Visions* (1987) set out its view from the South.",
-      "[[gender-and-development|Gender and Development (GAD)]], from the 1980s, shifted attention from women to **gender relations**. These are the power between women and men in households, markets and states, and the ways institutions reproduce it. Maxine Molyneux (*Feminist Studies*, 1985), writing on Nicaragua, distinguished practical from strategic gender interests. Caroline Moser (*World Development*, 1989) turned this into a planning tool of [[practical-strategic-gender-needs|practical and strategic gender needs]]:",
+    {h:"Whose emissions?", body:[
+      {lead:"Ask “who caused climate change?” and you get different answers depending on what you count."},
+      "Four ways of counting compete. **Cumulative** emissions since the industrial revolution point to the United States and Europe, because CO₂ stays in the atmosphere for centuries. **Current annual** emissions point to China, today’s largest emitter, followed by the United States and India. **Per person**, emissions in many African and South Asian countries are a small fraction of those in North America, the Gulf or Australia. **Consumption-based** accounts move emissions from the country that makes goods to the country that buys them.",
+      {ex:"**Task:** compare two fictional countries’ responsibility for emissions using the four ways of counting.\n• Norland: 10 million people; emits 150 million tonnes (Mt) of CO₂ a year; 12,000 Mt emitted since 1850; its consumption-based emissions, including goods it imports, are 180 Mt.\n• Sudmark: 200 million people; emits 600 Mt a year; 9,000 Mt since 1850; consumption-based emissions 520 Mt, because it exports manufactured goods.\n1. First I rank by **current annual** emissions: Sudmark (600) is four times Norland (150). A news story would call Sudmark the bigger polluter.\n2. Next I compute **per person**: Norland 150 ÷ 10 = **15 tonnes**; Sudmark 600 ÷ 200 = **3 tonnes**. The ranking flips: each Norlander emits five times as much.\n3. Then **cumulative**: Norland 12,000 Mt against Sudmark’s 9,000. Norland has added more of the CO₂ now in the atmosphere, although it is twenty times smaller.\n4. Then **consumption-based**: Norland’s 180 Mt is more than it produces, so part of its footprint is made in other countries; Sudmark’s 520 Mt is less, because some of its emissions make goods for others. Per person, that is 18 tonnes against 2.6.\n5. Finally I link each count to a **principle**. Annual totals fit an “ability to act now” view; per person and consumption fit equality arguments; cumulative fits [[historical-responsibility|historical responsibility]] and polluter pays.\n**Result:** “Sudmark emits more today, but Norland emits five times more per person, has emitted more in total since 1850 and consumes more than it produces. Each government will prefer the count that favors it, so a fair paper reports all four and says which principle each serves.”\n**Common mistake:** presenting one count as ‘the facts’. Choosing the count is already a moral argument.", label:"Example: one problem, four counts (invented figures)"},
+      "These numbers carry moral arguments. In 1991 Anil Agarwal and Sunita Narain of India’s Centre for Science and Environment published *Global Warming in an Unequal World: A Case of Environmental Colonialism*. They attacked a US research institute’s ranking for treating a poor farmer’s methane like a rich commuter’s CO₂. Henry Shue (1993) drew the line between **subsistence** emissions and **luxury** emissions.",
       {table:[
-        ["","Practical gender needs","Strategic gender needs"],
-        ["What","Needs arising from women’s current roles","Needs to change the unequal relations themselves"],
-        ["Examples","Water closer to home; a health clinic; a child-care center","Land rights in women’s names; laws against violence; equal pay; a say in decisions"],
-        ["Risk","Can fix women’s burdens in place","Contested, slower, politically harder"]
+        ["Principle","Who should pay","Main objection"],
+        ["[[polluter-pays-principle|Polluter pays]] / [[historical-responsibility|historical responsibility]]","Those who emitted most","People long dead did not know the harm (“excusable ignorance”)"],
+        ["Beneficiary pays","Those who gained from past emissions, knowingly or not","Hard to measure benefits"],
+        ["Ability to pay","Those with most resources","Ignores who caused the problem"]
       ]},
-      {ex:"**Task.** Use Moser’s tool to classify four SDG targets, working from their own words.\n\n1. **First I decide what to look for**: does the target ease a burden women carry now, or change the relations that create the burden? I classify by effect, not by topic.\n2. **Target 6.2** (sanitation for all, “paying special attention to the needs of women and girls”). It makes daily life safer and easier without changing who holds power. **Practical.**\n3. **Target 5.a** (reforms to give women “equal rights to economic resources, as well as access to ownership and control over land”). It changes who owns things, and so who can bargain. **Strategic.**\n4. **Target 5.5** (women’s “full and effective participation and equal opportunities for leadership at all levels of decision-making”). It changes who decides. **Strategic.**\n5. **Target 5.4** (unpaid care recognized through “public services, infrastructure and social protection” and “shared responsibility within the household”). The first half eases the burden; the second asks others to share it. **Both.**\n6. **Finally I add Moser’s warning**, because the point of the tool is consequences, not labels.\n\n**Finished paragraph:** “Goal 5 mixes practical and strategic targets. Sanitation (6.2) meets a practical need; land rights (5.a) and decision-making (5.5) address strategic ones. Target 5.4 does both, but its qualifier ‘as nationally appropriate’ lets a government stop at the practical half.”\n\n**Common mistake:** sorting by topic (“water is practical”). A water committee where women hold half the seats also serves a strategic interest.", label:"Example: practical or strategic?"},
-      "The Beijing Platform for Action (1995) made [[gender-mainstreaming|gender mainstreaming]] official policy: checking how every policy affects women and men, and not only women’s projects. Critics later warned that mainstreaming can become box-ticking. Gender appears everywhere in reports but nowhere in budgets."
+      "Simon Caney and others combine these principles. [[climate-justice|Climate justice]] also has procedural and generational sides: who decides, and what is owed to people not yet born."
     ]},
-    {h:"Empowerment: Kabeer’s framework", body:[
-      "“Empowerment” became a buzzword. {{naila-kabeer|Naila Kabeer}} gave it analytical shape in “Resources, Agency, Achievements: Reflections on the Measurement of Women’s Empowerment” (*Development and Change*, 1999). She defined [[womens-empowerment|empowerment]] as the expansion of people’s ability to make **strategic life choices** in a context where this ability was previously denied. Choices about marriage, work, children and movement count; choosing between two brands of soap does not.",
-      {fig:'<svg viewBox="0 0 340 352"><defs><marker id="e4u17l3a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 Z"/></marker></defs><rect class="d-lup" x="60" y="10" width="220" height="80" rx="10" stroke-width="2"/><text x="170" y="36" text-anchor="middle">Resources</text><text class="s" x="170" y="56" text-anchor="middle">preconditions: land, income,</text><text class="s" x="170" y="72" text-anchor="middle">education, networks</text><rect class="d-gold" x="60" y="130" width="220" height="80" rx="10" stroke-width="2"/><text x="170" y="156" text-anchor="middle">Agency</text><text class="s" x="170" y="176" text-anchor="middle">process: deciding, bargaining,</text><text class="s" x="170" y="192" text-anchor="middle">resisting, acting together</text><rect class="d-sage" x="60" y="250" width="220" height="80" rx="10" stroke-width="2"/><text x="170" y="276" text-anchor="middle">Achievements</text><text class="s" x="170" y="296" text-anchor="middle">outcomes: well-being,</text><text class="s" x="170" y="312" text-anchor="middle">voice, valued ways of living</text><path class="d-ink" d="M170,92 V126" stroke-width="2" marker-end="url(#e4u17l3a)"/><path class="d-ink" d="M170,212 V246" stroke-width="2" marker-end="url(#e4u17l3a)"/><path class="d-ink" d="M282,290 C324,290 324,50 286,50" stroke-width="2" fill="none" marker-end="url(#e4u17l3a)"/><text class="s" x="20" y="344">Outcomes can become new resources</text></svg>', alt:"Three boxes from top to bottom joined by arrows. Resources: preconditions such as land, income, education and networks. Agency: the process of deciding, bargaining, resisting and acting together. Achievements: outcomes such as well-being, voice and valued ways of living. A curved arrow runs from achievements back up to resources, labeled: outcomes can become new resources.", cap:"Kabeer’s three dimensions. A resource only empowers if it feeds agency, and only achievements show whether it did."}
-      ,"The framework warns against easy indicators. A loan in a woman’s name is a resource, but if her husband controls it, agency has not changed. A survey answer such as “I decide on household purchases” means different things in different places. Kabeer later criticized the MDG gender goal on these grounds (*Gender & Development*, 2005). In her view, school enrollment, wage jobs and parliamentary seats are resources and achievements, but they say little about agency.",
-      {ex:"**Task.** Code this invented field note with Kabeer’s three dimensions: “Rehana, 34, took a small loan from a women’s savings group last year. Her husband used it to buy a second-hand rickshaw. She repays from his earnings and from selling eggs. She now goes to the group’s weekly meeting, and neighbors ask her advice.”\n\n1. **First I list the resources**, because they are the easiest part to see: the loan, membership of the group, her egg income.\n2. **Then I ask who decided**, because that is where agency shows. Her husband chose how to use the loan, so her control over money did not grow. But she now speaks in a new space, the group, and others ask her views.\n3. **Next I look for achievements.** The loan is being repaid and the household owns a rickshaw. The note says nothing about her well-being or her say over spending.\n4. **I check the links between the dimensions.** A resource only empowers if it feeds agency. Here the loan did not; the group may have.\n5. **Finally I name the missing evidence**: who controls the rickshaw income, and whether she wanted the loan.\n\n**Coded result:**\n• Resources: loan (controlled by husband); group membership; egg income.\n• Agency: low over the loan; some new voice through the group.\n• Achievements: unclear; repayment is not well-being.\n\n**Finished sentence:** “On this evidence the loan was a resource her husband controlled, so it did little for Rehana’s agency over money; the group seems to have widened her voice. Asking Rehana herself would test this reading. Kabeer (2001) did this with women borrowers in Bangladesh.”\n\n**Common mistake:** treating a high repayment rate, or a loan in a woman’s name, as proof of empowerment.", label:"Example: coding a case with Kabeer’s framework"}
+    {h:"Climate finance: from 100 billion to the NCQG", body:[
+      "Under the UNFCCC and Article 9 of Paris, developed countries are to provide finance to developing countries. At Copenhagen (2009) they set a goal of mobilizing 100 billion US dollars a year by 2020. The OECD reported that they first met it in 2022, two years late, with 115.9 billion dollars provided and mobilized. Critics, including NGOs such as Oxfam, argue that counting loans at face value overstates the real effort. Donors reply that loans from development banks are a legitimate and efficient tool.",
+      "At COP29 in Baku (November 2024) parties agreed the [[new-collective-quantified-goal|New Collective Quantified Goal]] (NCQG). Under it, developed countries are “taking the lead” in mobilizing **at least 300 billion dollars a year by 2035** for developing countries, from many sources, public and private. A wider call asks all actors to scale up finance to at least 1.3 trillion dollars a year by 2035. India’s delegate objected strongly in the closing plenary. Several developing-country groups called the sum far too low, while developed countries called it a realistic floor.",
+      {fig:'<svg viewBox="0 0 340 300"><text x="10" y="24">Finance goals for developing countries</text><text class="s" x="10" y="42">(US dollars a year; bars drawn to scale)</text><rect class="d-soft" x="10" y="80" width="23" height="28" stroke-width="2"/><text x="42" y="99">100 billion by 2020</text><text class="s" x="10" y="70">Copenhagen goal (2009)</text><text class="s" x="42" y="122">OECD: first met in 2022</text><rect class="d-gold" x="10" y="160" width="69" height="28" stroke-width="2"/><text x="88" y="179">at least 300 billion</text><text class="s" x="10" y="150">NCQG (COP29, 2024)</text><text class="s" x="88" y="202">by 2035; developed countries</text><text class="s" x="88" y="218">take the lead</text><rect class="d-sage" x="10" y="250" width="300" height="28" stroke-width="2"/><text x="160" y="269" text-anchor="middle">1.3 trillion by 2035</text><text class="s" x="10" y="240">Call to all actors, public and private</text><text class="s" x="10" y="294">Each bar’s length matches its dollar value.</text></svg>', alt:"Three horizontal bars drawn to scale. A short bar for the Copenhagen goal of 100 billion dollars a year by 2020, first met in 2022 according to the OECD. A bar three times longer for the COP29 goal of at least 300 billion dollars a year by 2035, with developed countries taking the lead. A long bar for the call to all actors, public and private, to reach 1.3 trillion dollars a year by 2035.", cap:"The step from 100 billion to 300 billion is threefold in nominal terms; inflation means the real increase is smaller."},
+      "COP30 in Belém (November 2025) added a call for efforts to at least triple [[adaptation-finance|adaptation finance]] by 2035, without stating a baseline. It also adopted voluntary indicators for the [[global-goal-on-adaptation|global goal on adaptation]]. Finance debates now run through other bodies too. They include reform of multilateral development banks, debt relief and [[debt-swap|debt-for-nature or debt-for-climate swaps]]. They also include [[climate-resilient-debt-clause|climate-resilient debt clauses]] that pause repayments after a disaster (Unit 15), and reform campaigns such as Barbados’s Bridgetown Initiative (Unit 13). Who counts as a contributor is itself disputed. Some developed countries want large emerging economies such as China to join the donor base. Those countries reply that the Convention places the duty on developed countries."
     ]},
-    {h:"Unpaid care: the work that GDP ignores", body:[
-      "GDP counts a meal bought in a restaurant but not the same meal cooked at home. Marilyn Waring’s *If Women Counted* (1988) made this a classic feminist critique of national accounts. [[unpaid-care-work|Unpaid care work]] is measured instead through [[time-use-survey|time-use surveys]], in which people record what they do through the day.",
-      "The ILO’s *Care Work and Care Jobs for the Future of Decent Work* (2018) found that unpaid care took 16.4 billion hours a day, 76.2% of it done by women. It also found that **606 million** working-age women, against 41 million men, were outside the labor force because of unpaid care. Care also crosses borders, as the migration primer showed with the [[global-care-chain|global care chain]].",
-      "The [[triple-r-framework|“three Rs”]], associated with the feminist economist Diane Elson, became the policy shorthand. **Recognize** unpaid care (count it). **Reduce** its drudgery (water, electricity, transport). **Redistribute** it (from women to men, and from households to the state and employers through services and leave). SDG target 5.4 adopts this language. It asks countries to recognize and value unpaid care through public services, infrastructure and social protection. It also asks them to promote shared responsibility within the household, “as nationally appropriate”."
+    {h:"Loss and damage: from taboo to fund", body:[
+      "Some harms cannot be adapted to: a cyclone that destroys an island’s crops, a coast that disappears. [[loss-and-damage|Loss and damage]] is the term for them. In 1991 Vanuatu, for the Alliance of Small Island States, proposed an international insurance pool. For two decades developed countries resisted anything that sounded like liability.",
+      {ol:["2013: the Warsaw International Mechanism on loss and damage is set up (COP19).","2015: Paris Article 8 recognizes loss and damage; the accompanying decision says it does not provide a basis for “liability or compensation”.","2022: COP27 in Sharm el-Sheikh agrees to establish funding arrangements, including a fund.","2023: on the first day of COP28 the fund is made operational, hosted for an interim period by the World Bank.","2025: the fund’s board approves a first 250 million dollar round of grants for 2025–2026."]},
+      "Pledges stood at about 768 million dollars in April 2025, far below the losses vulnerable countries report. The core argument continues: is this compensation owed for harm caused, or solidarity with those in need? Many vulnerable states and campaigners use the first frame; most developed states prefer the second."
     ]},
-    {h:"Microfinance: promise and evidence", body:[
-      "[[microcredit|Microcredit]], small loans without collateral, became the best-known gender-and-development tool. Muhammad Yunus began lending in Bangladesh in the 1970s. The Grameen Bank became a formal bank in 1983, and Yunus and the bank shared the Nobel Peace Prize in 2006. The model used [[joint-liability|group lending]]. Borrowers, mostly women, formed small groups whose members were responsible for each other’s repayment. Peer pressure replaced collateral.",
-      "The claims were large: loans would lift families out of poverty and empower women. The evidence is more modest. In 2015 the *American Economic Journal: Applied Economics* published six [[randomised-controlled-trial|randomized evaluations]] of microcredit expansion. They covered Bosnia and Herzegovina, Ethiopia, India, Mexico, Mongolia and Morocco (see {{development-rcts}} in Unit 15). Banerjee, Karlan and Zinman summarized the results as “modestly positive, but not transformative”. In their summary, some people started or expanded businesses. But there was no consistent rise in household income and little evidence of transformed women’s empowerment.",
-      "Critics went further. In Andhra Pradesh, India, rapid commercial growth led to over-indebtedness and a crisis in 2010, when the state government restricted lenders. Defenders reply that credit is a useful service rather than a cure, and many now speak of broader [[microfinance]]: savings, insurance and mobile money. Kabeer’s own fieldwork (“Conflicts over Credit”, *World Development*, 2001) found both: some women lost control of their loans, while others gained standing in the household.",
-      {key:"Read microfinance through Kabeer: a loan is a resource. Whether it becomes agency and achievement is an empirical question, and the answer differs by place and person."}
+    {h:"Islands at the front line", body:[
+      "The Alliance of Small Island States ([[aosis|AOSIS]], 1990) gives [[sids|small island developing states]] a joint voice. They pressed for 1.5 °C long before it entered the Paris text. The Marshall Islands’ foreign minister Tony de Brum helped build the High Ambition Coalition that pushed for it in 2015. Unit 2 covered the Pacific Islands Forum’s Boe Declaration (2018), which called climate change “the single greatest threat” to Pacific peoples. It also covered the Forum’s 2023 declaration on the continuity of statehood despite sea-level rise.",
+      "Small states turned to law. In 2021 Antigua and Barbuda and Tuvalu set up a Commission of Small Island States on Climate Change and International Law. The Commission asked the International Tribunal for the Law of the Sea ([[itlos|ITLOS]]) for an opinion. In May 2024 ITLOS advised that greenhouse gas emissions are marine pollution under [[unclos|UNCLOS]]. It added that states must take all necessary measures with stringent due diligence. Movement is part of the picture too. The migration primer covered Tuvalu’s Falepili Union with Australia and why “climate refugee” is not a legal category (see {{climate-and-mobility}})."
     ]},
-    {h:"Two cases: collective agency and cash transfers", body:[
-      "Two cases from the Global South show the frameworks at work.",
-      "**Collective agency in India.** The Self-Employed Women’s Association (SEWA), founded by Ela Bhatt in Ahmedabad in 1972, organized women in informal work (street vendors, home-based workers, head-loaders) into a trade union. It later built its own cooperative bank. In Kabeer’s terms it works on agency directly, through collective bargaining and voice, not only through individual resources.",
-      "**Cash transfers in Latin America.** Conditional cash transfers, such as Mexico’s Progresa (1997) and Brazil’s Bolsa Família (2003), pay poor families if children attend school and health checks. The money usually goes through mothers. Evaluations found gains in schooling and health. Maxine Molyneux (*Social Policy & Administration*, 2006) asked a GAD question. The programs made mothers responsible for meeting the conditions. Did this add to women’s unpaid work? And did it treat them as instruments of their children’s welfare rather than as people with their own needs?",
-      "Neither case settles the debate, which is the point: GAD asks who gains voice and who carries the extra work."
-    ]},
-    {h:"Gender in the SDGs", body:[
-      "Women’s movements and UN Women campaigned for a stand-alone goal plus gender targets in other goals, and won both. Goal 5 has nine targets, from ending violence, child marriage and female genital mutilation to unpaid care (5.4), participation in decision-making (5.5) and reproductive rights (5.6).",
-      "The UN’s 2026 report shows slow change. Women hold **27.4%** of seats in national parliaments. They held **30.5%** of managerial positions in 2025, only 3.6 points more than in 2015. Nearly one in five young women was married before 18. The report also admits that fewer than a third of Goal 5’s indicators have enough trend data, a reminder of Lesson 2. Feminist critics add that the agenda says little about macroeconomic policies, such as tax and public spending. These policies, they point out, decide whether care services are funded at all.",
-      {terms:["women-in-development","women-and-development","gender-and-development","practical-strategic-gender-needs","gender-mainstreaming","womens-empowerment","unpaid-care-work","time-use-survey","triple-r-framework","microcredit","joint-liability","microfinance"]}
+    {h:"What the ICJ said in July 2025", body:[
+      "The UN General Assembly requested the opinion by consensus in March 2023 (resolution 77/276). States and organizations filed 91 written statements, and hearings ran from December 2 to 13, 2024. On July 23, 2025, the Court answered unanimously. Its main points:",
+      {list:[
+        "**Treaties bind.** The UNFCCC, the Kyoto Protocol and Paris impose real obligations. The Court called 1.5 °C the agreed primary temperature goal under Paris.",
+        "**NDCs are not a free choice.** Their content is not entirely at a party’s discretion. Each must reflect its highest possible ambition, and together they must be capable of meeting the temperature goal.",
+        "**Custom binds everyone.** The [[no-harm-rule|duty to prevent significant harm]] to the environment applies to the climate system, as does a duty to cooperate. This binds states that are not parties to the climate treaties.",
+        "**Other law matters.** UNCLOS and human rights law apply. The Court called a clean, healthy and sustainable environment essential to enjoying other human rights (see [[right-to-healthy-environment]]).",
+        "**Fossil fuels.** Failing to take appropriate action to protect the climate system may be an internationally wrongful act. This includes failures through fossil fuel production, consumption, exploration licenses or subsidies. The usual consequences would apply: cessation, guarantees of non-repetition and reparation.",
+        "**Statehood.** Once a state exists, losing territory to the sea would not necessarily end its existence ([[statehood-continuity|statehood continuity]])."
+      ]},
+      "What it did **not** do: it gave no binding judgment, named no state as responsible, and left causation for particular harms to future cases. Vanuatu and many vulnerable states called it a historic victory. Several large emitters had argued in the proceedings that the climate treaties are a special regime that displaces general rules. The Court did not accept that view. Scholars now debate how national courts and negotiators will use it. Regional courts are adding to the body of law. The Inter-American Court of Human Rights issued its own climate opinion in 2025 (see {{icj-in-practice}} for how the ICJ works).",
+      {ex:"**Task:** the fictional state of Norland, a party to the UNFCCC and the Paris Agreement, issues new offshore oil exploration licenses. A seminar asks: does the 2025 ICJ advisory opinion make this unlawful?\n1. First I note the **legal status** of the opinion: it is advisory, not a binding judgment against any state, and it names no state. But it states what the Court considers the law to be.\n2. Next I apply the **treaty** points. Norland’s NDC must reflect its highest possible ambition, and NDCs together must be capable of meeting the 1.5 °C goal. If the new licenses are inconsistent with Norland’s own NDC pathway, that strengthens the argument against them.\n3. Then the **customary** points. Norland has a duty of due diligence to prevent significant harm to the climate system. The Court said that failing to take appropriate action, including through fossil fuel exploration licenses or subsidies, **may** constitute an internationally wrongful act.\n4. Then I note the **limits**. “May” is not “does”: whether a particular license is wrongful depends on the facts, such as its scale, Norland’s overall policy and other measures. Causation for specific harms was left to future cases.\n5. Finally I set out **who would argue what**. Vulnerable states and campaigners would read the opinion as a strong signal against new licenses; Norland’s government might argue that its overall policy still meets its NDC and that energy security justifies limited new supply.\n**Result:** “The opinion does not by itself make Norland’s licenses unlawful, but it says such licenses may breach the duty of due diligence and the obligation of highest possible ambition. A court or negotiator would weigh the licenses against Norland’s whole climate policy.”\n**Common mistake:** writing that the ICJ ‘banned new oil and gas’. It did not; it set out obligations against which such decisions can be judged.", label:"Example: applying the ICJ opinion to a new oil license"},
+      "National courts moved earlier. In *Leghari v. Federation of Pakistan* (2015) the Lahore High Court ordered the government to implement its own climate policy. In *Urgenda* (2019) the Supreme Court of the Netherlands required deeper emission cuts. And in *KlimaSeniorinnen v. Switzerland* (2024) the European Court of Human Rights found that inadequate climate policy violated the right to respect for private and family life. Critics argue that such cases move policy choices from parliaments to judges. Supporters reply that courts are applying rights and commitments governments have already accepted.",
+      {terms:["climate-justice","historical-responsibility","polluter-pays-principle","new-collective-quantified-goal","adaptation-finance","global-goal-on-adaptation","loss-and-damage","aosis","sids","no-harm-rule","right-to-healthy-environment","statehood-continuity"]}
     ]}
    ],
    try:[
-    {id:"e4u17-l3-x1", type:"sort", q:"Which approach does each statement express best?", buckets:["WID","WAD","GAD"], items:[
-      {t:"Projects fail when they ignore women farmers; give women credit and training so development is more efficient", b:0, why:"WID’s efficiency case: integrate women into existing development."},
-      {t:"Women have always been part of development, but as cheap labor in an unequal global economy", b:1, why:"WAD’s Marxist-feminist argument."},
-      {t:"Look at power between women and men in households, markets and states, and change the institutions that reproduce it", b:2, why:"GAD’s focus on gender relations."},
-      {t:"Create a women’s unit in each donor agency to run income projects", b:0, why:"A typical 1970s WID measure."},
-      {t:"Ask how a project changes who decides, not only who receives", b:2, why:"GAD looks at relations and decision-making."}
+    {id:"e4u17-l3-x1", type:"sort", q:"Which principle of burden-sharing does each argument rely on?", buckets:["Polluter pays","Beneficiary pays","Ability to pay"], items:[
+      {t:"Countries that emitted most since 1850 should pay most", b:0, why:"Responsibility follows causation: historical responsibility."},
+      {t:"Today’s citizens of industrialized countries enjoy wealth built on cheap coal, so they should contribute, even if they did not emit it themselves", b:1, why:"Payment follows benefit, not personal causation."},
+      {t:"The richest countries should pay simply because they can afford it", b:2, why:"Capacity, not cause."},
+      {t:"A company whose products caused most of a region’s emissions should fund the clean-up", b:0, why:"The emitter pays for its harm."},
+      {t:"A wealthy Gulf state with low historical emissions should still contribute", b:2, why:"Its historical share is small, so the argument rests on its capacity to pay."}
     ]},
-    {id:"e4u17-l3-x2", type:"sort", q:"Practical or strategic gender need (Moser)?", buckets:["Practical gender need","Strategic gender need"], items:[
-      {t:"A water pump closer to the village", b:0, why:"Eases a burden of women’s current role without changing who fetches the water."},
-      {t:"A law giving wives equal rights to inherit land", b:1, why:"Changes the unequal relation over assets."},
-      {t:"A child-care center at the market", b:0, why:"Practical support for current roles, though it can also open new options."},
-      {t:"Quotas for women on village councils", b:1, why:"Changes who holds decision-making power."},
-      {t:"A campaign against domestic violence", b:1, why:"Challenges the power relation itself."},
-      {t:"A mobile health clinic", b:0, why:"Meets an immediate need."}
+    {id:"e4u17-l3-x2", type:"number", q:"The Copenhagen goal was 100 billion US dollars a year (by 2020). The NCQG floor is 300 billion a year (by 2035). By what **factor** is the new floor larger, in nominal dollars?", answer:3, tol:0, unit:"times", why:"300 ÷ 100 = 3: the new floor is three times the old goal in nominal terms. Because prices rose between 2020 and 2035, the real increase is smaller, a point negotiators from developing countries made at Baku.", wrongs:[
+      {v:200, tol:0, why:"That is the difference in billions (300 − 100), not the factor."},
+      {v:0.33, tol:0.01, why:"That is 100 ÷ 300: the old goal as a share of the new one."},
+      {v:13, tol:0, why:"That compares 1.3 trillion with 100 billion. The question asks about the 300 billion floor."}
     ]},
-    {id:"e4u17-l3-x3", type:"mcq", q:"Fatima receives a business loan in her own name. Her husband decides how it is spent and keeps the profits. In Kabeer’s terms, what has happened?", options:[
-      {t:"She has gained a resource, but not agency, so the loan has not empowered her", ok:true, why:"Right. Resources are preconditions; empowerment needs the ability to make strategic choices with them."},
-      {t:"She is empowered, because the loan is in her name", why:"That reads a resource as if it were agency, the exact error Kabeer warns against."},
-      {t:"She has an achievement but no resource", why:"The loan is the resource; there is no evidence of a valued achievement for her."},
-      {t:"Kabeer’s framework cannot be applied to credit", why:"Kabeer applied it to credit herself, in “Conflicts over Credit” (2001)."}
+    {id:"e4u17-l3-x3", type:"order", q:"Put these steps in the history of loss and damage in order.", items:[
+      {t:"Vanuatu, for AOSIS, proposes an international insurance pool", why:"1991, during the negotiation of the Convention."},
+      {t:"The Warsaw International Mechanism is set up", why:"2013, COP19."},
+      {t:"Paris Article 8 recognizes loss and damage, with no basis for liability or compensation", why:"2015."},
+      {t:"COP27 agrees to establish a fund", why:"2022, Sharm el-Sheikh."},
+      {t:"The fund is operationalized on COP28’s first day", why:"2023, Dubai."}
     ]},
-    {id:"e4u17-l3-x4", type:"number", q:"The ILO estimated 16.4 billion hours of unpaid care work a day, 76.2% of it done by women. About how many **billion hours** a day is done by women? (One decimal place.)", answer:12.5, tol:0.1, unit:"billion hours", why:"76.2% of 16.4 = 0.762 × 16.4 = 12.50 billion hours a day. Men do the remaining 3.9 billion.", wrongs:[
-      {v:3.9, tol:0.1, why:"That is men’s share (23.8% of 16.4). The question asks for women’s."},
-      {v:76.2, tol:0.1, why:"76.2 is the percentage. Multiply 0.762 by 16.4."},
-      {v:21.5, tol:0.2, why:"That divides instead of multiplying (16.4 ÷ 0.762). Take 76.2% of the total."}
-    ], hint2:"Women’s hours = 0.762 × 16.4."},
-    {id:"e4u17-l3-x5", type:"mcq", q:"What did six randomized evaluations of microcredit find overall? They were published together in 2015.", options:[
-      {t:"Modestly positive but not transformative effects", ok:true, why:"Right: some business expansion, no consistent rise in household income, little evidence of transformed empowerment. That is how Banerjee, Karlan and Zinman summarized the six studies."},
-      {t:"Microcredit lifted most borrowing households out of poverty within two years", why:"The studies found no consistent income gains of that size."},
-      {t:"Microcredit made borrowers poorer in every country studied", why:"Effects were small and mixed, not uniformly negative."},
-      {t:"The studies could not be done because microcredit cannot be randomized", why:"They randomized access, for example by area or by applicant, which is what made them possible."}
+    {id:"e4u17-l3-x4", type:"mcq", q:"Which statement about the New Collective Quantified Goal (COP29, 2024) is accurate?", options:[
+      {t:"Developed countries are to take the lead in mobilizing at least 300 billion dollars a year by 2035, with a wider call for 1.3 trillion from all actors", ok:true, why:"Right: two layers, a floor led by developed countries and a broader call."},
+      {t:"Developed countries must give 1.3 trillion dollars a year in public grants", why:"1.3 trillion is a call on all actors, public and private, not a grant obligation on developed countries."},
+      {t:"China and India must contribute 300 billion dollars a year", why:"Developing countries are encouraged to contribute voluntarily; they are not obliged."},
+      {t:"It replaced the loss and damage fund", why:"The fund continues separately."}
     ]},
-    {id:"e4u17-l3-x6", type:"match", q:"Match each thinker to the idea.", pairs:[
-      ["Ester Boserup (1970)","Modernization bypassed women farmers and could lower their status","*Woman’s Role in Economic Development*, a founding text of WID."],
-      ["Caroline Moser (1989)","A planning distinction between practical and strategic gender needs","Building on Molyneux (1985)."],
-      ["Naila Kabeer (1999)","Empowerment: being able to make strategic life choices, through resources, agency and achievements","*Development and Change*."],
-      ["Marilyn Waring (1988)","National accounts leave out women’s unpaid work","*If Women Counted*."],
-      ["Gita Sen & Caren Grown (1987)","A Global South feminist view of development and crisis, for the DAWN network","*Development, Crises, and Alternative Visions*."]
-    ]},
-    {id:"e4u17-l3-x7", type:"spot", q:"A charity’s appeal. Tap each claim that **overstates the evidence or misuses a concept**.", ask:"overstates or misuses", parts:[
-      {t:"Women do most of the world’s unpaid care work, according to the ILO.", flag:false, why:"Supported: 76.2% in the ILO’s 2018 estimate."},
+    {id:"e4u17-l3-x5", type:"spot", q:"A blog post summarizes the ICJ’s 2025 advisory opinion. Tap each sentence that is **wrong**.", ask:"is wrong", parts:[
+      {t:"The opinion was adopted unanimously.", flag:false, why:"Correct."},
       " ",
-      {t:"Research proves that a microloan lifts a woman’s family out of poverty.", flag:true, why:"Overstated: the 2015 randomized evaluations found modest effects and no consistent income rise."},
+      {t:"As an advisory opinion, it is legally binding on every UN member state.", flag:true, why:"Wrong. Advisory opinions are not binding, though they carry great legal authority."},
       " ",
-      {t:"Every loan in a woman’s name is, by definition, empowerment.", flag:true, why:"Misuses the concept: in Kabeer’s terms a loan is a resource; empowerment needs agency and achievement."},
+      {t:"The Court said a state’s fossil fuel subsidies or licenses may amount to an internationally wrongful act if it fails to protect the climate system.", flag:false, why:"Correct, in substance."},
       " ",
-      {t:"Goal 5 includes a target on recognizing and valuing unpaid care work.", flag:false, why:"Correct: target 5.4."},
+      {t:"The Court found the United States and China responsible for climate damage.", flag:true, why:"Wrong. The Court named no state as responsible; it set out the law in general."},
       " ",
-      {t:"We ask borrowers how decisions about the money are made at home.", flag:false, why:"Good practice: it looks for agency, not only resources."}
+      {t:"States outside the Paris Agreement are still bound by customary duties. One example is preventing significant environmental harm.", flag:false, why:"Correct: custom binds all states."}
     ]},
-    {id:"e4u17-l3-x8", type:"explain", q:"A program gives Lucía a small loan in her own name and reports that she has been “empowered”. Use Kabeer’s framework to explain why the loan alone does not show this, and what evidence you would look for.", size:"3–5 sentences", hint:"Kabeer has three dimensions. Which one is the loan?", model:"Kabeer defines empowerment as a bigger ability to make strategic life choices where this was denied before. Her framework has three dimensions: resources, agency and achievements. The loan is only a resource. If someone else, such as her husband, decides how it is spent, Lucía’s agency over money has not grown. Repaying the loan is also not the same as an achievement such as better well-being or more voice. So I would ask who decided how the money was used, who controls the income from it, whether she gained a say in decisions at home or in her community, and what Lucía herself says.", points:["Defines empowerment as the ability to make strategic life choices", "Names Kabeer’s three dimensions: resources, agency, achievements", "Identifies the loan as a resource only", "Explains that control by someone else means agency has not grown", "Names evidence to look for, such as who decides or Lucía’s own view"]}
+    {id:"e4u17-l3-x6", type:"match", q:"Match each legal step to the body that took it.", pairs:[
+      ["Advised in 2024 that greenhouse gas emissions are marine pollution under UNCLOS","ITLOS","Requested by the Commission of Small Island States."],
+      ["Gave a unanimous advisory opinion on states’ climate obligations in 2025","International Court of Justice","Requested by the General Assembly in 2023."],
+      ["Requested the ICJ opinion by consensus","UN General Assembly","Resolution 77/276, March 2023."],
+      ["Agreed to establish a loss and damage fund","COP27","Sharm el-Sheikh, 2022."]
+    ]},
+    {id:"e4u17-l3-x7", type:"mcq", q:"Sione argues in a seminar: “Loss and damage finance is compensation for historical harm.” Which is the strongest counter-argument a neutral discussant could raise?", options:[
+      {t:"The Paris text excludes liability, and many donors frame payments as solidarity", ok:true, why:"Right. The Paris decision states that Article 8 provides no basis for liability or compensation, and many contributors frame payments as solidarity. It engages his claim with the text and the other side’s stated position, without saying who is right."},
+      {t:"Loss and damage does not exist", why:"Losses beyond adaptation are well documented; this is not a serious counter-argument."},
+      {t:"Small island states emit a great deal themselves, so they should pay for their own losses", why:"Small island states’ emissions are tiny; this is inaccurate."},
+      {t:"The ICJ banned compensation in 2025", why:"The Court said breaches can entail reparation; it did not ban compensation."}
+    ]},
+    {id:"e4u17-l3-x8", type:"explain", q:"Explain why the question “Who caused climate change?” gets different answers depending on what you count. Link each way of counting to a principle of who should pay.", size:"3–5 sentences", hint:"There are four counts: cumulative, current annual, per person and consumption-based.", model:"Cumulative emissions since the industrial revolution point to the United States and Europe, because CO₂ stays in the air for centuries; this supports historical responsibility, or “polluter pays”. Current annual emissions point to China, the largest emitter today, which fits a view based on the ability to act now. Per person, emissions in many African and South Asian countries are a small fraction of those in North America or the Gulf. That count, like consumption-based accounts, which move emissions to the country that buys the goods, supports arguments from equality. Each government tends to prefer the count that favors it, so choosing a count is already a moral argument.", points:["Explains cumulative emissions. Links them to historical responsibility or polluter pays", "Explains current annual emissions and who leads on them", "Explains per-person emissions and links them to equality", "Explains consumption-based accounting and links it to equality", "Says that choosing the count is itself a moral or political choice"]}
    ],
    apply:{
-    intro:"Observation and reading tasks. Be respectful: anyone you talk to can skip any question.",
+    intro:"Work with primary legal and financial sources.",
     tasks:[
-     {t:"A one-day time-use diary", how:[
-       "For one ordinary day, note in half-hour blocks what you do: paid work, study, unpaid care and housework, rest.",
-       "If someone in your household agrees, ask them to keep one too (they can stop at any time).",
-       "Compare the totals and note what a GDP figure would count and miss."
-     ], write:"My hours of paid work… unpaid care… What GDP would count… What it misses…"},
-     {t:"Kabeer on a real program", how:[
-       "Find the description of a women’s empowerment program by a government, an NGO or a development bank.",
-       "Sort its activities and indicators into resources, agency and achievements.",
-       "Note which dimension it measures least, and propose one better indicator."
-     ], write:"Program… Resources… Agency… Achievements… Weakest dimension… Better indicator…"},
+     {t:"Read the ICJ’s own summary", how:[
+       "On the ICJ website, open the case “Obligations of States in respect of Climate Change” and its summary of the advisory opinion of July 23, 2025.",
+       "Pick three findings and restate each in one plain sentence.",
+       "Note one question the Court left open."
+     ], write:"Finding 1… Finding 2… Finding 3… A question left open…"},
+     {t:"Two positions on climate finance", how:[
+       "Find a statement on the NCQG or on loss and damage from a small island or least developed country. Also find one from a developed country or the EU. Closing plenary speeches and press releases are good sources.",
+       "Summarize each in one neutral sentence beginning “X’s government argues that…”, with the date.",
+       "List the words each uses that the other avoids (for example “compensation”, “solidarity”, “contributor base”)."
+     ], write:"Statement 1, date, position… Statement 2, date, position… Words each uses…"},
      {t:"Seminar questions", how:[
        "Choose one and write 150–250 words with a position and a counter-argument.",
-       "1. Has gender mainstreaming changed development, or diluted it?",
-       "2. After the 2015 evaluations, is microfinance still a gender-equality tool?",
-       "3. Should unpaid care be counted in GDP?"
-     ], write:"My question… My position… Evidence… Counter-argument…"}
+       "1. Should historical responsibility or ability to pay decide who funds climate action?",
+       "2. Will the ICJ’s advisory opinion change state behavior, or mainly change arguments?",
+       "3. Is loss and damage finance better framed as compensation or as solidarity?"
+     ], write:"My question… My position… Evidence… Counter-argument… My reply…"}
     ],
-    proof:"A one-day time-use diary with reflections. A program sorted with Kabeer’s framework. A seminar paragraph with a counter-argument."
+    proof:"Three findings of the ICJ opinion in plain words, two attributed positions on climate finance, and a seminar paragraph with a counter-argument."
    },
    read:[
-    {book:"soc", where:"Chapter 12, Section 12.2 “Gender and Gender Inequality”", note:"Background on gender as a social relation, with mostly US examples."},
-    {book:"eirt", where:"Chapter 8 “Feminism”", note:"How feminist IR asks “where are the women?”, the question GAD asks of development."},
-    {book:"sdgr26", where:"The Goal 5 chapter", note:"The latest UN figures on gender equality and the data gaps behind them."}
+    {book:"pilmpa", where:"Chapter 17 “International Climate Change Law”", note:"Read after this lesson for the legal arguments on responsibility and finance."},
+    {book:"ipccsyr", where:"Summary for Policymakers, section C “Responses in the Near Term”", note:"Includes the IPCC’s statements on finance, equity and climate justice."},
+    {book:"eir", where:"Chapter 15 “The Environment” (Raul Pacheco-Vega)", note:"Background on North–South divides in environmental politics."}
    ]
   },
   /* ===================== LESSON 4 ===================== */
-  {id:"e4u17-l4", title:"Food, water and health as development", minutes:65,
-   hook:{q:"In *Poverty and Famines* (1981), Amartya Sen re-examined the Bengal famine of 1943. How did he find the food supply in Bengal that year compared with earlier years?", options:["Far lower than in any year of the previous decade","Not exceptionally low: by his estimates, higher than in 1941, when there was no famine","About half the normal level","Impossible to know: no records survived"], answer:1, reveal:"**Not exceptionally low.** Sen’s estimates put the 1943 supply slightly below the average of the preceding years but above 1941, a year without famine. Millions died because wartime inflation sent food prices far above what rural laborers and artisans could earn. Famine, he argued, is about people losing the ability to command food, not only about too little food. This lesson starts there and moves to food security, water and health."},
+  {id:"e4u17-l4", title:"Beyond climate: ozone, biodiversity, oceans and plastics", minutes:60,
+   hook:{q:"The Montreal Protocol was built to protect the ozone layer. Its Kigali Amendment (2016) phases down HFCs, chemicals that do not harm ozone but are powerful greenhouse gases. How much warming by 2100 does the Protocol’s scientific panel estimate Kigali will avoid?", options:["None: it is only an ozone measure","About 0.3–0.5 °C","About 2 °C","About 0.01 °C"], answer:1, reveal:"**About 0.3–0.5 °C**, according to the Montreal Protocol’s Scientific Assessment Panel (2022 assessment, reported by WMO in January 2023). An ozone treaty has become one of the most effective climate measures. This lesson asks why the ozone regime worked so well, and compares it with the regimes for biodiversity, the oceans and plastics."},
    goals:[
-     "Explain Sen’s entitlement approach to famine and the main critiques of it",
-     "Use the IPC scale and the four dimensions of food security accurately",
-     "Weigh the arguments of defenders and critics of the Green Revolution",
-     "Describe the main debates in water governance, from the Dublin Principles to the human right to water",
-     "Explain health as development, universal health coverage, and the humanitarian–development–peace nexus (the link between emergency aid, development and peace work)"
+     "Explain why the ozone regime succeeded. Use epistemic communities and an interest-based model",
+     "Describe the Convention on Biological Diversity and the Kunming-Montreal framework. Include “30 by 30” and the 2026 global review",
+     "Summarize the BBNJ Agreement’s status, fisheries rules and the deep-seabed debate as of 2026",
+     "Describe the plastics treaty negotiations and the divisions within them, neutrally",
+     "Compare regimes by legal form, finance and results"
    ],
    learn:[
-    {h:"Famine is not just a lack of food", body:[
-      {lead:"A market full of rice, and people starving outside it. How can both be true?"},
-      "Before Sen, famine was usually explained by **food availability decline**: drought or war shrinks the harvest, so people starve. In *Poverty and Famines: An Essay on Entitlement and Deprivation* (1981), {{amartya-sen|Amartya Sen}} argued that this view misses who can get the food. His [[entitlement-approach|entitlement approach]] asks what each person can command through legal means:",
-      {fig:'<svg viewBox="0 0 340 356"><defs><marker id="e4u17l4a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 Z"/></marker></defs><rect class="d-lup" x="10" y="10" width="200" height="70" rx="8" stroke-width="2"/><text x="110" y="38" text-anchor="middle">Endowment</text><text class="s" x="110" y="58" text-anchor="middle">land, labor, livestock</text><rect class="d-gold" x="10" y="120" width="200" height="70" rx="8" stroke-width="2"/><text x="110" y="142" text-anchor="middle">Exchange</text><text class="s" x="110" y="160" text-anchor="middle">harvest, wages, prices,</text><text class="s" x="110" y="176" text-anchor="middle">trade, transfers</text><rect class="d-sage" x="10" y="230" width="200" height="70" rx="8" stroke-width="2"/><text x="110" y="252" text-anchor="middle">Entitlement</text><text class="s" x="110" y="270" text-anchor="middle">the food a household</text><text class="s" x="110" y="286" text-anchor="middle">can command</text><path class="d-ink" d="M110,82 V116" stroke-width="2" marker-end="url(#e4u17l4a)"/><path class="d-ink" d="M110,192 V226" stroke-width="2" marker-end="url(#e4u17l4a)"/><rect class="d-rose" x="228" y="96" width="104" height="40" rx="6" stroke-width="2"/><text class="s" x="280" y="112" text-anchor="middle">Drought:</text><text class="s" x="280" y="128" text-anchor="middle">own crop fails</text><rect class="d-rose" x="228" y="146" width="104" height="40" rx="6" stroke-width="2"/><text class="s" x="280" y="162" text-anchor="middle">Prices up,</text><text class="s" x="280" y="178" text-anchor="middle">wages down</text><rect class="d-sage" x="228" y="236" width="104" height="40" rx="6" stroke-width="2"/><text class="s" x="280" y="252" text-anchor="middle">Job schemes,</text><text class="s" x="280" y="268" text-anchor="middle">food aid</text><path class="d-ink" d="M226,116 H214" stroke-width="2" marker-end="url(#e4u17l4a)"/><path class="d-ink" d="M226,166 H214" stroke-width="2" marker-end="url(#e4u17l4a)"/><path class="d-ink" d="M226,256 H214" stroke-width="2" marker-end="url(#e4u17l4a)"/><text class="s" x="170" y="326" text-anchor="middle">Supply view: less food in total</text><text class="s" x="170" y="344" text-anchor="middle">Sen: some people lose command over food</text></svg>', alt:"On the left, three stacked boxes joined by arrows: endowment (land, labor, livestock), exchange (harvest, wages, prices, trade, transfers), and entitlement (the food a household can command). On the right, two shocks point at the exchange box: drought, when one’s own crop fails, and prices up with wages down. A protective box, job schemes and food aid, points at the entitlement box. Below: supply view, less food in total; Sen, some people lose command over food.", cap:"Sen’s entitlement approach. Famine can strike one group while food is still on sale."}
-      ,"In Bengal in 1943, wartime inflation raised rice prices far faster than wages. Landless laborers, fishers and artisans lost their entitlement even though food was in the markets. In Bangladesh in 1974, floods destroyed jobs before they destroyed crops. The policy lesson is that famine relief can work through **incomes** (public works, cash) as well as food deliveries.",
-      "That lesson shaped policy. India’s National Rural Employment Guarantee Act (2005) promises rural households up to 100 days of paid public work a year. This is a standing guarantee of exchange entitlement. Ethiopia’s Productive Safety Net Programme (2005) pays chronically food-insecure households for public works. Debates about such schemes turn on cost, corruption and whether they reach the poorest, not on the principle.",
-      {ex:"**Task.** An invented case. In Norland’s eastern district the harvest is close to normal, yet feeding centers are filling. Use Sen’s entitlement approach to explain why. Then suggest a response.\n\n1. **First I check availability**, because the supply view is the obvious suspect. Markets are stocked and the harvest is near normal, so a fall in total food is not the main cause.\n2. **Then I trace one group’s exchange entitlement.** A day laborer used to earn 60 crowns a day when rice cost 12 crowns a kilo: 5 kg of rice for a day’s work. Rice now costs 36 crowns. With fewer farms hiring, wages have fallen to 45 crowns: 1.25 kg. Her command over food has fallen by three quarters.\n3. **Next I ask who is protected and who is not.** Farmers who grow their own rice keep a direct entitlement; traders gain from higher prices; landless laborers and artisans lose.\n4. **Then I match the response to the failure.** The problem is income, so relief should restore income. Use cash, or public works wages that keep pace with prices. Use food deliveries where markets stop working.\n\n**Finished paragraph:** “The eastern district faces an entitlement failure, not a supply failure: food is on sale, but laborers’ wages now buy a quarter of the rice they bought before. Relief should therefore protect incomes. One way is public works that pay enough to buy food at current prices.”\n\n**Common mistake:** concluding “there is enough food, so there is no crisis”. Sen’s point is that a crisis can hit one group while the market is full.", label:"Example: diagnosing a food crisis with Sen"}
-    ]},
-    {h:"Democracy, politics and the critics", body:[
-      "Sen later argued that serious famines do not occur in working democracies with a free press. He made this case in *Development as Freedom* (1999) and, earlier with Jean Drèze, in *Hunger and Public Action* (1989). His reason is that governments facing elections and criticism have strong reasons to act. India, he noted, had no major famine after independence in 1947. China’s famine of 1959–61 happened under a government that faced neither.",
-      "Critics refine rather than reject him. Stephen Devereux (“Sen’s Entitlement Approach: Critiques and Counter-critiques”, *Oxford Development Studies*, 2001) noted that it struggles with famines caused by war. There, he noted, force rather than markets destroys entitlements. Alex de Waal (*Mass Starvation*, 2018) argues that most modern famines are political: caused or prolonged by conflict, sieges and blocked aid.",
-      "Today famine is classified, not declared by any one agency. The [[ipc-classification|Integrated Food Security Phase Classification (IPC)]] places areas in five phases. **Phase 5, Famine**, has three conditions. At least 20% of households face an extreme lack of food. At least 30% of children are acutely malnourished. And two people in every 10,000 die each day. An independent Famine Review Committee checks the evidence. Famine has been classified, among other cases, in Somalia (2011) and South Sudan (2017). It has also been classified in Sudan (Zamzam camp in North Darfur in August 2024, and El Fasher and Kadugli in November 2025). And it was classified in Gaza Governorate in August 2025, a finding Israel’s government rejected. After the October 2025 ceasefire and more aid access, the IPC’s December 2025 analysis no longer classified famine there. A classification describes a period, and later analyses can change it. Each case involved armed conflict, which supports de Waal’s point.",
-      {ex:"**Task.** Decide whether two invented areas meet the IPC test for Phase 5, Famine.\n• Area A: 24% of households face an extreme lack of food; 21% of children are acutely malnourished; 1.1 deaths per 10,000 people a day.\n• Area B: 26% of households face an extreme lack of food; 33% of children are acutely malnourished. Fighting has prevented a mortality survey, but burial counts and clinic reports suggest deaths are very high.\n\n1. **First I write down the three thresholds**, because Famine is a measured finding. They are: at least 20% of households with an extreme lack of food, 30% of children acutely malnourished, and 2 deaths per 10,000 people a day.\n2. **Area A: I check each in turn.** Food: met. Malnutrition: not met (21%). Deaths: not met (1.1). Only one of three is met, so it is not Famine, although the area is clearly in a severe crisis.\n3. **Area B: two thresholds are met with clear data.** Deaths are not measured, but other evidence points above the threshold. IPC rules allow “Famine with reasonable evidence” when two thresholds are clearly met and the evidence suggests the third is probably met.\n4. **Finally I state what the finding means.** It describes an area over a period of time. The Famine Review Committee checks it. A later analysis can change it.\n\n**Finished sentence:** “On these figures Area B would meet the IPC test for Famine with reasonable evidence. Area A would not, despite widespread hunger.”\n\n**Common mistake:** using “famine” loosely for any severe hunger. In the IPC it is a threshold test, and missing data can delay a classification even when people are dying.", label:"Example: applying the IPC famine test"}
-    ]},
-    {h:"Food security and food sovereignty", body:[
-      "The 1996 World Food Summit defined [[food-security|food security]]. It exists, in this definition, when all people, at all times, have physical and economic access to sufficient, safe and nutritious food for an active and healthy life. Analysts break it into four dimensions: **availability**, **access** (Sen’s question), **utilization** (nutrition, clean water, health) and **stability** over time.",
-      "The UN’s 2026 report estimates that **645 million people** (7.8% of the world) were chronically undernourished in 2025. It estimates that **2.1 billion** faced moderate or severe food insecurity, 527 million more than in 2015.",
-      "Farmers’ movements answer with a rival frame. The international peasant movement La Vía Campesina put forward [[food-sovereignty|food sovereignty]] in 1996. It is the right of peoples to define their own food and farming policies. It challenges trade liberalization in agriculture (see Unit 16 on the WTO) and large agribusiness. It is often set against “food security”, which says nothing about who produces the food."
-    ]},
-    {h:"The Green Revolution and its critics", body:[
-      "From the mid-1960s, new [[high-yielding-variety|high-yielding varieties]] of wheat and rice spread across South and Southeast Asia and Latin America. Norman Borlaug’s team in Mexico bred the wheat. The rice included IR8, released by the International Rice Research Institute in the Philippines in 1966. Farmers grew them with fertilizer and irrigation. A US aid official named it the [[green-revolution|Green Revolution]] in 1968. Borlaug won the Nobel Peace Prize in 1970.",
-      {table:[
-        ["","Defenders","Critics"],
-        ["Key voice","Prabhu Pingali, *PNAS* (2012)","Vandana Shiva, *The Violence of the Green Revolution* (1991)"],
-        ["Food and poverty","Higher yields, lower food prices, less poverty, less land cleared","Benefits went first to larger farmers with water and credit"],
-        ["Environment","Spared land that would otherwise have been plowed","Falling groundwater, soil damage, lost crop diversity"],
-        ["Lesson","Science and public investment work","Input-heavy models create dependence"]
-      ]},
-      "Most researchers now accept parts of both columns. They accept large gains in output and poverty reduction, and also real environmental costs, such as falling water tables in north-west India. A live debate asks why sub-Saharan Africa had no comparable revolution. It also asks whether foundation-backed programs such as the Alliance for a Green Revolution in Africa (founded 2006) repeat the model or adapt it."
-    ]},
-    {h:"Water governance", body:[
-      "Goal 6 shows real progress. Between 2015 and 2024, the share of people using safely managed drinking water rose from 68% to 74%, safely managed sanitation from 48% to 58%, and basic hygiene from 66% to 80%. Even so, about **2.1 billion people** still lack safely managed drinking water. Practitioners call the field [[wash|WASH]] (water, sanitation and hygiene).",
-      "The governance debate turns on what water is. The **Dublin Statement** (1992) said water has an economic value and should be recognized as an economic good, which supported pricing and private concessions. When a privatized concession in Cochabamba, Bolivia, raised bills in 2000, mass protests forced it out, and the case became a symbol for critics of privatization. In 2010 the General Assembly recognized a [[human-right-to-water|human right to water and sanitation]] (resolution 64/292), adopted by vote with a large group of abstentions.",
-      "Most experts now favor [[iwrm|integrated water resources management]], which coordinates water, land and users across a whole basin. Many draw on Ostrom’s work on commons (see {{commons-governance}} in Unit 17). Shared rivers such as the Mekong (Unit 12) show the international side. On low-lying Pacific atolls, such as those of Kiribati and Tuvalu, households rely on rainwater and thin lenses of fresh groundwater. Drought and seawater can spoil these, so water security there is also climate adaptation (Unit 17)."
-    ]},
-    {h:"Health as development, and the nexus", body:[
-      "The Alma-Ata Declaration (1978) made [[primary-health-care|primary health care]] the route to “health for all”. In the MDG era, money flowed instead to **vertical** programs for single diseases, through new funds such as the Global Fund and Gavi (Unit 13). These saved many lives. But, critics argued, they left general health systems weak. The SDGs returned to systems through target 3.8 on [[universal-health-coverage|universal health coverage]]. The UN’s 2026 report finds the coverage index up only from 68 to 71 between 2015 and 2023, with 4.6 billion people lacking essential services. Middle-income countries offer contrasting routes. Thailand’s universal coverage scheme was launched in 2001–02 and is financed mainly from taxes. It is often cited as an example of reaching near-universal coverage before becoming rich.",
-      "Famine, cholera and displacement fall between emergency aid and long-term development. At the World Humanitarian Summit (Istanbul, 2016), donors and agencies signed the [[grand-bargain|Grand Bargain]]. It included a promise to work more closely across that divide. In February 2019 the OECD’s development committee adopted a Recommendation on the [[hdp-nexus|humanitarian–development–peace nexus]]. It asks for joint analysis, joint programming and multi-year financing.",
-      "Supporters say crises last for years, so separating emergency relief from development wastes money. Critics, including some humanitarian NGOs, warn that working with governments on development can compromise **neutrality and independence**. In their view, these are what give humanitarians access in wars where the government is a party.",
-      {h:"Common misconceptions"},
+    {h:"Ozone: the success story and why", body:[
+      {lead:"Few environmental treaties can show that the problem is actually being fixed. The ozone treaties can."},
+      "In 1974 Mario Molina and Sherwood Rowland showed that chlorofluorocarbons (CFCs), used in refrigerators and sprays, could destroy stratospheric ozone. In 1985 British Antarctic Survey scientists reported a deep seasonal loss over Antarctica, soon called the “ozone hole”. The Vienna Convention (1985) set a framework; the [[montreal-protocol|Montreal Protocol]] (1987; in force 1989) set phase-out schedules, which parties tightened repeatedly as the science firmed. A [[multilateral-fund|Multilateral Fund]] (agreed in 1990) pays developing countries’ agreed extra costs, and parties restrict trade in controlled substances with non-parties. In 2009 it became the first treaty in UN history ratified by every country.",
+      "The WMO released the panel’s assessment of the results in January 2023. The assessment found nearly 99 percent of the banned substances phased out. It also found the ozone layer on track to return to 1980 values around 2066 over Antarctica, 2045 over the Arctic and 2040 elsewhere. The [[kigali-amendment|Kigali Amendment]] (2016; in force 2019) extended the treaty to HFCs.",
+      "Why did it work? Three explanations, which can be combined:",
       {list:[
-        "“Famine means there is no food.” Often food is on sale; some groups cannot get it.",
-        "“The Green Revolution was simply good” or “simply bad”. The evidence shows large gains and real costs.",
-        "“Water privatization always fails” or “always works”. Outcomes depend on regulation, contracts and capacity.",
-        "“Health aid means building hospitals.” Most gains come from primary care, vaccines, clean water and sanitation."
+        "**Knowledge.** Peter Haas (1992) traced how an [[epistemic-community|epistemic community]] of atmospheric scientists framed the problem for governments. US negotiator Richard Benedick’s *Ozone Diplomacy* (1991) is the insider account.",
+        "**Interests.** Detlef Sprinz and Tapani Vaahtoranta (*International Organization*, 1994) argued that states’ positions follow two things: how vulnerable they are to the harm, and how costly it is to cut. When substitutes appeared, the costs fell for the main producers.",
+        "**Design.** Few producers, available substitutes, money for developing countries and trade measures that made staying out unattractive."
       ]},
-      {terms:["entitlement-approach","ipc-classification","food-security","food-sovereignty","green-revolution","high-yielding-variety","wash","human-right-to-water","iwrm","primary-health-care","universal-health-coverage","grand-bargain","hdp-nexus"]}
+      {fig:'<svg viewBox="0 0 340 330"><path class="d-ink" d="M44,288 V22" stroke-width="2"/><path class="d-ink" d="M44,288 H332" stroke-width="2"/><path class="d-inkf" d="M44,12 L38,24 H50 Z"/><path class="d-inkf" d="M338,288 L326,282 V294 Z"/><rect class="d-sage" x="54" y="26" width="132" height="122" rx="8" stroke-width="2"/><text x="120" y="70" text-anchor="middle">Pushers</text><text class="s" x="120" y="94" text-anchor="middle">push for strong</text><text class="s" x="120" y="110" text-anchor="middle">rules</text><rect class="d-gold" x="194" y="26" width="134" height="122" rx="8" stroke-width="2"/><text x="261" y="70" text-anchor="middle">Intermediates</text><text class="s" x="261" y="94" text-anchor="middle">want rules, fear</text><text class="s" x="261" y="110" text-anchor="middle">the cost</text><rect class="d-soft" x="54" y="156" width="132" height="122" rx="8" stroke-width="2"/><text x="120" y="200" text-anchor="middle">Bystanders</text><text class="s" x="120" y="224" text-anchor="middle">little at stake</text><text class="s" x="120" y="240" text-anchor="middle">either way</text><rect class="d-rose" x="194" y="156" width="134" height="122" rx="8" stroke-width="2"/><text x="261" y="200" text-anchor="middle">Draggers</text><text class="s" x="261" y="224" text-anchor="middle">resist costly</text><text class="s" x="261" y="240" text-anchor="middle">rules</text><text class="s" x="120" y="310" text-anchor="middle">Low abatement cost</text><text class="s" x="261" y="310" text-anchor="middle">High abatement cost</text><text class="s" x="24" y="88" text-anchor="middle" transform="rotate(-90 24 88)">High vulnerability</text><text class="s" x="24" y="218" text-anchor="middle" transform="rotate(-90 24 218)">Low vulnerability</text></svg>', alt:"A two-by-two grid. The horizontal axis runs from low to high abatement cost; the vertical axis from low to high ecological vulnerability. High vulnerability and low cost: pushers, who push for strong rules. High vulnerability and high cost: intermediates, who want rules but fear the cost. Low vulnerability and low cost: bystanders, with little at stake. Low vulnerability and high cost: draggers, who resist costly rules.", cap:"Sprinz and Vaahtoranta’s interest-based model (1994). In ozone, cheap substitutes moved key producers out of the dragger box; in climate, many economies remain there."},
+      "Compliance still needs watching. Scientists detected unexpected CFC-11 emissions in 2018, traced largely to eastern China; China’s government acted against illegal production, and the emissions fell.",
+      {ex:"**Task:** use Sprinz and Vaahtoranta’s model to predict three fictional countries’ positions in the plastics treaty talks.\n1. First I define the two axes for **this** problem, because the model is general: **vulnerability** = how much plastic pollution harms the country (coasts, fisheries, tourism, health); **abatement cost** = how costly it would be to limit production and harmful chemicals (size of its petrochemical industry and exports).\n2. Next I score each country.\n• Coralia, a small island state: plastic washes up on its reefs and beaches (high vulnerability); it makes almost no plastic (low cost). Predicted: **pusher**.\n• Petrovia, a large oil and petrochemical exporter with an inland capital: low vulnerability, high cost. Predicted: **dragger**.\n• Midland, a coastal manufacturing economy with a big plastics industry: high vulnerability, high cost. Predicted: **intermediate**, likely to favor waste rules over production limits and to bargain for finance.\n3. Then I compare predictions with **stated positions** in the talks. In the real negotiations, a High Ambition Coalition seeks production limits, while many oil and petrochemical producers argue for a focus on waste. That broad pattern fits the model.\n4. Then I note **what the model misses**: ideas, domestic coalitions such as waste pickers’ groups, and how a treaty’s design (finance, flexibility) could lower costs and move countries along the cost axis, as substitutes did for ozone.\n**Result:** “The interest-based model predicts the main split in the plastics talks, between vulnerable low-cost states and invulnerable high-cost producers. Its weakness is that it treats costs as fixed; treaty design aims precisely to change them.”\n**Common mistake:** treating the boxes as fixed identities. A country moves boxes when technology, prices or politics change, which is how ozone succeeded.", label:"Example: predicting positions with the interest-based model"}
+    ]},
+    {h:"Biodiversity: from Rio to Kunming-Montreal", body:[
+      "The [[convention-on-biological-diversity|Convention on Biological Diversity]] (CBD; 1992, in force 1993) has three objectives. They are conservation, sustainable use, and fair sharing of the benefits from genetic resources. Almost every state is a party. The United States signed but has not ratified. Protocols followed on biosafety (Cartagena, 2000) and on [[access-and-benefit-sharing|access and benefit-sharing]] (Nagoya, 2010).",
+      "Biodiversity is harder to govern than ozone. Its main drivers are land-use change, overexploitation, pollution, invasive species and climate change. They run through farming, trade and everyday consumption, and there is no single unit to count, like tonnes of CO₂. The record is sobering. None of the twenty Aichi Biodiversity Targets agreed in 2010 was fully met by 2020. The response was the [[kunming-montreal-gbf|Kunming-Montreal Global Biodiversity Framework]], adopted in December 2022 at COP15, held in Montreal under China’s presidency. It sets four goals for 2050 and 23 targets for 2030.",
+      {table:[
+        ["Target","What it asks"],
+        ["2","At least 30% of degraded ecosystems under effective restoration by 2030"],
+        ["3 (“[[thirty-by-thirty|30 by 30]]”)","At least 30% of land, inland waters, and coastal and marine areas effectively conserved by 2030. This recognizes Indigenous and traditional territories"],
+        ["18","Identify harmful subsidies by 2025 and cut them by at least 500 billion dollars a year by 2030"],
+        ["19","At least 200 billion dollars a year from all sources by 2030, including international finance to developing countries"]
+      ]},
+      "Two debates stand out. Some Indigenous organizations and human rights researchers warn that 30 by 30 could revive “fortress conservation” that expels people. Supporters point to the text’s recognition of Indigenous and traditional territories. And countries argue over [[digital-sequence-information|digital sequence information]]: genetic data used without sharing benefits. COP16 (Cali, 2024) created the Cali Fund for this and a permanent body for Indigenous peoples and local communities.",
+      "COP17 in Yerevan, Armenia (October 2026) held the first global review. The CBD reported that the world is “off track” to meet the 23 targets. Parties adopted the Yerevan Pathway, with priorities to 2030 such as reforming harmful subsidies and more support for developing countries. Japan’s Satoyama Initiative, launched with UN partners at COP10 in Nagoya (2010), is one example of the landscapes-shaped-by-people approach the framework now encourages."
+    ]},
+    {h:"Oceans: high seas, fish and the seabed", body:[
+      "Unit 10 covered UNCLOS and the [[bbnj-agreement|BBNJ Agreement]] (see {{law-of-the-sea}}). Its four parts cover marine genetic resources, area-based tools such as high-seas marine protected areas, environmental impact assessments, and capacity-building and technology transfer. It entered into force on January 17, 2026, and passed 100 parties in September 2026. Its first Conference of the Parties is scheduled for January 11–22, 2027, in New York. Climate and ocean law meet here too. Sea-level rise could shift the baselines from which maritime zones are measured. In 2021 Pacific Islands Forum leaders declared that their zones, once established, would not be reduced by it (Unit 10 lists this among open questions).",
+      "Fisheries are governed in layers. One layer is regional fisheries management organizations such as the Western and Central Pacific Fisheries Commission (Unit 13). Another is the FAO’s Port State Measures Agreement (2009) against [[iuu-fishing|illegal, unreported and unregulated (IUU) fishing]]. A third is the WTO’s [[fisheries-subsidies-agreement|Agreement on Fisheries Subsidies]], adopted in 2022 and in force since September 15, 2025. It bans subsidies to IUU fishing, to fishing overfished stocks and to fishing on the unregulated high seas.",
+      "The deep seabed beyond national jurisdiction is managed by the International Seabed Authority, whose rules for commercial mining were still unfinished as of November 2026. A group of states calls for a precautionary pause; others, and some companies, want mining to start, to supply minerals for batteries. In April 2025 the US government ordered faster permits under its own law. Many ISA members criticized this as bypassing the international system. The US argues its law is consistent with international law."
+    ]},
+    {h:"Plastics: a treaty still being negotiated", body:[
+      "In March 2022 the UN Environment Assembly (resolution 5/14) launched talks on a legally binding [[plastics-treaty|instrument on plastic pollution]], “including in the marine environment”. The instrument is to cover the full life cycle of plastic. The plan was to finish by the end of 2024.",
+      {ol:["2022–2024: five sessions, from Punta del Este to Busan.","August 2025: the resumed session in Geneva ends without agreement.","October 2025: the chair resigns.","February 2026: a one-day session in Geneva elects Julio Cordano of Chile as chair.","June–September 2026: informal heads-of-delegation meetings in Nairobi (June 30–July 3) and Bangkok (September 27–30), using a chair’s paper to aid the negotiations. No treaty text had been agreed as of November 2026."]},
+      "The divisions are clear and should be attributed. A group of countries, including a High Ambition Coalition co-chaired by Norway and Rwanda, wants global limits on plastic production and controls on harmful chemicals. Other countries, many of them oil and petrochemical producers such as Saudi Arabia, argue that the treaty should focus on waste management and recycling. In their view, production should be left to national choices. Parties also disagree on whether to decide by consensus or allow voting, and on finance. Plastics are hard to govern for several reasons. Production is tied to the petrochemical industry, most plastic is cheap and short-lived, and waste systems differ hugely between countries. Millions of informal waste pickers in Asia, Africa and Latin America collect much of what is recycled. They have asked for a just transition of their own."
+    ]},
+    {h:"Comparing regimes", body:[
+      {table:[
+        ["Regime","Legal form","Status (Nov 2026)"],
+        ["Ozone","Binding treaty with trade measures and a fund","Universal; recovery on track"],
+        ["Biodiversity (GBF)","Non-binding framework under a binding convention","First review: off track"],
+        ["High seas (BBNJ)","Binding agreement","In force since January 2026"],
+        ["Plastics","Binding instrument planned","Still under negotiation"]
+      ]},
+      "These bodies overlap with the climate regime (forests, oceans and HFCs appear in several), forming what Unit 9 called a [[regime-complex|regime complex]]. A good seminar comparison asks the same questions of each. How hard is the problem? Who are the pushers and draggers? What does the design offer reluctant states, and how is compliance checked?",
+      {ex:"**Task:** compare the ozone regime and the plastics negotiations using the four questions in this section.\n1. First I write the four questions as headings, because the same questions must be asked of both: **how hard is the problem**, **who pushes and who drags**, **what does the design offer reluctant states**, and **how is compliance checked**?\n2. Next I answer them for **ozone**.\n• Problem: a few chemicals, made by few producers, with substitutes available by the late 1980s.\n• Pushers and draggers: once substitutes appeared, the main producers’ costs fell and they stopped dragging.\n• Design: phase-out schedules tightened over time, a Multilateral Fund for developing countries, and trade restrictions with non-parties.\n• Compliance: reporting, an implementation committee, and atmospheric measurements that can detect cheating (as with CFC-11 in 2018).\n3. Then for **plastics**, as of November 2026.\n• Problem: thousands of products, tied to the petrochemical industry, cheap and short-lived, with very different waste systems.\n• Pushers and draggers: a High Ambition Coalition against many oil and petrochemical producers.\n• Design: undecided, including whether to cap production and how to decide (consensus or voting).\n• Compliance: not yet designed; no single measure like ozone concentration.\n4. Then I draw the **comparison**: on every question plastics is harder, which helps explain why talks that aimed to finish by 2024 had not produced an agreed treaty by November 2026.\n**Result:** “The ozone regime combined a narrow problem, available substitutes, money and trade incentives; the plastics talks face a broad problem, entrenched producers and no agreed design. The comparison explains the different progress without assuming bad faith on either side.”\n**Common mistake:** using ozone as proof that ‘treaties work’. The comparison shows the conditions under which one did.", label:"Example: comparing two regimes on the same questions"},
+      "Judging success is itself a research problem. Edward Miles, Arild Underdal and colleagues (*Environmental Regime Effectiveness*, 2002) help separate questions like these. Did behavior change? Did the environment improve? And would either have happened anyway? The ozone regime is widely judged to score well on all three. For most others the honest answer is “partly” or “too early to tell”. That is why careful comparison matters more than league tables.",
+      {terms:["montreal-protocol","multilateral-fund","kigali-amendment","convention-on-biological-diversity","access-and-benefit-sharing","kunming-montreal-gbf","thirty-by-thirty","digital-sequence-information","iuu-fishing","fisheries-subsidies-agreement","plastics-treaty"]}
     ]}
    ],
    try:[
-    {id:"e4u17-l4-x1", type:"mcq", q:"A drought hits a farming region. Food prices in the regional market stay stable because traders bring grain from elsewhere, but landless laborers lose their farm jobs and begin to starve. What does Sen’s approach say?", options:[
-      {t:"An entitlement failure: they lost the wages they used to buy food", ok:true, why:"Right, even though food was available. Their endowment (labor) could no longer be exchanged for food. Public works or cash transfers would restore entitlements."},
-      {t:"It cannot be a famine, because food is still on sale", why:"That is the food availability view Sen criticized."},
-      {t:"The cause is overpopulation", why:"Nothing in the case concerns population; the mechanism is lost wages."},
-      {t:"Only food aid can help, because the markets in the region have failed", why:"Markets supplied food; the problem is purchasing power, so income support can work."}
+    {id:"e4u17-l4-x1", type:"sort", q:"Invented countries in a negotiation on a new pollutant. Place each in Sprinz and Vaahtoranta’s model.", buckets:["Pusher","Intermediate","Bystander","Dragger"], items:[
+      {t:"Country A is badly harmed by the pollutant and has cheap alternatives", b:0, why:"High vulnerability, low cost: it pushes for strong rules."},
+      {t:"Country B is badly harmed but its main industry depends on the pollutant", b:1, why:"High vulnerability, high cost: it wants rules but fears their price."},
+      {t:"Country C is barely affected and barely uses the pollutant", b:2, why:"Low vulnerability, low cost: little at stake."},
+      {t:"Country D is barely affected and is the world’s largest producer", b:3, why:"Low vulnerability, high cost: it resists costly rules."}
     ]},
-    {id:"e4u17-l4-x2", type:"sort", q:"Which dimension of food security does each problem mainly concern?", buckets:["Availability","Access","Utilization","Stability"], items:[
-      {t:"A national harvest falls by a third", b:0, why:"Less food is produced: availability."},
-      {t:"Food is in the stores, but a family’s income has collapsed", b:1, why:"Economic access: Sen’s central question."},
-      {t:"Children eat enough calories but suffer from diarrhea from unsafe water", b:2, why:"The body cannot use the food well: utilization."},
-      {t:"Every few years a price spike pushes households into hunger", b:3, why:"Food security varies over time: stability."},
-      {t:"A remote village has no road, so its people cannot reach the nearest market", b:1, why:"Physical access: the food exists, but people cannot get to it."}
+    {id:"e4u17-l4-x2", type:"order", q:"Put the ozone story in order.", items:[
+      {t:"Molina and Rowland show that CFCs can destroy stratospheric ozone", why:"1974: the scientific warning."},
+      {t:"British scientists report the Antarctic ozone loss", why:"1985, the same year as the Vienna Convention."},
+      {t:"The Montreal Protocol is signed", why:"1987."},
+      {t:"The Protocol becomes the first treaty ratified by every country", why:"2009."},
+      {t:"The Kigali Amendment adds HFCs", why:"2016; in force 2019."}
     ]},
-    {id:"e4u17-l4-x3", type:"mcq", q:"Which statement about the IPC is accurate?", options:[
-      {t:"Phase 5 needs thresholds for food gaps, malnutrition and deaths", ok:true, why:"Right: at least 20% of households with extreme food gaps, 30% of children acutely malnourished, and two deaths per 10,000 people a day. An independent review committee checks the finding."},
-      {t:"Famine is declared by the UN Secretary-General", why:"No single agency declares famine; it is classified through the IPC process."},
-      {t:"Famine is defined as any national harvest that falls below the average", why:"The IPC uses household, nutrition and mortality evidence, not harvest size."},
-      {t:"The IPC has never classified famine since it began", why:"It has classified famine several times, for example in Somalia (2011), South Sudan (2017), parts of Sudan (2024 and 2025) and Gaza Governorate (2025)."}
+    {id:"e4u17-l4-x3", type:"mcq", q:"Which factors help explain why the Montreal Protocol worked better than climate treaties so far? Choose all that apply.", options:[
+      {t:"Substitutes for CFCs became available, lowering costs for major producers", ok:true, why:"Yes: lower abatement costs moved producers from draggers toward pushers."},
+      {t:"A fund paid developing countries’ agreed extra costs of switching", ok:true, why:"Yes: the Multilateral Fund brought developing countries in."},
+      {t:"Trade restrictions with non-parties made staying out unattractive", ok:true, why:"Yes: trade measures discouraged free riding."},
+      {t:"The ozone layer is not a shared resource, so no one could free-ride", why:"Wrong: it is a global commons; the treaty succeeded despite the free-rider problem."}
     ]},
-    {id:"e4u17-l4-x4", type:"sort", q:"Is each claim one that **defenders** or **critics** of the Green Revolution typically make?", buckets:["Defenders","Critics"], items:[
-      {t:"Higher yields lowered food prices for poor consumers", b:0, why:"A central defense (Pingali 2012)."},
-      {t:"It replaced diverse local varieties with a few uniform ones", b:1, why:"A critique of lost biodiversity (Shiva 1991)."},
-      {t:"It spared forests and grasslands that would otherwise have been plowed", b:0, why:"The land-sparing argument."},
-      {t:"It drained groundwater through heavy irrigation", b:1, why:"An environmental critique, for example in north-west India."},
-      {t:"Larger farmers with credit and water gained first", b:1, why:"A distributional critique."}
+    {id:"e4u17-l4-x4", type:"match", q:"Match each Kunming-Montreal target to its content.", pairs:[
+      ["Target 2","At least 30% of degraded ecosystems under effective restoration by 2030","Restoration."],
+      ["Target 3","At least 30% of land and sea effectively conserved by 2030","“30 by 30”."],
+      ["Target 18","Cut harmful incentives, including subsidies, by at least 500 billion dollars a year by 2030","Harmful subsidies."],
+      ["Target 19","Mobilize at least 200 billion dollars a year from all sources by 2030","Finance."]
     ]},
-    {id:"e4u17-l4-x5", type:"match", q:"Match each document or event to what it did.", pairs:[
-      ["Dublin Statement (1992)","Said water should be recognized as an economic good","Used to justify pricing and private concessions."],
-      ["Resolution 64/292 (2010)","Recognized a human right to water and sanitation","Adopted by vote in the General Assembly."],
-      ["Alma-Ata Declaration (1978)","Made primary health care the route to “health for all”","The foundation of the systems approach."],
-      ["Grand Bargain (2016)","Committed donors and agencies to reforms, including more funding for local responders","Signed at the World Humanitarian Summit in Istanbul."],
-      ["La Vía Campesina (1996)","Put forward food sovereignty","A rival frame to food security."]
+    {id:"e4u17-l4-x5", type:"mcq", q:"Fatima writes in November 2026: “The High Seas Treaty is still waiting for ratifications.” What should she write instead?", options:[
+      {t:"It entered into force on January 17, 2026", ok:true, why:"Right: the dated, accurate status. It passed 100 parties in September 2026, and its first COP is scheduled for January 2027."},
+      {t:"It was abandoned in 2023", why:"It was adopted in June 2023, not abandoned."},
+      {t:"It entered into force in 1994, together with UNCLOS", why:"1994 is UNCLOS; BBNJ is a separate, later agreement."},
+      {t:"It only covers fishing quotas", why:"It covers genetic resources, protected areas, impact assessments and capacity-building. Fishing quotas stay with fisheries bodies."}
     ]},
-    {id:"e4u17-l4-x6", type:"mcq", q:"Why are some humanitarian NGOs worried about the humanitarian–development–peace nexus?", options:[
-      {t:"Working with a warring government can compromise their neutrality", ok:true, why:"Right, and their independence. Access in conflict depends on being seen as neutral; development work usually goes through the state."},
-      {t:"They think crises are always short, so long-term planning is unnecessary", why:"Most agree crises are often protracted; the worry is about principles, not duration."},
-      {t:"The nexus bans humanitarian aid in conflict zones", why:"It does no such thing; it seeks coordination."},
-      {t:"It moves all humanitarian funding to development banks", why:"The Grand Bargain itself says the aim is not to shift funding but to work across boundaries."}
-    ]},
-    {id:"e4u17-l4-x7", type:"spot", q:"A seminar handout on food and water. Tap each **error**.", ask:"is an error", parts:[
-      {t:"Sen argued that famines can occur even when food availability has not fallen much.", flag:false, why:"Correct: the core of the entitlement approach."},
+    {id:"e4u17-l4-x6", type:"spot", q:"A briefing on the plastics talks. Tap each sentence that is **wrong**.", ask:"is wrong", parts:[
+      {t:"UNEA resolution 5/14 (2022) launched negotiations covering the full life cycle of plastic.", flag:false, why:"Correct."},
       " ",
-      {t:"The Green Revolution began in sub-Saharan Africa in the 1940s.", flag:true, why:"Wrong: it spread mainly across South and Southeast Asia and Latin America from the mid-1960s, and Africa’s lack of one is a debate in itself."},
+      {t:"The treaty was adopted in Busan in December 2024.", flag:true, why:"Wrong. Busan (INC-5) ended without agreement, as did the resumed session in Geneva in August 2025."},
       " ",
-      {t:"About 2.1 billion people still lack safely managed drinking water, according to the UN’s 2026 report.", flag:false, why:"Correct."},
+      {t:"In February 2026 delegates elected a new chair, Julio Cordano of Chile.", flag:false, why:"Correct."},
       " ",
-      {t:"Food sovereignty and food security mean the same thing.", flag:true, why:"Wrong: food sovereignty is about who controls food and farming policy, a rival frame to food security."},
+      {t:"All countries agree that the treaty should cap plastic production.", flag:true, why:"Wrong. Production limits are the central disagreement: some countries want them, others want the focus on waste management."},
       " ",
-      {t:"Universal health coverage is SDG target 3.8.", flag:false, why:"Correct."}
+      {t:"Parties also disagree on whether decisions should be taken by consensus or by vote.", flag:false, why:"Correct: decision-making rules are contested."}
     ]},
-    {id:"e4u17-l4-x8", type:"explain", q:"Explain to a friend how people can starve while the markets are full of food, using Sen’s entitlement approach. What does this mean for famine relief, and what do critics such as de Waal add?", size:"3–5 sentences", hint:"Ask not how much food there is, but what each person can command with what they have.", model:"Before Sen, people usually explained famine by a fall in the food supply. Sen asked instead what each person can command by legal means. This means what they own, such as land or their labor, and what they can get for it through wages, prices, trade or transfers. If food prices rise much faster than wages, landless laborers lose their command over food even while it is on sale, as in Bengal in 1943. So relief can work through incomes, such as cash or public works that pay enough to buy food. Critics such as de Waal add that most modern famines are political, caused or prolonged by conflict.", points:["Contrasts the food-supply view with Sen’s entitlement approach", "Explains entitlement: what a person owns and can exchange for food", "Gives an example of prices rising faster than wages, such as Bengal 1943", "Draws the relief lesson: protect incomes, not only deliver food", "Adds de Waal’s point that modern famines are mostly political"]}
+    {id:"e4u17-l4-x7", type:"sort", q:"What is the status of each instrument as of November 2026?", buckets:["Binding and in force","Adopted, but not a binding treaty","Still under negotiation"], items:[
+      {t:"Montreal Protocol", b:0, why:"In force since 1989, ratified by every country."},
+      {t:"BBNJ Agreement", b:0, why:"In force since January 17, 2026."},
+      {t:"WTO Agreement on Fisheries Subsidies", b:0, why:"In force since September 15, 2025."},
+      {t:"Kunming-Montreal Global Biodiversity Framework", b:1, why:"A COP decision under the CBD: politically agreed, not a separate binding treaty."},
+      {t:"Global plastics instrument", b:2, why:"No text agreed as of November 2026."},
+      {t:"International Seabed Authority rules for commercial mining", b:2, why:"Still unfinished as of November 2026."}
+    ]},
+    {id:"e4u17-l4-x8", type:"explain", q:"Explain why the ozone regime succeeded, using at least two of the lesson’s three explanations (knowledge, interests, design). Then explain why the same recipe is harder to apply to plastics.", size:"3–5 sentences", hint:"Think about how many producers there were, and what happened to their costs when substitutes appeared.", model:"On knowledge, Haas showed how an epistemic community of atmospheric scientists framed the problem. On interests, Sprinz and Vaahtoranta argued that positions follow vulnerability and the cost of cutting; once cheap substitutes for CFCs appeared, the main producers’ costs fell and they stopped dragging. On design, there were few producers, a Multilateral Fund paid developing countries’ extra costs, and trade restrictions made staying out unattractive. Plastics is harder on each count: thousands of products tied to the petrochemical industry, cheap and short-lived, with very different waste systems. Many oil and petrochemical producers want waste rules, not production limits, and no treaty text had been agreed by November 2026.", points:["Uses the knowledge explanation (scientists as an epistemic community)", "Uses the interest explanation: substitutes lowered producers’ costs", "Uses the design explanation: few producers, a fund or trade measures", "Explains at least one reason plastics is a harder problem", "Describes the producers’ position on plastics accurately, without judging it"]}
    ],
    apply:{
-    intro:"Analysis tasks with free official sources.",
+    intro:"Check treaty status and national follow-up yourself.",
     tasks:[
-     {t:"Read an IPC analysis", how:[
-       "Open the IPC website (ipcinfo.org) and choose a recent country analysis.",
-       "Note the phases reported, the population in each, and the drivers named (conflict, prices, weather, disease).",
-       "Write three sentences on which of Sen’s and de Waal’s explanations fits better, and why."
-     ], write:"Country and date… Phases and numbers… Drivers… Sen or de Waal…"},
-     {t:"Map one water or health system", how:[
-       "Choose a city or district with data you can find. Sources include the WHO/UNICEF Joint Monitoring Programme, a national statistics office or a utility report.",
-       "Note who supplies water or primary health care, who pays, and who is left out.",
-       "Classify the arrangement: public, private, community or mixed."
-     ], write:"Place… Supplier… Who pays… Who is left out… Type…"},
+     {t:"Check a treaty’s status at the source", how:[
+       "Open the UN Treaty Collection (treaties.un.org) and find the BBNJ Agreement or the Minamata Convention on Mercury.",
+       "Note the dates of adoption and entry into force and the current number of parties, with today’s date.",
+       "Pick three countries from different regions and note whether each is a party."
+     ], write:"Treaty… Adopted… In force… Parties as of [date]… Country 1… Country 2… Country 3…"},
+     {t:"Follow one country’s biodiversity plan", how:[
+       "On the CBD website, find the national biodiversity strategy and action plan (NBSAP) or national targets of one country.",
+       "Find its version of Target 3 (30 by 30). Does it set a national percentage? Does it mention Indigenous or traditional territories?",
+       "Write two sentences comparing it with the global target."
+     ], write:"Country… Its Target 3… Percentage… Indigenous and traditional territories… Comparison…"},
      {t:"Seminar questions", how:[
        "Choose one and write 150–250 words with a position and a counter-argument.",
-       "1. Does Sen’s link between democracy and famine still hold for famines caused by war?",
-       "2. Was the Green Revolution a model to repeat in Africa, or a warning?",
-       "3. Should humanitarian agencies join the nexus, or stay apart?"
-     ], write:"My question… My position… Evidence… Counter-argument…"}
+       "1. What can climate negotiators learn from the Montreal Protocol, and what cannot be copied?",
+       "2. Is “30 by 30” a conservation breakthrough or a risk to Indigenous land rights?",
+       "3. Should a plastics treaty limit production, or focus on waste?"
+     ], write:"My question… My position… Evidence… Counter-argument… My reply…"}
     ],
-    proof:"Notes on one IPC analysis read through Sen and de Waal, a map of one water or health system, and a seminar paragraph with a counter-argument."
+    proof:"A dated treaty-status note, one country’s Target 3 compared with the global target, and a seminar paragraph with a counter-argument."
    },
    read:[
-    {book:"sdgr26", where:"The Goal 2, Goal 3 and Goal 6 chapters", note:"The latest figures on hunger, health coverage and water."},
-    {book:"soc", where:"Sections 19.1 “The Social Construction of Health”, 19.2 “Global Health”, 19.4 “Comparative Health and Medicine” and 19.5 “Theoretical Perspectives on Health and Medicine”", note:"Background on health as a social and global issue."},
-    {book:"eir", where:"Chapter 10 “Global Poverty and Wealth”", note:"Short background on poverty and hunger in IR."}
+    {book:"pilmpa", where:"Chapter 16 “International Environmental Law”", note:"Read after this lesson: principles and regimes of environmental law, from several perspectives."},
+    {book:"wced87", where:"Chapter 6 “Species and Ecosystems: Resources for Development” and Chapter 10 “Managing the Commons”", note:"How the Brundtland Commission saw biodiversity, the oceans and other commons in 1987."},
+    {book:"eir", where:"Chapter 15 “The Environment” (Raul Pacheco-Vega)", note:"A short overview of environmental regimes."}
    ]
   },
   /* ===================== LESSON 5 ===================== */
-  {id:"e4u17-l5", title:"Doing development work and research", minutes:65,
-   hook:{q:"In 2019 the OECD’s Development Assistance Committee revised the criteria that most aid agencies use to evaluate projects. It added one new criterion to the five it had used since 1991. Which one?", options:["Coherence","Equity","Participation","Innovation"], answer:0, reveal:"**Coherence**: how well an intervention fits with other policies and programs in the same place. These include the donor’s own trade or migration policies. The six criteria are now relevance, coherence, effectiveness, efficiency, impact and sustainability. This lesson walks through how development projects are designed, evaluated and criticized, and closes the cluster on sustainable development."},
+  {id:"e4u17-l5", title:"The politics of the energy transition", minutes:60,
+   hook:{q:"At COP28 in Dubai (2023), parties agreed text on fossil fuels in energy systems for the first time. Which verb did the agreed text use?", options:["“Phase out”","“Phase down”","“Transition away from”","“Ban”"], answer:2, reveal:"**“Transitioning away from fossil fuels in energy systems, in a just, orderly and equitable manner”.** Many countries had pushed for “phase out”; others refused. Two years earlier, at Glasgow, a last-minute change backed by India and China turned “phase-out” of unabated coal power into “phasedown”. Single words carry huge stakes, which is why this lesson ends with a method for reading negotiations."},
    goals:[
-     "Describe the project cycle and read or build a logframe",
-     "Use the six OECD-DAC evaluation criteria and match evaluation methods to questions",
-     "Explain participation and localization, and the main critiques of each",
-     "Apply “do no harm”, safeguarding and research ethics to work in another country",
-     "Plan a development policy brief",
-     "Connect the four units of the sustainable development cluster"
+     "Explain the position of fossil-fuel producers, the idea of stranded assets and the supply-side turn in climate politics",
+     "Describe just transition and the Just Energy Transition Partnerships, with their status as of 2026",
+     "Explain the politics of critical minerals and clean-technology supply chains. Attribute each position",
+     "Compare green industrial policies, including the EU’s carbon border adjustment, neutrally",
+     "Analyze a climate negotiation with a step-by-step method, using COP31 as a recent example"
    ],
    learn:[
-    {h:"The project cycle", body:[
-      {lead:"Most development money is spent through projects: a well-defined set of activities, with a budget, a schedule and a promise of results."},
-      "Almost every agency, from development banks to small NGOs, uses a version of the [[project-cycle|project cycle]]:",
-      {fig:'<svg viewBox="0 0 340 310"><defs><marker id="e4u17l5a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 Z"/></marker></defs><rect class="d-lup" x="108" y="8" width="124" height="46" rx="8" stroke-width="2"/><text x="170" y="27" text-anchor="middle">Identify</text><text class="s" x="170" y="44" text-anchor="middle">problem, context</text><rect class="d-lup" x="208" y="80" width="124" height="46" rx="8" stroke-width="2"/><text x="270" y="99" text-anchor="middle">Design</text><text class="s" x="270" y="116" text-anchor="middle">logframe, checks</text><rect class="d-gold" x="208" y="190" width="124" height="46" rx="8" stroke-width="2"/><text x="270" y="209" text-anchor="middle">Approve</text><text class="s" x="270" y="226" text-anchor="middle">budget, financing</text><rect class="d-gold" x="108" y="256" width="124" height="46" rx="8" stroke-width="2"/><text x="170" y="275" text-anchor="middle">Implement</text><text class="s" x="170" y="292" text-anchor="middle">with partners</text><rect class="d-sage" x="8" y="190" width="124" height="46" rx="8" stroke-width="2"/><text x="70" y="209" text-anchor="middle">Monitor</text><text class="s" x="70" y="226" text-anchor="middle">indicators, risks</text><rect class="d-sage" x="8" y="80" width="124" height="46" rx="8" stroke-width="2"/><text x="70" y="99" text-anchor="middle">Evaluate</text><text class="s" x="70" y="116" text-anchor="middle">DAC criteria</text><path class="d-ink" d="M234,40 L262,76" stroke-width="2" marker-end="url(#e4u17l5a)"/><path class="d-ink" d="M270,128 V186" stroke-width="2" marker-end="url(#e4u17l5a)"/><path class="d-ink" d="M262,238 L234,264" stroke-width="2" marker-end="url(#e4u17l5a)"/><path class="d-ink" d="M106,264 L78,238" stroke-width="2" marker-end="url(#e4u17l5a)"/><path class="d-ink" d="M70,188 V130" stroke-width="2" marker-end="url(#e4u17l5a)"/><path class="d-ink" d="M78,76 L106,40" stroke-width="2" marker-end="url(#e4u17l5a)"/><text x="170" y="150" text-anchor="middle">Lessons feed</text><text x="170" y="170" text-anchor="middle">the next project</text></svg>', alt:"A cycle of six boxes joined by arrows: identify (problem, context), design (logframe, checks), approve (budget, financing), implement (with partners), monitor (indicators, risks), evaluate (DAC criteria), and back to identify. In the center: lessons feed the next project.", cap:"The project cycle. In practice the stages overlap, and the loop from evaluation back to design is the one most often broken."}
-      ,"The cycle looks neutral, but each stage has politics: who identifies the problem, whose knowledge counts in design, and who reads the evaluation."
+    {h:"Producers, rents and the supply side", body:[
+      {lead:"For some states, oil and gas pay for the government itself. What does an [[energy-transition|energy transition]] mean for them?"},
+      "Political economists call states that live mainly on external resource rents **rentier states** (Hossein Mahdavy, 1970; Hazem Beblawi and Giacomo Luciani, 1987). The idea is linked to the [[resource-curse|resource curse]] debate of Unit 12. For such states a fast transition threatens revenue, jobs and the social contract.",
+      "Investors face a parallel problem. If the Paris goals are met, some fossil reserves can never be burned and some plants will close early: [[stranded-assets|stranded assets]]. Christophe McGlade and Paul Ekins (*Nature*, 2015) estimated what keeping warming below 2 °C would require. About a third of oil reserves, half of gas reserves and over 80 percent of coal reserves, they found, should remain unused. In 2015 Mark Carney, then Governor of the Bank of England, called climate change a “tragedy of the horizon”. In his view, its costs fall beyond the time frames of markets and politicians.",
+      "Producers’ arguments deserve an accurate hearing. Many say the regime should target **emissions, not production**, through carbon capture and efficiency. They also say that developing countries have a right to use their resources, as the African Union argued in its 2022 common position on energy access and just transition. And they argue that demand, not supply, drives emissions. Producers also diversify, as in Saudi Arabia’s Vision 2030. Three recent COPs were hosted by major oil and gas producers (the United Arab Emirates in 2023, Azerbaijan in 2024 and Brazil in 2025). Critics questioned the choice, while the hosts argued that producers must be part of the solution.",
+      "Climate politics has nonetheless turned to the supply side. Examples are Glasgow’s coal “phasedown” (2021) and Dubai’s [[transition-away-from-fossil-fuels|transitioning away]] (2023). Vanuatu, Tuvalu and others have also called since 2022 for a fossil fuel non-proliferation treaty. At COP30 in Belém (2025), over 80 countries backed a roadmap away from fossil fuels, but it was left out of the agreed decision. Saudi Arabia and other producers opposed it. The Brazilian presidency launched roadmaps outside the formal text. In April 2026, 57 countries met in Santa Marta, Colombia, at the First Conference on Transitioning Away from Fossil Fuels. Colombia, the Netherlands, Tuvalu and Ireland co-hosted it. A second is planned for early 2027."
     ]},
-    {h:"Logframes and theories of change", body:[
-      "The classic design tool is the [[logical-framework|logical framework (logframe)]], drawn up in 1969–70 by Leon Rosenberg and colleagues for the US Agency for International Development. Many other donors later adopted it, in versions such as Germany’s ZOPP. It is a four-by-four matrix. Here is a cut-down example for a rural water project:",
+    {h:"Just transition and the JETPs", body:[
+      "[[just-transition|Just transition]] began in trade unions: workers in coal, oil and heavy industry should not bear the cost of change. The ILO adopted guidelines in 2015, the Paris preamble mentions it, and COP30 agreed to develop a just transition mechanism.",
+      "[[jetp|Just Energy Transition Partnerships]] (JETPs) put the idea into finance. In each, a group of donor governments and banks backs one emerging economy’s plan to move off coal.",
       {table:[
-        ["Level","Summary","Indicator (verified by)","Assumption"],
-        ["Goal","Better child health in the district","Diarrhea cases fall (clinic records)","No major epidemic"],
-        ["Purpose","Households use safe water","Share using safe water (survey)","Water is affordable"],
-        ["Outputs","Wells built; committees trained","40 wells working (site visits)","Groundwater holds up"],
-        ["Activities","Drill wells; train committees","Budget spent on time (accounts)","Permits granted"]
+        ["Country","Announced","Initial package"],
+        ["South Africa","COP26, 2021","8.5 billion US dollars"],
+        ["Indonesia","G20 Bali, 2022","20 billion US dollars"],
+        ["Viet Nam","December 2022","15.5 billion US dollars"],
+        ["Senegal","June 2023","2.5 billion euros"]
       ]},
-      "Read it from the bottom: **if** the activities happen **and** the assumptions hold, **then** the outputs follow, and so on up. The assumptions column is the most important and the most neglected.",
-      "Des Gasper (“Evaluating the ‘Logical Framework Approach’ toward Learning-oriented Development Evaluation”, *Public Administration and Development*, 2000) listed the critiques. They include the “lock-frame” that is frozen at approval, “tunnel vision” that ignores side effects, box-filling, and donors who force the format on partners. Many agencies now pair logframes with a [[theory-of-change|theory of change]] (Unit 8). It maps the causal pathways and assumptions more flexibly. Both belong to wider [[results-based-management|results-based management]]."
+      "In March 2025 the United States withdrew from the partner groups for South Africa, Indonesia and Viet Nam and canceled its pledges. Germany and other partners said the work would continue. Each country published an investment plan (South Africa in 2022, Indonesia in 2023). Debates cover the mix of loans and grants and who sets the pace. They also cover coal workers in places such as South Africa’s Mpumalanga province, and Indonesia’s coal plants that power industrial parks."
     ]},
-    {h:"Evaluation: criteria and methods", body:[
-      "The OECD’s Development Assistance Committee first set out evaluation criteria in 1991 and revised them in 2019. The six [[dac-criteria|DAC criteria]] each ask one question:",
-      {table:[
-        ["Criterion","Question"],
-        ["Relevance","Is the intervention doing the right things?"],
-        ["Coherence","How well does it fit with other interventions and policies?"],
-        ["Effectiveness","Is it achieving its objectives?"],
-        ["Efficiency","How well are resources being used?"],
-        ["Impact","What difference does it make?"],
-        ["Sustainability","Will the benefits last?"]
-      ]},
-      "The DAC adds two principles: apply the criteria **thoughtfully**, and **not mechanistically**. An evaluation need not cover all six.",
-      "Methods follow the question. [[formative-summative-evaluation|Formative evaluations]] help improve a project while it runs; summative ones judge it at the end. Impact questions need a [[counterfactual]], often from a randomized trial or a quasi-experiment (see {{development-rcts}} in Unit 15 and {{regression-causal-inference}} in Unit 3). Ray Pawson and Nick Tilley’s *Realistic Evaluation* (1997) argued that the better question is “what works, for whom, in what circumstances, and why?” That question usually needs qualitative evidence as well, which is a case for {{mixed-methods|mixed methods}}."
+    {h:"Critical minerals and clean-technology supply chains", body:[
+      "Solar panels, wind turbines, batteries and grids need copper, lithium, nickel, cobalt, graphite and rare earths. Unit 15 covered [[critical-minerals|critical minerals]] as geoeconomics (see {{geoeconomics}}); here the question is what they mean for the transition.",
+      "The International Energy Agency’s *Global Critical Minerals Outlook 2026* reports that, excluding rare earths, the top refining country’s average share of key minerals rose to 72 percent in 2025. China is the leading refiner for most of them and Indonesia for nickel. China also holds over three-quarters of global battery pre-treatment capacity. The IEA counts a tripling since 2023 of mineral tariff codes under Chinese export controls.",
+      "Producer countries want more of the value. Indonesia banned exports of nickel ore from 2020 to attract processing at home. The Democratic Republic of the Congo, the main source of cobalt, and Chile, with large lithium reserves, have also tightened state control. Communities near mines raise water, land and labor concerns (see {{business-and-human-rights}}).",
+      "Positions on China’s role differ and should be attributed. The IEA and many developing-country governments note that low-cost Chinese panels and batteries have made clean energy cheaper worldwide. US, EU and some Asian governments warn of overcapacity and dependence. China’s government rejects the “overcapacity” label and says its industries reflect competitiveness and help the world meet climate goals."
     ]},
-    {h:"Participation and localization", body:[
-      "Robert Chambers’s *Rural Development: Putting the Last First* (1983) attacked “rural development tourism”. On these brief visits, he argued, experts saw villages near roads, in the dry season, and met mostly men and the better-off. So the poorest stayed unseen. In that book and in *Whose Reality Counts?* (1997) he championed {{participation-localisation|participatory}} methods. In [[participatory-rural-appraisal|participatory rural appraisal]], villagers draw their own maps, seasonal calendars and wealth rankings, so outsiders learn from them.",
-      "Participation became official policy. Then it became the target of a famous critique. Bill Cooke and Uma Kothari’s edited book *Participation: The New Tyranny?* (2001) argued that participatory exercises can make decisions already taken look legitimate. They can let local elites speak for everyone. They can also hide power behind a language of consensus. James Ferguson’s idea of the [[anti-politics-machine|anti-politics machine]] (Unit 15) makes a similar point about development as a whole.",
-      "The newer debate is about [[aid-localisation|localization]]: shifting money and decisions to local and national organizations. In the Grand Bargain (2016), donors and agencies committed to give at least 25% of humanitarian funding to local and national responders “as directly as possible” by 2020. Independent reviews have reported that direct funding stayed far below that level. Movements to “shift the power” and “decolonize aid” argue that the barriers are structural, from risk rules to the language of reports. Skeptics stress accountability for public money. Unit 12’s [[local-turn|local turn]] in peacebuilding is the same argument in another field."
-    ]},
-    {h:"Ethics of working in other countries", body:[
-      "Mary B. Anderson’s *Do No Harm: How Aid Can Support Peace — or War* (1999) showed that aid entering a conflict becomes part of it. In her account, goods can be stolen to feed fighters. Hiring from one group can deepen divisions, and working through warlords can lend them legitimacy. She asked agencies to map **dividers** and **connectors** in every context. Research ethics uses the same phrase, [[do-no-harm|do no harm]], for a related principle (Unit 3).",
-      "After a series of scandals, agencies adopted [[safeguarding-aid|safeguarding]] policies to prevent sexual exploitation and abuse by their own staff. The scandals are a reminder that power gaps between aid workers and recipients are large.",
-      "For researchers and volunteers the practical rules are the ones from {{fieldwork-ethics}}. Get local ethics approval and permits. Protect data. Obtain [[informed-consent|informed consent]] in the local language. Think about your [[positionality|positionality]]. Pay and credit local partners as co-researchers rather than as “fixers”. And be wary of short-term volunteering that does work local people could be paid to do."
-    ]},
-    {h:"Writing a development policy brief", body:[
-      "Unit 8 set out the structure of a [[policy-brief|policy brief]] (see {{writing-a-policy-brief}}). Development briefs add four habits:",
-      {ol:[
-        "**Name the decision and the decision-maker**: a ministry, a donor’s country office, an NGO board.",
-        "**Grade the evidence and its context**: a trial in one country may not transfer ([[external-validity|external validity]]).",
-        "**Show costs and distribution**: cost per person reached, and who gains or loses, by gender, place and income.",
-        "**Test feasibility**: who must implement it, and who might block it."
-      ]},
-      {ex:"Title: Cash first? Responding to rising food prices in the northern districts\nKey messages:\n• Food is available in local markets, but laborers’ wages have fallen behind prices: an entitlement problem.\n• Evidence from several countries suggests cash transfers can reach people faster and more cheaply than food deliveries where markets work. Results vary.\n• We recommend cash through existing mobile-money agents, with food deliveries where markets fail, and monthly price monitoring.", label:"Example: the opening of a brief"},
-      {ex:"**Task.** An invented case. Norland’s Ministry of Education must decide by March whether to extend a school-meals pilot from 40 to 400 rural schools. Draft the opening of a brief using the four habits.\n\n1. **First I name the decision and who makes it**, because a brief addressed to “the government” advises no one: the Minister, before the March budget round.\n2. **Then I grade the evidence.** The pilot was randomized. Attendance rose by 6 percentage points compared with similar schools without meals. That is strong evidence for those 40 schools. But they were all near roads and markets, so the result may not hold in remote schools ([[external-validity|external validity]]).\n3. **Next I show costs and who gains.** Meals cost about 25 crowns per student per school day. The largest gains in attendance were among girls and the poorest households.\n4. **Then I test feasibility.** Remote schools lack kitchens and reliable supply roads. The farmers’ union backs buying food locally. The finance ministry worries about a cost that comes back every year.\n5. **Finally I write a recommendation that follows from steps 1–4**, not from enthusiasm for the pilot.\n\n**Finished opening:**\n“Recommendation: extend school meals to 150 schools in 2027, including 50 remote schools, and evaluate before going further.\n• In the pilot, attendance rose by 6 percentage points, most for girls.\n• Remote schools differ from the pilot schools, so the gain may be smaller there.\n• Cost: about 25 crowns per student per day; buying from local farmers spreads the benefit.”\n\n**Common mistake:** recommending the full scale-up because the pilot “worked”. A good brief says where the evidence stops.", label:"Example: writing a brief step by step"}
-    ]},
-    {h:"Synthesis: the sustainable development cluster", body:[
-      "This unit closes the four-unit cluster. Each unit took one angle on the same question: how can people everywhere live better lives within the planet’s limits, and who decides?",
-      {fig:'<svg viewBox="0 0 340 362"><rect class="d-lup" x="8" y="10" width="156" height="100" rx="8" stroke-width="2"/><text class="s" x="86" y="32" text-anchor="middle">Unit 15</text><text x="86" y="54" text-anchor="middle">Ideas, measures</text><text class="s" x="86" y="76" text-anchor="middle">growth, capabilities,</text><text class="s" x="86" y="92" text-anchor="middle">aid, institutions</text><rect class="d-gold" x="176" y="10" width="156" height="100" rx="8" stroke-width="2"/><text class="s" x="254" y="32" text-anchor="middle">Unit 16</text><text x="254" y="54" text-anchor="middle">Trade, money, debt</text><text class="s" x="254" y="76" text-anchor="middle">who pays, on</text><text class="s" x="254" y="92" text-anchor="middle">what terms</text><rect class="d-sage" x="8" y="120" width="156" height="100" rx="8" stroke-width="2"/><text class="s" x="86" y="142" text-anchor="middle">Unit 17</text><text x="86" y="164" text-anchor="middle">Planet, climate</text><text class="s" x="86" y="186" text-anchor="middle">limits, justice,</text><text class="s" x="86" y="202" text-anchor="middle">energy transition</text><rect class="d-rose" x="176" y="120" width="156" height="100" rx="8" stroke-width="2"/><text class="s" x="254" y="142" text-anchor="middle">Unit 18</text><text x="254" y="164" text-anchor="middle">Goals, practice</text><text class="s" x="254" y="186" text-anchor="middle">SDGs, gender, food,</text><text class="s" x="254" y="202" text-anchor="middle">projects</text><rect class="d-panel" x="8" y="234" width="324" height="120" rx="8" stroke-width="2"/><text x="170" y="258" text-anchor="middle">Debates across all four</text><text class="s" x="24" y="282">1 Growth, or limits to growth?</text><text class="s" x="24" y="302">2 States, markets or communities?</text><text class="s" x="24" y="322">3 Who decides, and who pays?</text><text class="s" x="24" y="342">4 What counts as evidence?</text></svg>', alt:"Four boxes in a grid. Unit 15: ideas and measures, growth, capabilities, aid and institutions. Unit 16: trade, money and debt, who pays and on what terms. Unit 17: planet and climate, limits, justice and the energy transition. Unit 18: goals and practice, the SDGs, gender, food and projects. Below, a panel lists four debates across all four units: growth or limits to growth; states, markets or communities; who decides and who pays; what counts as evidence.", cap:"One cluster, four angles, four debates that run through all of them."}
-      ,{list:[
-        "**Growth or limits?** Sen’s capabilities and the HDI (Unit 15), [[planetary-boundaries|planetary boundaries]] (Unit 17) and the tension inside the SDGs between target 8.1 and Goals 12–13 (Lesson 1).",
-        "**States, markets or communities?** The developmental state and the Washington Consensus (Unit 15), value chains and debt (Unit 16), Ostrom’s commons (Unit 17), water concessions and microfinance (Lessons 3–4).",
-        "**Who decides and who pays?** See country ownership and new donors (Unit 15), voice in the IMF and debt talks (Unit 16), common but differentiated responsibilities and climate finance (Unit 17), and the Open Working Group and localization (this unit).",
-        "**What counts as evidence?** Poverty lines and randomized trials (Unit 15), IPCC assessments (Unit 17), SDG indicators, the IPC and the DAC criteria (this unit)."
-      ]},
-      {key:"A strong seminar argument on development names which of these debates it joins, uses evidence from more than one unit, and says honestly what its evidence cannot show."},
-      {h:"Common misconceptions about development practice"},
+    {h:"Green industrial policy", body:[
+      "[[green-industrial-policy|Green industrial policy]] means governments steer investment into clean industries. They use subsidies, tax credits, public procurement, local-content rules or trade measures (see [[industrial-policy]]). Dani Rodrik (2014) argued that it can correct market failures in new technologies. Critics warn of subsidy races, waste and protectionism.",
       {list:[
-        "“A completed logframe proves the project works.” It states a hypothesis; only monitoring and evaluation test it.",
-        "“Participation is always empowering.” It can be captured by local elites (Cooke and Kothari).",
-        "“Local organizations are neutral.” They have their own politics, which is a reason to understand them, not to bypass them.",
-        "“Randomized trials answer every question.” They answer some impact questions well and say less about why, for whom and at what scale."
+        "**China**: long-running support for solar, batteries and electric vehicles.",
+        "**United States**: the Inflation Reduction Act (2022) offered large clean-energy tax credits; a 2025 law cut many of them back.",
+        "**European Union**: the Green Deal Industrial Plan (2023), the Net-Zero Industry Act (2024) and the [[cbam|Carbon Border Adjustment Mechanism]] (CBAM). The CBAM’s definitive period began on January 1, 2026. It covers cement, iron and steel, aluminum, fertilizers, electricity and hydrogen.",
+        "**Japan**: the GX (Green Transformation) Promotion Act (2023), with 20 trillion yen of GX transition bonds over a decade. Japan’s approach also includes a mandatory emissions trading scheme from fiscal year 2026 for companies emitting 100,000 tonnes of CO₂ or more a year.",
+        "**India**: production-linked incentives for solar modules and batteries."
       ]},
-      {terms:["project-cycle","logical-framework","results-based-management","dac-criteria","formative-summative-evaluation","participatory-rural-appraisal","aid-localisation","safeguarding-aid"]}
+      "CBAM shows the clash. The EU says it puts a [[carbon-pricing|carbon price]] on imports to prevent [[carbon-leakage|carbon leakage]]. Leakage means production moving to countries with weaker rules. (Who ends up paying a tax like this, buyers or sellers, is the question of tax incidence: {{price-interventions}}, Unit 14.) India, China, South Africa and others call it unilateral and inconsistent with CBDR-RC. COP30 launched a dialogue on climate and trade, with the WTO, UNCTAD and the International Trade Centre.",
+      "A Global South argument cuts across these debates. Governments such as India’s and Indonesia’s note that rich countries now subsidize their own clean industries heavily. Meanwhile, they argue, trade rules and conditions on finance limit the **policy space** of poorer countries to do the same. Supporters of open trade reply that subsidy races divert scarce public money and that cheap imports, wherever they come from, speed up the transition."
+    ]},
+    {h:"How to analyze a climate negotiation", body:[
+      "Robert Putnam’s **two-level game** (*International Organization*, 1988) is a good start. Negotiators bargain abroad (Level I) while every deal must win approval at home (Level II). The set of deals each side could ratify is its **win-set**; agreement is possible only where win-sets overlap.",
+      {fig:'<svg viewBox="0 0 340 320"><text x="170" y="22" text-anchor="middle">Level I: negotiators at the COP</text><ellipse class="d-sage" cx="126" cy="130" rx="96" ry="72" stroke-width="2"/><ellipse class="d-gold" cx="214" cy="130" rx="96" ry="72" stroke-width="2" fill-opacity="0.55"/><text x="84" y="126" text-anchor="middle">A’s</text><text x="84" y="144" text-anchor="middle">win-set</text><text x="256" y="126" text-anchor="middle">B’s</text><text x="256" y="144" text-anchor="middle">win-set</text><text class="s" x="170" y="120" text-anchor="middle">possible</text><text class="s" x="170" y="136" text-anchor="middle">deals</text><text class="s" x="170" y="152" text-anchor="middle">overlap</text><path class="d-ink" d="M84,220 V202" stroke-width="2"/><path class="d-ink" d="M256,220 V202" stroke-width="2"/><rect class="d-soft" x="10" y="222" width="150" height="86" rx="8" stroke-width="2"/><rect class="d-soft" x="180" y="222" width="150" height="86" rx="8" stroke-width="2"/><text x="85" y="244" text-anchor="middle">Level II: A</text><text class="s" x="85" y="264" text-anchor="middle">parliament, industry,</text><text class="s" x="85" y="280" text-anchor="middle">unions, voters,</text><text class="s" x="85" y="296" text-anchor="middle">courts</text><text x="255" y="244" text-anchor="middle">Level II: B</text><text class="s" x="255" y="264" text-anchor="middle">parliament, industry,</text><text class="s" x="255" y="280" text-anchor="middle">unions, voters,</text><text class="s" x="255" y="296" text-anchor="middle">courts</text></svg>', alt:"Two overlapping ovals labeled A’s win-set and B’s win-set under the heading Level I: negotiators at the COP. The overlap is labeled possible deals. Below each oval a box for Level II at home: parliament, industry, unions, voters, courts.", cap:"Putnam’s two-level game. Domestic politics sets the size of each win-set; a deal is possible only in the overlap."},
+      "A seven-step checklist for a seminar paper:",
+      {ol:["**Text.** Which agenda item and draft decision? Track the [[bracketed-text|brackets]] (unagreed wording) from draft to final text.","**Coalitions.** Which groups spoke (see {{climate-negotiating-coalitions}})?","**Interests.** Vulnerability and costs: pushers, draggers and the rest.","**Domestic politics.** Elections, industries, courts: what limits each win-set?","**Institutions.** The UNFCCC never adopted its voting rule, so decisions need [[consensus-rule|consensus]]; the [[cop-presidency|presidency]] drafts compromise texts, and “nothing is agreed until everything is agreed”.","**Ideas and science.** IPCC findings, the 1.5 °C norm, justice frames.","**Outcome.** Ambition, legal force, finance, follow-up: who gained what?"]},
+      {ex:"**Task:** in a fictional finance negotiation, donor Norland and a coalition of recipient countries bargain over a yearly finance goal. Find whether a deal is possible, then see what a domestic change does.\n1. First I estimate each side’s **win-set**: the deals it could get approved at home. Norland’s parliament would approve any goal from 150 to 250 (billions, invented units). The recipient coalition’s members would accept nothing below 220.\n2. Next I find the **overlap**: 220 to 250. A deal is possible only in that range.\n3. Then I ask **where in the range** it lands. Putnam noted a paradox: a negotiator with a small win-set can bargain harder, because she can say “my parliament will not accept more”. If Norland’s negotiator persuades the other side that her limit is really 225, the deal may land near 225.\n4. Then I add a **domestic change**. After an election, Norland’s new parliament will accept at most 200. The overlap disappears: no deal is possible as the issue is framed.\n5. Then I look for ways to **re-open the overlap**: count a broader set of sources (public and private) so that a larger number costs Norland’s budget less; add a longer deadline; or link the deal to another issue that Norland’s voters value.\n6. Finally I connect it to the checklist above: domestic politics (step 4) and text (step 1), where the counting rules are in the [[bracketed-text|brackets]].\n**Result:** “Before the election, a deal between 220 and 250 was possible; afterwards, none was, unless negotiators changed what counted toward the goal or extended its timeline. Domestic politics, not only bargaining skill, decided whether agreement was possible.”\n**Common mistake:** analyzing only what happens in the conference hall. In a two-level game, the limits are often set at home before talks begin.", label:"Example: a two-level game with win-sets (invented figures)"},
+      {ex:"COP31 opened on November 9, 2026, in Antalya, Türkiye, and was scheduled to close on November 20. Under a compromise reached in 2025, Türkiye holds the presidency (COP31 President Murat Kurum, its environment minister) and Australia’s climate minister Chris Bowen leads the negotiations. The partners call it an “implementation COP”. The US administration sent no officials, though a congressional delegation was due to attend. The talks ran two days past the deadline and closed on November 22. The main cover decision, sometimes called the “Antalya pact”, was not adopted. The EU and several other countries rejected the final draft, which did not mention fossil fuels. Narrower decisions were adopted, for example on adaptation indicators and a just transition work programme. COP32 will meet in Addis Ababa, Ethiopia, in 2027 (UN News, November 22, 2026; Carbon Brief).", label:"Recent case: COP31 (Antalya, November 2026)"},
+      "Good sources are the decision texts on the UNFCCC website, the daily *Earth Negotiations Bulletin* (IISD) and statements by each group. Read at least one statement from a group you disagree with.",
+      {terms:["energy-transition","stranded-assets","transition-away-from-fossil-fuels","just-transition","jetp","green-industrial-policy","cbam","carbon-pricing","carbon-leakage","two-level-game","consensus-rule","cop-presidency"]}
     ]}
    ],
    try:[
-    {id:"e4u17-l5-x1", type:"order", q:"Put the project cycle in order, starting from the first step.", items:[
-      {t:"Identify the problem and its context", why:"Everything starts with whose problem, defined by whom."},
-      {t:"Design the project, often with a logframe, and appraise it", why:"Design sets objectives, indicators and assumptions."},
-      {t:"Approve the budget and financing", why:"A board or ministry signs off."},
-      {t:"Implement with partners", why:"Activities happen."},
-      {t:"Monitor indicators and risks", why:"Monitoring runs alongside implementation."},
-      {t:"Evaluate, and feed lessons into the next project", why:"The step most often skipped or ignored."}
+    {id:"e4u17-l5-x1", type:"sort", q:"Is each measure aimed at the **demand** for fossil fuels or their **supply**?", buckets:["Demand side","Supply side"], items:[
+      {t:"A carbon tax on fuel use", b:0, why:"It raises the cost of burning fuel, cutting demand."},
+      {t:"A ban on new oil and gas exploration licenses", b:1, why:"It limits future production."},
+      {t:"Efficiency standards for buildings", b:0, why:"They reduce energy use."},
+      {t:"A proposed fossil fuel non-proliferation treaty", b:1, why:"It aims to stop expansion of production."},
+      {t:"Subsidies for electric buses", b:0, why:"They reduce oil demand in transport."},
+      {t:"Ending public finance for new coal mines", b:1, why:"It constrains new supply."}
     ]},
-    {id:"e4u17-l5-x2", type:"match", q:"A school-meals project. Match each logframe entry to its row or column.", pairs:[
-      ["Goal","Better learning outcomes in the region","The long-term change the project contributes to."],
-      ["Purpose","Children attend school regularly and eat a daily meal","The change the project itself is responsible for."],
-      ["Output","Kitchens running in 60 schools","What the project delivers."],
-      ["Activity","Buy food from local farmers; train cooks","What the project does."],
-      ["Assumption","Food prices stay within the budget","A condition outside the project’s control that must hold."]
+    {id:"e4u17-l5-x2", type:"match", q:"Match each Just Energy Transition Partnership to its initial package.", pairs:[
+      ["South Africa (2021)","8.5 billion US dollars","Announced at COP26 in Glasgow."],
+      ["Indonesia (2022)","20 billion US dollars","Announced at the G20 summit in Bali."],
+      ["Viet Nam (2022)","15.5 billion US dollars","Announced in December 2022."],
+      ["Senegal (2023)","2.5 billion euros","Announced in June 2023."]
     ]},
-    {id:"e4u17-l5-x3", type:"match", q:"Match each evaluation question to the DAC criterion it belongs to.", pairs:[
-      ["Did the clinics still run two years after funding ended?","Sustainability","Will the benefits last?"],
-      ["Did the project fit with the health ministry’s own program and other donors’ work?","Coherence","The criterion added in 2019."],
-      ["Could the same results have been reached at lower cost?","Efficiency","How well resources were used."],
-      ["Did child mortality fall because of the project?","Impact","What difference it made, which needs a counterfactual."],
-      ["Did the project address what communities saw as their main need?","Relevance","Doing the right things."]
+    {id:"e4u17-l5-x3", type:"mcq", q:"Why does the Glasgow Climate Pact (2021) speak of a “phasedown” of unabated coal power rather than a “phase-out”?", options:[
+      {t:"India and China pressed for the softer word at the last minute", ok:true, why:"Right, and other parties accepted it to keep consensus. Under the consensus rule, a few major parties could insist on the change."},
+      {t:"Scientists recommended a slower path for coal in the IPCC report", why:"The wording was a political compromise, not a scientific recommendation."},
+      {t:"The EU proposed it to protect its own coal plants", why:"The EU was among those disappointed by the change."},
+      {t:"It was a translation error", why:"It was a deliberate, much-reported amendment."}
     ]},
-    {id:"e4u17-l5-x4", type:"mcq", q:"At a participatory village meeting, the headman and two large landowners do most of the talking, and the plan agreed matches what the donor proposed beforehand. Which critique does this illustrate?", options:[
-      {t:"Cooke and Kothari’s “new tyranny”", ok:true, why:"Right. Participation can legitimize decisions already made and let local elites speak for everyone; both features of “the new tyranny” appear here."},
-      {t:"Chambers’s critique of rural development tourism", why:"Chambers criticized experts who never listened; here a meeting happened, but it was captured."},
-      {t:"Anderson’s critique of aid feeding war", why:"There is no conflict dynamic in the case."},
-      {t:"Gasper’s critique of the lock-frame", why:"That concerns rigid matrices, not who speaks in meetings."}
+    {id:"e4u17-l5-x4", type:"mcq", q:"The IEA published its *Global Critical Minerals Outlook 2026*. According to it, what happened to supply concentration in mineral refining?", options:[
+      {t:"Excluding rare earths, the top refining country’s average share rose to 72 percent in 2025", ok:true, why:"Right: concentration increased, from 70 percent in 2023."},
+      {t:"Refining spread evenly across all continents", why:"The report found the opposite: more concentration."},
+      {t:"China’s share fell below 20 percent", why:"China remains the top refiner for most key minerals."},
+      {t:"The report gives no figures on concentration", why:"Concentration is one of its headline findings."}
     ]},
-    {id:"e4u17-l5-x5", type:"mcq", q:"In a district split between two communities, an agency hands out food only through the leaders of one of them, and hires all its drivers from that group. What would Anderson’s “do no harm” analysis say?", options:[
-      {t:"The aid is acting as a divider and should be redesigned", ok:true, why:"Right: it may deepen grievances, so it should be redesigned to work across both groups. Anderson asks agencies to spot how distributions and hiring map onto conflict lines."},
-      {t:"It is fine as long as the food reaches hungry people in the district", why:"Delivery is necessary but not enough; the side effects on the conflict matter."},
-      {t:"The agency should stop all aid immediately", why:"Anderson’s approach is to redesign, not automatically to withdraw."},
-      {t:"It is a question of efficiency only", why:"Efficiency does not capture the conflict effects."}
+    {id:"e4u17-l5-x5", type:"sort", q:"Attribute each statement on the EU’s Carbon Border Adjustment Mechanism to the side that makes it.", buckets:["EU’s stated case","Critics’ stated case"], items:[
+      {t:"It prevents carbon leakage by pricing the carbon in imports", b:0, why:"The EU’s main justification."},
+      {t:"It treats domestic producers and importers alike under the same carbon price", b:0, why:"The EU argues CBAM mirrors its own emissions trading costs."},
+      {t:"It is a unilateral trade measure that ignores CBDR-RC", b:1, why:"Argued by India, China, South Africa and others."},
+      {t:"It shifts the cost of Europe’s climate policy onto exporters in developing countries", b:1, why:"A common complaint from exporting countries."}
     ]},
-    {id:"e4u17-l5-x6", type:"sort", q:"Does each practice **advance** localization or **work against** it?", buckets:["Advances localization","Works against it"], items:[
-      {t:"Multi-year funding given directly to a local women’s organization", b:0, why:"Direct, predictable funding is the core of localization."},
-      {t:"A local NGO used only as a subcontractor to carry out an international agency’s design", b:1, why:"Money passes through, but decisions stay outside."},
-      {t:"Covering local partners’ overhead costs, not only project costs", b:0, why:"Lets local organizations build their own capacity."},
-      {t:"Reports and meetings only in a language local partners do not use", b:1, why:"A structural barrier to local leadership."},
-      {t:"Local staff in senior decision-making roles", b:0, why:"Shifts decision power."},
-      {t:"Risk rules that only large international bodies can meet", b:1, why:"A common reason funding does not flow directly."}
+    {id:"e4u17-l5-x6", type:"order", q:"Put the steps in the fight over fossil fuel language in order.", items:[
+      {t:"Glasgow: “phasedown of unabated coal power”", why:"COP26, 2021."},
+      {t:"Dubai: “transitioning away from fossil fuels in energy systems”", why:"COP28, 2023, the first global stocktake."},
+      {t:"Belém: a roadmap is left out of the decision; the presidency launches roadmaps outside it", why:"COP30, 2025."},
+      {t:"Santa Marta: 57 countries meet at the first conference on transitioning away from fossil fuels", why:"April 2026."}
     ]},
-    {id:"e4u17-l5-x7", type:"spot", q:"A draft development policy brief. Tap each sentence that **weakens** it.", ask:"weakens it", parts:[
-      {t:"This brief advises the health ministry on whether to fund community health workers in two provinces.", flag:false, why:"Good: it names the decision and the reader."},
+    {id:"e4u17-l5-x7", type:"spot", q:"A draft seminar paper, written on November 12, 2026. Tap each sentence that is **wrong or premature**.", ask:"is wrong or premature", parts:[
+      {t:"COP31 opened in Antalya, Türkiye, on November 9, 2026.", flag:false, why:"Correct."},
       " ",
-      {t:"A trial in one country proved this works everywhere.", flag:true, why:"Overclaims: one trial cannot show it works everywhere (external validity)."},
+      {t:"Türkiye holds the presidency, while Australia leads the negotiations.", flag:false, why:"Correct: the compromise reached in 2025."},
       " ",
-      {t:"Cost per person reached is estimated from the pilot budget.", flag:false, why:"Good: costs make options comparable."},
+      {t:"COP31 has already adopted a global phase-out of fossil fuels.", flag:true, why:"Premature and unsupported. As of November 12 the conference was under way and its outcomes were not known."},
       " ",
-      {t:"Everyone will benefit equally, so distribution need not be discussed.", flag:true, why:"Weak: development briefs should show who gains and who may lose."},
+      {t:"Because UNFCCC decisions are taken by majority vote, producer states cannot block outcomes.", flag:true, why:"Wrong. The UNFCCC never adopted its voting rule, so decisions are taken by consensus, which gives any determined group leverage."},
       " ",
-      {t:"The main risk is that trained workers leave for cities; we propose a retention allowance.", flag:false, why:"Good: names a risk and a response."}
+      {t:"A two-level-game analysis would look at what each government can sell at home.", flag:false, why:"Correct: that is the Level II question."}
     ]},
-    {id:"e4u17-l5-x8", type:"explain", q:"Explain why Robert Chambers championed participatory methods in development, and what Cooke and Kothari warned could go wrong with them.", size:"3–4 sentences", hint:"Who did visiting experts usually meet, and who did they miss?", model:"Chambers attacked “rural development tourism”. This means brief expert visits to villages near roads, in the dry season, where experts meet mostly men and the better-off, so the poorest stay unseen. He supported participatory methods, such as villagers drawing their own maps, seasonal calendars and wealth rankings, so that outsiders learn from them. Cooke and Kothari’s book *Participation: The New Tyranny?* (2001) warned that participatory exercises can make decisions already taken look legitimate. They can let local elites speak for everyone. They can also hide power behind a language of consensus. So participation is not automatically empowering: it depends on who speaks and who decides.", points:["Explains Chambers’s critique of brief expert visits that miss the poorest", "Gives an example of a participatory method", "Gives Cooke and Kothari’s warning about decisions already taken or elite capture", "Concludes that participation depends on who speaks and who decides"]}
+    {id:"e4u17-l5-x8", type:"explain", q:"Use Putnam’s two-level game to explain how an election in a donor country can make a climate finance deal impossible, however skilled the negotiators are. What could negotiators do about it?", size:"3–5 sentences", hint:"Define the win-set first. A deal can only land where the win-sets overlap.", model:"In a two-level game, negotiators bargain with each other at the conference (Level I), but any deal must also be approved at home by parliaments, industries and voters (Level II). The set of deals each side could get approved is its win-set, and agreement is possible only where the win-sets overlap. If a new parliament in the donor country will accept a much smaller goal than before, its win-set shrinks and the overlap with the recipients may disappear. Then no deal is possible as the issue is framed. Negotiators can try to re-open the overlap by counting more sources of finance, extending the deadline or linking issues.", points:["Explains the two levels: bargaining abroad and approval at home", "Defines a win-set", "Says a deal is possible only where win-sets overlap", "Explains how the election shrinks the donor’s win-set and can remove the overlap", "Suggests a way to re-open the overlap, such as counting more sources or linking issues"]}
    ],
    apply:{
-    intro:"Practical design and evaluation tasks, then the closing synthesis.",
+    intro:"Apply the method to live negotiations.",
     tasks:[
-     {t:"Build a mini logframe", how:[
-       "Pick a real or imagined project you know about (a community library, a clinic, a cooperative).",
-       "Fill in a four-row logframe: goal, purpose, outputs, activities, each with an indicator, a source and an assumption.",
-       "Underline the weakest assumption and say how you would monitor it."
-     ], write:"Goal… Purpose… Outputs… Activities… Indicators and sources… Assumptions… Weakest assumption…"},
-     {t:"Read a real evaluation", how:[
-       "Find a published evaluation from a development agency’s evaluation office or from an NGO. Most publish summaries online.",
-       "Note which DAC criteria it uses, which methods, and whether it has a counterfactual.",
-       "Write two sentences on what it can and cannot show."
-     ], write:"Evaluation… Criteria used… Methods… Counterfactual?… What it can and cannot show…"},
-     {t:"Seminar questions for the whole cluster", how:[
-       "Choose one and write 200–300 words, drawing on at least two of Units 15–18.",
-       "1. Is “sustainable development” a coherent goal, or a compromise between growth and limits?",
-       "2. Who should decide development priorities? National governments, donors, communities or global bodies?",
-       "3. What kind of evidence should count most in development policy, and what does each kind miss?"
-     ], write:"My question… Units I draw on… My position… Evidence… Counter-argument…"}
+     {t:"Analyze one negotiation day", how:[
+       "Open an *Earth Negotiations Bulletin* daily report from COP31 or COP30.",
+       "Choose one agenda item and fill in the seven steps. They are text, coalitions, interests, domestic politics, institutions, ideas and outcome so far.",
+       "Mark which steps the report could not answer and where you would look next."
+     ], write:"Agenda item… Text and brackets… Coalitions… Interests… Domestic politics… Institutions… Ideas… Outcome so far… Gaps…"},
+     {t:"Producer and importer: two positions", how:[
+       "Find one official statement on the energy transition from a major fossil-fuel producer. Also find one from a large energy importer (for example a G20 or COP statement).",
+       "Summarize each neutrally in two sentences beginning “X’s government argues that…”, with the date.",
+       "Note where their win-sets might overlap."
+     ], write:"Producer, date, position… Importer, date, position… Possible overlap…"},
+     {t:"Seminar questions", how:[
+       "Choose one and write 150–250 words with a position and a counter-argument.",
+       "1. Should climate policy target fossil fuel supply, or only demand?",
+       "2. Is green industrial policy a tool for the transition or a new form of protectionism?",
+       "3. Can JETPs work without the largest donor? What would success look like by 2030?"
+     ], write:"My question… My position… Evidence… Counter-argument… My reply…"}
     ],
-    proof:"A mini logframe with its weakest assumption marked. Notes on one real evaluation. A seminar paragraph that links several units, with a counter-argument."
+    proof:"A seven-step analysis of one negotiation item, two attributed positions on the energy transition, and a seminar paragraph with a counter-argument."
    },
    read:[
-    {book:"bhatt", where:"Chapter 10, “Experimental Research”, and Chapter 16, “Research Ethics”", note:"Background on experiments and research ethics, the foundations of impact evaluation and ethical fieldwork."},
-    {book:"sdgr26", where:"The Goal 17 chapter", note:"Aid, finance and statistical capacity: the means of implementation behind every project."},
-    {book:"eir", where:"Chapter 7 “Global Civil Society”", note:"Background on NGOs and civil society, the actors in much development practice."}
+    {book:"ipccsyr", where:"Summary for Policymakers, section C “Responses in the Near Term”", note:"Read after this lesson: the IPCC’s statements on energy-system transitions and their feasibility."},
+    {book:"pilmpa", where:"Chapter 17 “International Climate Change Law”", note:"Background on the legal form of COP decisions and the consensus practice."},
+    {book:"eir", where:"Chapter 8 “Global Political Economy” (Günter Walzenbach)", note:"The political economy background for producers, trade and industrial policy."}
    ]
   }
   ],
-  checkpoint:["e4u17-q02","e4u17-q06","e4u17-q11","e4u17-q14","e4u17-q17","e4u17-q21","e4u17-q24","e4u17-q28","e4u17-q31","e4u17-q35","e4u17-q39","e4u17-q43"],
+  checkpoint:["e4u17-q02","e4u17-q06","e4u17-q08","e4u17-q11","e4u17-q15","e4u17-q19","e4u17-q22","e4u17-q26","e4u17-q30","e4u17-q34","e4u17-q38","e4u17-q43"],
   cpBank:[
-   {id:"e4u17-cp01", lesson:"e4u17-l1", level:1, q:"No court enforces a global goal on clean cooking fuel. Yet a donor moves money toward it, and newspapers start ranking countries on it. What explains the goal’s influence?", options:[
-     {t:"It is a treaty, so states must comply", why:"Global goals are General Assembly resolutions with no legal force. Their influence comes from elsewhere."},
-     {t:"Goals set the agenda, create numbers to compare, and steer money", ok:true, why:"Yes. Scholars call this governing by goals: power without legal force."},
-     {t:"The IMF makes its loans conditional on meeting every single goal", why:"Nothing in the lesson says this. The goals’ power is to frame problems, set yardsticks and steer money."},
-     {t:"Countries that miss a goal lose their UN vote", why:"There are no such sanctions; follow-up and review are voluntary."}]},
-   {id:"e4u17-cp02", lesson:"e4u17-l1", level:2, q:"A target says: “Halve child mortality from its 1990 level.” Country A cuts it from 200 to 140 per 1,000; Country B from 40 to 20. Which point would Easterly draw from this?", options:[
-     {t:"B did better, because it met the target and A did not", why:"That is the judgment Easterly criticized: it ignores that A saved more lives per 1,000 children."},
-     {t:"The target is fair, because every country faces exactly the same percentage cut from 1990", why:"Easterly argued that the same proportional cut is harder for countries starting from high levels, mostly in Africa."},
-     {t:"Proportional targets can make high starters look like failures despite big gains", ok:true, why:"Right. A cut deaths by 60 per 1,000 but “failed”; B cut 20 and “succeeded”. This was Easterly’s case that the MDGs were unfair to Africa."},
-     {t:"Neither improved, because both still have child deaths", why:"Both improved. The question is how a proportional target judges very different starting points."}]},
-   {id:"e4u17-cp03", lesson:"e4u17-l1", level:2, q:"A think tank argues that the SDGs should be cut to a short list of the best-value targets, chosen by cost–benefit studies. Which kind of critique is this?", options:[
-     {t:"A critique of the form: too many targets to prioritize", ok:true, why:"Yes. This is the Copenhagen Consensus line. It attacks the number of targets, not their aims or who wrote them."},
-     {t:"A critique of the content: growth conflicts with ecology", why:"That is Hickel’s critique of target 8.1 against Goals 12–13, not an argument about the number of targets."},
-     {t:"A critique of the politics: who decides and who pays", why:"The think tank does not question who wrote the goals; it wants fewer of them."},
-     {t:"A charge of SDG-washing", why:"SDG-washing means attaching SDG logos to business as usual, not proposing a shorter list."}]},
-   {id:"e4u17-cp04", lesson:"e4u17-l2", level:1, q:"An SDG indicator has an agreed international method, but regular data exist for only about a third of countries. Which tier is it in?", options:[
-     {t:"Tier I", why:"Tier I needs regular data for at least half of countries and people in every region."},
-     {t:"Tier III", why:"The old Tier III meant no agreed method. Since 2020 no indicator remains there, and this one has a method."},
-     {t:"No tier, because it lacks data", why:"Indicators with an agreed method but irregular data still have a tier."},
-     {t:"Tier II", ok:true, why:"Right. Tier II means an agreed method but irregular data."}]},
-   {id:"e4u17-cp05", lesson:"e4u17-l2", level:3, q:"A country scores well on the indicator for Goal 10’s first target, which tracks income growth of the poorest 40%. Yet the gap between its richest and poorest has widened. Drawing on Lessons 1 and 2, what does this show?", options:[
-     {t:"Goal 10 has been met, because the official indicator moved in the right direction", why:"This treats the indicator as the goal. The lesson warns that the choice of indicator can narrow what a goal promises."},
-     {t:"The data must be wrong, because the two trends cannot happen together", why:"Both can be true: the poorest can gain while the richest gain even more."},
-     {t:"Goal 10 does not mention inequality", why:"Goal 10 is the inequality goal, one of the main additions compared with the MDGs."},
-     {t:"Indicators can narrow a goal: this one tracks the poorest’s growth, not the gap", ok:true, why:"Yes. Fukuda-Parr and others show how indicators can narrow goals, and Goodhart’s law warns what happens when a measure becomes a target."}]},
-   {id:"e4u17-cp06", lesson:"e4u17-l2", level:3, q:"A rich country tops the SDG Index. Critics point out that its imports of beef and timber drive deforestation abroad. Drawing on Lessons 1 and 2, which ideas explain why this matters?", options:[
-     {t:"Means of implementation, and the Tier system", why:"Means of implementation are money, technology and trade; tiers classify indicators by data. Neither captures harm caused abroad."},
-     {t:"Universality, and the spillovers national scores hide", ok:true, why:"Right. The SDGs apply to rich countries too, and borders hide spillovers, which the SDSN tracks in a separate spillover index."},
-     {t:"Food sovereignty, and the IPC famine scale", why:"These are Lesson 4 food concepts and do not explain the problem with a national index."},
-     {t:"Goodhart’s law, which means the index must have been invented", why:"Goodhart’s law is about measures that become targets. The point here is what national averages leave out."}]},
-   {id:"e4u17-cp07", lesson:"e4u17-l3", level:1, q:"A government pipes water close to villages, so women no longer spend hours each day carrying it. Which of the “three Rs” of unpaid care does this mainly serve?", options:[
-     {t:"Recognize", why:"Recognizing care means counting and valuing it, for example in time-use surveys."},
-     {t:"Redistribute", why:"Redistributing care means shifting it from women to men, or from households to the state and employers."},
-     {t:"Reduce", ok:true, why:"Yes. Infrastructure such as water, electricity and transport reduces the drudgery of unpaid care."},
-     {t:"Regulate", why:"This is not one of the three Rs. They are recognize, reduce and redistribute."}]},
-   {id:"e4u17-cp08", lesson:"e4u17-l3", level:2, q:"A cash transfer pays mothers if their children attend health checks. Evaluations show better child health, and also that mothers spend many extra hours waiting in line at clinics. Which question would a GAD scholar such as Molyneux raise?", options:[
-     {t:"Whether the transfers were large enough to raise GDP", why:"GDP is not the GAD question. GAD asks about gender relations, voice and who carries extra work."},
-     {t:"Whether it adds to women’s unpaid work and treats them as tools for their children", ok:true, why:"Right. Molyneux asked exactly this about Progresa and Bolsa Família."},
-     {t:"Whether the mothers formed groups with joint liability", why:"Joint liability belongs to group microcredit, not to cash transfers."},
-     {t:"Whether the program meets a WID efficiency goal by making better use of women’s labor", why:"That is WID’s logic. GAD asks the critical question about the burden on women."}]},
-   {id:"e4u17-cp09", lesson:"e4u17-l4", level:3, q:"A country has competitive elections and a free press. In one region, civil war blocks aid convoys and famine conditions appear. Which reading fits the lesson best?", options:[
-     {t:"This disproves Sen entirely, so democracy and a free press have nothing to do with famine", why:"Critics refine rather than reject Sen. His argument still explains why functioning democracies usually act on hunger."},
-     {t:"Famine cannot occur here, because a free press always prevents it", why:"Sen’s claim concerns functioning democracies. War can destroy entitlements by force in parts of a country."},
-     {t:"The cause must be a fall in total food supply", why:"The scenario points to blocked aid in a war, not a national shortage."},
-     {t:"It fits the refinement: war destroys entitlements by force, and famines are often political", ok:true, why:"Yes. Devereux notes the entitlement approach struggles with war, and de Waal argues most modern famines are caused or prolonged by conflict."}]},
-   {id:"e4u17-cp10", lesson:"e4u17-l4", level:2, q:"An IPC analysis classifies famine in an invented district. Six months later, after aid access improves, a new analysis no longer does. A blogger says the first classification “was wrong”. What is the best reply?", options:[
-     {t:"A classification describes a period; later analyses can change as conditions do", ok:true, why:"Right. The lesson stresses that IPC findings refer to a time, and later analyses can differ without the first being wrong."},
-     {t:"The blogger is right: famine classifications can never be revised once they are made", why:"They can and are revised. Conditions change, as the Gaza Governorate case in the lesson shows."},
-     {t:"Only the WFP can declare famine, so the IPC finding never counted", why:"Famine is classified through the IPC with an independent Famine Review Committee, not declared by one agency."},
-     {t:"A famine classification lasts at least five years by rule", why:"There is no such rule. A classification describes the period it covers."}]},
-   {id:"e4u17-cp11", lesson:"e4u17-l5", level:2, q:"A project hands out fortified flour (output) to cut child anemia (purpose). Anemia does not fall: many households lack clean water, so children keep getting infections. Drawing on Lessons 4 and 5, what went wrong?", options:[
-     {t:"The activities were never carried out", why:"The flour was delivered, so the activities and outputs happened. The chain broke later."},
-     {t:"An output-to-purpose assumption failed: food security also needs people to use food well, for example with clean water", ok:true, why:"Yes. The logframe’s assumptions column matters most, and utilization is one of food security’s four dimensions."},
-     {t:"The project needed more flour, because availability is the only dimension of food security that matters", why:"Availability was not the problem. Utilization (nutrition, clean water, health) is a separate dimension."},
-     {t:"The logframe proves the project worked, because outputs were delivered", why:"A completed logframe states a hypothesis. Only monitoring and evaluation test whether outputs led to the purpose."}]},
-   {id:"e4u17-cp12", lesson:"e4u17-l5", level:3, q:"At a participatory village meeting, only men speak. The agreed plan funds a road that traders wanted, not the water point many women had asked for. Drawing on Lessons 3 and 5, which diagnosis fits best?", options:[
-     {t:"Participation worked, because a plan was agreed by consensus of everyone in the room", why:"Cooke and Kothari warn that consensus language can hide power; agreement does not mean everyone had a voice."},
-     {t:"The meeting met the DAC criterion of efficiency", why:"Efficiency is about how resources are used, not about whose voices shaped the plan."},
-     {t:"Elites can capture participation, and gender relations shape whose needs count", ok:true, why:"Right. This combines the “new tyranny” critique with GAD’s focus on power between women and men."},
-     {t:"This is a WID success, because women were invited to the meeting", why:"Being invited is not the same as having a say. GAD looks at the power relations behind the outcome."}]}
+   {id:"e4u17-cp01", lesson:"e4u17-l1", level:1, q:"Over twenty years, pesticide run-off slowly poisons a river. People downstream fall ill one by one, and the harm almost never makes the news. Which concept names this kind of harm?", options:[
+     {t:"The tragedy of the commons", why:"That describes overuse of an open-access resource. The term for gradual, unseen harm is different."},
+     {t:"Slow violence", ok:true, why:"Yes. Rob Nixon named harms that unfold over years, and so escape the news, slow violence."},
+     {t:"The precautionary principle", why:"That is a rule for acting under scientific uncertainty, not a name for a kind of harm."},
+     {t:"Strong sustainability", why:"That is a position on whether natural capital can be replaced, not a description of gradual harm."}]},
+   {id:"e4u17-cp02", lesson:"e4u17-l1", level:2, q:"A minister says the economy can keep growing while emissions and resource use fall. An activist replies that rich economies must shrink material use, and so output, by design. Which positions are these?", options:[
+     {t:"Weak sustainability and strong sustainability", why:"Those positions are about whether human-made capital can replace natural capital. They are not about whether output must shrink."},
+     {t:"Limits to growth and the Anthropocene", why:"The Anthropocene names an age of human impact; it is not a position on growth policy."},
+     {t:"Polluter pays and ability to pay", why:"Those are principles for sharing the costs of climate action between countries."},
+     {t:"Green growth and degrowth", ok:true, why:"Right. Green growth claims growth can be decoupled from harm (OECD, 2011); degrowth (Jackson, Hickel) argues rich economies must shrink material use."}]},
+   {id:"e4u17-cp03", lesson:"e4u17-l1", level:2, q:"While global talks stall, a region’s cities, utilities and firms each try their own climate measures, copy what works and build trust with each other. Which idea describes this best?", options:[
+     {t:"Polycentric governance", ok:true, why:"Yes. Ostrom (2010) argued for many overlapping centers of decision that experiment and learn, instead of waiting for one global treaty."},
+     {t:"A climate club with outsider penalties", why:"Nordhaus’s climate club is a group of ambitious states imposing penalties on outsiders. There are no penalties here."},
+     {t:"Open access", why:"Open access means no rules and no owner. These actors are making rules."},
+     {t:"Pledge and review", why:"Pledge and review describes national pledges inside the UN process, such as NDCs, not local actors experimenting outside it."}]},
+   {id:"e4u17-cp04", lesson:"e4u17-l2", level:1, q:"In a negotiating session, one coalition argues hardest for limiting warming to 1.5 °C and for funding to deal with loss and damage. Which coalition is it most likely to be?", options:[
+     {t:"The Umbrella Group", why:"Its typical priority is ambition from all major emitters and transparency, not 1.5 °C and loss and damage above all."},
+     {t:"The Like-Minded Developing Countries, including China", why:"This group stresses differentiation and policy space."},
+     {t:"The Alliance of Small Island States (AOSIS)", ok:true, why:"Right. AOSIS pressed for 1.5 °C long before Paris and proposed an insurance pool for loss and damage in 1991."},
+     {t:"BASIC", why:"Brazil, South Africa, India and China mainly stress differentiation and policy space."}]},
+   {id:"e4u17-cp05", lesson:"e4u17-l2", level:2, q:"Country T’s NDC pledges a 40% emissions cut; it achieves only 25%. As the Paris Agreement was designed in 2015, which of these is a legally binding duty?", options:[
+     {t:"Achieving the 40% emissions target it chose for itself", why:"In the 2015 design the targets themselves are not binding; this is a key difference from the Kyoto Protocol. (Lesson 3 shows how the ICJ’s 2025 opinion later limited parties’ freedom over what an NDC contains.)"},
+     {t:"Cutting its emissions at least 5% below 1990 levels", why:"That was the collective Kyoto Protocol target for Annex B countries, not a Paris duty."},
+     {t:"Submitting its NDC and reporting on progress", ok:true, why:"Yes. Paris makes the duties to submit, explain and report binding, with transparency and peer pressure meant to raise ambition."},
+     {t:"Paying a set share into the loss and damage fund", why:"Contributions to the fund are not a binding Paris duty, and the Paris decision says Article 8 is no basis for liability."}]},
+   {id:"e4u17-cp06", lesson:"e4u17-l2", level:3, q:"A minister says: “Under Paris we choose our NDC freely, so a weak one is our business alone.” What is the best reply?", options:[
+     {t:"The government is right: the ICJ confirmed that NDCs are entirely at each party’s discretion", why:"The Court said the opposite: NDC content is not entirely discretionary."},
+     {t:"NDCs are self-chosen, but the ICJ said each must show the highest possible ambition", ok:true, why:"Right. Paris is bottom-up, but the 2025 advisory opinion limited that discretion."},
+     {t:"NDCs are binding targets negotiated by all parties, as in the Kyoto Protocol", why:"That describes the Kyoto Protocol’s Annex B targets. Paris targets are self-chosen."},
+     {t:"The ICJ ordered the government to double its NDC", why:"An advisory opinion gives no binding judgment and named no state as responsible."}]},
+   {id:"e4u17-cp07", lesson:"e4u17-l3", level:1, q:"A report counts a rice farmer’s methane and a frequent flyer’s CO₂ in exactly the same way. Which distinction from the lesson would a critic use?", options:[
+     {t:"Shue’s distinction between subsistence and luxury emissions", ok:true, why:"Yes. Shue (1993) separated emissions needed to survive from those for comfort, echoing Agarwal and Narain’s 1991 critique."},
+     {t:"Weak versus strong sustainability, from ecological economics", why:"That debate is about replacing natural capital, not about the moral weight of different emissions."},
+     {t:"Annex I versus non-Annex I parties under the UNFCCC", why:"That is a division between countries in the UNFCCC, not between kinds of emissions."},
+     {t:"Mitigation versus adaptation in climate policy", why:"That distinguishes cutting emissions from coping with impacts, not survival from comfort."}]},
+   {id:"e4u17-cp08", lesson:"e4u17-l3", level:2, q:"Country E makes steel almost entirely for export to Country F. Under which way of counting are the emissions from making that steel assigned to F?", options:[
+     {t:"Cumulative emissions", why:"Cumulative counting adds up emissions over time. It does not move emissions from the producer to the buyer."},
+     {t:"Per person emissions", why:"Per person counting divides a country’s emissions by its population; it does not reassign them across borders."},
+     {t:"Current annual emissions by territory", why:"Standard annual totals count emissions where they happen, which is Country E."},
+     {t:"Consumption-based accounting", ok:true, why:"Right. Consumption-based accounts move emissions from the country that makes goods to the country that buys them."}]},
+   {id:"e4u17-cp09", lesson:"e4u17-l4", level:2, q:"After a regional fisheries agreement began, fishing effort fell. In the same years, fuel prices doubled. Using Miles, Underdal and colleagues’ approach, which question matters most before crediting the agreement?", options:[
+     {t:"Would effort have fallen anyway, without the agreement?", ok:true, why:"Yes. Judging effectiveness means asking whether behavior changed because of the regime, not just after it."},
+     {t:"Was the agreement legally binding on all of its parties?", why:"Legal form matters, but it does not tell you whether the agreement caused the change."},
+     {t:"How many states signed the agreement?", why:"Participation is not the same as effect. The fuel price rise is a rival explanation that must be checked."},
+     {t:"Is the fishery a common-pool resource?", why:"It is, but that does not settle whether the agreement or fuel prices reduced fishing."}]},
+   {id:"e4u17-cp10", lesson:"e4u17-l4", level:3, q:"To meet “30 by 30”, a government expands a protected area and moves out Indigenous herders, who were not consulted. Drawing on Lessons 1 and 4, which concerns apply most directly?", options:[
+     {t:"Carbon leakage and the Kigali Amendment", why:"Neither fits. Leakage concerns production moving to laxer countries; Kigali phases down HFCs. The scenario is about conservation and people’s rights."},
+     {t:"The tragedy of the commons, which requires removing all users", why:"Ostrom and others showed that user communities can govern resources well. Removing them is not what the commons research recommends."},
+     {t:"“Fortress conservation”, and failures of recognition and participation", ok:true, why:"Right. Critics warn 30 by 30 could expel people, and Schlosberg’s framework flags whose knowledge counts and who has a say."},
+     {t:"Weak sustainability, because the lost land can simply be replaced elsewhere", why:"The issue is not substitution of natural capital but the treatment of the people who live there."}]},
+   {id:"e4u17-cp11", lesson:"e4u17-l5", level:3, q:"A’s parliament will ratify emission cuts of up to 20%; B’s will ratify only cuts of at least 30%. Then elections in A produce a majority that accepts cuts of up to 35%. In Putnam’s model, what changes?", options:[
+     {t:"Nothing, because only Level I bargaining decides the outcome", why:"Putnam’s point is that every deal must also win approval at home (Level II)."},
+     {t:"The win-sets now overlap, so a deal between 30% and 35% can be ratified", ok:true, why:"Yes. Before the election there was no overlap; after it, deals in the shared range are possible."},
+     {t:"A’s position is weaker, so it must now accept B’s exact 30% demand in full", why:"Overlap makes a deal possible; where it falls inside the range is still a matter of bargaining."},
+     {t:"Agreement becomes impossible, because A’s win-set grew", why:"A larger win-set makes agreement easier, not harder, although it can weaken A’s bargaining position."}]},
+   {id:"e4u17-cp12", lesson:"e4u17-l5", level:3, q:"An invented rich country imposes a carbon charge on imported steel. A developing exporter objects. Drawing on Lessons 2 and 5, which pair of concepts best frames each side’s stated case?", options:[
+     {t:"Importer: stranded assets. Exporter: the Paris ratchet mechanism", why:"Neither concept fits. Stranded assets concern unburnable reserves; the ratchet is the Paris ambition cycle."},
+     {t:"Importer: polycentric governance. Exporter: the doughnut", why:"Neither is an argument in the CBAM debate. Polycentric governance is Ostrom’s idea of many centers of decision; Raworth’s doughnut sets social and planetary limits."},
+     {t:"Importer: CBDR-RC. Exporter: carbon leakage", why:"This reverses the positions. The importer cites leakage; the exporter cites CBDR-RC."},
+     {t:"Importer: carbon leakage. Exporter: CBDR-RC and policy space", ok:true, why:"Right. This mirrors the CBAM debate: the EU cites leakage, while India, China, South Africa and others call it unilateral and inconsistent with CBDR-RC."}]}
   ],
   codex:[
-   {id:"sdg-negotiations", title:"From the MDGs to the SDGs: how the goals were made", aka:["post-2015 agenda","Open Working Group","2030 Agenda negotiations","Millennium Development Goals"], tags:["development","global governance","SDGs"],
-    summary:"How eight goals drafted by officials in 2000 became 17 goals and 169 targets negotiated by member states and adopted in 2015.",
+   {id:"commons-governance", title:"Governing the commons: from Hardin to polycentricity", aka:["common-pool resources","tragedy of the commons","polycentric governance","common property"], tags:["environment","theory","cooperation"],
+    summary:"How shared resources are used up or sustained, from Hardin’s open-access tragedy to Ostrom’s design principles and polycentric governance of global problems.",
     levels:{
      starter:[
-      "In 2000 world leaders signed the **Millennium Declaration**, and officials turned it into eight **Millennium Development Goals (MDGs)** for 2015: halve extreme poverty, get every child into primary school, cut child deaths, and so on.",
-      "When 2015 approached, governments wanted a say in what came next. A working group of the UN General Assembly, with 30 seats shared by 70 countries, spent 2013–14 drafting new goals. On **September 25, 2015**, every UN member adopted the **2030 Agenda**, with 17 Sustainable Development Goals (SDGs) and 169 targets.",
-      "Think of the MDGs as a short shopping list written by a few people, and the SDGs as a long household plan written by everyone in the house: more complete, harder to prioritize, but owned by more people.",
-      {key:"The MDGs were made by officials for developing countries; the SDGs were negotiated by governments for every country."}
+      "A **commons** is a resource many people use and no one can easily shut others out of: a fishing ground, a forest, groundwater, the air.",
+      "Garrett Hardin’s famous 1968 article told the story of a pasture open to everyone. Each herder gains from adding one more animal, and the damage is shared, so the pasture is ruined: the tragedy of the commons.",
+      "Elinor Ostrom showed that this is not the only ending. Many communities around the world, from Swiss and Japanese mountain villages to irrigation societies in Spain and the Philippines, have looked after shared resources for centuries by making and enforcing their own rules.",
+      {key:"A commons fails when it is open to all with no rules. It can last when users have clear rights, rules that fit, and ways to watch and punish cheats."}
      ],
      builder:[
-      "**The MDGs.** Drawn from the Millennium Declaration (September 8, 2000) by officials of the UN, the World Bank, the IMF and the OECD, with several targets taken from the OECD donor committee’s 1996 goals. The UN’s *MDG Report 2015* recorded that extreme poverty fell from 1.9 billion people (1990) to 836 million (2015) and under-five mortality from 90 to 43 per 1,000 live births, with uneven progress.",
-      "**Rio+20 and the OWG.** The 2012 Rio+20 conference launched the SDG process. General Assembly decision 67/555 (January 22, 2013) set up the Open Working Group: 6 single seats, 9 pairs, 14 trios and one seat of four, 70 countries in all, co-chaired by Kenya and Hungary. It adopted its proposal by acclamation on July 19, 2014: 17 goals, 169 targets, 62 on means of implementation.",
-      "**Parallel tracks.** A High-level Panel of Eminent Persons (2013), UN consultations and an online survey fed in. Intergovernmental negotiations in 2015 produced resolution 70/1, adopted on September 25, 2015.",
-      "**Contested points.** Goal 16 (peace and institutions), common but differentiated responsibilities beyond climate, the means of implementation and sexual and reproductive rights (target 5.6)."
+      "**Types of goods.** Goods differ in **rivalry** (does my use reduce yours?) and **excludability** (can others be kept out?). Common-pool resources are rival and hard to exclude; public goods are non-rival and hard to exclude.",
+      "**Open access versus common property.** Ciriacy-Wantrup and Bishop (1975) and later Feeny, Berkes, McCay and Acheson (1990) showed that Hardin described open access. Many historic commons were common property: owned and managed by a defined group.",
+      "**Ostrom’s design principles** (*Governing the Commons*, 1990): clear boundaries; rules that fit local conditions; users take part in making rules; monitoring; graduated sanctions; cheap conflict resolution; recognition by outside authorities; nested layers for large systems.",
+      "**Polycentricity.** Ostrom (2010) argued that climate change can be tackled by many overlapping centers of decision (cities, regions, states, firms), not only by one global treaty. Jordan and colleagues (2018) read the Paris Agreement as a step in that direction.",
+      "**In a paper**, say which kind of good you study and which property regime governs it before applying any theory."
      ],
      pro:[
-      "**Norm dynamics.** Fukuda-Parr and Hulme (*Global Governance*, 2011) used the norm life cycle to explain how “ending poverty” became a global norm, with the MDGs as its cascade. Their account also shows how numbers made the norm sticky and how they simplified it.",
-      "**From aid agenda to universal agenda.** Fukuda-Parr (2016) argued that the SDGs moved global goal-setting from a donor-led aid framework to a universal agenda shaped by developing countries, with inequality, sustainability and institutions added.",
-      "**Insider accounts.** Kamau, Chasek and O’Connor’s *Transforming Multilateral Diplomacy* (2018) and the *Earth Negotiations Bulletin*’s session summaries are primary-like sources for process tracing (Unit 3) of the negotiations.",
-      "**Debates on the MDG record.** Attribution (growth in China and India), Easterly’s “unfair to Africa” critique of proportional targets (2009), and feminist critiques of the narrow gender goal (Kabeer 2005).",
-      {tip:"For a research project on the negotiations, triangulate the *Earth Negotiations Bulletin*, the OWG’s official documents and interviews or memoirs, and watch for hindsight in insiders’ accounts."}
+      "**Scale.** The design principles came mostly from small, bounded, face-to-face systems. Scholars debate how far they scale up: global commons lack clear boundaries, the users are states, and monitoring and sanctions are weak. Some argue that international regimes reproduce some principles (reporting as monitoring, trade measures as sanctions), as in the ozone regime.",
+      "**Power and equity.** Studies of community forestry and irrigation in South Asia and elsewhere found that community rules can exclude women, migrants or lower-caste households. Ostrom herself warned against “panaceas”.",
+      "**Hardin’s other arguments.** The 1968 article was mainly about population and called for coercive limits on reproduction; Hardin later wrote on “lifeboat ethics” against food aid and on restricting immigration. Many scholars who use his metaphor reject those positions. When citing him, separate the analytical metaphor from his policy views.",
+      "**Global commons today** include the atmosphere as a waste sink, the high seas, Antarctica and outer space. The BBNJ Agreement and space-debris guidelines are attempts to write rules for them.",
+      {tip:"Pair the commons literature with institutional analysis: who sets the rules, who monitors, and what happens to cheats?"}
      ]
     },
-    related:["sdg-critiques","sdg-indicator-framework","development-ir","sakiko-fukuda-parr","norm-dynamics"],
-    read:[{book:"sdgr26", where:"Foreword and Overview"}],
-    sources:[{t:"UN DESA: The 17 Goals (history of the SDGs)", url:"https://sdgs.un.org/goals"},{t:"Earth Negotiations Bulletin: summary of the 13th session of the OWG, 14–19 July 2014", url:"https://enb.iisd.org/events/13th-session-un-general-assemblys-unga-owg-sdgs/summary-report-14-19-july-2014"},{t:"UN: The Millennium Development Goals Report 2015", url:"https://www.un.org/millenniumgoals/2015_MDG_Report/pdf/MDG%202015%20rev%20(July%201).pdf"}],
+    related:["elinor-ostrom","collective-action-problems","climate-politics","ocean-governance","green-theory-ir"],
+    read:[{book:"wced87", where:"Chapter 10 “Managing the Commons”"}],
+    sources:[{t:"The Nobel Prize in Economic Sciences 2009: Elinor Ostrom, facts", url:"https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/facts/"}],
     checked:"2026-11"},
 
-   {id:"sdg-critiques", title:"Critiques of the SDGs", aka:["169 commandments","growth versus ecology","SDG-washing","SDG interactions"], tags:["development","SDGs","debates"],
-    summary:"The main criticisms of the SDGs (too many, hard to measure, growth versus ecology, voluntary) and the replies of their defenders.",
+   {id:"elinor-ostrom", title:"Elinor Ostrom", aka:["Ostrom","Lin Ostrom","Bloomington School"], tags:["thinkers","environment","political economy"],
+    summary:"The US political scientist (1933–2012) who showed that communities can govern shared resources, and the first woman to win the Nobel Prize in economics (2009).",
     levels:{
      starter:[
-      "Nearly everyone supports the aims of the SDGs: less poverty, better health, a safer climate. The arguments are about the **design**.",
-      "Some critics say 17 goals and 169 targets are too many to guide choices. Others say many targets are vague or hard to measure. Others point to a contradiction: one target asks for fast economic growth, while others ask us to use fewer resources.",
-      "Defenders reply that the world’s problems really are connected, and that a long list written by all governments together is more legitimate than a short list written by experts.",
-      {key:"When you criticize the SDGs, say whether you are criticizing their content, their form or their politics."}
+      "Elinor Ostrom (1933–2012) was an American political scientist who spent her career asking how people manage things they share: water, forests, fish, pastures.",
+      "The common view in the 1960s and 1970s, after Hardin, was that shared resources are always overused unless a government takes control or they are privatized. Ostrom went and looked. She found many communities that had managed commons sustainably for generations, by making their own rules.",
+      "In 2009 she shared the Nobel Prize in economics with Oliver Williamson, “for her analysis of economic governance, especially the commons”. She was the first woman to win it.",
+      {key:"Ostrom’s message: neither the state nor the market is the only answer. People can and do govern commons themselves, under the right conditions."}
      ],
      builder:[
-      "**Too many.** *The Economist*’s “The 169 commandments” (March 28, 2015) and the Copenhagen Consensus Center’s cost–benefit case for a short list of best-value targets.",
-      "**Measurement.** In 2015 many indicators lacked agreed methods; vague verbs (“substantially”, “significantly”) make success hard to judge (see {{sdg-indicator-framework}}).",
-      "**Growth versus ecology.** Target 8.1 asks for at least 7% GDP growth a year in the least developed countries. Hickel (*Sustainable Development*, 2019) argued that growth targets and ecological goals cannot all be met; green-growth advocates answer that decoupling is possible. See Unit 17 on degrowth and green growth.",
-      "**Voluntary.** No sanctions, self-reported reviews, and “SDG-washing” by firms and governments that attach the logos to business as usual.",
-      "**Interactions.** Nilsson, Griggs and Visbeck (*Nature*, 2016) proposed a seven-point scale from +3 (indivisible) to −3 (canceling) to map how targets help or hinder each other."
+      "**Key work.** *Governing the Commons: The Evolution of Institutions for Collective Action* (1990) compared long-lasting and failed commons in Switzerland, Japan, Spain, the Philippines, Turkey, Sri Lanka and elsewhere, and drew out eight design principles.",
+      "**Method.** She combined fieldwork, game theory, laboratory experiments and large comparative databases, and built the Institutional Analysis and Development (IAD) framework to compare rules across cases.",
+      "**Where she worked.** With her husband Vincent Ostrom she founded the Workshop in Political Theory and Policy Analysis at Indiana University, Bloomington; the group is often called the Bloomington School.",
+      "**Climate.** Her later papers argued for **polycentric** approaches to climate change: action at many levels that does not wait for a single global agreement."
      ],
      pro:[
-      "**Legitimacy versus priority.** The OWG’s inclusive process produced a long list partly because leaving a target out meant someone lost. Scholars of negotiation see this as the classic trade-off between input legitimacy (who decides) and output effectiveness (what gets done).",
-      "**Indicator politics.** A 2019 special issue of *Global Policy* edited by Fukuda-Parr and Desmond McNeill examined how the choice of targets and indicators narrowed the agenda: Goal 10 promises to reduce inequality, but target 10.1 and its indicator track income growth of the bottom 40%, not the gap between rich and poor.",
-      "**Political economy.** Some critics from the left argue the agenda avoids structural issues such as tax havens, debt and trade rules; some from the right argue it expands the role of states and international bodies. Both are positions to attribute, not facts.",
-      "**After 2030.** As of November 2026, debate has begun on what should follow 2030; the SDSN’s 2026 report is titled *Implementing Sustainable Development: 2030 and Beyond*. Arguments for continuity (keep the goals, focus on implementation) compete with calls for a shorter list.",
-      {tip:"A good critique proposes a test: which targets interact, in which country, and what evidence would show a trade-off?"}
+      "**Legacy.** Ostrom’s work is a foundation of commons studies, environmental governance and much research on community-based natural resource management, including in South and Southeast Asia and Africa. The International Association for the Study of the Commons grew from this research community.",
+      "**Critiques.** Political ecologists argue that the institutional approach can underplay power, markets and the state’s role in dispossession; others question how well small-scale lessons transfer to global problems. Defenders reply that Ostrom insisted on context and warned against blueprints.",
+      "**In IR.** Her ideas inform debates on regime design, the Paris Agreement’s bottom-up architecture and transnational climate governance by cities and firms.",
+      {tip:"In a seminar, cite *Governing the Commons* (1990) for the design principles and her 2010 article in *Global Environmental Change* for polycentric climate governance."}
      ]
     },
-    related:["sdg-negotiations","sdg-indicator-framework","sustainable-development-idea","development-ir"],
-    sources:[{t:"SEI: Måns Nilsson on mapping SDG interactions", url:"https://www.sei.org/featured/qa-mans-nilsson-on-mapping-sdg-interactions/"},{t:"Hickel (2019), “The contradiction of the sustainable development goals”, Sustainable Development 27(5) (RePEc record)", url:"https://ideas.repec.org/a/wly/sustdv/v27y2019i5p873-884.html"}],
+    related:["commons-governance","collective-action-problems","robert-keohane"],
+    sources:[{t:"The Nobel Prize in Economic Sciences 2009: Elinor Ostrom, facts", url:"https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/facts/"}],
     checked:"2026-11"},
 
-   {id:"sdg-indicator-framework", title:"SDG targets, indicators and the data gap", aka:["global indicator framework","IAEG-SDGs","tier classification","SDG Report","Sustainable Development Report","SDG Index"], tags:["data","SDGs","methods"],
-    summary:"How SDG progress is measured: 234 indicators, custodian agencies, tiers, the data gap, and the UN and SDSN reports.",
+   {id:"sustainable-development-idea", title:"Sustainable development: the idea and its critics", aka:["Brundtland definition","weak and strong sustainability","green growth","degrowth"], tags:["environment","development","concepts"],
+    summary:"The 1987 idea that development should meet present needs without compromising future generations, how it entered law and policy, and the debates over growth.",
     levels:{
      starter:[
-      "A goal like “end hunger” needs a yardstick. Each SDG target has one or more **indicators**, such as the share of people who are undernourished.",
-      "Countries collect the data through surveys, censuses and records; international agencies (the **custodian agencies**) turn them into comparable figures; and the UN publishes an annual **SDG Report**. An independent network, the SDSN, publishes a **Sustainable Development Report** that ranks countries.",
-      "Many countries lack good data, especially on the poorest and smallest groups. That **data gap** makes it hard to know who is being left behind.",
-      {key:"Every global SDG figure is only as good as the national statistics under it."}
+      "In the 1970s many people saw environmental protection and economic development as enemies: rich countries worried about pollution, poor countries about poverty.",
+      "The Brundtland Commission’s report *Our Common Future* (1987) tried to join them. It defined **sustainable development** as development “that meets the needs of the present without compromising the ability of future generations to meet their own needs”.",
+      "The idea was written into the 1992 Rio Earth Summit texts and, much later, into the Sustainable Development Goals (2015).",
+      {key:"Sustainable development links three things: meeting people’s needs, especially the poorest; protecting the environment; and fairness to future generations."}
      ],
      builder:[
-      "**The framework.** Adopted by the General Assembly on July 6, 2017 (resolution 71/313), refined each year and reviewed comprehensively in 2020 and 2025. As of 2026: 234 unique indicators, 251 listed in total.",
-      "**Tiers.** Tier I: agreed method and regular data for at least 50% of countries and of the population in every relevant region. Tier II: agreed method, irregular data. As of March 30, 2026: 165 Tier I, 61 Tier II, 8 mixed; no Tier III since 2020.",
-      "**UN SDG Report 2026** (July 7, 2026): of 139 assessable targets, 15% on track or met, 21% moderate, 32% marginal, 17% stagnant, 15% regressed. Fewer than one third of indicators have enough trend data for Goals 5, 11, 13 and 16; only 80 of 135 national statistical plans being implemented were fully funded.",
-      "**Sustainable Development Report 2026** (SDSN, June 23, 2026): only 16.5% of targets projected to be met by 2030; Finland, Sweden and Denmark top a 169-country index; East and South Asia progressed fastest since 2015."
+      "**Milestones.** Stockholm Conference and UNEP (1972); *The Limits to Growth* (1972); *Our Common Future* (1987); Rio Earth Summit (1992: UNFCCC, CBD, Rio Declaration, Agenda 21); Johannesburg (2002); Rio+20 (2012); the 2030 Agenda and SDGs (2015).",
+      "**Two key concepts** in Brundtland: “needs”, especially of the world’s poor, and “limitations” imposed by technology and social organization on the environment’s ability to meet present and future needs.",
+      "**Weak versus strong sustainability.** Weak: total capital (natural plus human-made) should not fall; substitution is allowed. Strong: some natural capital is critical and cannot be replaced.",
+      "**Growth debates.** Green growth (OECD 2011; South Korea’s 2008 strategy; the Global Green Growth Institute) holds that growth can be decoupled from emissions and resource use. Degrowth scholars (Tim Jackson, *Prosperity without Growth*, 2009; Jason Hickel, *Less is More*, 2020; Giorgos Kallis) argue that rich countries cannot decouple fast enough."
      ],
      pro:[
-      "**Different units.** The UN assesses global trends target by target; the SDSN builds a country index by rescaling indicators to 0–100 and averaging with equal weight per goal. Their headlines are not directly comparable.",
-      "**Spillovers.** The SDSN’s spillover index measures harm that one country’s consumption, trade and finance cause elsewhere; the 2026 report says high-income countries generate the lion’s share of negative spillovers, though they top the main index.",
-      "**Statistical politics.** Jerven’s *Poor Numbers* (2013) on African GDP estimates; Goodhart’s law on targets distorting measures; the data revolution agenda of *A World That Counts* (2014).",
-      "**Funding.** The UN’s 2026 report warns that cuts to aid in 2024–25 threaten the funding for national statistical systems, after a decade of gains.",
-      {tip:"Cite figures with the report, the year of the data, the unit (world, region, country) and the method. “The UN says 15%” is incomplete without “of 139 assessable targets, in its 2026 report”."}
+      "**Critiques from the South.** Post-development writers (Unit 16) argue that “sustainable development” keeps a Western model of progress and adds environmental management on top. Latin American ideas such as *buen vivir* propose other goals.",
+      "**Critiques from ecology.** Ecological economists such as Herman Daly called “sustainable growth” an oxymoron for physical throughput, while accepting qualitative development.",
+      "**Evidence on decoupling.** Many countries have cut territorial emissions while their economies grew; the debate is over whether absolute decoupling can be fast enough and global enough, including consumption-based emissions and material use.",
+      "**In law.** Sustainable development appears in many treaties and judgments as an objective or a principle of integration (balancing development and environment); its legal force is debated.",
+      {tip:"In a paper, say which version you mean: the Brundtland definition, weak or strong sustainability, or the SDGs’ broader agenda."}
      ]
     },
-    related:["hlpf-vnr","sdg-localisation","sdg-critiques","political-economic-datasets"],
-    read:[{book:"sdgr26", where:"The progress chart and the “Note to the reader”"},{book:"sdr26", where:"Part 2 “The SDG Index and Dashboards” and the Methodology"}],
-    sources:[{t:"UN Statistics Division: The Sustainable Development Goals Report 2026", url:"https://unstats.un.org/sdgs/report/2026/"},{t:"UN Statistics Division: Global indicator framework (indicators list)", url:"https://unstats.un.org/sdgs/indicators/indicators-list/"},{t:"IAEG-SDGs: Tier classification for global SDG indicators", url:"https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/"}],
+    related:["planetary-boundaries-framework","environmental-justice","green-theory-ir","commons-governance"],
+    read:[{book:"wced87", where:"Chapter 2 “Towards Sustainable Development”"}],
+    sources:[{t:"UN Digital Library: Report of the World Commission on Environment and Development (A/42/427), 4 August 1987", url:"https://digitallibrary.un.org/record/139811"}],
     checked:"2026-11"},
 
-   {id:"hlpf-vnr", title:"Follow-up and review: the HLPF and voluntary national reviews", aka:["High-level Political Forum","VNR","SDG Summit"], tags:["global governance","SDGs","accountability"],
-    summary:"The UN forum that reviews SDG progress each July, and the voluntary national reviews that governments present to it.",
+   {id:"planetary-boundaries-framework", title:"The Anthropocene and planetary boundaries", aka:["Anthropocene","planetary boundaries","safe operating space","Planetary Health Check","doughnut economics"], tags:["environment","Earth system","concepts"],
+    summary:"The idea that humans now drive Earth-system change, the 2024 decision not to make it a formal geological epoch, and the nine planetary boundaries, seven of which were reported transgressed in 2025 and 2026.",
     levels:{
      starter:[
-      "Nobody can be fined for missing an SDG. Instead, governments **report**. Each July they meet in New York at the **High-level Political Forum on Sustainable Development (HLPF)**, and some present a **voluntary national review (VNR)**: their own account of progress and problems.",
-      "It is a bit like a study group where each member presents their progress: there is no grade, but there is the pressure of being seen and the chance to learn from others.",
-      {key:"SDG accountability is soft: peer review and public reporting, not enforcement."}
+      "In 2000 Paul Crutzen and Eugene Stoermer suggested that Earth had entered the **Anthropocene**, an age in which human activity is the main force changing the planet.",
+      "Scientists then asked: where are the limits? In 2009 Johan Rockström and colleagues proposed nine **planetary boundaries**, such as climate change, biodiversity loss and ocean acidification. Staying inside them keeps humanity in a “safe operating space”.",
+      "The Planetary Health Check by the Potsdam Institute for Climate Impact Research reported in September 2025 and September 2026 that seven of the nine boundaries had been crossed.",
+      {key:"The Anthropocene names the problem; planetary boundaries try to measure it."}
      ],
      builder:[
-      "**The HLPF.** Created in 2013 to replace the Commission on Sustainable Development. It meets every July under the Economic and Social Council, and every four years at heads-of-state level under the General Assembly (SDG Summits in 2019 and 2023). Each year it reviews several goals in depth and adopts a ministerial declaration.",
-      "**HLPF 2026.** Held July 7–15, 2026; it reviewed Goals 6, 7, 9, 11 and 17, and 36 countries presented VNRs. UN DESA counts 437 VNRs since 2016 by 190 countries and the European Union.",
-      "**What a VNR contains.** Usually: how the government organized SDG work, progress goal by goal, data gaps, the role of civil society and local government, and next steps."
+      "**The epoch question.** An Anthropocene Working Group of geologists proposed a formal epoch beginning in the mid-20th century. In March 2024 the Subcommission on Quaternary Stratigraphy voted it down, with the backing of the International Commission on Stratigraphy and the International Union of Geological Sciences. Their statement says the term will remain an invaluable descriptor of human impact.",
+      "**The nine boundaries:** climate change, biosphere integrity, land-system change, freshwater change, biogeochemical flows (nitrogen and phosphorus), ocean acidification, atmospheric aerosol loading, stratospheric ozone depletion, and novel entities (synthetic chemicals and plastics).",
+      "**Updates.** 2009 (*Nature*), 2015 (*Science*), 2023 (*Science Advances*: six of nine crossed), the 2025 Planetary Health Check (seven, adding ocean acidification) and its 2026 edition (still seven, with worsening trends).",
+      "**The doughnut.** Kate Raworth combined boundaries (an outer ecological ceiling) with a social foundation of human needs (an inner ring) in her 2012 Oxfam paper and *Doughnut Economics* (2017)."
      ],
      pro:[
-      "**Assessments.** Supporters point to coordination inside governments, peer learning and openness to civil society. Critics point to self-selection of what is reported, short presentations, few hard questions and no consequences. This is a familiar debate in compliance theory (Unit 10): managerial approaches versus enforcement.",
-      "**Shadow reporting.** NGO coalitions publish “spotlight” reports that challenge official accounts, as human rights NGOs do before treaty bodies (Unit 11).",
-      "**Research uses.** VNRs are rich sources for discourse analysis (how governments frame progress) and for comparing institutional arrangements. Read them as government self-presentation, and triangulate with statistics and independent reports.",
-      {tip:"The HLPF’s online VNR database lets you compare a country’s successive reviews: a simple way to trace change over time."}
+      "**Critiques of the word.** Malm and Hornborg (2014) and Moore (“Capitalocene”) argue that “Anthropocene” blames humanity in general for damage caused mainly by some societies and economic systems. Chakrabarty (2009) argues that historians must now think of humans as both a political and a geological agent.",
+      "**Critiques of boundaries.** Global aggregates can hide local tipping points; boundary positions involve value judgments about acceptable risk; and the language of a planetary “safe space” can support top-down management that ignores justice. Proposals for “safe and just” Earth-system boundaries respond by adding justice criteria.",
+      "**Use in IR.** The framework appears in UN reports, in arguments for an integrated approach to climate, biodiversity and pollution, and in green theory. It is a scientific framing, not a legal standard.",
+      {tip:"Cite the year and edition when you give a count of boundaries crossed: the number has changed with each update."}
      ]
     },
-    related:["sdg-indicator-framework","sdg-localisation","sdg-negotiations"],
-    sources:[{t:"HLPF 2026", url:"https://hlpf.un.org/2026"},{t:"HLPF: Voluntary National Reviews", url:"https://hlpf.un.org/vnrs"},{t:"UN DESA: “UN forum concludes with renewed commitment to accelerate action on the SDGs” (July 2026)", url:"https://www.un.org/en/desa/un-forum-concludes-with-renewed-commitment-to-accelerate-action-on-the-sustainable-development-goals"}],
+    related:["sustainable-development-idea","green-theory-ir","biodiversity-governance","ozone-regime"],
+    sources:[
+      {t:"Stockholm University: Seven of nine planetary boundaries now breached (25 September 2025)", url:"https://www.su.se/english/news/articles/2025-09-25-seven-of-nine-planetary-boundaries-now-breached"},
+      {t:"Joint statement by the IUGS and ICS on the vote by the ICS Subcommission on Quaternary Stratigraphy", url:"https://stratigraphy.org/news/152"},
+      {t:"Down To Earth: Seven of nine planetary boundaries transgressed with worsening trends (Planetary Health Check 2026), 22 September 2026", url:"https://www.downtoearth.org.in/climate-change/seven-of-nine-planetary-boundaries-transgressed-with-worsening-trends"}
+    ],
     checked:"2026-11"},
 
-   {id:"sdg-localisation", title:"SDG localization and voluntary local reviews", aka:["localizing the SDGs","VLR","SDGs FutureCities","SDG India Index"], tags:["development","cities","SDGs"],
-    summary:"How cities and regions adapt the SDGs to local plans and report on them through voluntary local reviews.",
+   {id:"environmental-justice", title:"Global environmental justice", aka:["environmentalism of the poor","slow violence","distribution, recognition, participation","EJAtlas"], tags:["environment","justice","inequality"],
+    summary:"Who bears environmental harm and who decides, from the US movement to the “environmentalism of the poor” in the Global South, with Schlosberg’s three dimensions.",
     levels:{
      starter:[
-      "Many SDG targets are delivered locally: clean water, buses, housing, garbage collection, local clinics. **Localization** means turning the global goals into local plans with local data.",
-      "Some cities and regions write a **voluntary local review (VLR)**, a report on their progress that copies the national format. It has no official status, but it gives local leaders a way to set priorities and show results.",
-      {key:"Localization brings the goals closer to the people who deliver them, but also risks becoming a new label for old plans."}
+      "Pollution, dams, mines and waste dumps are not spread evenly. They tend to land near people with less money and less power.",
+      "The sociology primer described how the environmental justice movement began in the United States in the 1980s (see {{environmental-sociology}}). Around the world, similar struggles have a long history: village women in the Indian Himalaya hugging trees to stop logging (the Chipko movement, from 1973), communities in Nigeria’s Niger Delta campaigning against oil pollution, and victims of mercury poisoning in Minamata, Japan.",
+      "Environmental justice asks two questions: who gets the harms and benefits, and who gets a say?",
+      {key:"Environmental problems are also justice problems: about distribution, respect and power."}
      ],
      builder:[
-      "**Origins.** The first VLRs were released in 2018 by Kitakyushu, Toyama and Shimokawa in Japan and by New York City, for the local and regional governments’ forum at that year’s HLPF. UN DESA’s online collection lists over 400 VLR reports.",
-      "**National programs.** Japan’s Cabinet Office has selected “SDGs FutureCities” every fiscal year since 2018 (nine more in fiscal 2025) to model local SDG strategies linked to regional revitalization. India’s NITI Aayog has ranked all states and union territories in an SDG India Index since its 2018 baseline report.",
-      "**Guidance.** UN DESA’s global guiding elements, UCLG and UN-Habitat guidelines, regional guidelines from UNESCAP and the European Commission’s Joint Research Centre, and the handbook *Shimokawa Method for Voluntary Local Reviews* (2020) from Japan’s Institute for Global Environmental Strategies (IGES)."
+      "**Schlosberg’s three dimensions** (*Defining Environmental Justice*, 2007): distribution (who bears harms and benefits), recognition (whose identities, cultures and knowledge are respected) and participation (who takes part in decisions). He later added capabilities: what people are able to do and be.",
+      "**The environmentalism of the poor.** Guha and Martínez-Alier (*Varieties of Environmentalism*, 1997) and Martínez-Alier (2002) argued that the poor often defend nature as livelihood. Many conflicts are “ecological distribution conflicts” over access to land, water and clean air.",
+      "**Slow violence.** Rob Nixon (2011) described harm that unfolds over years or generations (toxic exposure, soil loss, sea-level rise) and so rarely makes the news.",
+      "**Data.** The Environmental Justice Atlas (EJAtlas) maps thousands of conflicts worldwide and is free to search."
      ],
      pro:[
-      "**Arguments for.** Local governments control much relevant spending and regulation; local data can reveal inequalities that national averages hide; competition between cities can spread good practice.",
-      "**Arguments against.** Rebranding existing plans; cherry-picking easy goals; uneven capacity, since small municipalities often lack statisticians; and the risk that rankings of regions (as in national SDG indices) reward data availability as much as progress.",
-      "**Research angle.** Localization is a good case for norm localization (Unit 2) and multilevel governance: how a global norm is translated, adapted or resisted by local actors.",
-      {tip:"Compare a VLR with the city’s own budget: do the priorities in the report match where the money goes?"}
+      "**Minamata.** Mercury from a chemical factory poisoned Minamata Bay; the disease was officially identified in 1956. Recognition of victims and compensation took decades of litigation and protest. The 2013 global mercury treaty bears the town’s name, and many treat the case as a classic of slow violence and recognition injustice.",
+      "**Climate justice** extends the field to the global scale (see {{climate-justice}}). Indigenous movements add claims about land, self-determination and different relationships with nature (see {{minority-and-indigenous-rights}}).",
+      "**Debates.** Scholars ask whether justice claims should be universal or rooted in local values; whether “recognition” can be achieved inside state processes; and how to weigh jobs from a polluting project against health risks, when both matter to the same community.",
+      {tip:"For a case study, use the three dimensions as headings and add a timeline of how the conflict evolved."}
      ]
     },
-    related:["hlpf-vnr","sdg-indicator-framework","norm-dynamics"],
-    sources:[{t:"UN DESA: Voluntary Local Reviews", url:"https://sdgs.un.org/topics/voluntary-local-reviews"},{t:"IGES VLR Lab: background", url:"https://www.iges.or.jp/projects/vlr/background"},{t:"Cabinet Office of Japan: FY2025 SDGs FutureCities selection (press materials, in Japanese)", url:"https://www.chisou.go.jp/tiiki/kankyo/teian/2025sdgs_pdf/01_puresushiryou.pdf"}],
+    related:["environmental-sociology","climate-justice","sustainable-development-idea","business-and-human-rights","minority-and-indigenous-rights"],
+    sources:[{t:"Environmental Justice Atlas (EJAtlas)", url:"https://ejatlas.org/"}],
     checked:"2026-11"},
 
-   {id:"sakiko-fukuda-parr", title:"Sakiko Fukuda-Parr", aka:["Fukuda-Parr"], tags:["thinker","development","SDGs"],
-    summary:"Development economist who directed the UNDP’s Human Development Reports and became a leading analyst of the politics of global goals and numbers.",
+   {id:"unfccc-regime", title:"The UN climate regime in depth: UNFCCC, Kyoto Protocol, Copenhagen, Paris", aka:["UNFCCC","Kyoto Protocol","Copenhagen Accord","Paris Agreement","NDCs","global stocktake","ratchet"], tags:["climate","international law","regimes"],
+    summary:"How the climate regime moved from a framework convention and binding targets for some to universal, self-determined pledges with a five-year review cycle.",
     levels:{
      starter:[
-      "Sakiko Fukuda-Parr is a development economist who worked for the UN Development Programme from 1980, first on Africa and then as director and lead author of the *Human Development Report* from 1995 to 2004.",
-      "Her big question is simple: what happens when the world governs by numbers? Global goals and indicators are powerful, she argues, because they tell governments and donors what counts, but they can also narrow what development means.",
-      {key:"Fukuda-Parr studies the power of numbers: how goals and indicators shape what the world pays attention to."}
+      "The primer covered the three main climate treaties (see {{climate-politics}}). This entry explains why their design changed.",
+      "The **UNFCCC** (1992) set the goal and split countries into groups. The **Kyoto Protocol** (1997) gave binding targets to industrialized countries only. The United States never joined, and emissions from developing countries grew fast.",
+      "At **Copenhagen** (2009) a new treaty failed, but leaders agreed that every major country would make its own pledge. The **Paris Agreement** (2015) built on that: every party sets a nationally determined contribution (NDC), reports on it and updates it every five years.",
+      {key:"The regime traded binding targets for universal participation, and now relies on transparency and review to raise ambition."}
      ],
      builder:[
-      "**On the MDGs.** With David Hulme, “International Norm Dynamics and the ‘End of Poverty’: Understanding the Millennium Development Goals” (*Global Governance*, 2011) applied the norm life cycle to the MDGs. With Alicia Ely Yamin she co-edited *The MDGs, Capabilities and Human Rights: The Power of Numbers to Shape Agendas* (2015).",
-      "**On the SDGs.** She argued (2016) that the SDGs marked a shift in the purpose and politics of goal-setting: from a donor-led agenda for poor countries to a universal, transformative agenda, shaped more by developing countries.",
-      "**Human rights and development.** With Terra Lawson-Remer and Susan Randolph she wrote *Fulfilling Social and Economic Rights* (2015), which built an index of how far states meet these rights given their resources. Her other research areas include food security and the capability approach."
+      {table:[
+        ["Step","Key design feature"],
+        ["UNFCCC 1992 (in force 1994)","Objective (Article 2); CBDR-RC; Annex I / non-Annex I"],
+        ["Kyoto Protocol 1997 (in force 2005)","Annex B targets for 2008–2012; market mechanisms (CDM, JI, trading)"],
+        ["Copenhagen 2009","Accord “taken note of”; pledges from all major emitters; 100 billion dollar goal"],
+        ["Paris 2015 (in force 2016)","NDCs every five years; transparency framework; global stocktake; Article 6 markets"]
+      ]},
+      "**Paris cycle.** NDCs are communicated every five years and should be a progression (Article 4). The enhanced transparency framework (Article 13) sets common reporting rules. The global stocktake (Article 14) assesses collective progress; the first concluded at COP28 (2023) and the second is due in 2028. The compliance committee (Article 15) is facilitative, not punitive.",
+      "**Differentiation.** Paris keeps CBDR-RC but adds “in the light of different national circumstances”, wording from the 2014 US–China joint announcement.",
+      "**Membership.** The United States’ second withdrawal from Paris took effect on January 27, 2026; its withdrawal from the UNFCCC takes effect on February 27, 2027, one year after notification."
      ],
      pro:[
-      "**The “power of numbers”.** Her research program with colleagues examined how indicators reshape the targets they measure, for example by simplifying complex goals or leaving out hard-to-measure aims such as inequality and rights.",
-      "**Critics and debates.** Some economists reply that simple, measurable goals are what made the MDGs effective at mobilizing money. Her work is often read alongside Easterly’s and Hulme’s critiques of the MDGs and alongside Sen’s capability approach (Unit 15), which shaped the human development reports she led.",
-      {tip:"Use her work when your paper asks not “did the goals work?” but “what did the goals make visible, and what did they hide?”"}
+      "**Legal form.** Paris is a treaty, but many provisions use “should” rather than “shall”; parties must prepare and maintain NDCs and pursue domestic measures, but are not legally bound to achieve them. The ICJ’s 2025 opinion added that NDC content is not entirely discretionary (see {{icj-climate-advisory-opinion}}).",
+      "**Theories of the design.** Falkner (2016) calls it a “new logic” of pledge and review; Hale (2020) describes “catalytic cooperation”, where early movers lower costs for others; Keohane and Victor (2011) describe climate governance as a regime complex. Skeptics, including advocates of climate clubs (Nordhaus 2015), doubt that voluntary pledges can close the gap.",
+      "**The gap.** UNEP’s *Emissions Gap Report 2026* projects about 2.6–2.7 °C of warming with full NDC delivery and about 2.8 °C under current policies.",
+      "**Decision-making.** The UNFCCC’s rules of procedure were never adopted because parties could not agree on the voting rule, so decisions are taken by consensus, which gives determined minorities leverage (see {{analysing-climate-negotiations}}).",
+      {tip:"When you cite a COP outcome, name the decision (for example the first global stocktake decision of COP28), not just the conference."}
      ]
     },
-    related:["sdg-negotiations","sdg-critiques","amartya-sen","norm-dynamics"],
-    sources:[{t:"JICA Ogata Sadako Research Institute: Sakiko Fukuda-Parr (profile)", url:"https://www.jica.go.jp/english/jica_ri/experts/fukuda-parr-sakiko.html"}],
+    related:["climate-politics","ipcc-science-policy","climate-negotiating-coalitions","climate-finance","analysing-climate-negotiations"],
+    read:[{book:"pilmpa", where:"Chapter 17 “International Climate Change Law”"}],
+    sources:[
+      {t:"E&E News: Clock starts ticking for US withdrawal from climate treaty (2 March 2026)", url:"https://www.eenews.net/articles/clock-starts-ticking-for-us-withdrawal-from-climate-treaty/"},
+      {t:"Health Policy Watch: UNEP Emissions Gap Report 2026 (21 October 2026)", url:"https://healthpolicy-watch.news/global-emissions-must-halve-within-decade/"}
+    ,{t:"Copernicus Climate Change Service, “Copernicus: 2025 was the third hottest year on record” (January 2026; 2023–2025 average above 1.5 °C; long-term warming about 1.4 °C)", url:"https://climate.copernicus.eu/copernicus-2025-was-third-hottest-year-record"}],
     checked:"2026-11"},
 
-   {id:"wid-wad-gad", title:"From WID to GAD: gender and development approaches", aka:["Women in Development","Women and Development","Gender and Development","gender mainstreaming","Ester Boserup","practical and strategic gender needs"], tags:["gender","development","theory"],
-    summary:"How development thinking moved from adding women to projects (WID) to analyzing global inequality (WAD) and gender relations and power (GAD).",
+   {id:"ipcc-science-policy", title:"The IPCC and the 1.5 °C debate", aka:["IPCC","Intergovernmental Panel on Climate Change","AR6","AR7","1.5 degrees","carbon budget"], tags:["climate","science","expertise"],
+    summary:"How the IPCC assesses science for governments, why its AR7 timeline stalled, and what the latest temperature figures mean for the 1.5 °C goal.",
     levels:{
      starter:[
-      "For decades, development planners imagined farmers, workers and household heads as men. In 1970 the Danish economist **Ester Boserup** showed, in *Woman’s Role in Economic Development*, that this blindness could make women worse off.",
-      "Three approaches followed. **Women in Development (WID)** said: include women in projects. **Women and Development (WAD)** said: women are already included, but on unequal terms in the world economy. **Gender and Development (GAD)** said: look at the power relations between women and men, and change them.",
-      {key:"WID asks “where are the women?”; GAD asks “who has power, and how do institutions keep it that way?”"}
+      "The **Intergovernmental Panel on Climate Change** (IPCC) was set up in 1988 by the World Meteorological Organization and the UN Environment Programme. It does not do its own research: thousands of volunteer scientists read and assess published studies.",
+      "Its big reports come every six to seven years. The Sixth Assessment Report (2021–2023) said it is “unequivocal” that human influence has warmed the planet.",
+      "Each report has a **Summary for Policymakers**, which government delegates approve line by line with the scientists.",
+      {key:"The IPCC is where climate science and diplomacy meet: the science comes from authors, the summary’s wording is agreed with governments."}
      ],
      builder:[
-      "**WID (1970s).** Boserup (1970); donor WID offices; the first UN world conference on women (Mexico City, 1975) and the UN Decade for Women (1976–1985). Mostly an efficiency argument.",
-      "**WAD (late 1970s–1980s).** Marxist-feminist: women’s labor is exploited within global capitalism alongside poor men’s. The DAWN network (founded 1984) and Sen and Grown’s *Development, Crises, and Alternative Visions* (1987) gave a Global South feminist voice.",
-      "**GAD (1980s onward).** Gender as a social relation. Molyneux (1985) distinguished practical from strategic gender interests; Moser (1989) made practical and strategic gender needs a planning tool. Kabeer’s *Reversed Realities* (1994) critiqued the gender blindness of development thought.",
-      "**Mainstreaming.** The Beijing Platform for Action (1995) made gender mainstreaming the official strategy: assess every policy’s effects on women and men."
+      "**Structure.** Working Group I (physical science), II (impacts, adaptation, vulnerability), III (mitigation), a Task Force on greenhouse gas inventories, and a synthesis report. The IPCC shared the 2007 Nobel Peace Prize with Al Gore.",
+      "**AR7 deadlock.** Governments failed six times between 2024 and October 2026 to agree when AR7’s working-group reports should appear. Supporters of a 2028 timeline want the science to inform the second global stocktake; Saudi Arabia, India, Russia and others favored a later schedule, citing rigor and inclusiveness. The 65th session in Addis Ababa (October 12–16, 2026) was suspended without agreement; the resumed online session (December 1–3, 2026) agreed a budget but left the timeline unresolved. A special report on cities is scheduled for March 2027 and the Synthesis Report for late 2029.",
+      {table:[
+        ["Year","WMO (vs 1850–1900)","Copernicus ERA5"],
+        ["2024","1.55 °C ± 0.13","1.60 °C"],
+        ["2025","1.43 °C","1.47 °C"],
+        ["Jan–Sep 2026","1.47 °C ± 0.13","—"]
+      ]},
+      "WMO’s November 2026 update expects 2026 to be among the four warmest years; Copernicus reported that 2023–2025 was the first three-year period above 1.5 °C."
      ],
      pro:[
-      "**Critiques of mainstreaming.** Feminist scholars warn that it can become technocratic box-ticking, absorbing the language of GAD without its politics, and that it can make women-specific funding easier to cut.",
-      "**Intersectionality.** Later work adds class, race, caste, age and disability (see [[intersectionality]]), and questions binary categories of gender.",
-      "**Instrumentalism.** A long-running debate asks whether arguing for gender equality because it raises growth (“smart economics”) helps or harms the case that equality matters for its own sake.",
-      {tip:"In a paper, say which approach a program reflects by looking at its indicators: counting women beneficiaries is WID; measuring changes in decision-making and rights is GAD."}
+      "**Long-term versus single years.** The Paris goals refer to long-term warming, which the IPCC assesses with averages over about twenty years. Single years above 1.5 °C do not by themselves mean the goal has been missed, but they show how close the world is. Copernicus said in January 2026 that the long-term 1.5 °C level could be reached by the end of this decade.",
+      "**Co-production.** Scholars of science and politics describe the summary-approval process as co-production: it gives findings political ownership, but critics argue that it can soften conclusions or let governments shape emphasis.",
+      "**Epistemic authority.** The IPCC fits Haas’s idea of an epistemic community; it also faces debates about the under-representation of Global South authors and literature in other languages, which the AR7 timeline dispute brought into the open.",
+      {warn:"Name your dataset and its reference period. WMO combines several datasets; Copernicus ERA5 is one of them. Small differences between them are normal."}
      ]
     },
-    related:["womens-empowerment","unpaid-care-work","naila-kabeer","feminism-ir","gender-stratification"],
-    read:[{book:"soc", where:"Chapter 12, Section 12.2 “Gender and Gender Inequality”"}],
-    sources:[{t:"UN Statistics Division: SDG Report 2026 (Goal 5)", url:"https://unstats.un.org/sdgs/report/2026/"}],
+    related:["unfccc-regime","climate-politics","transnational-networks-governance"],
+    read:[{book:"ipccsyr", where:"Summary for Policymakers"}],
+    sources:[
+      {t:"WMO: State of the climate in 2026 (update for COP31), November 2026", url:"https://wmo.int/node/39188"},
+      {t:"Copernicus/ECMWF: 2025 was the third-warmest year on record (14 January 2026)", url:"https://www.ecmwf.int/en/about/media-centre/news/2025/2025-third-warmest-year"},
+      {t:"IPCC: IPCC wraps up 64th plenary session in Bangkok (March 2026)", url:"https://www.ipcc.ch/?p=49849"},
+      {t:"Down To Earth: IPCC fails to agree on climate science report timeline for sixth time (October 2026)", url:"https://www.downtoearth.org.in/climate-change/ipcc-fails-to-agree-on-climate-science-report-timeline-for-sixth-time-drawing-criticism-from-vulnerable-nations"}
+    ],
     checked:"2026-11"},
 
-   {id:"womens-empowerment", title:"Women’s empowerment: resources, agency, achievements", aka:["Kabeer’s framework","empowerment","strategic life choices"], tags:["gender","development","measurement"],
-    summary:"Naila Kabeer’s definition of empowerment as the expanded ability to make strategic life choices, and her three dimensions for studying it.",
+   {id:"climate-negotiating-coalitions", title:"Climate negotiating coalitions", aka:["G77 and China","AOSIS","BASIC","LMDC","Umbrella Group","High Ambition Coalition","AILAC"], tags:["climate","diplomacy","coalitions"],
+    summary:"Who negotiates with whom in the UN climate talks, what each group typically wants, and how coalitions shape outcomes under consensus.",
     levels:{
      starter:[
-      "“Empowerment” appears in almost every development report, often without a clear meaning. Naila Kabeer gave it one: empowerment is the **expansion of people’s ability to make strategic life choices** in a context where that ability was previously denied.",
-      "Strategic choices are the big ones: whether and whom to marry, whether to work for pay, how many children to have, where to live. She describes three linked dimensions: **resources** (what you have), **agency** (what you can decide and do) and **achievements** (the results).",
-      {key:"A resource is not empowerment until it changes what a person can choose and do."}
+      "Nearly 200 parties take part in the UN climate talks. Few can follow every issue alone, so they work in **coalitions**.",
+      "The largest is the **G77 and China**, more than 130 developing countries. Inside and alongside it are smaller groups: the **Alliance of Small Island States** (AOSIS), the **Least Developed Countries**, the **African Group of Negotiators**, the **Arab Group** and others. Developed countries include the **European Union**, the **Umbrella Group** (including Australia, Canada, Japan and Norway) and the **Environmental Integrity Group** (including Switzerland, the Republic of Korea and Mexico).",
+      {key:"To follow a COP, learn who speaks for whom."}
      ],
      builder:[
-      "**The source.** “Resources, Agency, Achievements: Reflections on the Measurement of Women’s Empowerment”, *Development and Change* 30(3), 1999.",
-      "**Resources** are material, human and social: land, income, education, networks. Kabeer stresses the **terms** on which they are obtained, not only access.",
-      "**Agency** includes decision-making but also bargaining, negotiation, resistance and protest, individual or collective.",
-      "**Achievements** are well-being outcomes and valued ways of being and doing, an echo of Sen’s capabilities (see {{capability-approach}} in Unit 15).",
-      "**Using it.** Sort a program’s indicators into the three dimensions. Most measure resources; few capture agency."
+      "**BASIC** (Brazil, South Africa, India, China) formed before Copenhagen in 2009 and helped write the Copenhagen Accord with the United States.",
+      "**The Like-Minded Developing Countries** (LMDC, from 2012), including China, India and Saudi Arabia, defend strong differentiation between developed and developing countries.",
+      "**AILAC** (2012) groups several Latin American states seeking ambitious outcomes; **ALBA** countries take more critical positions on markets and finance.",
+      "**The High Ambition Coalition**, built in 2015 with the Marshall Islands’ Tony de Brum among its leaders, joined vulnerable and developed countries to push for 1.5 °C in Paris.",
+      "Coalitions shift by issue: in Belém (2025), for example, some Latin American states and the EU objected to the adaptation indicators, while Saudi Arabia, Russia and India criticized Latin American states for disrupting proceedings."
      ],
      pro:[
-      "**Measurement problems.** The same answer to a survey question (“who decides on large purchases?”) can mean different things in different settings; choices can reflect internalized norms rather than free agency. Kabeer recommends combining indicators with qualitative evidence.",
-      "**Applied to the MDGs.** Kabeer (2005) argued that the MDG gender goal’s indicators (girls’ schooling, women’s wage employment, parliamentary seats) captured resources and some achievements but not agency.",
-      "**Successors.** Measurement tools such as the Women’s Empowerment in Agriculture Index draw on this framework; critics warn that indices risk turning a political process back into a checklist.",
-      {tip:"Ask of any empowerment claim: which dimension does the evidence show, and for whom?"}
+      "**Theory.** Coalitions reduce transaction costs and add bargaining power, especially for small delegations; in a consensus system, a cohesive group can block. The G77’s unity on finance often coexists with deep divisions on mitigation between oil exporters and vulnerable states.",
+      "**Interest-based reading.** Sprinz and Vaahtoranta’s pushers and draggers help explain stable alignments (see {{ozone-regime}}); constructivists add identity, for example the shared “developing country” identity that keeps large emerging economies inside the G77.",
+      "**Methods.** Positions can be traced through group statements, submissions and *Earth Negotiations Bulletin* reports, and through network analysis of joint statements.",
+      {tip:"When a news report says “developing countries”, ask which group: the G77 rarely speaks with one voice on emission cuts."}
      ]
     },
-    related:["naila-kabeer","wid-wad-gad","microfinance","capability-approach"],
-    sources:[{t:"GSDRC summary: Kabeer, “Resources, Agency, Achievements”", url:"https://gsdrc.org/document-library/resources-agency-achievements-reflections-on-the-measurement-of-womens-empowerment/"},{t:"RePEc record: Development and Change 30(3), 1999, pp. 435–464", url:"https://ideas.repec.org/a/bla/devchg/v30y1999i3p435-464.html"}],
+    related:["unfccc-regime","analysing-climate-negotiations","small-island-climate-diplomacy","clubs-and-minilateralism"],
+    sources:[{t:"Climate Home News: COP30 deal fails on fossil fuel transition, triples adaptation finance (22 November 2025)", url:"https://www.climatechangenews.com/2025/11/22/cop30-brazil-deal-fossil-fuel-transition-fails-triples-finance-climate-adaptation/"}],
     checked:"2026-11"},
 
-   {id:"unpaid-care-work", title:"Unpaid care work", aka:["care economy","three Rs","time use","SDG target 5.4"], tags:["gender","economics","development"],
-    summary:"The cooking, cleaning and caring done without pay, mostly by women, which GDP leaves out and SDG target 5.4 asks countries to recognize.",
+   {id:"climate-finance", title:"Climate finance", aka:["100 billion dollar goal","NCQG","New Collective Quantified Goal","adaptation finance","Baku to Belém Roadmap"], tags:["climate","finance","development"],
+    summary:"Money for climate action in developing countries: the 100 billion dollar goal, the 300 billion dollar NCQG agreed at COP29, adaptation finance after Belém, and the accounting debates.",
     levels:{
      starter:[
-      "If you pay someone to cook, clean or look after a child, that work counts in GDP. If a family member does it for free, it doesn’t. Yet this **unpaid care work** keeps every economy running.",
-      "In 2018 the International Labour Organization estimated that people do about **16.4 billion hours** of unpaid care work every day, and that women do **76.2%** of it, more than three times as much as men.",
-      {key:"Unpaid care is work. Who does it shapes who can earn, study or take part in public life."}
+      "Developing countries need money to cut emissions and to adapt to climate impacts. Under the climate treaties, developed countries are to provide finance.",
+      "In 2009 developed countries promised to mobilize 100 billion US dollars a year by 2020. The OECD reported that the goal was first met in 2022, two years late, with 115.9 billion dollars.",
+      "At COP29 in Baku (2024) countries agreed a new goal: at least 300 billion dollars a year by 2035, with developed countries taking the lead, and a wider call to reach 1.3 trillion dollars a year from all sources.",
+      {key:"Climate finance is about how much, from whom, in what form (grants or loans), and for what (cutting emissions or adapting)."}
      ],
      builder:[
-      "**Measuring it.** Time-use surveys ask people to record their activities across a day. The ILO’s *Care Work and Care Jobs for the Future of Decent Work* (June 28, 2018) used data from 64 countries; valued at an hourly minimum wage, unpaid care equaled about 9% of global GDP. It found 606 million working-age women, against 41 million men, outside the labor force because of unpaid care.",
-      "**The three Rs.** Associated with the feminist economist Diane Elson: recognize unpaid care, reduce its drudgery (water, energy, transport), and redistribute it (to men, and to the state and employers through services and leave). The ILO adds decent work for paid care workers.",
-      "**In the SDGs.** Target 5.4: recognize and value unpaid care and domestic work through public services, infrastructure and social protection, and the promotion of shared responsibility within the household, “as nationally appropriate”."
+      "**Sources.** Public budgets, multilateral development banks, climate funds (the Green Climate Fund, the Global Environment Facility, the Adaptation Fund) and private finance mobilized by public money.",
+      "**Accounting disputes.** NGOs such as Oxfam argue that counting loans at face value, and relabeling existing aid, overstate the effort; donors argue that development-bank loans are efficient and that private finance must be counted to reach the scale needed.",
+      "**Adaptation.** Glasgow (2021) urged a doubling of adaptation finance by 2025; Belém (2025) called for efforts to at least triple it by 2035, without a clear baseline figure.",
+      "**Who pays.** Some developed countries want large emerging economies to join the contributor base; those countries reply that the Convention places the duty on developed countries. The NCQG encourages voluntary contributions from developing countries."
      ],
      pro:[
-      "**Intellectual history.** Marilyn Waring’s *If Women Counted* (1988) challenged national accounting; feminist economics developed the idea of a “care economy”. Some statistical offices now produce satellite accounts of household production alongside GDP.",
-      "**Global care chains.** Paid care increasingly moves across borders (see [[global-care-chain]] in the migration primer), shifting the burden rather than removing it.",
-      "**Policy debates.** Public child care, parental leave, pensions credits for carers and infrastructure investment are all argued for on care grounds; opponents raise cost and family autonomy. Treat each as a policy choice with evidence on both sides.",
-      {tip:"When you see “labor force participation” figures, ask what they leave out: they count paid work only."}
+      "**Beyond the UNFCCC.** Finance debates run through MDB reform, IMF facilities, debt relief and swaps, and proposals such as the Bridgetown Initiative (see {{multilateralism-debates}}).",
+      "**Political economy.** Finance is the main bargaining chip for developing countries’ support for mitigation outcomes; disappointment at Baku shaped the Belém negotiations.",
+      "**Measurement.** Look for the source, year and method of every figure: “provided and mobilized” (OECD) differs from “climate-specific net assistance” (used by some NGOs).",
+      {tip:"Always state whether a figure is a goal, a pledge, an approval or a disbursement: they differ a lot."}
      ]
     },
-    related:["wid-wad-gad","womens-empowerment","gender-and-migration"],
-    sources:[{t:"ILO press release: “ILO calls for urgent action to prevent looming global care crisis” (28 June 2018)", url:"https://www.ilo.org/resource/news/ilo-calls-urgent-action-prevent-looming-global-care-crisis"},{t:"ILO: Care work and care jobs for the future of decent work (2018)", url:"https://www.ilo.org/publications/major-publications/care-work-and-care-jobs-future-decent-work"}],
+    related:["loss-and-damage","climate-justice","unfccc-regime","bretton-woods-governance"],
+    sources:[
+      {t:"OECD: Developed countries materially surpassed their USD 100 billion climate finance commitment in 2022 (May 2024)", url:"https://www.oecd.org/en/about/news/press-releases/2024/05/developed-countries-materially-surpassed-their-usd-100-billion-climate-finance-commitment-in-2022-oecd.html"},
+      {t:"COP30 Presidency: COP30 approves Belém Package", url:"https://cop30.br/en/news-about-cop30/cop30-approves-belem-package"}
+    ],
     checked:"2026-11"},
 
-   {id:"microfinance", title:"Microfinance and its evidence", aka:["microcredit","Grameen Bank","group lending","joint liability"], tags:["development","finance","gender","evidence"],
-    summary:"Small loans and other financial services for people without collateral: the Grameen model, the big claims, and what randomized evaluations found.",
+   {id:"loss-and-damage", title:"Loss and damage", aka:["Fund for responding to Loss and Damage","FRLD","Warsaw International Mechanism","Article 8"], tags:["climate","finance","justice"],
+    summary:"Harms from climate change that cannot be avoided by cutting emissions or adapting, and the long road from a 1991 proposal to a fund made operational in 2023.",
     levels:{
      starter:[
-      "Banks usually lend only to people with property to pledge. **Microcredit** lends small sums without collateral, often to women in groups whose members back each other’s repayments.",
-      "Muhammad Yunus began lending in Bangladesh in the 1970s; the Grameen Bank became a formal bank in 1983, and Yunus and the bank shared the Nobel Peace Prize in 2006. Microcredit was hailed as a way out of poverty and a tool for women’s empowerment.",
-      "Careful studies later found real but modest benefits. Today most people speak of **microfinance**: savings, insurance, payments and mobile money as well as loans.",
-      {key:"Microfinance is a useful financial service, not a cure for poverty."}
+      "Cutting emissions (**mitigation**) and preparing for impacts (**adaptation**) cannot prevent everything. Some harms happen anyway: homes destroyed by a stronger cyclone, farmland ruined by salt water, cultures lost when a community must move. These are called **loss and damage**.",
+      "Vulnerable countries asked for help with these harms for decades. In 2022 countries agreed to set up a fund, and in 2023 it was made operational.",
+      {key:"Loss and damage is the third pillar of climate policy, after mitigation and adaptation, and the most politically sensitive."}
      ],
      builder:[
-      "**Group lending.** Joint liability replaces collateral with peer screening and peer pressure. Many lenders later moved to individual liability.",
-      "**The evidence.** In January 2015 the *American Economic Journal: Applied Economics* published six randomized evaluations of expanded access to microcredit (Bosnia and Herzegovina, Ethiopia, India, Mexico, Mongolia, Morocco). Banerjee, Karlan and Zinman summarized “modestly positive, but not transformative” effects: more business activity for some, no consistent rise in household income, little evidence of transformed empowerment. Rachael Meager’s pooled analysis of seven trials (2019) reached a similar conclusion.",
-      "**Crisis.** In Andhra Pradesh, India, rapid commercial growth and over-indebtedness led to a crisis in 2010, when the state government restricted lenders."
+      {ol:["1991: Vanuatu, for AOSIS, proposes an international insurance pool.","2013: Warsaw International Mechanism (COP19).","2015: Paris Article 8; the decision adopting Paris says Article 8 gives no basis for liability or compensation.","2019: the Santiago network is created to provide technical assistance.","2022: COP27 agrees new funding arrangements and a fund.","2023: COP28 operationalizes the fund on its first day, with the World Bank as interim trustee and host.","2025: the fund’s board approves a first 250 million dollar round of grants (the Barbados Implementation Modalities), covering 2025–2026."]},
+      "**Economic and non-economic losses.** Non-economic losses include lives, health, cultural heritage, biodiversity and a sense of place: hard to price, and central for Pacific and Indigenous communities."
      ],
      pro:[
-      "**Gender.** Kabeer’s “Conflicts over Credit” (*World Development*, 2001) found that some women lost control of loans to male relatives while others gained voice: the effect depends on context and on how “empowerment” is defined.",
-      "**Methods debate.** The trials measure average effects of access over one to three years; critics ask about longer-term effects, effects on the most entrepreneurial borrowers, and external validity. See {{development-rcts}} in Unit 15 for the wider debate on randomized trials.",
-      "**Beyond credit.** Some studies of savings and mobile money find more encouraging effects than the credit trials did, but results vary by country and some findings are disputed, so check each study’s setting.",
-      {tip:"Separate three claims: microfinance reduces poverty; it empowers women; it is a useful service. The evidence differs for each."}
+      "**Compensation or solidarity?** Many vulnerable states, scholars and campaigners frame loss and damage as compensation owed for harm caused, drawing on the polluter-pays principle. Most developed states frame it as solidarity and cooperation, and secured the 2015 “no liability” clause. The ICJ’s 2025 opinion, which says breaches of climate obligations can entail reparation, reopened the debate (see {{icj-climate-advisory-opinion}}).",
+      "**Scale.** Pledges to the fund stood at about 768 million dollars in April 2025 (Climate Funds Update), far below estimates of losses. Who contributes (including whether large emerging economies should) is contested.",
+      "**Design questions.** Direct access for local actors, speed after disasters, grants versus insurance, and links with humanitarian aid all shape whether the fund helps the people most affected.",
+      {tip:"Separate three things in a paper: the political norm (loss and damage is recognized), the institutions (mechanism, network, fund) and the money (pledged, deposited, approved, disbursed)."}
      ]
     },
-    related:["womens-empowerment","development-rcts","naila-kabeer"],
-    sources:[{t:"Banerjee, Karlan & Zinman (2015), “Six Randomized Evaluations of Microcredit: Introduction and Further Steps”, AEJ: Applied Economics 7(1)", url:"https://www.aeaweb.org/articles?id=10.1257/app.20140287"}],
+    related:["climate-finance","climate-justice","small-island-climate-diplomacy","icj-climate-advisory-opinion"],
+    sources:[{t:"Climate Funds Update: Fund for responding to Loss and Damage", url:"https://climatefundsupdate.org/the-funds/fund-for-responding-to-loss-and-damage/"}],
     checked:"2026-11"},
 
-   {id:"naila-kabeer", title:"Naila Kabeer", aka:["Kabeer"], tags:["thinker","gender","development"],
-    summary:"Social economist whose work on gender, empowerment, labor markets and social protection, much of it based on fieldwork in Bangladesh, shaped gender and development.",
+   {id:"icj-climate-advisory-opinion", title:"The ICJ advisory opinion on climate change (2025)", aka:["Obligations of States in respect of Climate Change","Vanuatu ICJ initiative","resolution 77/276"], tags:["climate","international law","courts"],
+    summary:"What the International Court of Justice said, unanimously, on July 23, 2025, about states’ climate obligations, and what it left open.",
     levels:{
      starter:[
-      "Naila Kabeer is a social economist and one of the most cited scholars of gender and development. Much of her research is based on fieldwork with women in Bangladesh.",
-      "She is best known for a clear definition of **empowerment**: the expansion of people’s ability to make strategic life choices where that ability had been denied, studied through **resources, agency and achievements**.",
-      {key:"Kabeer insists on asking what women themselves can choose and do, not only what they receive."}
+      "In 2019 law students from Pacific island countries began a campaign to ask the world’s highest court for its view on climate change. Vanuatu’s government took it up, and in March 2023 the UN General Assembly, by consensus, asked the International Court of Justice two questions: what are states’ obligations to protect the climate system, and what follows if they breach them?",
+      "On July 23, 2025, the Court answered **unanimously**. It said climate obligations are real legal duties, under the climate treaties and under general international law, and that breaking them can make a state legally responsible.",
+      "Advisory opinions are not binding judgments, but they are authoritative statements of the law.",
+      {key:"The opinion turned many climate arguments from politics into law, without naming any state as responsible."}
      ],
      builder:[
-      "**Key works.** *Reversed Realities: Gender Hierarchies in Development Thought* (1994), a critique of gender blindness in development theory; “Resources, Agency, Achievements” (*Development and Change*, 1999); *The Power to Choose* (2000), on Bangladeshi women garment workers in Dhaka and London; “Conflicts over Credit” (*World Development*, 2001), on microcredit; and a 2005 critique of the MDG gender goal (*Gender & Development*).",
-      "**Themes.** Women’s paid work and its meaning, empowerment and its measurement, social protection, and how gender interacts with class and other inequalities."
+      "**Sources of obligation.** The UNFCCC, the Kyoto Protocol and Paris; UNCLOS; human rights law; and customary law, including the duty to prevent significant harm to the environment, which the Court applied to the climate system, and a duty to cooperate. Customary duties bind states outside the climate treaties.",
+      "**1.5 °C and NDCs.** The Court treated 1.5 °C as the agreed primary temperature goal. NDC content is not entirely at a party’s discretion: each NDC must reflect the party’s highest possible ambition, and together NDCs must be capable of achieving the goal.",
+      "**Fossil fuels.** Failure to take appropriate action to protect the climate system, including through fossil fuel production, consumption, the granting of exploration licenses or subsidies, may constitute an internationally wrongful act. States may also be responsible for failing to regulate private emitters.",
+      "**Consequences.** The full range of state responsibility: cessation, guarantees of non-repetition and reparation, subject to proof of causation in particular cases.",
+      "**Statehood.** Once a state is established, the loss of one of its constituent elements, such as territory, would not necessarily mean the loss of its statehood."
      ],
      pro:[
-      "**Against simple stories.** *The Power to Choose* challenged the view that factory work simply exploits women, showing how wages could expand some choices even under poor conditions, while also documenting those conditions.",
-      "**Influence and critics.** Her framework underlies many empowerment indices and evaluations. Some critics say it remains hard to operationalize; Kabeer herself warns that indicators must be read in context and combined with qualitative evidence.",
-      {tip:"Pair Kabeer with Sen’s capability approach (Unit 15): her achievements dimension draws on Sen’s idea of valued ways of being and doing."}
+      "**Process.** 91 written statements were filed and hearings ran from December 2 to 13, 2024, among the largest participation in the Court’s advisory history. Several large emitters argued that the climate treaties form a special regime (*lex specialis*) displacing general rules; the Court did not accept this.",
+      "**Separate opinions.** Judges attached twelve declarations and separate opinions (individual and joint), which show differences of emphasis among the judges.",
+      "**Effects.** The opinion is already cited in domestic litigation and negotiations. Its effect depends on courts, governments and negotiators; skeptics note that advisory opinions have not always changed state behavior.",
+      "**Related opinions.** ITLOS (May 2024) on UNCLOS and greenhouse gases; the Inter-American Court of Human Rights (2025) on the climate emergency and human rights.",
+      {tip:"Quote the Court’s own summary or paragraphs, not press headlines: many reports overstated or understated what it said."}
      ]
     },
-    related:["womens-empowerment","wid-wad-gad","microfinance","amartya-sen"],
-    sources:[{t:"GSDRC summary: Kabeer, “Resources, Agency, Achievements”", url:"https://gsdrc.org/document-library/resources-agency-achievements-reflections-on-the-measurement-of-womens-empowerment/"}],
+    related:["icj-in-practice","small-island-climate-diplomacy","climate-justice","unfccc-regime","law-of-the-sea"],
+    sources:[
+      {t:"ICJ: Obligations of States in respect of Climate Change (case 187), documents", url:"https://www.icj-cij.org/case/187"},
+      {t:"IISD Earth Negotiations Bulletin: ICJ Advisory Opinion on climate change, 23 July 2025", url:"https://enb.iisd.org/international-court-justice-advisory-opinion-climate-change-23Jul2025"},
+      {t:"Lawfare: ICJ releases advisory opinion on states’ obligations to address climate change", url:"https://www.lawfaremedia.org/article/icj-releases-advisory-opinion-on-states--obligations-to-address-climate-change"}
+    ],
     checked:"2026-11"},
 
-   {id:"famine-entitlements", title:"Famine and Sen’s entitlement approach", aka:["entitlement failure","food availability decline","IPC","Famine Review Committee","Poverty and Famines"], tags:["development","food","theory"],
-    summary:"Sen’s argument that famines happen when groups lose command over food, the critiques that stress war and politics, and how famine is classified today.",
+   {id:"climate-justice", title:"Climate justice", aka:["historical responsibility","polluter pays","subsistence and luxury emissions","burden-sharing"], tags:["climate","justice","ethics"],
+    summary:"The ethical and political arguments about who should bear the costs of climate change, who decides, and what is owed to future generations.",
     levels:{
      starter:[
-      "We often picture famine as a country running out of food. Amartya Sen showed that people can starve while food is on sale, because they can no longer **get** it: their wages fall, prices soar, or their crops or animals are lost.",
-      "His **entitlement approach** (*Poverty and Famines*, 1981) asks what food each household can command through what it owns, grows, earns, trades or receives.",
-      {key:"Famine is about who can command food, not only how much food exists."}
+      "Climate change is caused mostly by the emissions of some countries and people, while its worst effects often fall on others who emitted little: farmers in the Sahel, fishers in Bangladesh, islanders in the Pacific, and people not yet born.",
+      "**Climate justice** asks what is fair: who should cut emissions, who should pay for adaptation and losses, and who should have a say.",
+      {key:"Climate justice turns the numbers on emissions into questions of responsibility, capacity and voice."}
      ],
      builder:[
-      "**Cases.** Bengal 1943 (wartime inflation outran rural wages; supply was not exceptionally low by Sen’s estimates), Ethiopia in the early 1970s, Bangladesh 1974 (floods destroyed jobs).",
-      "**Democracy.** Sen, with Drèze (*Hunger and Public Action*, 1989) and in *Development as Freedom* (1999), argued that functioning democracies with a free press do not suffer substantial famines, because governments face pressure to act.",
-      "**Classification today.** The IPC’s Phase 5 (Famine) requires at least 20% of households with extreme food gaps, 30% of children acutely malnourished and two deaths per 10,000 people a day, reviewed by an independent Famine Review Committee. Famine has been classified, among other cases, in Somalia (2011), South Sudan (2017), Sudan (Zamzam camp, August 2024; El Fasher and Kadugli, November 2025) and Gaza Governorate (August 2025; Israel’s government rejected the finding, and the IPC’s December 2025 analysis, after the October 2025 ceasefire, no longer classified famine there)."
+      "**Counting.** Cumulative, current, per-person and consumption-based emissions point to different responsible parties.",
+      "**Principles.** Polluter pays (historical responsibility), beneficiary pays, and ability to pay; most proposals combine them. CBDR-RC in the UNFCCC is a political compromise among them.",
+      "**Classic interventions.** Agarwal and Narain’s *Global Warming in an Unequal World* (1991) accused a US research institute of “environmental colonialism” for treating subsistence and luxury emissions alike; Henry Shue (1993) developed the subsistence/luxury distinction; Simon Caney and others argued for combining principles.",
+      "**Procedural and generational justice.** Who is represented at negotiations and in national decisions; what present generations owe future ones (an argument also used in youth climate litigation)."
      ],
      pro:[
-      "**Critiques.** Devereux (*Oxford Development Studies*, 2001) reviewed them: the approach treats legal entitlements and underplays violence, looting and war; it says little about people choosing to go hungry to protect assets; and disease, not starvation, kills most people in famines. De Waal’s *Mass Starvation* (2018) argues that most recent famines are political, caused or prolonged by conflict and sieges.",
-      "**Policy legacy.** Employment guarantee schemes, cash transfers and early-warning systems all reflect entitlement thinking: protect incomes early, not only ship food late.",
-      {tip:"For any famine case, ask four questions: which groups lost entitlements, through which mechanism, who had power to prevent it, and why they did not."}
+      "**Objections.** The “excusable ignorance” objection says past emitters could not know the harm (a common cut-off is around 1990, the IPCC’s first report); the “non-identity” problem complicates duties to specific future people; critics of per-capita equality note different needs and circumstances.",
+      "**From ethics to law.** The ICJ’s 2025 opinion and national cases (Leghari 2015, Urgenda 2019, KlimaSeniorinnen 2024) translate some justice claims into legal duties; critics warn of courts making policy.",
+      "**Movements.** Climate justice is also a social movement linking Indigenous, labor, feminist and youth groups; scholars study how its frames travel between the streets and the negotiating room.",
+      {tip:"Name the principle you rely on and answer its strongest objection: that is what examiners look for."}
      ]
     },
-    related:["amartya-sen","green-revolution","humanitarian-development-nexus"],
-    sources:[{t:"IPC: Famine facts", url:"https://www.ipcinfo.org/famine-facts/"},{t:"FAO: Famine conditions confirmed in Sudan’s El Fasher and Kadugli (November 2025)", url:"https://www.fao.org/newsroom/detail/famine-conditions-confirmed-in-sudan-fasher-and-kadugli-as-hunger-and-malnutrition-ease-where-conflict-subsides/en"},{t:"UNICEF: Famine confirmed in Sudan’s North Darfur (1 August 2024)", url:"https://www.unicef.org/press-releases/famine-confirmed-sudans-north-darfur-confirming-un-agencies-worst-fears"},{t:"UN agencies on the IPC’s December 2025 Gaza analysis (19 December 2025)", url:"https://www.unicef.org/press-releases/un-agencies-welcome-news-famine-has-been-pushed-back-gaza-strip-warn-fragile-gains"},{t:"FEWS NET: Integrated Phase Classification (Famine with solid and with reasonable evidence)", url:"https://fews.net/about/integrated-phase-classification"}],
+    related:["environmental-justice","climate-finance","loss-and-damage","icj-climate-advisory-opinion"],
+    sources:[{t:"United Nations University (UNU-EHS): Delivering climate justice: the ICJ advisory opinion and its significance for climate action", url:"https://unu.edu/ehs/article/delivering-climate-justice-icj-advisory-opinion-and-its-significance-climate-action"}],
     checked:"2026-11"},
 
-   {id:"green-revolution", title:"The Green Revolution", aka:["high-yielding varieties","Borlaug","IR8"], tags:["development","food","environment"],
-    summary:"The spread of high-yielding crop varieties with fertilizer and irrigation from the 1960s, its gains, its costs, and the debate about Africa.",
+   {id:"small-island-climate-diplomacy", title:"Small island states and Pacific climate diplomacy", aka:["AOSIS","SIDS","1.5 to stay alive","COSIS","Boe Declaration","continuity of statehood"], tags:["climate","Pacific","small states","diplomacy"],
+    summary:"How small island developing states, especially in the Pacific, turned extreme vulnerability into diplomatic and legal influence.",
     levels:{
      starter:[
-      "In the 1960s, new varieties of wheat and rice that produced much more grain, when given fertilizer and water, spread across Asia and Latin America. Harvests rose sharply, and the change was called the **Green Revolution**.",
-      "The plant scientist Norman Borlaug, whose wheat work began in Mexico, won the Nobel Peace Prize in 1970 “for having given a well-founded hope – the green revolution”.",
-      "People still argue about it: it fed hundreds of millions, but it also damaged soils and water and favored some farmers over others.",
-      {key:"The Green Revolution is a case of large gains and real costs, so the seminar question is how to weigh them."}
+      "Small island developing states (SIDS) emit very little but face rising seas, stronger storms and ocean warming. For low-lying atoll states such as Tuvalu, Kiribati and the Marshall Islands, the stakes are existential.",
+      "Since 1990 they have negotiated together in the **Alliance of Small Island States** (AOSIS). They pushed the 1.5 °C goal, loss and damage, and the ICJ advisory opinion onto the agenda.",
+      {key:"Small states with little power have used moral authority, coalitions and international law to shape the climate regime."}
      ],
      builder:[
-      "**Technology package.** Semi-dwarf high-yielding varieties (Borlaug’s wheat; IR8 rice, released by the International Rice Research Institute in the Philippines in 1966), plus fertilizer, irrigation, pesticides, credit and public research and extension.",
-      "**Defenders.** Prabhu Pingali (*PNAS*, 2012) summarized higher yields, lower real food prices, poverty reduction and land spared from clearing.",
-      "**Critics.** Vandana Shiva (*The Violence of the Green Revolution*, 1991) argued it damaged soils and diversity and created dependence on inputs; others stressed early gains to larger farmers, and falling groundwater in north-west India."
+      "**1.5 °C.** AOSIS and least developed countries campaigned for 1.5 °C from the late 2000s; the High Ambition Coalition, with the Marshall Islands’ Tony de Brum among its leaders, helped put it in the Paris Agreement.",
+      "**Pacific regional diplomacy.** The Pacific Islands Forum’s Boe Declaration (2018) calls climate change “the single greatest threat” to Pacific peoples (Unit 2); its 2021 declaration says maritime zones, once established, will not be reduced by sea-level rise, and its 2023 declaration affirms the continuity of statehood.",
+      "**Law.** The Commission of Small Island States on Climate Change and International Law (COSIS, 2021) obtained an ITLOS advisory opinion (2024); Vanuatu led the request for the ICJ opinion (2023–2025).",
+      "**Mobility.** Arrangements such as the Australia–Tuvalu Falepili Union combine migration pathways with recognition of continuing statehood (see {{climate-and-mobility}})."
      ],
      pro:[
-      "**Africa.** Why sub-Saharan Africa had no comparable revolution (diverse crops, rain-fed farming, weaker infrastructure and markets) is debated, as is whether foundation-led efforts such as the Alliance for a Green Revolution in Africa (founded 2006) repeat or adapt the Asian model.",
-      "**Political economy.** Historians link the Green Revolution to Cold War aims (preventing hunger-driven unrest) and to the developmental state in South and Southeast Asia (Units 1 and 15).",
-      "**Today.** Debates over agroecology, climate-resilient varieties and genetic technologies replay the same questions: who controls seeds, who bears risks, and how to count environmental costs.",
-      {tip:"Use the Green Revolution to practice balanced argument: one paragraph for each side’s best evidence, then your judgment and its limits."}
+      "**Explaining influence.** Small-state studies stress coalition-building, moral leadership, expertise from allies and NGOs, and choosing venues (courts, the General Assembly) where votes or arguments count more than power.",
+      "**Limits.** Small delegations struggle to cover parallel negotiations; finance access is slow and complex; and island states differ among themselves (for example on deep-sea mining or fossil-fuel exports from larger Pacific neighbors).",
+      "**Security framing.** Pacific leaders’ “expanded concept of security” (Boe) treats climate as a security issue; scholars debate whether securitization helps or risks military responses (Unit 2, {{securitization-theory}}).",
+      {tip:"Use primary documents: Pacific Islands Forum communiqués and declarations are short, public and quotable."}
      ]
     },
-    related:["famine-entitlements","water-governance","developmental-state-debate"],
-    sources:[{t:"Nobel Prize: Norman Borlaug, facts (Peace Prize 1970)", url:"https://www.nobelprize.org/prizes/peace/1970/borlaug/facts/"}],
+    related:["climate-negotiating-coalitions","loss-and-damage","icj-climate-advisory-opinion","climate-and-mobility","law-of-the-sea"],
+    sources:[{t:"ICJ: Obligations of States in respect of Climate Change (case 187), written statements and comments, including those of Vanuatu, Tuvalu and the Pacific Islands Forum", url:"https://www.icj-cij.org/case/187"}],
     checked:"2026-11"},
 
-   {id:"water-governance", title:"Water governance", aka:["WASH","Dublin Principles","human right to water","IWRM","water privatization"], tags:["development","environment","governance"],
-    summary:"How water and sanitation are governed: progress on Goal 6, the economic-good versus human-right debate, and integrated management.",
+   {id:"ozone-regime", title:"The ozone regime: why it worked", aka:["Montreal Protocol","Vienna Convention","Kigali Amendment","Multilateral Fund","pushers and draggers"], tags:["environment","regimes","success"],
+    summary:"The Vienna Convention and Montreal Protocol, their results, and the main explanations for their success: science, interests and design.",
     levels:{
      starter:[
-      "Clean water and safe toilets prevent disease, save time (often women’s and girls’ time) and make schools and clinics work. Development workers call the field **WASH**: water, sanitation and hygiene.",
-      "Progress is real: between 2015 and 2024 the share of people with safely managed drinking water rose from 68% to 74%. But about 2.1 billion people still lack it, according to the UN’s 2026 report.",
-      {key:"Water governance is about who pays, who decides and who is left out, not only pipes."}
+      "In the 1970s scientists warned that chemicals called CFCs, used in refrigerators and spray cans, could destroy the ozone layer that shields life from ultraviolet radiation. In 1985 scientists reported a dramatic seasonal “hole” over Antarctica.",
+      "Governments acted fast: the Vienna Convention (1985), then the Montreal Protocol (1987). Every country in the world has joined it.",
+      "According to the scientific panel’s 2022 assessment, nearly 99 percent of the banned substances have been phased out and the ozone layer is on track to recover to 1980 values around 2066 over Antarctica.",
+      {key:"The ozone regime shows that global environmental treaties can work."}
      ],
      builder:[
-      "**Economic good.** The Dublin Statement (1992) said water has an economic value and should be recognized as an economic good, supporting pricing and private concessions in the 1990s.",
-      "**Backlash.** In Cochabamba, Bolivia, in 2000, protests against price rises under a privatized concession forced the contract out; the case became a symbol for critics of privatization.",
-      "**Human right.** On July 28, 2010, the General Assembly recognized a human right to water and sanitation (resolution 64/292), by vote; the Human Rights Council followed.",
-      "**Goal 6 (2015–2024).** Safely managed drinking water 68% → 74%; safely managed sanitation 48% → 58%; basic hygiene 66% → 80%."
+      "**Design.** Phase-out schedules that parties tightened as the science firmed; a Multilateral Fund (agreed 1990) paying developing countries’ agreed incremental costs; trade restrictions with non-parties; regular scientific, environmental and technology assessment panels.",
+      "**Kigali Amendment** (2016; in force 2019): phases down HFCs, substitutes that are powerful greenhouse gases; the panel estimates it will avoid 0.3–0.5 °C of warming by 2100.",
+      "**Explanations.** Haas: an epistemic community of scientists framed the problem. Benedick’s *Ozone Diplomacy* (1991): skillful diplomacy. Sprinz and Vaahtoranta (1994): states’ vulnerability and abatement costs; once substitutes existed, producers’ costs fell."
      ],
      pro:[
-      "**Integrated management.** Integrated water resources management (IWRM) coordinates water, land and users across a basin. Ostrom’s work on commons (Unit 17) shows that communities can govern water well under certain design conditions.",
-      "**Transboundary rivers.** Shared basins such as the Mekong, the Nile and the Indus raise questions of international law and security (Units 10 and 12).",
-      "**Evidence.** Research on public versus private provision is mixed; outcomes depend more on regulation, contracts and capacity than on ownership alone. Present each side’s cases.",
-      {tip:"For a case study, map the actors (ministry, utility, regulator, private operator, community groups) and follow the tariff: who pays what, and who is subsidized."}
+      "**Limits of the analogy.** Ozone involved a few chemicals made by a few firms with substitutes; climate involves energy for the whole economy. Some lessons transfer (finance for developing countries, trade measures, adjustable schedules); others do not.",
+      "**Compliance.** Unexpected CFC-11 emissions detected in 2018 were traced largely to eastern China; after Chinese enforcement they fell, showing both the value of atmospheric monitoring and the need for vigilance.",
+      "**Legacy.** The regime is widely counted among the most effective environmental treaties on tests of behavior change, environmental outcome and the counterfactual of the kind Miles and colleagues (2002) propose.",
+      {tip:"Use the pushers–draggers grid to explain why a state changed position: look for shifts in vulnerability or in costs."}
      ]
     },
-    related:["commons-governance","green-revolution","humanitarian-development-nexus"],
-    sources:[{t:"UN: The human right to water and sanitation (International Decade for Action “Water for Life”)", url:"https://www.un.org/waterforlifedecade/human_right_to_water.shtml"},{t:"UN Statistics Division: SDG Report 2026", url:"https://unstats.un.org/sdgs/report/2026/"}],
+    related:["commons-governance","unfccc-regime","biodiversity-governance","transnational-networks-governance"],
+    sources:[{t:"WMO: Ozone layer recovery is on track, helping avoid global warming by 0.5°C (9 January 2023)", url:"https://wmo.int/news/media-centre/ozone-layer-recovery-track-helping-avoid-global-warming-05degc"}],
     checked:"2026-11"},
 
-   {id:"humanitarian-development-nexus", title:"The humanitarian–development–peace nexus", aka:["HDP nexus","triple nexus","New Way of Working","Grand Bargain"], tags:["development","humanitarian","peace"],
-    summary:"Efforts since 2016 to join up emergency relief, long-term development and peacebuilding, and the worries about humanitarian principles.",
+   {id:"biodiversity-governance", title:"Biodiversity governance: the CBD and the Kunming-Montreal framework", aka:["CBD","Kunming-Montreal Global Biodiversity Framework","30 by 30","Aichi targets","Cali Fund","Yerevan Pathway"], tags:["environment","biodiversity","regimes"],
+    summary:"The Convention on Biological Diversity, the failure of the Aichi targets, the 2022 framework with its 23 targets, and the first global review in Yerevan (2026).",
     levels:{
      starter:[
-      "Emergency aid (food, shelter, medicine) is meant to save lives fast. Development aid builds schools, roads and institutions over years. But many crises last for a decade or more, so the two often work side by side in the same places.",
-      "The **nexus** is the idea that humanitarian, development and peace actors should plan and fund together, so that emergency help also reduces future need.",
-      {key:"The nexus tries to end the gap between saving lives today and building resilience for tomorrow."}
+      "Species and ecosystems are disappearing because of land clearing, overfishing, pollution, invasive species and climate change.",
+      "The **Convention on Biological Diversity** (1992) aims to conserve biodiversity, use it sustainably and share fairly the benefits of genetic resources. Almost every country is a party; the United States is not.",
+      "In 2022 countries adopted the **Kunming-Montreal Global Biodiversity Framework**, with 23 targets for 2030, including protecting at least 30 percent of land and sea (“30 by 30”).",
+      {key:"Biodiversity has clear global targets but weak tools to enforce them."}
      ],
      builder:[
-      "**World Humanitarian Summit (Istanbul, May 2016).** The Grand Bargain (May 23, 2016) committed donors and agencies to reforms, including 25% of humanitarian funding to local and national responders “as directly as possible” by 2020, and closer engagement between humanitarian and development actors. The IASC’s Grand Bargain page lists 63 signatories (as of 2026).",
-      "**OECD DAC Recommendation (February 22, 2019).** Calls for joint analysis, coordinated programming that prioritizes prevention, and predictable, flexible, multi-year financing. It had 39 adherents as of March 2024: all DAC members and seven UN entities."
+      "**From Aichi to Kunming-Montreal.** None of the 20 Aichi targets (2010) was fully met by 2020. The 2022 framework (COP15, Montreal, China presiding) has four goals for 2050 and 23 targets for 2030.",
+      "**Key targets.** Target 2 (restore 30 percent of degraded ecosystems), Target 3 (30 by 30, recognizing Indigenous and traditional territories), Target 18 (cut harmful incentives by at least 500 billion dollars a year by 2030), Target 19 (at least 200 billion dollars a year from all sources).",
+      "**Genetic data.** COP16 (Cali, 2024) created the Cali Fund for benefits from digital sequence information and a permanent subsidiary body on Indigenous peoples and local communities.",
+      "**Yerevan (October 2026).** COP17 held the first global review, found the world “off track” on the 23 targets, adopted the Yerevan Pathway and the Sevan Guidelines for the new subsidiary body. COP18 will be in Ecuador."
      ],
      pro:[
-      "**The principles worry.** Humanitarian action rests on humanity, neutrality, impartiality and independence. Development and peace work usually go through governments. Where a government is party to a conflict, joining up can compromise access and trust.",
-      "**Localization link.** The nexus and localization share a premise: national and local actors are present before, during and after crises.",
-      "**Evidence.** Interim reviews report progress in analysis and planning, and slower change in financing. Treat these as self-assessments by the system and look for independent evaluations.",
-      {tip:"In a case study, ask which actor leads, whose analysis is used, and whether money is actually pooled or only plans are."}
+      "**30 by 30 debates.** Supporters see area-based conservation as essential; Indigenous organizations and researchers warn against “fortress conservation” and stress rights-based approaches and “other effective area-based conservation measures” (OECMs) such as community-managed land.",
+      "**Why biodiversity is hard.** Drivers are diffuse and tied to agriculture, trade and consumption; there is no single metric like CO₂; benefits are local while costs are often borne by developing countries rich in biodiversity.",
+      "**Asia-Pacific examples.** Japan’s Satoyama Initiative (2010) promotes landscapes shaped by long human use; China presided over COP15; Southeast Asian countries host several megadiverse ecosystems and the ASEAN Centre for Biodiversity.",
+      {tip:"For a case study, compare one country’s national targets with the global ones and check its national report."}
      ]
     },
-    related:["famine-entitlements","participation-localisation","global-health-architecture","human-security"],
-    sources:[{t:"OECD Legal Instruments: DAC Recommendation on the Humanitarian-Development-Peace Nexus", url:"https://legalinstruments.oecd.org/public/doc/643/643.en.pdf"},{t:"IASC: The Grand Bargain", url:"https://interagencystandingcommittee.org/grand-bargain"}],
+    related:["ozone-regime","ocean-governance","planetary-boundaries-framework","minority-and-indigenous-rights"],
+    sources:[
+      {t:"CBD: The Kunming-Montreal Global Biodiversity Framework targets", url:"https://www.cbd.int/gbf/targets/"},
+      {t:"CBD: COP 17 closes (31 October 2026)", url:"https://www.cbd.int/article/cop-17-closes"}
+    ],
     checked:"2026-11"},
 
-   {id:"project-cycle-logframe", title:"Project cycles, logframes and results", aka:["logical framework approach","LFA","logframe","ZOPP","results-based management"], tags:["development practice","methods","planning"],
-    summary:"The stages through which development projects pass, and the logframe matrix used to design and monitor them, with its critics.",
+   {id:"ocean-governance", title:"Ocean governance: high seas, fisheries, seabed and plastics", aka:["BBNJ","High Seas Treaty","fisheries subsidies","IUU fishing","deep-sea mining","plastics treaty","INC"], tags:["environment","oceans","regimes"],
+    summary:"How the oceans beyond national control are governed in 2026: the BBNJ Agreement, fisheries rules, the unfinished seabed mining code and the plastics negotiations.",
     levels:{
      starter:[
-      "A development project usually moves through a **cycle**: identify a problem, design a response, approve the money, carry it out, monitor it, evaluate it, and learn for next time.",
-      "The most common design tool is the **logframe**, a table with four rows (goal, purpose, outputs, activities) and four columns (summary, indicators, where the data come from, and assumptions). Read from the bottom up: if we do these activities and our assumptions hold, these results should follow.",
-      {key:"A logframe is a chain of “if… then…” claims. Its assumptions are where projects usually fail."}
+      "Nearly two-thirds of the ocean lies beyond any country’s exclusive economic zone. For decades it was governed by a patchwork of rules for shipping, fishing and the seabed.",
+      "Three newer efforts stand out: the **BBNJ Agreement** (High Seas Treaty), in force since January 2026; the WTO’s agreement banning harmful **fisheries subsidies**, in force since September 2025; and talks on a **plastics treaty**, still unfinished as of November 2026.",
+      {key:"Ocean governance is layered: one convention (UNCLOS), many specialized bodies, and gaps where new rules are still being written."}
      ],
      builder:[
-      "**Origins.** Prepared in 1969–70 by Leon Rosenberg and others for the US Agency for International Development; Germany’s aid agency developed a participatory variant called ZOPP (objectives-oriented project planning), and by the early 1990s versions were used by Nordic donors, the European Community and many others.",
-      "**Rows.** Goal (the long-term change), purpose or outcome (what the project is responsible for), outputs (what it delivers), activities (what it does).",
-      "**Columns.** Narrative summary; objectively verifiable indicators; means of verification; assumptions.",
-      "**Results-based management.** The wider practice of planning, budgeting and reporting around results; logframes and theories of change (Unit 8) are its main tools."
+      "**BBNJ.** Adopted June 2023; in force January 17, 2026; more than 100 parties by September 2026; first COP scheduled for January 2027 in New York. It covers marine genetic resources, area-based tools including high-seas protected areas, environmental impact assessments, and capacity-building and technology transfer.",
+      "**Fisheries.** Regional fisheries management organizations set catch limits; the FAO Port State Measures Agreement (2009) targets IUU fishing; the WTO Agreement on Fisheries Subsidies (in force September 15, 2025) bans subsidies to IUU fishing, overfished stocks and the unregulated high seas, with talks continuing on further rules.",
+      "**Seabed.** The International Seabed Authority’s commercial mining rules were still unfinished as of November 2026. Some states call for a precautionary pause; others and some companies want mining for battery minerals. A US executive order of April 2025 sought faster permits under US law, which many ISA members criticized.",
+      "**Plastics.** UNEA resolution 5/14 (2022) launched talks; sessions in Busan (2024) and Geneva (2025) ended without agreement; a new chair, Julio Cordano (Chile), was elected in February 2026; informal meetings followed in Nairobi and Bangkok."
      ],
      pro:[
-      "**Critiques.** Des Gasper (2000) listed the “lock-frame” (matrices frozen at approval), “tunnel vision” (ignoring unintended effects), box-filling, and top-down imposition by donors. Others argue logframes suit simple, predictable projects but not complex social change.",
-      "**Responses.** Adaptive management, outcome mapping and theory-of-change approaches allow revision as a project learns. Many agencies now require a logframe and a theory of change together.",
-      {tip:"When reading a logframe, test each assumption: is it likely, can the project influence it, and is anyone monitoring it?"}
+      "**Plastics divides.** A High Ambition Coalition (co-chaired by Norway and Rwanda) seeks production limits and chemical controls; many oil and petrochemical producers, including Saudi Arabia, prefer a focus on waste management. Decision rules (consensus or voting) and finance are also contested.",
+      "**Ocean–climate links.** Acidification, warming and sea-level rise affect fisheries, coral reefs and maritime boundaries; ITLOS (2024) treated greenhouse gas emissions as marine pollution.",
+      "**Regime complex.** BBNJ must work alongside fisheries bodies, the ISA and the IMO without undermining them, a classic coordination problem.",
+      {tip:"Always check treaty status on the UN Treaty Collection and give the date: party numbers change monthly."}
      ]
     },
-    related:["dac-evaluation-criteria","participation-localisation","writing-a-policy-brief"],
-    sources:[{t:"Des Gasper, “Logical Frameworks: Problems and Potentials” (2000)", url:"https://repub.eur.nl/pub/50949/Metis_165267.pdf"}],
+    related:["law-of-the-sea","biodiversity-governance","commons-governance","small-island-climate-diplomacy"],
+    sources:[
+      {t:"WTO: Agreement on Fisheries Subsidies", url:"https://www.wto.org/english/tratop_e/rulesneg_e/fish_e/fish_e.htm"},
+      {t:"IISD Earth Negotiations Bulletin: INC-5.3 on plastic pollution, 7 February 2026", url:"https://enb.iisd.org/plastic-pollution-marine-environment-negotiating-committee-inc5.3-07Feb2026"},
+      {t:"IISD SDG Knowledge Hub: Chair of plastic pollution treaty talks updates on intersessional progress (July 2026)", url:"https://sdg.iisd.org/news/chair-of-plastic-pollution-treaty-talks-updates-on-intersessional-progress/"},
+      {t:"UN: BBNJ Agreement (entry into force and first COP)", url:"https://www.un.org/bbnjagreement/en"},
+      {t:"Africa Sustainability Matters: High Seas Treaty reaches 100 parties (5 October 2026)", url:"https://africasustainabilitymatters.com/high-seas-treaty-reaches-100-parties-as-africa-gains-greater-stake-in-global-ocean-governance/"}
+    ],
     checked:"2026-11"},
 
-   {id:"dac-evaluation-criteria", title:"Evaluation and the OECD-DAC criteria", aka:["DAC criteria","relevance, coherence, effectiveness, efficiency, impact, sustainability","impact evaluation","realist evaluation"], tags:["development practice","evaluation","methods"],
-    summary:"The six criteria most aid agencies use to evaluate interventions, and how evaluation methods fit evaluation questions.",
+   {id:"energy-transition-politics", title:"The politics of the energy transition", aka:["fossil fuel producers","stranded assets","transitioning away from fossil fuels","just transition","JETP","Santa Marta conference"], tags:["climate","energy","political economy"],
+    summary:"How producers, consumers, workers and investors contest the move away from fossil fuels, from the supply-side turn to Just Energy Transition Partnerships.",
     levels:{
      starter:[
-      "How do you judge whether a development project was any good? Most agencies use six questions set by the OECD’s Development Assistance Committee: was it **relevant**, did it fit with other efforts (**coherence**), did it reach its objectives (**effectiveness**), did it use resources well (**efficiency**), what difference did it make (**impact**), and will the benefits last (**sustainability**)?",
-      {key:"Evaluation starts with a question; the criteria help choose the question, and the question decides the method."}
+      "Most of the world’s energy still comes from coal, oil and gas. Moving away from them changes who earns money, who has jobs and which countries have power.",
+      "Fossil-fuel exporters worry about lost revenue; coal workers worry about their jobs; importers see a chance to gain energy security; developing countries ask who will pay.",
+      "Since 2021 COP texts have started to name fossil fuels: a “phasedown” of unabated coal power (Glasgow, 2021) and “transitioning away from fossil fuels in energy systems” (Dubai, 2023).",
+      {key:"The energy transition is not only technical. It redistributes wealth and power, so it is deeply political."}
      ],
      builder:[
-      "**History.** First set out in 1991; revised in 2019, when coherence was added and definitions were updated.",
-      "**Two principles.** Apply the criteria thoughtfully to support useful evaluation, and do not apply them mechanistically. An evaluation may focus on a few.",
-      "**Types.** Formative (to improve while running) and summative (to judge at the end); process evaluations (was it implemented as planned?) and impact evaluations (did it cause the change?).",
-      "**Impact needs a counterfactual.** Randomized trials, difference-in-differences and other designs estimate what would have happened without the intervention (Units 3 and 15)."
+      "**Producers.** Rentier-state theory (Mahdavy 1970; Beblawi and Luciani 1987) explains why revenue loss threatens some governments’ social contracts. Producers argue for targeting emissions rather than production, for carbon capture and for the right to develop resources.",
+      "**Stranded assets.** McGlade and Ekins (2015) estimated that, for 2 °C, about a third of oil, half of gas and over 80 percent of coal reserves should stay unused.",
+      "**Supply-side initiatives.** Calls for a fossil fuel non-proliferation treaty (from 2022, led by Vanuatu and Tuvalu among others); the First Conference on Transitioning Away from Fossil Fuels in Santa Marta, Colombia (April 2026: 57 countries; co-hosts Colombia, the Netherlands, Tuvalu and Ireland; a second in early 2027).",
+      "**JETPs.** South Africa (2021, 8.5 billion dollars), Indonesia (2022, 20 billion), Viet Nam (2022, 15.5 billion), Senegal (2023, 2.5 billion euros). The United States withdrew from the first three in March 2025; Germany and other partners said they would continue."
      ],
      pro:[
-      "**Realist evaluation.** Pawson and Tilley’s *Realistic Evaluation* (1997) asks what works, for whom, in what circumstances and why, focusing on mechanisms and context.",
-      "**Politics of evaluation.** Evaluations are commissioned by the funders whose work they judge; independence, publication and learning vary. Southern evaluators and communities increasingly ask to set the questions as well as answer them.",
-      "**Using reports.** Many agencies publish evaluations online; they are excellent sources for research papers, provided you note who commissioned them and what methods they used.",
-      {tip:"Match criterion to method: effectiveness and impact need comparison groups; relevance and coherence need document analysis and interviews; sustainability needs follow-up after funding ends."}
+      "**COP30.** More than 80 countries backed a fossil-fuel roadmap in Belém, but it was left out of the decision; the presidency launched roadmaps outside the formal process.",
+      "**Just transition.** From trade-union roots to ILO guidelines (2015), the Paris preamble and the COP30 decision to develop a mechanism. Debates concern who is covered (formal workers only, or informal workers and communities too) and who pays.",
+      "**Evidence.** JETP research asks how much is grant versus loan, whether plans match national politics, and how coal-dependent regions fare. Results so far are mixed and early.",
+      {tip:"In any transition case, list winners and losers at home and abroad: that is where the politics lies."}
      ]
     },
-    related:["project-cycle-logframe","development-rcts","regression-causal-inference","mixed-methods"],
-    sources:[{t:"OECD: Evaluation criteria", url:"https://www.oecd.org/en/topics/sub-issues/development-co-operation-evaluation-and-effectiveness/evaluation-criteria.html"}],
+    related:["green-industrial-policy","analysing-climate-negotiations","unfccc-regime","geoeconomics"],
+    sources:[
+      {t:"Government of the Netherlands: Transitioning away from fossil fuels conference concludes with 5 key deliverables (29 April 2026)", url:"https://www.government.nl/latest/news/2026/04/29/transitioning-away-from-fossil-fuels-conference-concludes-with-5-key-deliverables"},
+      {t:"South Africa DIRCO: South Africa notes the decision by the United States to withdraw from the JETP (6 March 2025)", url:"https://dirco.gov.za/south-africa-notes-the-decision-by-the-united-states-government-to-withdraw-from-the-just-energy-transition-partnership/"},
+      {t:"UN News: COP30 outcome (November 2025)", url:"https://news.un.org/en/story/2025/11/1166433"}
+    ],
     checked:"2026-11"},
 
-   {id:"participation-localisation", title:"Participation and localization", aka:["participatory development","participatory rural appraisal","PRA","shift the power","decolonizing aid","do no harm (aid)"], tags:["development practice","power","ethics"],
-    summary:"The movements to let communities shape development and to shift money and power to local organizations, with their critics.",
+   {id:"green-industrial-policy", title:"Green industrial policy, critical minerals and carbon border measures", aka:["IRA","CBAM","GX","clean-tech supply chains","carbon leakage"], tags:["climate","political economy","trade"],
+    summary:"How governments use subsidies, trade measures and mineral strategies to build clean industries, and why this divides opinion, as of November 2026.",
     levels:{
      starter:[
-      "Development projects used to be designed far away and delivered to people. **Participation** means involving the people affected in deciding what to do. **Localization** means giving local and national organizations more of the money and the decisions.",
-      "Both sound obviously good, which is why scholars examine them carefully: who actually speaks, who decides, and who controls the budget?",
-      {key:"Participation and localization are about power: they matter only if decisions really move."}
+      "Many governments now pay or push companies to make solar panels, batteries, electric cars and clean steel at home. This is **green industrial policy**.",
+      "Supporters say it speeds up clean technology and creates jobs. Critics say it wastes money, sparks subsidy races and can become protectionism.",
+      "The EU’s **Carbon Border Adjustment Mechanism** (CBAM) charges importers for the carbon in some goods. The EU says this stops “carbon leakage”; many developing countries call it unfair.",
+      {key:"Climate policy and trade policy are now tightly linked."}
      ],
      builder:[
-      "**Chambers.** *Rural Development: Putting the Last First* (1983) and *Whose Reality Counts? Putting the First Last* (1997) argued that outsiders’ “development tourism” missed the poorest, and promoted participatory rural appraisal: community maps, seasonal calendars and wealth rankings made by local people.",
-      "**The critique.** Cooke and Kothari (eds.), *Participation: The New Tyranny?* (2001): participation can legitimize decisions already taken, reinforce local elites and silence dissent in the name of consensus.",
-      "**Localization.** The Grand Bargain (2016) set a target of 25% of humanitarian funding to local and national responders “as directly as possible” by 2020; independent reviews have found direct funding far below that. “Shift the power” and “decolonizing aid” campaigns argue the barriers are structural.",
-      "**Do no harm.** Mary B. Anderson’s *Do No Harm* (1999) asked agencies to map how aid acts as a divider or a connector in conflict."
+      "**Cases.** China’s long-running support for solar, batteries and EVs; the US Inflation Reduction Act (2022), much of it cut back by a 2025 law; the EU Green Deal Industrial Plan (2023) and Net-Zero Industry Act (2024); Japan’s GX Promotion Act (2023), with 20 trillion yen of transition bonds over a decade and a mandatory emissions trading scheme from fiscal 2026 for firms emitting 100,000 tonnes of CO₂ or more; India’s production-linked incentives.",
+      "**CBAM.** Transitional reporting from 2023 to 2025; the definitive period began on January 1, 2026, covering cement, iron and steel, aluminum, fertilizers, electricity and hydrogen.",
+      "**Minerals.** The IEA’s 2026 outlook: excluding rare earths, the top refining country’s average share of key minerals reached 72 percent in 2025; China leads most refining, Indonesia leads nickel.",
+      "**Trade dialogue.** COP30 launched a climate and trade dialogue with the WTO, UNCTAD and the International Trade Centre."
      ],
      pro:[
-      "**Arguments against rapid localization.** Donors cite fiduciary risk, accountability to taxpayers and the capacity of small organizations; some local actors are themselves partisan in conflicts. Supporters reply that risk rules are designed for large international bodies and that capacity grows with funding.",
-      "**Links.** The local turn in peacebuilding (Unit 12), norm localization (Unit 2) and the anti-politics machine (Unit 15) offer theoretical tools.",
-      {tip:"Follow the money: what share of a program’s budget reaches local organizations directly, and who sets their priorities?"}
+      "**Theory.** Rodrik (2014) argues that green industrial policy can address learning spillovers and coordination failures if governments keep discipline (clear goals, sunset clauses, monitoring). Critics in the trade-law community see risks to WTO rules on subsidies and national treatment.",
+      "**Global South view.** India, China, South Africa and others call CBAM unilateral and inconsistent with CBDR-RC, and argue that rich countries’ subsidies shrink the policy space of poorer ones; the EU replies that CBAM mirrors its domestic carbon price.",
+      "**China’s role.** The IEA and many importers credit Chinese manufacturing with cutting clean-energy costs; US, EU and some Asian governments warn of overcapacity and dependence; China’s government rejects the “overcapacity” label.",
+      {tip:"Unit 15 covers the geoeconomics of export controls and critical minerals; combine both units for a paper on clean-tech supply chains."}
      ]
     },
-    related:["robert-chambers","humanitarian-development-nexus","project-cycle-logframe","fieldwork-ethics"],
-    sources:[{t:"Grand Bargain (final text, 23 May 2016)", url:"https://gblocalisation.ifrc.org/wp-content/uploads/2018/06/grand_bargain_final_22_may_final-2_0.pdf"}],
+    related:["energy-transition-politics","geoeconomics","unfccc-regime"],
+    sources:[
+      {t:"European Commission: Carbon Border Adjustment Mechanism", url:"https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en"},
+      {t:"IEA: Global Critical Minerals Outlook 2026, executive summary", url:"https://www.iea.org/reports/global-critical-minerals-outlook-2026/executive-summary"},
+      {t:"RIETI: Japanese emissions trading system set to launch (Arimura Toshi H., 2026)", url:"https://www.rieti.go.jp/en/papers/contribution/arimura-toshihide/02.html"}
+    ],
     checked:"2026-11"},
 
-   {id:"robert-chambers", title:"Robert Chambers", aka:["Chambers"], tags:["thinker","development practice","participation"],
-    summary:"Development scholar and practitioner who championed participatory methods and asked “whose reality counts?”",
+   {id:"analysing-climate-negotiations", title:"How to analyze a climate negotiation", aka:["two-level games","win-sets","consensus","COP presidency","bracketed text","COP31"], tags:["climate","diplomacy","methods"],
+    summary:"A seven-step method for analyzing a COP outcome, built on two-level games and the UNFCCC’s consensus practice, with COP31 as a recent case.",
     levels:{
      starter:[
-      "Robert Chambers is a development researcher, long based at the Institute of Development Studies in the United Kingdom, with a background in biology, history and public administration. He is the best-known champion of **participatory** development.",
-      "His key point: outsiders, experts and officials often fail to see poverty clearly, because they visit the wrong places, at the wrong times, and talk to the wrong people. So he asked development to put “the last first”.",
-      {key:"Chambers asks development professionals to learn from poor people before deciding what they need."}
+      "A COP is a two-week meeting where nearly 200 parties negotiate texts word by word. Outcomes often hinge on a single verb.",
+      "To analyze one, ask: what was on the table, who wanted what, why, what limited them at home, how the rules shaped the result, and what was finally agreed.",
+      {key:"Read the texts, not only the headlines: the brackets and the final wording tell the story."}
      ],
      builder:[
-      "**Key works.** *Rural Development: Putting the Last First* (1983) described the biases of “rural development tourism”: visiting places near roads, in the dry season, meeting men and the better-off. *Whose Reality Counts? Putting the First Last* (1997) turned the critique on professionals themselves.",
-      "**Methods.** He popularized participatory rural appraisal (PRA), later participatory learning and action: villagers make maps, timelines, seasonal calendars and wealth rankings, and analyze their own situation.",
-      "**Later work.** *Revolutions in Development Inquiry* (2008) reviews how the methods of development research changed from the 1970s onward. He has also worked on rural sanitation and hygiene, power, professionalism and the personal dimension of development."
+      {ol:["Text: agenda item, draft decisions and brackets.","Coalitions: who spoke for whom.","Interests: vulnerability and costs.","Domestic politics: what each government can sell at home.","Institutions: consensus, the presidency, package deals.","Ideas and science: IPCC findings, 1.5 °C, justice frames.","Outcome: ambition, legal force, finance and follow-up."]},
+      "**Two-level games.** Putnam (1988): negotiators bargain abroad while every deal must be ratified at home; the overlap of win-sets defines possible deals. A narrow win-set can be a bargaining asset (“my parliament will never accept that”).",
+      "**Consensus.** The UNFCCC’s rules of procedure were never adopted because parties could not agree on the voting rule, so decisions are taken by consensus; presidencies sometimes gavel through texts over objections, which then become controversies (as in Belém, 2025)."
      ],
      pro:[
-      "**Critics.** Cooke and Kothari’s *Participation: The New Tyranny?* (2001) argued that participatory methods can be captured by elites and used to legitimize outside agendas. Chambers accepted many of the warnings about misuse while defending the methods when done well.",
-      "**Legacy.** His insistence on reflexivity (see [[reflexivity]]) and on professionals’ blind spots connects to today’s debates about localization and decolonizing aid.",
-      {tip:"Use Chambers’s list of biases as a checklist for your own fieldwork plans: where, when and with whom will you be?"}
+      "**COP31 (Antalya, November 2026).** Opened on November 9 in Antalya, Türkiye, and was scheduled to end on November 20, but talks ran two days past the deadline; Türkiye holds the presidency (Murat Kurum) and Australia’s Chris Bowen leads the negotiations under a 2025 compromise; billed as an “implementation COP”. The US administration sent no officials, though a congressional delegation was due to attend. It closed on November 22 without adopting its main cover decision: the EU and several other countries rejected the final draft, which did not mention fossil fuels. Narrower decisions were adopted, for example on adaptation indicators and a just transition work programme. COP32 will meet in Addis Ababa, Ethiopia, in 2027. The *Earth Negotiations Bulletin* summary report lists all the decisions.",
+      "**Sources.** Decision texts and submissions on the UNFCCC website; the IISD *Earth Negotiations Bulletin*; group statements; national delegations’ press releases; specialist media. Triangulate, and quote at least one position you disagree with.",
+      "**Pitfalls.** Treating announcements as decisions; ignoring what happens outside the COP (G20, courts, markets); reading outcomes only as wins and losses rather than as steps in a long cycle.",
+      {tip:"Write the analysis in the past tense only after the closing plenary; before that, describe positions and possible outcomes."}
      ]
     },
-    related:["participation-localisation","fieldwork-ethics"],
-    sources:[{t:"Institute of Development Studies: Robert Chambers (profile)", url:"https://www.ids.ac.uk/people/robert-chambers/"}],
+    related:["climate-negotiating-coalitions","unfccc-regime","energy-transition-politics"],
+    sources:[
+      {t:"Khaleej Times (AFP): COP31 opens with leaders told to “get serious” (9 November 2026)", url:"https://www.khaleejtimes.com/world/cop31-opens-leaders-pressure-tackle-climate-crisis"},
+      {t:"Austrian Federal Ministry (BMLUK): Weltklimakonferenz 2026 (COP31, 9–20 November 2026, Antalya)", url:"https://www.bmluk.gv.at/service/veranstaltungen/klima-und-umwelt/weltklimakonferenz-2026.html"},
+      {t:"Reuters (via Yahoo News): COP31 climate talks spill into overtime as nations quarrel over fossil fuels (20 November 2026)", url:"https://www.yahoo.com/news/science/articles/cop31-climate-talks-spill-overtime-150416330.html"},
+      {t:"The Manila Times (AFP): Crunch time for COP31, but no agreement in sight (21 November 2026)", url:"https://www.manilatimes.net/2026/11/21/world/americas-emea/crunch-time-for-cop31-but-no-agreement-in-sight/2474972"},
+      {t:"UN News: COP30 outcome (November 2025)", url:"https://news.un.org/en/story/2025/11/1166433"}
+    ],
     checked:"2026-11"}
   ],
   terms:[
-   {id:"open-working-group", term:"Open Working Group (OWG) on the SDGs", def:"The General Assembly body that drafted the SDGs in 2013–14: 30 seats shared by 70 countries; it proposed 17 goals and 169 targets on July 19, 2014.", codex:"sdg-negotiations"},
-   {id:"agenda-2030", term:"2030 Agenda for Sustainable Development", def:"The plan adopted by all UN members on September 25, 2015 (resolution 70/1), containing the 17 SDGs, their 169 targets, and commitments on implementation and review.", codex:"sdg-negotiations"},
-   {id:"leave-no-one-behind", term:"Leave no one behind", def:"The 2030 Agenda’s pledge that no group should be excluded from progress, and that the furthest behind should be reached first.", codex:"sdg-negotiations"},
-   {id:"universality-sdgs", term:"Universality (of the SDGs)", def:"The principle that the SDGs apply to every country, rich and poor, unlike the MDGs, which were aimed at developing countries.", codex:"sdg-negotiations"},
-   {id:"sdg-integration", term:"Integration (of the SDGs)", def:"The idea that the goals are “integrated and indivisible”: progress on one depends on others, so targets can reinforce or constrain each other.", codex:"sdg-critiques"},
-   {id:"five-ps", term:"Five Ps", def:"The 2030 Agenda’s grouping of its aims under people, planet, prosperity, peace and partnership.", codex:"sdg-negotiations"},
-   {id:"means-of-implementation", term:"Means of implementation", def:"The money, technology, trade, capacity-building and partnerships needed to reach the SDGs; covered by Goal 17 and by targets within each goal.", codex:"sdg-negotiations"},
-   {id:"sdg-target", term:"SDG target", def:"One of the 169 specific aims under the 17 goals, often with a date and a number, such as target 3.8 on universal health coverage.", codex:"sdg-indicator-framework"},
-   {id:"sdg-indicator", term:"SDG indicator", def:"A measure used to track a target; the global framework has 234 unique indicators as of 2026.", codex:"sdg-indicator-framework"},
-   {id:"iaeg-sdgs", term:"IAEG-SDGs", def:"The Inter-agency and Expert Group on SDG Indicators: national statistical offices that develop and refine the indicators under the UN Statistical Commission.", codex:"sdg-indicator-framework"},
-   {id:"indicator-tier", term:"Indicator tier", def:"A classification of SDG indicators: Tier I has an agreed method and regular data for most countries; Tier II has an agreed method but irregular data.", codex:"sdg-indicator-framework"},
-   {id:"custodian-agency", term:"Custodian agency", def:"The international organization responsible for an SDG indicator’s method and for compiling comparable national data, such as FAO for undernourishment.", codex:"sdg-indicator-framework"},
-   {id:"data-disaggregation", term:"Data disaggregation", def:"Breaking statistics down by groups such as sex, age, income, disability, migratory status and location, to see who is left behind.", codex:"sdg-indicator-framework"},
-   {id:"sdg-data-gap", term:"SDG data gap", def:"The lack of regular, reliable data for many indicators and groups, which makes progress hard to assess.", codex:"sdg-indicator-framework"},
-   {id:"hlpf", term:"High-level Political Forum (HLPF)", def:"The UN forum, created in 2013, that reviews SDG progress every July under ECOSOC and every four years at summit level under the General Assembly.", codex:"hlpf-vnr"},
-   {id:"voluntary-national-review", term:"Voluntary national review (VNR)", def:"A government’s self-assessment of its SDG progress, presented at the HLPF; 437 had been presented by July 2026.", codex:"hlpf-vnr"},
-   {id:"voluntary-local-review", term:"Voluntary local review (VLR)", def:"A city’s or region’s self-assessment of SDG progress, with no official status; the first were released in 2018.", codex:"sdg-localisation"},
-   {id:"sdg-localisation", term:"SDG localization", def:"Adapting the SDGs to local and regional plans, budgets and data, and reporting on them locally.", codex:"sdg-localisation"},
-   {id:"sdg-index", term:"SDG Index", def:"The SDSN’s composite score of each country’s SDG performance, built by rescaling indicators to 0–100 and averaging them with equal weight per goal.", codex:"sdg-indicator-framework"},
-   {id:"international-spillovers", term:"International spillovers", def:"Effects of one country’s consumption, trade, finance or security policies on other countries’ ability to reach the SDGs.", codex:"sdg-indicator-framework"},
-   {id:"goodharts-law", term:"Goodhart’s law", def:"The observation that when a measure becomes a target, it stops being a good measure, because people change behavior to hit the number.", codex:"sdg-indicator-framework"},
-   {id:"sdg-washing", term:"SDG-washing", def:"Using SDG language or logos to present business as usual as sustainable development, without real change.", codex:"sdg-critiques"},
-   {id:"women-in-development", term:"Women in Development (WID)", def:"The 1970s approach, inspired by Boserup, that sought to integrate women into development projects, often on efficiency grounds.", codex:"wid-wad-gad"},
-   {id:"women-and-development", term:"Women and Development (WAD)", def:"A Marxist-feminist response to WID: women were always part of development, but on unequal terms within the global economy.", codex:"wid-wad-gad"},
-   {id:"gender-and-development", term:"Gender and Development (GAD)", def:"The approach, from the 1980s, that analyzes power relations between women and men and the institutions that reproduce them.", codex:"wid-wad-gad"},
-   {id:"practical-strategic-gender-needs", term:"Practical and strategic gender needs", def:"Moser’s planning distinction (1989), building on Molyneux: needs arising within women’s current roles, versus needs to change unequal gender relations.", codex:"wid-wad-gad"},
-   {id:"gender-mainstreaming", term:"Gender mainstreaming", def:"Assessing the effects on women and men of every policy and program; made official strategy by the Beijing Platform for Action (1995).", codex:"wid-wad-gad"},
-   {id:"womens-empowerment", term:"Empowerment (Kabeer)", def:"The expansion of people’s ability to make strategic life choices where this ability was previously denied, studied through resources, agency and achievements.", codex:"womens-empowerment"},
-   {id:"unpaid-care-work", term:"Unpaid care work", def:"Caring for people and households without pay (cooking, cleaning, child and elder care); not counted in GDP and done mostly by women.", codex:"unpaid-care-work"},
-   {id:"triple-r-framework", term:"Recognize, reduce, redistribute (the three Rs)", def:"A policy framework, associated with Diane Elson, for unpaid care: count it, cut its drudgery, and share it more fairly.", codex:"unpaid-care-work"},
-   {id:"time-use-survey", term:"Time-use survey", def:"A survey in which people record how they spend their time over a day, used to measure unpaid work.", codex:"unpaid-care-work"},
-   {id:"microfinance", term:"Microfinance", def:"Financial services (loans, savings, insurance, payments) for people without access to ordinary banks.", codex:"microfinance"},
-   {id:"microcredit", term:"Microcredit", def:"Small loans without collateral, often to women in groups, popularized by the Grameen Bank in Bangladesh.", codex:"microfinance"},
-   {id:"joint-liability", term:"Joint liability (group lending)", def:"A lending method in which members of a small group are responsible for each other’s repayments, replacing collateral with peer pressure.", codex:"microfinance"},
-   {id:"food-security", term:"Food security", def:"A situation in which all people, at all times, have physical and economic access to sufficient, safe and nutritious food for an active and healthy life (World Food Summit, 1996).", codex:"famine-entitlements"},
-   {id:"food-sovereignty", term:"Food sovereignty", def:"The right of peoples to define their own food and farming policies, put forward by La Vía Campesina in 1996 as a rival to food security.", codex:"famine-entitlements"},
-   {id:"entitlement-approach", term:"Entitlement approach", def:"Sen’s analysis of famine (1981): people starve when they lose command over food through what they own, produce, earn, trade or receive, not only when food runs short.", codex:"famine-entitlements"},
-   {id:"ipc-classification", term:"IPC (Integrated Food Security Phase Classification)", def:"A five-phase scale for food insecurity; Phase 5, Famine, requires thresholds for food gaps, child malnutrition and deaths, checked by a Famine Review Committee.", codex:"famine-entitlements"},
-   {id:"green-revolution", term:"Green Revolution", def:"The spread, from the mid-1960s, of high-yielding wheat and rice with fertilizer and irrigation across Asia and Latin America.", codex:"green-revolution"},
-   {id:"high-yielding-variety", term:"High-yielding variety (HYV)", def:"A crop variety bred to produce much more grain when given fertilizer and water, such as IR8 rice (1966).", codex:"green-revolution"},
-   {id:"iwrm", term:"Integrated water resources management (IWRM)", def:"Coordinated management of water, land and related resources across a basin, balancing users and ecosystems.", codex:"water-governance"},
-   {id:"human-right-to-water", term:"Human right to water and sanitation", def:"Recognized by the UN General Assembly on July 28, 2010 (resolution 64/292): everyone’s right to safe, sufficient, affordable water and sanitation.", codex:"water-governance"},
-   {id:"wash", term:"WASH", def:"Water, sanitation and hygiene: the field of development work on drinking water, toilets and handwashing.", codex:"water-governance"},
-   {id:"universal-health-coverage", term:"Universal health coverage (UHC)", def:"Everyone getting the health services they need without financial hardship; SDG target 3.8.", codex:"global-health-architecture"},
-   {id:"primary-health-care", term:"Primary health care", def:"Essential, community-based health care as the first point of contact, made the route to “health for all” by the Alma-Ata Declaration (1978).", codex:"global-health-architecture"},
-   {id:"hdp-nexus", term:"Humanitarian–development–peace nexus", def:"Joint analysis, planning and financing across humanitarian, development and peace actors; the subject of an OECD DAC Recommendation (2019).", codex:"humanitarian-development-nexus"},
-   {id:"grand-bargain", term:"Grand Bargain", def:"An agreement among donors and aid agencies launched at the World Humanitarian Summit (May 2016) to make humanitarian aid more efficient and more local.", codex:"humanitarian-development-nexus"},
-   {id:"aid-localisation", term:"Localization (of aid)", def:"Shifting funding, decisions and leadership to local and national organizations; the Grand Bargain set a 25% target for 2020.", codex:"participation-localisation"},
-   {id:"project-cycle", term:"Project cycle", def:"The stages of a development project: identification, design, approval, implementation, monitoring and evaluation, with lessons fed back.", codex:"project-cycle-logframe"},
-   {id:"logical-framework", term:"Logical framework (logframe)", def:"A four-by-four matrix of goal, purpose, outputs and activities, with indicators, sources of evidence and assumptions; first prepared for USAID in 1969–70.", codex:"project-cycle-logframe"},
-   {id:"results-based-management", term:"Results-based management", def:"Planning, budgeting and reporting organized around intended results rather than activities or spending.", codex:"project-cycle-logframe"},
-   {id:"dac-criteria", term:"DAC evaluation criteria", def:"The OECD Development Assistance Committee’s six criteria (relevance, coherence, effectiveness, efficiency, impact, sustainability), revised in 2019.", codex:"dac-evaluation-criteria"},
-   {id:"formative-summative-evaluation", term:"Formative and summative evaluation", def:"Formative evaluation improves a program while it runs; summative evaluation judges its results at the end.", codex:"dac-evaluation-criteria"},
-   {id:"participatory-rural-appraisal", term:"Participatory rural appraisal (PRA)", def:"Methods, championed by Robert Chambers, in which local people map, rank and analyze their own situation so outsiders learn from them.", codex:"participation-localisation"},
-   {id:"safeguarding-aid", term:"Safeguarding (in aid)", def:"Policies to prevent harm, especially sexual exploitation and abuse, by aid workers and organizations to the people they serve.", codex:"participation-localisation"}
+   {id:"common-pool-resource", term:"Common-pool resource", def:"A resource that is rival (one person’s use reduces what is left for others) and hard to exclude people from, such as a fishery, a pasture or groundwater.", codex:"commons-governance"},
+   {id:"open-access-resource", term:"Open access", def:"A situation in which anyone may use a resource and no one makes or enforces rules, the condition Hardin’s “tragedy” actually describes.", codex:"commons-governance"},
+   {id:"ostrom-design-principles", term:"Ostrom’s design principles", def:"Eight features shared by long-lasting commons, from clear boundaries and user-made rules to monitoring, graduated sanctions and nested layers (Ostrom, 1990).", codex:"elinor-ostrom"},
+   {id:"polycentric-governance", term:"Polycentric governance", def:"Governance by many overlapping centers of decision (cities, states, firms, regional bodies) rather than one central authority; Ostrom applied it to climate change.", codex:"commons-governance"},
+   {id:"externality", term:"Externality", def:"A cost or benefit of an activity that falls on people outside the transaction, such as pollution from a factory; greenhouse gas emissions are the largest example.", codex:"commons-governance"},
+   {id:"limits-to-growth", term:"Limits to growth", def:"The argument, made famous by a 1972 report for the Club of Rome, that exponential growth in population and production will hit physical limits.", codex:"sustainable-development-idea"},
+   {id:"sustainable-development", term:"Sustainable development", def:"Development “that meets the needs of the present without compromising the ability of future generations to meet their own needs” (Brundtland Report, 1987).", codex:"sustainable-development-idea"},
+   {id:"precautionary-principle", term:"Precautionary principle", def:"The idea that a lack of full scientific certainty should not be used to postpone measures against serious or irreversible environmental harm (Rio Declaration, Principle 15).", codex:"sustainable-development-idea"},
+   {id:"weak-sustainability", term:"Weak sustainability", def:"The view that natural capital can be replaced by human-made capital, so development is sustainable if total capital does not fall.", codex:"sustainable-development-idea"},
+   {id:"strong-sustainability", term:"Strong sustainability", def:"The view that some natural capital, such as a stable climate or key ecosystems, is critical and cannot be replaced by other capital.", codex:"sustainable-development-idea"},
+   {id:"green-growth", term:"Green growth", def:"Economic growth that is decoupled from environmental harm, promoted by the OECD (2011) and by South Korea’s 2008 strategy.", codex:"sustainable-development-idea"},
+   {id:"degrowth", term:"Degrowth", def:"The position that rich economies should deliberately reduce material and energy use, and so output, while protecting well-being.", codex:"sustainable-development-idea"},
+   {id:"anthropocene", term:"Anthropocene", def:"A proposed name for the period in which human activity is the main force changing Earth’s systems; widely used, but rejected as a formal geological epoch in 2024.", codex:"planetary-boundaries-framework"},
+   {id:"planetary-boundaries", term:"Planetary boundaries", def:"Nine limits on Earth-system processes, proposed by Rockström and colleagues in 2009, within which humanity can operate safely; seven were reported transgressed in 2025 and 2026.", codex:"planetary-boundaries-framework"},
+   {id:"doughnut-economics", term:"Doughnut economics", def:"Kate Raworth’s model of a safe and just space between a social foundation of human needs and an ecological ceiling of planetary boundaries.", codex:"planetary-boundaries-framework"},
+   {id:"environmental-justice", term:"Environmental justice", def:"The fair distribution of environmental harms and benefits, recognition of affected people’s identities and knowledge, and their participation in decisions.", codex:"environmental-justice"},
+   {id:"environmentalism-of-the-poor", term:"Environmentalism of the poor", def:"Martínez-Alier’s term for struggles in which poor communities defend land, water and forests as sources of livelihood.", codex:"environmental-justice"},
+   {id:"slow-violence", term:"Slow violence", def:"Rob Nixon’s term (2011) for environmental harm that unfolds gradually over years or generations and so receives little attention.", codex:"environmental-justice"},
+   {id:"cbdr-rc", term:"Common but differentiated responsibilities and respective capabilities (CBDR-RC)", def:"The UNFCCC principle that all states share responsibility for climate change but should act according to their different responsibilities and capacities. Paris adds “in the light of different national circumstances”.", codex:"unfccc-regime"},
+   {id:"annex-i-parties", term:"Annex I parties", def:"The industrialized countries and economies in transition listed in Annex I of the UNFCCC, expected to lead on cutting emissions; the richer Annex II subset was to provide finance.", codex:"unfccc-regime"},
+   {id:"clean-development-mechanism", term:"Clean Development Mechanism (CDM)", def:"A Kyoto Protocol scheme under which emission-reduction projects in developing countries earned credits that industrialized countries could use toward their targets.", codex:"unfccc-regime"},
+   {id:"pledge-and-review", term:"Pledge and review", def:"A treaty design in which each state sets its own commitment and international review and transparency encourage it to deliver and raise ambition.", codex:"unfccc-regime"},
+   {id:"ratchet-mechanism", term:"Ratchet mechanism", def:"The Paris Agreement’s five-year cycle in which each new NDC should be more ambitious than the last, informed by the global stocktake.", codex:"unfccc-regime"},
+   {id:"enhanced-transparency-framework", term:"Enhanced transparency framework", def:"The Paris Agreement’s common rules (Article 13) for reporting emissions, progress on NDCs and support provided or received.", codex:"unfccc-regime"},
+   {id:"global-stocktake", term:"Global stocktake", def:"The Paris Agreement’s five-yearly assessment of collective progress (Article 14); the first concluded at COP28 in 2023 and the second is due in 2028.", codex:"unfccc-regime"},
+   {id:"article-6-carbon-markets", term:"Article 6 carbon markets", def:"Paris Agreement rules that let countries cooperate to meet NDCs, including trading emission reductions between countries (6.2) and a UN-supervised crediting mechanism (6.4).", codex:"unfccc-regime"},
+   {id:"carbon-pricing", term:"Carbon pricing", def:"Putting a price on greenhouse gas emissions through a tax or an emissions trading system, so that polluters pay for the harm.", codex:"green-industrial-policy"},
+   {id:"ipcc", term:"IPCC", def:"The Intergovernmental Panel on Climate Change, set up in 1988 by WMO and UNEP to assess climate science for governments; its summaries are approved line by line by governments.", codex:"ipcc-science-policy"},
+   {id:"carbon-budget", term:"Carbon budget", def:"The total amount of CO₂ that can still be emitted for a given chance of keeping warming below a temperature limit.", codex:"ipcc-science-policy"},
+   {id:"temperature-overshoot", term:"Overshoot", def:"Warming that temporarily exceeds a temperature limit such as 1.5 °C before being brought back down, which would require removing CO₂ from the atmosphere.", codex:"ipcc-science-policy"},
+   {id:"net-zero", term:"Net zero", def:"A state in which greenhouse gas emissions are balanced by removals, so that the net addition to the atmosphere is zero.", codex:"ipcc-science-policy"},
+   {id:"g77-and-china", term:"G77 and China", def:"The largest negotiating group in the UN, made up of more than 130 developing countries; in climate talks it often unites on finance but divides on emission cuts.", codex:"climate-negotiating-coalitions"},
+   {id:"aosis", term:"AOSIS", def:"The Alliance of Small Island States (1990), the coalition of small island and low-lying coastal states that pushed for 1.5 °C and loss and damage.", codex:"small-island-climate-diplomacy"},
+   {id:"basic-group", term:"BASIC", def:"Brazil, South Africa, India and China, a climate negotiating group formed in 2009 that helped write the Copenhagen Accord.", codex:"climate-negotiating-coalitions"},
+   {id:"climate-club", term:"Climate club", def:"A group of countries that agree ambitious climate policies and penalize outsiders, for example with border charges (Nordhaus, 2015).", codex:"climate-negotiating-coalitions"},
+   {id:"climate-justice", term:"Climate justice", def:"The ethical and political questions of who should bear the costs of climate change, who decides, and what is owed to the most affected and to future generations.", codex:"climate-justice"},
+   {id:"historical-responsibility", term:"Historical responsibility", def:"The argument that countries should contribute in proportion to their cumulative past emissions.", codex:"climate-justice"},
+   {id:"polluter-pays-principle", term:"Polluter pays principle", def:"The principle that those who cause pollution should bear the cost of preventing it or repairing the damage.", codex:"climate-justice"},
+   {id:"climate-finance", term:"Climate finance", def:"Money for cutting emissions and adapting to climate change, especially flows from developed to developing countries under the climate treaties.", codex:"climate-finance"},
+   {id:"new-collective-quantified-goal", term:"New Collective Quantified Goal (NCQG)", def:"The climate finance goal agreed at COP29 (2024): at least 300 billion US dollars a year by 2035, developed countries taking the lead, with a wider call to reach 1.3 trillion from all actors.", codex:"climate-finance"},
+   {id:"adaptation-finance", term:"Adaptation finance", def:"Money to help countries and communities prepare for climate impacts, such as sea walls, drought-resistant crops and early-warning systems.", codex:"climate-finance"},
+   {id:"global-goal-on-adaptation", term:"Global goal on adaptation", def:"The Paris Agreement’s collective goal of strengthening adaptation (Article 7); COP30 adopted voluntary indicators to track it.", codex:"climate-finance"},
+   {id:"loss-and-damage", term:"Loss and damage", def:"Harm from climate change that is not avoided by mitigation or adaptation, such as destroyed homes, lost land or lost cultural heritage.", codex:"loss-and-damage"},
+   {id:"sids", term:"Small island developing states (SIDS)", def:"A UN-recognized group of small island and low-lying coastal developing countries facing particular economic and environmental vulnerabilities.", codex:"small-island-climate-diplomacy"},
+   {id:"no-harm-rule", term:"No-harm rule (prevention principle)", def:"The customary duty of states to use due diligence to prevent significant harm to the environment of other states or areas beyond national control. The ICJ applied it to the climate system in 2025.", codex:"icj-climate-advisory-opinion"},
+   {id:"right-to-healthy-environment", term:"Right to a clean, healthy and sustainable environment", def:"A human right recognized by the UN General Assembly in 2022; the ICJ in 2025 called such an environment essential to enjoying other human rights.", codex:"icj-climate-advisory-opinion"},
+   {id:"statehood-continuity", term:"Statehood continuity", def:"The position that a state continues to exist even if sea-level rise takes its territory; affirmed by Pacific leaders in 2023 and supported by the ICJ’s 2025 opinion.", codex:"small-island-climate-diplomacy"},
+   {id:"montreal-protocol", term:"Montreal Protocol", def:"The 1987 treaty (in force 1989) that phases out ozone-depleting substances; the first treaty ratified by every country.", codex:"ozone-regime"},
+   {id:"multilateral-fund", term:"Multilateral Fund", def:"The fund set up under the Montreal Protocol in 1990 to pay developing countries’ agreed extra costs of phasing out ozone-depleting substances.", codex:"ozone-regime"},
+   {id:"kigali-amendment", term:"Kigali Amendment", def:"The 2016 amendment to the Montreal Protocol (in force 2019) that phases down HFCs, powerful greenhouse gases.", codex:"ozone-regime"},
+   {id:"convention-on-biological-diversity", term:"Convention on Biological Diversity (CBD)", def:"The 1992 treaty (in force 1993) aiming at conservation, sustainable use and fair sharing of benefits from genetic resources.", codex:"biodiversity-governance"},
+   {id:"access-and-benefit-sharing", term:"Access and benefit-sharing", def:"Rules under the CBD and its Nagoya Protocol (2010) on how genetic resources are accessed and how the benefits from using them are shared with the countries and communities that provide them.", codex:"biodiversity-governance"},
+   {id:"kunming-montreal-gbf", term:"Kunming-Montreal Global Biodiversity Framework", def:"The CBD’s 2022 plan with four goals for 2050 and 23 targets for 2030, including “30 by 30”.", codex:"biodiversity-governance"},
+   {id:"thirty-by-thirty", term:"30 by 30", def:"Target 3 of the Kunming-Montreal framework: at least 30 percent of land, inland waters and coastal and marine areas effectively conserved by 2030.", codex:"biodiversity-governance"},
+   {id:"digital-sequence-information", term:"Digital sequence information (DSI)", def:"Genetic sequence data stored digitally; countries disagree on how benefits from using it should be shared, and COP16 created the Cali Fund for this.", codex:"biodiversity-governance"},
+   {id:"iuu-fishing", term:"IUU fishing", def:"Illegal, unreported and unregulated fishing, which undermines fisheries management and is targeted by port-state controls and WTO subsidy rules.", codex:"ocean-governance"},
+   {id:"fisheries-subsidies-agreement", term:"WTO Agreement on Fisheries Subsidies", def:"A WTO agreement adopted in 2022 and in force since September 15, 2025, that bans subsidies to IUU fishing, overfished stocks and the unregulated high seas.", codex:"ocean-governance"},
+   {id:"plastics-treaty", term:"Plastics treaty negotiations", def:"Talks launched by UNEA resolution 5/14 (2022) on a legally binding instrument on plastic pollution across its life cycle; no text had been agreed as of November 2026.", codex:"ocean-governance"},
+   {id:"energy-transition", term:"Energy transition", def:"The shift of energy systems from fossil fuels to low-carbon sources such as renewables, with changes in grids, industry and consumption.", codex:"energy-transition-politics"},
+   {id:"stranded-assets", term:"Stranded assets", def:"Fossil-fuel reserves, plants or infrastructure that lose their value early because climate policy or market change means they can no longer be used profitably.", codex:"energy-transition-politics"},
+   {id:"transition-away-from-fossil-fuels", term:"Transitioning away from fossil fuels", def:"Wording agreed in the first global stocktake decision (COP28, 2023): parties are called on to contribute to transitioning away from fossil fuels in energy systems in a just, orderly and equitable manner.", codex:"energy-transition-politics"},
+   {id:"just-transition", term:"Just transition", def:"A shift to a low-carbon economy that protects workers and communities who depend on high-carbon industries, an idea that began in trade unions.", codex:"energy-transition-politics"},
+   {id:"jetp", term:"Just Energy Transition Partnership (JETP)", def:"A finance package from a group of donor governments and banks supporting one emerging economy’s plan to move away from coal, as in South Africa, Indonesia, Viet Nam and Senegal.", codex:"energy-transition-politics"},
+   {id:"green-industrial-policy", term:"Green industrial policy", def:"Government measures, such as subsidies, tax credits, procurement and trade rules, to build clean-technology industries.", codex:"green-industrial-policy"},
+   {id:"cbam", term:"CBAM", def:"The EU’s Carbon Border Adjustment Mechanism, which charges importers for the embedded emissions of certain goods; its definitive period began on January 1, 2026.", codex:"green-industrial-policy"},
+   {id:"carbon-leakage", term:"Carbon leakage", def:"The shift of production and emissions to countries with weaker climate policies, which carbon border measures aim to prevent.", codex:"green-industrial-policy"},
+   {id:"two-level-game", term:"Two-level game", def:"Putnam’s model (1988) in which negotiators bargain internationally while any deal must also win approval at home.", codex:"analysing-climate-negotiations"},
+   {id:"consensus-rule", term:"Consensus (UNFCCC practice)", def:"Decision-making without formal objection; the UNFCCC uses it because its rules of procedure, including a voting rule, were never adopted.", codex:"analysing-climate-negotiations"},
+   {id:"cop-presidency", term:"COP presidency", def:"The host government (or, for COP31, a shared arrangement) that chairs a Conference of the Parties, consults parties and proposes compromise texts.", codex:"analysing-climate-negotiations"},
+   {id:"bracketed-text", term:"Bracketed text", def:"Wording in a draft negotiating text placed in square brackets because it is not yet agreed.", codex:"analysing-climate-negotiations"}
   ],
   bank:[
    /* ---- Lesson 1 ---- */
-   {id:"e4u17-q01", lesson:"e4u17-l1", level:1, q:"When did all UN members adopt the 2030 Agenda with its 17 SDGs?", options:[
-     {t:"September 25, 2015", ok:true, why:"Right: resolution 70/1, at the UN Sustainable Development Summit in New York."},
-     {t:"September 8, 2000", why:"That is the Millennium Declaration, from which the MDGs were drawn."},
-     {t:"June 2012", why:"Rio+20 launched the process that led to the SDGs; it did not adopt them."},
-     {t:"July 19, 2014", why:"That is when the Open Working Group adopted its proposal; the Agenda itself came in 2015."}]},
-   {id:"e4u17-q02", lesson:"e4u17-l1", level:2, q:"Which feature most clearly distinguishes the SDGs from the MDGs?", options:[
-     {t:"They apply to every country", ok:true, why:"Right: universality. They apply to every country, not only developing ones; this is the central change, alongside a wider scope and negotiation by member states."},
-     {t:"They are legally binding", why:"Neither set is legally binding; both are political commitments."},
-     {t:"They have numerical targets", why:"The MDGs also had numerical targets."},
-     {t:"They focus only on the environment", why:"The SDGs cover social, economic, environmental and institutional issues."}]},
-   {id:"e4u17-q03", lesson:"e4u17-l1", level:1, q:"How were the Open Working Group’s 30 seats filled?", options:[
-     {t:"Shared among 70 countries, mostly in pairs and trios", ok:true, why:"Right: shared within the regional groups, with 6 single seats, 9 pairs, 14 trios and one seat of four."},
-     {t:"By the 30 largest economies", why:"Seats were allocated through the five regional groups, not by economic size."},
-     {t:"By the permanent members of the Security Council and their allies", why:"The OWG was a General Assembly body with regional allocation."},
-     {t:"By 30 experts chosen by the Secretary-General", why:"That describes an expert panel; the OWG was made up of member states."}]},
-   {id:"e4u17-q04", lesson:"e4u17-l1", level:2, q:"William Easterly argued in 2009 that the MDGs were “unfair to Africa”. What was his main point?", options:[
-     {t:"Proportional cuts from 1990 made countries starting low look like failures", ok:true, why:"Right: framing targets as proportional reductions from 1990 made countries starting from low levels look like failures even when they improved fast. The critique is about how targets were framed, not about African performance."},
-     {t:"African governments were excluded from the Millennium Summit and its drafting", why:"African leaders attended; his point was about target design."},
-     {t:"Aid to Africa was cut because of the MDGs", why:"Not his argument; aid to Africa rose in the MDG era."},
-     {t:"The MDGs ignored health", why:"Three MDGs were about health."}]},
-   {id:"e4u17-q05", lesson:"e4u17-l1", level:1, q:"Which work argued that the SDGs’ growth target conflicts with their ecological goals?", options:[
-     {t:"Hickel, “The contradiction of the SDGs” (2019)", ok:true, why:"Right: “The contradiction of the sustainable development goals”. He argued the growth target and ecological goals cannot all be met."},
-     {t:"Kabeer, “Resources, Agency, Achievements” (1999)", why:"That is about women’s empowerment."},
-     {t:"Sen, *Poverty and Famines* (1981)", why:"That is about famine and entitlements."},
-     {t:"Fukuda-Parr and Hulme (2011)", why:"They studied the MDGs as global norms."}]},
-   {id:"e4u17-q06", lesson:"e4u17-l1", level:3, q:"Priya writes: “The MDGs cut extreme poverty from 1.9 billion to 836 million people.” What is the strongest objection a seminar tutor would raise?", options:[
-     {t:"It assumes the goals caused a fall driven largely by China and India", ok:true, why:"Right: that is the attribution problem. The figures are the UN’s and record a fall during the MDG period, but much of it came from growth in China and India; causation needs separate evidence."},
-     {t:"The figures are invented", why:"They come from the UN’s *MDG Report 2015*."},
-     {t:"Poverty actually rose during the MDG period, so the figures are the wrong way around", why:"The UN’s figures show a large fall."},
-     {t:"The MDGs had no poverty goal", why:"MDG 1 was to eradicate extreme poverty and hunger."}]},
-   {id:"e4u17-q07", lesson:"e4u17-l1", level:2, q:"In Nilsson, Griggs and Visbeck’s scale, what does a score of −3 mean?", options:[
-     {t:"Canceling: progress on one target makes the other impossible", ok:true, why:"Right. The scale runs from +3 (indivisible) through 0 (consistent) to −3 (canceling)."},
-     {t:"Indivisible: the targets can only be achieved together", why:"That is the top of the scale, +3."},
-     {t:"Consistent: no significant link", why:"That is the midpoint of the scale, 0."},
-     {t:"The target has been missed by three years", why:"The scale measures interactions between targets, not delays."}]},
-   {id:"e4u17-q08", lesson:"e4u17-l1", level:3, q:"A government says its new coal power plant serves the SDGs because it supports target 7.1 (access to energy) and 8.1 (growth). What is the best analytical response?", options:[
-     {t:"Map the interactions: the plant may help energy and growth but harm climate and air", ok:true, why:"Right: integration means checking trade-offs, not selecting targets that fit. The plant may reinforce energy access and growth while constraining climate (Goal 13) and air quality (target 3.9)."},
-     {t:"The claim is true, because supporting any one target is enough to count as serving the SDGs", why:"The Agenda calls the goals indivisible; cherry-picking ignores conflicts."},
-     {t:"Coal is banned by the SDGs", why:"The SDGs do not ban specific technologies; the issue is interactions."},
-     {t:"Energy is not part of the SDGs", why:"Goal 7 is on energy."}]},
-   {id:"e4u17-q09", lesson:"e4u17-l1", level:2, q:"Which issue was among the most contested in the Open Working Group’s final negotiations?", options:[
-     {t:"Whether Goal 16 on peaceful societies belonged", ok:true, why:"Right: these were the disputed points. One was whether a goal on peaceful societies and institutions belonged in the agenda. The others were common but differentiated responsibilities, means of implementation, and sexual and reproductive rights."},
-     {t:"Whether to include a goal on poverty", why:"Ending poverty was uncontested as Goal 1."},
-     {t:"Whether the goals should run to 2030", why:"The 2030 horizon was not a major dispute."},
-     {t:"Whether to include any targets at all, or only goals", why:"Everyone accepted targets."}]},
+   {id:"e4u17-q01", lesson:"e4u17-l1", level:1, q:"Which pair of features defines a common-pool resource?", options:[
+     {t:"Rival and hard to exclude", ok:true, why:"Right: one user’s take reduces what is left, and keeping others out is difficult."},
+     {t:"Non-rival and hard to exclude", why:"That describes a public good, such as a weather forecast."},
+     {t:"Rival and easy to exclude", why:"That describes a private good."},
+     {t:"Non-rival and easy to exclude", why:"That describes a club good, such as a subscription service."}]},
+   {id:"e4u17-q02", lesson:"e4u17-l1", level:2, q:"A lake’s fish are taken by anyone with a boat, with no rules and no owner, and stocks are collapsing. A neighboring lake is fished only by members of two villages under their own rules, and stocks are stable. What concept best explains the difference?", options:[
+     {t:"The first lake is open access; the second is common property governed by a defined group", ok:true, why:"Right: the distinction Ciriacy-Wantrup and Bishop drew, and the core of Ostrom’s work."},
+     {t:"The first lake is a public good; the second is a private good", why:"Both lakes’ fish are rival and hard to exclude: common-pool resources. The difference is the property regime."},
+     {t:"The second lake must have been privatized", why:"Nothing suggests private ownership; the villages hold and govern it in common."},
+     {t:"Fish are non-rival, so the collapse must have another cause", why:"Fish are rival: a fish caught by one boat cannot be caught by another."}]},
+   {id:"e4u17-q03", lesson:"e4u17-l1", level:1, q:"Which is one of Elinor Ostrom’s design principles for long-lasting commons?", options:[
+     {t:"Graduated sanctions for those who break the rules", ok:true, why:"Right: penalties that start mild and rise with repeated or serious offenses."},
+     {t:"Immediate privatization of the resource", why:"Ostrom showed that commons can be governed without privatization."},
+     {t:"Rules imposed by a distant central government without user input", why:"She found that users taking part in making rules was a feature of success."},
+     {t:"No monitoring, to build trust", why:"Monitoring by users or accountable monitors was one of her principles."}]},
+   {id:"e4u17-q04", lesson:"e4u17-l1", level:2, q:"Kenji argues: “Ostrom proves that the climate can be governed like a village pasture.” Which response best reflects the scholarly debate?", options:[
+     {t:"Ostrom backed polycentric climate action, but critics doubt her principles scale up", ok:true, why:"Right: it credits her polycentric argument and states the scale critique: her principles came from small, bounded groups and are hard to scale to the atmosphere."},
+     {t:"Ostrom never wrote about climate change", why:"She did, notably in a 2010 article in *Global Environmental Change*."},
+     {t:"Ostrom argued only states can govern commons", why:"She argued the opposite: communities often govern commons without the state or the market."},
+     {t:"The atmosphere is a private good owned by states, so Ostrom’s work is irrelevant to it", why:"The atmosphere as a waste sink is a common-pool resource."}]},
+   {id:"e4u17-q05", lesson:"e4u17-l1", level:1, q:"Which report defined sustainable development as meeting “the needs of the present without compromising the ability of future generations to meet their own needs”?", options:[
+     {t:"*Our Common Future* (the Brundtland Report, 1987)", ok:true, why:"Right: the World Commission on Environment and Development, chaired by Gro Harlem Brundtland."},
+     {t:"*The Limits to Growth* (1972)", why:"That report modeled physical limits to growth; it did not give this definition."},
+     {t:"The Paris Agreement (2015)", why:"Paris concerns climate change; the definition is much older."},
+     {t:"The Rio Declaration (1992)", why:"Rio built on the concept, but the classic definition comes from Brundtland."}]},
+   {id:"e4u17-q06", lesson:"e4u17-l1", level:3, q:"An economist says: “If we invest all the revenue from logging this forest in factories and schools, the country is no poorer.” An ecologist replies that the forest’s water regulation cannot be replaced. What debate are they having?", options:[
+     {t:"Weak versus strong sustainability", ok:true, why:"Right: whether natural capital can be substituted by human-made capital."},
+     {t:"Realism versus liberalism", why:"Those are IR theories of state behavior, not views on natural capital."},
+     {t:"Open access versus common property", why:"That debate is about property regimes for shared resources."},
+     {t:"Mitigation versus adaptation", why:"Those are climate policy strategies, not views on substitution."}]},
+   {id:"e4u17-q07", lesson:"e4u17-l1", level:1, q:"What happened to the proposal to make the Anthropocene a formal geological epoch?", options:[
+     {t:"It was rejected in March 2024", ok:true, why:"Right: the stratigraphy bodies voted it down. The term is still widely used informally, and their statement calls it a valuable descriptor."},
+     {t:"It was adopted in 2024, starting in the 1950s", why:"The proposal was rejected, not adopted."},
+     {t:"It was adopted in 2000 by Crutzen and Stoermer", why:"They proposed the term; formal adoption is up to geological bodies."},
+     {t:"It is still awaiting a vote", why:"The vote took place in 2024."}]},
+   {id:"e4u17-q08", lesson:"e4u17-l1", level:2, q:"A report says: “Seven of nine planetary boundaries have been crossed.” What should a careful student add?", options:[
+     {t:"The source and year, since the count changes with updates", ok:true, why:"Right: for example the Planetary Health Check 2026. The 2009, 2015, 2023, 2025 and 2026 assessments differ."},
+     {t:"Nothing: the number has stayed the same since the first count in 2009", why:"It has changed: six of nine in 2023, seven in 2025 and 2026."},
+     {t:"That all nine are legally binding limits", why:"Planetary boundaries are a scientific framework, not legal limits."},
+     {t:"That ozone depletion is the worst boundary", why:"Ozone is one of the two boundaries reported within the safe zone."}]},
+   {id:"e4u17-q09", lesson:"e4u17-l1", level:3, q:"Villagers are told a mine’s environmental review is complete, but the hearing was held far away, in a language few of them speak, and officials dismissed their knowledge of the river. Which two dimensions of environmental justice are most at stake?", options:[
+     {t:"Participation and recognition", ok:true, why:"Right: they could not take part (participation), and their knowledge was not respected (recognition)."},
+     {t:"Distribution only", why:"Distribution may also matter later, but the scenario centers on voice and respect."},
+     {t:"Weak and strong sustainability", why:"Those are views on substituting natural capital, not dimensions of justice."},
+     {t:"Mitigation and adaptation", why:"Those are climate policy categories."}]},
    /* ---- Lesson 2 ---- */
-   {id:"e4u17-q10", lesson:"e4u17-l2", level:1, q:"How many unique indicators does the SDG global indicator framework contain as of 2026?", options:[
-     {t:"234", ok:true, why:"Right; 251 are listed in total because some repeat under more than one target."},
-     {t:"17", why:"That is the number of goals."},
-     {t:"169", why:"That is the number of targets."},
-     {t:"60", why:"That is roughly the number of MDG indicators."}]},
-   {id:"e4u17-q11", lesson:"e4u17-l2", level:2, q:"What does a “custodian agency” do for an SDG indicator?", options:[
-     {t:"Sets how it is measured and collects comparable national data, for example FAO for undernourishment", ok:true, why:"Right: custodians link national statistics to the global database."},
-     {t:"Enforces the target against countries that miss it", why:"There is no enforcement in the SDG system."},
-     {t:"Funds the national statistics office", why:"Some agencies support statistics, but that is not what custodianship means."},
-     {t:"Writes the voluntary national reviews", why:"Governments write their own VNRs."}]},
-   {id:"e4u17-q12", lesson:"e4u17-l2", level:1, q:"According to the UN’s *SDG Report 2026*, what share of the 139 assessable targets showed regression below the 2015 baseline?", options:[
-     {t:"15%", ok:true, why:"Right: 15% regressed, 17% stagnated, 32% made marginal progress, 21% moderate, and 15% were on track or met."},
-     {t:"50%", why:"Nearly half were advancing only marginally or not at all, but regression alone was 15%."},
-     {t:"2%", why:"Too low; the report gives 15%."},
-     {t:"36%", why:"36% is the share on track or making moderate progress."}]},
-   {id:"e4u17-q13", lesson:"e4u17-l2", level:2, q:"Why are the UN SDG Report and the SDSN’s Sustainable Development Report not directly comparable?", options:[
-     {t:"The UN tracks global trends; the SDSN ranks countries", ok:true, why:"Right: different units and methods. The UN assesses global trends target by target; the SDSN scores and ranks countries with a composite index."},
-     {t:"One covers 2015 and the other 2030", why:"Both assess progress since 2015 toward 2030."},
-     {t:"The SDSN report is secret", why:"It is freely available online."},
-     {t:"They use different goals", why:"Both use the same 17 goals."}]},
-   {id:"e4u17-q14", lesson:"e4u17-l2", level:3, q:"Kenji’s country’s average child stunting rate fell by a third, and the minister says no group is being left behind. What should Kenji check first?", options:[
-     {t:"Disaggregated data for the poorest and other groups", ok:true, why:"Right: whether rates fell for the poorest households, rural areas, minorities and children with disabilities. Averages can fall while some groups stagnate."},
-     {t:"Whether the minister was elected", why:"That says nothing about the claim."},
-     {t:"Whether neighboring countries did better", why:"Comparison is useful, but the claim is about groups within the country."},
-     {t:"Whether stunting is an official SDG indicator at all", why:"It is (under target 2.2), but that does not test the claim."}]},
-   {id:"e4u17-q15", lesson:"e4u17-l2", level:1, q:"What is the High-level Political Forum (HLPF)?", options:[
-     {t:"The UN forum that reviews SDG progress each year", ok:true, why:"Right: it meets every July, and every four years at summit level. Created in 2013, it meets under ECOSOC and, every four years, the General Assembly."},
-     {t:"A UN court that rules on disputes over the SDGs", why:"No court enforces the SDGs."},
-     {t:"The World Bank’s board", why:"Unrelated to the HLPF."},
-     {t:"An NGO coalition that monitors governments’ SDG work", why:"It is an intergovernmental UN forum, though civil society takes part."}]},
-   {id:"e4u17-q16", lesson:"e4u17-l2", level:1, q:"Which municipalities released the first voluntary local reviews in 2018?", options:[
-     {t:"Kitakyushu, Toyama and Shimokawa in Japan, and New York City", ok:true, why:"Right, timed for the local and regional governments’ forum at the 2018 HLPF."},
-     {t:"Paris, London and Berlin", why:"European cities followed later."},
-     {t:"Only national capitals", why:"None of the first four was a national capital; Shimokawa is a small town in northern Japan."},
-     {t:"No city has produced one", why:"UN DESA lists over 400."}]},
-   {id:"e4u17-q17", lesson:"e4u17-l2", level:3, q:"A ministry boasts that its country rose ten places in the SDG Index this year. Which is the most important caution?", options:[
-     {t:"Ranks depend on method and others’ changes, and can hide weak spots", ok:true, why:"Right: ranks depend on weights, data revisions and other countries’ changes, and a high score can hide poor results on climate or harmful spillovers. A rank change is not proof of a policy effect."},
-     {t:"The SDG Index is published by the UN, so its ranking cannot be wrong", why:"It is published by the SDSN, and any index reflects methodological choices."},
-     {t:"Rankings never change", why:"They change every year, partly for methodological reasons."},
-     {t:"Only spillovers matter", why:"Spillovers are one caution among several."}]},
-   {id:"e4u17-q18", lesson:"e4u17-l2", level:2, q:"What does Goodhart’s law warn about SDG indicators?", options:[
-     {t:"Once a measure becomes a target, it may stop measuring well", ok:true, why:"Right: people may change behavior to hit the number, so it stops measuring what it was meant to. This is a reason to read indicator gains critically."},
-     {t:"Indicators are unreliable, so governments should never use them at all", why:"The point is caution, not abandonment."},
-     {t:"Every indicator must be Tier I", why:"Tiers concern methods and data availability."},
-     {t:"Targets must have dates", why:"True of many targets, but unrelated to Goodhart’s law."}]},
+   {id:"e4u17-q10", lesson:"e4u17-l2", level:1, q:"What is the objective in Article 2 of the UNFCCC?", options:[
+     {t:"To prevent dangerous human interference with the climate", ok:true, why:"Right: to stabilize greenhouse gas concentrations at a level that would prevent dangerous anthropogenic interference with the climate system. This is the Convention’s ultimate objective."},
+     {t:"To limit warming to 1.5 °C", why:"The 1.5 °C goal is from the Paris Agreement (2015)."},
+     {t:"To cut rich countries’ emissions 5 percent below 1990 levels", why:"That was the Kyoto Protocol’s target for Annex B countries."},
+     {t:"To ban fossil fuels by 2050", why:"No climate treaty contains such a ban."}]},
+   {id:"e4u17-q11", lesson:"e4u17-l2", level:2, q:"Why do many scholars describe the Paris Agreement as a reversal of the Kyoto Protocol’s design?", options:[
+     {t:"The Kyoto Protocol negotiated binding targets; Paris lets parties set their own", ok:true, why:"Right: the Kyoto Protocol set negotiated binding targets for some countries; Paris lets every party set its own and relies on transparency and review. Top-down and partial versus bottom-up and universal."},
+     {t:"The Kyoto Protocol had no market mechanisms; Paris was the first to introduce them", why:"The Kyoto Protocol created emissions trading, joint implementation and the CDM."},
+     {t:"The Kyoto Protocol covered all countries; Paris covers only developed ones", why:"It is the other way around."},
+     {t:"Paris makes every target legally binding", why:"The targets in NDCs are not binding; the procedural duties are."}]},
+   {id:"e4u17-q12", lesson:"e4u17-l2", level:1, q:"What did the US Senate’s Byrd–Hagel resolution of 1997 oppose?", options:[
+     {t:"A treaty binding rich countries but not developing ones", ok:true, why:"Right: any climate treaty without binding commitments for developing countries. Passed 95–0 months before the Kyoto Protocol was adopted, it signaled that ratification was unlikely."},
+     {t:"The creation of the IPCC", why:"The IPCC dated from 1988 and was not its target."},
+     {t:"The Montreal Protocol’s controls on ozone-depleting gases", why:"The resolution concerned climate negotiations."},
+     {t:"The Paris Agreement", why:"Paris came 18 years later."}]},
+   {id:"e4u17-q13", lesson:"e4u17-l2", level:2, q:"Which description of the Copenhagen Accord (2009) is accurate?", options:[
+     {t:"A leaders’ text with national pledges that the COP only took note of", ok:true, why:"Right. It contained pledges and a 100 billion dollar finance goal, but the COP only took note of it because some parties objected. It lacked consensus but contained the seeds of Paris."},
+     {t:"A binding protocol adopted unanimously", why:"It was not adopted by consensus, and it was not binding."},
+     {t:"The agreement that created the Green Climate Fund’s first replenishment", why:"The Fund was set up later, under the Cancún Agreements."},
+     {t:"A treaty that set binding targets for China and India", why:"It set no binding targets for anyone."}]},
+   {id:"e4u17-q14", lesson:"e4u17-l2", level:1, q:"When did the first global stocktake under the Paris Agreement conclude?", options:[
+     {t:"At COP28 in Dubai, 2023", ok:true, why:"Right: its decision included the call to transition away from fossil fuels in energy systems."},
+     {t:"At COP21 in Paris, 2015", why:"Paris created the stocktake; the first one came later."},
+     {t:"At COP26 in Glasgow, 2021", why:"Glasgow agreed the Paris rulebook items and the coal “phasedown”, not the stocktake outcome."},
+     {t:"It has not yet happened", why:"It concluded in 2023; the second is due in 2028."}]},
+   {id:"e4u17-q15", lesson:"e4u17-l2", level:3, q:"A minister says: “The planet passed 1.5 °C in 2024, so the Paris goal is dead and our country need not try.” Which reply is accurate?", options:[
+     {t:"2024 was about 1.55 °C, but the Paris goal refers to long-term warming", ok:true, why:"Right. WMO estimates 2024 at about 1.55 °C, but the goal refers to warming over about two decades, and each increment of warming avoided still matters. The reply gets the figure and the distinction right."},
+     {t:"2024 was below 1.5 °C, so there is no problem", why:"WMO and Copernicus both put 2024 above 1.5 °C."},
+     {t:"The Paris goal was formally abandoned at COP30 after 2024’s record", why:"No such decision exists."},
+     {t:"The IPCC formally declared the goal impossible in 2026, so the minister is right", why:"The IPCC made no such declaration; its AR7 reports were not yet published."}]},
+   {id:"e4u17-q16", lesson:"e4u17-l2", level:1, q:"Which group formed before Copenhagen in 2009 and helped write the Copenhagen Accord with the United States?", options:[
+     {t:"BASIC (Brazil, South Africa, India, China)", ok:true, why:"Right: its leaders drafted the Accord with the US president in the final hours."},
+     {t:"AOSIS", why:"AOSIS dates from 1990 and was critical of the Accord’s 2 °C goal."},
+     {t:"The Umbrella Group", why:"The United States belongs to it, but BASIC was the group that wrote the Accord with the US."},
+     {t:"The EU", why:"The EU was largely sidelined in the final drafting."}]},
+   {id:"e4u17-q17", lesson:"e4u17-l2", level:2, q:"How does the IPCC’s Summary for Policymakers differ from its underlying reports?", options:[
+     {t:"Governments approve it line by line with the authors, so it is both scientific and diplomatic", ok:true, why:"Right: the full reports are accepted, while the summary is approved word by word."},
+     {t:"Scientists write it alone with no government role", why:"Government delegates take part in approving every line."},
+     {t:"It contains new research not in the reports", why:"The IPCC does no new research, and the summary must be consistent with the underlying report."},
+     {t:"It is legally binding on governments", why:"IPCC reports are assessments, not legal instruments."}]},
+   {id:"e4u17-q18", lesson:"e4u17-l2", level:3, q:"Priya writes: “The IPCC failed to agree its AR7 timeline because scientists could not finish their work.” How should she correct it?", options:[
+     {t:"The deadlock was among governments, which disagreed on timing", ok:true, why:"Right: some governments wanted reports by 2028 to inform the second global stocktake; others favored a later schedule, citing rigor and inclusiveness. The correction locates the dispute among governments."},
+     {t:"The IPCC was abolished in 2026", why:"The IPCC continues; its 65th session was suspended, not the panel."},
+     {t:"There was no disagreement at all; the timeline was agreed in 2024", why:"Governments failed six times from 2024 to October 2026 to agree it."},
+     {t:"The United Nations Security Council blocked it", why:"The Security Council has no role in IPCC decisions."}]},
    /* ---- Lesson 3 ---- */
-   {id:"e4u17-q19", lesson:"e4u17-l3", level:1, q:"Which book helped launch the Women in Development (WID) approach?", options:[
-     {t:"Ester Boserup, *Woman’s Role in Economic Development* (1970)", ok:true, why:"Right: it showed how modernization bypassed women farmers."},
-     {t:"Naila Kabeer, *Reversed Realities* (1994)", why:"A later GAD-era critique."},
-     {t:"Amartya Sen, *Poverty and Famines* (1981)", why:"About famine and entitlements."},
-     {t:"Robert Chambers, *Rural Development* (1983)", why:"About participation and rural poverty."}]},
-   {id:"e4u17-q20", lesson:"e4u17-l3", level:2, q:"What most distinguishes GAD from WID?", options:[
-     {t:"GAD analyzes gender relations of power", ok:true, why:"Right: power relations between women and men and the institutions that reproduce them, rather than only adding women to projects. The shift is from “women” to “gender relations”."},
-     {t:"GAD ignores women and studies only men", why:"GAD is about women and men in relation; women’s position remains central."},
-     {t:"WID was about men’s roles in development", why:"WID focused on women."},
-     {t:"GAD rejects all development projects as harmful", why:"GAD changes how projects are designed, not whether they exist."}]},
-   {id:"e4u17-q21", lesson:"e4u17-l3", level:3, q:"A program reports that 10,000 women opened bank accounts and calls this “10,000 women empowered”. Using Kabeer, what is the main problem?", options:[
-     {t:"An account is a resource, not evidence of agency", ok:true, why:"Right: the report gives no evidence of agency (who decides about the money) or achievements. Resources are preconditions, not empowerment itself."},
-     {t:"Bank accounts cannot be resources", why:"They are resources; the problem is treating them as the whole of empowerment."},
-     {t:"Kabeer says only collective action counts as empowerment", why:"She includes individual and collective agency."},
-     {t:"The number is too small to matter", why:"Size is not the issue; the inference is."}]},
-   {id:"e4u17-q22", lesson:"e4u17-l3", level:1, q:"According to the ILO’s 2018 estimate, what share of unpaid care work is done by women?", options:[
-     {t:"76.2%", ok:true, why:"Right: more than three times as much as men."},
-     {t:"50%", why:"The ILO found a large gap, not an equal share."},
-     {t:"25%", why:"That is roughly men’s share."},
-     {t:"99%", why:"Too high; men do about 24%."}]},
-   {id:"e4u17-q23", lesson:"e4u17-l3", level:2, q:"Which is a **strategic** gender need in Moser’s sense?", options:[
-     {t:"Joint land titles for couples", ok:true, why:"Right: joint titles for wives and husbands change unequal relations over assets."},
-     {t:"A well closer to the village", why:"A practical need within women’s current role of fetching water."},
-     {t:"A clinic for mothers and babies", why:"A practical need."},
-     {t:"Cheaper cooking fuel", why:"A practical need."}]},
-   {id:"e4u17-q24", lesson:"e4u17-l3", level:3, q:"Lucía cites microcredit as a proven way to lift women out of poverty. Which revision best fits the evidence?", options:[
-     {t:"Six 2015 trials found modest, not transformative, effects", ok:true, why:"Right: six randomized evaluations found modestly positive but not transformative effects, with no consistent income gains and limited effects on empowerment. That is the summary by Banerjee, Karlan and Zinman."},
-     {t:"Microcredit has been shown to harm all borrowers", why:"The effects were small and mixed, not uniformly harmful."},
-     {t:"There is no evidence either way", why:"There is substantial randomized evidence."},
-     {t:"The Nobel Prize proves that microcredit ends poverty for women", why:"A prize is not evidence of impact."}]},
-   {id:"e4u17-q25", lesson:"e4u17-l3", level:1, q:"Which SDG target asks countries to recognize and value unpaid care and domestic work?", options:[
-     {t:"Target 5.4", ok:true, why:"Right: through public services, infrastructure, social protection and shared responsibility in the household."},
-     {t:"Target 3.8", why:"Universal health coverage."},
-     {t:"Target 8.1", why:"Economic growth."},
-     {t:"Target 10.1", why:"Income growth of the bottom 40%."}]},
-   {id:"e4u17-q26", lesson:"e4u17-l3", level:2, q:"Which description of group lending (joint liability) is correct?", options:[
-     {t:"Group members are responsible for each other’s repayments", ok:true, why:"Right: it replaces collateral with peer screening and pressure, the Grameen model’s key innovation."},
-     {t:"A group of banks lends together to one government borrower", why:"That is a syndicated loan."},
-     {t:"Borrowers pledge their land as security", why:"Joint liability replaces collateral."},
-     {t:"Loans are only given to men", why:"Most Grameen-style borrowers were women."}]},
-   {id:"e4u17-q27", lesson:"e4u17-l3", level:2, q:"According to the UN’s 2026 report, what share of seats in national parliaments (lower or single houses) do women hold?", options:[
-     {t:"About 27%", ok:true, why:"Right: 27.4%, and only seven countries had 50% or more."},
-     {t:"About 50%", why:"Only seven countries have reached parity or more."},
-     {t:"About 10%", why:"Too low for 2026."},
-     {t:"About 40%", why:"Higher than the global figure."}]},
+   {id:"e4u17-q19", lesson:"e4u17-l3", level:2, q:"Which way of counting emissions most strengthens the argument that the United States and Europe bear special responsibility?", options:[
+     {t:"Cumulative emissions over time", ok:true, why:"Right: cumulative emissions since the industrial revolution. CO₂ persists for centuries, and these economies emitted most over time."},
+     {t:"Current annual emissions", why:"By that measure China is the largest emitter today."},
+     {t:"Emissions in the year 2025 only", why:"A single recent year is a version of current annual emissions."},
+     {t:"Emissions from small island states", why:"These are very small and do not bear on this argument."}]},
+   {id:"e4u17-q20", lesson:"e4u17-l3", level:1, q:"Who distinguished “subsistence emissions” from “luxury emissions”?", options:[
+     {t:"Henry Shue (1993)", ok:true, why:"Right; Agarwal and Narain had made a related argument in 1991."},
+     {t:"Garrett Hardin (1968)", why:"Hardin wrote on the tragedy of the commons."},
+     {t:"Robert Putnam (1988)", why:"Putnam developed two-level games."},
+     {t:"Paul Crutzen (2000)", why:"Crutzen proposed the term Anthropocene."}]},
+   {id:"e4u17-q21", lesson:"e4u17-l3", level:1, q:"According to the OECD, when did developed countries first meet the goal of 100 billion dollars a year in climate finance?", options:[
+     {t:"In 2022, two years late", ok:true, why:"Right: in 2022, two years after the 2020 target date, with 115.9 billion dollars provided and mobilized, by the OECD’s count."},
+     {t:"In 2009, when the goal was set", why:"2009 was when the goal was set at Copenhagen."},
+     {t:"In 2020, on time", why:"The OECD found it was met two years late."},
+     {t:"It has never been met", why:"The OECD reports it was met in 2022; some NGOs dispute how it is counted."}]},
+   {id:"e4u17-q22", lesson:"e4u17-l3", level:2, q:"Which statement about the New Collective Quantified Goal agreed at COP29 in Baku is accurate?", options:[
+     {t:"At least 300 billion a year by 2035, plus a call for 1.3 trillion", ok:true, why:"Right: the two layers of the goal. Developed countries take the lead on at least 300 billion dollars a year by 2035; the 1.3 trillion a year is a call on all actors."},
+     {t:"1.3 trillion dollars a year in public grants from developed countries", why:"The 1.3 trillion is a wider call on all actors and sources."},
+     {t:"100 billion dollars a year by 2025", why:"That was the old goal, extended to 2025 pending the NCQG."},
+     {t:"A binding obligation on China to pay 300 billion dollars", why:"Developing countries’ contributions are voluntary."}]},
+   {id:"e4u17-q23", lesson:"e4u17-l3", level:1, q:"What does the decision adopting the Paris Agreement say about Article 8 on loss and damage?", options:[
+     {t:"It does not involve or provide a basis for any liability or compensation", ok:true, why:"Right: a clause developed countries insisted on."},
+     {t:"It creates strict liability for major emitters", why:"The decision says the opposite."},
+     {t:"It abolishes the Warsaw International Mechanism", why:"Article 8 builds on the Warsaw Mechanism."},
+     {t:"It sets a 100 billion dollar loss and damage fund", why:"The fund came in 2022–2023, with no such sum."}]},
+   {id:"e4u17-q24", lesson:"e4u17-l3", level:2, q:"Which body advised in May 2024 that greenhouse gas emissions are marine pollution under UNCLOS?", options:[
+     {t:"The law of the sea tribunal (ITLOS)", ok:true, why:"Right: the International Tribunal for the Law of the Sea, at the request of the Commission of Small Island States on Climate Change and International Law."},
+     {t:"The International Court of Justice (ICJ)", why:"The ICJ gave its climate opinion in July 2025."},
+     {t:"The UN Security Council", why:"The Council gives no such advisory opinions."},
+     {t:"The IPCC", why:"The IPCC assesses science; it does not interpret UNCLOS."}]},
+   {id:"e4u17-q25", lesson:"e4u17-l3", level:1, q:"How did the ICJ treat the 1.5 °C goal in its 2025 advisory opinion?", options:[
+     {t:"As the agreed primary temperature goal under the Paris Agreement", ok:true, why:"Right, drawing on later decisions of the parties."},
+     {t:"As an unscientific target with no legal relevance", why:"The Court gave it central legal relevance."},
+     {t:"As replaced by a 2 °C goal", why:"The Court said the opposite."},
+     {t:"It did not mention temperature goals", why:"Temperature goals were central to its reasoning on NDCs."}]},
+   {id:"e4u17-q26", lesson:"e4u17-l3", level:3, q:"A headline reads: “World court orders oil producers to pay climate damages.” What is wrong with it?", options:[
+     {t:"It was a non-binding advisory opinion that named no state", ok:true, why:"Right. The ICJ said breaches, including through fossil fuel policies, may be wrongful acts with consequences such as reparation, but it ordered no one to pay. This corrects the overstatement while keeping what the Court did say."},
+     {t:"Nothing: the Court ordered specific payments", why:"An advisory opinion orders no payments and names no state."},
+     {t:"The Court said fossil fuels are irrelevant to climate obligations", why:"The Court explicitly mentioned fossil fuel production, consumption, licenses and subsidies."},
+     {t:"The opinion was given by the International Criminal Court", why:"It was the International Court of Justice."}]},
+   {id:"e4u17-q27", lesson:"e4u17-l3", level:2, q:"What did the ICJ’s 2025 opinion say about statehood and sea-level rise?", options:[
+     {t:"Losing territory would not necessarily end a state’s statehood", ok:true, why:"Right: once a state is established, the loss of a constituent element such as territory would not necessarily end its statehood. This is important for low-lying atoll states."},
+     {t:"States lose their UN membership when half their land is submerged", why:"The Court said nothing of the kind."},
+     {t:"Statehood questions were outside the request, so it said nothing", why:"The Court addressed the question in its reasoning."},
+     {t:"Island states must merge with larger neighbors", why:"No such finding exists."}]},
    /* ---- Lesson 4 ---- */
-   {id:"e4u17-q28", lesson:"e4u17-l4", level:2, q:"What is the core claim of Sen’s entitlement approach?", options:[
-     {t:"Famine is about lost access to food, not only supply", ok:true, why:"Right: famines occur when groups lose the ability to command food, even if total food supply has not fallen much. The focus moves from supply to access."},
-     {t:"Famines are always caused by drought and harvest failure", why:"Sen showed that some famines occurred without major supply falls."},
-     {t:"Famines are caused by overpopulation", why:"Not Sen’s argument."},
-     {t:"Famines only happen in democracies", why:"Sen argued the opposite: functioning democracies avoid substantial famines."}]},
-   {id:"e4u17-q29", lesson:"e4u17-l4", level:1, q:"Which of these is one of the IPC’s three thresholds for Famine (Phase 5)?", options:[
-     {t:"At least 30% of children acutely malnourished", ok:true, why:"Right, together with 20% of households facing extreme food gaps and two deaths per 10,000 people a day."},
-     {t:"A national harvest 10% below average", why:"The IPC uses household, nutrition and mortality evidence."},
-     {t:"A declaration by the Security Council", why:"No single body declares famine; the IPC classifies it."},
-     {t:"Food prices doubling", why:"Prices are a driver, not a threshold."}]},
-   {id:"e4u17-q30", lesson:"e4u17-l4", level:2, q:"How does Alex de Waal’s argument in *Mass Starvation* (2018) differ from Sen’s emphasis?", options:[
-     {t:"De Waal stresses that most modern famines are political, caused or prolonged by war, sieges and blocked aid", ok:true, why:"Right: entitlements destroyed by force, not only by markets."},
-     {t:"De Waal says famines are caused by too little food production", why:"He does not return to the supply view."},
-     {t:"De Waal denies that famines still occur", why:"He documents recent famines."},
-     {t:"De Waal agrees completely with Sen and adds nothing", why:"He shifts the focus to political causes."}]},
-   {id:"e4u17-q31", lesson:"e4u17-l4", level:3, q:"A minister says: “There can be no famine here; our granaries are full.” Using this lesson, what is the best reply?", options:[
-     {t:"Full granaries do not guarantee access, so check incomes and prices too", ok:true, why:"Right: if wages fall or prices rise, some groups can lose their entitlement to food. Bengal 1943 is the classic case."},
-     {t:"The minister is right: famine can only follow a fall in total food supply", why:"That is the view Sen criticized."},
-     {t:"Granaries are irrelevant to food security", why:"Availability matters; it is just not enough."},
-     {t:"Only the IPC can comment, so nothing can be said", why:"The IPC classifies famine, but analysis of risk is open to anyone."}]},
-   {id:"e4u17-q32", lesson:"e4u17-l4", level:1, q:"What does food sovereignty emphasize that food security does not?", options:[
-     {t:"Who controls food and farming policy", ok:true, why:"Right, and the rights of small producers: La Vía Campesina’s 1996 frame."},
-     {t:"How many calories people eat each day", why:"That is part of food security."},
-     {t:"Food aid from donors", why:"Food sovereignty is wary of dependence on food aid and imports."},
-     {t:"Only international trade", why:"It challenges trade liberalization but is about control more broadly."}]},
-   {id:"e4u17-q33", lesson:"e4u17-l4", level:2, q:"Which is a critique typically made of the Green Revolution?", options:[
-     {t:"It depleted groundwater and favored larger farmers", ok:true, why:"Right: it also reduced crop diversity, and larger farmers gained first. These are environmental and distributional critiques, for example by Shiva (1991)."},
-     {t:"It lowered crop yields across Asia", why:"Yields rose sharply; critics focus on costs."},
-     {t:"It started in sub-Saharan Africa and stayed there", why:"It spread mainly in Asia and Latin America."},
-     {t:"It used no chemical fertilizer or irrigation, only seeds", why:"The package depended on fertilizer and irrigation."}]},
-   {id:"e4u17-q34", lesson:"e4u17-l4", level:1, q:"When did the UN General Assembly recognize the human right to water and sanitation?", options:[
-     {t:"July 28, 2010 (resolution 64/292)", ok:true, why:"Right, by vote."},
-     {t:"1948, in the Universal Declaration", why:"The UDHR does not name water explicitly."},
-     {t:"1992, in the Dublin Statement", why:"The Dublin Statement called water an economic good."},
-     {t:"2015, in the SDGs", why:"Goal 6 came later; the right was recognized in 2010."}]},
-   {id:"e4u17-q35", lesson:"e4u17-l4", level:3, q:"An agency proposes to run its health and food programs in a war zone jointly with the government’s development ministry, under the nexus. A humanitarian NGO objects. What is its most likely concern?", options:[
-     {t:"Working with one party could compromise its neutrality and access", ok:true, why:"Right: working closely with one party to the conflict could compromise its neutrality and independence, and so its access to people on all sides. This is the main principled worry about the nexus."},
-     {t:"Development programs are always illegal in war under humanitarian law", why:"They are not; the concern is principles and access."},
-     {t:"The nexus bans cooperation with governments", why:"It encourages coordination."},
-     {t:"Humanitarians never think beyond the short term", why:"Many support longer-term planning; the issue is how."}]},
-   {id:"e4u17-q36", lesson:"e4u17-l4", level:2, q:"What did the UN’s 2026 report find about universal health coverage?", options:[
-     {t:"Coverage rose only slightly, and billions lacked essential services", ok:true, why:"Right: the service coverage index rose only from 68 to 71 between 2015 and 2023, and 4.6 billion people lacked essential services."},
-     {t:"Universal health coverage was achieved worldwide in 2025, ahead of schedule", why:"Far from it."},
-     {t:"Coverage fell by half since 2015", why:"It rose slightly."},
-     {t:"UHC is not an SDG target", why:"It is target 3.8."}]},
+   {id:"e4u17-q28", lesson:"e4u17-l4", level:1, q:"What does the Montreal Protocol’s Multilateral Fund do?", options:[
+     {t:"Pays developing countries’ agreed extra costs of phasing out ozone-depleting substances", ok:true, why:"Right: agreed in 1990, it helped bring developing countries in."},
+     {t:"Fines countries that miss climate targets", why:"It is a funding mechanism under the ozone regime, not a penalty system."},
+     {t:"Funds the IPCC", why:"The IPCC has its own trust fund."},
+     {t:"Buys carbon credits", why:"It is not a carbon market."}]},
+   {id:"e4u17-q29", lesson:"e4u17-l4", level:2, q:"In Sprinz and Vaahtoranta’s model, how would you classify a country that is barely harmed by a pollutant but heavily dependent on producing it?", options:[
+     {t:"A dragger", ok:true, why:"Right: low vulnerability and high abatement costs."},
+     {t:"A pusher", why:"Pushers are highly vulnerable with low abatement costs."},
+     {t:"An intermediate", why:"Intermediates are highly vulnerable but face high costs."},
+     {t:"A bystander", why:"Bystanders have low vulnerability and low costs."}]},
+   {id:"e4u17-q30", lesson:"e4u17-l4", level:3, q:"Ana argues that climate negotiators should simply copy the Montreal Protocol. What is the strongest qualification?", options:[
+     {t:"Ozone had few chemicals with substitutes; climate involves all energy use", ok:true, why:"Right. Ozone involved a few chemicals with available substitutes made by few firms. Climate involves energy for the whole economy, so costs and draggers are far greater. Finance and trade measures may still transfer."},
+     {t:"The Montreal Protocol failed, so there is nothing that climate negotiators can learn", why:"It is widely judged a success."},
+     {t:"Ozone depletion was never a real problem", why:"The science and the Antarctic ozone loss are well established."},
+     {t:"Montreal has no funding mechanism", why:"Its Multilateral Fund is one of its key features."}]},
+   {id:"e4u17-q31", lesson:"e4u17-l4", level:1, q:"What is “30 by 30” in the Kunming-Montreal Global Biodiversity Framework?", options:[
+     {t:"Conserving at least 30 percent of land and sea by 2030", ok:true, why:"Right: Target 3, at least 30 percent of land, inland waters, and coastal and marine areas effectively conserved by 2030. It recognizes Indigenous and traditional territories."},
+     {t:"Cutting greenhouse gas emissions 30 percent by 2030", why:"That is not a biodiversity framework target."},
+     {t:"Thirty new protected species by 2030", why:"The target concerns areas, not a species count."},
+     {t:"Restoring at least 30 percent of degraded ecosystems by 2030", why:"That is Target 2, on restoration; “30 by 30” is Target 3, on conserving areas."}]},
+   {id:"e4u17-q32", lesson:"e4u17-l4", level:2, q:"What did the first global review of the Kunming-Montreal framework at COP17 (Yerevan, October 2026) conclude?", options:[
+     {t:"The world is off track to meet the targets by 2030", ok:true, why:"Right, per the CBD’s closing release: the world is off track on the 23 targets, and parties adopted the Yerevan Pathway to speed up action."},
+     {t:"All 23 targets had already been met, years ahead of 2030", why:"The review found the world off track."},
+     {t:"The framework was abandoned", why:"Parties reaffirmed and prioritized it."},
+     {t:"The United States joined the CBD", why:"The United States remains outside the Convention."}]},
+   {id:"e4u17-q33", lesson:"e4u17-l4", level:1, q:"When did the BBNJ Agreement (High Seas Treaty) enter into force?", options:[
+     {t:"January 17, 2026", ok:true, why:"Right; its first COP is scheduled for January 2027."},
+     {t:"June 19, 2023", why:"That was the date of adoption."},
+     {t:"1994", why:"1994 is when UNCLOS entered into force."},
+     {t:"It has not entered into force", why:"It passed the ratification threshold in 2025 and entered into force in January 2026."}]},
+   {id:"e4u17-q34", lesson:"e4u17-l4", level:3, q:"A minister says: “The plastics treaty failed because countries disagree about recycling technology.” Which description of the divisions is more accurate and neutral?", options:[
+     {t:"Some want limits on production; others, many of them producers, want a focus on waste", ok:true, why:"Right. Some countries want global limits on production and harmful chemicals. Others, many of them petrochemical producers, want the treaty to focus on waste management. Parties also disagree on decision rules and finance. Positions are attributed without taking sides."},
+     {t:"All countries want production caps but cannot agree on the date, so the talks are stuck on timing", why:"Production limits are themselves the central disagreement."},
+     {t:"The talks were canceled in 2024", why:"Talks continued after Busan and Geneva, with a new chair elected in 2026."},
+     {t:"Only NGOs oppose production limits", why:"The positions in the negotiations are those of governments."}]},
+   {id:"e4u17-q35", lesson:"e4u17-l4", level:2, q:"What does the WTO Agreement on Fisheries Subsidies, in force since September 2025, prohibit?", options:[
+     {t:"Subsidies for illegal fishing or for overfished stocks", ok:true, why:"Right: subsidies to illegal, unreported and unregulated fishing, to fishing overfished stocks and to fishing on the unregulated high seas are its core prohibitions."},
+     {t:"All fishing on the high seas", why:"It disciplines subsidies, not fishing itself."},
+     {t:"Fish imports from developing countries into rich markets", why:"It does not restrict trade in fish."},
+     {t:"Aquaculture", why:"Aquaculture is not its subject."}]},
+   {id:"e4u17-q36", lesson:"e4u17-l4", level:2, q:"Why is the Kunming-Montreal framework weaker legally than the Montreal Protocol?", options:[
+     {t:"It is a COP decision under the CBD, politically agreed but not a separate binding treaty with trade measures", ok:true, why:"Right: its targets rely on national plans and review."},
+     {t:"It was rejected by most countries", why:"It was adopted at COP15 in December 2022."},
+     {t:"It has no targets", why:"It has 23 targets for 2030."},
+     {t:"It covers only the oceans", why:"It covers land, freshwater and marine biodiversity."}]},
    /* ---- Lesson 5 ---- */
-   {id:"e4u17-q37", lesson:"e4u17-l5", level:1, q:"Which criterion did the OECD’s Development Assistance Committee add in 2019?", options:[
-     {t:"Coherence", ok:true, why:"Right: how well an intervention fits with other interventions and policies."},
-     {t:"Effectiveness", why:"One of the original five."},
-     {t:"Sustainability", why:"One of the original five."},
-     {t:"Relevance", why:"One of the original five."}]},
-   {id:"e4u17-q38", lesson:"e4u17-l5", level:2, q:"In a logframe, which column do critics say is most important and most neglected?", options:[
-     {t:"Assumptions", ok:true, why:"Right: projects often fail because conditions outside their control do not hold."},
-     {t:"Narrative summary", why:"Usually filled in carefully."},
-     {t:"Indicators", why:"Important, but rarely ignored."},
-     {t:"Activities", why:"A row, and usually the most detailed part."}]},
-   {id:"e4u17-q39", lesson:"e4u17-l5", level:3, q:"An evaluation asks whether a school-meals project raised test scores. Which design gives the strongest answer?", options:[
-     {t:"Comparing similar schools with and without the project, ideally assigned at random, before and after", ok:true, why:"Right: an impact question needs a counterfactual."},
-     {t:"Interviewing the project manager", why:"Useful for process, but not for attributing impact."},
-     {t:"Counting meals served", why:"That measures outputs, not impact."},
-     {t:"Checking whether the budget was spent on time", why:"That is efficiency or process, not impact."}]},
-   {id:"e4u17-q40", lesson:"e4u17-l5", level:1, q:"Who wrote *Rural Development: Putting the Last First* (1983)?", options:[
-     {t:"Robert Chambers", ok:true, why:"Right: a founding text for participatory development."},
-     {t:"Mary B. Anderson", why:"She wrote *Do No Harm* (1999)."},
-     {t:"Bill Cooke and Uma Kothari", why:"They edited *Participation: The New Tyranny?* (2001)."},
-     {t:"Des Gasper", why:"He wrote on logframes."}]},
-   {id:"e4u17-q41", lesson:"e4u17-l5", level:2, q:"What was the main argument of *Participation: The New Tyranny?* (2001)?", options:[
-     {t:"Participation can legitimize decisions already made and empower elites", ok:true, why:"Right: it can legitimize decisions already taken, empower local elites and hide power behind talk of consensus. A critique of how participation is practiced."},
-     {t:"Participation should be made compulsory by law", why:"Not their argument."},
-     {t:"Participation is unnecessary because outside experts already know best", why:"They criticized misuse of participation, not the idea of listening."},
-     {t:"Only governments should participate", why:"Not their argument; they wrote about community participation."}]},
-   {id:"e4u17-q42", lesson:"e4u17-l5", level:1, q:"What localization target did the Grand Bargain (2016) set?", options:[
-     {t:"At least 25% to local and national responders by 2020", ok:true, why:"Right: commitment 2.4, at least 25% of humanitarian funding to local and national responders as directly as possible."},
-     {t:"100% of humanitarian funding to local responders by 2016", why:"Far above the actual target."},
-     {t:"0.7% of national income as aid", why:"That is the UN aid target from 1970."},
-     {t:"25% of development aid to international NGOs by 2020", why:"The target was for local and national responders."}]},
-   {id:"e4u17-q43", lesson:"e4u17-l5", level:3, q:"In a divided district, an agency hires guards and drivers only from the majority community and channels food through its leaders. Which framework best diagnoses the risk?", options:[
-     {t:"Anderson’s “do no harm”", ok:true, why:"Right: aid may act as a divider that deepens the conflict. Map dividers and connectors and redesign distribution and hiring."},
-     {t:"The DAC efficiency criterion", why:"Efficiency does not capture conflict effects."},
-     {t:"Goodhart’s law", why:"That concerns measures becoming targets."},
-     {t:"The logframe’s activities row", why:"A design tool, not a conflict diagnosis."}]},
-   {id:"e4u17-q44", lesson:"e4u17-l5", level:2, q:"Which addition most improves a development policy brief that recommends a program based on one trial in another country?", options:[
-     {t:"A discussion of whether the conditions that made it work there also hold here (external validity)", ok:true, why:"Right: evidence from one context may not transfer."},
-     {t:"More adjectives describing the program’s success", why:"Style does not strengthen evidence."},
-     {t:"Removing the costs to keep it short", why:"Costs are essential for decision-makers."},
-     {t:"Stating that the trial proves it works everywhere", why:"That overclaims."}]},
-   {id:"e4u17-q45", lesson:"e4u17-l5", level:3, q:"Oluwaseun wants a seminar argument that links the four units of the sustainable development cluster. Which plan is strongest?", options:[
-     {t:"One cross-cutting debate, evidence from two units, and honest limits", ok:true, why:"Right: choose one cross-cutting debate (for example, who decides and who pays), use evidence from at least two units, and state what the evidence cannot show."},
-     {t:"Summarize each unit in turn", why:"A summary is not an argument."},
-     {t:"Argue that the SDGs solve every problem raised in the other three units", why:"An overclaim with no evidence."},
-     {t:"Avoid counter-arguments to keep it clear", why:"Seminar arguments are judged partly on how they handle counter-arguments."}]}
+   {id:"e4u17-q37", lesson:"e4u17-l5", level:1, q:"What wording on fossil fuels did parties agree in the first global stocktake decision at COP28 (2023)?", options:[
+     {t:"Transitioning away from fossil fuels in energy systems", ok:true, why:"Right: “in a just, orderly and equitable manner”. It was the first COP decision to call for moving away from fossil fuels in general, not only coal."},
+     {t:"A full phase-out of all fossil fuels by 2040 at the latest", why:"No phase-out date was agreed."},
+     {t:"A ban on new oil exploration", why:"No such ban was agreed."},
+     {t:"Phasedown of unabated coal power only", why:"That was Glasgow’s wording in 2021."}]},
+   {id:"e4u17-q38", lesson:"e4u17-l5", level:2, q:"What are “stranded assets” in climate politics?", options:[
+     {t:"Fossil-fuel assets that lose value early because of climate policy", ok:true, why:"Right: reserves or infrastructure that lose value early because climate policy or market change prevents their profitable use. This is the risk Carney called a “tragedy of the horizon”."},
+     {t:"Aid money that never reaches the developing countries it was promised to", why:"That is a finance-delivery problem, not stranded assets."},
+     {t:"Ships stuck in ports during storms", why:"The term is financial, not literal."},
+     {t:"Carbon credits that cannot be sold", why:"Those may lose value, but the term usually refers to fossil assets."}]},
+   {id:"e4u17-q39", lesson:"e4u17-l5", level:1, q:"Which country was the first to receive a Just Energy Transition Partnership, announced at COP26 in 2021?", options:[
+     {t:"South Africa", ok:true, why:"Right, with an initial package of 8.5 billion dollars."},
+     {t:"Indonesia", why:"Indonesia’s JETP was announced in 2022."},
+     {t:"Viet Nam", why:"Viet Nam’s JETP was announced in December 2022."},
+     {t:"Senegal", why:"Senegal’s JETP was announced in 2023."}]},
+   {id:"e4u17-q40", lesson:"e4u17-l5", level:2, q:"What happened to US participation in the JETPs in March 2025?", options:[
+     {t:"It withdrew from the partner groups; other partners said work would continue", ok:true, why:"Right: it withdrew from the partner groups for South Africa, Indonesia and Viet Nam. Germany and other partners said the work would continue, according to South African and German government statements."},
+     {t:"The United States doubled its pledges", why:"It withdrew its pledges."},
+     {t:"All JETPs were dissolved", why:"Other partners continued."},
+     {t:"The United States moved its pledges from South Africa to become the lead partner for Senegal", why:"No such change occurred."}]},
+   {id:"e4u17-q41", lesson:"e4u17-l5", level:2, q:"What did the IEA’s *Global Critical Minerals Outlook 2026* report about refining?", options:[
+     {t:"The top refiner’s average share rose to 72 percent in 2025", ok:true, why:"Right: excluding rare earths, with China leading most minerals and Indonesia leading nickel. Concentration increased."},
+     {t:"Refining is now spread evenly worldwide", why:"The report found greater concentration."},
+     {t:"Indonesia now leads refining of all minerals, not just nickel", why:"Indonesia leads nickel; China leads most others."},
+     {t:"Export controls on minerals have disappeared since 2023", why:"The report found that mineral codes under Chinese export controls had tripled since 2023."}]},
+   {id:"e4u17-q42", lesson:"e4u17-l5", level:3, q:"An Indian trade official and an EU official debate CBAM. Which summary attributes their positions accurately?", options:[
+     {t:"The EU says CBAM stops carbon leakage; India calls it unilateral and against CBDR-RC", ok:true, why:"Right: each side’s stated case, without judging. The EU says pricing imports like domestic production prevents carbon leakage; India and others call it a unilateral measure inconsistent with CBDR-RC."},
+     {t:"Both sides agree CBAM is a tax on developing countries, but differ on how high it should be", why:"The EU rejects that description."},
+     {t:"India supports CBAM as a model for its own exports", why:"India has criticized CBAM."},
+     {t:"The EU says CBAM is temporary and will end in 2026, while India says it should be permanent", why:"Its definitive period began in 2026."}]},
+   {id:"e4u17-q43", lesson:"e4u17-l5", level:2, q:"In Putnam’s two-level game, why can a narrow domestic win-set be a bargaining asset?", options:[
+     {t:"It makes threats of rejection at home credible", ok:true, why:"Right: a negotiator can credibly say a concession would be rejected at home, pushing the other side to concede more. “My parliament will never accept that” can strengthen one’s hand, at the risk of no deal."},
+     {t:"It means the government can sign anything", why:"That would be a broad win-set, which weakens bargaining leverage."},
+     {t:"Domestic politics plays no role in Putnam’s model", why:"Domestic ratification is the second level of the game."},
+     {t:"It guarantees agreement", why:"Narrow win-sets make agreement less likely."}]},
+   {id:"e4u17-q44", lesson:"e4u17-l5", level:1, q:"Why are UNFCCC decisions taken by consensus?", options:[
+     {t:"Because its rules of procedure, including a voting rule, were never adopted", ok:true, why:"Right: parties never agreed the voting rule, so consensus is the practice."},
+     {t:"Because the UN Charter requires consensus for all treaties", why:"The Charter sets no such rule for COPs."},
+     {t:"Because the Paris Agreement bans voting", why:"Paris says nothing to that effect."},
+     {t:"Because the COP president decides alone", why:"The president facilitates, but decisions need consensus."}]},
+   {id:"e4u17-q45", lesson:"e4u17-l5", level:3, q:"On November 12, 2026, a student writes about COP31. Which sentence is accurate and appropriately dated?", options:[
+     {t:"COP31 opened in Antalya on November 9, 2026; its outcomes are not yet known", ok:true, why:"Right: settled facts only, with the outcome left open. It is held under a Turkish presidency, with Australia leading the negotiations."},
+     {t:"COP31 agreed a fossil fuel phase-out on November 10, 2026, a day after opening", why:"No such outcome had been agreed; the conference was under way."},
+     {t:"COP31 is being held in Australia", why:"It is held in Antalya, Türkiye; Australia leads the negotiations."},
+     {t:"COP31 was canceled", why:"It opened on November 9, 2026."}]}
   ]
 });

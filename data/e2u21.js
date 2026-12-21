@@ -1,1894 +1,2287 @@
-/* Social Science Primers · Unit 17 · Maps, scale and place (Geography primer, Unit 1 of 4) */
+/* Social Science Primers · International Relations Unit 1 (e2u21) · What International Relations studies */
 ICA.addUnit({
-  id:"e2u21", track:"e2", n:17, title:"Maps, scale and place", icon:"🗺️",
-  blurb:"Twelve lessons that open the Geography primer. Learn what geographers study and how they describe where things are: latitude and longitude, place, region, site and situation. Then learn to read maps as models. The lessons cover map parts, scale, projections, thematic maps, satellites, GPS and GIS. They end with mental maps, place names, disputed borders, time zones and the International Date Line.",
+  id:"e2u21", track:"e2", n:21, title:"What International Relations studies", icon:"🌐",
+  blurb:"Eleven lessons on what International Relations studies and where the field came from. Learn what a state is, what sovereignty and nations mean, how order works with no government above states, and who besides states takes part. Then explain events at three levels and follow the modern system from empires to today. You sort cases, read tables and charts, work out percentages and write short answers along the way.",
   goals:[
-    "Explain what geography studies, tell physical from human geography, and describe the “where, and why there?” question",
-    "Give and read a location with latitude and longitude, and describe a place by its site, its situation and its relative location",
-    "Tell formal, functional and perceptual regions apart, and explain why regions are drawn by people",
-    "Name the parts of a map, convert map distances with a scale, and tell a large-scale map from a small-scale map",
-    "Explain why every flat map distorts the Earth. Compare Mercator, equal-area and compromise projections, and describe the Mercator debate fairly",
-    "Read choropleth, dot, proportional symbol and isoline maps, and spot a map that shows counts where it should show rates",
-    "Explain satellite images, GPS and GIS in plain words. Read maps critically: who made them, whose names they use, and how they show borders",
-    "Work out the time and date in another place using UTC offsets and the International Date Line"
+    "Say what IR studies, and tell the story of how the field began and what that story leaves out",
+    "Say what a state, a nation and sovereignty are, and test a case against the four signs of a state",
+    "Explain what anarchy means in IR (no world government, not chaos), how order is kept, and what non-state actors can do",
+    "Explain one event at the individual, state and system levels",
+    "Tell how today’s world of states grew out of a world of empires, and count the leading powers then and now"
   ],
   read:[
-    {book:"hgeog", where:"Chapter 1 “Introduction to Geography”: sections “What Is Geography?”, “Mapping the World”, “Where in the World Am I?”, “How Do I Describe Where I Am?” and “Geographic Data Collection and Analysis”", note:"The free companion textbook for the Geography primer. Chapter 1 is short; read each section after the matching lesson. Its examples are mostly from the United States; the lessons add examples from every region."}
+    {book:"eir", where:"“Getting Started”, Chapter 1 “The Making of the Modern World” (Erik Ringmar), Chapter 2 “Diplomacy” (Stephen McGlinchey) and Chapter 3 “One World, Many Actors” (Carmen Gebhard)", note:"Short chapters that move quickly. Each lesson says which part to read and what to look for. The reading is extra: it isn’t counted in a lesson’s time estimate."},
+    {book:"ospol", where:"Chapter 14 “International Relations”, sections 14.2 “Understanding the Different Types of Actors in the International System”, 14.3 “Sovereignty and Anarchy” and 14.4 “Using Levels of Analysis to Understand Conflict”", note:"A gentler textbook with many United States examples. The lessons add cases from other regions."}
   ],
   lessons:[
-  /* ===================== LESSON 1 · What geography studies ===================== */
-  {id:"e2u21-l1", title:"What geography studies, and what this primer covers", minutes:70,
-   hook:{q:"The word “geography” comes from two ancient Greek words. What did it first mean?", options:["Writing about the Earth","Measuring land","Drawing the stars","Traveling far"], answer:0, reveal:"**Writing about the Earth.** *Geo* means “Earth” and *graphein* means “to write” or “to describe”. The first geographers described lands, coasts and peoples so that others could understand them. Today geographers still describe the Earth, but they also ask why things are where they are. This lesson shows what that means."},
+  /* ===================== LESSON 1 · What IR studies ===================== */
+  {id:"e2u21-l1", title:"What International Relations studies", minutes:85,
+   hook:{q:"Almost every passport in the world has the same size and the same two lines of letters at the bottom of the photo page. Why?", options:["One company prints every passport","Governments agreed on a shared format","A world government requires it","It is a coincidence of design"], answer:1, reveal:"**Governments agreed on a shared format.** They did it through the International Civil Aviation Organization (ICAO), a United Nations agency. That way, any border officer anywhere can read any passport. No world government forced this. States cooperated because all of them gain. Dealings like this between states are what the field of International Relations studies, and this lesson starts there."},
    goals:[
-     "Describe geography as the study of where things are on the Earth, and why they are there",
-     "Tell physical geography from human geography, and sort real questions into each",
-     "Explain the human–environment link with an example",
-     "Describe what Units 17 to 20 of this primer cover"
+     "Spot international relations in ordinary things such as a passport, a price or a news story",
+     "Say what the field of International Relations (IR) studies, and name its big questions",
+     "Tell IR from comparative politics, its closest neighbor",
+     "Tell an explaining question from a judging (normative) question"
    ],
    learn:[
-    {h:"Measuring the Earth with a shadow", body:[
-      {lead:"More than 2,200 years ago, a scholar in Alexandria, in Egypt, worked out the size of the whole Earth from a shadow."},
-      "His name was Eratosthenes, and he was head of the great library of Alexandria. He is often credited as the first person to use the word *geography* for this kind of study.",
-      "According to a later account by the Greek writer Cleomedes, Eratosthenes knew that at noon on the longest day of the year, the sun was directly overhead at Syene, a town to the south (today’s Aswan). At the same moment in Alexandria, a pole cast a short shadow. Its angle was about one fiftieth of a full circle.",
-      "So, he reasoned, the distance from Syene to Alexandria must be about one fiftieth of the way around the Earth. That distance was thought to be about 5,000 stadia, so the whole Earth was about 250,000 stadia around.",
-      "No one knows exactly how long his stadion was, so we can’t say exactly how close he came. But his method was sound. He compared two places, used a distance and an angle, and answered a question about the whole planet.",
-      "Comparing places and asking why they differ is still the geographer’s habit, as this lesson shows."
-    ]},
-    {h:"Where, and why there?", body:[
-      {lead:"Think of a place you know well: a market, a bus stop, a river bank, a hospital."},
-      "Why is the market at that crossroads, and not one street away? Why do people build houses on one side of the river but not the other? Why does one town have three hospitals while the next town has none? These are geography questions.",
-      "[[geography|**Geography**]] is the study of the Earth’s surface: its land, water, climate, plants and animals, and the people who use it. Its special interest is **location**. Geographers ask where things are, why they are there, and what difference that makes. The companion textbook puts it in one short question: “What is *where*, and why?”",
-      "Many subjects study the same things. Economists study markets, biologists study forests, and sociologists study cities. Geographers study them too, but with a **spatial perspective**. “Spatial” means “about space”: about position, distance, pattern and connection. A geographer looking at a market asks how far people travel to it, which roads lead to it, and why it grew at that spot.",
-      {key:"Geography asks where things are on the Earth’s surface, why they are there, and how places are connected."}
-    ]},
-    {h:"Two branches: physical and human geography", body:[
-      "Geography has two large branches.",
-      "[[physical-geography|**Physical geography**]] studies the natural world: climate and weather, landforms such as mountains and valleys, rivers, coasts, soils, plants and animals. It is close to the natural sciences. A physical geographer might ask why one side of a mountain range is wet and the other side is dry.",
-      "[[human-geography|**Human geography**]] studies people and their activities. It asks where people live, how they move and how cities grow. It studies how food is grown and traded, and how languages, religions and borders are spread across space. It is one of the social sciences. A human geographer might ask why young people move from villages to cities, or why some neighborhoods have no shops that sell fresh food.",
-      {table:[["Question","Branch"],["Why does Mumbai get most of its rain in a few months?","Physical"],["Why did Lagos grow so fast after 1960?","Human"],["How do glaciers shape valleys?","Physical"],["Where do people in Santiago travel to work?","Human"]]},
-      "The line between the two branches is not sharp. Many of the most important questions need both, as the next section shows.",
-      {fig:"<svg viewBox='0 0 340 250'><rect class='d-panel' x='6' y='6' width='328' height='238' rx='12' stroke-width='1.5'/><text x='170' y='30' text-anchor='middle'>Geography</text><circle class='d-sage' cx='128' cy='128' r='86' stroke-width='2' fill-opacity='0.5'/><circle class='d-lup' cx='212' cy='128' r='86' stroke-width='2' fill-opacity='0.5'/><text x='88' y='100' text-anchor='middle'>Physical</text><text class='s' x='86' y='122' text-anchor='middle'>climate</text><text class='s' x='86' y='140' text-anchor='middle'>landforms</text><text class='s' x='86' y='158' text-anchor='middle'>rivers, soils</text><text x='252' y='100' text-anchor='middle'>Human</text><text class='s' x='254' y='122' text-anchor='middle'>population</text><text class='s' x='254' y='140' text-anchor='middle'>cities</text><text class='s' x='254' y='158' text-anchor='middle'>trade, culture</text><text class='s' x='170' y='118' text-anchor='middle'>both:</text><text class='s' x='170' y='134' text-anchor='middle'>hazards,</text><text class='s' x='170' y='150' text-anchor='middle'>farming,</text><text class='s' x='170' y='166' text-anchor='middle'>water use</text><text class='s' x='170' y='234' text-anchor='middle'>The overlap is where many big questions are</text></svg>", alt:"Two overlapping circles inside a box labeled Geography. The left circle is physical geography: climate, landforms, rivers and soils. The right circle is human geography: population, cities, trade and culture. The overlap is labeled both, with hazards, farming and water use as examples.", cap:"Physical and human geography overlap. The overlap, where people and the environment affect each other, is where many big questions are."}
-    ]},
-    {h:"People and the environment", body:[
-      "Geographers have always studied how people and their surroundings affect each other. This is often called the [[human-environment-interaction|**human–environment** relationship]]. It runs in both directions.",
-      "The environment shapes what people can do. Rain, soil and temperature affect what farmers can grow. Rivers and coasts affect where ports and cities are built. Earthquake zones and flood plains affect how safe a place is.",
-      "People also change the environment. They clear forests for farms, build dams on rivers, pave land for cities and burn fuels that change the climate. Some of these changes are small. Others reshape whole regions.",
-      {ex:"In the 1960s, planners in the Soviet Union decided to take large amounts of water from two rivers, the Amu Darya and the Syr Darya. The water was used to grow cotton in Central Asia. These two rivers fed the Aral Sea, a large lake between today’s Kazakhstan and Uzbekistan.\n\n**Step 1 (people change the environment):** less river water reached the lake, so it began to shrink.\n**Step 2 (the environment changes people’s lives):** fishing towns were left far from the water, and dust and salt blew from the dry lake bed.\n**Step 3 (a geographer’s questions):** Where did the water go? Who decided, and who paid the costs? Which places gained, and which lost?\n\nOne case needs physical geography (rivers, evaporation, climate) and human geography (planning, farming, jobs, health) together. Unit 20 looks at water use in more depth.", label:"Example: the shrinking Aral Sea"},
-      "Notice step 3. Geographers do not only describe what happened. They also ask **who decided** and **who was affected**. When the record shows who made a decision, as it does here, a geographer names them.",
-      {h:"The Aral Sea after 1987"},
-      "The story did not end with the shrinking. By 1987 the lake had split into a smaller northern part and a larger southern part. In 2005, the government of Kazakhstan finished the Kokaral dike. It holds the water of the Syr Darya in the northern part.",
-      {table:[["","Northern part (Kazakhstan)","Southern part"],["Main river","Syr Darya","Amu Darya"],["After 2005","The water rose, and fish and fishing came back.","It kept shrinking. NASA satellite images showed that its eastern basin had dried up almost completely by 2014."]]},
-      "So a government decision changed the lake again, this time to save part of it. Geographers ask the same questions about the dike as about the cotton fields: who decided, which places gained, and which did not?"
-    ]},
-    {h:"Thinking spatially: patterns and connections", body:[
-      "Geographers look for **patterns**: how things are spread across space. Are the shops in a town clustered in one street, or scattered? Are the people who get a disease grouped near one water source? A pattern on a map is often the first clue to a cause.",
-      "They also look for **connections** between places. A storm in one ocean changes the price of rice in another country. A new road can bring customers to one village and take them away from the next. Money that workers send home links a city in the Gulf to a village in Kerala or the Philippines.",
-      "Finally, geographers pay attention to **scale**: the size of the area they study. A question can be asked about one street, one city, one country or the whole world, and the answer may change with the scale. Lesson 6 explains this.",
-      "Eratosthenes, in the opening, worked at the largest scale of all, the whole Earth. But he started from a shadow in one town.",
-      {ex:"Take a cup of tea, drunk anywhere in the world.\n\n**Where?** Much of the world’s tea is grown in a few countries, such as China, India, Kenya and Sri Lanka.\n**Why there?** Tea grows best with warm temperatures, plenty of rain through the year and soil that drains well, often on hillsides. Physical geography explains part of the pattern.\n**What else?** History and trade matter too. In India, Sri Lanka and Kenya, large tea estates were set up under British colonial rule to supply markets far away. Human geography explains the rest.\n**Connections:** the tea travels by road and ship to buyers on other continents, so a drought in one growing region can change prices in many countries.", label:"Example: one cup of tea, three geography questions"},
+    {h:"A morning full of international relations", body:[
+      {lead:"You don’t have to work at an embassy to take part in international relations. Most people do it before breakfast."},
+      "Think about the phone you may be reading this on. Its chips, screen and battery usually come from several countries. They are put together in another country and sold in yet another. Every border those parts crossed had rules: import taxes, safety standards, trade agreements. Governments negotiated those rules with each other.",
+      "Or think about a passport. As the opening question showed, its size and layout follow a format that governments agreed through a UN agency.",
+      "Prices tell the same story. A war, a drought or a trade dispute far away can raise the price of fuel, bread or rice in your local store a few weeks later. And most days the news brings an international story. It may be a summit, a ceasefire or a climate conference. It may be an election abroad that changes your country’s trade or travel rules.",
+      {ex:"Amara, a nurse, wakes up and checks her phone (parts from several countries). She reads that two governments have signed a fishing agreement. On the way to work she buys bread whose price rose after a poor harvest abroad. At lunch she mails a package to her cousin overseas. It will arrive because almost every country belongs to the Universal Postal Union, set up by treaty in 1874. That evening she renews her passport for a family wedding in another country. None of this feels like “politics”. But every step depends on agreements between states.", label:"Example: one ordinary day"},
+      {fig:'<svg viewBox="0 0 340 344"><rect class="d-lup" x="8" y="8" width="112" height="52" rx="8" stroke-width="2"/><text x="64" y="39" text-anchor="middle">Phone</text><text x="132" y="29">Parts from many countries,</text><text class="s" x="132" y="47">moved under trade agreements</text><rect class="d-sage" x="8" y="74" width="112" height="52" rx="8" stroke-width="2"/><text x="64" y="105" text-anchor="middle">Passport</text><text x="132" y="95">One shared format,</text><text class="s" x="132" y="113">agreed through a UN agency</text><rect class="d-gold" x="8" y="140" width="112" height="52" rx="8" stroke-width="2"/><text x="64" y="171" text-anchor="middle">Prices</text><text x="132" y="161">World markets: wars, deals</text><text class="s" x="132" y="179">and harvests abroad move them</text><rect class="d-rose" x="8" y="206" width="112" height="52" rx="8" stroke-width="2"/><text x="64" y="237" text-anchor="middle">Post</text><text x="132" y="227">A postal treaty</text><text class="s" x="132" y="245">in force since 1874</text><rect class="d-lup" x="8" y="272" width="112" height="52" rx="8" stroke-width="2"/><text x="64" y="303" text-anchor="middle">News</text><text x="132" y="293">Summits, wars, elections</text><text class="s" x="132" y="311">abroad that change your rules</text><text class="s" x="170" y="340" text-anchor="middle">Each one depends on agreements between states.</text></svg>', alt:"Five boxes down the left side, labeled phone, passport, prices, post and news. Beside each, a note on its international link. Phone: parts moved under trade agreements. Passport: one format agreed through a UN agency. Prices: moved by wars, deals and harvests abroad. Post: a postal treaty in force since 1874. News: news from abroad that changes your own rules.", cap:"International relations in one ordinary morning. The field studies the agreements, conflicts and power behind each of these."},
       {h:"Your turn 1"},
-      "Pick one thing in your daily life, such as the food you ate today or the phone you use. In your notes, write one *where* question and one *why there* question about it."
+      "Read the short news item below (it is invented). In your notes, write three things: (a) every country it names, (b) one decision a government made, and (c) one way the story could reach someone’s kitchen table. The answer is at the start of the next part.",
+      {ex:"A cargo ship carrying rice from Thailand to Senegal is held up for two weeks after a storm closes a port in Sri Lanka. Rice prices in Dakar’s markets rise. Senegal’s government cuts its import tax on rice for three months to keep prices down. Thailand’s exporters ask their government to find other shipping routes.", label:"Your turn 1: the news item"}
     ]},
-    {h:"What Units 17 to 20 cover", body:[
-      "**A note on Your turn 1.** Good questions often start with “Where does it come from?” and then “Why is it made or grown there, and not somewhere else?” The second question is the geographer’s question.",
-      "This unit is the first of four in the Geography primer. It gives you the tools that the other three use. These are location, place and region; maps, scale and projections; thematic maps, satellites and GIS; place names and borders; and time zones.",
-      {table:[["Unit","Title","Main questions"],["17","Maps, scale and place","How do we describe where things are, and how do maps show it?"],["18","Climate, landforms and natural hazards","Why do climates differ? How do earthquakes, volcanoes and storms happen, and why do they harm some places more?"],["19","People: population, cities and movement","How many people live where, how populations change, and how cities grow"],["20","Resources, land use and the environment","Where water, land, forests and energy are, who uses them, and who bears the costs"]]},
-      "You don’t need any math beyond percentages and simple multiplication. Every calculation is shown step by step. You don’t need to know any country’s geography before you start: examples come from every region, and each one is explained.",
-      "Geography connects to the earlier primers. Sociology (Units 1–4) studies groups and inequality; geography asks where they are. International Relations (Units 5–8) studies states and borders; geography asks how those borders were drawn and how they are shown on maps. Economics (Units 9–12) studies trade; geography asks why it flows along some routes and not others."
-    ]},
-    {h:"Where you’ll see this", body:[
-      "Geography questions are part of everyday digital life.",
-      {table:[["Where","The geography question in it"],["A map app’s route","Which way is fastest, and why? Roads, traffic and distance: **connections**."],["A weather app","Why is it raining here and not 50 km away? **Physical geography**."],["A delivery app","Which shops can reach you, and how far do riders travel? The **spatial perspective**."],["News about floods or droughts","Who is exposed, and who decided where to build? The **human–environment** relationship."],["The “made in” label on your phone","Where are its parts made, and why there? **Human geography**."]]},
-      "Free tools let anyone look at these patterns. OpenStreetMap, a world map made by volunteers, is one. Lesson 5 explains how it works."
-    ]},
-    {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["Geography is about memorizing capitals and rivers.","Names help, but the subject is about explaining patterns: why things are where they are."],["Geography is only about nature.","Human geography studies people, cities, trade, culture and politics."],["Maps show the world as it is.","Every map is a simplified model, made by someone for a purpose. Lesson 5 explains this."],["The environment decides how people live.","The environment sets limits and offers chances. People’s choices, technology and rules matter too. Unit 20 discusses this old debate."]]}
-    ]},
-    {h:"Key terms", body:[
-      {terms:["geography","physical-geography","human-geography","human-environment-interaction"]}
-    ]}
-   ],
-   try:[
-    {id:"e2u21-l1-x1", after:1, type:"mcq", q:"Two researchers study the same street market. Which question shows a **geographer’s** spatial perspective most clearly?", options:[
-      {t:"How far do shoppers travel to the market, and along which roads?", ok:true, why:"Right. Distance, routes and connection between places are spatial questions."},
-      {t:"How much profit does each stall make in a month, and how much tax does it pay?", why:"Profit is an economics question. It doesn’t ask about position, distance or connection."},
-      {t:"What do sellers feel about their customers?", why:"Feelings and relationships are closer to sociology or psychology. Nothing here is about space."},
-      {t:"When was the market first opened by the town?", why:"A date is a history question. A geographer could use it, but the question itself is not spatial."}]},
-    {id:"e2u21-l1-x2", after:2, type:"sort", q:"Sort each research question into the branch of geography it belongs to **mainly**.", buckets:["Physical geography","Human geography"], items:[
-      {t:"Why is the Atacama Desert so dry?", b:0, why:"Rainfall and climate are physical topics."},
-      {t:"Why do many young adults move from rural areas to Nairobi?", b:1, why:"Migration is a human topic."},
-      {t:"How fast is a glacier in the Himalaya melting?", b:0, why:"Ice and its movement are physical topics."},
-      {t:"Which neighborhoods of a city have no bus service?", b:1, why:"Transport and access are human topics."},
-      {t:"How do waves wear away a cliff on a coast?", b:0, why:"Erosion of landforms is a physical topic."},
-      {t:"Why are car factories in some countries and not others?", b:1, why:"The location of industry is a human topic."}]},
-    {id:"e2u21-l1-x3", after:3, type:"sort", q:"Which direction of the human–environment relationship does each example show?", buckets:["The environment shapes what people do","People change the environment"], items:[
-      {t:"Farmers grow rice where rain and flat land allow fields to be flooded", b:0, why:"Rain and land set what can be grown there."},
-      {t:"A dam floods a valley and creates a lake", b:1, why:"Building the dam changes the river and the land."},
-      {t:"A port city grows at the mouth of a large river", b:0, why:"The river mouth offers a good place to trade."},
-      {t:"Water taken from rivers for cotton makes a lake shrink", b:1, why:"Decisions about water changed the lake, as in the Aral Sea case."},
-      {t:"Houses in a hot, dry region have thick walls and small windows", b:0, why:"The climate shapes how people build."},
-      {t:"A forest is cleared to make cattle pasture", b:1, why:"People’s land use changes the plants, soil and wildlife."}]},
-    {id:"e2u21-l1-x4", after:4, type:"mcq", q:"A map shows that most cases of an illness in a town are near one well. What should a geographer do **first** with this pattern?", options:[
-      {t:"Declare that the well caused the illness and close the case", why:"A pattern is a clue, not proof. Other causes must be checked before the conclusion is drawn."},
-      {t:"Treat it as a clue and test it, for example by checking who drank from the well", ok:true, why:"Right. A spatial pattern suggests a cause, which then needs to be tested with other evidence."},
-      {t:"Ignore it, because maps can’t show causes", why:"Patterns on maps are often the first clue to a cause. They should be investigated, not ignored."},
-      {t:"Look at a world map instead, because local maps are too small to show anything that matters for health", why:"The pattern is local, so the local scale is the right one to study first."}]},
-    {id:"e2u21-l1-x5", after:5, type:"spot", q:"A student wrote this description of the Geography primer. Tap each sentence that is **wrong**.", ask:"wrong", parts:[
-      {t:"Geography studies where things are and why they are there.", flag:false, why:"Correct. This is the central question."},
-      " ",
-      {t:"Human geography is part of the natural sciences, like chemistry.", flag:true, why:"Wrong. Human geography is a social science. Physical geography is closer to the natural sciences."},
-      " ",
-      {t:"Unit 18 covers climate, landforms and natural hazards.", flag:false, why:"Correct."},
-      " ",
-      {t:"You must memorize every capital city before you start.", flag:true, why:"Wrong. No earlier knowledge is needed, and the subject is about explaining patterns, not memorizing lists."},
-      " ",
-      {t:"Many questions need both physical and human geography.", flag:false, why:"Correct. The Aral Sea case is an example."}]},
-    {id:"e2u21-l1-x6", type:"explain", q:"A friend says: “Geography is just learning where countries are on a map.” Using one example, explain to your friend what geographers really study.", size:"3–5 sentences", prompt:"Geographers study…", model:"Geographers study where things are on the Earth’s surface and why they are there, not only names on a map. For example, they ask why a market grew at one crossroads, how far people travel to it and which roads they use. Geography has a physical branch (climate, rivers, landforms) and a human branch (people, cities, trade). Many questions need both, such as how taking river water for farms made the Aral Sea shrink and harmed fishing towns.", points:["Says geography explains why things are where they are","Gives a concrete example with a where and a why","Mentions physical and human geography","Mentions links between people and the environment"]}
-   ],
-   apply:{intro:"These tasks help you notice geography around you. Keep your notes private. You never need to write down where you live.",
-    tasks:[
-     {t:"One object, two questions", how:["Choose an everyday object or food: rice, coffee, a T-shirt, a phone.","Read its label or packaging, or search for where this kind of product is usually made or grown.","Write one “where” question and one “why there” question about it.","Write a possible answer to the “why there” question, and say whether it is mostly physical or human geography."], write:"Object… where it comes from… Why there? … My guess… Physical, human or both?"},
-     {t:"Sort the news", how:["Read the headlines of a news site from any country.","Find three stories that a geographer would find interesting.","For each, note whether it is mainly physical geography, human geography or both."], write:"Story 1… branch… Story 2… branch… Story 3… branch…"},
-     {t:"People and environment", how:["Think of a place you know or have read about where people changed the environment: a dam, a new road, a cleared forest, a drained wetland.","Write who made the decision, if you know, what changed, and who was affected."], write:"Place… what changed… who decided… who was affected…"}
-    ],
-    proof:"One object with a where question, a why-there question and a guess. Three news stories sorted by branch. One case of people changing an environment, with who decided and who was affected."},
-   read:[{book:"hgeog", where:"Chapter 1 “Introduction to Geography”, section “What Is Geography?” (with its part “Geography and its relationship to other disciplines”)", note:"Read it after this lesson. It gives the textbook’s definition of geography and how it relates to history and other subjects."}]
-  },
-  /* ===================== LESSON 2 · Latitude and longitude ===================== */
-  {id:"e2u21-l2", title:"Absolute location: latitude and longitude", minutes:80,
-   hook:{q:"A ship’s radio reports its position as “0° latitude, 0° longitude”. Where is the ship?", options:["At the North Pole, where all the lines meet","In London, at the old observatory in Greenwich","In the Atlantic Ocean, south of West Africa","In the Pacific Ocean, on the International Date Line"], answer:2, reveal:"**In the Atlantic Ocean, in the Gulf of Guinea, south of Ghana.** 0° latitude is the equator, and 0° longitude is the prime meridian through Greenwich in London. The two lines cross in the open sea, far south of London. This lesson shows how every place on Earth gets two numbers like these, and how to read them."},
-   goals:[
-     "Explain absolute location, and how latitude and longitude form a grid",
-     "Read and write coordinates with N, S, E and W, in degrees and minutes or in decimal degrees",
-     "Explain why the prime meridian is at Greenwich, and how it was chosen",
-     "Estimate north–south distances from latitude (about 111 km per degree)"
-   ],
-   learn:[
-    {h:"Lost at sea, 1707", body:[
-      {lead:"On the night of October 22, 1707, a fleet of British warships was sailing home from the Mediterranean toward the English Channel."},
-      "In bad weather, the navigators believed the fleet was safely out at sea. In fact it was near the Isles of Scilly, rocky islands off the southwest tip of England.",
-      "Four ships hit the rocks and sank. Historians’ estimates of the dead range from about 1,400 to 2,000 sailors, among them the admiral, Sir Cloudesley Shovell.",
-      "Historians say several errors combined: poor charts, poor compasses, cloudy weather and mistakes in working out the fleet’s position. Sailors could find their latitude from the sun or the stars, but clouds hid them for the last part of the voyage. And no one had a reliable way to find longitude at sea.",
-      "Disasters like this one pushed the British Parliament to act. In 1714 it offered a prize of up to £20,000 for a practical way to find longitude at sea.",
-      "This lesson explains the two numbers the navigators needed, and why the second one was so hard to find."
-    ]},
-    {h:"An address for every point on Earth", body:[
-      {lead:"A street address works only where there are streets with names and numbers."},
-      "Many places have no street address: a well in a desert, a fishing spot at sea, a mountain hut, a village where houses are known by family names. Geographers and navigators need a way to name **any** point on Earth, in the same way everywhere.",
-      "The answer is a grid of imaginary lines drawn over the globe. Any point can be named by two numbers on this grid. A position given this way is called an [[absolute-location|**absolute location**]]: it is exact and doesn’t depend on anything around it.",
-      "The two numbers are [[latitude]] and [[longitude]]. Together they are called **coordinates**. They are measured in **degrees** (°), because the Earth is close to a sphere, and positions on a sphere are angles measured from its center.",
-      {key:"Absolute location is an exact position on the Earth, usually given as latitude and longitude."}
-    ]},
-    {h:"Latitude: how far north or south", body:[
-      "Start with the [[equator|**equator**]], the imaginary circle around the middle of the Earth, halfway between the North Pole and the South Pole. Its latitude is **0°**.",
-      "**Latitude** measures how far north or south of the equator a place is. It goes from 0° at the equator to **90° N** at the North Pole and **90° S** at the South Pole. Lines of latitude are also called **parallels**, because they run around the Earth parallel to the equator and never meet.",
-      "A place at 30° N is one third of the way from the equator to the North Pole. Cairo, in Egypt, is close to 30° N. Lima, in Peru, is close to 12° S. Reykjavík, in Iceland, is close to 64° N, much nearer the pole.",
-      "Because the parallels are evenly spaced, one degree of latitude is always about the same distance on the ground: about **111 km** (about 69 miles). This comes from the size of the Earth: its circumference through the poles is about 40,000 km, and 40,000 ÷ 360 is about 111.",
-      {ex:"Two towns are on the same line of longitude. Town A is at 10° N and Town B is at 25° N. How far apart are they, north to south?\n\n**Step 1.** Both are north of the equator, so subtract: 25 − 10 = 15 degrees.\n**Step 2.** Multiply by about 111 km per degree: 15 × 111 = **1,665 km**.\n\nIf one town were north of the equator and the other south, you would **add** the two latitudes instead. From 5° S to 10° N is 5 + 10 = 15 degrees, about 1,665 km too.", label:"Example: distance from latitude"}
-    ]},
-    {h:"Longitude: how far east or west", body:[
-      "For east and west, there is no natural starting line like the equator. People had to choose one. Lines that run from the North Pole to the South Pole are called **meridians**. The starting meridian, with longitude **0°**, is called the [[prime-meridian|**prime meridian**]].",
-      "**Longitude** measures how far east or west of the prime meridian a place is. It goes from 0° to **180° E** and from 0° to **180° W**. The 180° line is on the other side of the world from the prime meridian, in the Pacific Ocean. Lesson 11 shows why it matters for the date.",
-      "Unlike parallels, meridians are not the same distance apart everywhere. They are widest apart at the equator and meet at the poles. So one degree of longitude is about 111 km at the equator, about 56 km at 60° N or S, and zero at the poles.",
-      {fig:"<svg viewBox='0 0 340 290'><rect class='d-panel' x='40' y='30' width='280' height='218' stroke-width='1.5'/><path class='d-soft' d='M40 68H320M40 104H320M40 176H320M40 212H320' stroke-width='1' fill='none'/><path class='d-soft' d='M87 30V248M133 30V248M227 30V248M273 30V248' stroke-width='1' fill='none'/><path class='d-ink' d='M40 140H320' stroke-width='2.5' fill='none'/><path class='d-ink' d='M180 30V248' stroke-width='2.5' fill='none' stroke-dasharray='6 4'/><text class='s' x='36' y='72' text-anchor='end'>60°N</text><text class='s' x='36' y='108' text-anchor='end'>30°N</text><text class='s' x='36' y='144' text-anchor='end'>0°</text><text class='s' x='36' y='180' text-anchor='end'>30°S</text><text class='s' x='36' y='216' text-anchor='end'>60°S</text><text class='s' x='87' y='264' text-anchor='middle'>120°W</text><text class='s' x='133' y='264' text-anchor='middle'>60°W</text><text class='s' x='180' y='264' text-anchor='middle'>0°</text><text class='s' x='227' y='264' text-anchor='middle'>60°E</text><text class='s' x='273' y='264' text-anchor='middle'>120°E</text><text x='300' y='134' text-anchor='end'>Equator</text><text x='186' y='22'>Prime meridian</text><circle class='d-rose' cx='227' cy='104' r='7' stroke-width='2'/><text x='238' y='92'>30°N, 60°E</text><text class='s' x='180' y='284' text-anchor='middle'>Longitude (east–west)</text></svg>", alt:"A rectangular grid. Horizontal lines are parallels of latitude, labeled 60°N, 30°N, 0° (the equator, drawn thick), 30°S and 60°S. Vertical lines are meridians of longitude labeled 120°W, 60°W, 0° (the prime meridian, dashed), 60°E and 120°E. A dot is marked at 30°N, 60°E.", cap:"Latitude is read up and down from the equator. Longitude is read left and right from the prime meridian. The dot is at 30° N, 60° E."},
-      {h:"How a clock solved longitude"},
-      "Why was longitude so hard for the sailors of 1707? Because longitude is really a question of **time**. The Earth turns 15° each hour (Lesson 11). If a navigator knows the time at the home port and the local time on the ship, the difference gives the longitude: one hour of difference means 15°.",
-      "Local time was easy to find from the sun. The hard part was carrying the home port’s time on a rolling ship, through heat and cold. Pendulum clocks failed at sea.",
-      {table:[["","John Harrison’s sea watch, “H4”"],["Who made it","John Harrison, an English carpenter who built clocks in his spare time"],["The test","A voyage from England to Jamaica in 1761–1762. His son William went with it."],["The result","It was only about 5 seconds slow when the ship reached Jamaica."],["What that means","5 seconds is 1.25 minutes of longitude: about 2 km at the latitude of Jamaica"]]},
-      "Today, phones solve the same problem with very precise clocks in satellites (Lesson 9)."
-    ]},
-    {h:"Why Greenwich?", body:[
-      "Before the 1880s, many countries used their own prime meridian, often through their own capital or observatory. Sailors and railway companies had to convert between them, which caused errors.",
-      "In October 1884, representatives of 25 countries met in Washington, DC, at the **International Meridian Conference**. They voted to use the meridian through the Royal Observatory at **Greenwich**, in London, as the world’s prime meridian. One reason was practical: most of the world’s sea charts at the time already used Greenwich. Another was power: the United Kingdom had the largest merchant fleet and empire of the time. Not every country agreed at once, and some kept their own meridian for years.",
-      "So 0° longitude is a human choice, made by governments in 1884. The equator is different: it follows from the Earth’s spin. This is a good example of something that looks natural on a map but was decided by people.",
-      {tip:"Modern satellite systems use a reference meridian that is about 100 meters east of the old brass line at Greenwich. The old line was set with a telescope that followed the local pull of gravity, which is slightly tilted at Greenwich. Satellite systems measure from the center of the Earth instead."}
-    ]},
-    {h:"Reading and writing coordinates", body:[
-      "Coordinates are written **latitude first, then longitude**. Each one needs a direction letter (N or S, E or W), or a sign.",
-      "There are two common formats. In **degrees and minutes**, each degree is split into 60 minutes (′), like an hour. In **decimal degrees**, the fraction is written as a decimal. Phone maps and GPS apps usually show decimal degrees, and they use a minus sign for south and west instead of letters.",
-      {table:[["Place (approximate)","Degrees and minutes","Decimal degrees"],["Nairobi, Kenya","1°17′ S, 36°49′ E","−1.28, 36.82"],["Sydney, Australia","33°52′ S, 151°13′ E","−33.87, 151.22"],["Quito, Ecuador","0°13′ S, 78°31′ W","−0.22, −78.52"],["Reykjavík, Iceland","64°09′ N, 21°56′ W","64.15, −21.93"]]},
-      {ex:"Convert Sydney’s latitude, **33°52′ S**, to decimal degrees.\n\n**Step 1.** Minutes are sixtieths of a degree: 52 ÷ 60 = 0.8667.\n**Step 2.** Add the whole degrees: 33 + 0.8667 = 33.87 (rounded).\n**Step 3.** It is south, so in decimal form it is **−33.87**.\n\nNow read Quito’s position, −0.22, −78.52. The first number is negative, so Quito is just **south** of the equator. The second is negative, so it is **west** of the prime meridian. Quito is only about 24 km from the equator: 0.22 × 111 ≈ 24 km.", label:"Example: converting and reading coordinates"},
-      {warn:"Mixing up the order is the most common mistake. “36.82, −1.28” is not Nairobi: it is a point in the Mediterranean Sea, between Spain and Algeria. Always check that the first number is the latitude, which can never be more than 90."},
-      {h:"Your turn 1"},
-      "Open any map app or website, press and hold (or right-click) on a place, and read the coordinates it shows. Write them in your notes, then convert the latitude into degrees and minutes. You don’t need to choose a place near you."
-    ]},
-    {h:"Common misconceptions", body:[
-      "**A note on Your turn 1.** To go back from decimals, multiply the decimal part by 60. For example, 0.5° is 30 minutes and 0.25° is 15 minutes.",
-      {table:[["Misconception","Closer to the truth"],["Latitude lines and longitude lines are both evenly spaced on the ground.","Parallels of latitude are about 111 km apart everywhere. Meridians get closer together toward the poles."],["The prime meridian is at 0° because of nature.","It was chosen by countries at a conference in 1884. The equator, by contrast, follows from the Earth’s spin."],["Coordinates can be written in any order.","The usual order is latitude first, then longitude. A swap moves the point to a completely different place."],["Negative coordinates are errors.","In decimal degrees, a minus sign means south (for latitude) or west (for longitude)."]]}
-    ]},
-    {h:"Where you’ll see this", body:[
-      "Coordinates are working in the background of many everyday tools.",
-      {table:[["Where","What the coordinates do"],["Your phone’s map","Shows the coordinates of any point when you press and hold it, usually in decimal degrees"],["Photos","Many phone cameras save the coordinates where a photo was taken inside the photo file. Check your camera’s location setting before you share photos online."],["Emergency calls","In many countries, a system called Advanced Mobile Location sends a phone’s position to emergency services automatically during an emergency call, according to the European Emergency Number Association."],["“Null Island”","When a database is missing a location, software sometimes fills in 0, 0. So map errors collect at 0° latitude, 0° longitude, in the Gulf of Guinea. Mapmakers jokingly call this spot “Null Island”."]]}
-    ]},
-    {h:"Key terms", body:[
-      {terms:["absolute-location","latitude","longitude","equator","prime-meridian"]}
-    ]}
-   ],
-   try:[
-    {id:"e2u21-l2-x1", after:2, type:"mcq", q:"Which of these latitudes is **impossible**?", options:[
-      {t:"0°", why:"0° is the equator, a real latitude."},
-      {t:"89° S", why:"89° S is very close to the South Pole, but it exists."},
-      {t:"95° N", ok:true, why:"Right. Latitude stops at 90° N, the North Pole. There is nothing farther north."},
-      {t:"45° N", why:"45° N is halfway between the equator and the North Pole."}]},
-    {id:"e2u21-l2-x2", after:2, type:"number", q:"A road runs due north from a town at **12° S** to a town at **6° N**, along the same meridian. About how far is it in a straight line, in kilometers? Use 111 km per degree.", answer:1998, tol:20, unit:"km", why:"One town is south of the equator and one is north, so add: 12 + 6 = 18 degrees. Then 18 × 111 = **1,998 km**.", wrongs:[{v:666, tol:10, why:"This subtracts (12 − 6 = 6 degrees). When the places are on opposite sides of the equator, add the latitudes."},{v:18, tol:0, why:"18 is the number of degrees. Multiply by 111 km to get the distance."}]},
-    {id:"e2u21-l2-x3", after:3, type:"sort", q:"Is each statement about **latitude** or about **longitude**?", buckets:["Latitude","Longitude"], items:[
-      {t:"Measured from the equator", b:0, why:"Latitude starts at 0° at the equator."},
-      {t:"Measured from the prime meridian", b:1, why:"Longitude starts at 0° at the prime meridian."},
-      {t:"Goes up to 180° E or W", b:1, why:"Longitude runs to 180° east and west."},
-      {t:"Its lines are called parallels", b:0, why:"Parallels are lines of latitude."},
-      {t:"One degree is about 111 km everywhere", b:0, why:"Parallels are evenly spaced, so a degree of latitude is always about 111 km."},
-      {t:"One degree shrinks to zero at the poles", b:1, why:"Meridians meet at the poles, so a degree of longitude gets shorter."}]},
-    {id:"e2u21-l2-x4", after:4, type:"mcq", q:"Why is the prime meridian at Greenwich?", options:[
-      {t:"Greenwich is at the exact center of the Earth’s land", why:"No such center decides it. The choice was made by people, not by the shape of the land."},
-      {t:"The Earth’s spin makes 0° longitude pass through London", why:"The spin fixes the equator and the poles, but any meridian could have been the starting line."},
-      {t:"It was decided by the United Nations in 1945", why:"The UN didn’t exist in 1884, when Greenwich was chosen."},
-      {t:"Countries chose it at a conference in 1884", ok:true, why:"Right. It was a human decision at the International Meridian Conference."}]},
-    {id:"e2u21-l2-x5", after:5, type:"number", q:"A field notebook gives a spring’s latitude as **14°45′ N**. What is this in decimal degrees?", answer:14.75, tol:0.01, unit:"degrees", why:"45 minutes ÷ 60 = 0.75 of a degree. 14 + 0.75 = **14.75** (north, so positive).", wrongs:[{v:14.45, tol:0.001, why:"Minutes are sixtieths, not hundredths. 45′ is 45 ÷ 60 = 0.75°."},{v:-14.75, tol:0.001, why:"The number is right, but north latitudes are positive. Negative means south."}]},
-    {id:"e2u21-l2-x6", after:5, type:"mcq", q:"A phone map shows **−22.91, −43.17**. What do the signs tell you?", options:[
-      {t:"The place is north of the equator and east of Greenwich", why:"Minus signs mean south and west, not north and east."},
-      {t:"The place is south of the equator and west of Greenwich", ok:true, why:"Right. The minus on the latitude means south, and the minus on the longitude means west. This point is in Rio de Janeiro, Brazil."},
-      {t:"The coordinates are wrong, because coordinates can’t be negative", why:"In decimal degrees, negative numbers are normal: they mean south or west."},
-      {t:"The first number is longitude and the second is latitude", why:"The usual order is latitude first."}]},
-    {id:"e2u21-l2-x7", type:"explain", q:"Explain why one degree of latitude is always about 111 km, but one degree of longitude is not.", size:"2–4 sentences", prompt:"Lines of latitude are…", model:"Lines of latitude (parallels) are evenly spaced from the equator to the poles, so each degree of latitude covers about the same distance, about 111 km (40,000 km ÷ 360). Lines of longitude (meridians) all meet at the poles. They are farthest apart at the equator, where a degree is about 111 km, and get closer together toward the poles, where the distance falls to zero.", points:["Says parallels are evenly spaced","Links 111 km to the Earth’s size divided by 360","Says meridians meet at the poles","Says a degree of longitude shrinks toward the poles"]}
-   ],
-   apply:{intro:"These tasks use a free map app or website. Choose any places you like; you never need to use or share your own location.",
-    tasks:[
-     {t:"Read five coordinates", how:["Choose five places in five different continents, such as a capital city, a mountain and an island.","In a map app, press and hold (or right-click) on each to see its coordinates.","Write each in decimal degrees and with N, S, E or W letters."], write:"Place 1… coordinates… N/S… E/W… Place 2…"},
-     {t:"Find the equator and the prime meridian", how:["On an online map, follow the equator. Name three countries it crosses on three continents.","Follow the prime meridian from the North Pole to the South Pole. Name three countries it crosses."], write:"Equator crosses… Prime meridian crosses…"},
-     {t:"Check the 111 km rule", how:["Find two places on roughly the same line of longitude, several degrees of latitude apart.","Estimate their distance with the 111 km rule.","Use the map’s measure-distance tool, if it has one, and compare."], write:"Places… latitudes… my estimate… map’s distance… difference…"}
-    ],
-    proof:"Five places with coordinates in two formats. Three countries on the equator and three on the prime meridian. One distance estimated from latitude and checked on a map."},
-   read:[{book:"hgeog", where:"Chapter 1 “Introduction to Geography”, section “Where in the World Am I?”", note:"Read it after this lesson. It explains meridians, parallels and the prime meridian, and introduces the International Date Line (Lesson 11)."}]
-  },
-  /* ===================== LESSON 3 · Relative location, site, situation and place ===================== */
-  {id:"e2u21-l3", title:"Relative location, site and situation, and place", minutes:75,
-   hook:{q:"Singapore has almost no farmland, no large rivers and no oil or metal ores of its own. Yet it became one of the busiest ports in the world. What is the main geographic reason?", options:["Its high mountains shelter the harbor from strong storms on the open ocean","Its position on the main sea route between the Indian Ocean and the South China Sea","Its cool, dry climate lets traders store goods in warehouses for a long time","It lies exactly on the equator, which gives it the calmest seas in the world"], answer:1, reveal:"**Its position on a main sea route.** Singapore is at the southern end of the Strait of Malacca, one of the world’s busiest shipping lanes between the Indian and Pacific Oceans. Ships pass close by, so it is an easy place to stop and trade. Geographers call this a place’s **situation**. This lesson explains situation, site and relative location."},
-   goals:[
-     "Describe a location in relative terms, using direction, distance and travel time",
-     "Tell a place’s site (its own physical features) from its situation (its position among other places)",
-     "Explain why a place’s situation can change over time",
-     "Describe what makes a place: its physical and human characteristics and the meanings people give it"
-   ],
-   learn:[
-    {h:"A canal moves the world", body:[
-      {lead:"On August 15, 1914, a cargo ship called the SS Ancon made the first official trip through the Panama Canal."},
-      "Before the canal, a ship sailing between the Atlantic and the Pacific had to go all the way around the southern tip of South America. The canal made that trip far shorter.",
-      "The United States built the canal after an earlier French attempt failed. Tens of thousands of workers did the hardest digging, most of them from the islands of the West Indies, especially Barbados. About 5,600 workers died from disease and accidents during the US construction years.",
-      "No port moved. But the canal changed how hundreds of ports were connected to each other. Some gained a route; others lost one.",
-      "Geographers call this a change of **situation**. This lesson explains situation, site and relative location, and comes back to the canal’s effects."
-    ]},
-    {h:"Relative location: where, compared with what?", body:[
-      {lead:"When you give a friend directions, you rarely use coordinates."},
-      "You say: “The clinic is two streets past the market, next to the school.” This is a [[relative-location|relative location]]: a position described in relation to other places. Relative location uses direction (north of, next to), distance (two streets, 40 km) or travel time (an hour by bus).",
-      "Relative location is often more useful than absolute location. A farmer cares less about the exact coordinates of a market than about how long it takes to reach it. A business owner cares whether a shop is near a bus stop. A government cares whether a hospital is close to the people who need it.",
-      "Relative location can also change while absolute location stays the same. A new bridge, railway or airport can bring a town “closer” to a city in travel time, even though neither has moved.",
-      {ex:"Two villages are each looking for the closest town market.\n\n- **Route A**: 60 km on a paved highway. Buses go about 80 km per hour.\n- **Route B**: 30 km on a mountain road. Buses go about 20 km per hour.\n\n**Step 1.** Time on route A: 60 ÷ 80 = 0.75 hours, which is **45 minutes**.\n**Step 2.** Time on route B: 30 ÷ 20 = 1.5 hours, which is **90 minutes**.\n\nThe market on route B is half as far in kilometers, but it takes twice as long to reach. For the people who travel, the farther market is “closer”.", label:"Example: distance or travel time?"},
-      {key:"Relative location describes a place by its connections to other places: direction, distance and travel time."}
-    ]},
-    {h:"Site: the ground a place is built on", body:[
-      "Geographers describe a settlement in two ways. The first is its [[geographic-site|site]]: the physical features of the land where it is, such as its height, slope, soil, water supply, climate and shelter.",
-      "Many old towns grew where the site offered something useful. It might be a hill that was easy to defend, or a spring of fresh water. It might be a place where a river was shallow enough to cross, or a harbor that protected boats from storms.",
-      "A site can also cause problems. Mexico City was built partly on the bed of a former lake. As water was pumped from the ground under it, parts of the city have sunk by several meters over the last century, which damages buildings and pipes. New Orleans, in the United States, is partly below sea level and has flooded many times.",
-      {fig:"<svg viewBox='0 0 340 300'><defs><marker id='e2u21-l3-a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path class='d-inkf' d='M0 0L10 5L0 10z'/></marker></defs><text x='170' y='22' text-anchor='middle'>Site and situation of one port town</text><circle class='d-sage' cx='170' cy='150' r='62' stroke-width='2'/><text x='170' y='126' text-anchor='middle'>SITE</text><text class='s' x='170' y='146' text-anchor='middle'>natural harbor</text><text class='s' x='170' y='162' text-anchor='middle'>fresh water</text><text class='s' x='170' y='178' text-anchor='middle'>low, flat land</text><path class='d-ink' d='M122 112L70 70' stroke-width='2' fill='none' marker-end='url(#e2u21-l3-a)'/><path class='d-ink' d='M218 112L270 70' stroke-width='2' fill='none' marker-end='url(#e2u21-l3-a)'/><path class='d-ink' d='M122 190L70 236' stroke-width='2' fill='none' marker-end='url(#e2u21-l3-a)'/><path class='d-ink' d='M218 190L270 236' stroke-width='2' fill='none' marker-end='url(#e2u21-l3-a)'/><rect class='d-gold' x='8' y='38' width='110' height='34' rx='8' stroke-width='1.5'/><text class='s' x='63' y='60' text-anchor='middle'>sea route</text><rect class='d-gold' x='222' y='38' width='110' height='34' rx='8' stroke-width='1.5'/><text class='s' x='277' y='60' text-anchor='middle'>capital city</text><rect class='d-gold' x='8' y='236' width='110' height='34' rx='8' stroke-width='1.5'/><text class='s' x='63' y='258' text-anchor='middle'>farm region</text><rect class='d-gold' x='222' y='236' width='110' height='34' rx='8' stroke-width='1.5'/><text class='s' x='277' y='258' text-anchor='middle'>railway</text><text class='s' x='170' y='292' text-anchor='middle'>The arrows and outer boxes are its SITUATION</text></svg>", alt:"A circle in the center labeled SITE lists natural harbor, fresh water and low, flat land. Four arrows lead out from it to four boxes: sea route, capital city, farm region and railway. A note says the arrows and outer boxes are its situation.", cap:"Site is what is inside the circle: the land itself. Situation is the arrows: how the place connects to other places."}
-    ]},
-    {h:"Situation: a place among other places", body:[
-      "The second way is a place’s [[geographic-situation|situation]]: its position in relation to other places, routes and resources. Situation is relative location used to explain why a place grew, or why it declined.",
-      "Singapore, in the hook, has a small site with few resources, but an excellent situation on a main sea route. Istanbul, in Türkiye, grew where land routes between Europe and Asia meet a sea route between the Black Sea and the Mediterranean. Panama’s cities grew beside a canal that links two oceans.",
-      "Situations change when routes change. Timbuktu, in today’s Mali, was a rich trading city for centuries. It was on routes where camel caravans carried salt, gold and books across the Sahara. From the 1400s, European ships began to trade along the West African coast. Much of the trade moved to the sea, and Timbuktu’s situation became less central. A Moroccan army also captured and looted the city in 1591.",
-      {h:"Valparaíso: a port that lost its route"},
-      "Valparaíso, in Chile, shows the other side of the Panama Canal. In the 1800s, ships between the Atlantic and the Pacific had to pass the southern tip of South America. Valparaíso was a major stop on that route, and it became one of the most important ports on the Pacific coast of South America.",
-      {table:[["","Before 1914","After 1914"],["Main sea route between the Atlantic and the Pacific","Around the southern tip of South America","Through the Panama Canal"],["Valparaíso’s situation","On the main route","Far from the main route"],["What happened","Merchants, banks and immigrants came, and the city grew up the hills above the harbor","Shipping and trade declined"]]},
-      "Its site did not change: the same bay and the same steep hills. Its situation did. Today it is still a working port, and its historic quarter has been a UNESCO World Heritage Site since 2003.",
-      {ex:"**Site of New Orleans:** low, flat, wet land, partly below sea level. Poor for building.\n**Situation of New Orleans:** near the mouth of the Mississippi River, which links much of the interior of the United States to the Gulf of Mexico. Excellent for trade.\n\n**Conclusion:** the city grew, and still matters, because its situation outweighs the problems of its site. The companion textbook uses this same example.", label:"Example: a poor site, a strong situation"},
-      {h:"Your turn 1"},
-      "Choose any city you know or have read about. In your notes, write one feature of its site and one feature of its situation. Which one better explains why the city grew?"
-    ]},
-    {h:"Place: more than a point on a map", body:[
-      "**A note on Your turn 1.** Most large cities grew mainly because of their situation, but site often explains where exactly the first buildings were.",
-      "A location says **where** something is. A [[place-geography|place]] is a location that has meaning. Geographers describe a place by two kinds of characteristics.",
-      {list:["**Physical characteristics**: landforms, climate, water, soils, plants and animals.","**Human characteristics**: the people who live there, their languages and religions, buildings, farms, roads, jobs, music, food and laws."]},
-      "Places also carry meanings and feelings. A market town can mean childhood to one person and a business trip to another. A river can be a source of water, a holy site and a border at the same time. This feeling of attachment is often called a [[sense-of-place|sense of place]].",
-      "Because people give places different meanings, they sometimes disagree about how a place should change. Should an old market be replaced by a shopping center? Should a valley be flooded for a dam? Geographers listen to the different groups involved and describe each view.",
-      {ex:"Two people describe the same river.\n\n**A farmer:** “The river is where I take water for my fields in the dry season. When it floods, it brings new soil.”\n**A visitor:** “The river is a beautiful place for a boat trip and photos at sunset.”\n\n**Physical characteristics** in both descriptions: water, floods, soil.\n**Human characteristics:** farming, tourism, boats.\n**Meanings:** for the farmer, the river is a livelihood; for the visitor, it is beauty and rest.\n\nIf a company plans to build a hotel on the bank, the two people may want different things. A geographer would record both views and ask who decides.", label:"Example: one river, two meanings"},
-      {tip:"Places are not fixed. Buildings, people and meanings change over time, and the same place can feel very different to a newcomer and to someone whose family has been there for generations."}
-    ]},
-    {h:"Near things and far things", body:[
-      "A simple idea links this lesson together. Places that are near each other usually have more in common, and more contact, than places that are far apart. People are more likely to shop, marry, trade and move between nearby places.",
-      "The geographer Waldo Tobler put it in one sentence, often called the **first law of geography**. “Everything is related to everything else, but near things are more related than distant things.” Here “near” can mean distance, travel time or cost. A city with a direct flight can be “nearer” than a village across a mountain range.",
-      "This is why relative location and situation matter so much. They describe how connected a place is, and connection shapes trade, ideas and movement."
-    ]},
-    {h:"Where you’ll see this", body:[
-      "Apps describe places mostly by relative location and situation.",
-      {list:["**Travel time, not coordinates.** Map apps say “25 min by bus”, not a latitude. That is relative location, measured in time.","**“Near me” searches.** A search for a pharmacy “near me” ranks places by distance or travel time from your phone’s position.","**Housing ads.** Listings often say “a short walk from the station”. They are selling situation as well as the home itself.","**Reviews and photos.** Reviews of a park or a market often describe its sense of place: how it feels, not only where it is.","**Shipping news.** When a canal or a strait is blocked, news maps show ships taking longer routes. That is situation changing in real time."]}
-    ]},
-    {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["Location and place mean the same thing.","Location is a position. Place is a location with physical and human characteristics, and meanings."],["Site and situation are the same.","Site is the land itself. Situation is how the place connects to other places."],["Shorter distance always means easier to reach.","Travel time and cost often matter more than kilometers."],["A good site is the main reason cities grow.","Many great cities have difficult sites but strong situations."]]}
-    ]},
-    {h:"Key terms", body:[
-      {terms:["relative-location","geographic-site","geographic-situation","place-geography","sense-of-place"]}
-    ]}
-   ],
-   try:[
-    {id:"e2u21-l3-x1", after:1, type:"number", q:"A health worker can reach Clinic X by a 45 km paved road at **60 km/h**, or Clinic Y by a 15 km dirt track at **10 km/h**. How many **minutes** longer does the trip to Clinic Y take?", answer:45, tol:0, unit:"minutes", why:"Clinic X: 45 ÷ 60 = 0.75 hours = 45 minutes. Clinic Y: 15 ÷ 10 = 1.5 hours = 90 minutes. Difference: 90 − 45 = **45 minutes** longer.", wrongs:[{v:30, tol:0, why:"30 is the difference in kilometers (45 − 15), not in minutes. Work out each travel time first."},{v:-45, tol:0, why:"Clinic Y takes longer, not shorter, so the answer is a positive 45."},{v:90, tol:0, why:"90 minutes is the whole trip to Clinic Y. The question asks how much longer it is than the trip to Clinic X."}]},
-    {id:"e2u21-l3-x2", after:3, type:"sort", q:"Is each description about a town’s **site** or its **situation**?", buckets:["Site","Situation"], items:[
-      {t:"It is built on a hill above a river", b:0, why:"The hill and river are features of the land itself."},
-      {t:"It is where two trade routes cross", b:1, why:"Routes link it to other places, so this is situation."},
-      {t:"Its soil is sandy and drains quickly", b:0, why:"Soil is a physical feature of the site."},
-      {t:"It is a two-hour train ride from the capital", b:1, why:"Its connection to another place is situation."},
-      {t:"It has a deep natural harbor", b:0, why:"The harbor is part of the physical site."},
-      {t:"It is the nearest port for three inland countries", b:1, why:"Its position among other places is situation."}]},
-    {id:"e2u21-l3-x3", after:3, type:"mcq", q:"For centuries, a desert trading city was rich. Then trade moved to new sea routes along the coast, and the city became less important. What changed?", options:[
-      {t:"Its site, because the desert moved", why:"Nothing in the text says the land itself changed. The routes changed."},
-      {t:"Its absolute location", why:"The city didn’t move, so its coordinates stayed the same."},
-      {t:"Its situation, because its trade routes moved", ok:true, why:"Right. Situation depends on connections, and the main trade connections moved to the coast. This is what happened to Timbuktu."},
-      {t:"Its sense of place, because people stopped liking the city and its old buildings", why:"Feelings may have changed too, but the cause described here is a change in routes."}]},
-    {id:"e2u21-l3-x4", after:4, type:"sort", q:"Is each feature of a place a **physical** or a **human** characteristic?", buckets:["Physical","Human"], items:[
-      {t:"A dry season from June to October", b:0, why:"Climate is physical."},
-      {t:"Most people speak two languages", b:1, why:"Language is human."},
-      {t:"Volcanic soil", b:0, why:"Soil is physical."},
-      {t:"A weekly music festival", b:1, why:"Culture and events are human."},
-      {t:"A railway station built in 1910", b:1, why:"Buildings and transport are human."}]},
-    {id:"e2u21-l3-x5", after:5, type:"spot", q:"A tourism website describes a town. Tap each sentence that **mixes up** the lesson’s ideas.", ask:"mixed up", parts:[
-      {t:"The town’s site is a sheltered bay with fresh springs.", flag:false, why:"Correct use: physical features of the land are its site."},
-      " ",
-      {t:"Its situation is its warm climate.", flag:true, why:"Climate is a feature of the site, not its connection to other places."},
-      " ",
-      {t:"It is three hours by ferry from the regional capital.", flag:false, why:"Correct: a relative location given in travel time."},
-      " ",
-      {t:"Its absolute location changed when the new airport opened.", flag:true, why:"An airport changes its relative location and situation. Its coordinates stay the same."},
-      " ",
-      {t:"Fishing families have lived here for generations and feel strongly about the harbor.", flag:false, why:"Correct: this is a sense of place."}]},
-    {id:"e2u21-l3-x6", type:"explain", q:"Using the ideas of site and situation, explain why a city can stay important even when its land is a poor place to build.", size:"3–4 sentences", prompt:"A city’s site is… but its situation…", model:"A city’s site is the land it is built on, and a poor site, such as low, wet ground, makes building harder and can cause floods. But a city’s situation is its position among other places and routes. If it is on a major river, coast or trade route, it connects many places, so trade and jobs keep coming. New Orleans and Singapore show that a strong situation can outweigh a difficult or small site.", points:["Defines site as the land itself","Defines situation as connections to other places","Explains that strong connections bring trade","Gives an example"]}
-   ],
-   apply:{intro:"These tasks help you describe places like a geographer. Use any places you like; you don’t need to write about where you live.",
-    tasks:[
-     {t:"Site and situation of a city", how:["Choose a city on another continent from the one you know best.","Look at it on an online map. Switch between the map view and the satellite view.","Note two features of its site and two features of its situation.","Write one sentence on why it grew where it did."], write:"City… site 1… site 2… situation 1… situation 2… why it grew there…"},
-     {t:"Distance or time?", how:["On an online map, pick a starting point and two destinations that are about the same distance away.","Ask the map for travel times by car or public transport to each.","Write which is “closer” in time, and why."], write:"Start… destination A km and time… destination B km and time… reason…"},
-     {t:"A place’s meanings", how:["Think of one place that matters to many people: a market, a river, a square, a mountain.","Write its physical and human characteristics.","Write two different meanings it might have for two different groups of people."], write:"Place… physical… human… meaning for group 1… meaning for group 2…"}
-    ],
-    proof:"A city described by its site and its situation. Two destinations compared in kilometers and in travel time. One place with its characteristics and two meanings."},
-   read:[{book:"hgeog", where:"Chapter 1 “Introduction to Geography”, section “How Do I Describe Where I Am?” (the first part, on site and situation)", note:"Read it after this lesson. It explains site and situation with the example of New Orleans."}]
-  },
-  /* ===================== LESSON 4 · Regions ===================== */
-  {id:"e2u21-l4", title:"Regions: formal, functional and perceptual", minutes:75,
-   hook:{q:"Ask ten people to draw the edges of “the Middle East” on a blank map. What usually happens?", options:["Everyone draws exactly the same line, because the region appears on every world map","Nobody can draw anything, because the name never appears on a printed map","They all copy the official borders that the United Nations set for the region","They draw different lines, because the region has no single official border"], answer:3, reveal:"**They draw different lines.** Some include Egypt, some include Türkiye or Iran, and some include Afghanistan or the countries of North Africa. The name itself comes from a European view of the world, since the region is “middle” and “east” only when seen from Europe. Regions like this one exist in people’s minds as much as on the ground. This lesson explains the three main kinds of region."},
-   goals:[
-     "Define a region as an area that shares something that makes it a unit",
-     "Tell the three kinds of region apart, with examples from several continents",
-     "Explain why region borders are often fuzzy and disputed",
-     "Explain that regions are drawn by people for a purpose"
-   ],
-   learn:[
-    {h:"The night the lights went out", body:[
-      {lead:"Just after 4:10 p.m. on August 14, 2003, the power failed across a huge area of North America."},
-      "About 55 million people in eight US states and the Canadian province of Ontario lost electricity. New York, Detroit and Toronto went dark. Trains and traffic lights stopped, and many people walked home.",
-      "A joint US–Canada task force later investigated. It found that the failure started in northern Ohio. Power lines run by the company FirstEnergy sagged into trees that had not been cut back. An alarm system in the company’s control room had also failed, so operators did not see the problem in time.",
-      "The blackout did not follow any border on a political map. It followed the power grid: an area linked by wires to the same power stations.",
-      "Geographers call an area held together by links like these a **functional region**. This lesson explains it, and two other kinds of region."
-    ]},
-    {h:"Why geographers divide the world", body:[
-      {lead:"The world is too large and too varied to study all at once."},
-      "So geographers divide it into **regions**. A [[region-geography|region]] is an area that has something in common, something that makes it a unit and sets it apart from the areas around it. The companion textbook calls it “an area that shares some sort of common characteristic that binds the area into a whole.”",
-      "Regions help us simplify. Instead of describing 10,000 villages one by one, we can describe a rice-growing region or a dry region. They also help us compare: how is one region different from another, and why?",
-      "But a region is always a choice. Someone decides which feature matters and where to draw the line. Different choices give different regions. Geographers usually describe three kinds.",
-      {key:"A region is an area grouped together because it shares a feature. People choose the feature and draw the line."}
-    ]},
-    {h:"Formal regions: the same throughout", body:[
-      "A [[formal-region|formal region]] is an area where one or more features are the same, or nearly the same, everywhere inside it. Formal regions are sometimes called uniform regions.",
-      "The shared feature can be physical, such as climate, rainfall, soil or vegetation. Or it can be human, such as a language, a crop, a religion or a government.",
-      {list:["**The Sahel**: a long, fairly dry belt of grassland south of the Sahara. It runs from Senegal to Sudan and Eritrea, and is defined by its rainfall.","**A country or a province**: everyone inside is under the same government and laws.","**A language region**: for example, the areas of East Africa where Swahili is widely spoken.","**A farming region**: such as the wheat-growing Prairies of western Canada."]},
-      "Formal regions usually have a center where the feature is strongest and edges where it fades. Rainfall doesn’t stop at a line. So the border of a physical formal region is often a **zone** of change, not a sharp line, even if a map draws it as one. The exception is political regions such as countries, whose borders are fixed by law.",
-      {ex:"A geographer wants to map a “dry region” in a country. She chooses a rule: places that get less than 400 mm of rain a year.\n\n**Step 1.** Collect rainfall averages from weather stations.\n**Step 2.** Mark every station under 400 mm.\n**Step 3.** Draw a line around the marked area.\n\nIf she had chosen 500 mm, the region would be larger. The region is real, but its exact border depends on the rule she chose.", label:"Example: drawing a formal region"}
-    ]},
-    {h:"Functional regions: linked to a center", body:[
-      "A [[functional-region|functional region]] is an area organized around a center, or **node**, by some activity. People, goods, signals or money flow between the node and the places around it. These regions are also called nodal regions.",
-      {list:["**A city’s commuter area**: the towns from which people travel each day to work in the city, such as the towns around Johannesburg or São Paulo.","**A newspaper’s or radio station’s area**: where its papers are delivered or its signal reaches.","**A hospital’s catchment area**: the area whose patients it serves.","**An airline hub**: Dubai or Addis Ababa connects flights from many cities on several continents."]},
-      "A functional region is defined by **connection**, not by sameness. The places inside it can be very different: a rich suburb and a poor village can both send workers to the same city. Its strength usually falls with distance from the node. Near the city, most people commute there; farther away, fewer do.",
-      "The 2003 blackout showed a functional region very clearly. People on both sides of the US–Canada border lost power together, because they were linked to the same grid.",
-      {fig:"<svg viewBox='0 0 340 420'><text x='170' y='20' text-anchor='middle'>Three kinds of region</text><rect class='d-panel' x='8' y='30' width='324' height='118' rx='10' stroke-width='1.5'/><text x='20' y='52'>Formal</text><text class='s' x='20' y='72'>same feature</text><text class='s' x='20' y='88'>throughout</text><rect class='d-sage' x='170' y='44' width='150' height='90' rx='6' stroke-width='1.5'/><text class='s' x='245' y='86' text-anchor='middle'>rain under</text><text class='s' x='245' y='102' text-anchor='middle'>400 mm</text><rect class='d-panel' x='8' y='156' width='324' height='128' rx='10' stroke-width='1.5'/><text x='20' y='178'>Functional</text><text class='s' x='20' y='198'>linked to</text><text class='s' x='20' y='214'>a node</text><circle class='d-gold' cx='245' cy='220' r='16' stroke-width='2'/><text class='s' x='245' y='225' text-anchor='middle'>city</text><path class='d-ink' d='M185 176L231 210M305 176L259 210M185 264L231 230M305 264L259 230M245 166L245 202' stroke-width='1.5' fill='none'/><circle class='d-softf' cx='185' cy='176' r='6'/><circle class='d-softf' cx='305' cy='176' r='6'/><circle class='d-softf' cx='185' cy='264' r='6'/><circle class='d-softf' cx='305' cy='264' r='6'/><circle class='d-softf' cx='245' cy='166' r='6'/><rect class='d-panel' x='8' y='292' width='324' height='118' rx='10' stroke-width='1.5'/><text x='20' y='314'>Perceptual</text><text class='s' x='20' y='334'>edges differ from</text><text class='s' x='20' y='350'>person to person</text><path class='d-rose' d='M180 320C220 304 300 312 318 340C330 370 290 398 240 396C196 394 168 370 180 320Z' stroke-width='1.5' fill-opacity='0.3'/><path class='d-ink' d='M196 330C236 318 290 326 300 350C306 372 270 386 236 382C206 378 188 360 196 330Z' stroke-width='1.5' fill='none' stroke-dasharray='5 4'/><path class='d-ink' d='M170 340C200 300 310 300 326 336' stroke-width='1.5' fill='none' stroke-dasharray='2 4'/></svg>", alt:"Three panels. Formal: a solid shaded block labeled rain under 400 mm, the same feature throughout. Functional: a city in the middle with lines to five surrounding dots, linked to a node. Perceptual: several overlapping outlines drawn in different line styles, showing that the edges differ from person to person.", cap:"Formal regions share a feature. Functional regions share a connection to a node. Perceptual regions share a name, but people draw their edges differently."}
-    ]},
-    {h:"Perceptual regions: in people’s minds", body:[
-      "A [[perceptual-region|perceptual region]] exists because people believe it exists and share a name and an image of it. Its edges are not measured; they depend on who you ask. Perceptual regions are also called **vernacular** regions. “Vernacular” means “in everyday speech”.",
-      {list:["**“The Middle East”**, as in the hook. People and governments include different countries in it.","**“The Outback”** in Australia: the dry, thinly populated interior. Australians agree it exists but not where it starts.","**“The Global South”**: a name for poorer and middle-income countries. Many are in the Southern Hemisphere, but many are north of the equator."]},
-      "Perceptual regions come from people’s [[mental-map|mental maps]]: the pictures of places that each person carries in their head. Lesson 10 looks at mental maps more closely.",
-      "Many region names also carry a viewpoint. “Middle East” and “Far East” describe places by their distance from Europe. Some writers prefer “West Asia” or “Southwest Asia and North Africa”. Neither choice is simply right or wrong. Geographers note who uses each name, and why.",
-      {h:"Where the name “Middle East” came from"},
-      "The name in the hook has a history. Older uses exist, but historians often trace its spread to one magazine article.",
-      {table:[["",""],["Who","Alfred Thayer Mahan, a US naval officer who wrote about sea power"],["When and where","In September 1902, in an article titled “The Persian Gulf and International Relations”, in the London magazine *National Review*"],["What he meant","Roughly the area between Arabia and India, centered on the Persian Gulf, which mattered for Britain’s sea route to India"],["What happened next","Newspapers and governments took up the name, and over the 1900s it came to cover more and more countries"]]},
-      "So the name began as one writer’s view from the outside, about ships and empires. That is typical of perceptual regions: someone names them for a purpose, and the name spreads.",
-      {h:"Your turn 1"},
-      "Think of a regional name that people use where you grew up or in the news, such as “the north”, “the coast” or “downtown”. In your notes, write where you think its edges are. Would everyone agree?"
-    ]},
-    {h:"One place, many regions", body:[
-      "**A note on Your turn 1.** Almost always, people disagree a little about the edges. That is what makes a perceptual region.",
-      "Any place belongs to many regions at once. Take a farming town in northern Nigeria. It is in a formal region (the Sahel, by rainfall) and a political region (a Nigerian state). It is also in a functional region (the market area of the nearest city) and in perceptual regions (“West Africa”, “the North”). Which region matters depends on the question you ask.",
-      "Statistics are often published for regions too. A health report may give one figure for “East Africa” and another for “the Horn of Africa”. Different organizations put different countries in each group, so two reports can disagree simply because their regions differ. Before you compare two regional figures, check which places each region includes.",
+    {h:"What the field studies", body:[
+      "**Answer to Your turn 1.** (a) Thailand, Senegal and Sri Lanka. (b) Senegal’s government cut its import tax on rice. (Thailand’s exporters also asked their own government to act.) (c) Families in Senegal pay more for rice, at least until the tax cut brings prices down. One storm in one country reached markets in another continent.",
+      "Textbooks use a small spelling trick. **international relations**, in small letters, means the relations themselves: dealings between states, organizations and people across borders. **International Relations**, with capitals, or **IR** for short, is the academic field that studies them. As the E-IR textbook puts it, IR does not describe events; it tries to understand them.",
+      "So [[international-relations|International Relations]] is the study of how states and other actors deal with each other across borders. It asks why they fight, why they cooperate, how they trade, and who wins and loses. One of its main topics is a country’s [[foreign-policy|foreign policy]]. That means the goals its government has toward the outside world, and what it does to reach them.",
+      "The field asks big questions that every generation has to answer again:",
+      {table:[["Big question","An example"],["Why do wars start, and how do they end?","Why did Europe’s great powers go to war in 1914?"],["Why do states cooperate when no one can force them to?","How did almost every country agree to protect the ozone layer?"],["Who gains from the world economy?","Why do some countries export raw materials while others sell finished goods?"],["Whose rights are protected, and by whom?","When, if ever, may outsiders act inside a state to stop mass killing?"],["How is power shifting?","What happens when a rising country catches up with a leading one?"]]},
+      "Over time the field has widened. Early IR looked almost only at war, peace and diplomacy between governments. Today it also studies trade and money, the environment, [[migration]], health, human rights, technology and culture. And it looks at many actors besides states: international organizations, companies, campaign groups, armed groups, cities and individuals. You will meet all of these in this unit.",
+      {key:"IR is the study of relations across borders: conflict and cooperation, [[power]] and wealth, rules and rights, between states and many other actors."},
       {h:"Your turn 2"},
-      "Choose one town or city anywhere in the world. In your notes, name one formal, one functional and one perceptual region it belongs to.",
-      {ex:"A city government publishes data for the city itself: the area inside its official border. A researcher wants to study the city’s **functional** region.\n\n**Step 1.** Use census data on where people live and where they work.\n**Step 2.** Mark every nearby town where at least a quarter of workers travel to the city each day.\n**Step 3.** Draw a line around the city and those towns.\n\nThe result is often much larger than the city’s official area. Many people who work in the city live outside it. So a statistic for the “city” can mean two different areas. Before you compare two cities, check which kind of region each statistic uses.", label:"Example: the city, or the city region?"},
-      {table:[["Kind of region","What makes it a unit","Border"],["Formal","A shared feature","Often a zone of change; sharp for countries"],["Functional","Links to a node","Fades with distance from the node"],["Perceptual","A shared name and image","Different for different people"]]}
+      "Each headline below fits one big question from the table. In your notes, write the headline number and the big question it fits best. The answers are at the start of the next part.",
+      {ol:[
+        "“Ceasefire agreed after three months of border fighting”",
+        "“Coffee farmers earn less than 10% of the price of a cup sold abroad, report says”",
+        "“Rival powers race to build the fastest computer chips”",
+        "“Twenty countries agree to share data on bird flu”"
+      ]}
+    ]},
+    {h:"IR and its neighbors", body:[
+      "**Answers to Your turn 2.** (1) Why do wars start, and how do they end? (2) Who gains from the world economy? (3) How is power shifting? (4) Why do states cooperate when no one can force them to? Some headlines touch two questions. For example, a race for chips is also about the world economy. That is normal: the questions overlap.",
+      "IR borrows from many other subjects, which is one reason it can feel big at first. History gives it cases. Law gives it treaties and courts. Economics gives it trade and money. Sociology and anthropology give it identity, culture and [[norm|norms]]. Geography gives it territory and resources.",
+      "Inside political science, IR’s closest neighbor is **[[comparative-politics|comparative politics]]**. It compares what happens *inside* different countries: elections, parties, courts and the basic laws that set up each government. IR looks mostly at what happens *between* them.",
+      "The line is blurry, and that blur is useful. A country’s election can change its foreign policy. A war abroad can change who wins an election at home. Many researchers work on both sides of the line.",
+      {table:[["Question","Mostly"],["Why do some democracies have two big parties and others have ten?","Comparative politics"],["Why did these two countries sign a river-sharing treaty?","IR"],["How did a war abroad change who won the election at home?","Both"]]},
+      {h:"Your turn 3"},
+      "In your notes, label each question **IR** or **comparative politics**, with one reason each. The answers are at the start of the next part.",
+      {ol:[
+        "Why do women hold more seats in some parliaments than in others?",
+        "Why did several Southeast Asian states form a regional organization?",
+        "How do the courts of Kenya and South Africa check the power of presidents?",
+        "Why do some countries give much more aid to poorer countries than others do?"
+      ]}
+    ]},
+    {h:"Explaining questions and judging questions", body:[
+      "**Answers to Your turn 3.** (1) Comparative politics: it compares parliaments inside countries. (2) IR: states working together across borders. (3) Comparative politics: courts and presidents inside two countries. (4) Mostly IR: aid is part of a country’s foreign policy toward other countries. (A researcher might also study the politics at home that drives it, which is where the two fields meet.)",
+      "IR asks two kinds of questions, and it helps to keep them apart.",
+      {list:[
+        "**Explaining** questions ask what happens and why. “Why did these two countries sign a trade deal?” Evidence can test the answer: documents, data, interviews.",
+        "**Judging** questions, also called **normative** questions, ask what *should* happen. “Is it right to put economic sanctions on a country whose people are already poor?” The answer depends on values as well as evidence."
+      ]},
+      "Both kinds belong in IR. Good analysis says clearly which kind of question it is answering. Trouble starts when a judgment is dressed up as a fact (“sanctions never work, so they are wrong”). Here a factual claim and a value claim are mixed in one sentence.",
+      {ex:"Headline: “Country A stops buying gas from Country B.”\n\nExplaining question: Why did Country A stop buying gas from B now, and not five years ago? (Evidence: government statements, trade data, events between the two.)\n\nJudging question: Should Country A have stopped, if it means higher heating bills for poor families? (Values: safety, fairness, loyalty to allies, the cost to ordinary people.)", label:"Example: two questions about one headline"},
+      {tip:"A quick test for any IR claim: is it telling me **what is**? If so, can I check the evidence? Or is it telling me **what ought to be**? If so, what values is it based on?"}
     ]},
     {h:"Common misconceptions", body:[
-      "**A note on Your turn 2.** A large city often gives clear answers: its country or province (formal), its commuter area (functional) and a regional name such as “the coast” or “the south” (perceptual).",
-      {table:[["Misconception","Closer to the truth"],["Regions are natural facts with fixed borders.","Regions are drawn by people, using a feature they chose. Different rules give different regions."],["Everything inside a functional region is similar.","Functional regions are defined by links to a node. The places inside can be very different."],["Perceptual regions are not real, so they don’t matter.","They shape how people think, travel, vote and invest, so they have real effects."],["A place belongs to only one region.","Every place belongs to many regions at the same time."]]}
+      {table:[["Misconception","Closer to the truth"],["IR is only about wars.","War and peace matter, but IR also studies trade, health, climate, migration, rights and technology."],["IR is only about governments.","States are central. But companies, organizations, campaign groups, cities and individuals also act across borders."],["IR predicts the news.","IR explains patterns and offers tools for thinking. Like most social sciences, it is weak at forecasting single events."],["IR is just opinions about foreign policy.","IR uses evidence: archives, data, interviews and careful comparison. It also has judging debates, which it labels as such."]]}
     ]},
-    {h:"Where you’ll see this", body:[
-      "Apps and online services divide the world into regions all the time.",
-      {table:[["What you see","Kind of region"],["“This video is not available in your region”","**Formal**: usually a country, where one set of laws or licenses applies"],["A delivery app’s service area","**Functional**: the area a shop or its riders can reach from a center"],["A phone network’s coverage map","**Functional**: the area each tower’s signal reaches"],["Prices in an app store","**Formal**: set country by country, so the same app can cost different amounts"],["A weather warning for “the coast” or “the north”","Often a **formal** region set by the weather service, described with **perceptual** names"]]}
+    {h:"What this unit covers", body:[
+      "IR gives you a set of questions to ask whenever the wider world touches your life. Who made this rule? Why did these governments agree, or fail to agree? Who gains and who pays? Whose voices are missing from the story?",
+      "The rest of this unit builds the basic toolkit, one idea per lesson:",
+      {ol:[
+        "Where the field came from, and who its usual story leaves out",
+        "What a state is ({{the-state}})",
+        "Sovereignty, and the story of 1648 ({{sovereignty}})",
+        "Nations, nationalism and self-determination",
+        "Anarchy: order without a world government ({{anarchy-ir}})",
+        "The many actors besides states ({{non-state-actors}})",
+        "Levels of analysis: three ways to explain one event ({{levels-of-analysis}})",
+        "Three lessons of history, from empires to today ({{modern-international-system}})"
+      ]},
+      "Unit 22 then adds the big theories. Unit 23 covers organizations, law and the world economy. Unit 24 covers war, peace and shared problems."
     ]},
     {h:"Key terms", body:[
-      {terms:["region-geography","formal-region","functional-region","perceptual-region","mental-map"]}
+      "Here are the main terms from this lesson, with short definitions. Tap a term to open its full glossary entry.",
+      {terms:["international-relations","foreign-policy","comparative-politics"]}
     ]}
    ],
    try:[
-    {id:"e2u21-l4-x1", after:2, type:"mcq", q:"Two researchers map a “grassland region” in the same country. One uses satellite images of plants; the other uses rainfall records. Their maps don’t match exactly. Why?", options:[
-      {t:"One of them must have made a mistake", why:"Not necessarily. Different rules give different borders, even when both are done carefully."},
-      {t:"Grassland regions can’t be mapped", why:"They can. They just have zones of change at their edges."},
-      {t:"Different rules draw the border in different places", ok:true, why:"Right. A formal region’s border depends on the feature and the threshold chosen."},
-      {t:"Only the government can define a region, so researchers’ maps never match each other", why:"Governments define political regions, but anyone can define a formal region with a clear rule."}]},
-    {id:"e2u21-l4-x2", after:4, type:"sort", q:"Sort each example into the **kind of region** it is.", buckets:["Formal","Functional","Perceptual"], items:[
-      {t:"The area where a pizza shop delivers", b:1, why:"It is organized around the shop, its node."},
-      {t:"The area where average yearly rain is under 250 mm", b:0, why:"It is defined by one shared feature."},
-      {t:"“The Outback” in Australia", b:2, why:"People agree it exists but draw its edges differently."},
-      {t:"A province of Argentina", b:0, why:"Everyone inside shares the same provincial government."},
-      {t:"The towns whose workers commute to Nairobi", b:1, why:"They are linked to the city by daily travel."},
-      {t:"“The Far East”", b:2, why:"A name based on a viewpoint, with no agreed edges."}]},
-    {id:"e2u21-l4-x3", after:3, type:"number", q:"A planner surveys 2,400 workers in a town. **780** of them commute to a nearby city each day. What **percentage** commute to the city?", answer:32.5, tol:0.1, unit:"%", why:"780 ÷ 2,400 = 0.325. Multiply by 100: **32.5%**. A planner might use a share like this to decide whether the town is part of the city’s functional region.", wrongs:[{v:0.325, tol:0.001, why:"This is the share as a decimal. Multiply by 100 to get a percentage."},{v:307.7, tol:0.5, why:"This divides the wrong way (2,400 ÷ 780). Divide the part (780) by the whole (2,400)."}]},
-    {id:"e2u21-l4-x4", after:4, type:"mcq", q:"Why do some writers prefer “West Asia” to “Middle East”?", options:[
-      {t:"Because “Middle East” is a newer term", why:"“Middle East” has been used for more than a century. The objection is about viewpoint, not age."},
-      {t:"Because the United Nations has banned “Middle East” in all of its official documents", why:"There is no such ban. Both names are widely used."},
-      {t:"Because “West Asia” has an exact legal border", why:"“West Asia” is also drawn differently by different people."},
-      {t:"It names the region from Europe’s viewpoint", ok:true, why:"Right. The region is “middle” and “east” only from a European viewpoint. “West Asia” names it by its own continent."}]},
-    {id:"e2u21-l4-x5", after:5, type:"match", q:"A fishing town on the coast of Ghana belongs to many regions. Match each region to its kind.", pairs:[
-      ["Ghana’s Central Region (a province)","Formal (political)","Everyone inside shares one regional government."],
-      ["The area that sells its fish at one big city market","Functional","It is linked to the market, its node."],
-      ["“West Africa”, as people use it in conversation","Perceptual","People share the name but not exact edges."],
-      ["The coastal zone with a tropical wet-and-dry climate","Formal (physical)","It is defined by a shared climate."]]},
-    {id:"e2u21-l4-x6", type:"explain", q:"Explain the difference between a formal region and a functional region, with one example of each from any part of the world.", size:"3–4 sentences", prompt:"A formal region is…", model:"A formal region is an area where a chosen feature is the same throughout, such as the Sahel, defined by its semi-dry climate and grassland. A functional region is an area linked to a central node by some activity, such as the towns whose workers commute to São Paulo each day. The places in a functional region can be very different from each other; what they share is the connection, not a feature. A functional region usually gets weaker with distance from the node.", points:["Defines formal region as sameness of a feature","Defines functional region as links to a node","Gives one correct example of each","Notes that functional regions are about connection, not sameness"]}
+    {id:"e2u21-l1-x1", after:0, type:"sort", q:"Does each situation cross borders (an international relations matter), or does it stay within one country?", buckets:["Crosses borders","Stays within one country"], items:[
+      {t:"Two countries agree how to share the water of a river that flows through both.", b:0, why:"Two governments negotiating over a shared resource is a classic international relations matter."},
+      {t:"A town council changes its bus schedule.", b:1, why:"One local authority decides a local service. No other country is involved."},
+      {t:"A phone maker buys chips from three countries and assembles them in a fourth.", b:0, why:"A company moves goods across several borders under trade rules. It is a business, but it is also international."},
+      {t:"A national parliament moves the start of the school year by a week.", b:1, why:"A domestic decision about a domestic institution. Nothing here involves another country."},
+      {t:"A new virus spreads from one country to dozens of others within weeks.", b:0, why:"Disease that crosses borders raises questions about cooperation, travel rules and world health bodies."},
+      {t:"A government puts a tax on steel imported from abroad.", b:0, why:"The decision is made at home, but it targets goods from other countries and can start a trade dispute. That makes it international."}
+    ]},
+    {id:"e2u21-l1-x3", after:0, type:"match", q:"Match each everyday thing to the international link behind it.", pairs:[
+      ["A passport any border officer can read","A shared format agreed through a UN aviation agency (ICAO)","Governments agreed common passport standards so travel documents work everywhere."],
+      ["A package mailed overseas","A postal treaty dating from 1874 (the Universal Postal Union)","The UPU lets mail move between almost all countries under shared rules."],
+      ["A phone in your pocket","Parts made in several countries, traded under agreements","Global supply chains depend on trade rules between states."],
+      ["Bread costing more after a harvest fails abroad","World markets for grain","A shortage in one exporting region can push up prices far away."]
+    ]},
+    {id:"e2u21-l1-x2", after:1, type:"mcq", q:"Kenji writes: “I want to study International Relations so I can find out what happened at yesterday’s summit.” Which reply best describes the field?", options:[
+      {t:"IR is less about reporting events and more about explaining them.", ok:true, why:"Right. IR asks why the summit happened, why states agreed or didn’t, and who gains. As the E-IR textbook puts it, IR doesn’t describe events; it seeks to understand them. Journalism reports; IR explains patterns."},
+      {t:"That’s exactly it: IR is the study of the latest international news.", why:"News is raw material for IR, but the field is about explaining patterns and causes, not keeping up with headlines."},
+      {t:"IR only studies events before 1945, so yesterday’s summit isn’t part of it.", why:"IR studies the past and the present. Recent events are very much part of it."},
+      {t:"IR is the training course for diplomats, so only diplomats need to know about summits.", why:"Diplomats may study IR, but IR is an academic field for anyone who wants to understand world politics."}
+    ]},
+    {id:"e2u21-l1-x9", after:2, type:"sort", q:"Is each research question mostly about **IR** (between countries) or mostly about **comparative politics** (inside countries, compared)?", buckets:["Mostly IR","Mostly comparative politics"], items:[
+      {t:"Why do some countries have presidents and others prime ministers?", b:1, why:"It compares how governments are organized inside countries."},
+      {t:"Why did three neighboring states sign a treaty to share electricity?", b:0, why:"States making an agreement across borders is IR’s main territory."},
+      {t:"Why is voter turnout higher in some democracies than in others?", b:1, why:"Turnout happens inside each country; comparing it across countries is comparative politics."},
+      {t:"Why do small states often join regional organizations?", b:0, why:"Joining an organization of states is about relations between states."},
+      {t:"How did one country’s new tariffs change its trade with its neighbors?", b:0, why:"Trade between countries, and how one state’s choices affect others, is IR."},
+      {t:"How do the courts of Brazil and India protect free speech?", b:1, why:"It compares institutions inside two countries."}
+    ]},
+    {id:"e2u21-l1-x7", after:3, type:"mcq", q:"Which question is a **normative** (judging) question rather than an explaining one?", options:[
+      {t:"Should rich countries cancel the debts of the poorest countries?", ok:true, why:"Right. “Should” asks what ought to happen, which depends on values as well as evidence."},
+      {t:"Why did trade between these two countries double after their agreement?", why:"This asks for an explanation of what happened, which evidence can test."},
+      {t:"How many countries attended the conference?", why:"This is a factual question with a checkable answer."},
+      {t:"Which countries voted for the resolution, and what did they have in common?", why:"This asks for a description and an explanation of a pattern, not a judgment."}
+    ]},
+    {id:"e2u21-l1-x8", after:4, type:"explain", q:"Choose an ordinary cup of coffee. Explain how it connects to international relations, and what questions the field of IR would ask about it.", size:"3–5 sentences", model:"The beans may be grown in one country, roasted in another and sold in a third. Every border they cross has rules, such as import taxes, safety standards and trade agreements, that governments negotiated. The price can rise after a drought, a war or a trade dispute far away. IR, the field, asks questions about this: who made these rules, why governments agreed or failed to agree, and who gains and who pays along the way. The actors include states, but also companies, organizations and campaign groups.", points:["Traces the coffee across more than one border", "Names rules made between governments, such as taxes or trade agreements", "Shows how distant events can change the price", "Asks an IR question, such as who made the rules or who gains and who pays"]}
    ],
-   apply:{intro:"These tasks help you see regions in maps and in everyday speech. Use any places you like.",
+   apply:{
+    intro:"Start noticing international relations around you. Nothing here needs an account or costs money. Keep your notes private unless you choose to share them.",
     tasks:[
-     {t:"Three regions for one place", how:["Choose a town or city anywhere in the world.","Find one formal region, one functional region and one perceptual region it belongs to.","For each, write the feature, the node or the name that defines it."], write:"Place… formal region and its feature… functional region and its node… perceptual region and its name…"},
-     {t:"Compare two maps of one region", how:["Search for two maps of the same named region, for example “map of the Middle East” or “map of Central Asia”, from two different publishers.","List the countries or areas that one map includes and the other leaves out."], write:"Region… map 1 by… map 2 by… included in one but not the other…"},
-     {t:"A region name with a viewpoint", how:["Find a region name that describes a place from somewhere else (for example “Far East”, “Near East”, “the New World”).","Write from where it makes sense, and one other name used for the same area."], write:"Name… seen from… other name…"}
+     {t:"One news story, all its links", how:[
+       "Open any news source you trust and find one story that involves more than one country.",
+       "Write the headline in your own words.",
+       "List who is involved: governments, organizations, companies and people.",
+       "Write one way the story could affect ordinary people somewhere."
+     ], write:"The story… Who is involved… How it might affect everyday life…"},
+     {t:"Ask an explaining question and a judging question", how:[
+       "Using the same story, write one question that asks *why* something happened (an explaining question).",
+       "Then write one question that asks what *should* happen (a judging question).",
+       "Note what kind of evidence would help with the first, and what values the second depends on."
+     ], write:"Explaining question… Evidence that would help… Judging question… Values it depends on…"},
+     {t:"IR or comparative politics?", how:[
+       "Look at the main page of a news site.",
+       "Find two headlines about politics inside one country and two about relations between countries.",
+       "For one headline of each kind, write a question that IR or comparative politics would ask about it."
+     ], write:"Inside-country headline… question… Between-countries headline… question…"}
     ],
-    proof:"One place placed in three kinds of region. Two maps of one region compared. One region name and its viewpoint."},
-   read:[{book:"hgeog", where:"Chapter 1 “Introduction to Geography”, section “How Do I Describe Where I Am?”, part “Regions”", note:"Read it after this lesson. It explains formal, functional and vernacular (perceptual) regions with examples from the United States."}]
+    proof:"Notes on one international news story and its actors. A pair of questions about it: one that explains, one that judges. Two headlines sorted into IR and comparative politics, each with a research question."
+   },
+   read:[
+    {book:"eir", where:"“Getting Started” (the book’s opening section, before Chapter 1)", note:"Read it after this lesson. As you read, look for: how the book separates “international relations” from “International Relations”, and its advice on reading sources critically."},
+    {book:"ospol", where:"Chapter 14 “International Relations”, Introduction", note:"A short, gentle opening to the chapter, for a second explanation of what the field covers."}
+   ]
   },
-  /* ===================== LESSON 5 · Maps as models ===================== */
-  {id:"e2u21-l5", title:"Maps as models: what they show and what they leave out", minutes:75,
-   hook:{q:"Many city metro maps show stations evenly spaced and lines running only straight or at 45° angles. Why do mapmakers draw them “wrong” on purpose?", options:["Because printing curved lines and true distances costs far too much money","Because the tunnels really are built in straight lines on an even grid","To make the routes and changes easy to follow, even though distances are not true","To hide the true position of the tunnels and stations, for security reasons"], answer:2, reveal:"**To make the routes easy to follow.** A metro rider needs to know the order of stations and where to change lines. True distances and curves would make the map harder to read. So the mapmaker leaves them out. Every map does something like this: it keeps what its purpose needs and drops the rest. This lesson explains how to read a map as a model."},
+  /* ===================== LESSON 2 · Where the field came from ===================== */
+  {id:"e2u21-l6", title:"Where the field came from, and who its story leaves out", minutes:90,
+   hook:{q:"The word “international” is younger than you might think. Roughly when was it invented?", options:["In ancient Rome","In the 1300s","In the 1780s","In 1945, with the United Nations"], answer:2, reveal:"**In the 1780s.** The English philosopher Jeremy Bentham coined “international” in a book written in 1780 and published in 1789. He needed a word for law *between* nations. People had been thinking about war, trade and diplomacy between political communities for thousands of years; they just used other words. This lesson tells the usual story of how the field began, and then what that story leaves out."},
    goals:[
-     "Explain why every map is a simplified model made for a purpose",
-     "Name the main elements of a map and the question each one answers",
-     "Tell a reference map from a thematic map",
-     "Ask who made a map, when, from what data and for what purpose"
+     "Tell the standard story of IR’s founding at Aberystwyth in 1919, and say what was new then",
+     "Describe the early field’s hope and E. H. Carr’s attack on it",
+     "Name older traditions of thought about world politics from several regions",
+     "Explain how race and gender were left out of the field’s usual history, and what Global IR asks for"
    ],
    learn:[
-    {h:"A map drawn like a circuit", body:[
-      {lead:"In 1931, Harry Beck, an employee of the London Underground, sketched a new map of the network in his spare time."},
-      "Older maps drew the lines over a street map, at their true distances. In central London the stations were crowded together, and at the edges they were far apart.",
-      "Beck drew the network more like an electrical circuit. Lines ran only straight, at right angles or at 45°, and stations were evenly spaced.",
-      "At first the Underground’s managers were unsure. In 1932 they tested 500 copies at a few stations. In January 1933 they issued it as a pocket map, and passengers liked it at once. Within a month, it had to be reprinted.",
-      "Beck left out true distance on purpose, and the map became easier to read. Metro maps in many cities still follow his idea, as the hook described."
-    ]},
-    {h:"Every map is a model", body:[
-      {lead:"A map that showed everything would be as large as the world and just as confusing."},
-      "A map is a **model** of part of the Earth: a small, simplified picture that keeps some things and leaves others out. A road map shows roads and towns but not every tree. A soil map shows soil types but not buildings. A metro map, a kind of [[schematic-map|schematic map]], shows stations and lines but not true distances.",
-      "Mapmakers, called **cartographers**, make many choices. They **select** which features to show. They **simplify** shapes: a winding coast becomes a smoother line, a city becomes a dot. They **classify**: thousands of different buildings become one color for “urban area”. They choose **symbols**: blue for water, a cross for a hospital. Together, these choices are called [[cartographic-generalization|generalization]].",
-      "Generalization also depends on scale. A map of a whole country can’t show every village, so it shows only the larger towns. A map of one district can show every village and even single buildings. When you move between maps of different scales, expect features to appear and disappear.",
-      "Generalization is not lying. Without it, maps would be unreadable. But it means every map shows a point of view. The cartographer’s purpose shapes what you see and what you don’t.",
-      "Harry Beck’s map, in the opening, shows all four choices: he **selected** the lines and stations, **simplified** their shapes, **classified** them by line, and gave each line a color **symbol**.",
-      {key:"A map is a simplified model made by someone for a purpose. It always leaves things out."}
-    ]},
-    {h:"Reference maps and thematic maps", body:[
-      "There are two broad kinds of map.",
-      "A [[reference-map|reference map]] shows where things are: coasts, rivers, roads, towns, borders and place names. Atlases, road maps and the default view of a map app are reference maps. You use them to find places and routes.",
-      "A [[thematic-map|thematic map]] shows one topic, or theme, across an area: rainfall, population density, election results, the spread of a disease, languages spoken. Lesson 8 teaches the main kinds of thematic map and how they can mislead.",
-      "A topographic map is a detailed reference map. It also shows the height and shape of the land, usually with contour lines. National map agencies publish them, such as Survey of India, Geoscience Australia and Brazil’s IBGE."
-    ]},
-    {h:"The parts of a map", body:[
-      "A well-made map tells you how to read it. Look for these elements. Each one answers a question.",
-      {table:[["Element","Question it answers"],["Title","What does this map show?"],["[[map-legend|Legend (key)]]","What do the colors, lines and symbols mean?"],["Scale","How big is the area? How far is it between two points?"],["North arrow or grid","Which way is north?"],["Source","Where did the data come from?"],["Date","When were the data collected, or the map made?"],["Author or publisher","Who made it, and for whom?"],["Projection","How was the round Earth made flat? (Lesson 7)"]]},
-      {fig:"<svg viewBox='0 0 340 330'><rect class='d-panel' x='8' y='8' width='324' height='314' rx='8' stroke-width='1.5'/><text x='170' y='32' text-anchor='middle'>Clinics in Valley District</text><text class='s' x='170' y='48' text-anchor='middle'>(title)</text><rect class='d-soft' x='20' y='58' width='300' height='160' stroke-width='1'/><path class='d-lup' d='M30 194C80 164 110 114 160 104C210 94 250 74 310 60L310 72C250 86 210 106 160 116C110 126 80 176 30 206Z' stroke-width='1.5'/><path class='d-ink' d='M40 90L120 140L200 150L300 200' stroke-width='2' fill='none' stroke-dasharray='8 3'/><circle class='d-rose' cx='120' cy='140' r='6' stroke-width='2'/><circle class='d-rose' cx='240' cy='170' r='6' stroke-width='2'/><circle class='d-rose' cx='190' cy='92' r='6' stroke-width='2'/><path class='d-inkf' d='M296 120L304 140L296 135L288 140Z'/><text x='296' y='112' text-anchor='middle'>N</text><rect class='d-sage' x='20' y='228' width='148' height='84' rx='6' stroke-width='1'/><text class='s' x='30' y='246'>Legend</text><circle class='d-rose' cx='36' cy='262' r='5' stroke-width='2'/><text class='s' x='48' y='266'>clinic</text><rect class='d-lup' x='28' y='278' width='18' height='8' stroke-width='1.5'/><text class='s' x='52' y='286'>river</text><path class='d-ink' d='M28 300H46' stroke-width='2' stroke-dasharray='6 3'/><text class='s' x='52' y='304'>main road</text><path class='d-ink' d='M184 248H304' stroke-width='2'/><path class='d-ink' d='M184 242V254M244 242V254M304 242V254' stroke-width='2'/><text class='s' x='184' y='270' text-anchor='middle'>0</text><text class='s' x='244' y='270' text-anchor='middle'>5</text><text class='s' x='304' y='270' text-anchor='middle'>10 km</text><text class='s' x='180' y='292'>Source: health office,</text><text class='s' x='180' y='308'>2025 data</text></svg>", alt:"An example map titled Clinics in Valley District. It shows a river, a dashed main road and three clinic dots, with a north arrow. Below are a legend explaining clinic, river and main road, a scale bar from 0 to 10 km, and a source line: health office, 2025 data.", cap:"A map that explains itself: title, legend, north arrow, scale bar, source and date."},
-      "Not every map shows north at the top. North at the top is a custom, not a rule of nature. Some old maps from Europe put east at the top. In the twelfth century, the scholar al-Idrisi made a world map for the king of Sicily with south at the top. A map is not wrong because it faces another way, as long as it tells you how it is oriented."
-    ]},
-    {h:"Reading a map’s source and date", body:[
-      "Two small elements matter most when you use a map as evidence: the **source** and the **date**.",
-      "Look for two dates if you can: when the data were **collected**, and when the map was **made** or last updated. A map printed this year can still use census data from ten years ago. Online maps are updated often, but not every place is updated at the same speed. Busy city streets may change on the map within weeks. A small village may wait years.",
-      "Without a source, you can’t check where the information came from. Without a date, you can’t tell whether it is still true. Rivers move, cities grow, borders change, and roads are built. A population map from 1990 is a fine history document but a poor guide to today.",
-      {ex:"A post on social media shares a colorful map titled “Where people are moving”. It has a legend but no source, no date and no scale.\n\n**Step 1. Title and legend:** clear. You can see that red means “many people arriving”.\n**Step 2. Source:** missing. Was it a census, a survey, a company’s phone data, or a guess?\n**Step 3. Date:** missing. Is it this year, or twenty years ago?\n**Step 4. Scale and area:** missing. Is each colored area a city, a district or a country?\n\n**Conclusion:** the map may be accurate, but you can’t know. Treat it as a claim to check, not as evidence. Look for the original from a statistics office or a named research group.", label:"Example: checking a map before you trust it"},
+    {h:"The standard story: Aberystwyth, 1919", body:[
+      {lead:"Most IR textbooks say the field was born in a small seaside town in Wales, right after a terrible war."},
+      "The First World War (1914–1918) killed millions of soldiers and civilians. Afterward, many people wanted to understand war so they could prevent it.",
+      "In 1918 David Davies, a wealthy Welsh politician, and his sisters Gwendoline and Margaret gave £20,000 to the University College of Wales in Aberystwyth. They gave it in memory of the university’s students who had died in the war. The money was to fund the study of law, politics, ethics and economics, and the problems raised by the new League of Nations.",
+      "The gift created the **Woodrow Wilson Chair of International Politics**. (A *chair* here means a senior professor’s post.) It was named after the United States president who had supported the League. In 1919 the university founded a Department of International Politics. It says this was the first of its kind in the world. Its first professor was the historian Alfred Zimmern.",
+      {ex:"Aberystwyth’s own history pages date the founding to 1919. They call it the first department of its kind and name Alfred Zimmern as the first Woodrow Wilson Professor. So when you read “IR was founded in 1919”, it means this: the first university department and chair with that name. It does not mean the first thinking about world politics.", label:"What the date really means"},
       {h:"Your turn 1"},
-      "Find any map in a news story, a textbook or a sign. In your notes, list which of the eight elements it has and which are missing."
+      "In your notes, answer in one sentence each: (a) What exactly was new in 1919? (b) Name one thing that was *not* new then. The answers are at the start of the next part."
     ]},
-    {h:"Who makes maps, and why it matters", body:[
-      "**A note on Your turn 1.** Maps in news stories often have a title, legend and source but leave out the scale and projection. Maps on social media often have none of them.",
-      "Maps are made by governments, companies, researchers, campaigners and individuals. Each has a purpose. A tourist board’s map shows hotels and beaches; a mining company’s map shows mineral deposits; an emergency agency’s map shows flood zones and shelters.",
-      "Because maps look scientific, people tend to trust them. That makes the cartographer’s choices powerful. A map can make a problem look large or small, a border look settled or disputed, a neighborhood look dangerous or safe. The geographer Mark Monmonier wrote a well-known book on this, *How to Lie with Maps* (first published in 1991). His point was not that maps are bad, but that readers should understand the choices behind them.",
-      {ex:"A city’s official map and a map from a residents’ group both show the same neighborhood.\n\n**Official map:** shows main roads, the police station and the market. The informal settlement by the river is shown as empty land.\n**Residents’ map:** shows narrow paths, water taps, a clinic, a school and the houses by the river.\n\n**What does each leave out?** The official map leaves out the homes of many people. The residents’ map leaves out roads outside the neighborhood.\n**Why does it matter?** If planners use only the official map, the people by the river may be left out of plans for water, power and transport. Who makes the map affects who gets counted.", label:"Example: two maps of one neighborhood"},
-      "Many maps today are made by volunteers. In OpenStreetMap, a free world map, people add roads, buildings and paths themselves. After disasters, volunteers have used satellite images to map buildings and roads quickly for rescue teams. Open, shared mapping lets many more people decide what appears on the map.",
-      {h:"Mapping Haiti in 2010"},
-      "The best-known case came after a powerful earthquake struck Haiti in 2010.",
-      {list:["**The problem:** detailed maps of Port-au-Prince, the capital, were scarce, and many buildings and roads had been destroyed.","**What volunteers did:** volunteers around the world used satellite images to trace the roads, buildings and camps for displaced people into OpenStreetMap, within days.","**Who used it:** aid organizations, among them United Nations agencies and the World Bank, used the map to plan help.","**What came after:** today a nonprofit, the Humanitarian OpenStreetMap Team, organizes volunteer mapping for places in need."]},
-      "The Haiti map showed things the older maps left out, such as camps and blocked roads. It is a clear case of who makes a map deciding what appears on it."
+    {h:"A hopeful field and its first critic", body:[
+      "**Answers to Your turn 1.** (a) A university department and a professor’s chair devoted to international politics, the first of their kind. (b) Thinking about war, diplomacy and relations between peoples was not new. Even the word “international” dates from the 1780s, and the next part shows much older examples.",
+      "Similar institutes, chairs and journals soon followed in Britain, the United States and elsewhere. Because of its origin, the early field had a strong hope built in. Many of its founders hoped that knowledge, international law and organizations such as the League could make war less likely.",
+      "In 1936 the historian E. H. Carr became the fourth holder of the Wilson chair. In his book *The Twenty Years’ Crisis* (1939), written as Europe slid toward a second war, he attacked that hope as naive. In his view, it ignored power: strong states shape the rules to suit themselves, and talk of harmony often hides their interests.",
+      "Textbooks often call this argument between hope (sometimes labeled “idealism”) and “realism” the field’s **first great debate**. You will meet realism properly in Unit 22 ({{realism}}). Some historians of the field add a warning. The early writers were more varied than the label “idealist” suggests. And the “debate” was partly a story told later to give the field a neat shape.",
+      {table:[["Question","Early hopeful view (1920s)","Carr’s view (1939)"],["What causes war?","Ignorance, secret deals, the lack of shared rules","Clashing interests and shifts in power"],["What can prevent it?","Law, open diplomacy, the League","Facing the facts of power and making deals that fit them"],["Main weakness, according to critics","Ignores power","Can make injustice look natural"]]},
+      {h:"Your turn 2"},
+      "Read the two invented quotes. In your notes, write which view each one is closer to (the early hopeful view or Carr’s), and one phrase that shows it. The answers are at the start of the next part.",
+      {ol:[
+        "“If every nation brings its quarrels to a shared court, war will become as old-fashioned as dueling.”",
+        "“The great powers praise the League’s rules only because those rules protect what they already hold.”"
+      ]}
     ]},
-    {h:"Where you’ll see this", body:[
-      "You read map models every day, often without noticing.",
-      {list:["**Map or satellite view.** Most map apps let you switch between a drawn map and satellite images. The drawn map is a generalized model. The satellite view shows what a camera saw on one day.","**Image dates.** Satellite and street photos in map apps can be years old. Some apps show the date an image was taken. Look for it before you trust a picture of a building or a road.","**Metro and bus maps.** Transit apps and station signs still use schematic maps like Beck’s.","**OpenStreetMap.** The OpenStreetMap website is free to use, and anyone who creates an account can add a missing path or building."]}
+    {h:"Older and wider roots", body:[
+      "**Answers to Your turn 2.** (1) The early hopeful view: “a shared court” would make war “old-fashioned”, so law and institutions are the cure. (2) Carr’s view: “only because those rules protect what they already hold” says the rules serve the powerful. That is his point about power and interests.",
+      "The 1919 story is true as far as it goes. But many scholars argue it misleads. People were thinking carefully about relations between political communities long before 1919, in many parts of the world:",
+      {list:[
+        "**The Amarna letters** (14th century BCE) are clay tablets of diplomatic letters between Egypt’s pharaohs and rulers in Babylon, Mitanni, Hatti and elsewhere. They deal with gifts, marriages, alliances and rank. They show that diplomacy is an old human practice.",
+        "**Thucydides** was a Greek historian of the 5th century BCE. He wrote a history of the war between Athens and Sparta that IR scholars still argue about today.",
+        "**The *Arthashastra*** is an ancient Indian book on statecraft (how to run a state). It is traditionally linked to Kautilya, and scholars debate when it was written. It analyzes alliances, rivals and spies in a cool, practical way."
+      ]}
     ]},
-    {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["A good map shows everything.","A good map shows what its purpose needs, clearly. Leaving things out is part of making a map."],["North must be at the top.","North-up is a custom. A map can face any direction if it shows its orientation."],["If it is on a map, it is a fact.","Maps are models built from data and choices. Check the source, date and purpose."],["The legend is decoration.","Without a legend, colors and symbols can’t be read reliably."]]}
+    {h:"Later roots, on one timeline", body:[
+      "Later thinkers carried this work on:",
+      {list:[
+        "**Ibn Khaldun**, a North African scholar, wrote the *Muqaddimah* (1377). It offers a theory of how dynasties and empires rise and fall, and many historians and social scientists still read it.",
+        "**Chinese thinkers** wrote about order between rulers for centuries. East Asian states also ran a long-lasting system of relations centered on the Chinese court (Lesson 9 returns to it)."
+      ]},
+      "The timeline that follows puts these roots in order. It also marks some later moments: Bentham’s new word from the opening question, the *Journal of Race Development* (the next part explains it), the Aberystwyth department and Carr’s book.",
+      {fig:'<svg viewBox="0 0 340 392"><path class="d-ink" d="M60 20 L60 372" stroke-width="2"/><circle class="d-gold" cx="60" cy="30" r="8" stroke-width="2"/><text x="80" y="27">Amarna letters</text><text class="s" x="80" y="43">14th century BCE · Egypt</text><circle class="d-gold" cx="60" cy="74" r="8" stroke-width="2"/><text x="80" y="71">Thucydides</text><text class="s" x="80" y="87">5th century BCE · Greece</text><circle class="d-gold" cx="60" cy="118" r="8" stroke-width="2"/><text x="80" y="115">Arthashastra</text><text class="s" x="80" y="131">ancient India · date debated</text><circle class="d-gold" cx="60" cy="162" r="8" stroke-width="2"/><text x="80" y="159">Ibn Khaldun’s Muqaddimah</text><text class="s" x="80" y="175">1377 · North Africa</text><circle class="d-sage" cx="60" cy="206" r="8" stroke-width="2"/><text x="80" y="203">Bentham coins “international”</text><text class="s" x="80" y="219">written 1780, published 1789</text><circle class="d-rose" cx="60" cy="250" r="8" stroke-width="2"/><text x="80" y="247">Journal of Race Development</text><text class="s" x="80" y="263">1910 · United States</text><circle class="d-lup" cx="60" cy="294" r="8" stroke-width="2"/><text x="80" y="291">Aberystwyth department</text><text class="s" x="80" y="307">1919 · the usual starting point</text><circle class="d-lup" cx="60" cy="338" r="8" stroke-width="2"/><text x="80" y="335">Carr’s Twenty Years’ Crisis</text><text class="s" x="80" y="351">1939 · the first great debate</text><text class="s" x="170" y="386" text-anchor="middle">Not to scale: the top four span about 3,000 years.</text></svg>', alt:"A vertical timeline with eight dots. From the top: the Amarna letters, 14th century BCE, Egypt. Thucydides, 5th century BCE, Greece. The Arthashastra, ancient India, date debated. Ibn Khaldun’s Muqaddimah, 1377, North Africa. Bentham coins the word international, written 1780 and published 1789. The Journal of Race Development, 1910, United States. The Aberystwyth department, 1919, the usual starting point. Carr’s Twenty Years’ Crisis, 1939, the first great debate. A note says the timeline is not to scale: the top four span about 3,000 years.", cap:"Thinking about world politics is thousands of years old. The 1919 department is one starting point among several."}
     ]},
-    {h:"Key terms", body:[
-      {terms:["cartographic-generalization","reference-map","thematic-map","map-legend","schematic-map"]}
+    {h:"What the story leaves out: race", body:[
+      "The founding story also hides some of the field’s early concerns. In 1900 the African American scholar W. E. B. Du Bois wrote a line he later made famous in *The Souls of Black Folk* (1903): “The problem of the twentieth century is the problem of the color-line.” He meant a global problem: how lighter-skinned peoples ruled darker-skinned peoples in Asia, Africa, the Americas and the islands. That is a claim about world politics.",
+      "The historian Robert Vitalis wrote *White World Order, Black Power Politics* (2015). He argues that much early American writing on world politics was about empire and so-called “race development”. One of its journals, the *Journal of Race Development* (founded 1910), was renamed the *Journal of International Relations* in 1919. In 1922 it was merged into the new journal *Foreign Affairs*, still one of the best-known magazines on world politics.",
+      "Scholars at Howard University in Washington challenged that racial thinking. Among them were Alain Locke, Rayford Logan, Ralph Bunche and Merze Tate. Bunche later worked for the UN and won the 1950 Nobel Peace Prize for his work as a mediator. Yet, Vitalis shows, the Howard scholars were long left out of the field’s history of itself.",
+      {key:"The usual story starts in 1919 and leaves out the field’s early interest in empire and race, and the scholars who challenged it."}
+    ]},
+    {h:"What the story leaves out: women and gender", body:[
+      "Histories of the field also tended to leave out women. Merze Tate, one of the Howard group, earned a doctorate in government and international relations from Harvard’s Radcliffe College in 1941. She wrote on disarmament and on empire in the Pacific, at a time when very few women of any background taught IR.",
+      "In 1989 the political scientist Cynthia Enloe asked a simple question in *Bananas, Beaches and Bases*: **“Where are the women?”** She looked where the field rarely looked. She studied workers on banana farms and women near military bases. She also studied diplomats’ wives, and tourists and the people who serve them. Her argument is that world politics depends on this everyday work, and on ideas about what men and women should do.",
+      {ex:"A trade deal opens a new clothing factory zone for exports.\n\nA usual IR account: which governments signed the deal, and which industries gained.\n\nEnloe’s question adds: most of the workers are young women. Who hired them, at what wages, and why were women seen as the “right” workers? What happens to their families? The deal looks different once these people are in the picture.", label:"Example: asking “Where are the women?”"},
+      "Feminist IR, which grew from questions like Enloe’s, is one of the approaches you will meet in Unit 22 ({{feminism-ir}}).",
+      {h:"Your turn 3"},
+      "The claim: “The usual story of IR’s founding leaves important things out.” In your notes, write (a) two pieces of evidence from this lesson that support the claim, and (b) one thing the usual story gets right. The model answer is at the start of the next part."
+    ]},
+    {h:"Global IR, and a fair verdict on 1919", body:[
+      "**Answer to Your turn 3 (a model).** (a) Any two of these. Diplomacy is thousands of years old (the Amarna letters). Thinkers in Greece, India, North Africa and China wrote about relations between rulers. The early American field was closely tied to empire and race (Vitalis). The Howard scholars and women such as Merze Tate were left out of the field’s history. (b) It gets the date and place of the first university department right: Aberystwyth, 1919.",
+      "In a 2011 article, the scholars Benjamin de Carvalho, Halvard Leira and John M. Hobson called 1919 (and 1648, which you will meet in Lesson 4) the field’s “big bang” myths. In their view, these are neat origin stories that hide a longer, messier and more global past. Told mostly from Europe and North America, such stories are what critics call a [[eurocentrism|Eurocentric]] view.",
+      "A growing movement called **Global IR** answers this ({{global-ir}}, Unit 22). In a 2014 speech to a large group of IR scholars, Amitav Acharya made the case. He asked the field to take ideas and histories from every region seriously: Asia, Africa, Latin America, the Middle East and the Pacific.",
+      {warn:"Avoid two opposite mistakes. One is thinking IR began in 1919 because no one thought about world politics before. The other is thinking that, because people thought about it before, the 1919 founding doesn’t matter. A university field with departments, journals and debates *did* take shape after 1919. The thinking it drew on is much older and wider."},
+      {table:[["Misconception","Closer to the truth"],["IR began in 1919.","The university field took shape then. Thinking about world politics is thousands of years old and found in many cultures."],["The early field was only about peace.","Much of it was also about running empires, and some of it was shaped by ideas of race."],["Calling 1919 a myth means it’s false.","The facts are right; the “myth” is the idea that everything began there."]]},
+      {terms:["international-relations"]}
     ]}
    ],
    try:[
-    {id:"e2u21-l5-x1", after:1, type:"mcq", q:"A hiking map shows trails, streams and huts but not the shops in the nearby town. What does this show?", options:[
-      {t:"The mapmaker selected features to fit the map’s purpose", ok:true, why:"Right. Selection is part of generalization: hikers need trails and huts, not shops."},
-      {t:"The map is incomplete and should not be used by anyone for any purpose", why:"Leaving out shops fits the map’s purpose. It is still a good hiking map."},
-      {t:"The town has no shops", why:"A feature missing from a map doesn’t mean it is missing from the world."},
-      {t:"It is a thematic map of shops", why:"It shows trails, streams and huts for finding the way, so it works as a reference map."}]},
-    {id:"e2u21-l5-x2", after:2, type:"sort", q:"Is each map mainly a **reference map** or a **thematic map**?", buckets:["Reference map","Thematic map"], items:[
-      {t:"A road atlas of Chile", b:0, why:"It shows where roads and towns are."},
-      {t:"A map of average income by district in Indonesia", b:1, why:"It shows one theme across an area."},
-      {t:"A map of where malaria cases were reported last year", b:1, why:"It shows the spread of one topic."},
-      {t:"A topographic map with rivers, contours and villages", b:0, why:"It shows features and their positions."},
-      {t:"A map of which languages are spoken in each region of Nigeria", b:1, why:"It shows one theme: language."}]},
-    {id:"e2u21-l5-x3", after:3, type:"match", q:"Match each question to the map element that answers it.", pairs:[
-      ["What do the blue dots mean?","Legend","The legend explains symbols and colors."],
-      ["How far is it from the village to the clinic?","Scale","The scale converts map distance into real distance."],
-      ["Is this information still up to date?","Date","The date tells you when the data were collected."],
-      ["Can I check where these numbers came from?","Source","The source names the data’s origin."],
-      ["Which way is north?","North arrow","The arrow or grid shows orientation."]]},
-    {id:"e2u21-l5-x4", after:4, type:"spot", q:"A teacher describes a map shared online. Tap each sentence that is a **real reason for caution**.", ask:"a reason for caution", parts:[
-      {t:"The map has a clear title.", flag:false, why:"A clear title is good, not a problem."},
+    {id:"e2u21-l1-x4", after:0, type:"mcq", q:"Which statement about the founding of IR at Aberystwyth is accurate?", options:[
+      {t:"In 1919 a department and chair were founded, funded by the Davies family.", ok:true, why:"Correct. The University College of Wales founded a Department of International Politics and the Woodrow Wilson Chair, in memory of students killed in the First World War. The Davies family’s gift (1918) created the chair; the department was founded in 1919, with Alfred Zimmern as its first professor."},
+      {t:"It was founded in 1945 to train staff for the new United Nations.", why:"The date and the reason are wrong. It came after the First World War, linked to hopes for the League of Nations, not the UN."},
+      {t:"Woodrow Wilson founded it personally and taught its first classes.", why:"It was *named* after Wilson, who championed the League of Nations. The Davies family funded it and Alfred Zimmern was its first professor."},
+      {t:"It was the first time anyone had written about how political communities relate to each other.", why:"That thinking is thousands of years older. Examples are the Amarna letters, Thucydides, the Arthashastra and Ibn Khaldun. 1919 marks the first university department of its kind."}
+    ]},
+    {id:"e2u21-l6-x1", after:1, type:"mcq", q:"What was E. H. Carr’s main criticism of the early, hopeful field in *The Twenty Years’ Crisis* (1939)?", options:[
+      {t:"It ignored power: strong states shape the rules to suit their own interests.", ok:true, why:"Right. Carr argued that talk of shared harmony often hid the interests of the powerful, and that plans for peace had to take power into account."},
+      {t:"It paid too much attention to military power and too little to law.", why:"That is close to the opposite of Carr’s view. He thought the early field leaned too heavily on law and too little on power."},
+      {t:"It was founded in the wrong country.", why:"Carr held the Aberystwyth chair himself. His criticism was about ideas, not location."},
+      {t:"It studied empires instead of nation-states.", why:"Carr’s attack was on hopes that law and the League could prevent war, not on the field’s choice of topics."}
+    ]},
+    {id:"e2u21-l1-x5", after:4, type:"order", q:"Put these moments in the history of thinking about world politics in time order, earliest first.", items:[
+      {t:"Diplomatic letters between Egypt and other kingdoms (the Amarna letters)", why:"14th century BCE: the oldest item here, showing diplomacy between kingdoms is ancient."},
+      {t:"Thucydides writes his history of the war between Athens and Sparta", why:"5th century BCE, about a thousand years after the Amarna letters."},
+      {t:"Ibn Khaldun writes the *Muqaddimah* on the rise and fall of dynasties", why:"1377 CE."},
+      {t:"Jeremy Bentham coins the word “international”", why:"Written 1780, published 1789."},
+      {t:"The *Journal of Race Development* is founded in the United States", why:"1910. It was renamed the *Journal of International Relations* in 1919."},
+      {t:"Aberystwyth founds the first Department of International Politics", why:"1919, the date in the standard founding story."}
+    ]},
+    {id:"e2u21-l6-x2", after:4, type:"mcq", q:"What does Robert Vitalis’s research on the early American field show?", options:[
+      {t:"It was often about empire and race, and Black critics were later left out of its history.", ok:true, why:"Right. Much early work was about empire and “race development”, and the Black scholars who challenged this were later left out. Vitalis traces the *Journal of Race Development* becoming the *Journal of International Relations* and then part of *Foreign Affairs*, and shows how the Howard University scholars were written out."},
+      {t:"The field began in the United States in 1910, not in Wales in 1919.", why:"Vitalis doesn’t move the date. He shows what the early field was concerned with, and who was left out of its history."},
+      {t:"Early IR scholars paid no attention to race at all.", why:"The opposite: race and empire were central concerns of much early work."},
+      {t:"The Howard scholars agreed with the idea of “race development” and helped to spread it widely.", why:"They challenged it. That is why Vitalis argues their exclusion from the field’s history matters."}
+    ]},
+    {id:"e2u21-l6-x3", after:5, type:"mcq", q:"A report on a new military base abroad lists the two governments, the treaty and the cost. Which question would Cynthia Enloe most likely add?", options:[
+      {t:"How does the base shape the lives of women who live and work around it?", ok:true, why:"Right. Her question “Where are the women?” looks at the everyday lives and work that keep international politics going, which official reports often leave out."},
+      {t:"Which of the two governments has the larger army?", why:"That is a question about military power. Enloe asks who is missing from the usual picture."},
+      {t:"How many votes did the treaty get in each parliament?", why:"That is a useful question, but it stays with officials. Enloe looks beyond them."},
+      {t:"Should the base be closed?", why:"That is a judging question. Enloe’s question first asks who is affected and how, which is an explaining question."}
+    ]},
+    {id:"e2u21-l1-x6", after:6, type:"spot", q:"Tomás wrote this paragraph for a study group. Tap each claim that is **inaccurate or misleading**.", ask:"inaccurate or misleading", parts:[
+      {t:"The first university department of international politics was founded at Aberystwyth in 1919.", flag:false, why:"Accurate: the university founded the department in 1919."},
       " ",
-      {t:"It does not say where its data came from.", flag:true, why:"Without a source, you can’t check the data."},
+      {t:"Before then, nobody had thought seriously about relations between peoples.", flag:true, why:"Misleading. Diplomacy and thinking about war, alliances and empires go back thousands of years, in Egypt, Greece, India, China, North Africa and elsewhere."},
       " ",
-      {t:"It has south at the top and says so in a note.", flag:false, why:"Any orientation is fine if the map says what it is."},
-      " ",
-      {t:"There is no date anywhere on it.", flag:true, why:"Without a date, you can’t tell if the information is current."},
-      " ",
-      {t:"The legend explains every color.", flag:false, why:"A full legend is good."},
-      " ",
-      {t:"It was made by a group campaigning on the issue it shows.", flag:true, why:"This doesn’t make it wrong, but its purpose may shape its choices, so check it against other sources."}]},
-    {id:"e2u21-l5-x5", after:5, type:"order", q:"Put the steps of making a thematic map in a sensible order.", items:[
-      {t:"Decide the map’s purpose and audience", why:"The purpose guides every later choice."},
-      {t:"Collect and check the data", why:"You need reliable data before you can map it."},
-      {t:"Choose the area, scale and projection", why:"These set the frame for the map."},
-      {t:"Select, simplify and classify the features", why:"Generalization comes once you know the frame."},
-      {t:"Choose symbols and colors", why:"Symbols show the classified features."},
-      {t:"Add title, legend, scale, source and date", why:"The finished map must explain itself to the reader."}]},
-    {id:"e2u21-l5-x6", type:"explain", q:"Explain why “every map leaves things out” is not a reason to distrust all maps, but is a reason to read maps carefully.", size:"3–4 sentences", prompt:"Every map is a model…", model:"Every map is a simplified model, so the cartographer must select, simplify and classify features to fit a purpose. Without this generalization, maps would be too crowded to read, so leaving things out is normal and useful. But the choices reflect who made the map and why, so they can make something look bigger, smaller or more settled than it is. So we should check the title, legend, source, date and maker before we use a map as evidence.", points:["Says maps are simplified models","Explains that generalization makes maps readable","Says choices reflect the maker’s purpose","Names elements to check, such as source and date"]}
+      {t:"The chair was funded by the Davies family in memory of students who died in the First World War.", flag:false, why:"Accurate: that is how the gift was described when it was made."},
+      " Today ",
+      {t:"IR draws on history, law, economics and sociology.", flag:false, why:"Accurate: IR is strongly interdisciplinary."},
+      " But ",
+      {t:"it still only studies wars between governments.", flag:true, why:"Inaccurate. IR also studies trade, climate, health, migration and rights, and many non-state actors."},
+      " Some scholars argue ",
+      {t:"the field’s origin story leaves out early work on empire and race, and non-Western traditions.", flag:false, why:"Accurate: this is the critique made by scholars such as Robert Vitalis and the Global IR movement."}
+    ]},
+    {id:"e2u21-l6-x4", after:6, type:"explain", q:"Choose any international agreement you know of, or invent one (a trade deal, a fishing agreement, a peace deal). Explain what the usual account would focus on, and what asking “Where are the women?” would add.", size:"3–5 sentences", hint:"Think about who does the everyday work the agreement depends on, and who is affected by it.", model:"Take a fishing agreement between two countries. The usual account would focus on the two governments, the size of the catch each may take and the officials who negotiated it. Asking “Where are the women?” turns attention to the people who clean, sell and process the fish, many of whom may be women, and to the families who depend on the catch. It asks whether they were consulted and how the agreement changes their work and income. The agreement then looks less like a deal between two governments and more like something that reaches into many households.", points:["Names an agreement and what the usual account focuses on", "Identifies people, such as women workers or families, that the usual account leaves out", "Explains how the agreement affects them", "Says how the picture of the agreement changes as a result"]}
    ],
-   apply:{intro:"These tasks train you to read maps as models. Any maps will do: from a newspaper, a textbook, a sign or the internet.",
+   apply:{
+    intro:"Look at how the field tells its own history. Everything here is free and needs no account.",
     tasks:[
-     {t:"Audit two maps", how:["Find two maps on different topics.","For each, check the eight elements: title, legend, scale, north arrow, source, date, author and projection.","Write which are present and which are missing."], write:"Map 1… present… missing… Map 2… present… missing…"},
-     {t:"What was left out?", how:["Look at a map app in its default view, then in its satellite view, for the same area.","List three things you can see in the satellite view that the map view leaves out, or shows only as a symbol."], write:"Area… left out or simplified 1… 2… 3…"},
-     {t:"Same area, two purposes", how:["Find two maps of the same city or area made for different purposes (for example a tourist map and a transit map).","Write what each one shows and what each leaves out, and why."], write:"Area… map A purpose… shows… leaves out… map B purpose… shows… leaves out…"}
+     {t:"Check a founding story", how:[
+       "Find the “About us” or history page of a university department that teaches IR.",
+       "Note the founding date and the people it names.",
+       "Then note one thing the page leaves out that this lesson mentioned, such as older thinkers, women scholars or the field’s ties to empire."
+     ], write:"Department… Founding date and people… What it leaves out…"},
+     {t:"An older text, in its own words", how:[
+       "Choose one of the older sources from this lesson: the Amarna letters, Thucydides, the Arthashastra or Ibn Khaldun.",
+       "Find a short passage from it in a free translation or encyclopedia.",
+       "Write one sentence on what it says about relations between rulers, and one on whether it still sounds relevant today."
+     ], write:"Source… What the passage says… Is it still relevant, and why…"},
+     {t:"Where are the women in today’s news?", how:[
+       "Choose one international news story from this week.",
+       "List the people the story names, and how many are women.",
+       "Write one question about people the story leaves out, in the spirit of Enloe’s question."
+     ], write:"The story… People named… My question about who is missing…"}
     ],
-    proof:"Two maps checked for their elements. Three features that a map view leaves out. Two maps of one area compared by purpose."},
-   read:[{book:"hgeog", where:"Chapter 1 “Introduction to Geography”, section “Mapping the World”", note:"Read it after this lesson and Lessons 6 and 7. It covers why maps distort and how scale is shown."}]
+    proof:"Notes on one department’s founding story and what it leaves out. A passage from an older source, with your comment. One news story with a question about who is missing."
+   },
+   read:[
+    {book:"eir", where:"“Getting Started” (the book’s opening section, before Chapter 1)", note:"If you haven’t read it yet, read it now. As you read, ask: whose history of the field does it tell, and who might tell it differently?"}
+   ]
   },
-  /* ===================== LESSON 6 · Scale ===================== */
-  {id:"e2u21-l6", title:"Map scale: from map distance to real distance", minutes:80,
-   hook:{q:"Which map is called “large scale”: a map of one neighborhood, or a map of the whole world?", options:["The world map, because it shows a large area","Both are the same scale, if they are printed on the same size of paper","The neighborhood map, because things on it are drawn large","Neither: the words “large scale” are used only for globes, not maps"], answer:2, reveal:"**The neighborhood map.** It sounds backward, but “large scale” means that things are drawn large: a street is wide enough to see, and a house is a shape, not a dot. So a large-scale map shows a **small** area in detail. A world map is small scale: whole countries are drawn small. This lesson explains why, and how to use scale to measure real distances."},
+  /* ===================== LESSON 3 · What makes a state ===================== */
+  {id:"e2u21-l2", title:"What makes a state", minutes:85,
+   hook:{q:"A 1933 treaty, the Montevideo Convention, is the most quoted legal definition of a state. Does it say a state needs other states to recognize it before it exists?", options:["Yes, at least one other state must recognize it","Yes, most states in the world must recognize it","No: it says a state’s political existence is independent of recognition","It says only UN membership counts"], answer:2, reveal:"**No.** Article 3 of the Montevideo Convention says “the political existence of the state is independent of recognition by the other states”. In practice, though, a state that almost nobody recognizes struggles to trade, travel or join organizations. So scholars still argue about how much recognition matters. (The UN didn’t exist yet in 1933.) This lesson looks at what a state is and how it is accepted by others."},
    goals:[
-     "Read a map scale written as a ratio, in words or as a bar",
-     "Convert a map distance to a real distance, and a real distance to a map distance",
-     "Tell a large-scale map from a small-scale map without mixing them up",
-     "Tell map scale from geographic scale (local, national, global)"
+     "Tell a state from a government and a country",
+     "Apply the four Montevideo criteria to a case",
+     "Explain two views on whether others must accept a state, using the case of Manchukuo",
+     "Describe how a state joins the United Nations, and why some cases stay contested"
    ],
    learn:[
-    {h:"Measuring Tibet in footsteps", body:[
-      {lead:"In 1865, a man from the Himalaya set out to measure the road to Lhasa, in Tibet, by counting his own steps."},
-      "His name was Nain Singh. He worked for the Survey of India, the mapping agency of British-ruled India. Tibet’s rulers did not let Europeans in, so the Survey trained local men to travel in disguise, as traders or pilgrims. They were called “pundits”.",
-      {table:[["Tool","What Nain Singh used it for"],["Steps of the same length","Measuring distance: about 2,000 steps to a mile"],["Prayer beads with 100 beads, not the usual 108","Counting: one bead for every 100 steps"],["A prayer wheel","Hiding his notes on the route"],["Observations of the stars","Finding his position"],["A thermometer in boiling water","Finding height above sea level: water boils at a lower temperature higher up"]]},
-      "He reached Lhasa in January 1866 and recorded its position and height. In 1877 the Royal Geographical Society in London gave him its Patron’s Medal.",
-      "Every map starts from real distances like his. Scale is the rule that turns them into centimeters on paper."
-    ]},
-    {h:"What scale means", body:[
-      {lead:"Every map is smaller than the place it shows. Scale tells you how much smaller."},
-      "[[map-scale|Map scale]] is the relationship between a distance on the map and the same distance on the ground. The companion textbook calls it “a ratio of the length or distance on the map versus the length or distance on the Earth.”",
-      "Scale is shown in three ways. Each says the same thing in a different form.",
-      {table:[["Form","Example","How to read it"],["Ratio (representative fraction)","1:50,000","1 unit on the map is 50,000 of the same units on the ground"],["Verbal (in words)","1 cm to 0.5 km","1 cm on the map is 0.5 km on the ground"],["[[scale-bar|Bar (graphic)]]","A ruler line marked 0 – 1 – 2 km","Measure against the bar"]]},
-      "The ratio is also called the [[representative-fraction|representative fraction]], because it can be written as a fraction: 1/50,000. The ratio has **no units**. It works for centimeters, inches or any other unit, as long as you use the same unit on both sides."
-    ]},
-    {h:"Converting map distance to real distance", body:[
-      "To use a ratio scale, multiply the map distance by the second number. Then convert the units.",
-      {ex:"On a map at **1:50,000**, two villages are **4 cm** apart. How far apart are they on the ground?\n\n**Step 1. Multiply:** 4 cm × 50,000 = 200,000 cm on the ground.\n**Step 2. Convert to meters:** there are 100 cm in a meter, so 200,000 ÷ 100 = 2,000 m.\n**Step 3. Convert to kilometers:** there are 1,000 m in a kilometer, so 2,000 ÷ 1,000 = **2 km**.\n\nShortcut: there are 100,000 cm in a kilometer. So 200,000 cm ÷ 100,000 = 2 km.", label:"Example: map distance to real distance"},
-      "Many countries publish official topographic maps in a series at a fixed scale, such as 1:50,000 or 1:25,000. These scales are popular because the arithmetic is easy and the maps show enough detail for walking, farming and planning.",
-      "The shortcut is useful: **100,000 cm = 1 km**. So on a 1:100,000 map, 1 cm is exactly 1 km. On a 1:50,000 map, 1 cm is half a kilometer. On a 1:25,000 map, 1 cm is a quarter of a kilometer, or 250 m.",
-      {tip:"In the United States, some maps use inches. A scale of 1:63,360 means 1 inch to 1 mile, because a mile has 63,360 inches. The method is the same: multiply, then convert."}
-    ]},
-    {h:"Going the other way: real distance to map distance", body:[
-      "Sometimes you know the real distance and want to know how long it will be on the map. Then you **divide** by the scale number.",
-      {ex:"A new road will be **12 km** long. How long will it be on a map at **1:200,000**?\n\n**Step 1. Convert to centimeters:** 12 km × 100,000 = 1,200,000 cm.\n**Step 2. Divide by the scale number:** 1,200,000 ÷ 200,000 = **6 cm**.\n\nCheck: 6 cm × 200,000 = 1,200,000 cm = 12 km. Correct.", label:"Example: real distance to map distance"},
-      "A **verbal scale** can be changed into a ratio in the same way. “1 cm to 5 km” means 1 cm to 5 × 100,000 = 500,000 cm. So the ratio is **1:500,000**.",
-      {ex:"Nain Singh counted about **2,000 steps** to a mile. Suppose he counted **10,000 steps** between two villages. How long would that road be on a map at **1:250,000**?\n\n**Step 1. Steps to miles:** 10,000 ÷ 2,000 = 5 miles.\n**Step 2. Miles to kilometers:** a mile is about 1.6 km, so 5 × 1.6 = 8 km.\n**Step 3. Kilometers to centimeters:** 8 × 100,000 = 800,000 cm.\n**Step 4. Divide by the scale number:** 800,000 ÷ 250,000 = **3.2 cm**.\n\nA long day’s walk becomes 3.2 cm on paper. (Invented numbers, to show the method.)", label:"Example: from footsteps to a map"},
-      {fig:"<svg viewBox='0 0 340 300'><text x='170' y='22' text-anchor='middle'>Top: a bar scale. Below: two map views</text><path class='d-ink' d='M30 56H310' stroke-width='2'/><rect class='d-inkf' x='30' y='50' width='70' height='12'/><rect class='d-panel' x='100' y='50' width='70' height='12' stroke-width='1.5'/><rect class='d-inkf' x='170' y='50' width='70' height='12'/><rect class='d-panel' x='240' y='50' width='70' height='12' stroke-width='1.5'/><text class='s' x='30' y='80' text-anchor='middle'>0</text><text class='s' x='100' y='80' text-anchor='middle'>1</text><text class='s' x='170' y='80' text-anchor='middle'>2</text><text class='s' x='240' y='80' text-anchor='middle'>3</text><text class='s' x='310' y='80' text-anchor='middle'>4 km</text><rect class='d-sage' x='10' y='104' width='150' height='150' rx='6' stroke-width='1.5'/><path class='d-ink' d='M10 170H160M70 104V254' stroke-width='6' fill='none'/><rect class='d-gold' x='86' y='120' width='26' height='20' stroke-width='1'/><rect class='d-gold' x='120' y='120' width='26' height='20' stroke-width='1'/><rect class='d-gold' x='86' y='190' width='26' height='20' stroke-width='1'/><rect class='d-gold' x='20' y='190' width='36' height='24' stroke-width='1'/><text x='85' y='274' text-anchor='middle'>Large scale</text><text class='s' x='85' y='290' text-anchor='middle'>1:5,000 · small area</text><rect class='d-sage' x='180' y='104' width='150' height='150' rx='6' stroke-width='1.5'/><path class='d-lup' d='M190 120C230 160 260 180 320 240' stroke-width='3' fill='none'/><circle class='d-inkf' cx='220' cy='150' r='3'/><circle class='d-inkf' cx='290' cy='200' r='3'/><circle class='d-inkf' cx='250' cy='230' r='3'/><circle class='d-inkf' cx='300' cy='130' r='3'/><text x='255' y='274' text-anchor='middle'>Small scale</text><text class='s' x='255' y='290' text-anchor='middle'>1:5,000,000 · large area</text></svg>", alt:"At the top, an example bar scale from 0 to 4 km in alternating dark and light blocks. Below, two square map views. The left one, labeled large scale, 1:5,000 and small area, shows wide streets and individual buildings. The right one, labeled small scale, 1:5,000,000 and large area, shows a river as a thin line and towns as dots.", cap:"A bar scale stays correct when a map is enlarged or shrunk. Large-scale maps show a small area in detail; small-scale maps show a large area with little detail."}
-    ]},
-    {h:"Large scale and small scale", body:[
-      "This is the part people mix up most often, so go slowly.",
-      "Think of the representative fraction as a real fraction. **1/5,000** is a much larger number than **1/5,000,000**, just as 1/2 is larger than 1/100. So a 1:5,000 map has a **larger scale** than a 1:5,000,000 map.",
-      {table:[["","Large-scale map","Small-scale map"],["Example ratio","1:5,000 or 1:25,000","1:1,000,000 or 1:50,000,000"],["Area shown","Small (a town, a park)","Large (a country, the world)"],["Detail","High: buildings, paths","Low: cities are dots"],["Things are drawn…","large","small"]]},
-      "A simple rule: **large scale, large detail, small area. Small scale, small detail, large area.** A [[large-scale-map|large-scale map]] of a town shows each building; a [[small-scale-map|small-scale map]] of the world shows that town as a dot or not at all.",
-      "When you zoom in on a phone map, you are moving to a **larger** scale. As you zoom in, the map also shows more features: small streets, building outlines and shop names. This is generalization changing with scale, as Lesson 5 described.",
-      "Watch the scale bar in the corner: it changes as you zoom.",
-      {ex:"The same **1 km** road is drawn on two maps.\n\n**Map A, 1:25,000:** 1 km = 100,000 cm, and 100,000 ÷ 25,000 = **4 cm** on the map.\n**Map B, 1:250,000:** 100,000 ÷ 250,000 = **0.4 cm** on the map.\n\nOn Map A, the road is long enough to show its bends, the houses beside it and a footbridge. On Map B, it is a short line, and the houses can’t be shown. Map A is the **larger** scale: things are drawn ten times longer. Map B is the **smaller** scale, but it covers an area 100 times larger on the same size of paper.", label:"Example: one road at two scales"},
-      {warn:"Why the bar scale is safer: suppose a map printed at 1:50,000 is enlarged on a copier or shown on a bigger screen. Then the ratio printed on it is no longer true. The bar scale grows with the map, so it stays correct."},
+    {h:"State, government and country", body:[
+      {lead:"Picture a map. Draw a line around a piece of land and add the people who live there. Add an organization that makes and enforces rules for them. Then add other countries willing to deal with that organization. You have just sketched a state."},
+      "In IR a [[state]] is a political organization with a permanent population, a defined territory and a government that has [[authority]] over them. It deals with other states as an independent equal. In IR, “state” and “country” mean the same thing. (In federations such as Brazil, India or Nigeria, “state” also names a region inside the country. IR doesn’t mean that.)",
+      "A state is not the same as its government. The **government** is the group of people in charge at a given moment: a president, a prime minister, ministers. Governments come and go after elections, coups or revolutions. The state carries on. That is why a treaty a country signed fifty years ago still binds it today, even though everyone who signed it has left office.",
+      {table:[["Word","What it means","Example"],["State","The lasting political organization: territory, people, government, independence","The state signs a treaty"],["Government","The people running the state right now","A new government is elected"],["Country","Everyday word, usually the same as state","“Which country are you from?”"],["Nation","A people who see themselves as one community (Lesson 5)","A nation may live in several states"]]},
       {h:"Your turn 1"},
-      "Open a map app. Zoom out until you can see a whole country, then zoom in on one street. Each time, note the distance shown on the scale bar. Which view was larger scale?"
+      "A country took a loan from a foreign bank in 2015. In 2020 there was a coup, and in 2024 an election brought in another new government. The loan is due in 2026. In your notes, answer: who must repay it, and why? The answer is at the start of the next part."
     ]},
-    {h:"Map scale and geographic scale", body:[
-      "**A note on Your turn 1.** The street view was larger scale: things were drawn larger, and the scale bar showed a shorter distance, such as 50 m instead of 500 km.",
-      "Geographers also use “scale” in a second way. [[geographic-scale|Geographic scale]] (also called the scale of analysis) means the **size of the area being studied**: local, regional, national or global. A study of “migration at the global scale” looks at the whole world.",
-      "Be careful: the two meanings run in **opposite directions**. In everyday speech, a “large-scale” study or event covers a large area, such as large-scale flooding. In map scale, a “large-scale map” covers a small area. When you read “scale”, ask which meaning is used.",
-      "Geographic scale matters because patterns can change with it. A country may have falling poverty overall, while poverty grows in some of its districts. A city may look evenly crowded on a national map but have empty and crowded neighborhoods on a local map. Good geographers check more than one scale."
+    {h:"The Montevideo criteria", body:[
+      "**Answer to Your turn 1.** The state must repay it. The loan was taken by the state, not by the people in power in 2015. Governments changed twice, but the state, with its debts and treaties, continued.",
+      "The most quoted legal checklist comes from the **Montevideo Convention on the Rights and Duties of States**. States of the Americas signed it in Montevideo, Uruguay, on December 26, 1933. Its Article 1 says a state “should possess the following qualifications”:",
+      {ol:[
+        "**A permanent population.** People who live there long-term. There’s no minimum size: some states have only a few thousand people.",
+        "**A defined territory.** Land the state controls. Its borders don’t all have to be agreed. Many states have border disputes and are still states.",
+        "**Government.** An authority that actually runs things: keeps order, makes laws, provides some services.",
+        "**Capacity to enter into relations with the other states.** In practice this means independence. The state can make its own treaties and deals, rather than having another state do it for it."
+      ]},
+      "These are known as the [[montevideo-criteria|Montevideo criteria]]. Only countries in the Americas signed the convention. But lawyers worldwide quote its first article as a fair statement of what a state is in international law.",
+      {fig:'<svg viewBox="0 0 340 334"><rect class="d-panel" x="6" y="6" width="328" height="210" rx="12" stroke-width="1.5"/><text x="170" y="30" text-anchor="middle">Montevideo Convention, Article 1</text><rect class="d-lup" x="18" y="44" width="146" height="74" rx="8" stroke-width="2"/><text x="91" y="72" text-anchor="middle">Permanent</text><text x="91" y="90" text-anchor="middle">population</text><rect class="d-sage" x="176" y="44" width="146" height="74" rx="8" stroke-width="2"/><text x="249" y="72" text-anchor="middle">Defined</text><text x="249" y="90" text-anchor="middle">territory</text><rect class="d-gold" x="18" y="128" width="146" height="74" rx="8" stroke-width="2"/><text x="91" y="170" text-anchor="middle">Government</text><rect class="d-rose" x="176" y="128" width="146" height="74" rx="8" stroke-width="2"/><text x="249" y="156" text-anchor="middle">Capacity to deal</text><text x="249" y="174" text-anchor="middle">with other states</text><rect class="d-soft" x="6" y="230" width="328" height="96" rx="12" stroke-width="1.5" stroke-dasharray="5 4"/><text x="170" y="254" text-anchor="middle">Recognition by other states?</text><text class="s" x="170" y="276" text-anchor="middle">Declaratory view: not required (Article 3)</text><text class="s" x="170" y="296" text-anchor="middle">Constitutive view: recognition makes the state</text><text class="s" x="170" y="316" text-anchor="middle">In practice: it decides who will deal with you</text></svg>', alt:"Four boxes inside a panel labeled Montevideo Convention, Article 1: permanent population, defined territory, government, and capacity to deal with other states. Below, a dashed box asks: recognition by other states? The declaratory view says it is not required (Article 3). The constitutive view says recognition makes the state. In practice, it decides who will deal with you.", cap:"The four Montevideo criteria, and the debate about recognition just outside them."},
+      {tip:"Notice what is **not** on the list: democracy, wealth, size, a particular religion or UN membership. A tiny, poor or authoritarian state is still a state."},
+      {h:"Your turn 2"},
+      "Check two invented places against the four criteria. In your notes, write **yes**, **no** or **unclear** for each criterion, and say whether the place looks like a state. The answers are at the start of the next part.",
+      {ex:"Port Selin: an island with 4,000 people. It has its own elected council, courts and police. It signs its own fishing and trade deals with its neighbors.\n\nVaros: a region with 2 million people and clear borders. It has a local government, but a neighboring state’s army runs its security, and that state appoints its “foreign minister”.", label:"Your turn 2: the two cases"}
     ]},
-    {h:"Where you’ll see this", body:[
-      "Scale shows up far beyond paper maps.",
-      {table:[["Where","Scale in action"],["Map apps","The scale bar changes as you zoom. Some apps also let you measure a distance by tapping two points."],["Floor plans","Architects draw plans to scale. At 1:100, for example, 1 cm on the plan is 1 m in the building."],["Satellite images","The ground size of one pixel, the resolution, works like a scale (Lesson 9)."],["News about “large-scale” events","Here “large-scale” means geographic scale: a large area."]]}
+    {h:"Recognition: does a state need others to say yes?", body:[
+      "**Answers to Your turn 2.** Port Selin: population yes (there is no minimum size), territory yes, government yes, capacity yes. It looks like a state. Varos: population yes, territory yes, government unclear (it has one, but key powers are held by outsiders), capacity no: another state runs its foreign relations. Varos fails the test of real independence.",
+      "[[recognition-of-states|Recognition]] is when one state formally accepts another as a state. Usually it says so publicly, then exchanges ambassadors or signs treaties. It works a bit like being accepted by your neighbors. You can live in your house without their approval, but life is much harder if none of them will talk to you.",
+      "Two classic views compete:",
+      {list:[
+        "The **declaratory view** says a state exists as soon as it meets the criteria. Recognition only *declares* a fact. Montevideo’s Article 3 takes this view.",
+        "The **constitutive view** says recognition *constitutes*, or creates, the state. Without it, an entity isn’t a full member of the club."
+      ]},
+      "Most international lawyers lean toward the declaratory view. But practice keeps the constitutive view alive. Without wide recognition, an entity usually can’t join the UN or have its passports accepted. And recognition is a political choice: governments’ interests shape it, not only the legal checklist.",
+      {ex:"In 1931 Japan’s army occupied Manchuria in north-east China. In 1932 Japan set up a new state there called Manchukuo. On paper it had a population, territory and a government. In practice, Japan’s army, not Manchukuo’s own leaders, ran its affairs, including its dealings with other states.\n\nIn 1933 the League of Nations accepted a report that found Manchukuo did not come from a genuine independence movement. The League called on members not to recognize it. Japan then announced it was leaving the League.\n\nMost of the world never recognized Manchukuo. The few governments that did were mostly Japan’s allies and partners. It disappeared at the end of the Second World War in 1945.", label:"Case: Manchukuo, 1932–1945"},
+      {h:"Your turn 3"},
+      "In your notes, answer two questions about Manchukuo: (a) Which Montevideo criterion did the League’s report call into doubt? (b) What did the League ask its members to do, and why would that matter for Manchukuo’s future? The answers are at the start of the next part."
+    ]},
+    {h:"Joining the United Nations", body:[
+      "**Answers to Your turn 3.** (a) Capacity to enter into relations with other states, that is, real independence. Manchukuo was set up and controlled by Japan’s army. (b) Not to recognize it. Without recognition, Manchukuo could not join organizations, make normal treaties or be accepted as an equal. The case shows the power of **collective non-recognition**, which later became a widely accepted rule for entities created by force.",
+      "Joining the UN is the clearest sign of being accepted by the world. Under Article 4 of the [[un-charter|UN Charter]], a state applies and accepts the Charter’s duties. The Security Council then decides whether to recommend it. Any of the Council’s five permanent members can block that recommendation with a [[veto]]. Finally the General Assembly votes, and admission needs a two-thirds majority.",
+      "So UN membership depends on great-power politics as well as on statehood. The UN had 193 member states as of December 2026. The most recent to join was South Sudan, in 2011.",
+      "A few places are recognized as states by some countries but not by others. IR textbooks often discuss Kosovo, Palestine and Taiwan, each in a different situation. Their status is politically contested, and this course takes no side. If you study one, read sources from several perspectives and check the date, because recognitions change.",
+      {tip:"Recognizing a **state** is different from recognizing a **government**. After a coup, other countries usually keep treating the country as a state. But they may hesitate to accept the new rulers as its government. That affects who may take the country’s UN seat, use the state’s money abroad or sign treaties in its name."}
+    ]},
+    {h:"A state at home: holding authority", body:[
+      "International law looks at a state from the outside. Sociology adds a view from the inside. In a 1919 lecture, Max Weber ({{max-weber}}) described the state as a community that successfully claims the monopoly of the legitimate use of physical force within a territory. In plain words: inside its borders, only the state may use force (through police, courts and an army), and most people accept that it has the right to.",
+      "When that claim weakens, for example when armed groups control large areas, IR scholars speak of **fragile states**. A fragile state usually keeps its legal statehood and its UN seat. What it loses is real control at home.",
+      {ex:"Imagine a country where rebels hold the north and a militia holds the capital’s port. The government still runs the south and sends ambassadors abroad. Other states still recognize it, and it keeps its UN seat.\n\nLegally it is still a state. In Weber’s sense, its claim to be the only legitimate user of force is in trouble.", label:"Example: a state on paper and on the ground"},
+      {key:"A state needs people, territory, a government and independence. Recognition decides who will deal with it. Control at home decides how well it can govern."}
     ]},
     {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["A large-scale map shows a large area.","A large-scale map shows a small area in large detail. 1:5,000 is larger scale than 1:5,000,000."],["The scale ratio is in kilometers.","The ratio has no units. Use the same unit on both sides, then convert."],["The ratio stays correct if a map is enlarged.","Enlarging changes the ratio. A bar scale grows with the map and stays correct."],["“Scale” always means the same thing.","Map scale and geographic scale are different ideas, and “large-scale” means opposite things in each."]]}
+      {table:[["Misconception","Closer to the truth"],["The state and the government are the same thing.","Governments change. The state, with its treaties and debts, continues."],["A state must be recognized by the UN to exist.","The Montevideo view is that statehood doesn’t depend on recognition. In practice, though, recognition matters a lot."],["A very small state isn’t a real state.","There is no minimum size. A state of a few thousand people has one vote in the UN General Assembly, like the largest."],["Losing control of territory ends statehood.","A fragile state usually stays a state in law, even when its control at home is weak."]]}
     ]},
     {h:"Key terms", body:[
-      {terms:["map-scale","representative-fraction","scale-bar","large-scale-map","small-scale-map","geographic-scale"]}
+      "Here are the main terms from this lesson, with short definitions. Tap a term to open its full glossary entry.",
+      {terms:["state","montevideo-criteria","recognition-of-states"]}
     ]}
    ],
    try:[
-    {id:"e2u21-l6-x1", after:2, type:"number", q:"On a map at **1:250,000**, a river crossing and a town are **3.5 cm** apart. How far apart are they on the ground, in **kilometers**?", answer:8.75, tol:0.01, unit:"km", why:"3.5 × 250,000 = 875,000 cm. 875,000 ÷ 100,000 = **8.75 km**.", wrongs:[{v:875000, tol:0, why:"This is the distance in centimeters. Divide by 100,000 to get kilometers."},{v:87.5, tol:0.01, why:"This divides by 10,000. There are 100,000 cm in a kilometer."},{v:8750, tol:0, why:"This is the distance in meters. Divide by 1,000 again to get kilometers."}]},
-    {id:"e2u21-l6-x2", after:3, type:"number", q:"A hiking trail is **18 km** long. How long will it be on a map at **1:50,000**, in **centimeters**?", answer:36, tol:0.1, unit:"cm", why:"18 km × 100,000 = 1,800,000 cm. 1,800,000 ÷ 50,000 = **36 cm**.", wrongs:[{v:0.36, tol:0.001, why:"Check the conversion: 18 km is 1,800,000 cm, not 18,000 cm."},{v:3.6, tol:0.01, why:"This uses 1 km = 10,000 cm. There are 100,000 cm in a kilometer."}]},
-    {id:"e2u21-l6-x3", after:3, type:"mcq", q:"A map says “**1 cm to 2 km**”. Which ratio is the same scale?", options:[
-      {t:"1:200,000", ok:true, why:"Right. 2 km = 2 × 100,000 cm = 200,000 cm, so the ratio is 1:200,000."},
-      {t:"1:2", why:"This leaves out the unit change. 2 km is 200,000 cm, not 2 cm."},
-      {t:"1:2,000", why:"This converts 2 km to meters (2,000 m), but the map side is in centimeters. Both sides need the same unit."},
-      {t:"1:20,000,000", why:"This is 100 times too big. 2 km is 200,000 cm."}]},
-    {id:"e2u21-l6-x4", after:4, type:"sort", q:"Sort the maps into **larger scale** and **smaller scale** in each pair. Put the map with more detail of a smaller area in “Larger scale”.", buckets:["Larger scale","Smaller scale"], items:[
-      {t:"1:10,000 (from the pair 1:10,000 and 1:1,000,000)", b:0, why:"1/10,000 is a larger fraction than 1/1,000,000."},
-      {t:"1:1,000,000 (from the same pair)", b:1, why:"It shows a larger area with less detail."},
-      {t:"A plan of one hospital", b:0, why:"A small area in great detail."},
-      {t:"A map of all of South America", b:1, why:"A very large area with little detail."},
-      {t:"A phone map zoomed in on one street", b:0, why:"Zooming in moves to a larger scale."},
-      {t:"A world map on a classroom wall", b:1, why:"The whole world on one sheet is very small scale."}]},
-    {id:"e2u21-l6-x5", after:4, type:"mcq", q:"Hana photocopies a map printed at 1:20,000 and enlarges it to twice the size. What happens?", options:[
-      {t:"The ratio 1:20,000 is still correct", why:"Enlarging changes the ratio, because the same ground distance now takes twice as much paper."},
-      {t:"Both the bar and the ratio are now wrong, so the copy can’t be used to measure", why:"The bar is enlarged together with the map, so it still matches."},
-      {t:"The bar still works; the printed ratio doesn’t", ok:true, why:"Right. The bar grows with the map, so it stays correct. The real scale is now 1:10,000, but the printed number still says 1:20,000."},
-      {t:"The map now shows twice as much area", why:"It shows the same area, just drawn bigger."}]},
-    {id:"e2u21-l6-x6", after:5, type:"spot", q:"Tap each sentence where **“scale”** is used **incorrectly**.", ask:"incorrect", parts:[
-      {t:"The flood was a large-scale disaster that covered three provinces.", flag:false, why:"Correct everyday use: geographic scale, a large area."},
-      " ",
-      {t:"For walking in the old town, we need a small-scale map with every alley on it.", flag:true, why:"A map with every alley shows a small area in detail: that is a large-scale map."},
-      " ",
-      {t:"A 1:25,000 map has a larger scale than a 1:250,000 map.", flag:false, why:"Correct: 1/25,000 is the larger fraction."},
-      " ",
-      {t:"A world map at 1:100,000,000 is a large-scale map because it shows the whole world.", flag:true, why:"Showing a large area makes it a small-scale map."},
-      " ",
-      {t:"The study looked at poverty at the national and the local scale.", flag:false, why:"Correct use of geographic scale."}]},
-    {id:"e2u21-l6-x7", type:"explain", q:"Explain to a friend why a map of one neighborhood is “large scale” and a world map is “small scale”.", size:"2–4 sentences", prompt:"Think of the scale as a fraction…", model:"Think of the scale as a fraction: 1:5,000 is 1/5,000, which is much bigger than 1/50,000,000. The neighborhood map has the bigger fraction, so things are drawn large: you can see streets and buildings. The world map has a tiny fraction, so everything is drawn small and cities become dots. So large scale means large detail of a small area, and small scale means little detail of a large area.", points:["Treats the ratio as a fraction","Says a bigger fraction means things are drawn larger","Links large scale to small area and more detail","Links small scale to large area and less detail"]}
+    {id:"e2u21-l2-x1", after:0, type:"sort", q:"Is each item describing a **state**, a **nation** or a **government**?", buckets:["State","Nation","Government"], items:[
+      {t:"The prime minister and cabinet who took office after this year’s election", b:2, why:"These are the people running the state right now. After the next election they may be replaced, but the state continues."},
+      {t:"Somali people who live in Somalia, Ethiopia, Kenya and Djibouti and share a language and identity", b:1, why:"A people with a shared identity, spread across several states: a nation."},
+      {t:"A legal entity with borders, a population and a government, which still honors a treaty signed 40 years ago", b:0, why:"Lasting legal identity that outlives governments is the mark of a state."},
+      {t:"A community that sees itself as one people with a shared history and homeland", b:1, why:"Shared identity and a sense of belonging make a nation, whether or not it has a state."},
+      {t:"The president and ministers who were removed in a coup last month", b:2, why:"A group in charge at one moment. The coup changed the government, not the existence of the state."},
+      {t:"A country that joined the United Nations and signs its own trade agreements", b:0, why:"An independent political organization that deals with other states as an equal: a state."}
+    ]},
+    {id:"e2u21-l2-x2", after:1, type:"mcq", q:"Which of these are among the four Montevideo criteria for statehood? Choose all that apply.", options:[
+      {t:"A permanent population", ok:true, why:"Yes, criterion (a). There is no minimum size."},
+      {t:"A defined territory", ok:true, why:"Yes, criterion (b). Borders can be partly disputed; there must be a territory the state controls."},
+      {t:"A government", ok:true, why:"Yes, criterion (c): an authority that actually governs."},
+      {t:"Capacity to enter into relations with other states", ok:true, why:"Yes, criterion (d), which in practice means independence."},
+      {t:"Membership of the United Nations", why:"Not a criterion. The UN didn’t exist in 1933, and statehood comes before UN membership, not from it."},
+      {t:"Democratic elections", why:"Not a criterion. The convention says nothing about how a government is chosen."}
+    ]},
+    {id:"e2u21-l2-x3", after:2, type:"mcq", q:"A territory has a stable population, clear borders and an effective government that collects taxes and runs schools. It conducts its own trade talks. But almost no state recognizes it. What would the **declaratory** view say?", options:[
+      {t:"It may already be a state, because it meets the criteria; recognition would only acknowledge that fact.", ok:true, why:"Right. The declaratory view says statehood comes from meeting the criteria, not from other states’ approval (Montevideo, Article 3)."},
+      {t:"It cannot be a state until most UN members recognize it.", why:"That is closer to the constitutive view, which says recognition creates statehood."},
+      {t:"It is a state only if it holds democratic elections.", why:"Neither view, nor Montevideo, makes democracy a condition of statehood."},
+      {t:"It becomes a state as soon as its government declares independence, even if it controls no territory.", why:"Declaring is not enough under either view. The criteria include a defined territory and an effective government."}
+    ]},
+    {id:"e2u21-l2-x4", after:3, type:"order", q:"Put the steps for a new state to join the United Nations in order (UN Charter, Article 4).", items:[
+      {t:"The state applies for membership, accepting the Charter’s obligations", why:"Membership starts with the state’s own application."},
+      {t:"The Security Council considers the application and recommends admission", why:"The Council must recommend first. A permanent member can block the recommendation with a veto."},
+      {t:"The General Assembly votes to admit the state, by a two-thirds majority", why:"Admission is decided by the Assembly, on the Council’s recommendation."},
+      {t:"The state takes its seat as a UN member", why:"Only after the Assembly’s decision does the state become a member."}
+    ]},
+    {id:"e2u21-l2-x8", after:3, type:"explain", q:"Imagine a new entity, ‘Teralia’. It has a permanent population, a defined territory and a working government, but most states refuse to recognize it. Is Teralia a state? Explain using the declaratory and constitutive views of recognition.", size:"4–5 sentences", model:"It depends on the view. The declaratory view says a state exists as soon as it meets the Montevideo criteria: a permanent population, a defined territory, a government and the capacity to enter into relations with other states. Recognition only declares a fact. So if Teralia can deal with other states independently, it is a state. The constitutive view says an entity becomes a state only when other states recognize it. So Teralia is not one yet. Most international lawyers lean toward the declaratory view. But in practice, without wide recognition, Teralia couldn’t join the UN or have its passports widely accepted.", points:["Explains the declaratory view and applies it to Teralia", "Mentions the Montevideo criteria, including the capacity to deal with other states", "Explains the constitutive view and applies it", "Notes that recognition matters in practice, for example for UN membership or passports"]},
+    {id:"e2u21-l2-x9", after:4, type:"mcq", q:"Armed groups control half of a country’s territory. Its government still sends ambassadors abroad, and the country keeps its UN seat. What does this case show?", options:[
+      {t:"A state can keep its legal statehood while its real control at home is weak.", ok:true, why:"Right. This is what scholars call a fragile state. Others still recognize it, but its claim to be the only legitimate user of force inside its borders (Weber’s definition) is in trouble."},
+      {t:"The country stopped being a state when it lost control of half its land.", why:"Statehood doesn’t end that easily in law. Other states still recognize it, and it keeps its UN seat."},
+      {t:"The armed groups have become a new state, because they control territory.", why:"Controlling land is not enough. Under the Montevideo criteria they would also need a government with real independence, and in practice recognition matters too."},
+      {t:"The UN now governs the country until order returns.", why:"The UN is not a government above states. It does not take over countries that lose control."}
+    ]}
    ],
-   apply:{intro:"These tasks give you practice with real scales. A ruler or a phone’s measuring app is enough.",
+   apply:{
+    intro:"Use real documents to see statehood at work. Everything here is free and needs no account.",
     tasks:[
-     {t:"Measure with a scale bar", how:["Find a map with a scale bar: a printed map, a map in a book, or a screenshot from a map app.","Measure the distance between two places with a ruler.","Use the scale bar to convert it to a real distance.","If possible, check it with the map app’s measure-distance tool."], write:"Map… two places… map distance… real distance from the bar… checked distance…"},
-     {t:"Find three scales", how:["Find three maps of very different areas: a building or campus, a city, and a country or continent.","Write each one’s scale, or estimate it from its scale bar.","Put them in order from largest scale to smallest scale."], write:"Map A scale… Map B scale… Map C scale… order from largest to smallest…"},
-     {t:"One question, two scales", how:["Choose a topic such as rainfall, population or income.","Find a map of it at the national scale and another at a local scale.","Write one thing the local map shows that the national map hides."], write:"Topic… national map shows… local map shows… what the national map hides…"}
+     {t:"Check a state against the Montevideo criteria", how:[
+       "Choose any country you know a little about (not a disputed case).",
+       "For each of the four criteria, write one piece of evidence that the country meets it.",
+       "Then note one thing about that country that is *not* a criterion, such as its wealth, size, religion or political system."
+     ], write:"Country… Population… Territory… Government… Capacity… Something that isn’t a criterion…"},
+     {t:"Read the Montevideo Convention itself", how:[
+       "Search for “Montevideo Convention on the Rights and Duties of States”. Open a full text, for example on the Avalon Project site at Yale Law School.",
+       "Read Articles 1, 3 and 6.",
+       "For each article, write one sentence in your own words."
+     ], write:"Article 1 in my words… Article 3… Article 6…"},
+     {t:"Find when a country joined the UN", how:[
+       "Search for the UN page “Growth in United Nations membership” on un.org.",
+       "Find the year a country you know joined, and two other states that joined the same year.",
+       "Write one sentence on what was happening in the world that year (Lessons 10 and 11 will help you check)."
+     ], write:"Country… Year it joined… Others that year… What was happening…"}
     ],
-    proof:"One distance measured with a scale bar. Three maps ordered from largest to smallest scale. One topic compared at two geographic scales."},
-   read:[{book:"hgeog", where:"Chapter 1 “Introduction to Geography”, section “Mapping the World” (the part on scale)", note:"Read it after this lesson. It compares 1:10,000 and 1:100,000 maps and uses “scale” for the spatial extent of a topic too."}]
+    proof:"A Montevideo checklist for one country. Articles 1, 3 and 6 of the Convention in your own words. The year one country joined the UN, with two others from the same year."
+   },
+   read:[
+    {book:"ospol", where:"Chapter 14, section 14.2 “Understanding the Different Types of Actors in the International System” (the part on states)", note:"Read it after this lesson. As you read, compare its “four characteristics” of a state with the Montevideo list. Which items are different, and why might a textbook add them?"}
+   ]
   },
-  /* ===================== LESSON 7 · Projections ===================== */
-  {id:"e2u21-l7", title:"Projections: flattening a round Earth", minutes:85,
-   hook:{q:"On many classroom world maps, Greenland looks about as big as Africa. How do their real areas compare?", options:["They are about the same size","Greenland is about twice as large","Africa is about 3 times as large","Africa is about 14 times as large"], answer:3, reveal:"**Africa is about 14 times as large.** Greenland is about 2.2 million km²; Africa is about 30 million km². The maps that make them look similar use the Mercator projection, which stretches areas far from the equator. This lesson explains why every flat map must distort the Earth somehow, and why people argue about which distortion to choose."},
+  /* ===================== LESSON 4 · Sovereignty ===================== */
+  {id:"e2u21-l7", title:"Sovereignty, and the story of 1648", minutes:85,
+   hook:{q:"Tuvalu, a Pacific island state, has about 11,000 people. India has more than 1.4 billion. How many votes does each have in the UN General Assembly?", options:["Tuvalu 1, India about 100","One each","Votes depend on how much each pays to the UN","Only India votes; Tuvalu is too small"], answer:1, reveal:"**One each.** In the General Assembly every member state has one vote, whatever its size, wealth or army. This is **sovereign equality**: in law, all states are equal. Power is a different matter, and this lesson looks at both. It explains what sovereignty means, how often it is bent, and why the famous story of its birth in 1648 is now doubted."},
    goals:[
-     "Explain why no flat map can show the round Earth without distortion",
-     "Name the four properties a projection can keep: area, shape, distance and direction",
-     "Compare Mercator, equal-area and compromise projections: what each keeps and what each loses",
-     "Describe the debate about Mercator maps fairly, using Greenland and Africa"
+     "Explain internal and external sovereignty, and sovereign equality",
+     "Find sovereignty and non-interference in the UN Charter",
+     "Explain why Krasner called sovereignty “organized hypocrisy”, and how states share it",
+     "Tell the standard story of the Peace of Westphalia (1648) and the historians’ “Westphalian myth” critique"
    ],
    learn:[
-    {h:"A new map in Boston’s classrooms", body:[
-      {lead:"In March 2017, the public schools of Boston, in the United States, began to put up a different world map in their classrooms."},
-      "For years, many classrooms had used world maps on the Mercator projection. The school district added maps on the Gall–Peters projection, which shows countries at their true relative sizes.",
-      
-      "Many cartographers have criticized Gall–Peters, because it stretches shapes so much.",
-      "This debate comes back later in this lesson."
-    ]},
-    {h:"The orange-peel problem", body:[
-      {lead:"Try to flatten the peel of an orange without tearing or stretching it. You can’t."},
-      "The Earth is close to a sphere. A sphere’s surface curves in every direction, so it can’t be laid flat without stretching, squeezing or cutting it. This is a fact of geometry, not a weakness of mapmakers.",
-      "A [[map-projection|map projection]] is a method for showing the curved surface of the Earth on a flat surface. Every projection uses mathematics to move each point from the globe to the flat map. And every projection distorts something.",
-      "A **globe** is the only map that keeps everything true at once. But a globe is hard to carry, you can see only half of it at a time, and it is too small for local detail. So we use flat maps, and we choose which distortions we can accept.",
-      {key:"Every flat map of the Earth distorts something. A projection is a choice about what to keep true and what to give up."}
-    ]},
-    {h:"Four things a projection can keep", body:[
-      "Cartographers talk about four properties. A flat map can keep some of them, but never all four everywhere.",
-      {table:[["Property","Kept true means…","Useful for"],["Area","Regions have the right sizes compared with each other","Comparing sizes, maps of population or forests"],["Shape","Small areas have their true shapes and angles","Navigation, weather maps, local maps"],["Distance","Distances are true from one point or along some lines","Measuring how far places are from a center"],["Direction","Directions are true from one point, or compass bearings are straight lines","Navigation, air routes"]]},
-      "A projection that keeps shapes of small areas and true angles is called [[conformal-projection|conformal]]. A projection that keeps areas in the right proportion is called [[equal-area-projection|equal-area]]. **No flat map can be both conformal and equal-area.** That is the central trade-off.",
-      "A third group, [[compromise-projection|compromise projections]], keeps none of the properties perfectly. Instead, it keeps all the distortions moderate, so the world “looks about right”."
-    ]},
-    {h:"Mercator: true angles, stretched areas", body:[
-      "In **1569**, the Flemish mapmaker Gerardus Mercator published a world map for sailors. On the [[mercator-projection|Mercator projection]], a line of constant compass direction is a straight line. A navigator could draw a straight line between two ports, read its angle and steer by that compass bearing. For sea travel, this was a great advance.",
-      {h:"The 1569 map itself"},
-      {table:[["",""],["Maker","Gerardus Mercator, in the town of Duisburg, in today’s Germany"],["Title (in Latin, shortened)","“A new and enlarged description of the Earth, corrected for the use of sailors”"],["Size","Printed on 18 sheets. Put together, about 2 meters wide."],["Purpose","Sailing by compass: a straight line on the map is a line of constant compass bearing."],["What it could not show","The poles. Mercator drew the far north as a separate small map."]]},
-      "To make this work, Mercator kept the meridians as straight, parallel lines. On a globe, meridians meet at the poles. So the map has to stretch places east–west more and more as they get farther from the equator. To keep shapes right, it stretches them north–south by the same amount. The result: shapes of small areas are right, but **areas grow larger and larger toward the poles**. The poles themselves can’t be shown at all.",
-      {ex:"How much does Mercator enlarge areas? The stretch depends on latitude.\n\n- At the equator: about **1×** (no change).\n- At 30°: about **1.3×**.\n- At 60°: about **4×**.\n- At 70°: about **8.5×**.\n- At 80°: about **33×**.\n\nMuch of Greenland is between 60° N and 80° N, so it is drawn many times too large. All of Africa is within about 37° of the equator, so it is drawn only a little too large.\n\n**Real areas:** Greenland is about 2.17 million km². Africa is about 30.4 million km².\n**Ratio:** 30.4 ÷ 2.17 ≈ **14**. Africa is about 14 times larger, but on a Mercator map they look similar.", label:"Example: Greenland and Africa on a Mercator map"},
-      "Mercator is still the right tool for some jobs. Sea charts use it. Most online street maps use a version of it, called **Web Mercator**. When you zoom in on a city, streets meet at their true angles and buildings keep their shapes. Within one city the size distortion is tiny. The problem appears when the same projection is used for a **whole-world** map that people use to compare sizes."
-    ]},
-    {h:"Equal-area and compromise projections", body:[
-      "**Equal-area projections** keep sizes in the right proportion, so Africa looks 14 times as large as Greenland. To do this, they must distort shapes, especially near the edges.",
-      {list:["The **Gall–Peters** projection is a rectangular equal-area map. James Gall described it in 1855, and Arno Peters presented it again in 1973 as a fairer map of the world. Countries near the equator look tall and thin; countries far from it look wide and flat.","The **Equal Earth** projection was published in 2018 by three cartographers, Bojan Šavrič, Tom Patterson and Bernhard Jenny. It is equal-area but has rounded sides, so shapes look more natural than on Gall–Peters."]},
-      "**Compromise projections** accept a little distortion of everything. The **Robinson** projection (1963) and the **Winkel tripel** projection (1921) are common in atlases. The National Geographic Society has used the Winkel tripel for its world maps since 1998.",
-      {fig:"<svg viewBox='0 0 340 390'><text x='170' y='20' text-anchor='middle'>Three ways to flatten the world</text><rect class='d-panel' x='40' y='34' width='260' height='92' stroke-width='2'/><path class='d-soft' d='M40 66H300M40 94H300M40 48H300M40 112H300' stroke-width='1' fill='none'/><path class='d-ink' d='M40 80H300' stroke-width='2' fill='none'/><text class='s' x='170' y='142' text-anchor='middle'>Mercator: parallels spread out toward the poles.</text><text class='s' x='170' y='158' text-anchor='middle'>Keeps angles; enlarges areas far from the equator.</text><path class='d-sage' d='M76 180H264C296 200 304 236 304 236C304 236 296 272 264 292H76C44 272 36 236 36 236C36 236 44 200 76 180Z' stroke-width='2'/><path class='d-ink' d='M36 236H304' stroke-width='2' fill='none'/><path class='d-soft' d='M44 206H296M44 266H296' stroke-width='1' fill='none'/><text class='s' x='170' y='310' text-anchor='middle'>Equal Earth: parallels closer toward the poles.</text><text class='s' x='170' y='326' text-anchor='middle'>Keeps areas; bends shapes near the edges.</text><text x='170' y='352' text-anchor='middle'>Compromise (Robinson, Winkel tripel):</text><text class='s' x='170' y='372' text-anchor='middle'>a little distortion of everything, none exact</text></svg>", alt:"Two simple world outlines. Top: a Mercator rectangle. Its lines of latitude get farther apart toward the top and bottom. It keeps angles but makes areas far from the equator too large. Middle: an Equal Earth outline with a flat top and bottom and rounded sides. Its lines of latitude get closer together toward the poles. It keeps areas but bends shapes near the edges. A note below says that compromise maps, such as Robinson and Winkel tripel, have a little distortion of everything.", cap:"Mercator spreads the parallels apart near the poles, so areas grow. Equal-area maps squeeze them together, so areas stay true but shapes bend."}
-    ]},
-    {h:"The Mercator debate, fairly", body:[
-      "People have argued about world map projections for decades. Here are the main positions.",
-      "**Critics of Mercator world maps** say the projection makes Europe and North America look too large. It makes Africa, South Asia and South America look too small. They argue that seeing such maps in schools for years can shape how people think about the importance of places. In February 2026, the Assembly of the African Union endorsed the “Correct the Map of Africa” initiative. It asks schools, media and organizations to use projections that show Africa’s true size, such as Equal Earth. On September 4, 2026, the UN General Assembly passed a resolution with the same aim, by 164 votes to 1, with 6 abstentions.",
-      "**Many cartographers** agree that Mercator is a poor choice for world maps of size or of data. But they add three points. First, Mercator is still the best choice for navigation and zoomable street maps. Second, every alternative distorts something else. Third, rectangular equal-area maps such as Gall–Peters distort shapes heavily. Around 1990, leading North American cartographers, such as Arthur Robinson, argued against using **any** rectangular world map, Mercator or Gall–Peters, for general world maps.",
-      "Boston’s choice in 2017, in the opening, shows both sides at once. It answered the critics of Mercator, and it drew criticism from cartographers who dislike rectangular equal-area maps.",
-      "What do these views share? Almost everyone agrees that a projection should **fit its purpose**, and that map readers should know which projection they are looking at. The disagreement is mostly about which projection should be the everyday “default” world map.",
+    {h:"Final say at home, no boss abroad", body:[
+      {lead:"Think of your home. Inside it, you decide the rules: when meals happen, who visits. Outside, no one is your boss, and your neighbors expect you not to walk into their homes either."},
+      "[[sovereignty|Sovereignty]] is that idea applied to states. It means the final say inside a territory, and no higher authority outside it. Scholars split it into two faces.",
+      {list:[
+        "**Internal sovereignty** is the state’s final authority over its own territory and people. Its laws apply there, and its courts decide.",
+        "**External sovereignty** is independence. No other state or body ranks above it. All states are legally equal, whatever their size. This is called **sovereign equality**."
+      ]},
+      {fig:'<svg viewBox="0 0 340 330"><rect class="d-panel" x="6" y="6" width="328" height="150" rx="12" stroke-width="1.5"/><text x="170" y="30" text-anchor="middle">Internal sovereignty</text><rect class="d-gold" x="110" y="44" width="120" height="34" rx="8" stroke-width="2"/><text x="170" y="66" text-anchor="middle">The state</text><path class="d-ink" d="M170 80 L170 100" stroke-width="2"/><rect class="d-sage" x="40" y="102" width="260" height="34" rx="8" stroke-width="2"/><text x="170" y="124" text-anchor="middle">Its people and territory</text><text class="s" x="170" y="150" text-anchor="middle">final say on laws and courts at home</text><rect class="d-panel" x="6" y="170" width="328" height="152" rx="12" stroke-width="1.5"/><text x="170" y="194" text-anchor="middle">External sovereignty</text><rect class="d-soft" x="100" y="206" width="140" height="30" rx="8" stroke-width="1.5" stroke-dasharray="5 4"/><text class="s" x="170" y="226" text-anchor="middle">no authority above</text><circle class="d-lup" cx="70" cy="272" r="26" stroke-width="2"/><circle class="d-rose" cx="150" cy="272" r="14" stroke-width="2"/><circle class="d-gold" cx="220" cy="272" r="22" stroke-width="2"/><circle class="d-sage" cx="284" cy="272" r="10" stroke-width="2"/><text class="s" x="170" y="314" text-anchor="middle">different sizes, equal in law</text></svg>', alt:"Two panels. Top, internal sovereignty: a box labeled the state above a wider box labeled its people and territory, with a note: final say on laws and courts at home. Bottom, external sovereignty: an empty dashed box labeled no authority above, over four circles of different sizes, with a note: different sizes, equal in law.", cap:"The two faces of sovereignty. Inside, the state has the final say. Outside, no one ranks above it, and every state is equal in law."},
       {h:"Your turn 1"},
-      "Open the website thetruesize.com, or a similar tool. Drag one country from near the equator toward a pole. Then drag one from near a pole toward the equator. In your notes, write how their drawn size changes."
+      "In your notes, label each example **internal** or **external** sovereignty. The answers are at the start of the next part.",
+      {ol:[
+        "A country’s highest court has the final say on a tax dispute.",
+        "A small state refuses a large neighbor’s demand to change its school textbooks.",
+        "A new law on driving applies everywhere in the country.",
+        "A country signs a treaty as an equal partner with a far richer one."
+      ]}
     ]},
-    {h:"Choosing a projection", body:[
-      "**A note on Your turn 1.** Countries grow as you drag them toward a pole and shrink as you drag them toward the equator. The tool redraws them on a Mercator map at each new latitude.",
-      {table:[["Purpose","A suitable kind of projection"],["Compare the sizes of countries or forests","Equal-area (e.g. Equal Earth)"],["Plan a sea route by compass","Mercator"],["Zoom in on city streets","Web Mercator"],["A general world map for a wall","Compromise (e.g. Winkel tripel, Robinson) or equal-area"],["A map of one small country","Almost any; distortion is small over small areas"]]},
-      "Distortion matters most for **small-scale** maps of large areas, like the whole world. On a large-scale map of one city, every common projection looks almost the same."
+    {h:"Sovereignty in the UN Charter", body:[
+      "**Answers to Your turn 1.** (1) Internal: final authority over law at home. (2) External: no outside power can give it orders. (3) Internal: its laws apply across its territory. (4) External: it deals with other states as an equal.",
+      "The UN Charter, signed in 1945, writes these ideas into its first principles (Article 2):",
+      {list:[
+        "**Article 2(1):** the UN “is based on the principle of the sovereign equality of all its Members.”",
+        "**Article 2(4):** members must not use force, or threaten to use it, against another state’s land or its independence.",
+        "**Article 2(7):** the UN may not step into matters “essentially within the domestic jurisdiction” of a state, that is, its own home affairs. The one exception is action ordered by the Security Council."
+      ]},
+      "The rule that outsiders should not interfere in a state’s internal affairs is often called **non-interference**, or [[westphalian-sovereignty|Westphalian sovereignty]]. You will see where that name comes from later in this lesson.",
+      {h:"Your turn 2"},
+      "Each sentence below describes a real kind of event. In your notes, write which Charter article (2(1), 2(4) or 2(7)) each one appeals to. The answers are at the start of the next part.",
+      {ol:[
+        "A government protests that a foreign power sent troops across its border.",
+        "A small state insists its vote at the UN counts as much as a great power’s.",
+        "A government says a UN body has no right to judge how it runs its own elections."
+      ]}
     ]},
-    {h:"Where you’ll see this", body:[
-      "Projections are behind every world map on your screen.",
-      {list:["**Web Mercator in map apps.** Most street map apps use Web Mercator. In 2018, Google Maps on computers began to show the whole Earth as a globe when you zoom far out, so country sizes look right at that zoom level.","**Flight paths.** On a flat map, the shortest route between two distant cities usually looks curved. Flight-tracking websites draw routes this way. On a globe, the same route is the shortest line, called a **great circle**.","**Data maps.** Some organizations use equal-area projections for world maps of data. In 2018, NASA’s Goddard Institute for Space Studies published a map of world temperatures in the Equal Earth projection. Before you compare sizes, check which projection a map uses."]}
+    {h:"A rule that is often bent", body:[
+      "**Answers to Your turn 2.** (1) Article 2(4): no use of force against another state’s territory. (2) Article 2(1): sovereign equality. (3) Article 2(7): no UN interference in domestic matters. (Whether a given matter really is purely domestic is often disputed, as the next paragraphs show.)",
+      "In practice sovereignty is often bent. The political scientist Stephen Krasner wrote *Sovereignty: Organized Hypocrisy* (1999). He showed that powerful states have interfered in weaker ones for centuries. In his account, sovereignty is a rule that everyone claims and many break when it suits them. He called this “organized hypocrisy”.",
+      "Krasner also showed that states regularly give up bits of control by choice. They sign treaties, join organizations or accept loans that come with conditions. States can also **pool** sovereignty, or share it. Members of the European Union make joint decisions in many areas. Members of the World Trade Organization accept its rulings on trade disputes.",
+      "Is that a loss of sovereignty? Views differ. Many lawyers say no: the state chose to join and can, in principle, leave, so joining is itself an act of sovereignty. Critics reply that leaving is often too costly to be a real choice, so the loss of control is real.",
+      "A newer idea adds a duty. World leaders backed the Responsibility to Protect in 2005. It says a state must protect its own people from genocide, war crimes, ethnic cleansing and crimes against humanity. If it clearly fails, others may act through the Security Council ({{responsibility-to-protect}}, Unit 23). Supporters see this as sovereignty growing up; critics fear it gives powerful states an excuse to intervene.",
+      {key:"Sovereignty means the final say at home and no boss abroad. It is the system’s central rule, and one of its most often bent."},
+      {h:"Your turn 3"},
+      "A politician says: “By joining this regional trade court, we have given away our sovereignty.” In your notes, write 3–4 sentences giving **both** views from this part. Checklist: (1) what the court can do to the country; (2) the view that joining is an act of sovereignty; (3) the critics’ reply; (4) no side taken unless you give a reason. A model answer is at the start of the next part."
     ]},
-    {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["There is one correct world map.","Every flat map distorts something. The right projection depends on the purpose."],["Mercator was designed to make some countries look important.","It was designed in 1569 for sailing by compass. Its size distortion follows from the geometry."],["Equal-area maps are perfect.","They keep areas true but distort shapes."],["Projection matters on every map equally.","It matters most for maps of large areas. For a city map, the difference is tiny."]]}
+    {h:"Westphalia, 1648: the standard story", body:[
+      "**Answer to Your turn 3 (a model).** By joining, the country accepts that the court’s rulings on trade cases bind it, so it has less freedom to act alone in that area. Many lawyers would say this is an exercise of sovereignty, not a loss: the country chose to join and could, in principle, leave. Critics reply that leaving may be so costly that the choice is not real, so some control has been lost in practice. Which view is stronger depends on how easy it would be to leave.",
+      "The standard story says the modern system of sovereign states began in 1648. That year, peace treaties were signed in the towns of Münster and Osnabrück, in the region of Westphalia in today’s Germany.",
+      "The treaties ended the Thirty Years’ War in the Holy Roman Empire. The Empire was a loose union of hundreds of small lands in today’s Germany and central Europe, under an emperor. They also ended the Eighty Years’ War between Spain and the Dutch Republic.",
+      "In the standard story, the **Peace of Westphalia** ended a world in which church, emperor and local rulers all claimed power over the same places. In its place came a world of separate, equal, sovereign states that didn’t interfere in each other’s religion or politics. That is why non-interference is called “Westphalian sovereignty”."
     ]},
-    {h:"Key terms", body:[
-      {terms:["map-projection","conformal-projection","equal-area-projection","compromise-projection","mercator-projection"]}
+    {h:"The Westphalian myth", body:[
+      "Many historians and IR scholars now call this story the **Westphalian myth**. In a well-known 2001 article, Andreas Osiander argued that the treaties don’t set out sovereignty in the modern sense. His evidence includes:",
+      {list:[
+        "The Holy Roman Empire wasn’t dissolved. It lasted until 1806, and the treaties became part of its constitution.",
+        "The treaties gave France and Sweden rights as guarantors (official protectors) of the settlement inside the Empire. That is closer to permitted *interference* than to non-interference.",
+        "The rule that a ruler could choose the religion of his territory dates back to the Peace of Augsburg in 1555, not 1648.",
+        "Sovereign states took shape slowly. They spread worldwide mainly through European empires and, later, decolonization (Lessons 9 and 10)."
+      ]},
+      "“Westphalian” is still a handy shorthand for a system of territorial states that claim sovereignty and equality. Just remember it names an idea that grew slowly, not one born in a single year.",
+      {warn:"If a source says “the Peace of Westphalia created the modern state system”, read it as the traditional textbook story, not a settled fact. A more careful version: 1648 became a *symbol* of a system that developed over centuries."}
+    ]},
+    {h:"Sovereignty after empire", body:[
+      "For most of the world, sovereignty arrived when empires ended in the 20th century. Many new states valued non-interference very highly. It protected them from their former colonial rulers. That is one reason many governments in Africa, Asia and Latin America still defend it strongly.",
+      "Scholars disagree about how strong these new states were. In *Quasi-States* (1990), Robert Jackson argued that many gained legal independence without strong control at home. Critics, including postcolonial scholars, reply that this label overlooks how colonial rule and the world economy created those weaknesses in the first place.",
+      {table:[["Misconception","Closer to the truth"],["Sovereignty means a state can do anything it likes.","States have agreed to treaties, human rights law and the UN Charter, and sovereignty is often bent."],["Joining an organization always means losing sovereignty.","Many lawyers see joining as an act of sovereignty. Critics say the loss of control can still be real."],["The Peace of Westphalia created today’s state system in 1648.","Many historians call this a myth. The system grew over centuries and spread through empire and decolonization."]]},
+      {terms:["sovereignty","westphalian-sovereignty"]}
     ]}
    ],
    try:[
-    {id:"e2u21-l7-x1", after:1, type:"mcq", q:"Why does every flat world map distort the Earth?", options:[
-      {t:"A curved surface can’t be flattened without stretching it", ok:true, why:"Right. Like an orange peel, a sphere can’t be flattened without distortion."},
-      {t:"Because mapmakers in the past didn’t have accurate measurements", why:"Even perfect measurements can’t solve it. The problem is geometry, not data."},
-      {t:"Because printers can’t print curves", why:"Printing is not the problem. Any flat surface, paper or screen, has the same issue."},
-      {t:"Because the Earth is shaped like a cube", why:"The Earth is close to a sphere, which is exactly why it can’t be flattened."}]},
-    {id:"e2u21-l7-x2", after:2, type:"match", q:"Match each projection type to what it keeps true.", pairs:[
-      ["Conformal","Angles and the shapes of small areas","Conformal maps keep local shapes and angles."],
-      ["Equal-area","Relative sizes of regions","Equal-area maps keep areas in proportion."],
-      ["Compromise","No single property exactly, but all distortions moderate","Compromise maps balance the errors."]]},
-    {id:"e2u21-l7-x3", after:3, type:"number", q:"On a Mercator map, areas at **60° latitude** are drawn about **4 times** too large compared with areas at the equator. A region at 60° N really covers **150,000 km²**. How large does it **look**, compared with equatorial regions, in km²?", answer:600000, tol:0, unit:"km²", why:"Multiply the real area by the stretch: 150,000 × 4 = **600,000 km²**. It looks as big as an equatorial region of 600,000 km².", wrongs:[{v:37500, tol:0, why:"This divides by 4. Mercator enlarges areas far from the equator, so multiply."},{v:300000, tol:0, why:"This doubles the area. The stretch at 60° is about 4 times, not 2."}]},
-    {id:"e2u21-l7-x4", after:3, type:"number", q:"Africa covers about **30.4 million km²** and Greenland about **2.17 million km²**. How many times larger is Africa? Round to the nearest whole number.", answer:14, tol:0.5, unit:"times", why:"30.4 ÷ 2.17 = 14.0. Africa is about **14 times** larger, even though the two can look similar on a Mercator map.", wrongs:[{v:28, tol:1, why:"This subtracts (30.4 − 2.17 ≈ 28). “How many times larger” needs division."},{v:0.07, tol:0.01, why:"This divides the wrong way (2.17 ÷ 30.4). Divide the larger area by the smaller."}]},
-    {id:"e2u21-l7-x5", after:5, type:"spot", q:"A blog post about map projections. Tap each sentence that is **not accurate or not fair**.", ask:"not accurate or fair", parts:[
-      {t:"Mercator made his map in 1569 to help sailors steer by compass.", flag:false, why:"Accurate."},
+    {id:"e2u21-l7-x1", after:0, type:"sort", q:"Does each example show **internal** or **external** sovereignty?", buckets:["Internal sovereignty","External sovereignty"], items:[
+      {t:"A national parliament passes a law that applies in every province.", b:0, why:"Final authority over law inside the territory is internal sovereignty."},
+      {t:"A small state has one vote in the UN General Assembly, the same as a giant.", b:1, why:"Legal equality with other states is part of external sovereignty."},
+      {t:"A country’s courts have the final say on crimes committed on its soil.", b:0, why:"The state’s own courts decide: internal sovereignty."},
+      {t:"A government refuses to let a foreign power choose its ministers.", b:1, why:"Independence from outside authority is external sovereignty."},
+      {t:"A state collects taxes from everyone living in its territory.", b:0, why:"Authority over its own people and territory is internal sovereignty."}
+    ]},
+    {id:"e2u21-l7-x2", after:1, type:"mcq", q:"A UN committee criticizes how a country runs its prisons. The government replies: “This is our internal affair.” Which part of the UN Charter is the government appealing to?", options:[
+      {t:"Article 2(7), on matters within a state’s domestic jurisdiction", ok:true, why:"Right. It bars the UN from intervening in matters essentially within a state’s domestic jurisdiction. Governments often cite Article 2(7). Whether prison conditions are purely domestic is debated, because states have also signed human rights treaties."},
+      {t:"Article 2(1), sovereign equality", why:"Sovereign equality is about states being equal to each other. The government’s point is that outsiders should stay out of its domestic affairs."},
+      {t:"Article 2(4), the ban on the threat or use of force against other states", why:"No one used or threatened force here. The dispute is about criticism of domestic affairs."},
+      {t:"Article 4, on admitting new members", why:"Article 4 is about joining the UN, not about interference."}
+    ]},
+    {id:"e2u21-l2-x7", after:2, type:"mcq", q:"Stephen Krasner described sovereignty as “organized hypocrisy”. What did he mean?", options:[
+      {t:"States all claim the rule, yet often break it or give parts away.", ok:true, why:"Right. Powerful states often break the sovereignty rule, and states regularly give parts of it away. The rule is widely proclaimed and widely bent, by intervention, treaties and conditional loans."},
+      {t:"Sovereignty is an illusion and has no effect on how states behave.", why:"Krasner didn’t say it was meaningless. It shapes behavior, even though it is often broken."},
+      {t:"Only democracies can be truly sovereign.", why:"Sovereignty has nothing to do with the type of government."},
+      {t:"International organizations have replaced sovereign states.", why:"Krasner’s point is about states bending the rule, not about states disappearing."}
+    ]},
+    {id:"e2u21-l7-x3", after:2, type:"mcq", q:"Several states agree that a joint council will set fishing limits for all of them, and that its decisions will bind every member. What is this called?", options:[
+      {t:"Pooling sovereignty", ok:true, why:"Right. The states share decision-making in one area through a common body, as EU members do in many fields."},
+      {t:"Losing statehood", why:"They remain states with populations, territory, governments and independence. They have chosen to decide one area together."},
+      {t:"Organized hypocrisy", why:"Krasner’s phrase is about claiming a rule while breaking it. Here the states openly agree to share decisions."},
+      {t:"Non-interference", why:"Non-interference means outsiders stay out of a state’s internal affairs. Here the states invite joint decisions."}
+    ]},
+    {id:"e2u21-l2-x6", after:4, type:"spot", q:"Priya found this summary online. Tap each claim that is **inaccurate or overstated**.", ask:"inaccurate or overstated", parts:[
+      {t:"The Peace of Westphalia was signed in 1648 in Münster and Osnabrück.", flag:false, why:"Accurate: the treaties were negotiated and signed in those two Westphalian towns in 1648."},
       " ",
-      {t:"Mercator maps are useless and should never be used.", flag:true, why:"Too strong. Mercator still works well for navigation and for zoomable street maps."},
+      {t:"It ended the Thirty Years’ War.", flag:false, why:"Accurate (and it also ended the Eighty Years’ War between Spain and the Dutch Republic)."},
       " ",
-      {t:"Mercator world maps make places near the poles look much larger than they are.", flag:false, why:"Accurate: areas are stretched more and more toward the poles."},
-      " ",
-      {t:"Equal Earth shows sizes correctly with no distortion at all.", flag:true, why:"Equal Earth keeps areas true, but it still distorts shapes."},
-      " ",
-      {t:"In 2026, African Union leaders backed a plan that asks for maps showing Africa’s true size.", flag:false, why:"Accurate. African Union leaders backed the “Correct the Map” plan in February 2026."}]},
-    {id:"e2u21-l7-x6", after:6, type:"sort", q:"Which kind of projection suits each purpose best?", buckets:["Mercator","Equal-area"], items:[
-      {t:"Comparing the forest area of different countries", b:1, why:"Size comparisons need true areas."},
-      {t:"Drawing a ship’s route by compass bearing", b:0, why:"Mercator makes compass lines straight."},
-      {t:"A world map of population density", b:1, why:"Data maps of the world need true areas."},
-      {t:"A zoomable street map of a city", b:0, why:"Web Mercator keeps local angles and shapes as you zoom."},
-      {t:"Showing how large Africa is compared with Europe", b:1, why:"Only an equal-area map shows the true size difference."}]},
-    {id:"e2u21-l7-x7", type:"explain", q:"Summarize the debate about Mercator world maps fairly. Give one point from its critics, and one from mapmakers who defend some uses of it.", size:"3–5 sentences", prompt:"Critics say… Cartographers reply…", model:"Critics say that Mercator world maps make places far from the equator, such as Greenland, Europe and North America, look much too large. Africa and other tropical regions look too small. This may shape how people see the importance of places. The African Union endorsed an initiative in 2026 asking for equal-area maps such as Equal Earth. Cartographers often agree Mercator is a poor choice for world size comparisons, but say it is still the right tool for navigation and zoomable street maps. They add that every projection distorts something, so the choice should fit the purpose.", points:["States the critics’ point about enlarged high-latitude areas","Gives the Greenland and Africa example or the African Union initiative","States a defense of Mercator for some purposes","Says every projection distorts and the choice should fit the purpose"]}
+      {t:"It abolished the Holy Roman Empire,", flag:true, why:"Inaccurate. The Empire continued until 1806, and the treaties became part of its constitution."},
+      " and ",
+      {t:"from that moment on every state in the world was sovereign and equal.", flag:true, why:"Overstated. Sovereign statehood developed over centuries. Most of the world was under empires and colonial rule until the 20th century."},
+      " Today, ",
+      {t:"many historians call the idea that 1648 created the modern state system a myth or a simplification.", flag:false, why:"Accurate. Scholars such as Andreas Osiander have argued this."}
+    ]},
+    {id:"e2u21-l7-x4", after:5, type:"explain", q:"Explain why many newly independent states valued non-interference so highly, and give one problem the principle can create.", size:"3–4 sentences", hint:"Think about who had interfered in them before independence, and about people inside a state who may need help.", model:"Many new states had just won independence from colonial rule, so non-interference protected them from their former rulers and from great powers. It also matched the UN Charter’s promise of sovereign equality, which gave small and poor states the same legal standing as rich ones. One problem is that a government can use the principle to shield itself from criticism when it mistreats its own people. That is why ideas such as the Responsibility to Protect are debated.", points:["Links the value of non-interference to the experience of colonial rule", "Mentions sovereign equality or protection from more powerful states", "Names a problem, such as shielding abuses from outside criticism", "Connects the problem to a debate such as the Responsibility to Protect"]}
    ],
-   apply:{intro:"These tasks let you see projections for yourself. All the tools named are free websites.",
+   apply:{
+    intro:"Read sovereignty in real documents and news. Everything here is free and needs no account.",
     tasks:[
-     {t:"Drag countries", how:["Open thetruesize.com (or a similar size-comparison tool).","Drag Greenland down to Africa, and drag one African or South Asian country up toward northern Europe.","Write how their drawn sizes change, and why."], write:"Countries moved… what changed… why…"},
-     {t:"One place on three projections", how:["Search for images of world maps in three projections: Mercator, Equal Earth and Winkel tripel (or Robinson).","Pick one country far from the equator and one near it.","For each projection, describe how large and what shape each country looks."], write:"Country near the equator on Mercator… on Equal Earth… on Winkel tripel… Country far from the equator…"},
-     {t:"Which projection is that?", how:["Find a world map in a textbook, news story or wall map.","Look for the projection name in its notes. If none is given, guess from its shape: is it a rectangle with huge polar areas, or rounded?","Write whether its projection suits its purpose."], write:"Map… projection named or guessed… purpose… suitable? why…"}
+     {t:"Read sovereignty in the UN Charter", how:[
+       "Find the UN Charter on the United Nations website (un.org) and open Chapter I.",
+       "Read Article 2, paragraphs 1, 4 and 7.",
+       "Copy one phrase from each and write what it means in your own words."
+     ], write:"2(1) phrase… In my words… 2(4) phrase… In my words… 2(7) phrase… In my words…"},
+     {t:"Find sovereignty in the news", how:[
+       "Search a news site for the word “sovereignty” and choose one recent story.",
+       "Write who is claiming sovereignty, and against whom.",
+       "Decide which face of sovereignty the claim is about: the inside face, the outside face, or keeping outsiders out."
+     ], write:"The story… Who claims sovereignty… Against whom… Which face of sovereignty…"},
+     {t:"Shared or given away?", how:[
+       "Choose one organization a country you know belongs to (a regional body, a trade agreement, a court).",
+       "Find one decision it can make that binds its members.",
+       "Write one sentence for the view that membership is an act of sovereignty, and one for the view that it is a loss of control."
+     ], write:"Organization… A decision members must follow… Sovereign choice because… Loss of control because…"}
     ],
-    proof:"Notes on how countries change size on a Mercator map. One place compared on three projections. One real world map with its projection and a judgment about its purpose."},
-   read:[{book:"hgeog", where:"Chapter 1 “Introduction to Geography”, section “Mapping the World” (the part on projections)", note:"Read it after this lesson. It explains projection with the orange-peel example and the Greenland comparison."}]
+    proof:"Three phrases from Article 2 of the UN Charter in your own words. One news story about sovereignty, labeled by type. Two views on one organization’s binding decisions."
+   },
+   read:[
+    {book:"ospol", where:"Chapter 14, section 14.3 “Sovereignty and Anarchy” (the part on sovereignty)", note:"Read it after this lesson. As you read, look for: does the book present 1648 as settled fact or as a debated story?"},
+    {book:"eir", where:"Chapter 1 “The Making of the Modern World” (Erik Ringmar), first half", note:"How sovereign states took shape in Europe, and the traditional Westphalian story told well."}
+   ]
   },
-  /* ===================== LESSON 8 · Thematic maps ===================== */
-  {id:"e2u21-l8", title:"Thematic maps: choropleths, dots, symbols and isolines", minutes:85,
-   hook:{q:"A map colors each district by the **number** of people with a disease. The darkest district has the most cases. Is it the place where a person is most likely to get sick?", options:["Not necessarily: it may just have the most people","Yes, the most cases always means the highest risk","Yes, if the colors are bright enough","No, maps can’t show disease"], answer:0, reveal:"**Not necessarily.** A district with a million people will usually have more cases than one with ten thousand, even if the risk is lower. To compare risk, the map must show a **rate**, such as cases per 1,000 people. This is one of the most common map mistakes. This lesson teaches four kinds of thematic map and how to read each one safely."},
+  /* ===================== LESSON 5 · Nations and nationalism ===================== */
+  {id:"e2u21-l8", title:"Nations, nationalism and self-determination", minutes:80,
+   hook:{q:"Which of these countries is most often given as an example of “one nation, one state”?", options:["Iceland","India","Nigeria","The United Kingdom"], answer:0, reveal:"**Iceland.** Most of its people share one language and one history, so it comes close to the ideal of one nation with its own state. Even so, Iceland has immigrants and minorities. India, Nigeria and the United Kingdom each bring together several peoples in one state, and that pattern is far more common. This lesson looks at what a nation is, why nations and states rarely line up, and the powerful ideas of nationalism and self-determination."},
    goals:[
-     "Recognize choropleth, dot density, proportional symbol and isoline maps",
-     "Explain which kind of data each type of map suits",
-     "Calculate a rate per 1,000 people and explain why choropleth maps should show rates, not counts",
-     "Spot other ways a thematic map can mislead: class breaks, colors and large empty areas"
+     "Explain what a nation is, and Anderson’s idea of “imagined communities”",
+     "Tell the nation-state ideal from the two more common patterns, with examples",
+     "Describe the two faces of nationalism, and civic and ethnic nationalism",
+     "Explain self-determination and the hard questions it raises"
    ],
    learn:[
-    {h:"Charts and maps for Paris, 1900", body:[
-      {lead:"In 1900, visitors to the world’s fair in Paris could see a set of bright, hand-drawn charts and maps about Black life in the United States."},
-      "They were made by the sociologist W. E. B. Du Bois, with students of Atlanta University, in the state of Georgia. Today the Library of Congress keeps them.",
-      "Many were about Black life in the state of Georgia. Some were thematic maps, and others were charts of numbers about people’s lives and work.",
-      "The aim was to show, with data, the progress Black Americans had made in the 35 years since the end of slavery.",
-      "A thematic map turns numbers about places into a pattern you can see at once. That is its power, and the reason to read it carefully."
-    ]},
-    {h:"Maps of one theme", body:[
-      {lead:"A thematic map takes one topic and shows how it changes across space."},
-      "Lesson 5 introduced the [[thematic-map|thematic map]]. Rainfall, income, voting, language, disease: almost anything that can be counted or measured in places can be mapped. Different kinds of data need different kinds of thematic map. Four kinds are used most often.",
-      {table:[["Map type","What it shows","Best for"],["Choropleth","Areas shaded by a value","Rates and percentages for areas (e.g. % of homes with internet)"],["Dot density","One dot for a set number of things","Where things are clustered or spread out"],["Proportional symbol","Symbols sized by a value","Counts at places (e.g. city populations)"],["Isoline","Lines joining equal values","Things that change smoothly (height, temperature, rain)"]]}
-    ]},
-    {h:"Choropleth maps", body:[
-      "A [[choropleth-map|choropleth map]] shades each area, such as a country, province or district, according to a value. Darker usually means more. Choropleths are everywhere in the news, because they are easy to make from official statistics.",
-      "Choropleths work best with **rates or percentages**: values that don’t depend on the size of the area or the number of people. Examples: the percentage of adults who can read, deaths per 1,000 people, or average rainfall. With raw **counts**, a choropleth mainly shows where many people live.",
-      {ex:"Two districts report cases of an illness.\n\n- **District A:** 50,000 people, 500 cases.\n- **District B:** 5,000 people, 200 cases.\n\n**Count map:** A has 500 cases and B has 200, so A is shaded darker.\n\n**Rate per 1,000 people:** divide the cases by the population, then multiply by 1,000.\n- A: 500 ÷ 50,000 × 1,000 = **10 per 1,000**\n- B: 200 ÷ 5,000 × 1,000 = **40 per 1,000**\n\n**Rate map:** B is shaded darker. A person in B is four times as likely to be sick.\n\nThe two maps point to opposite districts. Only the rate map answers the question “Where is the risk highest?”", label:"Example: counts or rates?"},
-      {fig:"<svg viewBox='0 0 340 300'><text x='170' y='20' text-anchor='middle'>The same data, two choropleths</text><text x='85' y='46' text-anchor='middle'>Counts</text><text x='255' y='46' text-anchor='middle'>Rates per 1,000</text><rect class='d-rose' x='15' y='60' width='140' height='110' stroke-width='2'/><rect class='d-panel' x='15' y='180' width='140' height='60' stroke-width='1.5'/><text x='85' y='112' text-anchor='middle'>A: 500</text><text class='s' x='85' y='132' text-anchor='middle'>HIGH</text><text x='85' y='208' text-anchor='middle'>B: 200</text><text class='s' x='85' y='226' text-anchor='middle'>low</text><rect class='d-panel' x='185' y='60' width='140' height='110' stroke-width='1.5'/><rect class='d-rose' x='185' y='180' width='140' height='60' stroke-width='2'/><text x='255' y='112' text-anchor='middle'>A: 10</text><text class='s' x='255' y='132' text-anchor='middle'>low</text><text x='255' y='208' text-anchor='middle'>B: 40</text><text class='s' x='255' y='226' text-anchor='middle'>HIGH</text><text class='s' x='170' y='266' text-anchor='middle'>A has 50,000 people; B has 5,000.</text><text class='s' x='170' y='286' text-anchor='middle'>Shaded = high. The high district switches.</text></svg>", alt:"Two simple maps of the same two districts. On the left, shaded by counts, the large district A with 500 cases is shaded as high and the small district B with 200 cases is pale. On the right, shaded by rate per 1,000 people, A at 10 is pale and B at 40 is shaded as high. A note says A has 50,000 people and B has 5,000, so the high district switches.", cap:"Shading by counts makes the big district look worst. Shading by rates shows where the risk is highest."},
-      {warn:"A second trap: on a choropleth, large areas with few people catch the eye. A huge, empty desert district gets as much ink as a crowded city of millions. When you read an election or population choropleth, remember that land area is not the same as people."}
-    ]},
-    {h:"Class breaks and colors", body:[
-      "Most choropleths group values into a few **classes**, such as 0–10, 10–20 and 20–40, and give each class a color. Where the class boundaries, or **breaks**, are placed can change the picture a lot. With one set of breaks, a country can look evenly colored; with another, it can look sharply divided.",
-      "Color matters too. A map of one quantity from low to high should use one color from light to dark, called a [[sequential-palette|sequential palette]]. Rainbow colors make some values look more important than others for no reason, and they are hard to read for people with color blindness. Data Literacy, Unit 4 explains color choices and other chart tricks in more detail ({{misleading-charts|misleading charts}}).",
-      {tip:"When you read a choropleth, find the legend first. Check the class breaks, the units (count or rate?) and the date of the data."}
-    ]},
-    {h:"Dot density and proportional symbols", body:[
-      "A [[dot-density-map|dot density map]] places one dot for a set number of things, for example one dot for 1,000 people or for 10 farms. Dense clusters show where things are concentrated; empty spaces show where they are not. The map shows the pattern, but you can’t read exact values from it.",
-      "A famous early dot map was made by the doctor John Snow during a cholera outbreak in the Soho district of London in 1854. He marked the deaths on a street map and showed that many were clustered around one public water pump on Broad Street. The map is often told as the story of how cholera was proved to spread through water. Historians add that Snow’s strongest evidence came from comparing the death rates of households supplied by two different water companies. The map helped show the pattern, and the comparison tested the cause.",
-      "A [[proportional-symbol-map|proportional symbol map]] draws a symbol, usually a circle, at each place, sized by its value. A city of 10 million gets a large circle; a town of 50,000 gets a small one. Proportional symbols suit **counts** at points, such as city populations, cars at border crossings or tons of cargo at ports. Make sure the legend says whether the circle’s **area** or its **width** matches the value; readers judge area.",
-      {ex:"A map shows two cities with circles. City X has 4 million people; City Y has 1 million.\n\n**If the circle’s area matches the population:** X’s circle has 4 times the area of Y’s. Its width is only 2 times as large, because area grows with the square of the width (2 × 2 = 4).\n**If the circle’s width matches the population:** X’s circle is 4 times as wide, so its area is 16 times as large (4 × 4). X looks 16 times bigger, not 4 times.\n\nReaders judge circles mostly by area. So the honest choice is to scale the **area** to the value. Good maps say so in the legend.", label:"Example: how big should the circle be?"},
-      {h:"A map millions checked every day"},
-      "In early 2020, a team at Johns Hopkins University in the United States built an online map of COVID-19 cases.",
-      {table:[["",""],["Launched","Early 2020"],["Map type","Mostly proportional symbols: a red circle for each country or area, sized by the number of reported cases"],["Data","Reports from governments and health agencies around the world, collected every day"],["Users","People, news organizations and governments around the world"],["Ended","Johns Hopkins later stopped collecting new data"]]},
-      "The circles showed **counts**. So countries with many people, and with a lot of testing, had big circles. To compare the risk in two countries, readers needed **rates**, such as cases per 100,000 people.",
+    {h:"What a nation is", body:[
+      {lead:"A state is an organization. A nation is a feeling of belonging, shared by millions of people who will never meet."},
+      "A [[nation]] is a large group of people who see themselves as one community. They usually share some mix of language, history, culture, religion or homeland. Often they want to govern themselves.",
+      "In 1983 the political scientist Benedict Anderson called nations **“imagined communities”**. You will never meet most members of your nation. Yet many people feel a deep bond with them. Anderson argued that newspapers, books in shared languages, maps and schools helped people imagine themselves as one nation.",
+      "“Imagined” doesn’t mean fake. Nations are [[social-construction|socially constructed]]: people make them through shared stories, symbols and habits. That doesn’t make them any less real in their effects. People vote, march, celebrate and sometimes die for their nation.",
       {h:"Your turn 1"},
-      "Find a choropleth map in a news story or a statistics office website. In your notes, write whether it shows counts or rates, and what its class breaks are."
+      "Think of a nation you know well, your own or another. In your notes, list three things that help millions of strangers feel part of it: symbols, stories, events or habits. Then compare your list with the model at the start of the next part."
     ]},
-    {h:"Isoline maps", body:[
-      "**A note on Your turn 1.** If the map shows counts, ask whether a rate map would tell a different story, as in the District A and B example.",
-      "An [[isoline-map|isoline map]] draws lines that join places with the same value. “Iso” means “equal”. Isolines suit things that change smoothly across space, with no sudden jumps at borders.",
-      {list:["**Contour lines** join places at the same height above sea level. Lines close together mean a steep slope; lines far apart mean gentle land.","**Isotherms** join places with the same temperature.","**Isobars** join places with the same air pressure, on weather maps.","**Isohyets** join places with the same amount of rain."]},
-      "To read an isoline map, follow one line: every point on it has the same value. Between two lines, the value is between theirs. Unit 18 uses isotherms to explain climates."
+    {h:"Nation-states, and why few states fit", body:[
+      "**Answer to Your turn 1 (a model).** Common answers include a flag and an anthem, a national holiday and history taught in schools. Others are a national sports team, national news, a shared language, maps of the homeland and money with national heroes on it. Each one lets strangers feel they share something. That is Anderson’s point.",
+      "A [[nation-state]] is the ideal in which one nation has its own state, so that political borders and national identity line up. Few states fit it perfectly. Iceland and Japan are often given as close examples, though both have minorities and immigrants.",
+      {fig:'<svg viewBox="0 0 340 384"><rect class="d-panel" x="6" y="6" width="328" height="112" rx="12" stroke-width="1.5"/><text x="170" y="28" text-anchor="middle">Close to one nation, one state</text><rect class="d-ink" x="110" y="40" width="120" height="60" rx="6" fill="none" stroke-width="2"/><circle class="d-lup" cx="170" cy="70" r="24" stroke-width="2"/><rect class="d-panel" x="6" y="130" width="328" height="112" rx="12" stroke-width="1.5"/><text x="170" y="152" text-anchor="middle">Several nations in one state</text><rect class="d-ink" x="80" y="164" width="180" height="60" rx="6" fill="none" stroke-width="2"/><circle class="d-lup" cx="122" cy="194" r="20" stroke-width="2"/><circle class="d-sage" cx="170" cy="194" r="20" stroke-width="2"/><circle class="d-gold" cx="218" cy="194" r="20" stroke-width="2"/><rect class="d-panel" x="6" y="254" width="328" height="122" rx="12" stroke-width="1.5"/><text x="170" y="276" text-anchor="middle">One nation across several states</text><rect class="d-ink" x="28" y="290" width="88" height="60" rx="6" fill="none" stroke-width="2"/><rect class="d-ink" x="126" y="290" width="88" height="60" rx="6" fill="none" stroke-width="2"/><rect class="d-ink" x="224" y="290" width="88" height="60" rx="6" fill="none" stroke-width="2"/><ellipse class="d-rose" cx="170" cy="320" rx="120" ry="18" stroke-width="2" fill-opacity="0.6"/><text class="s" x="170" y="368" text-anchor="middle">Square = state border · circle = a nation</text></svg>', alt:"Three panels. Top: one square (a state border) with one circle (a nation) inside it, labeled close to one nation, one state. Middle: one square containing three different circles, labeled several nations in one state. Bottom: three squares side by side with one long oval stretching across all three, labeled one nation across several states.", cap:"Nations and states rarely line up neatly. Squares are state borders; circles are nations."},
+      "Two other patterns are much more common.",
+      {list:[
+        "**Several nations or peoples in one state.** The United Kingdom brings together England, Scotland, Wales and Northern Ireland. Nigeria and India contain hundreds of [[ethnicity|ethnic]] and language groups. Bolivia’s 2009 constitution calls the country a “Plurinational State”.",
+        "**One nation across several states.** Somali communities live in Somalia, Ethiopia, Kenya and Djibouti. Kurdish communities live mainly in Turkey, Iraq, Iran and Syria. The Kurds are often described as one of the largest nations without a state of their own: a **[[stateless-nation|stateless nation]]**."
+      ]},
+      {h:"Your turn 2"},
+      "In your notes, put each case into one of the three patterns in the diagram. The answers are at the start of the next part.",
+      {ol:[
+        "Belgium, with Dutch-speaking, French-speaking and German-speaking communities",
+        "Basque communities living on both sides of the border between Spain and France",
+        "An island state where nearly everyone shares one language, history and religion, and few of its people live abroad",
+        "Canada, whose parliament voted in 2006 that the Québécois form a nation within a united Canada"
+      ]}
     ]},
-    {h:"Choosing the right map", body:[
-      {table:[["You want to show…","Use…"],["The share of homes with clean water in each district","Choropleth (a percentage)"],["The number of people in each large city","Proportional symbols (counts at points)"],["Where small farms are clustered in a valley","Dot density"],["How height changes across a mountain range","Isolines (contours)"],["The number of cases by district, to compare risk","First change counts into rates, then a choropleth"]]}
+    {h:"Nationalism: two faces", body:[
+      "**Answers to Your turn 2.** (1) Several nations or peoples in one state. (2) One nation across several states. (3) Close to one nation, one state. (4) Several nations in one state: the Québécois are recognized as a nation inside Canada, and so are many Indigenous peoples, who call themselves First Nations.",
+      "[[nationalism|Nationalism]] is the belief that a nation should have its own state, or more broadly a strong loyalty to one’s nation.",
+      "It has two very different faces. Nationalism drove the fight for independence that ended empires in Latin America, Asia, Africa and the Caribbean. It has also fueled wars, the persecution of minorities and, at worst, [[genocide]]. IR scholars study both faces without assuming nationalism is always good or always bad.",
+      "Many scholars separate two kinds:",
+      {table:[["Question","Civic nationalism","Ethnic nationalism"],["Who belongs?","Everyone who shares citizenship and the country’s political values","People who share descent, ancestry or a culture"],["Can newcomers join?","Yes, by becoming citizens","Hard or impossible"],["A common criticism","Can still pressure minorities to give up their culture","Easily excludes or targets minorities"]]},
+      "Real nationalisms usually mix the two. The labels help you see which idea a speech or a policy leans on.",
+      {h:"Your turn 3"},
+      "Read the two invented speeches. In your notes, write whether each leans toward **civic** or **ethnic** nationalism, and the phrase that shows it. The answers are at the start of the next part.",
+      {ol:[
+        "“Anyone who lives here, obeys our laws and takes our oath is one of us, wherever their parents were born.”",
+        "“Our nation is the people whose grandparents’ grandparents farmed this valley. Others may live here, but they will never belong.”"
+      ]}
     ]},
-    {h:"Where you’ll see this", body:[
-      "Thematic maps are some of the most common maps you meet online.",
-      {table:[["Where","Kind of map"],["Election night maps in the news","Choropleths of results by area. Remember that land area is not people."],["Weather apps","Temperature and pressure maps with isolines, and radar maps of rain"],["Health and statistics websites","Choropleths of rates, such as deaths per 100,000 people"],["Our World in Data","A free website with world choropleth maps on many topics"]]}
+    {h:"Self-determination", body:[
+      "**Answers to Your turn 3.** (1) Civic: “anyone who … takes our oath is one of us” makes belonging a matter of shared citizenship and law. (2) Ethnic: “whose grandparents’ grandparents farmed this valley” makes belonging a matter of descent, and “they will never belong” shuts newcomers out.",
+      "Closely tied to nationalism is [[self-determination]]: the principle that a people has the right to choose its own political status. The UN Charter names “self-determination of peoples” among the UN’s purposes (Article 1). It was central to the end of empires after 1945 (Lesson 10).",
+      "But it is hard to apply. Two questions cause most of the trouble.",
+      {list:[
+        "**Who counts as “a people”?** A whole colony? A region? A language group? People disagree, and the answer decides who gets to choose.",
+        "**Does it mean independence?** Self-determination can mean a new state. It can also mean self-government inside an existing state, with its own parliament, language rights or local laws."
+      ]},
+      "It can also clash with another principle: the **territorial integrity** of existing states (the protection of a state’s borders in the UN Charter). Most states fear that if one region may leave, others will follow.",
+      {ex:"South Sudan, January 2011: under a peace agreement that ended a long civil war, the south voted on independence. About 99% voted to leave Sudan, and South Sudan became independent in July 2011.\n\nScotland, September 2014: by agreement between the UK and Scottish governments, voters were asked whether Scotland should become independent. About 55% voted No, so Scotland stayed in the United Kingdom.\n\nBoth votes happened with the agreement of the existing state. Where a state refuses, a vote is much more contested.", label:"Example: two votes on independence"},
+      {key:"Nations are imagined but powerful. Self-determination gives peoples a right to choose, but who counts as a people, and what they may choose, is often disputed."}
     ]},
     {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["The darkest area on a map has the biggest problem.","Check whether the map shows counts or rates. Counts often just show where many people live."],["Big colored areas mean many people.","Large areas can be nearly empty. Area and population are different."],["The colors and breaks are neutral.","Class breaks and palettes change the impression. Read the legend."],["John Snow’s map alone proved cholera spreads through water.","The map showed a pattern. His comparison of two water companies’ customers was the stronger test."]]}
+      {table:[["Misconception","Closer to the truth"],["Every country is a nation-state.","Most states contain several nations or peoples, and some nations span several states."],["“Imagined communities” means nations are fake.","The bonds are built by people, but they are real in their effects."],["Nationalism is always bad.","It has powered independence movements as well as wars and persecution."],["Self-determination always means a new state.","It can also mean self-government inside an existing state."]]}
     ]},
     {h:"Key terms", body:[
-      {terms:["choropleth-map","dot-density-map","proportional-symbol-map","isoline-map","sequential-palette"]}
+      "Here are the main terms from this lesson, with short definitions. Tap a term to open its full glossary entry.",
+      {terms:["nation","nation-state","stateless-nation","nationalism","self-determination"]}
     ]}
    ],
    try:[
-    {id:"e2u21-l8-x1", after:1, type:"match", q:"Match each map to its type.", pairs:[
-      ["Provinces shaded by the percentage of adults who can read","Choropleth","Areas are shaded by a rate."],
-      ["One dot for every 500 goats","Dot density","Each dot stands for a set number."],
-      ["Circles at each port, sized by tons of cargo","Proportional symbol","Symbol size shows a count at a point."],
-      ["Lines joining places with the same yearly rainfall","Isoline","Lines join equal values."]]},
-    {id:"e2u21-l8-x2", after:2, type:"number", q:"A district has **8,000** people and **30** reported cases of a fever. What is the rate **per 1,000 people**?", answer:3.75, tol:0.01, unit:"per 1,000", why:"30 ÷ 8,000 = 0.00375. Multiply by 1,000: **3.75 per 1,000** people.", wrongs:[{v:0.00375, tol:0.00001, why:"This is the rate per person. Multiply by 1,000."},{v:266.67, tol:0.5, why:"This divides the wrong way (8,000 ÷ 30). Divide cases by population."},{v:375, tol:0, why:"This multiplies by 100,000. The question asks per 1,000 people."}]},
-    {id:"e2u21-l8-x3", after:2, type:"number", q:"City X has **120,000** people and **84** road deaths in a year. What is its road-death rate **per 100,000 people**?", answer:70, tol:0.1, unit:"per 100,000", why:"84 ÷ 120,000 = 0.0007. Multiply by 100,000: **70 per 100,000**.", wrongs:[{v:0.7, tol:0.01, why:"This is the rate per 1,000. The question asks per 100,000."},{v:7, tol:0.01, why:"Check the multiplication: 0.0007 × 100,000 = 70."}]},
-    {id:"e2u21-l8-x4", after:2, type:"mcq", q:"A news site shows a choropleth of the **number** of people without jobs in each province. The capital’s province is darkest. What is the best conclusion?", options:[
-      {t:"Unemployment is worst in the capital, because it has the darkest color on the map", why:"Not yet. The capital probably has the most people, so it can have the most unemployed even with a low rate."},
-      {t:"The colors must be wrong", why:"The colors may be right for counts. The problem is the choice of counts for a comparison."},
-      {t:"Choropleths can’t show unemployment", why:"They can, using the unemployment rate."},
-      {t:"It mostly shows where people live; map the rate instead", ok:true, why:"Right. To compare provinces, map the unemployment rate, not the count."}]},
-    {id:"e2u21-l8-x5", after:4, type:"mcq", q:"What do historians say about John Snow’s 1854 cholera map?", options:[
-      {t:"It was the only evidence he had", why:"He also compared the homes of two water companies’ customers. That was stronger evidence."},
-      {t:"It was a choropleth of London’s boroughs", why:"Snow marked individual deaths on streets, like a dot map, not shaded areas."},
-      {t:"It showed a cluster; a separate comparison tested the cause", ok:true, why:"Right. The map showed the pattern; the comparison tested the cause."},
-      {t:"It showed that cholera spread through the air from the river and the sewers", why:"Snow argued the opposite: that it spread through water."}]},
-    {id:"e2u21-l8-x6", after:6, type:"sort", q:"Which map type suits each dataset best?", buckets:["Choropleth","Proportional symbol","Isoline"], items:[
-      {t:"The percentage of children in school, by district", b:0, why:"A rate for areas suits a choropleth."},
-      {t:"The population of the 20 largest cities in a country", b:1, why:"Counts at points suit proportional symbols."},
-      {t:"Average January temperature across a continent", b:2, why:"Temperature changes smoothly, so isotherms suit it."},
-      {t:"Passengers at each international airport", b:1, why:"A count at each point suits sized symbols."},
-      {t:"Height of the land in a national park", b:2, why:"Contour lines are isolines of height."},
-      {t:"Average household income, by province", b:0, why:"An average for areas suits a choropleth."}]},
-    {id:"e2u21-l8-x7", type:"explain", q:"A friend shares a map of “where most crimes happen”, shaded by the number of crimes in each district. Explain what question you would ask, and why.", size:"3–4 sentences", prompt:"I would ask whether…", model:"I would ask whether the map shows counts or rates. Districts with many people, workers or visitors will usually have more crimes in total, even if the risk for each person is lower. To compare districts fairly, the map should show crimes per 1,000 or 100,000 people. I would also check the legend’s class breaks, the date and the source of the data.", points:["Asks whether it shows counts or rates","Explains that more people produce higher counts","Suggests a rate per 1,000 or 100,000","Mentions checking legend, date or source"]}
+    {id:"e2u21-l8-x1", after:1, type:"sort", q:"Which pattern does each case fit best?", buckets:["Close to one nation, one state","Several nations in one state","One nation across several states"], items:[
+      {t:"Iceland, where most people share one language and history", b:0, why:"Often given as a close example of the nation-state ideal, though it has immigrants and minorities."},
+      {t:"The United Kingdom, made up of England, Scotland, Wales and Northern Ireland", b:1, why:"Several nations within one state."},
+      {t:"Kurdish communities living mainly in Turkey, Iraq, Iran and Syria", b:2, why:"One people spread across several states, often called a stateless nation."},
+      {t:"India, with hundreds of languages and many peoples", b:1, why:"Many peoples and language groups in one state."},
+      {t:"Hungarian-speaking communities in Hungary, Romania, Slovakia and Serbia", b:2, why:"One national community living across several neighboring states."},
+      {t:"Bolivia, whose constitution calls it a “Plurinational State”", b:1, why:"The constitution itself says the state holds several nations or peoples."}
+    ]},
+    {id:"e2u21-l8-x2", after:2, type:"mcq", q:"A country’s new law says that anyone who has lived there for ten years, passes a language test and swears loyalty to the constitution can become a citizen. Which kind of nationalism does the law reflect?", options:[
+      {t:"Civic nationalism", ok:true, why:"Right. Belonging is based on residence, shared law and political loyalty, so newcomers can join."},
+      {t:"Ethnic nationalism", why:"Ethnic nationalism bases belonging on descent. This law lets people of any ancestry join."},
+      {t:"Stateless nationalism", why:"That isn’t a standard term. A stateless nation is a nation without a state; this law is about who can join a state’s nation."},
+      {t:"No nationalism at all", why:"The law still defines who belongs to the nation. It just uses civic rules rather than descent."}
+    ]},
+    {id:"e2u21-l2-x5", after:3, type:"match", q:"Match each idea to the example that best shows it.", pairs:[
+      ["Internal sovereignty","A country’s courts have the final say on crimes committed in its territory","Final authority inside the state’s own territory."],
+      ["Sovereign equality (external sovereignty)","A small island state has one vote in the UN General Assembly, the same as a giant","All states are legal equals, whatever their size."],
+      ["Non-interference (Westphalian sovereignty)","A government protests that a foreign power is funding one side in its election","The norm that outsiders stay out of a state’s internal affairs. It belongs to the outside face of sovereignty, but this example is about meddling inside a state, not about equal standing."],
+      ["Self-determination","A colony’s people vote on whether to become independent","A people choosing its own political status."],
+      ["Nationalism","A movement argues that its people must have a state of their own","The belief that a nation should govern itself, or strong loyalty to the nation."]
+    ]},
+    {id:"e2u21-l8-x3", after:3, type:"mcq", q:"A region holds a vote and most voters choose independence. The national government says the vote is illegal because the constitution protects the country’s borders. Which two principles are pulling against each other?", options:[
+      {t:"Self-determination and territorial integrity", ok:true, why:"Right. The region appeals to its people’s right to choose; the government appeals to the protection of the state’s existing borders."},
+      {t:"Internal and external sovereignty", why:"Both of those belong to the existing state. The clash here is between a people’s claim and the state’s borders."},
+      {t:"Civic and ethnic nationalism", why:"Either kind of nationalism could be involved, but the legal clash is between self-determination and territorial integrity."},
+      {t:"Recognition and non-recognition", why:"Other states may later decide whether to recognize the region, but that comes after this clash, not before it."}
+    ]},
+    {id:"e2u21-l8-x4", after:5, type:"explain", q:"A friend says: “Nationalism is always dangerous.” Write a short reply that shows both faces of nationalism, with one example of each.", size:"3–5 sentences", hint:"Think about independence movements, and about wars and the treatment of minorities.", model:"Nationalism has two faces. It powered independence movements that ended empires in Asia, Africa, Latin America and the Caribbean, so it has helped many peoples win the right to govern themselves. But it has also fueled wars and the persecution of minorities, and at worst genocide. Many scholars also separate civic nationalism, open to anyone who shares citizenship, from ethnic nationalism, based on descent, which more easily excludes people. So it is more accurate to ask which kind of nationalism, and what it is used for, than to call it always dangerous.", points:["Gives a positive example, such as independence movements", "Gives a harmful example, such as wars or persecution of minorities", "Uses the civic and ethnic distinction or a similar idea", "Ends with a balanced judgment rather than “always good” or “always bad”"]}
    ],
-   apply:{intro:"These tasks use free maps from statistics offices, weather services and news sites.",
+   apply:{
+    intro:"Look at nations and nationalism around you. Keep notes private unless you choose to share them.",
     tasks:[
-     {t:"Find four map types", how:["Search news sites, statistics offices or atlases.","Find one example each of a choropleth, a dot density map, a proportional symbol map and an isoline map.","For each, write its topic and whether the map type suits the data."], write:"Choropleth… topic… suits? … Dot density… Proportional symbol… Isoline…"},
-     {t:"Counts or rates?", how:["Find a choropleth from any country.","Read its legend: does it show counts or rates?","If counts, write what a rate map would need (which population to divide by) and how it might change the picture."], write:"Map… counts or rates… if counts, divide by… how the picture might change…"},
-     {t:"Read contour lines", how:["Open a free topographic map of any mountain area (many map apps have a terrain layer).","Find a place where contour lines are close together and one where they are far apart.","Write which is steeper and how you know."], write:"Area… lines close together at… far apart at… steeper is… because…"}
+     {t:"State, nation or both?", how:[
+       "Think of a group you belong to or know well: a national, ethnic, language or regional community.",
+       "Write whether it has its own state, shares a state with others, or lives across several states.",
+       "Note one symbol, story or practice that makes people feel part of it."
+     ], write:"The group… How it relates to states… What makes people feel they belong…"},
+     {t:"Civic or ethnic?", how:[
+       "Find a country’s official page on how to become a citizen.",
+       "List the main conditions (years of residence, language, birth, parents, oath).",
+       "Decide which conditions are civic (open to newcomers) and which are based on descent."
+     ], write:"Country… Conditions… Civic ones… Descent-based ones…"},
+     {t:"A vote on independence", how:[
+       "Choose one vote on independence or self-government from anywhere in the world (an encyclopedia page is enough).",
+       "Write who voted, what the choices were and the result.",
+       "Note whether the existing state agreed to the vote, and how that affected what happened next."
+     ], write:"The vote… Who voted and the choices… Result… Did the state agree, and what followed…"}
     ],
-    proof:"Four map types found and judged. One choropleth checked for counts or rates. One reading of steep and gentle slopes from contour lines."},
-   read:[{book:"hgeog", where:"Chapter 1 “Introduction to Geography”, section “Geographic Data Collection and Analysis”", note:"Background reading: the textbook does not name the four map types, but this section shows how geographic data are collected and mapped."}]
+    proof:"Notes on how one community relates to states. A country’s citizenship rules sorted into civic and descent-based. One independence vote, with its result and context."
+   },
+   read:[
+    {book:"ospol", where:"Chapter 14, section 14.2 “Understanding the Different Types of Actors in the International System” (the parts on states and nations)", note:"As you read, look for: how does the book separate a nation from a state, and which examples does it use?"}
+   ]
   },
-  /* ===================== LESSON 9 · Remote sensing, GNSS and GIS ===================== */
-  {id:"e2u21-l9", title:"Satellites, GPS and GIS: geography with data", minutes:80,
-   hook:{q:"Your phone shows your position on a map within a few meters. What does a GPS satellite send to your phone to make this possible?", options:["A photo of the ground around you, taken from space","Your street address, looked up in a database of homes","Radio signals with the exact time and the satellite’s position","Nothing: the phone sends its position to the satellite"], answer:2, reveal:"**Radio signals with the exact time and the satellite’s position.** The phone receives these signals from several satellites and works out how far away each one is from the time the signal took to arrive. From those distances it calculates its own position. The satellites don’t see you or know where you are. This lesson explains satellite positioning, remote sensing and GIS in plain words."},
+  /* ===================== LESSON 6 · Anarchy ===================== */
+  {id:"e2u21-l3", title:"Anarchy: order without a world government", minutes:85,
+   hook:{q:"When IR scholars say the international system is an “anarchy”, what do they mean?", options:["The world is in chaos and constant war","There is no government above states","Anarchist movements run many countries","Most states have collapsed"], answer:1, reveal:"**There is no government above states.** In IR, anarchy is a technical word. It means no world government, no world police and no court that can force every state to obey. It does *not* mean chaos. Planes land safely at foreign airports and letters cross oceans, all without a world government. This lesson explains how order can exist without a ruler."},
    goals:[
-     "Explain remote sensing and what satellite images can and can’t show",
-     "Explain in plain words how satellite positioning (GNSS, including GPS) works",
-     "Describe a GIS as layers of data tied to locations, and how overlaying layers answers questions",
-     "Ask who collects location data, who is missing from the data, and who is responsible for its use"
+     "Explain what anarchy means in IR and why it is not the same as chaos",
+     "Describe self-help and the security dilemma, and Wendt’s reply that “anarchy is what states make of it”",
+     "Define the international system and great powers",
+     "Explain five ways states keep order with no world government"
    ],
    learn:[
-    {h:"A plane off course, 1983", body:[
-      {lead:"On September 1, 1983, Korean Air Lines Flight 007, flying from New York to Seoul by way of Anchorage, drifted far off its planned route."},
-      "The crew did not seem to notice. The plane flew hundreds of kilometers into Soviet airspace, over the Kamchatka Peninsula and near Sakhalin Island.",
-      "A Soviet fighter jet shot it down. All 269 people on board were killed.",
-      "According to an investigation by ICAO, the United Nations’ civil aviation agency, the plane’s autopilot had most likely been left on a fixed compass heading instead of following its planned route.",
-      "After the disaster, President Ronald Reagan announced that GPS, a satellite navigation system the US was building for its military, would be open to civilian use once it was ready.",
-      "Today the same system, and others like it, is in almost every phone."
-    ]},
-    {h:"Remote sensing: seeing from above", body:[
-      {lead:"Geographers once had to walk the land to map it. Today much of the Earth is photographed every few days."},
-      "[[remote-sensing|Remote sensing]] means collecting information about the Earth’s surface from a distance. The information usually comes from satellites, airplanes or drones. In the words of the companion textbook, it is data collected “from aerial platforms”.",
-      "Sensors record light that the Earth reflects, including kinds of light the human eye can’t see, such as infrared. Healthy plants reflect a lot of infrared, so infrared images show which fields are growing well and which are dry. Other sensors send out radar signals and record the echo. Radar can see through clouds and at night, which helps after floods and storms.",
-      "The first **Landsat** satellite, from the United States, was launched in July 1972. Landsat satellites have recorded images of the Earth’s land ever since. Because the record is so long, geographers can compare the same place across five decades: a growing city, a shrinking lake, a forest cleared for farms. The European Union’s Copernicus program and many national space agencies also share satellite images, many of them free.",
-      {ex:"A satellite image is made of tiny squares called **pixels**. Suppose each pixel covers **30 m × 30 m** on the ground. How many pixels cover a square area of farmland **3 km × 3 km**?\n\n**Step 1.** Convert: 3 km = 3,000 m.\n**Step 2.** Pixels along one side: 3,000 ÷ 30 = 100.\n**Step 3.** Pixels in the square: 100 × 100 = **10,000 pixels**.\n\nA single house is smaller than one 30 m pixel, so it can’t be seen on such an image. The size of a pixel on the ground is called the image’s **resolution**: smaller pixels mean more detail.", label:"Example: pixels and resolution"}
-    ]},
-    {h:"What images can’t tell you", body:[
-      "Satellite images are powerful, but they need care.",
-      {list:["An image shows what is on the surface, not why it is there or who owns it. A cleared forest might be a legal farm, an illegal mine or a road project.","Clouds, smoke and darkness can hide the ground, except for radar.","The same color can mean different things. Experts check images against **ground truth**: visits and measurements on the ground.","Images can show people’s homes and fields. Who may use them, and for what, raises questions of privacy and power."]},
-      "So remote sensing is usually used together with other data. Examples are field visits, surveys and official records."
-    ]},
-    {h:"Satellite positioning: GNSS and GPS", body:[
-      "A [[gnss|global navigation satellite system (GNSS)]] is a group of satellites that send signals people can use to find their position anywhere on Earth. The best known is **GPS**, run by the United States. It is designed around at least 24 working satellites, about 20,200 km above the Earth. Other global systems include Galileo (European Union), GLONASS (Russia) and BeiDou (China). India and Japan run regional systems. Most phones today can use signals from several systems.",
-      "Each satellite carries very precise clocks and keeps sending a signal that says, in effect, “I am here, and the time is now this.” A receiver, such as a phone, notes when each signal arrives. Radio signals travel at the speed of light, about 300,000 km per second. So the delay tells the receiver how far away each satellite is.",
-      {ex:"A signal from a satellite takes **0.068 seconds** to reach a phone. How far away is the satellite?\n\n**Distance = speed × time:** 300,000 km/s × 0.068 s = **20,400 km**.\n\nOne distance tells the phone only that it is somewhere on a huge sphere around that satellite. With distances to **four or more** satellites, it can work out its latitude, longitude and height, and correct its own less precise clock. This method of finding a position from distances is called trilateration.", label:"Example: distance from time"},
-      "The satellites only send; they don’t receive anything from your phone. A phone becomes a tracking device only when an app or company stores and shares the position the phone has calculated. Phones also use Wi-Fi networks and mobile phone towers to find their position faster, especially indoors. Digital Foundations, Unit 5 explains [[location-services|location services]] and how to control them ({{location-privacy|location privacy}}).",
-      {tip:"Under open sky, phone positions are often accurate to a few meters. Tall buildings, trees and being indoors make them less accurate, because signals are blocked or bounce off surfaces."},
-      {h:"GPS for everyone"},
-      {table:[["When","What happened"],["1983","After the loss of Flight 007, the US government says that GPS will be open to civilian use."],["1995","GPS is declared fully operational."],["Until 2000","The US military deliberately makes the public signal less accurate, a policy called Selective Availability. According to the US government’s GPS website, positions were then accurate only to about 100 meters."],["May 2000","President Bill Clinton ends Selective Availability. Ordinary receivers become several times more accurate almost at once."],["Today","Phones combine GPS with Galileo, GLONASS, BeiDou and other signals."]]},
-      "So the accuracy in your pocket comes from government decisions as well as from technology."
-    ]},
-    {h:"GIS: maps as layers of data", body:[
-      "A [[gis|geographic information system (GIS)]] is computer software that stores, analyzes and displays data tied to locations. You can think of a GIS as a stack of transparent maps of the same area, each showing one kind of information. Each sheet is a [[map-layer|layer]].",
-      {fig:"<svg viewBox='0 0 340 340'><text x='170' y='18' text-anchor='middle'>A GIS stacks layers of one area</text><path class='d-panel' d='M50 34H200L170 92H20Z' stroke-width='2'/><path class='d-lup' d='M40 80C70 60 100 74 130 56C150 46 170 50 188 40L190 46C172 56 152 52 132 62C102 80 72 66 44 86Z' stroke-width='1'/><text x='214' y='58'>rivers and</text><text x='214' y='76'>flood zone</text><path class='d-panel' d='M50 108H200L170 166H20Z' stroke-width='2'/><path class='d-ink' d='M36 150L190 116M70 158L120 112' stroke-width='2' stroke-dasharray='6 3' fill='none'/><text x='214' y='142'>roads</text><path class='d-panel' d='M50 182H200L170 240H20Z' stroke-width='2'/><rect class='d-gold' x='60' y='196' width='12' height='10'/><rect class='d-gold' x='78' y='200' width='12' height='10'/><rect class='d-gold' x='66' y='214' width='12' height='10'/><rect class='d-gold' x='130' y='206' width='12' height='10'/><rect class='d-gold' x='148' y='196' width='12' height='10'/><text x='214' y='208'>where people</text><text x='214' y='226'>live</text><path class='d-panel' d='M50 256H200L170 314H20Z' stroke-width='2'/><circle class='d-rose' cx='150' cy='280' r='6' stroke-width='2'/><circle class='d-rose' cx='70' cy='296' r='6' stroke-width='2'/><text x='214' y='290'>existing clinics</text><text class='s' x='170' y='334' text-anchor='middle'>Overlay: near people and roads, away from floods</text></svg>", alt:"Four slanted layers stacked vertically, each a map of the same area: a river and flood zone, two roads, houses where people live, and two existing clinics. A caption says the overlay finds places near people and roads, away from floods.", cap:"Each layer holds one kind of data for the same area. Laying them over each other answers questions no single layer can."},
-      "Every item in a GIS is **georeferenced**: tied to coordinates. So the layers line up exactly. A planner can then ask questions across layers: Which villages are more than 10 km from a clinic? Which homes are inside the flood zone? Where is land that is flat, near a road and not a protected forest?",
-      {ex:"A health ministry wants to choose a site for a new clinic.\n\n**Layer 1:** where people live (from the census).\n**Layer 2:** roads (from a road survey or OpenStreetMap).\n**Layer 3:** existing clinics.\n**Layer 4:** flood zones (from a hazard agency).\n\n**Step 1.** Find areas where many people live more than 10 km from any clinic (layers 1 and 3).\n**Step 2.** Keep only places within 1 km of a paved road (layer 2).\n**Step 3.** Remove places inside a flood zone (layer 4).\n\nThe result is a short list of possible sites. People still make the final choice, by visiting the sites and talking to communities.", label:"Example: an overlay in a GIS"},
-      "GIS is used by city planners, farmers, emergency services, delivery companies, conservation groups and researchers. Free GIS software, such as QGIS, and free online map tools make it possible to learn GIS without paying for software."
-    ]},
-    {h:"Who collects the data, and who is missing?", body:[
-      "Data about places are collected by governments, companies, researchers and volunteers. Each has its own aims. A delivery company maps addresses carefully where it has customers. A government may map some regions in more detail than others.",
-      "So some places and people are missing from the data, or shown less accurately. Examples are informal settlements without official addresses, remote villages and areas of conflict. Volunteer projects, such as Missing Maps, add buildings and roads to the map. They focus on places that aid groups need to reach.",
-      "Location data also raise questions of responsibility. Companies that collect phone location data decide how long to keep it and whom to share it with. Laws in different countries set different limits. When location data are misused, responsibility lies with the organizations that collected, sold or used them, not with the satellites.",
+    {h:"A neighborhood with no police", body:[
+      {lead:"Imagine a street of twenty households with no police, no courts and no mayor. No one can call for help if a neighbor breaks a promise. What happens?"},
+      "It probably isn’t a war of all against all. Most households keep their promises, because they want others to keep theirs and because they’ll be living side by side for years. They make agreements about noise, parking and shared trees. A few households are much bigger and richer than the others, and their wishes count for more. Some families build tall fences and buy guard dogs. Now and then two households have a serious fight, and others take sides.",
+      "That street is a good picture of the [[anarchy|anarchy]] IR scholars talk about. Inside a country, there is a **hierarchy**: a government above everyone that can make laws, enforce them and punish people who break them. Between countries there is no such thing. No world government passes laws for all states. No world police arrests a state that breaks a treaty, and no court can force every state to appear.",
+      "That is all “anarchy” means in IR: **the absence of a central authority above states.** It comes from Greek words meaning “without a ruler”. It doesn’t mean disorder, and it doesn’t mean that rules don’t exist.",
+      {fig:'<svg viewBox="0 0 340 404"><defs><marker id="e2u21-l3-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-panel" x="6" y="6" width="328" height="176" rx="12" stroke-width="1.5"/><text x="170" y="28" text-anchor="middle">Inside a state: hierarchy</text><rect class="d-gold" x="100" y="40" width="140" height="40" rx="8" stroke-width="2"/><text x="170" y="65" text-anchor="middle">Government</text><path class="d-ink" d="M130 82 L80 116" stroke-width="2" marker-end="url(#e2u21-l3-a)"/><path class="d-ink" d="M170 82 L170 116" stroke-width="2" marker-end="url(#e2u21-l3-a)"/><path class="d-ink" d="M210 82 L260 116" stroke-width="2" marker-end="url(#e2u21-l3-a)"/><circle class="d-soft" cx="74" cy="134" r="16" stroke-width="1.5"/><circle class="d-soft" cx="170" cy="134" r="16" stroke-width="1.5"/><circle class="d-soft" cx="266" cy="134" r="16" stroke-width="1.5"/><text class="s" x="170" y="172" text-anchor="middle">laws, police and courts above everyone</text><rect class="d-panel" x="6" y="194" width="328" height="202" rx="12" stroke-width="1.5"/><text x="170" y="216" text-anchor="middle">Between states: anarchy</text><rect class="d-soft" x="90" y="228" width="160" height="34" rx="8" stroke-width="1.5" stroke-dasharray="5 4"/><text class="s" x="170" y="250" text-anchor="middle">no world government</text><circle class="d-lup" cx="58" cy="306" r="24" stroke-width="2"/><circle class="d-sage" cx="134" cy="306" r="18" stroke-width="2"/><circle class="d-rose" cx="206" cy="306" r="30" stroke-width="2"/><circle class="d-gold" cx="282" cy="306" r="16" stroke-width="2"/><path class="d-soft" d="M82 306 L116 306 M152 306 L176 306 M236 306 L266 306" stroke-width="2" stroke-dasharray="3 3"/><text class="s" x="170" y="360" text-anchor="middle">states side by side, of unequal size,</text><text class="s" x="170" y="378" text-anchor="middle">linked by deals, law and diplomacy</text></svg>', alt:"Two panels. Top, labeled inside a state, hierarchy: a box marked government, with arrows pointing down to three people. The caption says laws, police and courts are above everyone. Bottom, labeled between states, anarchy: an empty dashed box marked no world government, above four circles of different sizes standing side by side and joined by dotted lines. The caption says states stand side by side, of unequal size, linked by deals, law and diplomacy.", cap:"Hierarchy inside a state, anarchy between states. Anarchy means nobody is above the states, not that nothing connects them."},
       {h:"Your turn 1"},
-      "Open a free online map and compare a large city with a small town in a different country. In your notes, write which one seems mapped in more detail, and one reason why."
+      "In your notes, mark each statement **true** or **false** for the IR meaning of anarchy. The answers are at the start of the next part.",
+      {ol:[
+        "No world police can arrest a state that breaks a treaty.",
+        "Because of anarchy, there are no international rules.",
+        "No court can force every state to appear before it.",
+        "Anarchy means states are always at war with each other."
+      ]}
     ]},
-    {h:"Common misconceptions", body:[
-      "**A note on Your turn 1.** Large cities in wealthy countries are often mapped in more detail, because more companies, agencies and volunteers work there. This is changing as volunteer mapping grows.",
-      {table:[["Misconception","Closer to the truth"],["GPS satellites track your phone.","Satellites only send signals. Your phone calculates its own position. Apps may then store or share it."],["A satellite image shows everything on the ground.","Pixel size, clouds and darkness limit what images show. Images also don’t explain causes or who owns the land."],["GIS is just a digital map.","A GIS stores data in layers and can analyze them together, for example by overlaying them."],["If a place isn’t on the map, nothing is there.","Some places are missing from data because nobody with the resources has mapped them yet."]]}
+    {h:"What anarchy does, and doesn’t, imply", body:[
+      "**Answers to Your turn 1.** (1) True. (2) False: there are many rules, and states mostly keep them. (3) True. (4) False: most states are at peace with most others most of the time.",
+      "Because no one is above them, states in the end have to look after their own safety. Some scholars call this [[self-help]]. It can lead to worry and arms build-ups. When one state strengthens its army for defense, its neighbor may see a threat and do the same, leaving both less safe. This trap is called the [[security-dilemma|security dilemma]] (Unit 22 returns to it).",
+      "But anarchy doesn’t decide everything. The same anarchic system holds bitter rivals and close friends. Norway and Sweden have shared a long border in peace for over two centuries. France and Germany fought three major wars between 1870 and 1945, yet now treat war between them as unthinkable.",
+      "The political scientist Alexander Wendt summed up one school of thought in the title of a 1992 article: “anarchy is what states make of it.” In this view, how dangerous anarchy is depends partly on how states see each other: as enemies, rivals or friends.",
+      {tip:"Textbooks differ here. OpenStax’s *Introduction to Political Science* describes anarchy as a lack of “a general sense of order”. Most IR scholars use the narrower meaning in this lesson: no authority above states. Order can and does exist inside an anarchy."},
+      {h:"Your turn 2"},
+      "Two neighboring states both double the size of their navies in the same five years. In your notes, write one sentence on how a scholar who stresses **self-help** would read this, and one on how **Wendt** would read it. The model answer is at the start of the next part."
     ]},
-    {h:"Where you’ll see this", body:[
-      "Remote sensing, GNSS and GIS are part of many everyday apps.",
-      {list:["**The blue dot on your map**: GNSS signals, helped by Wi-Fi networks and phone towers.","**Ride-hailing and delivery apps**: they use your position to match you with a driver or rider, and they keep records of trips. Check what each app stores and for how long.","**Weather apps and TV forecasts**: satellite images of clouds, storms and smoke.","**Free satellite viewers**: the European Union’s Copernicus Browser shows images from its Sentinel satellites. Copernicus data are free to use."]}
+    {h:"The international system and great powers", body:[
+      "**Answer to Your turn 2 (a model).** Self-help reading: with no one above them, each state builds up to protect itself, and each build-up makes the other feel less safe. This is a security dilemma. Wendt’s reading: it depends on how the two see each other. If they see each other as rivals, the build-up feeds fear. If they are friends, like Norway and Sweden, the same ships may cause no fear at all.",
+      "Two more terms help describe the setting. The [[international-system|international system]] is the whole set of states and other actors, and the patterns of interaction between them, from trade to war.",
+      "A [[great-power|great power]] is a state with enough military, economic and political strength to shape events far beyond its own region. The term became common in 19th-century Europe. When one or two powers tower over the rest, people sometimes call them **superpowers**, as with the United States and the Soviet Union during the Cold War (Lesson 11).",
+      "Great powers matter in an anarchy because nothing above them limits their reach. They often set the rules that others follow, as the biggest households on the street do. Which states count as great powers today is debated; you will meet that debate in Lesson 11."
+    ]},
+    {h:"Order without a government", body:[
+      "If no one can force states to behave, why does so much of international life run smoothly? Several things keep order:",
+      {list:[
+        "**Diplomacy.** [[diplomacy|Diplomacy]] means managing relations between states by talks, through official representatives such as ambassadors. The Vienna Convention on Diplomatic Relations (1961) protects embassies. It gives diplomats immunity from arrest in the country where they work, so even enemies can keep talking.",
+        "**Treaties and law.** States sign agreements and mostly keep them. The legal scholar Louis Henkin wrote a famous line in *How Nations Behave*: “almost all nations observe almost all principles of international law and almost all of their obligations almost all of the time.” ({{international-law}}, Unit 23.)",
+        "**Organizations.** Bodies whose members are states, such as the UN, the World Health Organization or the Universal Postal Union, give states places to meet and rules to follow. Lesson 7 looks at them closely.",
+        "**Reciprocity and reputation.** A state that breaks deals finds others reluctant to deal with it, and the state it cheated may cheat back. Like households on the street, states expect to live together for a long time.",
+        "**Habits and norms.** Some rules become so normal that breaking them is rare and shocking, such as treating ambassadors as untouchable."
+      ]},
+      {ex:"In 1944, during the Second World War, governments met in Chicago and signed the Convention on International Civil Aviation. It set shared rules for flying over and landing in other countries, and it created the International Civil Aviation Organization (ICAO).\n\nToday a pilot from one country can land in dozens of others using the same procedures. On international flights, pilots and controllers also share a language, English, for radio calls.\n\nThere is no world aviation police. States follow the rules because everyone gains from safe, predictable flights.", label:"Example: order in the sky"},
+      {key:"Anarchy means no ruler above states. Order still comes from diplomacy, law, organizations, reciprocity and shared habits."},
+      {h:"Your turn 3"},
+      "In your notes, name the main source of order in each case: **diplomacy**, **law**, **organizations**, **reciprocity** or **habits**. The answers are at the start of the next part.",
+      {ol:[
+        "Two countries at odds keep their embassies open and their ambassadors talking.",
+        "Country A lowers its tariffs on Country B’s fruit after B lowered its tariffs on A’s cars.",
+        "Member states send data on a new disease to a shared health body, which then issues advice to all.",
+        "A country pays a fine set under a trade treaty it signed, though no one could force it to."
+      ]}
+    ]},
+    {h:"Where the neighborhood picture falls short", body:[
+      "**Answers to Your turn 3.** (1) Diplomacy. (2) Reciprocity: each side returns the other’s move. (3) Organizations: a body of states gathers information and sets shared advice. (4) Law: the country keeps an obligation it agreed to. (Some cases mix sources. For example, reciprocity and reputation also help explain why the country in case 4 pays.)",
+      "The street picture is useful, but it has limits. There are only about two hundred states, not millions of people. States differ in size far more than households do. And states are rarely wiped out entirely, while a household can be. These differences are one reason scholars argue about how dangerous international anarchy really is.",
+      "Some scholars also question how “anarchic” the system really is. They point to ranks inside it. Some alliances have a clear leader. Some great powers treat nearby states as their own zone. And five states hold permanent seats on the UN Security Council. Postcolonial scholars add that for centuries European states treated each other as equals while ruling colonies through hierarchy (Lesson 9).",
+      {table:[["Misconception","Closer to the truth"],["Anarchy means chaos.","It means no authority above states. There is a lot of order and cooperation inside it."],["The UN is a world government.","The UN is an organization of states. It has no general power to make laws for them or police them."],["Without a world police, states never keep treaties.","Most states keep most of their obligations most of the time, for reasons of reciprocity, reputation and habit."],["Anarchy makes every state equally afraid.","How much states fear each other depends on their relations: rivals fear each other, friends usually don’t."]]}
     ]},
     {h:"Key terms", body:[
-      {terms:["remote-sensing","gnss","gis","map-layer","location-services"]}
+      "Here are the main terms from this lesson, with short definitions. Tap a term to open its full glossary entry.",
+      {terms:["anarchy","international-system","great-power","diplomacy"]}
     ]}
    ],
    try:[
-    {id:"e2u21-l9-x1", after:1, type:"number", q:"A satellite image has pixels of **10 m × 10 m**. How many pixels cover a rectangle of land **6 km long and 3 km wide**?", answer:180000, tol:0, unit:"pixels", why:"6 km = 6,000 m, so 6,000 ÷ 10 = 600 pixels along the length. 3 km = 3,000 m, so 3,000 ÷ 10 = 300 pixels across. 600 × 300 = **180,000 pixels**.", wrongs:[{v:900, tol:0, why:"This adds 600 + 300. The pixels fill an area, so multiply."},{v:1800000, tol:0, why:"This multiplies 6,000 m by 300 pixels. Divide both sides by the pixel size first: 600 × 300."}]},
-    {id:"e2u21-l9-x2", after:2, type:"mcq", q:"A satellite image shows a large area of forest that was cleared last year. What can the image tell you on its own?", options:[
-      {t:"Who cleared it and whether it was legal", why:"Images show the surface, not ownership or legality. Those need records and field checks."},
-      {t:"Why the people involved made the decision", why:"Motives can’t be seen from space. They need interviews and documents."},
-      {t:"Nothing, because satellites can’t see forests through the leaves and clouds", why:"Forests show clearly on satellite images, especially in infrared."},
-      {t:"That trees were removed, where and roughly when", ok:true, why:"Right. Comparing images over time shows where and when the change happened."}]},
-    {id:"e2u21-l9-x3", after:3, type:"number", q:"A satellite signal takes **0.07 seconds** to reach a receiver. Using **300,000 km per second**, how far away is the satellite, in km?", answer:21000, tol:10, unit:"km", why:"Distance = speed × time = 300,000 × 0.07 = **21,000 km**.", wrongs:[{v:4285714, tol:1000, why:"This divides 300,000 by 0.07. Distance is speed multiplied by time."},{v:2100, tol:0, why:"Check the decimal: 300,000 × 0.07 = 21,000."}]},
-    {id:"e2u21-l9-x4", after:3, type:"mcq", q:"Fatima switches off her phone’s location services, but leaves a map open. Which statement is accurate?", options:[
-      {t:"GPS satellites will still track her", why:"Satellites only send signals and never receive anything from phones."},
-      {t:"Her phone stops sharing its position with apps", ok:true, why:"Right. Location services control whether the phone calculates and shares its position with apps. Other data, such as her network connection, may still give a rough area."},
-      {t:"The satellites will switch off", why:"Satellites serve everyone and don’t respond to one phone."},
-      {t:"Her phone will now use more satellites to make up for the missing location services", why:"With location services off, it stops using satellite positioning for apps."}]},
-    {id:"e2u21-l9-x5", after:4, type:"order", q:"Put the steps of a GIS overlay to find a safe site for a school in order.", items:[
-      {t:"Define the question and the rules (near homes, near roads, outside flood zones)", why:"Every analysis starts with a clear question."},
-      {t:"Collect layers: homes, roads, flood zones, existing schools", why:"You need the data for each rule."},
-      {t:"Check that all layers are georeferenced to the same coordinates", why:"Layers must line up before they can be combined."},
-      {t:"Overlay the layers and keep only places that meet every rule", why:"The overlay produces the possible sites."},
-      {t:"Visit the possible sites and consult the community", why:"Ground truth and local views come before the final decision."}]},
-    {id:"e2u21-l9-x6", after:5, type:"spot", q:"A report about a city’s new digital map. Tap each sentence that is a **reason for concern**.", ask:"a reason for concern", parts:[
-      {t:"The map was built from satellite images and checked with field visits.", flag:false, why:"Checking images on the ground is good practice."},
-      " ",
-      {t:"Informal settlements were left off because they have no official addresses.", flag:true, why:"Leaving people off the map can leave them out of services and plans."},
-      " ",
-      {t:"The data layers are free to download.", flag:false, why:"Open data lets others check and use the map."},
-      " ",
-      {t:"A company took people’s phone locations for traffic data, without telling them.", flag:true, why:"Collecting personal location data without notice raises privacy and responsibility concerns."},
-      " ",
-      {t:"Each layer lists its source and date.", flag:false, why:"Sources and dates make the map easier to check."}]},
-    {id:"e2u21-l9-x7", type:"explain", q:"Explain to a friend how a GIS overlay works, using an example of your own.", size:"3–5 sentences", prompt:"A GIS stores…", model:"A GIS stores different kinds of data for the same area as separate layers. Every item is tied to coordinates, so the layers line up. An overlay combines layers to find places that meet several conditions at once. For example, to place a new water point, I could overlay four layers: homes, existing water points, roads and land that floods. Good candidates are near many people, far from water, near a road and outside flood zones. People then check them on the ground.", points:["Says data are stored in layers for the same area","Says layers are tied to coordinates so they line up","Explains that the overlay combines conditions","Gives a concrete example","Mentions checking results on the ground"]}
+    {id:"e2u21-l3-x1", after:0, type:"mcq", q:"Lucía’s friend says: “The world is an anarchy, so nothing stops countries from attacking each other whenever they like, and international rules don’t exist.” What is the best correction?", options:[
+      {t:"Anarchy means no government above states; rules still exist.", ok:true, why:"Right. Rules, treaties and diplomacy still exist, and most states follow most of them most of the time. Anarchy describes the lack of a central authority, not the lack of rules or order."},
+      {t:"Your friend is right: anarchy means constant disorder.", why:"That is the everyday meaning of anarchy, not the IR meaning. Air travel, post and trade show a great deal of order."},
+      {t:"The world isn’t an anarchy, because the UN is a world government.", why:"The UN is an organization of states; it isn’t a government above them."},
+      {t:"Anarchy means anarchist movements govern most countries.", why:"In IR the word has nothing to do with anarchist political movements."}
+    ]},
+    {id:"e2u21-l3-x10", after:1, type:"mcq", q:"Norway and Sweden share a long border, and neither fears an attack from the other. How would Alexander Wendt explain this?", options:[
+      {t:"Anarchy is what states make of it: these two see each other as friends.", ok:true, why:"Right. So the lack of a world government doesn’t make them afraid. Wendt argues that how dangerous anarchy is depends on how states see each other."},
+      {t:"There is a world government above Norway and Sweden that keeps the peace.", why:"There isn’t. Both exist in the same anarchy as everyone else; the difference is in how they see each other."},
+      {t:"Anarchy always forces neighbors into a security dilemma, so they must secretly fear each other.", why:"That is the self-help reading pushed to an extreme. Wendt’s point is that anarchy doesn’t decide this on its own."},
+      {t:"Small states can’t fight wars, so anarchy doesn’t apply to them.", why:"Anarchy applies to all states. Size isn’t the reason for this peace."}
+    ]},
+    {id:"e2u21-l3-x9", after:3, type:"match", q:"Match each source of order to the example that shows it.", pairs:[
+      ["Diplomacy","Two rival governments keep their ambassadors in each other’s capitals during a crisis","Negotiation through official representatives keeps contact open even between rivals."],
+      ["Law","A state changes a policy after losing a case under a treaty it signed","It keeps an obligation it agreed to, without being forced."],
+      ["Reciprocity","Each of two states lets the other’s citizens visit without a visa","Each side gives the same treatment it receives."],
+      ["Habits and norms","Embassies are almost never entered by force, even in wartime","Some rules are so normal that breaking them is rare and shocking."],
+      ["Organizations","States agree shared rules for radio frequencies through a UN agency","A body of states gives a place to meet and rules to follow."]
+    ]},
+    {id:"e2u21-l3-x2", after:3, type:"mcq", q:"Why do most states keep most of their treaties, even though no world police can force them to? Choose the **best** explanation.", options:[
+      {t:"Keeping deals usually serves their own interests.", ok:true, why:"Right. Others keep their side in return, and a state that cheats loses trust and partners. Reciprocity, reputation and the gains from cooperation give states strong reasons to comply even without enforcement from above."},
+      {t:"The UN Secretary-General can arrest leaders who break treaties.", why:"No such power exists. The Secretary-General is the UN’s chief official, not a police chief."},
+      {t:"States don’t actually keep their treaties; it only looks that way.", why:"The evidence points the other way. Henkin’s famous observation is that almost all nations keep almost all of their obligations almost all of the time."},
+      {t:"Every treaty is enforced by the world’s strongest state.", why:"Powerful states sometimes push others to comply. But most treaties are kept without any outside enforcer."}
+    ]},
+    {id:"e2u21-l3-x7", after:3, type:"mcq", q:"A country’s government expels a foreign diplomat for spying, but doesn’t put him on trial. Why not?", options:[
+      {t:"Diplomats have immunity from arrest and trial.", ok:true, why:"Right. Under the Vienna Convention on Diplomatic Relations, the host can only declare them unwelcome and send them home. Immunity lets diplomats work even between hostile states; the host’s remedy is expulsion (declaring them “persona non grata”)."},
+      {t:"Spying is allowed under the host country’s own laws.", why:"Host countries’ laws forbid spying on them. The diplomat escapes trial because of immunity, not because spying is allowed."},
+      {t:"The UN must approve any trial of a foreign national.", why:"There is no such rule; states try foreigners in their courts all the time. Diplomats are a special case."},
+      {t:"Only the diplomat’s home country can expel him.", why:"It is the host country that expels a diplomat it no longer accepts."}
+    ]},
+    {id:"e2u21-l3-x8", after:5, type:"explain", q:"A friend says, ‘There’s no world government, so international politics must be chaos.’ Explain what IR scholars mean by anarchy. Explain why it isn’t the same as chaos.", size:"3–5 sentences", model:"In IR, anarchy simply means there is no central authority above states. No world government can make and enforce laws over them. It doesn’t mean disorder. Because no one is above them, states must look after their own safety. This can lead to worry and arms build-ups. But a lot of order still exists. It comes from diplomacy, treaties that states mostly keep, organizations such as the UN or WHO, reciprocity (returning favors) and reputation. It also comes from habits, such as treating ambassadors as untouchable. The same anarchy holds both rivals and close friends. Norway and Sweden, for example, have been at peace for over two centuries.", points:["Defines anarchy as no authority above states", "Says that anarchy does not mean disorder or the absence of rules", "Names at least two sources of order, such as diplomacy, law or organizations", "Gives an example or notes the self-help pressure anarchy can create"]}
    ],
-   apply:{intro:"These tasks use free tools. You never need to share your own location; choose any places you like.",
+   apply:{
+    intro:"Find order without a government in the world around you. A phone and a free news site are enough.",
     tasks:[
-     {t:"Look back in time", how:["Open a free tool with old and new satellite images. Examples are the time-lapse viewer in Google Earth and the Copernicus Browser.","Choose any city, coast, lake or forest and compare an old image with a recent one.","Write what changed and what you would need to find out why."], write:"Place… years compared… what changed… what I would need to know why…"},
-     {t:"Count the layers", how:["Open a map app and look at its layers menu (traffic, terrain, satellite, transit and others).","Switch layers on and off for one area.","Write which layers exist, and one question you could answer by combining two of them."], write:"Layers available… two layers combined… question they answer…"},
-     {t:"Who is missing?", how:["Choose a small town or rural area on another continent and look at it on OpenStreetMap (openstreetmap.org) and one other map.","Compare how many buildings, roads and paths each shows.","Write one reason why some places are mapped in less detail."], write:"Place… map 1 shows… map 2 shows… reason for the difference…"}
+     {t:"Spot order without a government", how:[
+       "Think of one thing that works across borders every day without a world government: flights, mail, phone calls between countries, shipping, sports competitions.",
+       "Write who made the rules: governments, a body of states or a private group. Then write why most people follow them.",
+       "Note what happens to those who break the rules."
+     ], write:"The thing that works… Who made the rules… Why people follow them… What happens to rule-breakers…"},
+     {t:"Find a security dilemma, or its absence", how:[
+       "Search the news for two neighboring countries that are buying more weapons, or for two that have cut their forces.",
+       "Write what each side says about why it is acting.",
+       "Decide whether the story looks like a security dilemma or like Wendt’s point that friends don’t fear each other."
+     ], write:"The two countries… What each says… Security dilemma or not, and why…"},
+     {t:"Read the Vienna Convention", how:[
+       "Search for the Vienna Convention on Diplomatic Relations (1961). Open it on the UN’s treaty website or another official site.",
+       "Read Articles 22 and 29.",
+       "Write each one in your own words, and one reason states agree to such rules."
+     ], write:"Article 22 in my words… Article 29 in my words… Why states agree…"}
     ],
-    proof:"One place compared across time with satellite images. A list of map layers and a question that combines two. One comparison of mapping detail, with a reason."},
-   read:[{book:"hgeog", where:"Chapter 1 “Introduction to Geography”, section “Geographic Data Collection and Analysis”", note:"Read it after this lesson. It explains remote sensing and GIS layers with examples from the Amazon and US cities."}]
+    proof:"Notes on one example of order without a government. One news story judged as a security dilemma or not. Two articles of the Vienna Convention in your own words."
+   },
+   read:[
+    {book:"ospol", where:"Chapter 14, section 14.3 “Sovereignty and Anarchy”", note:"Read it after this lesson. As you read, note its broader definition of anarchy (discussed in this lesson) and decide which definition you find clearer."},
+    {book:"eir", where:"Chapter 2 “Diplomacy” (Stephen McGlinchey)", note:"What diplomacy is and how it works between rivals. As you read, look for one way diplomacy keeps order without a world government."}
+   ]
   },
-  /* ===================== LESSON 10 · Mental maps, names and borders ===================== */
-  {id:"e2u21-l10", title:"Mental maps, place names and borders on maps", minutes:80,
-   hook:{q:"The capital of Poland is called Warszawa in Polish. What do English, French and Spanish maps call it?", options:["All three use Warszawa","Warsaw, Varsovie and Varsovia","Warsaw in all three languages","Each map uses a number instead of a name"], answer:1, reveal:"**Warsaw, Varsovie and Varsovia.** One city, many names. The name used by the people who live there is called an **endonym**; names in other languages are **exonyms**. Names on maps are choices, and so are borders. This lesson looks at the maps in our heads, the names on our maps, and how maps show borders that people disagree about."},
+  /* ===================== LESSON 7 · Many actors ===================== */
+  {id:"e2u21-l9", title:"Many actors besides states", minutes:85,
+   hook:{q:"In 1997 a treaty banning anti-personnel landmines was signed in Ottawa. Who launched the campaign that led to it?", options:["A world government","A group of non-governmental organizations, working with governments","The UN Security Council alone","One superpower acting by itself"], answer:1, reveal:"**A group of NGOs.** In 1992 six non-governmental organizations launched the International Campaign to Ban Landmines. Working with supportive governments, they helped produce a treaty that binds the states that join it. States are still the main actors in IR, but they share the stage with many others. This lesson meets them: international organizations, NGOs, companies, armed groups, cities and individuals."},
    goals:[
-     "Explain what a mental map is, and why people’s mental maps differ",
-     "Tell an endonym from an exonym, and explain why places are renamed",
-     "Describe who drew many of today’s borders, with evidence",
-     "Explain, without taking sides, why maps of disputed areas differ between countries and publishers"
+     "Use four questions to analyze any actor in world politics",
+     "Tell intergovernmental organizations (IGOs) from NGOs, and give examples of each",
+     "Explain what big companies and armed groups can do across borders",
+     "Explain how cities and single people act in world politics"
    ],
    learn:[
-    {h:"Two names for one rock", body:[
-      {lead:"In October 2019, tourists climbed Uluru, the great rock in the center of Australia, for the last time. On October 26, 2019, the climb closed for good."},
-      "For the Anangu, the Aboriginal people of the area, Uluru is a sacred place. They had long asked visitors not to climb it.",
-      "The date was chosen with care. On October 26, 1985, the Australian government had handed the title to the land back to the Anangu, who then leased it back to the national park.",
-      "The rock’s names tell the same story. In 1873, a surveyor, William Gosse, named it Ayers Rock, after Sir Henry Ayers, a leading politician of South Australia. The Anangu name, Uluru, is much older.",
-      "Since 1993 the rock has had two official names, and since 2002 the Anangu name has come first: Uluru / Ayers Rock.",
-      "Whose name goes on the map, and whose comes first? This lesson is about choices like these, in our heads and on paper."
+    {h:"One world, many actors", body:[
+      {lead:"States are still the main actors in IR. They have the biggest armies, sign treaties and hold seats at the UN. But they are not alone."},
+      "Many other actors also cross borders and shape what happens. The E-IR textbook calls this “one world, many actors”. This lesson meets six kinds: intergovernmental organizations, NGOs, companies, armed groups, cities and individuals.",
+      "To make sense of any actor, ask four questions:",
+      {ol:[
+        "**Who are its members or owners?** States, private people, shareholders, fighters?",
+        "**What resources does it have?** Money, expert knowledge, a good name, large numbers of supporters, the ability to use force?",
+        "**To whom does it answer?** Voters, member states, donors, shareholders, no one?",
+        "**Where does it act?** At the UN, in markets, in the media, on the battlefield?"
+      ]},
+      {fig:'<svg viewBox="0 0 340 300"><rect class="d-gold" x="8" y="8" width="324" height="46" rx="10" stroke-width="2"/><text x="170" y="36" text-anchor="middle">States: still the main actors</text><rect class="d-lup" x="8" y="70" width="156" height="56" rx="8" stroke-width="2"/><text x="86" y="94" text-anchor="middle">IGOs</text><text class="s" x="86" y="114" text-anchor="middle">UN, AU, WHO</text><rect class="d-sage" x="176" y="70" width="156" height="56" rx="8" stroke-width="2"/><text x="254" y="94" text-anchor="middle">NGOs</text><text class="s" x="254" y="114" text-anchor="middle">Red Cross, Amnesty</text><rect class="d-rose" x="8" y="138" width="156" height="56" rx="8" stroke-width="2"/><text x="86" y="162" text-anchor="middle">Companies</text><text class="s" x="86" y="182" text-anchor="middle">car makers, miners</text><rect class="d-soft" x="176" y="138" width="156" height="56" rx="8" stroke-width="2"/><text x="254" y="162" text-anchor="middle">Armed groups</text><text class="s" x="254" y="182" text-anchor="middle">rebels, militias</text><rect class="d-lup" x="8" y="206" width="156" height="56" rx="8" stroke-width="2"/><text x="86" y="230" text-anchor="middle">Cities</text><text class="s" x="86" y="250" text-anchor="middle">climate networks</text><rect class="d-sage" x="176" y="206" width="156" height="56" rx="8" stroke-width="2"/><text x="254" y="230" text-anchor="middle">Individuals</text><text class="s" x="254" y="250" text-anchor="middle">campaigners, leaders</text><text class="s" x="170" y="290" text-anchor="middle">All of them act across borders.</text></svg>', alt:"A wide box at the top says: states, still the main actors. Below it are six smaller boxes in two columns. IGOs: the UN, the African Union, the WHO. NGOs: the Red Cross, Amnesty. Companies: car makers, miners. Armed groups: rebels, militias. Cities: climate networks. Individuals: campaigners, leaders. A note says all of them act across borders.", cap:"One world, many actors. States remain central, and six other kinds of actor also shape world politics."},
+      {key:"Members, resources, accountability, arenas: four questions that work for any actor."}
     ]},
-    {h:"The maps in our heads", body:[
-      {lead:"Without looking at a map, could you draw the way from your home to a shop?"},
-      "Most people could draw something: a few streets, a corner, a landmark such as a mosque, a tree or a bus stop. This inner picture of places is a [[mental-map|mental map]]. Everyone carries mental maps of places they know and places they have only heard about.",
-      "Mental maps are not accurate in a measured way. Places we visit often are large and detailed; places we avoid or never visit are small or missing. Distances to places we like often feel shorter. Researchers study mental maps by asking people to draw **sketch maps**. In *The Image of the City* (1960), the urban planner Kevin Lynch found that people build their mental maps of cities from paths, edges, districts, meeting points and landmarks.",
-      "Mental maps differ between people. A taxi driver, a child, a wheelchair user and a newcomer to a city each see it differently. Some places feel safe to one person and unsafe to another. These differences are real data: planners use sketch maps and interviews to find out which routes people avoid and why.",
-      {key:"A mental map is a person’s inner picture of places. It shows what they know, use and feel, not measured distances."}
-    ]},
-    {h:"Which way up, and what in the middle?", body:[
-      "Lesson 5 showed that north at the top is a custom. So is the center of a world map. Many world maps printed in Europe, Africa and the Americas put the Atlantic Ocean in the middle and cut the Pacific in two. Many maps printed in East Asia and Oceania put the Pacific in the middle and cut the Atlantic in two instead.",
-      "Neither is wrong. But each puts its makers’ region near the center and splits another region at the edges. If you have only seen one kind, try looking at the other: distances and neighbors suddenly look different. Some mapmakers have published “south-up” world maps for the same reason: to make readers notice that a familiar map is one choice among many."
-    ]},
-    {h:"Place names: endonyms and exonyms", body:[
-      "A place name is called a [[toponym|toponym]]. Names on maps are decided by people: governments, mapping agencies, publishers and communities. The United Nations Group of Experts on Geographical Names (UNGEGN) helps countries standardize names. It defines two terms.",
-      {list:["An [[endonym|endonym]] is the name of a place in a main local language of that area. Examples: **Warszawa**, **Napoli**, **Mumbai**.","An [[exonym|exonym]] is a name in another language, for a place where that language is not spoken. Examples: **Warsaw** in English, and **Lisbonne** in French for Lisboa."]},
-      {fig:"<svg viewBox='0 0 340 260'><text x='170' y='22' text-anchor='middle'>One city, several names</text><circle class='d-sage' cx='170' cy='130' r='62' stroke-width='2'/><text x='170' y='126' text-anchor='middle'>Warszawa</text><text class='s' x='170' y='146' text-anchor='middle'>endonym (Polish)</text><rect class='d-gold' x='8' y='40' width='118' height='44' rx='8' stroke-width='1.5'/><text x='67' y='60' text-anchor='middle'>Warsaw</text><text class='s' x='67' y='76' text-anchor='middle'>English</text><rect class='d-gold' x='214' y='40' width='118' height='44' rx='8' stroke-width='1.5'/><text x='273' y='60' text-anchor='middle'>Varsovie</text><text class='s' x='273' y='76' text-anchor='middle'>French</text><rect class='d-gold' x='8' y='180' width='118' height='44' rx='8' stroke-width='1.5'/><text x='67' y='200' text-anchor='middle'>Varsovia</text><text class='s' x='67' y='216' text-anchor='middle'>Spanish</text><rect class='d-gold' x='214' y='180' width='118' height='44' rx='8' stroke-width='1.5'/><text x='273' y='200' text-anchor='middle'>Warschau</text><text class='s' x='273' y='216' text-anchor='middle'>German</text><text class='s' x='170' y='250' text-anchor='middle'>The outer names are exonyms</text></svg>", alt:"A circle in the middle reads Warszawa, endonym (Polish). Four boxes around it read Warsaw (English), Varsovie (French), Varsovia (Spanish) and Warschau (German). A note says the outer names are exonyms.", cap:"Most exonyms are not controversial: they are simply how other languages say a name."},
-      "Names change. After independence, many places replaced colonial names with local ones. Rhodesia became **Zimbabwe** in 1980, and its capital Salisbury became **Harare** in 1982. Other changes bring a name closer to a local language: Bombay became **Mumbai** in 1995. Some countries ask others to use a new form of their name. Swaziland became **Eswatini** in 2018. In 2022, the United Nations began using **Türkiye** at that country’s request.",
-      "Renaming can be welcomed by some people and opposed by others, and old maps keep the old names. When you read an old document, check whether a place had another name at the time.",
-      "Uluru, in the opening, shows another solution. The older name was not replaced. Instead, the two names stand side by side, with the Anangu name first.",
+    {h:"Intergovernmental organizations", body:[
+      "An [[intergovernmental-organization|intergovernmental organization]] (IGO) is a body whose members are states. States set it up by agreement to work on shared problems. The UN, the African Union, ASEAN, the World Trade Organization and the World Health Organization are all IGOs.",
+      "IGOs are older than many people think. A body that manages shipping on the river Rhine dates from 1815. The International Telegraph Union, today’s ITU, dates from 1865. The Universal Postal Union dates from 1874.",
+      "IGOs have a double nature. They are tools of their member states, especially the most powerful ones, which often pay the most and shape the rules. But once created, they can also act with some independence. Their staff gather data, write reports, set standards and sometimes criticize members. Units 22 and 23 look at how much IGOs really change state behavior.",
+      {tip:"Strictly, IGOs are made of states, so they are not “non-state” actors. Textbooks group them with the others because they are actors besides individual states."},
       {h:"Your turn 1"},
-      "Find the name of one city in two languages you know, or look it up in two languages. In your notes, write which is the endonym and which is an exonym."
+      "In your notes, write whether each body is an **IGO** or **not an IGO**, with one reason. The answers are at the start of the next part.",
+      {ol:[
+        "The African Union",
+        "FIFA, which runs world football and whose members are national football associations",
+        "The World Bank, whose members are about 190 countries",
+        "The International Olympic Committee, a private not-for-profit body"
+      ]}
     ]},
-    {h:"Who drew the borders?", body:[
-      "**A note on Your turn 1.** If the city is in a country where your language is spoken, your language’s name is probably the endonym.",
-      "Many borders follow rivers or mountains. Many others were drawn by governments far away. In Africa, most of today’s borders come from the colonial period. In 1884–1885, representatives of 14 powers, mostly European, met at the **Berlin Conference**. No African rulers were invited. The conference set rules for how the powers could claim African territory. Most of the actual borders were then fixed over the following decades, in treaties between the colonial governments themselves.",
-      "So the responsibility is clear. Colonial governments drew most of these lines to divide land among themselves. The main ones were Britain, France, Germany, Belgium and Portugal. They often did so without the consent of the people who lived there. Some borders cut across the lands of one people; others put rival kingdoms inside one colony. After independence, the Organization of African Unity, founded in 1963, agreed in 1964 to keep the colonial borders, to avoid wars over changing them.",
-      "Similar stories exist elsewhere. During the First World War, in 1916, Britain and France made a secret agreement, the Sykes–Picot Agreement. It set out how to divide Ottoman lands in the Middle East between them. Later borders in that region were shaped by British and French rule. In South Asia, the border between India and Pakistan was drawn in 1947 by a British commission in a few weeks.",
-      {h:"Five weeks to draw a border"},
-      "The 1947 border in South Asia shows how such lines were made.",
-      {table:[["",""],["Who drew it","Cyril Radcliffe, a British lawyer, chairman of the two boundary commissions for Punjab and Bengal"],["His experience","According to most accounts, he had never been to India before"],["Time","He arrived in July 1947 and had about five weeks"],["Who set the deadline","The British government and the last viceroy, Lord Mountbatten, who brought independence forward to August 1947"],["Announced","August 17, 1947, two days after independence"],["What followed","Between 12 and 20 million people crossed the new borders in both directions, and violence killed hundreds of thousands or more. Historians’ estimates of the dead differ widely."]]},
-      "Radcliffe drew the line, but the British government set the timetable that left little time for a careful job. Naming who decided what is part of reading any border.",
-      {ex:"Look at a political map of Africa and find a border that is a long straight line, for example between Egypt and Libya, or across the Sahara.\n\n**Step 1. Ask:** does it follow a river, a mountain range or a language border? Straight lines usually follow none of these.\n**Step 2. Ask:** who drew it, and when? Many straight lines in the Sahara were drawn by colonial governments along lines of latitude or longitude.\n**Step 3. Ask:** what did it change for people living there? Herders, traders and families found themselves split between two colonies, and later between two countries.", label:"Example: reading a straight border"}
+    {h:"NGOs and global civil society", body:[
+      "**Answers to Your turn 1.** (1) IGO: its members are African states. (2) Not an IGO: its members are football associations, not states. (3) IGO: its members are states. (4) Not an IGO: it is a private, not-for-profit body, not a body of states.",
+      "A [[ngo|non-governmental organization]] (NGO) is a private, not-for-profit group that is independent of governments and works on a cause. Some work across borders. Examples are the International Committee of the Red Cross (Geneva, 1863), Amnesty International (1961) and Doctors Without Borders (Médecins Sans Frontières, 1971).",
+      "NGOs deliver aid, monitor human rights, campaign for new rules and give states expert advice. Together with social movements, they are often called **global civil society**.",
+      {warn:"Watch the label. Some groups that call themselves NGOs are in fact set up or funded by governments (sometimes nicknamed GONGOs, “government-organized NGOs”). Ask who funds a group and to whom it answers before trusting the label."}
     ]},
-    {h:"Disputed borders: maps differ by country", body:[
-      "Some borders are not agreed. Two or more governments claim the same area, or do not agree where the line runs. For these places, maps **differ** depending on who made them.",
-      {list:["Some countries have laws about how their borders must be shown on maps sold or published there.","The United Nations and other international bodies usually add a note to their maps. It says that the borders and names shown are not an official statement of support.","Google’s help pages say Google Maps shows disputed boundaries as dashed gray lines. A 2020 news report looked at countries with a local version of the service. There, some borders were shown according to local law. So the same border looked different depending on where you viewed it. Google said it remains neutral on disputed regions."]},
-      "As a geographer, your job is to notice and describe these differences, not to settle the dispute. Ask: Who made this map? In which country? Does it say how it shows disputed areas? Compare maps from different publishers before you draw conclusions.",
-      {warn:"This primer does not take sides on any disputed border or place name. When a map shows a disputed area, look for a note that explains its choice, and compare it with maps from other countries."}
+    {h:"NGOs and the Mine Ban Treaty", body:[
+      "Here is one case of NGOs changing the rules between states.",
+      {ex:"In 1992 six NGOs launched the International Campaign to Ban Landmines. Working with a group of supportive governments, it pushed for a treaty outside the usual negotiating forums.\n\nThe Mine Ban Treaty was signed in Ottawa in December 1997. It entered into force on March 1, 1999, after 40 states had ratified it. The campaign and its coordinator, Jody Williams, received the 1997 Nobel Peace Prize.\n\nNot every state has joined. In 2025 five treaty members bordering Russia (Estonia, Finland, Latvia, Lithuania and Poland) gave notice that they would leave. Their withdrawals took effect between December 2025 and February 2026. Ukraine, which is at war, said in 2025 that it would suspend the treaty, but the other members said the treaty does not allow this.", label:"Case: NGOs and a treaty"},
+      {h:"Your turn 2"},
+      "The claim: “NGOs can help create international law.” In your notes, write (a) two pieces of evidence for it from the landmines case, and (b) one limit the case also shows. The model answer is at the start of the next part."
     ]},
-    {h:"Where you’ll see this", body:[
-      "Names and borders change on your screen too.",
-      {list:["**Language settings.** Map apps show many place names in the language you choose. Change the language and Warszawa may appear as Warsaw, Varsovie or Varsovia.","**Borders by country.** As this lesson explained, the same map service may draw a disputed border differently in different countries.","**Name changes.** When a country changes its name, as with Eswatini or Türkiye, map apps, weather apps and online forms update their lists, often at different speeds.","**Your own mental map.** Some studies suggest that people who always follow turn-by-turn directions build weaker mental maps than people who often find their own way."]}
+    {h:"Companies and armed groups", body:[
+      "**Answer to Your turn 2 (a model).** (a) Six NGOs started the campaign in 1992, and it led to a treaty signed in 1997 and in force in 1999. The campaign won the Nobel Peace Prize for this work. (b) Only states could sign and ratify the treaty, so the NGOs needed governments. And states can stay out or leave, as five did in 2025–2026.",
+      "A [[multinational-corporation|multinational corporation]] (MNC) is a company that owns or controls operations in more than one country. Companies have long shaped world politics. The English East India Company, chartered in 1600, came to rule large parts of South Asia with its own army.",
+      "Today’s multinationals decide where factories go, move money between countries and lobby governments on trade and tax rules. Their choices can matter as much to a small country as those of a foreign government.",
+      "A [[non-state-armed-group|non-state armed group]] uses or threatens violence but isn’t part of a state’s armed forces. Examples are rebel movements, militias, some criminal organizations and terrorist groups. Some control territory, collect taxes and run courts.",
+      "Many civil wars end only when such a group signs a peace deal. For example, Colombia’s government and the FARC rebels signed a peace agreement in 2016. The Red Cross (ICRC) talks with armed groups so that it can reach civilians and detainees. Talking with them doesn’t mean approving of them.",
+      {table:[["Actor","Who belongs","Examples"],["IGO","States","UN, African Union, ASEAN, WHO"],["NGO","Private people and groups, not for profit","Red Cross (ICRC), Amnesty, MSF"],["Multinational corporation","Owners and shareholders, for profit","Car makers, mining, tech, shipping firms"],["Non-state armed group","Fighters outside state forces","Rebel groups, militias"]]}
+    ]},
+    {h:"Your turn: test an actor", body:[
+      "Now try the four questions on an actor of a kind you have just met.",
+      {h:"Your turn 3"},
+      "Use the four questions from the start of this lesson on the case below. In your notes, write one line for each question. The model answer is at the start of the next part.",
+      {ex:"A rebel group controls a mountain valley. About 3,000 fighters belong to it. It taxes trucks on the valley road and sells timber across the border. Local leaders in the valley can complain to its commander. It has signed a ceasefire with the government twice, through talks hosted by a neighboring state.", label:"Your turn 3: the case (invented)"}
+    ]},
+    {h:"Cities and individuals", body:[
+      "**Answer to Your turn 3 (a model).** (1) Members: about 3,000 fighters. (2) Resources: the ability to use force, control of land and a road, and money from taxes and timber. (3) Accountability: weak; local leaders can complain to the commander, but no voters or courts hold it to account. (4) Arenas: the battlefield, the cross-border timber market, and peace talks hosted by another state.",
+      "Individuals can matter too. The Kenyan environmentalist Wangari Maathai founded the Green Belt Movement, which planted millions of trees. In 2004 she became the first African woman to win the Nobel Peace Prize. Malala Yousafzai was shot by the Pakistani Taliban for campaigning for girls’ education. She shared the 2014 Nobel Peace Prize with India’s Kailash Satyarthi, who campaigns against child labor.",
+      "Leaders, diplomats, investors and people who post online can all affect events in other countries.",
+      "Cities act abroad as well, a practice called **[[city-diplomacy|city diplomacy]]**. Mayors sign partnership agreements and speak at UN climate conferences. They join networks such as C40, a network of large cities working on climate change, founded in 2005. Cities can’t sign treaties as states do. But they run transport, buildings and waste, where much of the action on climate happens.",
+      "So who matters most? Most IR scholars would say states remain central, especially great powers. But the others increasingly shape the agenda, the information and the rules. Scholars describe a shift from a purely *inter-national* picture (between states) to a *trans-national* one, in which people, money, ideas and organizations cross borders on their own."
     ]},
     {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["Every place has one correct name.","Places often have an endonym and several exonyms, and names change over time."],["Borders are natural lines.","Many borders were drawn by governments, often colonial ones. They often did not ask the people who lived there."],["If a map shows a border, it is agreed.","Some borders are disputed, and maps from different countries show them differently."],["Mental maps are just wrong maps.","Mental maps show how people know, use and feel about places. That is useful information."]]}
+      {table:[["Misconception","Closer to the truth"],["The UN is a world government.","The UN is an IGO whose members are states. It has no general power to make laws for them or police them."],["NGOs are just charities with no political role.","Many NGOs set agendas, monitor states and help write treaties."],["Only states matter in IR.","States are central, but IGOs, NGOs, companies, armed groups, cities and individuals all act across borders."],["Anything called an NGO is independent.","Some are set up or funded by governments. Check who funds a group and to whom it answers."]]}
     ]},
     {h:"Key terms", body:[
-      {terms:["mental-map","toponym","endonym","exonym","border"]}
+      "Here are the main terms from this lesson, with short definitions. Tap a term to open its full glossary entry.",
+      {terms:["intergovernmental-organization","ngo","multinational-corporation","non-state-armed-group","city-diplomacy"]}
     ]}
    ],
    try:[
-    {id:"e2u21-l10-x1", after:1, type:"mcq", q:"Tomás and his grandmother each draw a sketch map of their town. His map is full of bus routes and sports fields; hers shows the market, the church and the clinic. What does this show?", options:[
-      {t:"One of the maps must be wrong", why:"Both can be right. Each shows the places that person knows and uses."},
-      {t:"Sketch maps are useless for research", why:"Researchers use sketch maps exactly because they show such differences."},
-      {t:"The town must have changed between the two drawings, so one map is out of date", why:"They drew the same town at the same time. The difference is in their experience."},
-      {t:"Each map shows the places that person uses", ok:true, why:"Right. Mental maps differ with age, habits and needs."}]},
-    {id:"e2u21-l10-x2", after:3, type:"sort", q:"For a **Spanish speaker in Spain**, is each name an **endonym** or an **exonym**?", buckets:["Endonym","Exonym"], items:[
-      {t:"Sevilla (a city in Spain)", b:0, why:"Sevilla is the Spanish name of a Spanish city."},
-      {t:"Londres (for London)", b:1, why:"It is the Spanish name for a city outside Spanish-speaking areas."},
-      {t:"Pekín (for Beijing)", b:1, why:"It is the Spanish name for a city in China."},
-      {t:"Toledo (a city in Spain)", b:0, why:"Toledo is the Spanish name of a city in Spain."},
-      {t:"Alemania (for Deutschland)", b:1, why:"It is the Spanish name for Germany."}]},
-    {id:"e2u21-l10-x3", after:3, type:"match", q:"Match each renaming to the reason given in the lesson.", pairs:[
-      ["Salisbury → Harare (1982)","Replacing a colonial name after independence","Zimbabwe became independent in 1980."],
-      ["Bombay → Mumbai (1995)","Bringing the name closer to a local language","Mumbai comes from a local name."],
-      ["Turkey → Türkiye (UN, 2022)","A country asking others to use its preferred form","The UN changed at the country’s request."]]},
-    {id:"e2u21-l10-x4", after:4, type:"mcq", q:"Which statement about the Berlin Conference of 1884–1885 matches the evidence?", options:[
-      {t:"It set rules for claims; most borders came in later treaties", ok:true, why:"Right. The conference made rules; the colonial powers drew most of the lines afterward."},
-      {t:"African rulers attended and agreed the borders", why:"No African rulers were invited."},
-      {t:"It drew every border in Africa on one map", why:"It set rules for claims. Most borders were fixed later, in treaties between colonial governments."},
-      {t:"It had nothing to do with colonial borders", why:"Its rules shaped how the powers divided territory, even though most lines came later."}]},
-    {id:"e2u21-l10-x5", after:5, type:"spot", q:"A student wrote this about a map of a disputed area. Tap each sentence that **takes a side** or is **inaccurate**.", ask:"takes a side or is inaccurate", parts:[
-      {t:"Maps of this area differ between countries.", flag:false, why:"An accurate, neutral description."},
+    {id:"e2u21-l9-x1", after:2, type:"mcq", q:"A group calls itself an NGO, but most of its money comes from one government, which also appoints its board. Which of the four questions best reveals the problem?", options:[
+      {t:"To whom does it answer?", ok:true, why:"Right. If a government funds it and picks its leaders, the group answers to that government, so it may not be independent. Critics call such groups GONGOs."},
+      {t:"Where does it act?", why:"Where it acts matters, but it doesn’t reveal whether the group is independent of governments."},
+      {t:"How large is its budget?", why:"Size alone says nothing about independence. The issue is who controls it."},
+      {t:"Is it for profit?", why:"It may well be not-for-profit. The problem is its tie to one government."}
+    ]},
+    {id:"e2u21-l3-x5", after:3, type:"order", q:"Put the steps of the Mine Ban Treaty’s story in order, from campaign to law.", items:[
+      {t:"Six NGOs launch the International Campaign to Ban Landmines", why:"1992: the campaign starts outside governments."},
+      {t:"Supportive governments join the campaign and negotiate a treaty text", why:"NGOs needed states: only states can make a treaty."},
+      {t:"States sign the treaty in Ottawa", why:"December 1997. Signing shows intent to be bound but doesn’t yet make the treaty law."},
+      {t:"Forty states ratify, the number the treaty requires", why:"Ratification is each state’s formal consent to be bound, usually after approval at home."},
+      {t:"The treaty enters into force", why:"March 1, 1999: from then on it binds the states that have ratified it."}
+    ]},
+    {id:"e2u21-l3-x3", after:4, type:"sort", q:"Which kind of actor is each one?", buckets:["IGO","NGO","Multinational corporation","Non-state armed group"], items:[
+      {t:"The World Health Organization, whose members are states", b:0, why:"An organization set up by and made of states: an IGO."},
+      {t:"Médecins Sans Frontières, a private medical charity working in many countries", b:1, why:"Private, not-for-profit and independent of governments: an NGO."},
+      {t:"A mining company with mines in five countries and its headquarters in a sixth", b:2, why:"A for-profit firm controlling operations in several countries: a multinational corporation."},
+      {t:"A rebel movement that controls a mountain region and fights the national army", b:3, why:"It uses violence and isn’t part of the state’s forces: a non-state armed group."},
+      {t:"ASEAN, the Association of Southeast Asian Nations", b:0, why:"Its members are states in Southeast Asia, so it is an IGO."},
+      {t:"Amnesty International, a human rights campaign group", b:1, why:"A private, not-for-profit group independent of governments: an NGO."},
+      {t:"A car maker with factories in Mexico, Thailand and Morocco", b:2, why:"A company operating in several countries."}
+    ]},
+    {id:"e2u21-l3-x4", after:6, type:"match", q:"Match each actor to the way it shaped world politics.", pairs:[
+      ["An individual","Wangari Maathai’s tree-planting movement and 2004 Nobel Peace Prize","One person can shift agendas and inspire movements across borders."],
+      ["A coalition of NGOs","The campaign that led to the 1997 Mine Ban Treaty","NGOs pushed governments to negotiate and sign a new treaty."],
+      ["A network of cities","Mayors working together on climate action through C40","Cities act abroad on issues they control, such as transport and buildings."],
+      ["An IGO","Shared postal rules that let packages cross almost every border","The Universal Postal Union (1874) sets common rules for its member states."],
+      ["A multinational corporation","Choosing which country gets a new factory and its jobs","Companies’ investment decisions affect governments and workers far away."]
+    ]},
+    {id:"e2u21-l3-x6", after:6, type:"spot", q:"Mei wrote this paragraph about world politics. Tap each claim that is **wrong**.", ask:"wrong", parts:[
+      {t:"In IR, anarchy means there is no authority above states.", flag:false, why:"Correct: that is the technical meaning."},
       " ",
-      {t:"The map from my country is the correct one, so the others are wrong.", flag:true, why:"This takes a side. A geographer describes the difference and who shows what."},
+      {t:"That is why there is no cooperation between countries at all.", flag:true, why:"Wrong. Anarchy coexists with a great deal of cooperation: trade agreements, alliances, aviation and postal rules, and more."},
       " ",
-      {t:"This map shows the area with dashed lines and a note explaining why.", flag:false, why:"Neutral and accurate description of the map’s choice."},
+      {t:"Diplomats are protected by the 1961 Vienna Convention on Diplomatic Relations.", flag:false, why:"Correct: it protects embassies and gives diplomats immunity."},
       " ",
-      {t:"Every online map shows exactly the same borders everywhere.", flag:true, why:"Inaccurate. Some services show some borders differently in different countries."},
+      {t:"The UN is a world government that passes laws every country must obey.", flag:true, why:"Wrong. The UN is an organization of states. Its General Assembly mostly makes recommendations; only some Security Council decisions are binding, and there is no general law-making power."},
       " ",
-      {t:"I will compare maps from three publishers before writing my summary.", flag:false, why:"Good practice."}]},
-    {id:"e2u21-l10-x6", type:"explain", q:"Explain how a geographer should describe a border that two countries disagree about, and why.", size:"3–4 sentences", prompt:"A geographer should…", model:"A geographer should describe the dispute without deciding it. Say that the border is disputed, which governments claim what, and how different maps show it. Compare maps from several countries and publishers. Note who made each map and whether it explains its choice, for example with dashed lines or a note. This matters because maps look like facts, so a map that shows one side without saying so can mislead readers. The geographer’s task is to make the differences visible.", points:["Says the geographer describes rather than decides","Mentions comparing maps from different makers or countries","Mentions noting how each map shows the border","Explains why neutrality matters"]}
+      {t:"Non-state actors such as NGOs and companies also influence international affairs.", flag:false, why:"Correct: IR increasingly studies them alongside states."}
+    ]},
+    {id:"e2u21-l9-x2", after:8, type:"explain", q:"Someone says: “Only states matter in world politics.” Write a reply that gives the strongest point in favor of this view and two examples against it.", size:"3–5 sentences", hint:"What can states do that no other actor can? Then think of an NGO, a company, a city or a person.", model:"States are still the main actors: only they can sign treaties, hold seats at the UN and command national armies, so the view has a real point. But other actors shape what states do. A coalition of NGOs started the campaign that led to the 1997 Mine Ban Treaty. Multinational companies decide where factories and jobs go, which can matter to a small country as much as a foreign government does. So a better statement is that states are central, but many other actors shape the agenda and the rules.", points:["Gives a fair point in favor of the view, such as only states can sign treaties", "Gives one example of a non-state actor shaping world politics", "Gives a second, different example", "Ends with a balanced conclusion"]}
    ],
-   apply:{intro:"These tasks use free maps and your own memory. Your sketch maps are private, and you never need to draw where you live.",
+   apply:{
+    intro:"Map the actors in the news and look one up in detail. A phone and free websites are enough.",
     tasks:[
-     {t:"Draw a mental map", how:["Without looking at any map, sketch a place you know well, such as a campus, a market area or a city center (not your home).","Then compare it with a real map of the same area.","Note what you left out, what you made bigger or smaller, and why."], write:"Place… left out… bigger than real… smaller than real… why…"},
-     {t:"One place, many names", how:["Choose three cities in different countries.","Find each city’s endonym and its name in two other languages.","Note any city that has been renamed, and when."], write:"City 1… endonym… exonyms… City 2… City 3… renamed? when?"},
-     {t:"Compare two border maps", how:["Find two maps of one region from publishers in two different countries. The United Nations’ map of the region can be one of them.","Look for any area shown differently, or any note about boundaries.","Describe the difference neutrally: who shows what."], write:"Region… map 1 by… map 2 by… differences… notes on boundaries…"}
+     {t:"Map the actors in one news story", how:[
+       "Choose one international news story from this week.",
+       "List every actor mentioned. Label each one: state, IGO, NGO, company, armed group, city or individual.",
+       "Circle the one you think has the most influence in the story, and write one sentence on why."
+     ], write:"The story… Actors and their types… Most influential and why…"},
+     {t:"Four questions about one organization", how:[
+       "Pick one organization you have heard of, such as the Red Cross or Red Crescent, the WHO or a regional organization near you.",
+       "On its official website, find who its members or funders are and what it says it does.",
+       "Answer the four questions: members, resources, accountability, arenas. Then decide whether it is an IGO or an NGO."
+     ], write:"Organization… Members… Resources… Answers to… Where it acts… IGO or NGO…"},
+     {t:"Your city abroad", how:[
+       "Search for your city’s or region’s name with words such as “sister city”, “partner city” or “climate network”.",
+       "Note any partnerships or networks it belongs to.",
+       "Write one thing the city can do abroad and one thing only the national government can do."
+     ], write:"City… Partnerships or networks… What the city can do… What only the state can do…"}
     ],
-    proof:"A sketch map compared with a real map. Three cities with endonyms and exonyms. Two maps of one region compared neutrally."},
-   read:[{book:"hgeog", where:"Chapter 1 “Introduction to Geography”, section “How Do I Describe Where I Am?” (vernacular regions and mental maps)", note:"Background reading: the textbook mentions mental maps in its section on regions. Chapter 8 “Political Geography” covers borders in more depth."}]
+    proof:"A labeled list of the actors in one news story. A four-question profile of one organization. Notes on one city’s links abroad."
+   },
+   read:[
+    {book:"eir", where:"Chapter 3 “One World, Many Actors” (Carmen Gebhard)", note:"Read it after this lesson. As you read, look for the difference between an “inter-national” and a “trans-national” view of the world."},
+    {book:"ospol", where:"Chapter 14, section 14.2 “Understanding the Different Types of Actors in the International System”", note:"A second, gentler explanation of the different actors."}
+   ]
   },
-  /* ===================== LESSON 11 · Time zones and the date line ===================== */
-  {id:"e2u21-l11", title:"Time zones and the International Date Line", minutes:85,
-   hook:{q:"Samoa and American Samoa are islands in the Pacific, less than 200 km apart. When it is 9:00 on Tuesday in Samoa, what time is it in American Samoa?", options:["9:00 on Tuesday","10:00 on Tuesday","9:00 on Monday","21:00 on Wednesday"], answer:2, reveal:"**9:00 on Monday.** The clocks show the same hour, but the date is one day apart, because the International Date Line runs between the islands. Samoa moved to the west side of the line at the end of 2011. This lesson explains how time zones work and why a date can change when you cross an imaginary line in the ocean."},
+  /* ===================== LESSON 8 · Levels of analysis ===================== */
+  {id:"e2u21-l4", title:"Levels of analysis: three ways to explain one event", minutes:90,
+   hook:{q:"In 1959 the political scientist Kenneth Waltz asked a simple question: where should we look for the causes of war? What was his answer?", options:["Only in human nature","Only in what kind of government a country has","Only in the international system","In all three, which he called three “images”, while stressing that the system makes war possible"], answer:3, reveal:"**All three.** In *Man, the State, and War* (1959) Waltz sorted explanations of war into three “images”: human nature and individuals, the inner make-up of states, and the international system. He argued the third matters most for understanding why war is always *possible*: with no authority above states, nothing stops it. This lesson turns his images into a tool you can use on any event, from a war to a treaty."},
    goals:[
-     "Explain why places have different clock times, using the Earth’s turning (15° per hour)",
-     "Use UTC offsets to work out the time in another place",
-     "Explain why time zones follow borders and why some offsets are not whole hours",
-     "Explain the International Date Line and work out the date when crossing it"
+     "Explain what levels of analysis are and why IR uses them",
+     "Describe the individual, state and system levels, and what evidence each looks at",
+     "Summarize Waltz’s three images and Singer’s level-of-analysis problem",
+     "Explain one act of cooperation (the Montreal Protocol) and one turning point (the end of the Cold War) at three levels"
    ],
    learn:[
-    {h:"The day of two noons", body:[
-      {lead:"On Sunday, November 18, 1883, many towns in the United States and Canada had noon twice."},
-      "Until then, most towns kept their own local sun time, and the railroads used many different times. Timetables were confusing, and so was changing trains.",
-      "The railroad companies agreed on a plan by William F. Allen, an editor of railroad timetables. North America would use a few standard time zones, each one hour apart.",
-      "On that Sunday, clocks were reset to the new standard time. In towns in the eastern part of a zone, the clocks went back by a few minutes, so they reached noon a second time.",
-      "It was the railroads’ decision, not a law. US time zones became law only in 1918.",
-      "A year after the day of two noons, the 1884 meeting in Washington (Lesson 2) chose Greenwich as the starting line for the world’s time."
+    {h:"Zooming in and out", body:[
+      {lead:"Imagine a satellite photo of a city, then a photo of one street, then a close-up of one face. All three are true pictures of the same place. Each shows things the others can’t."},
+      "Explaining a world event works the same way. You can zoom in on the people who made the decisions. You can zoom out to the country they led. Or you can zoom all the way out to the whole system of states. IR scholars call these [[levels-of-analysis|levels of analysis]]: the scale at which you look for the causes of what happens.",
+      "Why bother? Because the same event can have causes at every scale. And people often argue past each other because they are looking at different levels without noticing. One person says a war happened because a leader was reckless. Another says it happened because the country was a dictatorship. A third says rising powers always clash. They might all be partly right.",
+      "Most introductory textbooks use three levels, as OpenStax does: the **individual**, the **state** and the **system**. Some add a fourth, such as the **group** level (organizations, parties, lobbies) used in the E-IR textbook. The number matters less than being clear which level you are using."
     ]},
-    {h:"Why noon is not the same everywhere", body:[
-      {lead:"When the sun is highest in the sky over Lagos, it has already set in parts of Asia."},
-      "The Earth turns once on its axis about every 24 hours. As it turns, different places face the sun. A full turn is 360°, so in one hour the Earth turns 360 ÷ 24 = **15° of longitude**. Places 15° apart see the sun reach its highest point one hour apart.",
-      "For most of history, towns used **local sun time**: noon was when the sun was highest. That meant every town had a slightly different time. When railways and the telegraph linked distant towns in the 1800s, this became confusing. Railway timetables needed shared times.",
-      "The answer was **standard time zones**: regions that all use the same clock time. Lesson 2 described the 1884 meeting that chose Greenwich as the prime meridian. Time zones are counted from the same line.",
-      {ex:"A town is at **75° E** longitude. How far ahead of Greenwich is its sun time?\n\n**Step 1.** The Earth turns 15° each hour.\n**Step 2.** 75 ÷ 15 = **5 hours**.\n\nThe sun is highest over this town about 5 hours before it is highest over Greenwich. East is ahead, because the Earth turns toward the east, so eastern places see the sun first.", label:"Example: longitude and sun time"},
-      {key:"The Earth turns 15° of longitude each hour, so places to the east see the sun earlier. Time zones give a region one shared clock time."}
+    {h:"The three levels", body:[
+      "The three levels fit inside each other like rings: one person at the center, the country around them, and the whole system of states on the outside.",
+      {fig:'<svg viewBox="0 0 340 470"><circle class="d-lup" cx="170" cy="168" r="160" stroke-width="2"/><circle class="d-sage" cx="170" cy="198" r="110" stroke-width="2"/><circle class="d-gold" cx="170" cy="226" r="60" stroke-width="2"/><text x="170" y="34" text-anchor="middle">System level</text><text class="s" x="170" y="52" text-anchor="middle">power between states, anarchy,</text><text class="s" x="170" y="68" text-anchor="middle">alliances, world economy</text><text x="170" y="112" text-anchor="middle">State level</text><text class="s" x="170" y="130" text-anchor="middle">government type, elections,</text><text class="s" x="170" y="146" text-anchor="middle">economy, identity, agencies</text><text x="170" y="216" text-anchor="middle">Individual</text><text class="s" x="170" y="234" text-anchor="middle">beliefs, character,</text><text class="s" x="170" y="250" text-anchor="middle">perceptions</text><rect class="d-panel" x="6" y="344" width="328" height="118" rx="12" stroke-width="1.5"/><text x="18" y="368">Ask at each level:</text><text class="s" x="18" y="392">Individual: what did the leaders believe and want?</text><text class="s" x="18" y="416">State: what pushed from inside the country?</text><text class="s" x="18" y="440">System: what did the distribution of power</text><text class="s" x="18" y="456">and the lack of a world authority push states to do?</text></svg>', alt:"Three nested circles. The outer circle is the system level: power between states, anarchy, alliances and the world economy. Inside it is the state level: government type, elections, economy, identity and agencies. At the center is the individual: beliefs, character and perceptions. Below, a box gives the question to ask at each level. What did the leaders believe and want? What pushed from inside the country? What did the spread of power, and the lack of a world authority, push states to do?", cap:"The three levels of analysis, nested inside each other like rings. Each ring asks a different question about the same event."},
+      "The **individual level** treats people as the key. Leaders misjudge rivals, take risks, hold grudges or follow their advisers. Psychology matters here: research on **misperception** shows that leaders often see others’ actions as more hostile and more planned than they are.",
+      "The **state level** treats what happens inside countries as the key. Are democracies different from dictatorships in how they go to war? Does an election, an economic crisis or a powerful industry push a government toward a decision? The political scientist Graham Allison showed in *Essence of Decision* (1971) how the routines and rivalries of government agencies (the [[bureaucracy]]) shape what leaders can do. A rule of thumb: when an organization such as an army or a ministry acts through its routines and plans, that is the state level, even though people work inside it. The individual level is about one person’s own beliefs and choices.",
+      "The **system level** treats the setting as the key. If there is no authority above states, and power is spread unevenly, then states in similar positions may act alike whoever leads them. The number of great powers (the system’s [[polarity]], covered in Lesson 11) and the pattern of alliances can make some outcomes far more likely than others.",
+      {table:[["Level","Where it looks","A typical question"],["Individual","Leaders and decision-makers: their beliefs, personalities, health, mistakes and perceptions","Would this have happened with a different leader?"],["State","Inside the country: the kind of government, elections, public views, the economy, a sense of who “we” are, and groups that push for their interests","What pressures at home pushed the government this way?"],["System","Between states: how power is spread, the lack of a world government, alliances, the world economy and shared rules","What would almost any state have done in this position?"]]}
     ]},
-    {h:"UTC and offsets", body:[
-      "The world’s reference time is [[utc|UTC]] (Coordinated Universal Time), kept by atomic clocks. It is the modern successor to Greenwich Mean Time and does not change for summer.",
-      "Every time zone is described by its [[utc-offset|UTC offset]]: how many hours it is ahead of UTC (+) or behind it (−). Nairobi uses UTC+3. Lima uses UTC−5. Seoul uses UTC+9.",
-      {ex:"It is **14:00 in Nairobi** (UTC+3). What time is it in **Lima** (UTC−5)?\n\n**Step 1. Change to UTC:** Nairobi is 3 hours ahead of UTC, so subtract 3: 14:00 − 3 = **11:00 UTC**.\n**Step 2. Change to Lima:** Lima is 5 hours behind UTC, so subtract 5: 11:00 − 5 = **06:00 in Lima**.\n\nCheck: the difference between +3 and −5 is 8 hours, and 14:00 − 8 = 06:00. Lima is still in the early morning.", label:"Example: from one zone to another"},
-      "Going through UTC is the safest method, because you only ever add or subtract one offset at a time. Digital Foundations, Unit 11 uses the same method for scheduling online meetings ({{time-zones|time zones}}).",
-      {fig:"<svg viewBox='0 0 340 330'><text x='170' y='20' text-anchor='middle'>When it is 12:00 UTC on Monday</text><text class='s' x='12' y='44'>Place (offset)</text><text class='s' x='328' y='44' text-anchor='end'>Local time</text><rect class='d-soft' x='8' y='52' width='324' height='32' rx='6' stroke-width='1'/><text x='16' y='73'>Honolulu (−10)</text><text x='324' y='73' text-anchor='end'>02:00 Mon</text><rect class='d-soft' x='8' y='88' width='324' height='32' rx='6' stroke-width='1'/><text x='16' y='109'>Lima (−5)</text><text x='324' y='109' text-anchor='end'>07:00 Mon</text><rect class='d-sage' x='8' y='124' width='324' height='32' rx='6' stroke-width='1.5'/><text x='16' y='145'>London, winter (0)</text><text x='324' y='145' text-anchor='end'>12:00 Mon</text><rect class='d-soft' x='8' y='160' width='324' height='32' rx='6' stroke-width='1'/><text x='16' y='181'>Nairobi (+3)</text><text x='324' y='181' text-anchor='end'>15:00 Mon</text><rect class='d-soft' x='8' y='196' width='324' height='32' rx='6' stroke-width='1'/><text x='16' y='217'>Mumbai (+5:30)</text><text x='324' y='217' text-anchor='end'>17:30 Mon</text><rect class='d-soft' x='8' y='232' width='324' height='32' rx='6' stroke-width='1'/><text x='16' y='253'>Seoul (+9)</text><text x='324' y='253' text-anchor='end'>21:00 Mon</text><rect class='d-rose' x='8' y='268' width='324' height='32' rx='6' stroke-width='1.5'/><text x='16' y='289'>Kiritimati (+14)</text><text x='324' y='289' text-anchor='end'>02:00 Tue</text><text class='s' x='170' y='322' text-anchor='middle'>Same moment, two calendar dates</text></svg>", alt:"A list of local times when it is 12:00 UTC on Monday. Honolulu (−10): 02:00 Monday. Lima (−5): 07:00 Monday. London in winter (0): 12:00 Monday. Nairobi (+3): 15:00 Monday. Mumbai (+5:30): 17:30 Monday. Seoul (+9): 21:00 Monday. Kiritimati (+14): 02:00 Tuesday.", cap:"At one moment, the world shows many clock times and, for part of each day, two dates. Kiritimati, in Kiribati, is one of the first places to start each new day."}
-    ]},
-    {h:"Time zones follow borders, not just meridians", body:[
-      "In theory, each zone would be a 15° strip of longitude. In practice, governments choose their own time, so zones bend around borders. A country usually wants one time for all its offices, schools and trains, or a few zones that follow its internal borders.",
-      {list:["**China** spans about 60° of longitude, which would be about four hours of sun time. But the whole country officially uses one time, UTC+8. In the far west, the sun can rise very late by the clock.","**India** uses one zone, UTC+5:30: a half-hour offset that is between the sun times of its east and west.","**Nepal** uses UTC+5:45, one of the few offsets with 45 minutes.","**Russia**, the largest country by area, uses many zones from west to east."]},
-      {h:"Spain: an hour ahead of the sun"},
-      "The railroads of 1883 chose time for practical reasons. Spain shows that time can also follow politics.",
-      {table:[["",""],["Longitude","By the sun, mainland Spain belongs in the same time zone as Great Britain and Portugal."],["Time zone","UTC+1 in winter: the same as France and Germany, and one hour ahead of Portugal and Great Britain"],["Since when","1940, when the government of the dictator Francisco Franco moved the clocks forward one hour, to match Germany"],["Effect","The sun rises and sets late by the clock. In Vigo, in Galicia in the far west, the sun sets around 22:15 in midsummer."],["Debate","According to news reports, a Spanish parliamentary commission recommended a return to the time of Portugal and Great Britain in 2013, but the clocks have not been changed."]]},
-      "Many places also use [[daylight-saving|daylight saving time]], moving clocks forward one hour in summer. Many countries, especially near the equator, do not. Those that do often change on different dates. So the difference between two cities can change during the year. Always check the current offset for the date you need.",
+    {h:"Your turn: why Arland left", body:[
+      "Now try the three levels on one invented decision.",
       {h:"Your turn 1"},
-      "Choose two cities on different continents. Look up their current UTC offsets. In your notes, work out the time in the second city when it is 08:00 in the first, using UTC as a middle step."
+      "Each sentence explains why an invented country, Arland, left a regional fishing agreement. In your notes, label each one **individual**, **state** or **system**. The answers are at the start of the next part.",
+      {ol:[
+        "Arland’s new prime minister had always distrusted the agreement and said so in her first speech.",
+        "Arland’s fishing industry lobbied hard, and an election was six months away.",
+        "A larger power had just offered Arland a better fishing deal of its own.",
+        "Two parts of Arland’s government disagreed about the deal, and the fishing office won."
+      ]}
     ]},
-    {h:"The International Date Line", body:[
-      "**A note on Your turn 1.** If your answer crosses midnight, remember to change the date too: 08:00 Monday minus 10 hours is 22:00 on **Sunday**.",
-      "If you traveled east around the world, you would move your clock forward one hour in each zone. After going all the way round, you would have added 24 hours: a whole day. Somewhere, the calendar has to jump back. That place is the [[international-date-line|International Date Line]].",
-      "The date line runs roughly along 180° longitude, through the Pacific Ocean, halfway around the world from Greenwich. It is not a straight line: it bends so that islands belonging to one country can share the same date. No international treaty fixes its course. It is set by the choices of the countries near it.",
-      {table:[["You cross the date line…","Change the date…"],["Going west (for example from the Americas toward Asia)","Forward one day (Monday becomes Tuesday)"],["Going east (for example from Asia toward the Americas)","Back one day (Tuesday becomes Monday)"]]},
-      {ex:"A flight leaves **Seoul (UTC+9) at 21:00 on Monday** and flies east for **8 hours** to **Honolulu (UTC−10)**. What is the local time and date when it lands?\n\n**Step 1. Departure in UTC:** 21:00 − 9 = **12:00 UTC Monday**.\n**Step 2. Add the flight time:** 12:00 + 8 hours = **20:00 UTC Monday**.\n**Step 3. Change to Honolulu time:** 20:00 − 10 = **10:00 Monday**.\n\nThe passengers leave on Monday night and land on Monday morning, 11 hours **earlier** by the clock than they left. They crossed the date line going east, so they “gained” a day.", label:"Example: crossing the date line"}
+    {h:"Example: saving the ozone layer", body:[
+      "**Answers to Your turn 1.** (1) Individual: one leader’s beliefs. (2) State: industry pressure and an election at home. (3) System: a rival offer from another state changes Arland’s options. (4) State: a contest between agencies inside the government (some textbooks would call it the group level).",
+      "Levels work for cooperation as well as for war. Here is a case of cooperation.",
+      "In 1974 the chemists Mario Molina and F. Sherwood Rowland warned that CFCs, chemicals then used in spray cans and refrigerators, could destroy the ozone layer that shields the Earth from harmful sunlight. In 1985 British scientists reported a deep seasonal “hole” in the ozone layer over Antarctica.",
+      "In September 1987 governments signed the **Montreal Protocol**, agreeing to cut the production of CFCs. Later changes turned the cuts into a phase-out. In 2009 it became one of the first two UN treaties that every UN member state had ratified. UN scientific assessments report that the ozone layer is slowly recovering.",
+      "Why did so many states agree, when no one could force them to? Each level gives part of the answer.",
+      {table:[["Level","One explanation"],["Individual","Scientists such as Molina and Rowland made the danger clear. Mostafa Tolba, head of the UN’s environment body, pushed the talks hard."],["State","In the United States, public worry grew. In 1986 a group of US makers and users of CFCs said the world should consider a global limit on the growth of CFC production, and in 1988 DuPont, the largest maker, said it would stop making them."],["System","The United States, the leading power and the biggest producer, pushed others. A few rich countries made most CFCs, so a deal among them covered most of the problem."]]},
+      {key:"A good explanation of a big event usually combines levels, and says clearly what each level adds."}
     ]},
-    {h:"Countries that moved the line", body:[
-      "Because the line follows countries’ choices, it has moved.",
-      {list:["**Kiribati**, a country of islands that spread across both sides of 180°, had two dates inside one country. At the end of 1994, its eastern islands moved to the west side of the line: they went straight from Friday, December 30, 1994 to Sunday, January 1, 1995. Kiribati’s Line Islands now use UTC+14, among the first places on Earth to start each day.","**Samoa**, and the territory of Tokelau, moved to the west side of the line at the end of 2011. They wanted to share working days with Australia and New Zealand, their main trading partners. They skipped Friday, December 30, 2011. Their neighbor American Samoa stayed on the east side. That is why, in the hook, the two Samoas have the same clock time but different dates."]},
-      "These changes show again that lines on the map are human choices. Even the line that decides the date was moved by governments, for practical and economic reasons."
+    {h:"Your turn: more about the ozone deal", body:[
+      "Now sort some more facts about the same treaty.",
+      {h:"Your turn 2"},
+      "Here are three more facts about the Montreal Protocol. In your notes, label each one **individual**, **state** or **system**, with a reason. The answers are at the start of the next part.",
+      {ol:[
+        "In 1988 the US Senate approved the treaty by 83 votes to 0.",
+        "The European Community, home to big CFC makers, at first resisted strict cuts.",
+        "Poorer countries got ten extra years to phase out CFCs, and a fund set up in 1990, paid for by richer countries, helped them switch."
+      ]}
     ]},
-    {h:"Where you’ll see this", body:[
-      "Time zones are built into many of the tools you use.",
-      {list:["**Your phone’s clock** usually sets its time and time zone automatically, from the mobile network or the internet. It changes them when you travel.","**Online calendars** show each person a meeting in their own local time.","**Flight tickets** show departure and arrival in local times, as in the Seoul–Honolulu example.","**Pilots and air traffic controllers** use UTC, which they often call “Zulu” time, so that everyone uses the same clock.","**Daylight saving changes**: when one country changes its clocks and another doesn’t, a regular meeting between them can move by an hour for a few weeks."]}
+    {h:"Waltz’s three images and Singer’s problem", body:[
+      "**Answers to Your turn 2.** (1) State: a vote in one country’s parliament is domestic politics. (2) State: industry interests inside the European countries shaped their position. (3) System: it is about the bargain between richer and poorer states, which brought almost every country into the treaty.",
+      "Kenneth Waltz ({{kenneth-waltz}}, Unit 22) organized a whole book around levels. In *Man, the State, and War* (1959) he surveyed centuries of thinking about war and sorted it into three **images**:",
+      {ol:[
+        "**First image: human nature and individuals.** War comes from selfishness, aggression or foolishness in people, especially leaders. (The title’s “man”, the language of the 1950s, means human beings.)",
+        "**Second image: the inner structure of states.** War comes from bad kinds of states: some thinkers blamed monarchies, others capitalism, others dictatorships.",
+        "**Third image: the international system.** War comes from anarchy itself. With no authority above states, each must judge its own interests and defend itself, and nothing guarantees peace."
+      ]},
+      "Waltz didn’t say the first two images were useless. He argued that they help explain *particular* wars, while the third explains why war is always *possible*. He later built his theory of neorealism on this base (Unit 22).",
+      "In 1961 J. David Singer wrote a famous article on the “level-of-analysis problem”. He compared two levels, the **international system** and the **national state**. He showed that each gives a different picture.",
+      {list:[
+        "The system level gives the big, comparable view, but tends to treat all states as alike.",
+        "The state level gives rich detail, but tends to exaggerate how different each state is."
+      ]},
+      "His “problem” is that you can’t simply add the two pictures together. You need to choose a level for your question, and be clear when you move between them.",
+      {tip:"Levels are not theories. They are places to look. Theories (Unit 22) make claims about which level matters most. Neorealism stresses the system, for example, while some liberal and constructivist theories look closely at what happens inside states."}
     ]},
-    {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["Time zones are exact 15° strips.","They follow borders and governments’ choices, so they bend and some offsets are half or quarter hours."],["Every country uses daylight saving time.","Many don’t, and those that do change on different dates."],["The date line is a treaty line along 180°.","It roughly follows 180° but bends around countries, and no treaty fixes it."],["Going west across the date line, you go back a day.","Going west, you go forward a day. Going east, you go back a day."]]}
+    {h:"Your turn: the end of the Cold War", body:[
+      "The Cold War was the long rivalry between the United States and the Soviet Union (Lesson 11 tells its story). Between 1989 and 1991 it ended, without a war between the two. Historians still debate why.",
+      {h:"Your turn 3"},
+      "In your notes, label each fact **individual**, **state** or **system**. Then write one sentence on which level you find most convincing, and why. The answers are at the start of the next part.",
+      {ol:[
+        "Mikhail Gorbachev, the Soviet leader from 1985, chose reform, and in 1989 he did not send troops to stop the revolutions in Eastern Europe.",
+        "The Soviet economy had grown slowly for years, and falling oil prices in the mid-1980s cut its income.",
+        "The United States spent heavily on its military in the early 1980s. This made the arms race between the two superpowers more costly for the Soviet Union to keep up with.",
+        "Gorbachev and his advisers came to believe that Western Europe was not a real threat.",
+        "In 1987 the two superpowers signed a treaty with each other that removed a whole class of nuclear missiles."
+      ]}
+    ]},
+    {h:"Using the levels well", body:[
+      "**Answers to Your turn 3.** (1) Individual: one leader’s choices. (2) State: the Soviet Union’s own economy. (3) System: the point is the arms race between the two superpowers, not US politics at home. (4) Individual: leaders’ beliefs. (Constructivist scholars stress such changes in ideas, Unit 22.) (5) System: an agreement shaping relations between the two states. Any level can be your “most convincing” one, if your reason says what that level explains that the others don’t.",
+      "A few habits make the levels useful rather than confusing:",
+      {list:[
+        "**Match the level to the question.** “Why did this leader decide on Tuesday?” points to the individual. “Why do rising powers and leading powers so often clash?” points to the system.",
+        "**Name the level you are using.** If you move from leaders to alliances halfway through an argument, say so. Singer’s warning was about sliding between levels without noticing.",
+        "**Beware one-cause stories.** “The war happened because of one bullet” or “because of human nature” usually hides other levels at work. And human nature is roughly the same everywhere and at all times, so on its own it can’t explain why wars happen at some times and not at others."
+      ]},
+      {list:[
+        "**Remember who is missing.** A focus on leaders, states and great powers can leave many people out. Feminist and postcolonial scholars point to soldiers, civilians, women, colonized peoples and the everyday work that keeps states running ({{feminism-ir}}, {{postcolonialism-ir}}, Unit 22)."
+      ]},
+      {warn:"A level of analysis is not a verdict. Saying “the system made war likely” doesn’t excuse the leaders who chose it. And saying “a leader chose war” doesn’t mean the system played no part."},
+      {table:[["Misconception","Closer to the truth"],["Only one level can be right.","Most big events have causes at several levels. The question is how much each matters."],["The system level ignores people.","It sets them aside on purpose, to see patterns that hold whoever is in charge."],["Levels and theories are the same thing.","Levels are where you look. Theories claim which level matters most and why."]]}
     ]},
     {h:"Key terms", body:[
-      {terms:["time-zone","utc","utc-offset","daylight-saving","international-date-line"]}
+      "Here are the main terms from this lesson, with short definitions. Tap a term to open its full glossary entry.",
+      {terms:["levels-of-analysis","foreign-policy"]}
     ]}
    ],
    try:[
-    {id:"e2u21-l11-x1", after:1, type:"number", q:"A town is at **105° E**. How many hours ahead of Greenwich is its local sun time?", answer:7, tol:0, unit:"hours", why:"The Earth turns 15° per hour. 105 ÷ 15 = **7 hours** ahead (east is ahead).", wrongs:[{v:-7, tol:0, why:"East of Greenwich is ahead, not behind, so the answer is +7."},{v:1575, tol:0, why:"This multiplies 105 × 15. Divide the longitude by 15° per hour."}]},
-    {id:"e2u21-l11-x2", after:2, type:"mcq", q:"It is **09:00 in Lagos** (UTC+1). What time is it in **Dhaka** (UTC+6)?", options:[
-      {t:"14:00", ok:true, why:"Right. Lagos 09:00 − 1 = 08:00 UTC. Dhaka is +6: 08:00 + 6 = 14:00."},
-      {t:"04:00", why:"This goes the wrong way. Dhaka is farther east, so its time is later."},
-      {t:"15:00", why:"This adds 6 hours to Lagos time without first changing to UTC. The difference between +1 and +6 is 5 hours."},
-      {t:"16:00", why:"This adds the two offsets together (1 + 6). The difference between them is 5 hours."}]},
-    {id:"e2u21-l11-x3", after:2, type:"number", q:"It is **18:00 in Mumbai** (UTC+5:30). What time is it in **São Paulo** (UTC−3)? Give the answer as hours in decimal form (for example, 7:30 = 7.5).", answer:9.5, tol:0.01, unit:"hours (24-hour clock)", why:"Mumbai to UTC: 18:00 − 5:30 = 12:30 UTC. UTC to São Paulo: 12:30 − 3 = **09:30**, which is 9.5 in decimal form.", wrongs:[{v:10, tol:0.01, why:"This forgets the half hour in Mumbai’s offset. 18:00 − 5:30 = 12:30 UTC."},{v:15.5, tol:0.01, why:"This adds São Paulo’s offset instead of subtracting it. São Paulo is behind UTC, so subtract 3."}]},
-    {id:"e2u21-l11-x4", after:3, type:"sort", q:"Is each statement **true** or **false** about time zones?", buckets:["True","False"], items:[
-      {t:"China officially uses one time zone for the whole country.", b:0, why:"True: UTC+8 everywhere."},
-      {t:"Every time zone is a whole number of hours from UTC.", b:1, why:"False: India uses +5:30 and Nepal +5:45."},
-      {t:"Zone borders often follow national or provincial borders.", b:0, why:"True: governments choose their time."},
-      {t:"Daylight saving time starts on the same date worldwide.", b:1, why:"False: many places don’t use it, and dates differ."},
-      {t:"UTC changes by one hour in summer.", b:1, why:"False: UTC never changes for summer."}]},
-    {id:"e2u21-l11-x5", after:4, type:"mcq", q:"A ship sails **west** across the International Date Line on **Wednesday** morning. What date should the crew use after crossing?", options:[
-      {t:"Tuesday", why:"Going west, the date moves forward, not back."},
-      {t:"Thursday", ok:true, why:"Right. Going west across the line, you add a day."},
-      {t:"Wednesday", why:"Crossing the line always changes the date by one day."},
-      {t:"It depends on the ship’s speed", why:"The date change is one day whatever the speed."}]},
-    {id:"e2u21-l11-x6", after:5, type:"spot", q:"Tap each sentence about the date line that is **wrong**.", ask:"wrong", parts:[
-      {t:"It runs roughly along 180° longitude.", flag:false, why:"Correct."},
+    {id:"e2u21-l4-x1", after:2, type:"sort", q:"At which level of analysis is each explanation of a war pitched?", buckets:["Individual","State","System"], items:[
+      {t:"The leader was too confident after early victories and ignored warnings from advisers.", b:0, why:"It points to one person’s judgment and personality: the individual level."},
+      {t:"An election was coming, and the governing party wanted to look tough.", b:1, why:"Domestic politics inside the country: the state level."},
+      {t:"Two rival alliance blocs had formed, so a local quarrel pulled in every great power.", b:2, why:"The pattern of alliances between states is a feature of the system."},
+      {t:"With no authority above states, each prepared for the worst and armed itself.", b:2, why:"Anarchy, the lack of a world authority, is the classic system-level cause (Waltz’s third image)."},
+      {t:"The foreign minister wrongly believed the rival would back down.", b:0, why:"A misperception in one decision-maker’s mind: the individual level."},
+      {t:"The army’s generals had a single rigid mobilization plan and pressed the government to use it.", b:1, why:"An organization inside the state shaping its choices: the state level (some textbooks would call it a group level)."},
+      {t:"A rising power was quickly catching up with the leading power.", b:2, why:"A shift in the distribution of power among states: the system level."}
+    ]},
+    {id:"e2u21-l4-x5", after:4, type:"mcq", q:"Which explanation of the Montreal Protocol’s success is pitched at the **system** level?", options:[
+      {t:"The leading power pushed others, and a few rich producer states agreed among themselves.", ok:true, why:"Right. The spread of power and production among states, and the bargain between them, describe the system level."},
+      {t:"Mostafa Tolba, head of the UN Environment Programme, pushed the negotiators hard at every meeting.", why:"One person’s drive points to the individual level."},
+      {t:"US chemical companies came to accept limits once they had substitute chemicals.", why:"Industry interests inside one country are a state-level explanation."},
+      {t:"Two scientists’ 1974 warning made the danger clear.", why:"The work of particular people points to the individual level."}
+    ]},
+    {id:"e2u21-l4-x2", after:5, type:"match", q:"Match each of Waltz’s three images to the cause of war it points to.", pairs:[
+      ["First image","Human nature and the choices of individual leaders","Waltz’s first image looks at people: selfishness, aggression, foolishness."],
+      ["Second image","The internal structure of states, such as their type of government","The second image blames certain kinds of states."],
+      ["Third image","International anarchy: no authority above states","The third image looks at the system itself."]
+    ]},
+    {id:"e2u21-l4-x3", after:5, type:"mcq", q:"According to Waltz, what does the third image (the international system) explain best?", options:[
+      {t:"Why war is always possible: with no authority above states, nothing prevents it.", ok:true, why:"Right. Waltz saw anarchy as the permissive cause of war, while the first two images help explain particular wars."},
+      {t:"Exactly which leader started each war.", why:"That is a first-image question about individuals."},
+      {t:"Why democracies never fight anyone.", why:"That is a second-image claim about kinds of states, and it isn’t what Waltz argued."},
+      {t:"Why war will end once every state has the same government.", why:"Waltz was skeptical of such second-image hopes: even good states exist in anarchy."}
+    ]},
+    {id:"e2u21-l4-x4", after:5, type:"mcq", q:"What was J. David Singer’s “level-of-analysis problem” (1961)?", options:[
+      {t:"Different levels give different pictures, so choose one with care.", ok:true, why:"Right. The system level and the state level give different pictures of world politics. So analysts must choose a level for their question. They must also be careful when moving between levels. Singer compared the two levels and showed what each one reveals and hides. He warned against mixing them without noticing."},
+      {t:"Only the individual level can explain anything in IR.", why:"Singer compared the system and the national state. He didn’t claim that individuals explain everything."},
+      {t:"There are exactly seven levels, and all must always be used together.", why:"Singer discussed two main levels and stressed choosing between them."},
+      {t:"Levels of analysis are useless and should be abandoned.", why:"He wanted the levels used carefully, not dropped."}
+    ]},
+    {id:"e2u21-l4-x6", after:8, type:"spot", q:"Dmitri wrote this for an essay. Tap each claim that is **wrong or oversimplified**.", ask:"wrong or oversimplified", parts:[
+      {t:"Governments signed the Montreal Protocol in 1987 to protect the ozone layer.", flag:false, why:"Correct: it was signed in September 1987."},
       " ",
-      {t:"It was fixed exactly by an international treaty in 1884.", flag:true, why:"Wrong. No treaty fixes it; countries near it choose which side to be on."},
+      {t:"Its success is fully explained by one official’s personality.", flag:true, why:"Oversimplified. Individuals mattered, but so did pressures inside states and the bargain between rich and poor states."},
       " ",
-      {t:"Kiribati moved its eastern islands to the west side of the line at the end of 1994.", flag:false, why:"Correct: they skipped Saturday, December 31, 1994."},
+      {t:"Waltz sorted explanations of war into three images: individuals, states and the international system.", flag:false, why:"Correct: that is the structure of *Man, the State, and War* (1959)."},
       " ",
-      {t:"Samoa moved to share working days with Australia and New Zealand.", flag:false, why:"Correct: they are its main trading partners."},
+      {t:"Every country joined at once in 1987, with no special terms for poorer countries.", flag:true, why:"Wrong. Membership grew over time and became universal only in 2009, and poorer countries got extra time and a fund to help them switch."},
       " ",
-      {t:"The line is perfectly straight from pole to pole.", flag:true, why:"Wrong. It bends around island groups."}]},
-    {id:"e2u21-l11-x7", type:"explain", q:"Explain why a traveler flying east from Asia across the Pacific can land “before” they took off, by the clock.", size:"3–4 sentences", prompt:"Going east, you…", model:"Going east, clocks move forward in each time zone, so after nearly a full trip around the world you would be almost a day ahead. The International Date Line, near 180° in the Pacific, fixes this: crossing it eastward, the date goes back one day. So when you fly east from Asia to Hawaii, you subtract a day, which is more than the hours of the flight. That is why the local arrival time can be earlier than the local departure time.", points:["Says clocks move forward going east","Names the date line near 180°","Says the date goes back one day going east","Links this to arriving earlier by the clock"]}
+      {t:"Using several levels helps organize the debate about causes.", flag:false, why:"Correct: the levels show what each explanation is claiming."}
+    ]},
+    {id:"e2u21-l4-x7", after:8, type:"mcq", q:"Hana asks: “Why have wars between powerful states happened again and again over centuries, under very different leaders and governments?” Which level fits her question best?", options:[
+      {t:"The system level, because the pattern repeats whoever leads and whatever kind of state they run.", ok:true, why:"Right. A pattern that survives changes of leaders and regimes points to something about the system itself."},
+      {t:"The individual level, because each war had particular leaders.", why:"Leaders differ from war to war, so they can’t explain a pattern that repeats across all of them."},
+      {t:"The state level, because each country had a different government.", why:"If many kinds of government all ended up at war, the type of government can’t be the main explanation of the pattern."},
+      {t:"No level can help, because wars have no causes.", why:"IR assumes wars have causes that can be studied, even if they are complex."}
+    ]},
+    {id:"e2u21-l4-x8", after:8, type:"explain", q:"A government suddenly pulls out of a regional trade agreement. Suggest one possible cause at each level of analysis, and explain why a good explanation says which level each claim belongs to.", size:"4–5 sentences", model:"At the individual level, a new leader might distrust the agreement or want to look tough. At the state level, pressure at home could matter. Examples are an election, struggling industries, or interest groups that blame the deal for lost jobs. At the system level, a shift in how power is spread might push any government in that position the same way. For example, a rival power might offer a better deal. These can all be true at once. Singer warned against sliding between levels without noticing. Naming the level makes clear what each claim adds. It also shows what evidence would test it.", points:["Gives an individual-level cause, about a leader", "Gives a state-level cause, about pressures inside the country", "Gives a system-level cause, about the setting between states", "Explains why naming the level matters (Singer’s warning)"]}
    ],
-   apply:{intro:"These tasks use a world clock or a time zone website. Choose any cities you like.",
+   apply:{
+    intro:"Practice switching levels on events you choose. Work from news reports or history pages you can read for free.",
     tasks:[
-     {t:"Plan a call across three continents", how:["Choose three cities on three continents.","Look up their current UTC offsets (check daylight saving for this date).","Find a one-hour time between 08:00 and 20:00 local time in all three, if one exists."], write:"Cities and offsets… possible meeting time in UTC… local times… does it work for everyone?"},
-     {t:"Sun time and clock time", how:["Choose a city far from the middle of its time zone, for example in the far west of China or the far east of India.","Look up today’s sunrise and sunset times there.","Compare them with a city near the middle of the same zone and explain the difference."], write:"City 1 sunrise and sunset… City 2 sunrise and sunset… explanation…"},
-     {t:"Follow the date line", how:["On an online map, follow 180° longitude from north to south.","Note where the date line bends away from 180°, and which countries it goes around."], write:"Bends near… countries it goes around… why it might bend there…"}
+     {t:"Explain one news event at three levels", how:[
+       "Choose a recent international decision: a summit, a sanction, a trade deal, a peace agreement.",
+       "Write one sentence explaining it at the individual level, one at the state level and one at the system level.",
+       "Decide which explanation you find most convincing, and say what evidence would test it."
+     ], write:"The event… Individual… State… System… Most convincing, and how I’d test it…"},
+     {t:"Find the level in an article", how:[
+       "Read one analysis or opinion piece about international affairs.",
+       "Note the main explanation it gives.",
+       "Name the level it works at, and one level it leaves out. What might that missing level add?"
+     ], write:"The article… Main explanation… Its level… Missing level and what it might add…"},
+     {t:"A historical event of your choice", how:[
+       "Pick a historical event that matters where you live or to your family: an independence day, a treaty, a war, a migration.",
+       "Write a short explanation at the level you think matters most.",
+       "Then add one sentence at another level that complicates your first explanation."
+     ], write:"The event… Main reason and its level… A sentence at another level that makes it less simple…"}
     ],
-    proof:"A meeting time for three cities worked out through UTC. Sunrise times compared in one time zone. Notes on where the date line bends."},
-   read:[{book:"hgeog", where:"Chapter 1 “Introduction to Geography”, section “Where in the World Am I?” (the part on the International Date Line)", note:"Read it after this lesson. It explains why the date changes when you cross the line, and why the line bends."}]
+    proof:"Three-level explanations of one current event and one historical event. Notes that name the level an article uses and the one it leaves out."
+   },
+   read:[
+    {book:"ospol", where:"Chapter 14, section 14.4 “Using Levels of Analysis to Understand Conflict”", note:"Read it after this lesson. It uses the individual, state and system levels on a Cold War crisis. As you read, try sorting its points into the three levels yourself."},
+    {book:"eir", where:"Chapter 3 “One World, Many Actors” (Carmen Gebhard), the sections on levels of analysis", note:"Uses four levels (system, state, group, individual) and the 2008 financial crisis as its example, and discusses Waltz and Singer."}
+   ]
   },
-  /* ===================== LESSON 12 · Reading maps critically, and what comes next ===================== */
-  {id:"e2u21-l12", title:"Putting it together: reading any map, and what comes next", minutes:80,
-   hook:{q:"A colorful world map of “internet users” spreads online. Which single question would tell you the most about whether it is fair?", options:["Are the colors bright and easy to tell apart on a phone?","Has it been shared by many people and liked by experts?","Does it have a clear title and a neat, modern design?","Does it show counts or rates, and what projection does it use?"], answer:3, reveal:"**Counts or rates, and which projection.** A count map makes countries with many people look important, and a Mercator projection makes countries far from the equator look large. Together, they can give a very wrong impression. This last lesson puts the unit’s tools together into one routine for reading any map, then looks ahead to Unit 18."},
+  /* ===================== LESSON 9 · Empires and the spread of Europe's system ===================== */
+  {id:"e2u21-l5", title:"Empires, and how Europe’s state system spread", minutes:85,
+   hook:{q:"In 1884–1885 European powers met in Berlin to agree on rules for claiming land in Africa. How many African rulers were invited?", options:["None","About half","All of them","Only the emperor of Ethiopia"], answer:0, reveal:"**None.** The Berlin Conference set rules among outside powers, almost all of them European, for claiming African territory. The people whose land was being divided had no seat. Within a few decades almost the whole continent was under European rule. This lesson looks at the world of empires. Then it shows how Europe’s system spread across the globe: by conquest and unequal treaties, and in the end through resistance."},
    goals:[
-     "Use a five-question routine to read any map critically",
-     "Combine scale, coordinates, projection and rates in one map reading",
-     "Recall the big ideas of geography from this unit: location, place, region, scale and connection",
-     "Describe how Units 18 to 20 will use maps"
+     "Describe how empires and other ranked systems organized much of the world",
+     "Explain how Europe’s great powers managed crises together after 1815",
+     "Explain how colonial rule and unfair treaties spread Europe’s system",
+     "Give examples of resistance and independence before 1914, from Haiti to Ethiopia"
    ],
    learn:[
-    {h:"Inside the cone", body:[
-      {lead:"On August 13, 2004, Hurricane Charley struck the west coast of Florida, in the United States."},
-      "Forecast maps from the US National Hurricane Center had shown a cone: the area where the center of the storm was likely to go. A line through the middle of the cone pointed toward the Tampa Bay area.",
-      "Instead, Charley suddenly grew stronger and turned toward the coast earlier. It struck near Punta Gorda, farther south, as a Category 4 hurricane.",
-      "Punta Gorda had been inside the cone all along. But many people there were not prepared, because they had expected the storm to hit farther north.",
-      "The map was not wrong. Many readers did not know what its symbols showed. This lesson puts together the questions that help with any map."
-    ]},
-    {h:"Five questions for any map", body:[
-      {lead:"You now have the tools to read a map the way a geographer does."},
-      "Each lesson in this unit added one question. Put together, they make a routine you can use on any map: in a textbook, a news story, an app or a sign.",
-      {ol:["**What and where?** Read the title and legend. Find the area: coordinates, place names, the scale (Lessons 2 and 6).","**How was the Earth flattened?** For large areas, check the projection. Are sizes true (Lesson 7)?","**What do the symbols show?** Which map type is it? Counts or rates? What are the class breaks (Lesson 8)?","**Where do the data come from, and when?** Source, date, satellite or survey, who is missing (Lessons 5 and 9)?","**Who made it, and for whom?** Whose names and borders does it use? What purpose shapes its choices (Lessons 5 and 10)?"]},
-      "Question 3 would have helped many people in Punta Gorda, in the opening. The cone shows where the storm’s center may go, not how far its wind and rain will reach.",
-      {fig:"<svg viewBox='0 0 340 330'><defs><marker id='e2u21-l12-a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path class='d-inkf' d='M0 0L10 5L0 10z'/></marker></defs><text x='170' y='20' text-anchor='middle'>Reading a map in five questions</text><rect class='d-sage' x='30' y='32' width='280' height='44' rx='10' stroke-width='1.5'/><text x='170' y='52' text-anchor='middle'>1. What and where?</text><text class='s' x='170' y='68' text-anchor='middle'>title, legend, scale, coordinates</text><rect class='d-gold' x='30' y='92' width='280' height='44' rx='10' stroke-width='1.5'/><text x='170' y='112' text-anchor='middle'>2. How was it flattened?</text><text class='s' x='170' y='128' text-anchor='middle'>projection: are sizes true?</text><rect class='d-lup' x='30' y='152' width='280' height='44' rx='10' stroke-width='1.5'/><text x='170' y='172' text-anchor='middle'>3. What do the symbols show?</text><text class='s' x='170' y='188' text-anchor='middle'>map type, counts or rates, breaks</text><rect class='d-rose' x='30' y='212' width='280' height='44' rx='10' stroke-width='1.5'/><text x='170' y='232' text-anchor='middle'>4. Which data, from when?</text><text class='s' x='170' y='248' text-anchor='middle'>source, date, who is missing</text><rect class='d-panel' x='30' y='272' width='280' height='44' rx='10' stroke-width='1.5'/><text x='170' y='292' text-anchor='middle'>5. Who made it, for whom?</text><text class='s' x='170' y='308' text-anchor='middle'>purpose, names, borders</text><path class='d-ink' d='M170 76V90' stroke-width='2' fill='none' marker-end='url(#e2u21-l12-a)'/><path class='d-ink' d='M170 136V150' stroke-width='2' fill='none' marker-end='url(#e2u21-l12-a)'/><path class='d-ink' d='M170 196V210' stroke-width='2' fill='none' marker-end='url(#e2u21-l12-a)'/><path class='d-ink' d='M170 256V270' stroke-width='2' fill='none' marker-end='url(#e2u21-l12-a)'/></svg>", alt:"Five boxes in a column joined by arrows: 1. What and where? (title, legend, scale, coordinates). 2. How was it flattened? (projection: are sizes true?). 3. What do the symbols show? (map type, counts or rates, breaks). 4. Which data, from when? (source, date, who is missing). 5. Who made it, for whom? (purpose, names, borders).", cap:"The five questions bring together the whole unit. Not every map needs all five, but checking them takes little time."},
-      {key:"Read any map with five questions: what and where, how flattened, what the symbols show, which data from when, and who made it for whom."}
-    ]},
-    {h:"Example: a flood map", body:[
-      "Here is a full reading of a map described in words.",
-      {ex:"**The map:** “Flood risk, Lower Valley District, 2024”. Made by a national water agency. Scale 1:40,000. Legend: dark blue = flooded at least once in 10 years; light blue = at least once in 100 years. A school and a clinic are marked.\n\n**1. What and where?** A flood-risk map of one district. 1:40,000 is a large-scale map, so it shows a small area in detail. On the map, the school is 2.5 cm from the river. 2.5 × 40,000 = 100,000 cm = **1 km**.\n\n**2. How flattened?** The area is small, so the projection makes little difference.\n\n**3. Symbols:** a choropleth-like map of zones, using the chance of flooding, which is a rate over time, not a count of floods. The school is in the light-blue zone; the clinic is in the dark-blue zone.\n\n**4. Data and date:** a named agency, 2024. Flood risk can change with new dams, more paved land or changes in rainfall, so check for updates.\n\n**5. Who and why?** A government agency that plans flood protection. Its purpose is safety planning.\n\n**Conclusion:** the clinic is at higher risk than the school. A planner could ask the agency how the zones were calculated, and whether the clinic needs protection or a new site.", label:"Example: reading a flood-risk map with five questions"},
-      "Notice that the five questions led to a useful conclusion and to good follow-up questions. That is the purpose of the routine.",
-      {h:"The hurricane cone, read with the five questions"},
-      {table:[["Question","The cone from the opening"],["What and where?","The likely path of a storm’s center over the next few days, on a regional map"],["How flattened?","The area is regional, so the projection makes little difference."],["What do the symbols show?","The cone shows where the **center** may go. Wind, rain and flooding can reach far outside the cone."],["Data and date?","Forecasts are updated often, so an old map can be dangerously out of date."],["Who and why?","A government weather agency, for public safety. Local emergency officials decide who must leave."]]},
-      "Question 3 is the one many people skipped in 2004."
-    ]},
-    {h:"Example: a viral world map", body:[
-      {ex:"**The map:** a world map shared online, with the title “Where the internet users are”. Countries are shaded by the **number** of internet users. It uses a Mercator projection. There is no source or date.\n\n**1. What and where?** The world, at a very small scale.\n**2. How flattened?** Mercator: Russia, Canada and Greenland look much larger than they are, and tropical countries look smaller.\n**3. Symbols:** a choropleth of counts. Countries with large populations will look dark even if a smaller share of their people use the internet.\n**4. Data and date:** missing. Internet use changes fast, so an old map can be very wrong.\n**5. Who and why?** Unknown.\n\n**Conclusion:** the map can’t answer “Where is internet access best or worst?” A better map would show the **percentage** of people using the internet, on an **equal-area** projection. It would also name its source, such as the International Telecommunication Union, and give a date.", label:"Example: what is wrong with this map?"},
+    {h:"A world of empires", body:[
+      {lead:"For most of history, the world wasn’t divided into equal, sovereign states. It was a patchwork of empires, kingdoms, city-states and peoples who moved with their herds. Many people lived outside any state."},
+      "An [[empire]] is a large political unit in which one center rules over many different peoples and territories, usually unequally. Empires were the most common big political form for thousands of years. Think of Rome, the successive Chinese dynasties, the Mali Empire in West Africa and the Inca in the Andes. Think too of the Ottoman Empire (from around 1300 until 1922) or the Mughal Empire in South Asia (1526–1857).",
+      "These worlds had their own international relations and rules. In East Asia, for centuries, neighboring kingdoms sent missions and gifts to the Chinese court. In return they received recognition and trading rights. Historians call this the **[[tributary-system|tributary system]]**, though they debate how much it was real hierarchy and how much was ritual.",
+      "Around the Indian Ocean, merchants linked East Africa’s Swahili coast, Arabia, India and Southeast Asia. No single ruler controlled their trade.",
+      "What most of these systems shared was **hierarchy**. Rulers and peoples were openly ranked, not treated as equals. The idea that every state, big or small, is legally equal is fairly new, and it spread unevenly.",
       {h:"Your turn 1"},
-      "Find one map in the news this week. In your notes, answer the five questions about it in one line each."
+      "In your notes, answer three questions about the tributary system: (a) Who ranked highest? (b) What did neighboring kingdoms give? (c) What did they get in return? The answers are at the start of the next part."
     ]},
-    {h:"The big ideas of this unit", body:[
-      "**A note on Your turn 1.** You may not find answers to all five. A missing answer is a finding too: it tells you what to be careful about.",
-      "Behind the tools are a few big ideas that geographers use all the time.",
-      {table:[["Idea","In one sentence","Lessons"],["Location","Where something is: exactly (coordinates) or relative to other places","2, 3"],["Place","A location with physical and human characteristics and meanings","3"],["Region","An area grouped by a shared feature, a link to a center or a shared image","4"],["Scale","How much the map shrinks the world, and the size of the area studied","6"],["Connection","How places are linked by routes, trade, signals and time","3, 9, 11"],["Representation","Maps are models made by people with choices about projection, data, names and borders","5, 7, 8, 10"]]},
-      "These ideas are linked. Location and scale tell you where and how much. Place and region tell you what a location is like and what it belongs to. Connection tells you how it relates to other places. Representation reminds you that every map of these things was made by someone, with choices. When you read about any place in the news, you can ask about all six.",
-      "Lesson 1 asked: “What is where, and why?” You can now describe the **where** precisely and read the maps that show it critically. The next three units focus on the **why**."
+    {h:"Europe’s states and the Concert of Europe", body:[
+      "**Answers to Your turn 1.** (a) The Chinese emperor and his court. (b) Missions and gifts (the “tribute”). (c) Recognition of their rulers and the right to trade. Notice how different this is from sovereign equality: the order was built on rank, even if, as some historians argue, much of it was ceremony.",
+      "In Europe, sovereign territorial states took shape gradually between about the 15th and 18th centuries (Lesson 4 discussed the debate about 1648). These states fought often, and each tried to stop any one of them from dominating the rest.",
+      "After the Napoleonic Wars, Europe’s great powers met at the Congress of Vienna (1814–1815). For several decades afterward Austria, Prussia, Russia and Britain, later joined by France, met in conferences. They managed crises and kept a [[balance-of-power|balance of power]] among themselves. This practice is known as the **[[concert-of-europe|Concert of Europe]]**.",
+      "The Concert was an early experiment in great powers managing problems together. It also shows hierarchy inside a system of “equal” states: the great powers decided matters that affected smaller states, often without asking them. The League of Nations and the UN later tried to make such management global (Lesson 10)."
     ]},
-    {h:"What comes next: Units 18 to 20", body:[
-      "**Unit 18, Climate, landforms and natural hazards,** turns to physical geography. You will use latitude to explain why climates differ, and read isoline maps of temperature. You will also read maps of tectonic plates to see where earthquakes and volcanoes happen. You will read official hazard maps and learn why the same storm or earthquake harms some places far more than others.",
-      "**Unit 19, People: population, cities and movement,** uses choropleth and dot maps of people. Counts and rates will matter again when you compare births, crowding and city growth.",
-      "**Unit 20, Resources, land use and the environment,** uses satellite images of forests and maps of water and energy. It also asks who is responsible for changes to the environment, and looks at the evidence.",
-      "Some habits help you keep using maps well after this unit. When two maps of the same topic disagree, look at the dates and the sources. Check whether they show counts or rates. The difference is often there. When a map makes you feel strongly, slow down and check it before you share it. When you make a map yourself, add a title, a legend, a scale, a source and a date. For any world map of sizes or data, choose an equal-area projection.",
-      "Keep the five questions with you. Every map in the next three units, and every map in the news, can be read with them."
+    {h:"Colonialism and the scramble for Africa", body:[
+      "At the same time, European states were building empires overseas. [[colonialism|Colonialism]] is the rule of one people’s territory by a foreign power. It usually comes with settlement, economic exploitation and the claim that the colonized are inferior.",
+      "It began with Spanish and Portuguese conquests in the Americas from the 1490s. It grew with the Atlantic slave trade, which forced more than 12 million enslaved Africans onto ships bound for the Americas. Companies played a part too: the English East India Company, chartered in 1600, came to rule much of South Asia with its own army.",
+      "In 1884–1885, at the **Berlin Conference**, European powers agreed on rules among themselves for claiming African territory. The Ottoman Empire and the United States also took part. No African rulers were invited. Within a few decades almost the whole continent was under European control. By 1914 only Ethiopia and Liberia were independent.",
+      "Borders were drawn in European capitals. Many are straight lines on the map. They often cut across existing communities and kingdoms.",
+      {h:"Your turn 2"},
+      "The claim: “Many colonial borders in Africa were drawn with little regard for the people living there.” In your notes, decide which of these statements are **evidence for** the claim and which are **not**. The answers are at the start of the next part.",
+      {ol:[
+        "No African rulers were invited to the Berlin Conference.",
+        "Many borders in Africa run in straight lines across deserts and plains.",
+        "A border drawn between British and German lands in East Africa split Maasai communities. Today it is the border of Kenya and Tanzania.",
+        "Ethiopia defeated an Italian invasion in 1896."
+      ]}
     ]},
-    {h:"Where you’ll see this", body:[
-      "The five questions work on the maps you meet every day.",
-      {table:[["Map","The first question to ask"],["A storm or flood warning in a weather app","What do the colors or the cone show, and when was the map made?"],["An election map in the news","Counts or shares? Land area or people?"],["A map shared on social media","Who made it, from which data, and when?"],["A route in a map app","Which data does it use, such as traffic, and what does it leave out, such as steep hills or unlit paths?"],["A world map of any data","Which projection? Are sizes true?"]]}
+    {h:"Unequal treaties and the “standard of civilization”", body:[
+      "**Answers to Your turn 2.** Evidence for the claim: (1), (2) and (3). Leaving Africans out of the decisions, straight lines that ignore the land and its people, and divided communities all support it. Statement (4) is true and important, but it is about resistance, not about how borders were drawn, so it is not evidence for this claim.",
+      "Not everywhere was colonized. But many independent states outside Europe were still treated as less than equal. In the 19th century, many European lawyers saw international law as the law of a “family of nations”: Christian, European states plus a few others. Other states could join only if they met a **“standard of civilization”** set by Europeans. The scholar Gerrit Gong traced this idea in a 1984 book.",
+      "Those who didn’t meet the standard were often forced into **[[unequal-treaty|unequal treaties]]**. These treaties gave foreigners special rights, such as being tried in their own consuls’ courts rather than local courts, and fixed low import taxes.",
+      {ex:"China: after losing the First Opium War, it signed the Treaty of Nanjing (1842). It handed Hong Kong Island to Britain and opened five ports to British trade. Later treaties added more special rights for foreigners.\n\nJapan: it signed unequal treaties in the 1850s. After rapid reforms it won an end to foreigners’ special courts in 1899 and full control of its own tariffs in 1911.\n\nSiam (today’s Thailand): it kept its independence between British and French colonies, but it also signed unequal treaties from the 1850s.", label:"Example: three unequal treaties"},
+      "These ranks were tied to ideas of race. Many Europeans of the time claimed that peoples could be placed on a ladder from “savage” to “civilized”, with themselves at the top. Such ideas were used to justify colonial rule. Today they are rejected, and historians study how they shaped the system.",
+      {h:"Your turn 3"},
+      "In your notes, write 3–4 sentences comparing the “standard of civilization” with **sovereign equality** (Lesson 4). Checklist: (1) say what sovereign equality means, (2) say what the standard did to non-European states, (3) give one example, (4) say whether the two ideas fit together. A model answer is at the start of the next part."
+    ]},
+    {h:"Resistance and independence", body:[
+      "**Answer to Your turn 3 (a model).** Sovereign equality means every state is equal in law, whatever its size or strength. The “standard of civilization” did the opposite: it let European states decide which other states counted as full equals. For example, China had to accept the Treaty of Nanjing, which gave foreigners special rights on its soil. So the two ideas don’t fit together: in the 19th century, equality was real mostly among European states.",
+      "Resistance was constant, and the first great wave of independence came in the Americas. The United States declared independence in 1776. Haiti, in 1804, became the first independent state founded after a successful revolt of enslaved people. Most of Spanish America and Brazil won independence in the 1810s and 1820s.",
+      "In Africa, Ethiopia defeated an Italian invasion at the Battle of Adwa in 1896 and stayed independent. In Asia, Siam kept its independence between British and French colonies. Japan, after the Meiji Restoration of 1868, modernized rapidly and became a great power. It then built its own empire, taking Taiwan in 1895 and Korea in 1910.",
+      {fig:'<svg viewBox="0 0 340 418"><path class="d-ink" d="M60 18 L60 400" stroke-width="2"/><circle class="d-rose" cx="60" cy="26" r="7" stroke-width="2"/><text x="78" y="31">1490s: conquest of the Americas</text><circle class="d-rose" cx="60" cy="64" r="7" stroke-width="2"/><text x="78" y="69">1600: East India Company</text><circle class="d-sage" cx="60" cy="102" r="7" stroke-width="2"/><text x="78" y="107">1776: US independence</text><circle class="d-sage" cx="60" cy="140" r="7" stroke-width="2"/><text x="78" y="145">1804: Haiti independent</text><circle class="d-gold" cx="60" cy="178" r="7" stroke-width="2"/><text x="78" y="183">1814–15: Congress of Vienna</text><circle class="d-sage" cx="60" cy="216" r="7" stroke-width="2"/><text x="78" y="221">1810s–20s: Spanish America</text><circle class="d-rose" cx="60" cy="254" r="7" stroke-width="2"/><text x="78" y="259">1842: Treaty of Nanjing</text><circle class="d-gold" cx="60" cy="292" r="7" stroke-width="2"/><text x="78" y="297">1868: Meiji Restoration</text><circle class="d-rose" cx="60" cy="330" r="7" stroke-width="2"/><text x="78" y="335">1884–85: Berlin Conference</text><circle class="d-sage" cx="60" cy="368" r="7" stroke-width="2"/><text x="78" y="373">1896: Ethiopia wins at Adwa</text><text class="s" x="170" y="412" text-anchor="middle">Red: conquest · green: independence · gold: other</text></svg>', alt:"A timeline from top to bottom. 1490s: conquest of the Americas. 1600: East India Company. 1776: US independence. 1804: Haiti is free. 1814 to 1815: Congress of Vienna. 1810s and 1820s: Spanish America. 1842: Treaty of Nanjing. 1868: Meiji Restoration. 1884 to 1885: Berlin Conference. 1896: Ethiopia wins at Adwa. Red dots mark conquest. Green dots mark independence. Gold dots mark other events.", cap:"Conquest and resistance ran side by side. The Spanish American independence wars overlapped with the Congress of Vienna."},
+      {key:"The modern state system didn’t simply spread because others copied Europe. It spread through conquest, colonial rule and unequal treaties, and then through peoples using the idea of sovereignty to win their freedom."}
     ]},
     {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["Reading a map critically means distrusting all maps.","It means knowing what a map can and can’t tell you, and checking the choices behind it."],["Only world maps need checking.","Local maps can mislead too, through old data, counts instead of rates or missing places."],["A map from an official agency needs no questions.","Official maps are usually reliable, but they have purposes and dates too. Check them like any other."],["Geography ends with maps.","Maps are the tools. The next units use them to explain climates, hazards, people and resources."]]}
+      {table:[["Misconception","Closer to the truth"],["The world has always been made of equal sovereign states.","Empires and other ranked systems were the norm for most of history."],["Countries that were never colonized were treated as equals.","Many, such as China, Japan and Siam, were forced into unequal treaties."],["Colonized peoples accepted European rule.","Resistance was constant, from Haiti in 1804 to Adwa in 1896 and many other places."],["Europe’s state system spread because others freely copied it.","It spread mainly through conquest and colonial rule, and then through independence movements. Some, such as Japan and Siam, did choose to adopt European forms, but under heavy outside pressure."]]}
     ]},
     {h:"Key terms", body:[
-      {terms:["geography","map-scale","map-projection","choropleth-map","geographic-scale"]}
+      "Here are the main terms from this lesson, with short definitions. Tap a term to open its full glossary entry.",
+      {terms:["empire","colonialism","tributary-system","concert-of-europe"]}
     ]}
    ],
    try:[
-    {id:"e2u21-l12-x1", after:1, type:"order", q:"Put the five map-reading questions in the order this lesson uses.", items:[
-      {t:"What does it show, and where?", why:"Start by finding the topic and the area."},
-      {t:"How was the Earth flattened?", why:"Then check the projection, which matters for large areas."},
-      {t:"What do the symbols show: counts or rates?", why:"Next, read the data shown."},
-      {t:"Where do the data come from, and when?", why:"Then check the source and date."},
-      {t:"Who made it, and for whom?", why:"Finally, think about purpose, names and borders."}]},
-    {id:"e2u21-l12-x2", after:2, type:"number", q:"On a map at **1:20,000**, a village is **3 cm** from a river. How far is it on the ground, in **kilometers**?", answer:0.6, tol:0.001, unit:"km", why:"3 × 20,000 = 60,000 cm. 60,000 ÷ 100,000 = **0.6 km** (600 m).", wrongs:[{v:60000, tol:0, why:"This is in centimeters. Divide by 100,000 to get kilometers."},{v:6, tol:0, why:"Check the conversion: 60,000 cm is 600 m, which is 0.6 km."},{v:600, tol:0, why:"This is in meters. The question asks for kilometers."}]},
-    {id:"e2u21-l12-x3", after:2, type:"number", q:"The flood map’s district has **180,000** people. **45** of them were injured in floods last year. What is the injury rate **per 1,000 people**?", answer:0.25, tol:0.001, unit:"per 1,000", why:"45 ÷ 180,000 = 0.00025. Multiply by 1,000: **0.25 per 1,000** people.", wrongs:[{v:4000, tol:1, why:"This divides the wrong way (180,000 ÷ 45). Divide injuries by population."},{v:25, tol:0, why:"This multiplies by 100,000. The question asks per 1,000."}]},
-    {id:"e2u21-l12-x4", after:3, type:"spot", q:"A school textbook shows a world map titled “Coffee exports”. Tap each feature that is a **problem** for comparing countries.", ask:"a problem", parts:[
-      {t:"The title and the year of the data, 2023, are printed at the top.", flag:false, why:"A clear title and a date are good practice."},
+    {id:"e2u21-l5-x9", after:0, type:"mcq", q:"How did the East Asian tributary system differ from the ideal of sovereign equality?", options:[
+      {t:"It openly ranked rulers, with the Chinese court at the top.", ok:true, why:"Right. Kingdoms sent missions and gifts and received recognition and trade in return. The order was built on rank, not legal equality (though historians debate how much was ritual)."},
+      {t:"It treated every kingdom as an equal with one vote.", why:"That describes the UN General Assembly today, not the tributary system."},
+      {t:"It was run by a council of European great powers.", why:"That sounds like the Concert of Europe. The tributary system centered on the Chinese court."},
+      {t:"It had no rules at all.", why:"It had detailed rules about missions, gifts, rank and trade."}
+    ]},
+    {id:"e2u21-l5-x1", after:2, type:"mcq", q:"What did the Berlin Conference of 1884–1885 do?", options:[
+      {t:"Outside powers agreed on rules for claiming African territory, with no African rulers present.", ok:true, why:"Right. Almost all of the powers were European. It set terms for the “scramble for Africa” among outsiders, without the people whose land was being divided."},
+      {t:"It ended colonial rule in Africa.", why:"The opposite: it helped speed up European colonization of Africa. Most African independence came in the 1950s–1970s."},
+      {t:"It founded the League of Nations.", why:"The League began in 1920, after the First World War."},
+      {t:"African kingdoms and European powers agreed their borders together, as equal partners at the table.", why:"African rulers weren’t invited; the borders were drawn by Europeans."}
+    ]},
+    {id:"e2u21-l5-x10", after:3, type:"mcq", q:"Under a 19th-century treaty, a foreign merchant accused of a crime in a port city is tried by his own country’s consul, not by the local courts. What does this show?", options:[
+      {t:"An unequal treaty: the host state did not have full authority over its own territory.", ok:true, why:"Right. Special courts for foreigners were a typical feature of unequal treaties, and they broke the host state’s internal sovereignty."},
+      {t:"Diplomatic immunity under the 1961 Vienna Convention.", why:"That convention came much later, and it covers diplomats, not ordinary merchants."},
+      {t:"The tributary system at work.", why:"The tributary system was built around the Chinese court. These treaties were imposed by Western powers."},
+      {t:"Sovereign equality between the two states.", why:"The opposite: one state’s citizens were placed above the other state’s laws."}
+    ]},
+    {id:"e2u21-l5-x11", after:4, type:"order", q:"Put these events in time order, earliest first.", items:[
+      {t:"Haiti becomes independent after a revolt of enslaved people", why:"1804."},
+      {t:"The Congress of Vienna reorganizes Europe after Napoleon", why:"1814–1815."},
+      {t:"China signs the Treaty of Nanjing after the First Opium War", why:"1842."},
+      {t:"Japan’s Meiji Restoration begins rapid reform", why:"1868."},
+      {t:"European powers meet in Berlin to set rules for claiming Africa", why:"1884–1885."},
+      {t:"Ethiopia defeats an Italian invasion at Adwa", why:"1896."}
+    ]},
+    {id:"e2u21-l5-x12", after:4, type:"spot", q:"Kenji wrote this summary for a study group. Tap each claim that is **wrong**.", ask:"wrong", parts:[
+      {t:"Empires were the most common large political form for thousands of years.", flag:false, why:"Correct."},
       " ",
-      {t:"The projection is Mercator, so northern countries look very large.", flag:true, why:"Mercator makes countries far from the equator look larger, and most coffee comes from the tropics, so the map distorts the comparison."},
+      {t:"The Concert of Europe gave every European state an equal say.", flag:true, why:"Wrong. The great powers managed crises among themselves and often decided matters for smaller states."},
       " ",
-      {t:"The legend shows five classes from light to dark brown.", flag:false, why:"A sequential palette with a legend is good practice."},
+      {t:"Japan avoided colonial rule and later built an empire of its own.", flag:false, why:"Correct: it took Taiwan in 1895 and Korea in 1910."},
       " ",
-      {t:"There is no source for the export figures.", flag:true, why:"Without a source, the data can’t be checked."},
+      {t:"By 1914 every African state was still independent.", flag:true, why:"Wrong. By 1914 only Ethiopia and Liberia were independent; the rest of Africa was under European rule."},
       " ",
-      {t:"The class breaks are not shown in the legend.", flag:true, why:"Without the breaks, you can’t read the values for each color."}]},
-    {id:"e2u21-l12-x5", after:4, type:"match", q:"Match each big idea to the example that shows it.", pairs:[
-      ["Location","A well at 15.42° N, 0.53° E","Coordinates give an exact location."],
-      ["Region","The towns whose workers commute to one city","A functional region linked to a node."],
-      ["Scale","A study of poverty at the district level instead of the national level","Changing the size of the area studied."],
-      ["Representation","Two publishers show one border differently","Maps are choices made by people."],
-      ["Connection","A new rail line cuts travel time between two towns","Links between places change relative location."]]},
-    {id:"e2u21-l12-x6", after:5, type:"mcq", q:"Which unit of the Geography primer will mainly use isoline maps of temperature and maps of tectonic plates?", options:[
-      {t:"Unit 17, Maps, scale and place", why:"This unit taught how to read isolines, but it doesn’t study climate and plates."},
-      {t:"Unit 19, People: population, cities and movement", why:"Unit 19 uses population maps, mostly choropleths and dot maps."},
-      {t:"Unit 18, Climate, landforms and natural hazards", ok:true, why:"Right. Unit 18 uses these maps to explain climates, earthquakes and volcanoes."},
-      {t:"Unit 20, Resources, land use and the environment", why:"Unit 20 uses maps of resources, land use and satellite images of forests."}]},
-    {id:"e2u21-l12-x7", type:"explain", q:"Choose any map you have seen recently (or imagine one). Explain how you would check it with the five questions, and which question you think matters most for that map.", size:"4–6 sentences", prompt:"The map shows…", model:"The map shows the share of homes with electricity in each province of a country. First I would read the title, legend and scale to know what and where. The area is one country, so the projection matters less. It shows percentages, which is right for comparing provinces, but I would check the class breaks. Then I would look for the source and date, because electricity access changes quickly. Finally, I would ask who made it. For this map, the date matters most, because an old map would hide recent changes.", points:["Names the map and its topic","Goes through several of the five questions","Says whether it shows counts or rates","Mentions source and date","Chooses the most important question and explains why"]}
+      {t:"Haiti became independent in 1804 after a revolt of enslaved people.", flag:false, why:"Correct."}
+    ]},
+    {id:"e2u21-l5-x8", after:6, type:"explain", q:"Explain why it is misleading to say that the modern system of sovereign states spread around the world because other regions copied Europe.", size:"3–4 sentences", model:"For most of history, empires and other hierarchies organized much of the world. One example is the tributary system in East Asia, in which rulers were openly ranked rather than equal (though historians debate how much of this was ritual). Europe’s state system spread largely through conquest and colonial rule. At the Berlin Conference of 1884–1885, for example, European powers agreed on rules for claiming Africa without inviting any African ruler. Some states that stayed independent, such as Japan and Siam, did adopt European forms by choice, but they did so under heavy pressure from the European powers. Colonized peoples then used the ideas of sovereignty and self-determination to win their freedom, in waves of decolonization. Most new states kept their colonial borders and joined the UN.", points:["Notes that empires and hierarchies were the norm before", "Explains that the system spread mainly through conquest and colonial rule, and that even states that adopted it by choice did so under pressure", "Gives an example, such as the Berlin Conference", "Explains that independence movements used the idea of sovereignty to win freedom"]}
    ],
-   apply:{intro:"These tasks bring the unit together. Use any maps you like, from anywhere in the world.",
+   apply:{
+    intro:"Connect the big story to places you know. Use free sources such as encyclopedias, national archives or museum websites.",
     tasks:[
-     {t:"A full map reading", how:["Choose one thematic map from a statistics office, a news story or an atlas.","Answer the five questions in a few lines each.","Write one sentence on what the map can tell you and one on what it can’t."], write:"Map… 1 what and where… 2 projection… 3 symbols… 4 data and date… 5 maker and purpose… can tell… can’t tell…"},
-     {t:"Improve a map", how:["Choose a map that you think could be better: wrong projection, counts instead of rates, no source.","Write three changes that would make it fairer or clearer."], write:"Map… problem 1 and fix… problem 2 and fix… problem 3 and fix…"},
-     {t:"Prepare for Unit 18", how:["Find a climate graph or a rainfall map from a national weather service for any city.","Note the city’s latitude and whether it is near the sea or high in the mountains.","Write one question you hope Unit 18 will answer about its climate."], write:"City… latitude… near the sea or mountains… my question…"}
+     {t:"Trace one border", how:[
+       "Choose one international border you know or can see on a free online map.",
+       "Find out when it was drawn and by whom (a treaty, a colonial agreement, a war, a referendum).",
+       "Note whether it follows a natural feature, a straight line or a people’s homeland, and what that suggests about its origin."
+     ], write:"The border… When and how it was drawn… What it follows… What that suggests…"},
+     {t:"An empire from another point of view", how:[
+       "Choose one empire you have heard of, from any region and any century.",
+       "Find one source that shows the rulers’ view, and one that shows the view of the people they ruled. A museum page or encyclopedia article that quotes both is enough.",
+       "Write how the two views differ."
+     ], write:"The empire… The rulers’ view… The ruled people’s view… How they differ…"},
+     {t:"An unequal treaty", how:[
+       "Search for one unequal treaty: for example the Treaty of Nanjing (1842), the Bowring Treaty with Siam (1855) or the Harris Treaty with Japan (1858).",
+       "List two rights it gave foreigners.",
+       "Write when and how the country ended those rights."
+     ], write:"Treaty… Two rights for foreigners… When and how they ended…"}
     ],
-    proof:"One map read with all five questions. Three improvements for a weaker map. A climate graph or rainfall map with a question for Unit 18."},
-   read:[{book:"hgeog", where:"Chapter 1 “Introduction to Geography”, sections “Changes in Places: Diffusion” and “The Human-Environment Relationship”", note:"Read them after this lesson. They introduce ideas that Units 19 and 20 develop: how things spread across space, and how people and environments shape each other."}]
+    proof:"The history of one border. Two views of one empire. Notes on one unequal treaty and how it ended."
+   },
+   read:[
+    {book:"eir", where:"Chapter 1 “The Making of the Modern World” (Erik Ringmar)", note:"Read it after this lesson. As you read, look for how the author explains the way Europe’s state system spread to the rest of the world, and compare it with this lesson."}
+   ]
+  },
+  /* ===================== LESSON 10 · World wars to decolonization ===================== */
+  {id:"e2u21-l10", title:"From world wars to decolonization", minutes:90,
+   hook:{q:"The United Nations started in 1945 with 51 member states. About how many members does it have today?", options:["About 75","About 120","193","About 250"], answer:2, reveal:"**193** (as of December 2026). Membership almost quadrupled, and most of the growth came from decolonization. Dozens of former colonies in Asia, Africa, the Caribbean and the Pacific became independent states and joined. This lesson tells how a world of empires turned into a world of states. It starts with the First World War and sees the story from many regions."},
+   goals:[
+     "Explain the “Wilsonian moment” of 1919 and why it disappointed people in the colonies",
+     "Describe the League of Nations, the mandate system and the founding of the UN",
+     "Describe the waves of decolonization, and read UN membership figures",
+     "Explain the Bandung Conference, non-alignment and the term “Global South”"
+   ],
+   learn:[
+    {h:"The First World War and a broken promise", body:[
+      "The First World War (1914–1918) destroyed four empires: the German, the Austro-Hungarian, the Russian and the Ottoman.",
+      "In January 1918 the US president Woodrow Wilson set out his “Fourteen Points” for peace, including a new association of nations. In speeches that year he also argued that peoples should consent to how they are governed. This idea became known as [[self-determination]] (Lesson 5).",
+      "Many people across the colonized world heard Wilson’s words as a promise. The historian Erez Manela calls 1919 “the Wilsonian moment”. Nationalists from Egypt, India, China and Korea appealed to self-determination at the peace conference in Paris.",
+      "They were largely ignored: the victors applied the principle mainly in Europe. In 1919 protests broke out in Egypt, India, China and Korea. At the same conference, Japan proposed adding a statement of racial equality to the League’s founding document. That proposal was also blocked.",
+      {h:"Your turn 1"},
+      "Imagine you are a student in Seoul or Cairo in 1919. In your notes, write 2–3 sentences: what did Wilson’s words seem to promise you, and what actually happened? The model answer is at the start of the next part."
+    ]},
+    {h:"The League of Nations and the mandates", body:[
+      "**Answer to Your turn 1 (a model).** Wilson spoke of peoples choosing how they are governed, so it seemed that colonies such as Korea or Egypt might win the right to rule themselves. But at Paris the victors applied self-determination mainly to Europe, and the requests from Korea and Egypt were not heard. Many people felt betrayed, and protests followed in 1919.",
+      "The **League of Nations** began work in 1920. It was the first organization that aimed to keep peace worldwide. The United States never joined. The League settled some disputes, but it failed to stop aggression in the 1930s: Japan’s invasion of Manchuria (1931, Lesson 3) and Italy’s invasion of Ethiopia (1935).",
+      "The League also ran the **[[mandate-system|mandate system]]**. Former German colonies and Ottoman lands were placed under the rule of victorious powers such as Britain and France, supervised by the League. They were ranked by how soon they were thought “ready” for self-government. Critics then and now saw it as colonialism under a new name. Supporters saw it as the first international oversight of colonial rule.",
+      "The Second World War followed. In Asia fighting between Japan and China began in 1937; in Europe the war began in 1939. It ended in 1945, after tens of millions of deaths, including the Holocaust and the atomic bombings of Hiroshima and Nagasaki."
+    ]},
+    {h:"The United Nations, 1945", body:[
+      "The **[[united-nations|United Nations]]** was designed to do better than the League. Its Charter was signed in San Francisco on June 26, 1945, and entered into force on 24 October 1945, with 51 original members. Unlike the League, it gave the most powerful states permanent seats and a veto in the Security Council ({{united-nations}}, Unit 23).",
+      "The Charter’s opening words speak of “the equal rights of men and women”. Four women signed the Charter. Delegates from Latin America, among them Brazil’s Bertha Lutz, pushed hard for women’s rights to be written in.",
+      "As colonies won independence, UN membership rose fast. You can measure that growth with a percentage. **Percentage growth** = (new number − old number) ÷ old number × 100.",
+      {ex:"In 1945 the UN had 51 members. In 1955 it had 76.\n\nChange: 76 − 51 = 25\nGrowth: 25 ÷ 51 = 0.49\n0.49 × 100 = 49%\n\nMembership grew by about 49% in ten years.", label:"Example: percentage growth", mono:true},
+      {h:"Your turn 2"},
+      "In 1960 the UN had 99 members, and in 1970 it had 127. In your notes, work out (a) the percentage growth from 1960 to 1970, and (b) what percentage of the 127 members in 1970 had joined since 1945. Round to whole numbers. Use a calculator, or the practice sheet: if it isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=(127-99)/99*100` and tap **Enter**. In A2 type `=(127-51)/127*100` and tap **Enter**. Then tap **‹ Back to the lesson** at the top of the sheet to return. The answers are at the start of the next part.",
+      {lab:"practice", t:"Formula Lab: Practice sheet"}
+    ]},
+    {h:"Decolonization", body:[
+      "**Answers to Your turn 2.** (a) 127 − 99 = 28. 28 ÷ 99 = 0.283, so about **28%**. (b) 127 − 51 = 76 new members. 76 ÷ 127 = 0.598, so about **60%**. Part (b) is a **share of a total**: divide the part by the whole, then multiply by 100. By 1970, most UN members had not existed as members in 1945.",
+      "[[decolonization|Decolonization]] is the process by which colonies became independent states. It happened mostly from the 1940s to the 1970s, with later cases into the 1990s. The UN says that more than 80 former colonies have gained independence since it was created.",
+      "In 1960 the UN General Assembly adopted the Declaration on the Granting of Independence to Colonial Countries and Peoples (resolution 1514). It said that all peoples have the right to self-determination. As of 2026 the UN still lists 17 Non-Self-Governing Territories, home to about two million people.",
+      "Independence came in waves, region by region:",
+      {list:[
+        "**Asia, late 1940s:** the Philippines (1946), India and Pakistan (1947), Burma and Sri Lanka (1948), and Indonesia. The partition of British India drove millions of people from their homes. Hundreds of thousands or more were killed; estimates vary widely. Indonesia declared independence in 1945. The Dutch accepted it in 1949, after years of fighting.",
+        "**Africa, 1950s–1970s:** Ghana (1957) was one of the first in sub-Saharan Africa. So many states became independent in 1960 that it is called “the Year of Africa”. Algeria won independence in 1962 after a long war against France; Angola and Mozambique in 1975 after wars against Portugal; Zimbabwe in 1980 and Namibia in 1990.",
+        "**The Caribbean and the Pacific:** Jamaica and Trinidad and Tobago became independent in 1962. In the same year Samoa became the first Pacific Islands country to win independence from colonial rule. Fiji (1970), Papua New Guinea (1975) and Vanuatu (1980) followed."
+      ]},
+      "Most new states kept the borders drawn under colonial rule. In 1964 the Organisation of African Unity agreed that African states would keep the borders they had at independence. Redrawing them could have set off endless wars.",
+      {fig:'<svg viewBox="0 0 340 366"><text x="170" y="22" text-anchor="middle">UN member states</text><text x="8" y="57">1945</text><rect class="d-lup" x="56" y="40" width="61" height="24" rx="4" stroke-width="1.5"/><text x="123" y="57">51</text><text x="8" y="91">1955</text><rect class="d-lup" x="56" y="74" width="91" height="24" rx="4" stroke-width="1.5"/><text x="153" y="91">76</text><text x="8" y="125">1960</text><rect class="d-gold" x="56" y="108" width="119" height="24" rx="4" stroke-width="1.5"/><text x="181" y="125">99</text><text x="8" y="159">1970</text><rect class="d-lup" x="56" y="142" width="152" height="24" rx="4" stroke-width="1.5"/><text x="214" y="159">127</text><text x="8" y="193">1980</text><rect class="d-lup" x="56" y="176" width="185" height="24" rx="4" stroke-width="1.5"/><text x="247" y="193">154</text><text x="8" y="227">1990</text><rect class="d-lup" x="56" y="210" width="191" height="24" rx="4" stroke-width="1.5"/><text x="253" y="227">159</text><text x="8" y="261">2000</text><rect class="d-sage" x="56" y="244" width="227" height="24" rx="4" stroke-width="1.5"/><text x="289" y="261">189</text><text x="8" y="295">2011</text><rect class="d-lup" x="56" y="278" width="232" height="24" rx="4" stroke-width="1.5"/><text x="294" y="295">193</text><text class="s" x="8" y="328">Gold: 1960, 17 joined (16 African states)</text><text class="s" x="8" y="350">Green: the 1990s rise includes new states from</text><text class="s" x="8" y="364">the Soviet and Yugoslav break-ups (1991–1992)</text></svg>', alt:"Horizontal bar chart of UN member states: 51 in 1945, 76 in 1955, 99 in 1960, 127 in 1970, 154 in 1980, 159 in 1990, 189 in 2000 and 193 in 2011. Notes: in 1960, 17 states joined, 16 of them African; the jump between 1990 and 2000 includes new states after the Soviet Union and Yugoslavia broke up in 1991–1992.", cap:"UN membership by year, from the UN’s own figures. The steepest climbs came with decolonization and with the break-up of the Soviet Union and Yugoslavia."},
+      {h:"Your turn 3"},
+      "Use the chart. In your notes, answer: (a) Between which two neighboring bars did membership grow by the most members? (b) Which period grew fastest **per year**? (Hint: divide each increase by the number of years.) The answers are at the start of the next part."
+    ]},
+    {h:"Bandung, non-alignment and the Global South", body:[
+      "**Answers to Your turn 3.** (a) 1990 to 2000: from 159 to 189, an increase of 30, much of it from the break-up of the Soviet Union and Yugoslavia. (b) 1955 to 1960: 23 new members in 5 years, about 4.6 a year. Compare 1960–1970 (28 in 10 years, 2.8 a year) and 1990–2000 (30 in 10 years, 3 a year). The fastest growth came at the peak of African independence.",
+      "In April 1955, leaders of 29 Asian and African governments met in Bandung, Indonesia. Burma, India, Indonesia, Pakistan and Sri Lanka sponsored the meeting. The **Bandung Conference** called for cooperation in trade and culture, human rights and self-determination. It also called for an end to racial discrimination, and for states to live side by side in peace.",
+      "Many newly independent states did not want to be forced to choose sides in the Cold War (Lesson 11). That aim led to the **[[non-aligned-movement|Non-Aligned Movement]]**. Its first summit met in Belgrade, Yugoslavia, in 1961. Its founding leaders included Josip Broz Tito of Yugoslavia, Jawaharlal Nehru of India, Gamal Abdel Nasser of Egypt, Sukarno of Indonesia and Kwame Nkrumah of Ghana. In 1964 developing countries also formed the Group of 77 (G77) at the UN to work together on economic issues.",
+      "The new states used their votes in the General Assembly to push against colonialism and racism. They helped put apartheid in South Africa on the UN’s agenda. In 1965 the Assembly adopted a treaty against racial discrimination.",
+      "Today people often speak of the [[global-south|Global South]]. The term covers the countries of Africa, Latin America and the Caribbean, and much of Asia and the Pacific. Many of them were once colonies, and most are not among the richest economies.",
+      "It is a political and economic idea, not a strict map. Australia and New Zealand lie in the south but aren’t usually counted, while some countries north of the equator are. Its members differ hugely from each other, so the label is a starting point, not a description of any one country.",
+      {key:"In about three decades, a world of empires became a world of many sovereign states. The new states then changed the UN’s agenda."}
+    ]},
+    {h:"Common misconceptions", body:[
+      {table:[["Misconception","Closer to the truth"],["Decolonization happened all at once in 1945.","It came in waves: Asia in the late 1940s, Africa from the 1950s, the Caribbean and the Pacific into the 1980s, and Namibia in 1990."],["Wilson’s self-determination freed the colonies in 1919.","The victors applied it mainly in Europe. Most colonies waited decades."],["Most new states redrew their borders to match their nations.","Most kept colonial borders, partly to avoid endless wars."],["“Global South” is a geographic term.","It is a political and economic grouping, not a line on the map."]]}
+    ]},
+    {h:"Key terms", body:[
+      "Here are the main terms from this lesson, with short definitions. Tap a term to open its full glossary entry.",
+      {terms:["decolonization","self-determination","non-aligned-movement","global-south"]}
+    ]}
+   ],
+   try:[
+    {id:"e2u21-l10-x1", after:0, type:"mcq", q:"Why does the historian Erez Manela call 1919 “the Wilsonian moment”?", options:[
+      {t:"Colonized peoples hoped Wilson’s talk of self-determination would apply to them.", ok:true, why:"Right. Nationalists across the colonized world hoped this. People from Egypt, India, China and Korea appealed to it at the peace conference. When the victors applied it mainly in Europe, protests broke out."},
+      {t:"Wilson freed all the colonies in 1919.", why:"He didn’t. The victors kept their colonies, which is why so many people felt let down."},
+      {t:"It was the moment the United Nations was founded.", why:"The UN was founded in 1945. In 1919 the League of Nations was being planned."},
+      {t:"The United States joined the League of Nations in 1919, just as Wilson had promised.", why:"The United States never joined the League."}
+    ]},
+    {id:"e2u21-l10-x2", after:1, type:"mcq", q:"After 1919, a former Ottoman territory is placed under French rule, with reports sent to the League of Nations, until it is judged “ready” to govern itself. What is this?", options:[
+      {t:"A League of Nations mandate", ok:true, why:"Right. The mandate system placed former German colonies and Ottoman lands under victorious powers, supervised by the League and ranked by how soon they were thought ready for self-government."},
+      {t:"An unequal treaty", why:"Unequal treaties gave foreigners special rights inside independent states, such as China. This territory is ruled by France outright."},
+      {t:"A UN trust territory", why:"Trust territories came under the UN after 1945. In this case the League supervises, so it is earlier."},
+      {t:"A member of the Non-Aligned Movement", why:"That movement began in 1961 and was made up of independent states."}
+    ]},
+    {id:"e2u21-l5-x3", after:2, type:"number", q:"UN membership grew from 51 states in 1945 to 99 in 1960. By what **percentage** did it grow over those fifteen years? (Round to the nearest whole number.)", answer:94, tol:1, unit:"%", why:"Change = 99 − 51 = 48 new members. Percentage growth = change ÷ starting value × 100 = 48 ÷ 51 × 100 ≈ 94%. Membership nearly doubled in fifteen years, mostly because of decolonization.", wrongs:[
+      {v:48, tol:0.2, why:"48 is the number of new members, not the percentage. Divide it by the starting value, 51, and multiply by 100."},
+      {v:48.5, tol:0.25, why:"That divides the change by the 1960 figure (99). Percentage growth always divides by the *starting* value, 51."},
+      {v:194, tol:1, why:"That is 99 as a percentage of 51 (the new total is 194% of the old). The *growth* is that minus 100%: 94%."}
+    ], hint2:"Find the change first (99 − 51), then divide by the 1945 figure."},
+    {id:"e2u21-l10-x3", after:3, type:"match", q:"Match each independence to its year.", pairs:[
+      ["India and Pakistan","1947","Independence from Britain, with a violent partition."],
+      ["Ghana","1957","One of the first in sub-Saharan Africa."],
+      ["Jamaica and Samoa","1962","A Caribbean and a Pacific independence in the same year."],
+      ["Angola and Mozambique","1975","After long wars against Portugal."],
+      ["Namibia","1990","One of the last African states to win independence."]
+    ]},
+    {id:"e2u21-l5-x7", after:4, type:"mcq", q:"A news article describes Australia as part of the Global South because it lies south of the equator. What is the problem?", options:[
+      {t:"“Global South” is a political and economic grouping, not a line on a map; Australia usually isn’t counted.", ok:true, why:"Right. It is mostly countries with colonial histories that are outside the richest economies. The term describes shared histories and positions in the world economy, not latitude."},
+      {t:"There is no problem: every country south of the equator is in the Global South, by definition of the term.", why:"Geography isn’t the test. Many Global South countries lie north of the equator, such as India and most of West Africa."},
+      {t:"The term only covers Africa.", why:"It is usually used for much of Africa, Asia, Latin America, the Caribbean and the Pacific."},
+      {t:"The term means the Cold War’s Soviet bloc.", why:"The Soviet bloc was sometimes called the “Second World”; Global South is a different idea."}
+    ]},
+    {id:"e2u21-l10-x4", after:4, type:"explain", q:"Explain what non-alignment meant for a newly independent state in the 1950s and 1960s, and why it appealed to many such states.", size:"3–4 sentences", hint:"Think about the two superpowers, and about what new states had just escaped.", model:"Non-alignment meant refusing to join either superpower’s bloc in the Cold War. Many new states had just escaped colonial rule and did not want to fall under the control of another great power. Staying out of the blocs let them keep their freedom of action and seek aid or trade from both sides. Working together through Bandung, the Non-Aligned Movement and the G77 also gave them a stronger voice at the UN on colonialism, racism and development.", points:["Defines non-alignment as staying out of both Cold War blocs", "Links its appeal to the recent experience of colonial rule", "Mentions freedom of action or dealing with both sides", "Mentions working together, for example through Bandung, the movement or the G77"]}
+   ],
+   apply:{
+    intro:"Connect the big story to places you know. Use free, official sources such as the UN’s website or a national archive.",
+    tasks:[
+     {t:"One independence story", how:[
+       "Choose a country that became independent between 1945 and 1990.",
+       "Find out who ruled it before, how independence came (talks, a vote, a war) and the year it joined the UN.",
+       "Write one sentence on what was happening elsewhere in the world that year."
+     ], write:"Country… Former ruler… How independence came… Year it joined the UN… What else was happening…"},
+     {t:"The territories still on the list", how:[
+       "Search for the UN page “Non-Self-Governing Territories”.",
+       "Choose one territory on the list and note who administers it and how many people live there.",
+       "The UN lists three choices for such places: full independence, free association with another state, or joining one. Write them down without picking one."
+     ], write:"Territory… Administered by… Population… The choices…"},
+     {t:"Read the Bandung communiqué", how:[
+       "Search for the Final Communiqué of the Asian-African Conference (Bandung, 1955).",
+       "Find its list of principles near the end.",
+       "Copy two principles and write what each meant for a newly independent state."
+     ], write:"Principle 1… What it meant… Principle 2… What it meant…"}
+    ],
+    proof:"The independence story of one country. Notes on one territory still on the UN list. Two Bandung principles explained in your own words."
+   },
+   read:[
+    {book:"eir", where:"Chapter 1 “The Making of the Modern World” (Erik Ringmar), the second half", note:"As you read, look for how the author explains decolonization, and whose actions the story stresses: the colonial powers or the colonized peoples."}
+   ]
+  },
+  /* ===================== LESSON 11 · The Cold War and after ===================== */
+  {id:"e2u21-l11", title:"The Cold War and after: polarity", minutes:85,
+   hook:{q:"During the Cold War (about 1947–1991), did the United States and the Soviet Union ever fight a war directly against each other?", options:["Yes, in Korea","Yes, in 1962","No, never directly","Yes, in Afghanistan"], answer:2, reveal:"**No, never directly.** That is why the rivalry is called “cold”. But it was hot in many other places. In Korea, Vietnam, Angola, Afghanistan and elsewhere, each side backed or fought forces opposed to the other. This lesson tells the story of the Cold War and its end. It also introduces **polarity**: a way to describe how power is spread among the strongest states."},
+   goals:[
+     "Describe the Cold War, its blocs and the main debates about its origins",
+     "Explain why it was “cold” for the superpowers but hot for many others",
+     "Describe how it ended, and the jump in UN membership that followed",
+     "Say how many “poles” a system has, and why people disagree about today’s world"
+   ],
+   learn:[
+    {h:"Two superpowers", body:[
+      {lead:"After 1945 the wartime allies split. Two states, the United States and the Soviet Union, stood far above the rest."},
+      "The [[cold-war|Cold War]] (roughly 1947–1991) was a rivalry between the United States and the Soviet Union and their allies. It was also a contest between two ways of running a country: free markets with elections, and communist one-party rule.",
+      "It was fought mainly through politics, money, propaganda, spying and arms races, rather than direct war between the two. The US-led alliance NATO was founded in 1949; the Soviet-led Warsaw Pact in 1955. Both sides built huge nuclear arsenals, and [[deterrence]] (the threat of unacceptable retaliation) became central to their strategies.",
+      {table:[["Year","Event"],["1949","NATO founded"],["1950–1953","Korean War"],["1955","Warsaw Pact founded"],["1962","Cuban Missile Crisis: the closest the superpowers came to nuclear war"],["1979–1989","Soviet war in Afghanistan"],["1989","Berlin Wall opened"],["1991","Soviet Union dissolves"]]},
+      "Historians still argue about who started it. **Traditional** accounts blamed Soviet expansion in Eastern Europe. **Revisionist** historians stressed US economic and strategic ambitions. **Post-revisionists** stress fear on both sides, and so does later work based on newly opened files. In their view, each side read the other’s defensive moves as threats.",
+      {h:"Your turn 1"},
+      "Read the two invented quotes. In your notes, write which school of historians each one is closest to: traditional, revisionist or post-revisionist. The answers are at the start of the next part.",
+      {ol:[
+        "“Washington wanted open markets for its goods everywhere, and it built alliances to get them. Moscow was reacting.”",
+        "“Each side saw its own moves as defense and the other’s as attack. Fear fed fear.”"
+      ]}
+    ]},
+    {h:"Cold for some, hot for others", body:[
+      "**Answers to Your turn 1.** (1) Revisionist: it puts the main blame on US economic ambitions. (2) Post-revisionist: it stresses mutual fear and misperception, a security dilemma like the one in Lesson 6.",
+      "It was called “cold” because the two superpowers never fought each other directly. But it was hot in many places. There was the Korean War (1950–1953), and wars in Vietnam, Angola, Afghanistan and Central America. There were also many coups and civil wars in which the superpowers backed opposing sides. Wars like these, where powers fight through others, are often called [[proxy-war|proxy wars]].",
+      "So which is the better picture: a long peace or a global war? The historian John Lewis Gaddis called the period “the Long Peace”, because the great powers avoided war with each other for over four decades. The historian Odd Arne Westad, in *The Global Cold War* (2005), shifted attention to Asia, Africa and Latin America, where, he argues, the rivalry’s deadliest effects were felt.",
+      "Many newly independent states tried to stay out of the blocs through the Non-Aligned Movement (Lesson 10).",
+      {h:"Your turn 2"},
+      "In your notes, write 3–4 sentences comparing Gaddis’s “Long Peace” with Westad’s “Global Cold War”. Checklist: (1) what each one focuses on, (2) one fact that supports each, (3) why both can be partly right. The model answer is at the start of the next part."
+    ]},
+    {h:"How the Cold War ended", body:[
+      "**Answer to Your turn 2 (a model).** Gaddis looks at relations between the great powers: the United States and the Soviet Union never fought each other directly in over forty years. Westad looks at the rest of the world, where wars such as those in Korea, Vietnam, Angola and Afghanistan were tied to the rivalry and killed millions. Both can be partly right, because they describe different parts of the world: peace between the superpowers existed alongside war in many other places.",
+      "The Cold War ended surprisingly fast and peacefully. The Soviet leader Mikhail Gorbachev introduced reforms in the late 1980s. In 1989 communist governments across Eastern Europe fell, and on November 9, 1989, the Berlin Wall was opened. Germany reunified in 1990. At the end of 1991 the Soviet Union dissolved into 15 independent states.",
+      "In Lesson 8 you explained this ending at three levels: Gorbachev’s choices and beliefs, the Soviet economy, and the arms race. Historians still weigh those causes differently.",
+      "The break-up of the Soviet Union and of Yugoslavia created many new states. UN membership jumped from 159 in 1990 to 179 by 1992.",
+      {ex:"Bipolar: two poles, the United States and the Soviet Union, each leading a bloc. Most other states either joined a bloc, tried to stay non-aligned, or became places where the rivalry was fought by others.", label:"The Cold War in one sentence"}
+    ]},
+    {h:"Polarity: counting the poles", body:[
+      "[[polarity|Polarity]] describes how power is spread among the strongest states, the “poles” of the system:",
+      {list:[
+        "[[multipolarity|Multipolarity]]: several great powers of about the same strength, as in Europe before 1914.",
+        "[[bipolarity|Bipolarity]]: two dominant powers, as in the Cold War.",
+        "[[unipolarity|Unipolarity]]: one power far ahead of all others. Many scholars described the United States this way in the 1990s. The commentator Charles Krauthammer called it “the unipolar moment” in an essay in *Foreign Affairs* (its 1990–91 issue)."
+      ]},
+      {fig:'<svg viewBox="0 0 340 352"><rect class="d-panel" x="6" y="6" width="328" height="104" rx="12" stroke-width="1.5"/><text x="18" y="28">Multipolar</text><text class="s" x="322" y="28" text-anchor="end">several great powers</text><circle class="d-lup" cx="62" cy="72" r="22" stroke-width="2"/><circle class="d-sage" cx="126" cy="72" r="20" stroke-width="2"/><circle class="d-gold" cx="188" cy="72" r="23" stroke-width="2"/><circle class="d-rose" cx="250" cy="72" r="19" stroke-width="2"/><circle class="d-soft" cx="304" cy="76" r="10" stroke-width="1.5"/><rect class="d-panel" x="6" y="122" width="328" height="104" rx="12" stroke-width="1.5"/><text x="18" y="144">Bipolar</text><text class="s" x="322" y="144" text-anchor="end">two superpowers</text><circle class="d-lup" cx="90" cy="186" r="32" stroke-width="2"/><circle class="d-rose" cx="250" cy="186" r="32" stroke-width="2"/><circle class="d-soft" cx="170" cy="200" r="9" stroke-width="1.5"/><circle class="d-soft" cx="148" cy="176" r="7" stroke-width="1.5"/><circle class="d-soft" cx="194" cy="174" r="8" stroke-width="1.5"/><rect class="d-panel" x="6" y="238" width="328" height="106" rx="12" stroke-width="1.5"/><text x="18" y="260">Unipolar</text><text class="s" x="322" y="260" text-anchor="end">one power far ahead</text><circle class="d-gold" cx="110" cy="302" r="38" stroke-width="2"/><circle class="d-soft" cx="196" cy="310" r="12" stroke-width="1.5"/><circle class="d-soft" cx="236" cy="300" r="10" stroke-width="1.5"/><circle class="d-soft" cx="272" cy="314" r="11" stroke-width="1.5"/><circle class="d-soft" cx="306" cy="300" r="9" stroke-width="1.5"/></svg>', alt:"Three panels of circles, where circle size stands for power. Multipolar: four large circles of similar size and one small one. Bipolar: two large circles with a few small ones between them. Unipolar: one very large circle and several small ones.", cap:"Polarity: the number of “poles”, or leading powers. Circle size stands for power."},
+      "Polarity matters to many theories. Kenneth Waltz argued that bipolar systems are more stable than multipolar ones, because each superpower knows exactly whom to watch. Critics point to the many proxy wars, and to the role of nuclear weapons, which may explain the superpowers’ caution better than the number of poles.",
+      {h:"Your turn 3"},
+      "The table shows three **invented** systems. Each number is a state’s share of all the power in its system (a mix of military and economic strength). A share is worked out as part ÷ total × 100, as in Lesson 10’s Your turn 2. In your notes, label each system multipolar, bipolar or unipolar, with a reason. The answers are at the start of the next part.",
+      {table:[["System","Largest five states’ shares"],["A","21%, 20%, 19%, 18%, 17%"],["B","38%, 35%, 6%, 5%, 4%"],["C","55%, 12%, 10%, 8%, 6%"]]}
+    ]},
+    {h:"Today’s debate", body:[
+      "**Answers to Your turn 3.** A: multipolar, because five states have about equal shares. B: bipolar, because two states are far ahead of the rest and close to each other. C: unipolar, because one state holds more than four times the share of the next.",
+      "Which word fits today’s world is a live debate, and this course takes no side. Some scholars argue the United States is still the single leading power. Some see a new bipolar rivalry between the United States and China. Others describe a multipolar world, with India, Russia, the European Union and others as poles. Amitav Acharya suggests a “multiplex” world, like a cinema showing many films at once, in which many kinds of actors and regions shape order.",
+      "Much of the disagreement comes from measurement. What counts as power: armies, the size of an economy, technology, alliances, the ability to attract others? A state can lead on one measure and trail on another. So before you weigh a claim about polarity, ask how the author measures power and what evidence they give.",
+      "Other changes since 1991 cut across polarity. [[globalization|Globalization]] tied economies together. The attacks of September 11, 2001, were carried out by al-Qaeda, a non-state group. After the 2008 financial crisis, leaders of the Group of Twenty (G20) economies began meeting regularly. And shared problems such as climate change and pandemics don’t respect any pole. Units 22 to 24 give you the tools to analyze them.",
+      {key:"Polarity counts the poles. The count is clear for the Cold War, and debated for today, because it depends on how power is measured."}
+    ]},
+    {h:"Common misconceptions", body:[
+      {table:[["Misconception","Closer to the truth"],["The Cold War involved no fighting.","The superpowers didn’t fight each other directly, but many wars around the world were linked to their rivalry."],["Historians agree on who started the Cold War.","Traditional, revisionist and post-revisionist accounts still disagree."],["Polarity is easy to measure.","It depends on what counts as power and how gaps are judged."],["Today’s world is clearly unipolar (or bipolar, or multipolar).","Each of these is argued by serious scholars. Weigh their definitions and evidence."]]}
+    ]},
+    {h:"Key terms", body:[
+      "Here are the main terms from this lesson, with short definitions. Tap a term to open its full glossary entry.",
+      {terms:["cold-war","polarity","bipolarity","unipolarity","multipolarity"]}
+    ]}
+   ],
+   try:[
+    {id:"e2u21-l11-x1", after:0, type:"mcq", q:"A historian writes that the Cold War grew mainly from mutual fear: each side read the other’s defensive moves as threats. Which school is this closest to?", options:[
+      {t:"Post-revisionist", ok:true, why:"Right. Post-revisionist and later archive-based accounts stress mutual misperception, much like a security dilemma."},
+      {t:"Traditional", why:"Traditional accounts put the main blame on Soviet expansion."},
+      {t:"Revisionist", why:"Revisionist accounts put the main blame on US economic and strategic ambitions."},
+      {t:"Non-aligned", why:"Non-alignment was a policy of states staying out of the blocs, not a school of historians."}
+    ]},
+    {id:"e2u21-l5-x2", after:2, type:"sort", q:"Sort these events into the right period.", buckets:["Before 1914","1914–1945","1945–1991","After 1991"], items:[
+      {t:"Haiti becomes independent after a revolt of enslaved people", b:0, why:"1804."},
+      {t:"The League of Nations begins work", b:1, why:"1920, after the First World War."},
+      {t:"Japan sets up Manchukuo in north-east China", b:1, why:"1932."},
+      {t:"Leaders of 29 Asian and African governments meet at Bandung", b:2, why:"April 1955."},
+      {t:"The Cuban Missile Crisis", b:2, why:"October 1962."},
+      {t:"European powers meet in Berlin to set rules for claiming Africa", b:0, why:"1884–1885."},
+      {t:"South Sudan becomes the 193rd member of the UN", b:3, why:"2011."}
+    ]},
+    {id:"e2u21-l5-x5", after:2, type:"order", q:"Put these events in time order, earliest first.", items:[
+      {t:"The Congress of Vienna reorganizes Europe after Napoleon", why:"1814–1815."},
+      {t:"The League of Nations begins work", why:"1920."},
+      {t:"The UN Charter enters into force with 51 members", why:"October 24, 1945."},
+      {t:"The Bandung Conference meets in Indonesia", why:"April 1955."},
+      {t:"The UN adopts its Declaration on decolonization (resolution 1514)", why:"1960."},
+      {t:"The Berlin Wall is opened", why:"November 9, 1989."},
+      {t:"The Soviet Union dissolves into 15 states", why:"End of 1991."}
+    ]},
+    {id:"e2u21-l5-x6", after:2, type:"spot", q:"Ana is checking a classmate’s paragraph. Tap each claim that is **wrong**.", ask:"wrong", parts:[
+      {t:"In 1960, seventeen new states joined the UN, sixteen of them African.", flag:false, why:"Correct, according to the UN’s membership records."},
+      " ",
+      {t:"Decolonization happened all at once, in 1945.", flag:true, why:"Wrong. It came in waves: the Americas around 1800, Asia in the late 1940s, Africa from the 1950s, the Pacific into the 1980s."},
+      " ",
+      {t:"Most new states redrew their borders to match their nations.", flag:true, why:"Wrong. Most kept colonial-era borders. In 1964 the Organisation of African Unity agreed to respect the borders inherited at independence."},
+      " ",
+      {t:"The Bandung Conference of 1955 brought together 29 Asian and African governments.", flag:false, why:"Correct."},
+      " ",
+      {t:"Because the Cold War was “cold”, no wars were fought during it.", flag:true, why:"Wrong. The superpowers didn’t fight each other directly, but Korea, Vietnam, Angola, Afghanistan and other wars were tied to their rivalry."}
+    ]},
+    {id:"e2u21-l5-x4", after:3, type:"match", q:"Match each term to the example that best fits it.", pairs:[
+      ["Bipolarity","The United States and the Soviet Union leading rival blocs, 1947–1991","Two dominant powers: the Cold War system."],
+      ["Unipolarity","The United States as the only superpower in the 1990s","One power far ahead of all others."],
+      ["Multipolarity","Several European great powers of similar strength before 1914","Several roughly equal great powers."],
+      ["Non-alignment","Newly independent states refusing to join either Cold War bloc","The aim of the Non-Aligned Movement, founded in 1961."],
+      ["Decolonization","Seventeen new states joining the UN in 1960","Colonies becoming independent states."]
+    ]},
+    {id:"e2u21-l11-x2", after:3, type:"number", q:"In an invented system, the five largest states spend 1,200, 400, 300, 200 and 100 billion dollars a year on their armed forces. What **percentage** of the five states’ total does the largest one spend? (Round to the nearest whole number.)", answer:55, tol:1, unit:"%", why:"Total = 1,200 + 400 + 300 + 200 + 100 = 2,200. Share = 1,200 ÷ 2,200 × 100 ≈ 54.5%, so about 55%. On this one measure the largest state spends more than the other four together, which points toward unipolarity. Other measures of power might tell a different story.", wrongs:[
+      {v:0.55, tol:0.01, why:"That is the share as a decimal. Multiply by 100 to get a percentage: 55%."},
+      {v:300, tol:1, why:"That divides the largest by the second largest (1,200 ÷ 400). The question asks for its share of all five states’ total."},
+      {v:183, tol:1, why:"That divides the total by the largest (2,200 ÷ 1,200). Divide the largest by the total instead."},
+      {v:120, tol:1, why:"That divides 1,200 by 1,000, but the total of the five is 2,200. Add all five first."}
+    ], hint2:"Add the five numbers first, then divide the largest by that total."},
+    {id:"e2u21-l11-x3", after:4, type:"explain", q:"Explain why scholars disagree about whether today’s world is unipolar, bipolar or multipolar.", size:"3–4 sentences", hint:"Think about what counts as power, and about how a state can lead on one measure and trail on another.", model:"Polarity depends on how power is measured, and scholars count different things. Some look mainly at military strength, where one state may still be far ahead. Others look at the size of economies, technology or alliances, where two or more states may be close. So the same world can look unipolar on one measure and bipolar or multipolar on another. Some, such as Acharya, argue that the idea of poles leaves out the many other actors and regions that now shape order.", points:["Says the answer depends on how power is measured", "Names at least two kinds of power, such as military, economic or technology", "Explains that one state can lead on one measure and not another", "Mentions that some reject the single-axis picture, or that the course takes no side"]}
+   ],
+   apply:{
+    intro:"Test the big ideas against sources you can find for free. Keep your notes private unless you choose to share them.",
+    tasks:[
+     {t:"A Cold War story from your region", how:[
+       "Choose one country or region you know and search for how the Cold War affected it.",
+       "Write one event (a war, a coup, an alliance, a non-aligned choice) and its dates.",
+       "Decide whether the story fits Gaddis’s “Long Peace”, Westad’s “Global Cold War”, or both."
+     ], write:"Country or region… Event and dates… Long Peace, Global Cold War, or both, and why…"},
+     {t:"Polarity today: collect the arguments", how:[
+       "Find two short articles that say how many leading powers today’s world has: one, two or several.",
+       "For each, write the claim and the evidence given.",
+       "Do not pick a winner. Note what each author counts as power: military, economic, technology or alliances."
+     ], write:"Article 1: claim… evidence… what counts as power… Article 2: claim… evidence… what counts as power…"},
+     {t:"Check one number", how:[
+       "Find one official or research source that compares countries for a recent year. It can compare military spending or the size of economies.",
+       "Note the top three countries and their figures, with the source and year.",
+       "Work out the largest one’s share of the three together, and say what polarity this one measure suggests."
+     ], write:"Source and year… Top three and figures… Largest one’s share… What this one measure suggests…"}
+    ],
+    proof:"One Cold War story from a region you know. Two competing descriptions of today’s polarity, with their evidence. One calculated share, with its source and year."
+   },
+   read:[
+    {book:"eir", where:"Chapter 1 “The Making of the Modern World” (Erik Ringmar), the sections on the Cold War", note:"As you read, look for how the author describes the Cold War’s end, and compare it with the three levels you used in Lesson 8."}
+   ]
   }
   ],
-  checkpoint:["e2u21-q02","e2u21-q08","e2u21-q14","e2u21-q20","e2u21-q26","e2u21-q32","e2u21-q38","e2u21-q44","e2u21-q50","e2u21-q56","e2u21-q62","e2u21-q68"],
+  checkpoint:["e2u21-q02","e2u21-q06","e2u21-q11","e2u21-q14","e2u21-q18","e2u21-q24","e2u21-q60","e2u21-q31","e2u21-q35","e2u21-q43","e2u21-q39","e2u21-q69"],
   cpBank:[
-    {id:"e2u21-cp01", lesson:"e2u21-l1", level:1, q:"A researcher asks: “Why are most bakeries in this city within 200 m of a bus stop?” Which branch of geography is this question mainly in?", options:[
-      {t:"Physical geography, because it is about distance", why:"Distance is used by both branches. Bakeries and buses are human activities."},
-      {t:"Human geography, because it is about where people’s businesses are and why", ok:true, why:"Right. The location of businesses is a human geography topic."},
-      {t:"Neither, because it is an economics question", why:"Economics might study bakery prices. This question asks about location, so it is geography."},
-      {t:"Physical geography, because cities are built on the land and bus stops are on the ground", why:"Cities are built by people; their layout is a human topic."}]},
-    {id:"e2u21-cp02", lesson:"e2u21-l2", level:1, q:"A rescue message gives a position as **−13.5, 48.2**. Which description is right?", options:[
-      {t:"South of the equator and east of Greenwich", ok:true, why:"Right. Negative latitude means south; positive longitude means east."},
-      {t:"North of the equator and east of Greenwich", why:"The minus sign on the latitude means south."},
-      {t:"South of the equator and west of Greenwich", why:"The longitude is positive, so it is east."},
-      {t:"It can’t be read without N, S, E or W letters", why:"In decimal degrees, signs replace the letters."}]},
-    {id:"e2u21-cp03", lesson:"e2u21-l5", level:1, q:"A printed map of bus routes has a title, a legend and a scale bar, but no source and no date. Which question can you **not** answer from it?", options:[
-      {t:"What do the colored lines mean?", why:"The legend answers this."},
-      {t:"How far is it between two stops?", why:"The scale bar answers this."},
-      {t:"What is the map about?", why:"The title answers this."},
-      {t:"Are these routes still the current ones?", ok:true, why:"Right. Without a date (and a source to check), you can’t tell whether the routes are current."}]},
-    {id:"e2u21-cp04", lesson:"e2u21-l3", level:2, q:"A desert town has little water and poor soil, but it sits where a new highway meets a railway to two ports. Its population is growing fast. Which explanation fits best?", options:[
-      {t:"A good site, because highways improve the land", why:"Roads don’t change the soil or water. They change connections."},
-      {t:"Its absolute location changed when the highway was built", why:"Its coordinates stayed the same."},
-      {t:"A strong situation outweighs a poor site", ok:true, why:"Right. Its connections, not its land, attract people and trade."},
-      {t:"A perceptual region formed around it", why:"Nothing here is about how people imagine a region."}]},
-    {id:"e2u21-cp05", lesson:"e2u21-l4", level:2, q:"A radio station’s signal reaches 40 villages around a town. A map of “the area our listeners live in” is mainly which kind of region?", options:[
-      {t:"Formal, because all listeners like the same station", why:"They are grouped by their link to the station, not by a shared feature they all have."},
-      {t:"Functional, with the station as its node", ok:true, why:"Right. A broadcast area is a classic functional region."},
-      {t:"Perceptual, because listeners imagine it", why:"Its edge is set by the signal’s reach, not by people’s images."},
-      {t:"Not a region, because radio is invisible", why:"Regions can be defined by any shared link, including signals."}]},
-    {id:"e2u21-cp06", lesson:"e2u21-l6", level:2, q:"On a 1:50,000 map, Wanjiru measures **2.8 cm** between a school and a health post. Walking at about 5 km per hour, how long will the walk take?", options:[
-      {t:"About 17 minutes", ok:true, why:"Right. 2.8 × 50,000 = 140,000 cm = 1.4 km. 1.4 ÷ 5 = 0.28 hours, about 17 minutes."},
-      {t:"About 3 hours", why:"This treats the distance as 14 km. 140,000 cm is 1.4 km."},
-      {t:"About 2 minutes", why:"This treats the distance as 140 m. 140,000 cm is 1,400 m."},
-      {t:"About 28 minutes", why:"0.28 hours is not 28 minutes; multiply by 60 to get about 17 minutes."}]},
-    {id:"e2u21-cp07", lesson:"e2u21-l7", level:2, q:"A news site wants a world map that shows how much land each country has under forest. Which choice is best?", options:[
-      {t:"A Mercator map, because readers know it", why:"Mercator would enlarge northern forests and shrink tropical ones."},
-      {t:"A conformal map, because shapes matter most", why:"For comparing land areas, sizes matter most, and conformal maps distort them."},
-      {t:"Any map, because projection doesn’t affect world maps", why:"Projection matters most for world maps."},
-      {t:"An equal-area projection such as Equal Earth", ok:true, why:"Right. Comparing land areas needs true sizes."}]},
-    {id:"e2u21-cp08", lesson:"e2u21-l8", level:2, q:"Town M has 64 bicycle accidents and 80,000 people. What is the rate per 1,000 people, and which map type would compare such rates across towns?", options:[
-      {t:"64 per 1,000, shown on a choropleth", why:"64 is the count. Divide by the population first."},
-      {t:"0.8 per 1,000, shown as isolines", why:"The rate is right, but accident rates don’t change smoothly across space, so isolines don’t suit them."},
-      {t:"0.8 per 1,000, shown on a choropleth of districts", ok:true, why:"Right. 64 ÷ 80,000 × 1,000 = 0.8. Rates for areas suit a choropleth."},
-      {t:"1,250 per 1,000, shown with proportional symbols", why:"This divides the wrong way (80,000 ÷ 64)."}]},
-    {id:"e2u21-cp09", lesson:"e2u21-l9", level:3, q:"A city overlays three GIS layers to choose a market site: homes, roads and flood zones. The homes layer is from 2012, and a large new neighborhood was built in 2020. What is the main risk?", options:[
-      {t:"The layers won’t line up because they were made in different years with different software", why:"Layers line up if they share coordinates, whatever their dates."},
-      {t:"The result may miss the new neighborhood’s residents", ok:true, why:"Right. Old data can leave people out of the analysis. Update the layer or check on the ground."},
-      {t:"Flood zones can’t be put in a GIS", why:"Flood zones are a common GIS layer."},
-      {t:"The overlay will choose a site inside the flood zone", why:"The flood layer still removes flood areas; the problem is the outdated homes layer."}]},
-    {id:"e2u21-cp10", lesson:"e2u21-l10", level:3, q:"A textbook map of a region shows a border as settled. A map from a neighboring country shows the same border as disputed. A student must write one neutral sentence. Which is best?", options:[
-      {t:"“The two maps show the border differently.”", ok:true, why:"Right. It reports what each map shows without deciding the dispute."},
-      {t:"“The textbook is right, because textbooks are checked.”", why:"This takes a side without evidence about the dispute itself."},
-      {t:"“The border is disputed, so neither map should be used.”", why:"Both maps are useful evidence about how each country sees the border."},
-      {t:"“The neighbor’s map is right, because it mentions the dispute.”", why:"This also takes a side."}]},
-    {id:"e2u21-cp11", lesson:"e2u21-l11", level:3, q:"A video call is set for **07:00 on Tuesday in Auckland (UTC+13)**. What is the local time and day in **Lima (UTC−5)**?", options:[
-      {t:"13:00 on Tuesday", why:"The time is right, but going back to UTC crosses midnight, so it is still Monday."},
-      {t:"01:00 on Wednesday", why:"This adds the 18-hour difference instead of subtracting it."},
-      {t:"19:00 on Monday", why:"This uses only the 13-hour offset and forgets Lima’s −5."},
-      {t:"13:00 on Monday", ok:true, why:"Right. 07:00 − 13 = 18:00 UTC on Monday. 18:00 − 5 = 13:00 Monday in Lima."}]},
-    {id:"e2u21-cp12", lesson:"e2u21-l12", level:3, q:"A post shares a Mercator world map titled “Where poverty is worst”, shading countries by the **number** of poor people, with no date. Which two problems from this unit matter most for comparing countries?", options:[
-      {t:"The title is too long, and the legend is in the corner", why:"These are style issues, not problems with the comparison."},
-      {t:"It uses latitude and longitude, and it is a reference map rather than a thematic one", why:"Coordinates are fine, and this is a thematic map."},
-      {t:"Counts, not rates, and distorted country sizes", ok:true, why:"Right. Counts mostly show population, and Mercator changes how large countries look. The missing date is a third problem."},
-      {t:"It shows the whole world, and it is small scale", why:"A world map is always small scale; that alone is not a problem."}]}
+   {id:"e2u21-cp01", lesson:"e2u21-l1", level:1, q:"Which research question belongs more to **comparative politics** than to IR?", options:[
+     {t:"Why did two neighboring countries sign a new fishing agreement last year?", why:"This is about dealings between two states, which is IR’s main territory."},
+     {t:"How do election rules differ between Brazil, India and Germany?", ok:true, why:"Right. Comparative politics compares what happens inside different countries, such as elections and constitutions. IR looks mostly at what happens between them."},
+     {t:"How did ASEAN members respond together to a regional crisis?", why:"States working together through an international organization is a question about relations across borders. That is IR."},
+     {t:"Why do rising powers so often clash with leading powers?", why:"This asks about relations between states in the international system, a classic IR question."}]},
+   {id:"e2u21-cp02", lesson:"e2u21-l9", level:1, q:"A shipping firm, owned by shareholders, runs ports in eight countries and lobbies several governments on trade rules. What kind of actor is it?", options:[
+     {t:"An intergovernmental organization (IGO)", why:"An IGO’s members are states, set up by agreement between them. This firm is owned by private shareholders."},
+     {t:"A non-governmental organization (NGO)", why:"NGOs are private but not-for-profit, working on a cause. A shareholder-owned firm works for profit."},
+     {t:"A non-state armed group", why:"Armed groups use or threaten violence outside state forces. Nothing suggests this firm does."},
+     {t:"A multinational corporation (MNC)", ok:true, why:"Correct. A company that owns or controls operations in more than one country is an MNC. Lobbying governments is one way MNCs shape world politics."}]},
+   {id:"e2u21-cp03", lesson:"e2u21-l5", level:1, q:"In an invented history, Kingdom A sends settlers to an island, takes its land and mines, and rules the islanders, claiming they are “not ready” to govern themselves. Which term fits best?", options:[
+     {t:"Colonialism", ok:true, why:"Yes. Rule of one people’s territory by a foreign power, with settlement, exploitation and a claim that the colonized are inferior, is colonialism."},
+     {t:"Non-alignment", why:"Non-alignment was newly independent states refusing to join either Cold War bloc. It has nothing to do with conquering an island."},
+     {t:"Bipolarity", why:"Bipolarity describes a system with two dominant powers. It is about how power is spread, not one kingdom ruling another people."},
+     {t:"Decolonization", why:"Decolonization is the opposite process: colonies becoming independent states."}]},
+   {id:"e2u21-cp04", lesson:"e2u21-l2", level:2, q:"Territory X has a permanent population, clear land and a working government. But all its treaties are signed for it by neighboring State Y, whose officials also control its ministries. Which Montevideo criterion is X weakest on?", options:[
+     {t:"A permanent population", why:"The question says X has a permanent population, and there is no minimum size."},
+     {t:"A defined territory", why:"X controls clear land. Even disputed borders wouldn’t stop it meeting this criterion."},
+     {t:"Capacity to enter into relations with other states", ok:true, why:"Right. In practice this criterion means independence. If another state makes X’s deals and controls its ministries, X lacks real capacity, as with Manchukuo."},
+     {t:"Being a democracy", why:"Democracy is not one of the Montevideo criteria. An authoritarian state can still be a state."}]},
+   {id:"e2u21-cp05", lesson:"e2u21-l8", level:2, q:"In State Q, almost everyone speaks one language and sees themselves as one nation. Very few members of that nation live outside Q’s borders. Which idea does Q come closest to?", options:[
+     {t:"A stateless nation", why:"A stateless nation has no state of its own, like the Kurds. Q’s nation has its own state."},
+     {t:"The nation-state", ok:true, why:"Yes. A nation-state is the ideal where one nation has its own state and borders match national identity. Few states fit it perfectly, but Q is close."},
+     {t:"A plurinational state", why:"A plurinational state, like Bolivia under its 2009 constitution, contains several nations or peoples. Q has one."},
+     {t:"An empire", why:"An empire is one center ruling over many different peoples, usually unequally. Q has one people."}]},
+   {id:"e2u21-cp06", lesson:"e2u21-l3", level:2, q:"Country A buys new missiles only to defend itself. Its neighbor, Country B, sees a threat and buys missiles too. Now both feel less safe than before. Which idea describes this?", options:[
+     {t:"Reciprocity between rivals", why:"Reciprocity is states returning good or bad treatment, which helps keep deals. This case is about defense that accidentally creates fear."},
+     {t:"Self-determination", why:"Self-determination is a people’s right to choose its political status. It isn’t about arms build-ups."},
+     {t:"The security dilemma", ok:true, why:"Correct. When one state strengthens its defense, its neighbor may see a threat and respond, leaving both less safe."},
+     {t:"City diplomacy", why:"City diplomacy is cities acting abroad, for example on climate. This case involves national armies."}]},
+   {id:"e2u21-cp07", lesson:"e2u21-l4", level:2, q:"A study argues that a government’s decision during a crisis was shaped mainly by rivalry between its defense ministry and its foreign ministry. At which level of analysis is this explanation?", options:[
+     {t:"The individual level", why:"The individual level looks at leaders’ beliefs and personalities. This explanation looks at government agencies."},
+     {t:"The system level", why:"The system level looks at relations between states, such as polarity and alliances. Rivalry between ministries happens inside one state."},
+     {t:"The third image", why:"Waltz’s third image is the international system and anarchy. Rival ministries are part of a state’s inner workings."},
+     {t:"The state level", ok:true, why:"Right. The routines and rivalries of government agencies are inside the country. Graham Allison showed how such rivalries between agencies can shape decisions."}]},
+   {id:"e2u21-cp08", lesson:"e2u21-l10", level:2, q:"In 1962 a newly independent state refuses to join either NATO or the Warsaw Pact. It works with similar states at the UN to oppose colonialism. Which grouping fits its approach best?", options:[
+     {t:"The Non-Aligned Movement", ok:true, why:"Yes. Many newly independent states wanted to avoid choosing a superpower bloc. The Non-Aligned Movement held its first summit in Belgrade in 1961."},
+     {t:"The Concert of Europe", why:"The Concert of Europe was 19th-century great powers managing crises after the Congress of Vienna. It ended long before 1962."},
+     {t:"The League of Nations", why:"The League began work in 1920 and was replaced by the UN in 1945."},
+     {t:"The Berlin Conference powers", why:"At the Berlin Conference (1884–1885), European powers agreed on rules for claiming Africa. That is the opposite of this state’s aims."}]},
+   {id:"e2u21-cp09", lesson:"e2u21-l4", level:3, q:"Which of these is an **explaining** question pitched at the **system** level?", options:[
+     {t:"Should our country join an alliance against the rising power?", why:"“Should” makes this a normative (judging) question about what ought to happen."},
+     {t:"Why did the president, known for caution, refuse to join the alliance?", why:"This is an explaining question, but it focuses on one leader’s personality. That is the individual level."},
+     {t:"Why do states in similar positions so often join together against a rising power, whoever leads them?", ok:true, why:"Right. It asks what happens and why (explaining), and it looks for a pattern that holds whoever is in charge (system level)."},
+     {t:"Was it right for the leader to break the alliance?", why:"Asking whether something was right is a normative question, which depends on values as well as evidence."}]},
+   {id:"e2u21-cp10", lesson:"e2u21-l9", level:3, q:"A state agrees to follow WHO rules on reporting disease outbreaks and lets WHO experts visit. A politician says: “We have lost our sovereignty. The WHO is now a world government.” What is the best response?", options:[
+     {t:"He is right: once a state signs a treaty like this, its sovereignty is gone", why:"Making treaties is something sovereign states do. Krasner notes states regularly give up bits of control this way and remain sovereign."},
+     {t:"He is right: the WHO can now make laws for all its member states, like a government", why:"The WHO is an IGO whose members are states. No body above states can pass laws for all of them; that is what anarchy means in IR."},
+     {t:"He is wrong, because only great powers have sovereignty to lose in the first place", why:"Sovereign equality covers all states, whatever their size. A small state is as sovereign as a large one."},
+     {t:"It was a sovereign choice, and the WHO is a body of states, not a world government", ok:true, why:"Correct. Agreeing to rules gives up some control, but states often limit their own freedom this way and stay sovereign. The WHO is an IGO set up by states, with no general power to rule them."}]},
+   {id:"e2u21-cp11", lesson:"e2u21-l10", level:3, q:"At independence, most African states kept the borders drawn under colonial rule, even where those borders cut across communities. Why, and what tension did this leave?", options:[
+     {t:"Redrawing them risked endless wars, but keeping them clashed with self-determination", ok:true, why:"Right. In 1964 the OAU agreed to respect independence borders to avoid wars. But self-determination pulls the other way, and it is hard to apply when who counts as “a people” is disputed."},
+     {t:"The colonial borders matched nations exactly, so there was no reason to change them", why:"The borders were drawn in European capitals and often cut across communities and kingdoms. They rarely matched nations."},
+     {t:"African rulers had agreed the borders at the Berlin Conference, so they were seen as fair", why:"No African rulers were invited to the Berlin Conference. Outsiders drew the borders."},
+     {t:"Self-determination says borders can never change, so there was no tension", why:"Self-determination is the right of a people to choose its political status. It can push for border changes, which is exactly the tension."}]},
+   {id:"e2u21-cp12", lesson:"e2u21-l11", level:3, q:"A historian explains why the two superpowers never fought each other directly during the Cold War. With two dominant powers both holding nuclear weapons, direct war became too costly. Which level and features does this explanation use?", options:[
+     {t:"The individual level; the leaders’ personal kindness", why:"The explanation doesn’t mention any leader’s personality. It points to the structure of power and weapons between states."},
+     {t:"The state level; both superpowers were democracies", why:"The Soviet Union was not a democracy. Also, the explanation is about relations between states, not their inner workings."},
+     {t:"The system level; bipolarity and deterrence", ok:true, why:"Correct. Two dominant powers is bipolarity, and the threat of unacceptable retaliation is deterrence. Both describe the system, not any one state or leader."},
+     {t:"The system level; multipolarity and the balance of power", why:"The system level fits. But the Cold War had two dominant powers, which is bipolarity, not multipolarity."}]}
   ],
   codex:[
-    {id:"what-is-geography", title:"What geography studies", aka:["geography","physical geography","human geography","spatial perspective","human–environment relationship"], tags:["geography","foundations"],
-     summary:"Geography asks what is where on the Earth’s surface, why it is there, and how places are connected.",
-     levels:{
-      starter:["**Geography** studies the Earth’s surface and the people who use it. Its central question is “What is where, and why?” A geographer looking at a market asks why it grew at that crossroads, how far people travel to it and which roads they use.","Geography has two branches. **Physical geography** studies climate, landforms, rivers, soils, plants and animals. **Human geography** studies population, cities, migration, farming, trade, culture and politics. Many important questions need both, because people and the environment affect each other in both directions.","Geographers look for **patterns** (how things are spread across space), **connections** between places, and the **scale** of the area they study.",{key:"Geography explains where things are, why they are there, and how places are linked."}],
-      builder:["Many subjects study the same topics as geography. What makes geography different is the **spatial perspective**: attention to position, distance, pattern and connection. A topic counts as geographic when it can be mapped and when its location helps explain it.","The **human–environment relationship** runs two ways. The environment shapes what people do: rain and soil limit crops, rivers and coasts attract ports. People change the environment: they clear forests, build dams and change the climate.",{table:[["Question","Branch"],["Why is one side of a mountain range dry?","Physical"],["Why do young adults move to big cities?","Human"],["Why did a lake shrink after rivers were used for irrigation?","Both"]]},"When the record shows who made a decision that changed a place, geographers name them. The shrinking of the Aral Sea followed Soviet decisions from the 1960s to take river water for cotton; the costs fell on fishing towns and on people’s health around the lake.","**How to use it.** For any topic, ask three things: where is it, why there, and what is it connected to?"],
-      pro:["Definitions of geography have changed over time. Older traditions focused on describing regions. In the mid-twentieth century, a “spatial science” approach used models and statistics to find general patterns. Later, humanistic geographers stressed people’s experience of place, and critical and feminist geographers asked how power shapes space. Today these traditions exist side by side.","The old idea of **environmental determinism**, that climate and land decide the character of societies, was used in the past to justify colonial rule and racist ideas. Geographers rejected it. Unit 20 discusses it and the alternatives.","Geographic research uses many methods: fieldwork, interviews, surveys, censuses, satellite images and GIS. Waldo Tobler’s “first law of geography” (near things are more related than distant things) is a useful guide, though “near” can mean travel time or cost as well as distance.","The companion textbook used in this primer (Dorrell and Henderson’s *Introduction to Human Geography*) defines geography from a spatial perspective and treats human and physical geography as linked. Its examples are mostly from the United States; this primer adds examples from every region."]},
-     related:["latitude-longitude","place-and-region","map-elements-and-scale"],
-     read:[{book:"hgeog", where:"Chapter 1 “Introduction to Geography”, section “What Is Geography?”"}],
-     sources:[{t:"Dorrell and Henderson, Introduction to Human Geography, 1.2 What Is Geography? (LibreTexts)", url:"https://socialsci.libretexts.org/Bookshelves/Geography_(Human)/Introduction_to_Human_Geography_(Dorrell_and_Henderson)/01%3A_Introduction_to_Geography/1.02%3A_What_Is_Geography"}],
-     checked:"2026-12"},
-    {id:"latitude-longitude", title:"Latitude, longitude and the prime meridian", aka:["coordinates","latitude","longitude","equator","prime meridian","parallels","meridians","Greenwich","decimal degrees"], tags:["geography","maps"],
-     summary:"How two numbers name any point on Earth, why 0° longitude is at Greenwich, and how to read coordinates.",
-     levels:{
-      starter:["Any point on Earth can be named with two numbers, called **coordinates**. **Latitude** says how far north or south of the **equator** a place is, from 0° to 90° N or 90° S. **Longitude** says how far east or west of the **prime meridian** a place is, from 0° to 180° E or 180° W.","Coordinates are written latitude first. Nairobi is at about 1.3° S, 36.8° E. On phone maps, south and west are shown with a minus sign: −1.28, 36.82.","One degree of latitude is always about 111 km on the ground. One degree of longitude is about 111 km at the equator and shrinks to zero at the poles, because meridians meet there.",{key:"Latitude is north–south from the equator; longitude is east–west from the prime meridian."}],
-      builder:["Lines of latitude are **parallels**: circles parallel to the equator. Lines of longitude are **meridians**: half circles from pole to pole.","Degrees are split into 60 minutes (′). To change 33°52′ to decimal degrees, divide the minutes by 60: 52 ÷ 60 = 0.87, so 33.87°. To go back, multiply the decimal part by 60.",{table:[["Rule","Example"],["North–south distance ≈ degrees × 111 km","10° N to 25° N: 15 × 111 = 1,665 km"],["Opposite sides of the equator: add the latitudes","5° S to 10° N = 15°"],["Longitude degree ≈ 111 km × cos(latitude)","About 56 km at 60°"]]},"The 111 km figure follows from the Earth’s size: a mean radius of about 6,371 km gives a circumference of about 40,000 km, and 40,000 ÷ 360 ≈ 111.","**Common error:** swapping latitude and longitude. A latitude can never be more than 90, which helps you spot the mistake."],
-      pro:["The equator follows from the Earth’s spin, but the prime meridian was a choice. In October 1884, the International Meridian Conference in Washington, DC, with representatives of 25 countries, adopted the Greenwich meridian. Many sea charts already used it, and Britain was then the leading sea power. Some countries kept their own meridians for years afterward. The conference did not fix the course of the date line.","Modern satellite positioning uses a reference frame whose zero meridian is about 100 m east of the historic line at the Royal Observatory. The old line was fixed by a telescope aligned with the local direction of gravity (the plumb line), which is slightly tilted at Greenwich; satellite frames are measured from the Earth’s center of mass. For everyday use the difference doesn’t matter.","The Earth is not a perfect sphere: it is slightly flattened at the poles (equatorial radius about 6,378 km, polar radius about 6,357 km). Latitude used on maps is usually “geodetic” latitude, measured against a model shape called an ellipsoid, such as WGS 84. For the calculations in this unit, the 111 km rule is accurate enough."]},
-     related:["date-line-and-world-time","remote-sensing-gps-gis","map-projections"],
-     read:[{book:"hgeog", where:"Chapter 1 “Introduction to Geography”, section “Where in the World Am I?”"}],
-     sources:[{t:"NASA, Earth Fact Sheet", url:"https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"},{t:"R. H. van Gent, The International Meridian Conference (1884) and Afterwards", url:"https://webspace.science.uu.nl/~gent0113/idl/idl_imc_1884.htm"},{t:"Malys et al. (2015), Why the Greenwich meridian moved, Journal of Geodesy 89", url:"https://link.springer.com/article/10.1007/s00190-015-0844-y"},{t:"Royal Museums Greenwich, What is the prime meridian and why is it in Greenwich?", url:"https://www.rmg.co.uk/stories/topics/what-prime-meridian-and-why-it-greenwich"},{t:"Dorrell and Henderson, 1.4 Where In The World Am I? (LibreTexts)", url:"https://socialsci.libretexts.org/Bookshelves/Geography_(Human)/Introduction_to_Human_Geography_(Dorrell_and_Henderson)/01%3A_Introduction_to_Geography/1.04%3A_Where_In_The_World_Am_I"}],
-     checked:"2026-12"},
-    {id:"place-and-region", title:"Place, site, situation and region", aka:["relative location","site","situation","place","sense of place","region","formal region","functional region","perceptual region","vernacular region","nodal region"], tags:["geography","concepts"],
-     summary:"How geographers describe places by their site and situation, and group them into formal, functional and perceptual regions.",
-     levels:{
-      starter:["**Relative location** describes a place by its links to other places: “two streets past the market” or “an hour by bus from the capital”.","A place’s **site** is the land it is built on: hills, water, soil, shelter. Its **situation** is its position among other places and routes. Singapore has a small site but an excellent situation on a main sea route.","A **region** is an area grouped together by something it shares. **Formal regions** share a feature (a climate, a language, a government). **Functional regions** are linked to a center (a city’s commuter area). **Perceptual regions** share a name and an image, but people draw their edges differently (“the Middle East”, “the Outback”).",{key:"Site is the land; situation is the connections. Regions are drawn by people for a purpose."}],
-      builder:["Relative location can change while absolute location stays the same. A new bridge or railway can bring a town “closer” to a city in travel time.","Many cities grew because of situation despite a poor site. New Orleans is partly below sea level but near the mouth of the Mississippi. Timbuktu declined as trade moved from Saharan caravan routes to sea routes along the coast, and after a Moroccan invasion in 1591.",{table:[["Region","What makes it a unit","Border"],["Formal","A shared feature","Often a zone of change; sharp for countries"],["Functional","Links to a node","Fades with distance"],["Perceptual","A shared name and image","Different for different people"]]},"Regions are tools. The same place belongs to many regions at once: a town in northern Nigeria is in the Sahel, a Nigerian state, a city’s market area and the perceptual region “West Africa”.","**How to use it.** When you read a regional statistic, ask which rule defined the region."],
-      pro:["A **place** is a location with meaning. Humanistic geographers, such as Yi-Fu Tuan, wrote about the difference between abstract space and lived place, and about people’s attachment to places (sense of place). Others stress that places are open and changing, shaped by flows of people, goods and ideas.","Formal regions with physical criteria need thresholds, for example less than 400 mm of rain a year; changing the threshold moves the border. Functional regions are often defined from commuting data: statistical agencies in many countries define metropolitan or labor-market areas this way, each with its own rules.","Perceptual region names often carry a viewpoint. “Middle East” and “Far East” describe places by their distance from Europe; some writers prefer “West Asia” or “Southwest Asia and North Africa”. Different organizations, such as UN agencies and development banks, also group countries into regions differently, so regional totals from two sources may not be comparable."]},
-     related:["what-is-geography","latitude-longitude","place-names-and-borders"],
-     read:[{book:"hgeog", where:"Chapter 1 “Introduction to Geography”, section “How Do I Describe Where I Am?”"}],
-     sources:[{t:"Dorrell and Henderson, 1.5 How Do I Describe Where I Am? (LibreTexts)", url:"https://socialsci.libretexts.org/Bookshelves/Geography_(Human)/Introduction_to_Human_Geography_(Dorrell_and_Henderson)/01%3A_Introduction_to_Geography/1.05%3A_How_Do_I_Describe_Where_I_Am"},{t:"University of Houston Digital History, Timbuktu", url:"https://www.digitalhistory.uh.edu/active_learning/explorations/1492/1492_timbuktu.cfm"},{t:"Eos (2021), The looming crisis of sinking ground in Mexico City", url:"https://eos.org/research-spotlights/the-looming-crisis-of-sinking-ground-in-mexico-city"}],
-     checked:"2026-12"},
-    {id:"map-elements-and-scale", title:"Map elements and map scale", aka:["map elements","legend","key","north arrow","scale","representative fraction","scale bar","large scale","small scale","generalization","reference map"], tags:["geography","maps"],
-     summary:"The parts of a map, the three forms of scale, how to convert distances, and why “large scale” means a small area.",
-     levels:{
-      starter:["Every map is a simplified **model**. The mapmaker selects, simplifies and classifies features so the map is readable for its purpose. This is called generalization.","A good map explains itself with a **title**, a **legend** (key), a **scale**, a **north arrow** or grid, a **source** and a **date**.","**Scale** tells you how much smaller the map is than the ground. A scale of 1:50,000 means 1 cm on the map is 50,000 cm (0.5 km) on the ground.","A **large-scale** map (such as 1:5,000) shows a small area in detail. A **small-scale** map (such as 1:10,000,000) shows a large area with little detail.",{key:"Large scale, large detail, small area. Small scale, small detail, large area."}],
-      builder:["Scale comes in three forms: a ratio or **representative fraction** (1:50,000, with no units), a verbal scale (“1 cm to 0.5 km”) and a **scale bar**.",{table:[["Task","Method","Example"],["Map to ground","Multiply by the scale number, then convert","4 cm × 50,000 = 200,000 cm = 2 km"],["Ground to map","Convert to cm, then divide","12 km = 1,200,000 cm; ÷ 200,000 = 6 cm"],["Verbal to ratio","Convert the ground distance to the map unit","1 cm to 5 km = 1:500,000"]]},"Remember: 100,000 cm = 1 km. On a 1:100,000 map, 1 cm is 1 km.","A scale bar is the safest form, because it stays correct when a map is enlarged, shrunk or shown on a different screen. A printed ratio does not.","**Geographic scale** is different: it means the size of the area studied (local, national, global). In everyday speech, “large-scale” means a large area, the opposite of map scale."],
-      pro:["Generalization involves selection, simplification, smoothing, aggregation and symbolization, and it depends on scale: the same coastline is drawn with fewer bends on a smaller-scale map. Maps of different scales are therefore not simple enlargements of each other.","On web maps, scale changes continuously with zoom level, and on Mercator-based web maps the true scale also changes with latitude, so a scale bar is correct only near the center of the screen.","Patterns can change with geographic scale. Statistics for large areas can hide differences inside them, and results can change depending on how areas are drawn. Researchers call this the modifiable areal unit problem. Good practice is to check results at more than one scale.","Mark Monmonier’s *How to Lie with Maps* (first published 1991) is a classic, readable account of how cartographic choices can mislead, and how to read maps with care."]},
-     related:["map-projections","thematic-maps","maps-and-wayfinding"],
-     read:[{book:"hgeog", where:"Chapter 1 “Introduction to Geography”, section “Mapping the World”"}],
-     sources:[{t:"Dorrell and Henderson, 1.3 Mapping The World (LibreTexts)", url:"https://socialsci.libretexts.org/Bookshelves/Geography_(Human)/Introduction_to_Human_Geography_(Dorrell_and_Henderson)/01%3A_Introduction_to_Geography/1.03%3A_Mapping_The_World"}],
-     checked:"2026-12"},
-    {id:"map-projections", title:"Map projections", aka:["projection","Mercator","Web Mercator","Gall–Peters","Equal Earth","Robinson","Winkel tripel","conformal","equal-area","compromise projection","Greenland and Africa"], tags:["geography","maps"],
-     summary:"Why every flat map distorts the Earth, what Mercator, equal-area and compromise projections keep and lose, and the debate about world maps.",
-     levels:{
-      starter:["The Earth’s surface is curved, so it can’t be laid flat without stretching or squeezing, like an orange peel. A **map projection** is a method for drawing the round Earth on a flat surface, and every projection distorts something.","The **Mercator** projection (1569) keeps compass directions straight, which made it ideal for sailors. But it enlarges areas more and more toward the poles. On a Mercator map, Greenland looks about as big as Africa, although Africa is about 14 times larger.","**Equal-area** projections, such as Equal Earth, show sizes correctly but bend shapes. **Compromise** projections, such as Winkel tripel, keep all distortions moderate.",{key:"Choose a projection that fits the map’s purpose, and know which one you are looking at."}],
-      builder:["A flat map can keep true **area**, **shape** (of small areas), **distance** (from some points) or **direction** (from some points), but never all four everywhere. No map can be both conformal (true angles) and equal-area.",{table:[["Projection","Type","Keeps","Loses"],["Mercator (1569)","Conformal","Angles, local shapes","Areas, badly near poles"],["Gall–Peters (1855; 1973)","Equal-area","Areas","Shapes"],["Equal Earth (2018)","Equal-area","Areas","Some shape near edges"],["Robinson (1963), Winkel tripel (1921)","Compromise","Nothing exactly","A little of everything"]]},"Mercator’s area stretch at latitude φ is about 1 ÷ cos²φ: about 4× at 60°, 8.5× at 70° and 33× at 80°. Greenland (about 2.17 million km²) lies mostly between 60° and 80° N; Africa (about 30.4 million km²) lies within about 37° of the equator.","**Web Mercator** is the standard for online street maps because local shapes and angles stay close to true as you zoom in."],
-      pro:["Critics of Mercator world maps argue that enlarging high-latitude regions and shrinking tropical ones shapes perceptions of importance. In February 2026, the Assembly of the African Union endorsed the “Correct the Map of Africa” initiative, which promotes projections that show Africa’s true size, including Equal Earth. On September 4, 2026 the UN General Assembly adopted a resolution backing the same aim (A/80/L.104) by 164 votes to 1, with 6 abstentions; the United States cast the only vote against.","Cartographers broadly agree Mercator is a poor choice for world maps of size or data, but defend it for navigation and zoomable maps. Many also criticized Gall–Peters for heavy shape distortion; around 1990 leading North American cartographers, such as Arthur Robinson (“Rectangular world maps—no!”, 1990), argued against using any rectangular world map for general purposes. Equal Earth was designed by Šavrič, Patterson and Jenny (2018) as an equal-area alternative with more natural shapes. The National Geographic Society has used Winkel tripel since 1998.","Web Mercator uses spherical formulas on an ellipsoidal datum, so it is not strictly conformal; national mapping agencies warn against using it for precise measurement."]},
-     related:["map-elements-and-scale","thematic-maps","latitude-longitude"],
-     read:[{book:"hgeog", where:"Chapter 1 “Introduction to Geography”, section “Mapping the World”"}],
-     sources:[{t:"ICSM (Australia and New Zealand), Map projections", url:"https://www.icsm.gov.au/sites/default/files/projections.pdf"},{t:"Esri ArcGIS Pro documentation, Mercator", url:"https://doc.esri.com/en/arcgis-pro/latest/help/mapping/properties/mercator.html"},{t:"African Union, Press release 0118/2026 on the Correct the Map of Africa Initiative", url:"https://au.int/sites/default/files/pressreleases/46520-pr-Correct_the_map_PR_Final.pdf"},{t:"African Union, Assembly decision Assembly/AU/Dec.959(XXXIX), 14–February 15, 2026", url:"https://au.int/sites/default/files/decisions/46188-Assembly_Decisions_31_March_E.pdf"},{t:"UN Office of the Special Adviser on Africa, Victory for Africa as UN Votes on Resolution to “Correct the Map”", url:"https://www.un.org/osaa/fr/node/899"}],
-     checked:"2026-12"},
-    {id:"thematic-maps", title:"Thematic maps and how they mislead", aka:["choropleth","dot density map","dot map","proportional symbol map","isoline","contour line","isotherm","isobar","counts and rates","class breaks","John Snow"], tags:["geography","maps","data"],
-     summary:"Four main kinds of thematic map, the data each suits, and the counts-versus-rates trap.",
-     levels:{
-      starter:["A **thematic map** shows one topic across an area. Four kinds are common.",{list:["**Choropleth**: areas shaded by a value.","**Dot density**: one dot for a set number of things.","**Proportional symbol**: circles sized by a value at each place.","**Isoline**: lines joining equal values, such as contour lines."]},"The most common mistake is a choropleth of **counts**. A district with many people will usually have more cases of anything, so a count map mainly shows where people live. To compare risk, map a **rate**, such as cases per 1,000 people.",{key:"Choropleths should show rates or percentages. Counts belong on proportional symbol or dot maps."}],
-      builder:["**Rate per 1,000** = count ÷ population × 1,000. District A: 500 cases, 50,000 people = 10 per 1,000. District B: 200 cases, 5,000 people = 40 per 1,000. The count map and the rate map point to opposite districts.",{table:[["Data","Map type"],["Percentages or rates for areas","Choropleth"],["Counts at points (city populations)","Proportional symbols"],["Where things cluster","Dot density"],["Smoothly changing values (height, temperature)","Isolines"]]},"Other traps: large, empty areas catch the eye on choropleths; class breaks can make differences look large or small; rainbow palettes distort and are hard for color-blind readers. Use a sequential palette for low-to-high data.","Dr John Snow’s 1854 map of cholera deaths around the Broad Street pump in London is a famous dot map. It showed a cluster; his comparison of households supplied by two water companies was the stronger test of the cause."],
-      pro:["Choropleth classification methods include equal intervals, quantiles and natural breaks (Jenks). Each can tell a different story with the same data; good maps state the method and show the breaks.","Rates for small areas with few people can jump around by chance: one extra case in a village of 200 changes the rate a lot. Analysts may combine years, smooth the rates or show uncertainty.","Alternatives to choropleths include **cartograms**, which resize areas by a value such as population, so crowded countries appear large; they solve the empty-area problem but make shapes harder to recognize.","Data Literacy, Unit 4 covers misleading charts, color palettes and color-blind safe design in more depth."]},
-     related:["map-elements-and-scale","map-projections","misleading-charts"],
-     read:[{book:"hgeog", where:"Chapter 1 “Introduction to Geography”, section “Geographic Data Collection and Analysis”"}],
-     sources:[{t:"Dorrell and Henderson, 1.6 Geographic Data Collection and Analysis (LibreTexts)", url:"https://socialsci.libretexts.org/Bookshelves/Geography_(Human)/Introduction_to_Human_Geography_(Dorrell_and_Henderson)/01%3A_Introduction_to_Geography/1.06%3A_Geographic_Data_Collection_and_Analysis"}],
-     checked:"2026-12"},
-    {id:"remote-sensing-gps-gis", title:"Remote sensing, satellite positioning and GIS", aka:["remote sensing","satellite images","Landsat","Copernicus","GPS","GNSS","Galileo","GLONASS","BeiDou","trilateration","GIS","layers","overlay","georeferencing","QGIS","OpenStreetMap"], tags:["geography","maps","technology"],
-     summary:"How satellites photograph the Earth, how a phone finds its position, and how a GIS combines layers of data.",
-     levels:{
-      starter:["**Remote sensing** means collecting information about the Earth from a distance: from satellites, airplanes or drones. The Landsat satellites have photographed the Earth’s land since 1972, so geographers can see how places change.","**Satellite positioning** works because satellites send signals with the exact time and their position. A phone measures how long each signal took to arrive, works out its distance from several satellites, and calculates where it is. GPS (United States) is the best-known system; Galileo, GLONASS and BeiDou are others.","A **GIS** (geographic information system) stores data as **layers** for the same area, such as roads, rivers and homes, and combines them to answer questions.",{key:"Satellites send signals; your phone calculates its own position. Apps decide whether to store or share it."}],
-      builder:["Images are made of pixels. The ground size of one pixel is the **resolution**: with 30 m pixels, a house is smaller than one pixel. Infrared shows plant health; radar sees through clouds and at night. Images show the surface, not causes or ownership, so experts check them against **ground truth**.","Positioning uses distance = speed × time. A signal taking 0.068 s at 300,000 km/s means the satellite is about 20,400 km away. Four or more satellites give latitude, longitude, height and a clock correction. The GPS constellation is designed around at least 24 satellites, about 20,200 km up.",{table:[["GIS step","Example"],["Define the question","Where should a new clinic go?"],["Collect georeferenced layers","Homes, roads, clinics, flood zones"],["Overlay with rules","Far from clinics, near roads, outside flood zones"],["Check on the ground","Visit sites, consult communities"]]}],
-      pro:["Landsat 1, first called the Earth Resources Technology Satellite, launched on July 23, 1972, starting a continuous record of images of the Earth’s land from space that still continues. The European Union’s Copernicus Sentinel satellites and many national missions also provide free data.","Phone positioning combines satellite signals with Wi-Fi and mobile network data, especially indoors. Accuracy falls near tall buildings because of blocked and reflected signals.","GIS data come as **vector** layers (points, lines, polygons) or **raster** layers (grids of pixels, such as satellite images). Analysis depends on data quality: some places, such as informal settlements and remote areas, are mapped less, which can leave people out of planning. Volunteer projects such as the Humanitarian OpenStreetMap Team help fill gaps.","Location data raise questions of responsibility. Organizations that collect, sell or use people’s location data are responsible for that use, and laws differ by country. Digital Foundations, Unit 5 explains location privacy."]},
-     related:["latitude-longitude","thematic-maps","location-privacy"],
-     read:[{book:"hgeog", where:"Chapter 1 “Introduction to Geography”, section “Geographic Data Collection and Analysis”"}],
-     sources:[{t:"USGS, Landsat 1", url:"https://www.usgs.gov/landsat-missions/landsat-1"},{t:"GPS.gov, Space Segment", url:"https://www.gps.gov/systems/gps/space/"},{t:"Dorrell and Henderson, 1.6 Geographic Data Collection and Analysis (LibreTexts)", url:"https://socialsci.libretexts.org/Bookshelves/Geography_(Human)/Introduction_to_Human_Geography_(Dorrell_and_Henderson)/01%3A_Introduction_to_Geography/1.06%3A_Geographic_Data_Collection_and_Analysis"}],
-     checked:"2026-12"},
-    {id:"place-names-and-borders", title:"Place names, mental maps and borders on maps", aka:["toponym","endonym","exonym","UNGEGN","renaming","mental map","sketch map","Berlin Conference","colonial borders","disputed borders"], tags:["geography","maps","politics"],
-     summary:"How places get their names, who drew many of today’s borders, and how maps show disputed areas differently.",
-     levels:{
-      starter:["A place name is a **toponym**. The name used locally, in an official or well-established language of the area, is the **endonym** (Warszawa). Names in other languages are **exonyms** (Warsaw, Varsovie).","Names change: Bombay became Mumbai in 1995, Swaziland became Eswatini in 2018, and the UN began using Türkiye in 2022.","Many borders were drawn by governments far away. In Africa, colonial governments drew most of today’s borders, mostly in treaties among themselves.","Some borders are disputed, and maps made in different countries show them differently. Geographers describe these differences without taking sides.",{key:"Names and borders on maps are human choices. Check who made the map, where and when."}],
-      builder:["The **United Nations Group of Experts on Geographical Names (UNGEGN)** helps countries standardize names. Its definitions: an endonym is the name of a feature in an official or well-established language of the area; an exonym is a name used in a specific language for a feature outside the area where that language is spoken.","Everyone carries **mental maps**: inner pictures of places. Kevin Lynch’s *The Image of the City* (1960) found that people build them from paths, edges, districts, meeting points and landmarks. Sketch maps reveal how different people use and feel about places.","The **Berlin Conference** (November 15, 1884 to February 26, 1885) brought together 14 powers, mostly European, with no African rulers invited. It set rules for claiming territory; most borders were fixed in later treaties between colonial governments. After independence, the Organization of African Unity agreed in 1964 to keep the inherited borders."],
-      pro:["Responsibility for colonial borders is well documented: they were drawn by the governments of the colonial powers, often without the consent of the people living there. Similar cases include the 1916 Sykes–Picot Agreement between Britain and France on Ottoman lands, and the 1947 boundary between India and Pakistan drawn by a British commission.","For disputed areas, practice varies. Some countries require maps published there to show their official claims. UN maps carry a note that boundaries and names shown do not imply official endorsement. Google’s help pages say disputed boundaries appear as dashed gray lines; a 2020 news report found that in countries with a local version, some boundaries followed local law, so one border looked different by country of viewing.","A neutral description names the parties, what each shows or claims, and the date, and compares maps from several publishers. It does not decide the dispute."]},
-     related:["place-and-region","map-elements-and-scale","territory-and-boundaries"],
-     read:[{book:"hgeog", where:"Chapter 8 “Political Geography”"}],
-     sources:[{t:"UNGEGN Media Kit 11: Exonyms and endonyms", url:"https://unstats.un.org/unsd/geoinfo/ungegn/docs/Media-Kit/Media_Kit_11.pdf"},{t:"Google Maps Help, Understand country borders and names", url:"https://support.google.com/maps/answer/3145721?hl=en"},{t:"Organization of African Unity, AHG/Res. 16(I), Border disputes among African states (Cairo, July 1964)", url:"https://www.au.int/web/sites/default/files/decisions/9514-1964_ahg_res_1-24_i_e.pdf"}],
-     checked:"2026-12"},
-    {id:"date-line-and-world-time", title:"World time and the International Date Line", aka:["International Date Line","date line","UTC offset","15 degrees per hour","Kiribati 1995","Samoa 2011","standard time"], tags:["geography","time"],
-     summary:"Why clock times differ by longitude, how to convert between zones through UTC, and why the date changes at the date line.",
-     levels:{
-      starter:["The Earth turns 360° in about 24 hours, so 15° of longitude each hour. Places to the east see the sun first, so their clocks are ahead.","Time zones give a region one shared clock time, described by its offset from **UTC**. Nairobi is UTC+3; Lima is UTC−5. To convert, go through UTC: 14:00 in Nairobi is 11:00 UTC, which is 06:00 in Lima.","The **International Date Line** runs roughly along 180° longitude in the Pacific. Crossing it going west, the date moves forward a day; going east, it moves back a day.",{key:"Convert times through UTC, and change the date when you cross the date line."}],
-      builder:["Time zones follow borders, not exact 15° strips. China uses one zone (UTC+8) across about 60° of longitude. India uses UTC+5:30, Nepal UTC+5:45. Many places use daylight saving time, on different dates, so differences between cities can change during the year.","The date line bends around island countries, and no international treaty fixes it; it follows the choices of nearby countries.",{table:[["Event","Change"],["Kiribati, end of 1994","Eastern islands skipped Saturday, December 31, 1994"],["Samoa and Tokelau, end of 2011","Skipped Friday, December 30, 2011 to align with Australia and New Zealand"]]},"A flight from Seoul (UTC+9) at 21:00 Monday, 8 hours east to Honolulu (UTC−10), lands at 10:00 Monday local time."],
-      pro:["Standard time spread with railways and the telegraph in the nineteenth century. The 1884 International Meridian Conference chose Greenwich as the prime meridian and proposed a universal day, but it did not define the date line’s course where it crosses land or island groups.","Kiribati’s Line Islands use UTC+14, among the first places to start each day. Samoa (UTC+13) and American Samoa (UTC−11) show the same clock time on different dates.","Digital Foundations, Unit 11 covers UTC, offsets and daylight saving for scheduling meetings; the codex entry on time zones there gives the practical rules."]},
-     related:["time-zones","latitude-longitude"],
-     read:[{book:"hgeog", where:"Chapter 1 “Introduction to Geography”, section “Where in the World Am I?”"}],
-     sources:[{t:"R. H. van Gent, Recent adjustments to the International Date Line", url:"https://webspace.science.uu.nl/~gent0113/idl/idl_recent.htm"},{t:"timeanddate.com, Nepal Time (NPT)", url:"https://www.timeanddate.com/time/zones/npt"}],
-     checked:"2026-12"}
+   {id:"international-relations-field", title:"International Relations (the field)", aka:["IR","international politics","world politics","global politics"], tags:["international relations","foundations"],
+    summary:"The study of relations across borders, between states and many other actors: conflict and cooperation, power, wealth, rules and rights.",
+    levels:{
+     starter:[
+      "**International Relations** (IR) is the study of how countries and other groups deal with each other across borders. It asks why wars start and end, why countries cooperate, who gains from trade, and how shared problems such as disease or climate change are handled.",
+      "Textbooks often write the field with capital letters (International Relations) and the thing it studies in small letters (international relations). The relations themselves are all around you: the parts of your phone, the format of your passport, the price of fuel and much of the news depend on agreements, conflicts and power between states.",
+      "IR isn’t only about governments. It also studies international organizations such as the UN, campaign groups, companies, armed groups, cities and individuals.",
+      {key:"IR is the study of relations across borders: who does what to whom, why, and with what results."}
+     ],
+     builder:[
+      "IR asks two kinds of question. **Explaining** questions ask what happened and why (why did these states sign a treaty?). **Normative** questions ask what should happen (should rich countries cancel poor countries’ debts?). Good work says which kind it is doing.",
+      {table:[["Main area","Examples of questions"],["Security","Why do wars start? How do arms races end?"],["International political economy","Who gains from trade? Why do debt crises happen?"],["Global governance","How do the UN and regional bodies work?"],["Rights and justice","Who protects human rights, and how?"],["Global challenges","Climate, health, migration, technology"]]},
+      "IR draws on history, law, economics, sociology, geography and philosophy. Inside political science it is next to comparative politics, which compares what happens *inside* countries. The two overlap, because domestic politics shapes foreign policy and the outside world shapes domestic politics.",
+      "The standard founding story dates the university field to 1919, when the University College of Wales, Aberystwyth, founded a Department of International Politics and the Woodrow Wilson Chair, funded by David Davies and his sisters Gwendoline and Margaret in memory of students killed in the First World War. Its first professor was Alfred Zimmern.",
+      "IR uses many methods: historical case studies built from archives and memoirs, statistics on wars, trade or votes at the UN, interviews with officials, analysis of speeches and documents, and simple game models of bargaining. Its big theories (Unit 22) work like lenses: each brings some features of world politics into focus and blurs others."
+     ],
+     pro:[
+      "Historians of the discipline treat the 1919 story as a useful date, not a full account. Benjamin de Carvalho, Halvard Leira and John M. Hobson (“The Big Bangs of IR”, *Millennium*, 2011) argue that 1919, like 1648, works as a founding myth that hides continuity with earlier thinking and with imperial concerns.",
+      "Robert Vitalis (*White World Order, Black Power Politics*, 2015) shows that much early US scholarship on world politics centered on empire and “race development”: the *Journal of Race Development* (founded 1910) was renamed the *Journal of International Relations* in 1919 and merged into the new *Foreign Affairs* in 1922. Scholars at Howard University, among them Alain Locke, Rayford Logan, Ralph Bunche and Merze Tate, challenged that thinking and were long written out of disciplinary histories.",
+      "Thinking about relations between political communities is far older and more global: the Amarna letters (14th century BCE), Thucydides (5th century BCE), the *Arthashastra* traditionally linked to Kautilya (date debated), Ibn Khaldun’s *Muqaddimah* (1377) and Chinese thought on order between rulers. Jeremy Bentham coined the word “international” in 1780 (published 1789).",
+      "The **Global IR** agenda, associated with Amitav Acharya’s 2014 presidential address to the International Studies Association, asks the field to draw on histories and ideas from all regions ({{global-ir}}). Debates about the field’s “great debates” (idealism versus realism, then later ones) are themselves contested: some historians argue the first great debate was partly constructed after the fact.",
+      "The E-IR textbook’s line is a good working motto: IR doesn’t describe events; it seeks to understand them."
+     ]
+    },
+    related:["the-state","anarchy-ir","levels-of-analysis","modern-international-system","global-ir","ir-theory"],
+    read:[{book:"eir", where:"“Getting Started”"}],
+    sources:[{t:"Aberystwyth University: International Politics centenary timeline of events", url:"https://www.aber.ac.uk/en/interpol/about/centenary/interpollegacy/timelineofevents/"},{t:"E-International Relations: International Relations (ed. Stephen McGlinchey)", url:"https://www.e-ir.org/p/international-relations"},{t:"Carvalho, Leira and Hobson, “The Big Bangs of IR”, Millennium 39(3), 2011 (DOI)", url:"https://doi.org/10.1177/0305829811401459"}],
+    checked:"2026-11"},
+
+   {id:"the-state", title:"The state", aka:["country","state","Montevideo criteria","recognition"], tags:["international relations","states"],
+    summary:"A political organization with a permanent population, a defined territory, a government and the capacity to deal with other states; recognition by others is debated.",
+    levels:{
+     starter:[
+      "In IR a **state** means a country: a political organization with people, land, a government and independence. It isn’t the same as the government, which is the group of people running the state at a given moment. Governments change; the state continues, keeping its treaties and debts.",
+      "The best-known legal checklist comes from the **Montevideo Convention** (1933). It says a state should have a permanent population, a defined territory, a government and the capacity to enter into relations with other states.",
+      "Notice what isn’t required: a minimum size, wealth, democracy, a particular religion or UN membership.",
+      "Recognition is when other states formally accept a state as a state. The Montevideo Convention says a state’s existence doesn’t depend on recognition, but in practice a state that nobody recognizes finds it very hard to trade, travel or join organizations.",
+      {key:"State = population + territory + government + independence. Recognition is debated, but it matters in practice."}
+     ],
+     builder:[
+      {table:[["Montevideo criterion","What it means in practice"],["Permanent population","People living there long-term; no minimum size"],["Defined territory","Land the state controls; some borders may be disputed"],["Government","Effective authority that keeps order and runs services"],["Capacity to enter into relations","Independence: making its own treaties and deals"]]},
+      "**Recognition** has two classic theories. The **declaratory** view (Montevideo, Article 3) says statehood is a fact; recognition only acknowledges it. The **constitutive** view says recognition creates statehood in the eyes of other states. Most lawyers lean declaratory; practice gives recognition great weight, because without it an entity usually can’t join the UN, borrow from international banks or have its passports accepted.",
+      "UN membership is the clearest form of collective acceptance. Under Article 4 of the UN Charter, the General Assembly admits a state on the recommendation of the Security Council, where a permanent member’s veto can block it.",
+      "Max Weber’s sociological definition ({{max-weber}}), from a 1919 lecture, adds another angle: a state is a community that successfully claims the monopoly of the legitimate use of physical force within a territory. When that claim weakens, IR scholars speak of fragile states.",
+      "States differ enormously, from Pacific island states with fewer than 20,000 people to India and China with over a billion each, yet all are legally equal: each has one vote in the UN General Assembly. Size, wealth and military strength shape what a state can do, not whether it is a state."
+     ],
+     pro:[
+      "The Montevideo Convention on the Rights and Duties of States was signed on December 26, 1933, at the Seventh International Conference of American States. Only states of the Americas are parties, but its Article 1 is widely quoted as reflecting customary international law. Other provisions matter too: Article 3 (existence independent of recognition), Article 6 (recognition is “unconditional and irrevocable”) and Article 8 (“No state has the right to intervene in the internal or external affairs of another”).",
+      "Textbooks phrase the criteria differently. OpenStax’s *Introduction to Political Science* (section 14.2) lists land with boundaries, a government, a population that willingly gives its allegiance, and recognition as an equal among states. That list mixes legal and political ideas; compare it with Montevideo.",
+      "Practice has added conditions the convention doesn’t contain. When Yugoslavia and the Soviet Union broke up in 1991, the European Community issued guidelines making recognition depend on commitments to democracy, minority rights and existing borders. And the case of Manchukuo (1932) shows the reverse principle: collective non-recognition of an entity created by force, which later became a widely accepted rule.",
+      "Recognition of **states** differs from recognition of **governments**. When a government takes power unconstitutionally, other states may keep recognizing the state while hesitating over the new government, which affects who can sit in the UN, access the state’s money abroad or sign treaties in its name.",
+      "A few entities are today recognized by some states and not others. Their status is politically contested; analysis should describe positions and dates neutrally."
+     ]
+    },
+    related:["sovereignty","modern-international-system","international-relations-field","united-nations","international-law"],
+    read:[{book:"ospol", where:"Chapter 14, section 14.2 “Understanding the Different Types of Actors in the International System”"}],
+    sources:[{t:"Montevideo Convention on the Rights and Duties of States (1933), Avalon Project, Yale Law School", url:"https://avalon.law.yale.edu/20th_century/intam03.asp"},{t:"United Nations Charter, full text", url:"https://www.un.org/en/about-us/un-charter/full-text"}],
+    checked:"2026-11"},
+
+   {id:"sovereignty", title:"Sovereignty", aka:["Westphalian sovereignty","sovereign equality","non-interference","Peace of Westphalia"], tags:["international relations","states"],
+    summary:"Final authority inside a territory and independence from any higher authority outside it; the central rule of the state system, and often bent.",
+    levels:{
+     starter:[
+      "Think of your home: inside, you decide the rules; outside, no one is your boss, and you don’t walk into your neighbors’ homes. **Sovereignty** is that idea for states.",
+      "**Internal sovereignty** is a state’s final authority over its own territory: its laws apply and its courts decide. **External sovereignty** is independence: no other state or body ranks above it, and all states are legally equal, whatever their size.",
+      "The rule that states shouldn’t interfere in each other’s internal affairs is often called **Westphalian sovereignty**, after the Peace of Westphalia of 1648.",
+      "The UN Charter is built on it: the UN “is based on the principle of the sovereign equality of all its Members” (Article 2(1)).",
+      {key:"Sovereignty: the final say at home, and no boss abroad."}
+     ],
+     builder:[
+      "The French jurist Jean Bodin gave an early systematic account of sovereignty in *Six Books of the Commonwealth* (1576). Later, sovereignty came to belong to states and, in democratic thought, to peoples.",
+      "The UN Charter writes sovereignty into its principles: sovereign equality (Article 2(1)), no threat or use of force against other states’ territorial integrity or political independence (Article 2(4)) and no UN intervention in matters “essentially within the domestic jurisdiction” of a state, except Security Council enforcement measures (Article 2(7)).",
+      "The standard story says the Peace of Westphalia (1648), signed in Münster and Osnabrück, ended the Thirty Years’ War and the Eighty Years’ War and created a system of sovereign, equal states. Many historians call this the **Westphalian myth**: the Holy Roman Empire continued until 1806; the treaties gave France and Sweden rights as guarantors inside the Empire; and the principle that rulers choose their territory’s religion dates from 1555. Sovereign statehood developed gradually.",
+      "Stephen Krasner’s *Sovereignty: Organized Hypocrisy* (1999) shows that powerful states often intervene in weaker ones, and that states regularly trade away control through treaties and loans.",
+      "States can also choose to share or pool sovereignty. Members of the European Union make joint decisions in many areas, and members of the World Trade Organization accept its dispute rulings. Lawyers often describe such choices as exercises of sovereignty rather than losses of it, because the state consented and can, in principle, leave."
+     ],
+     pro:[
+      "Krasner distinguishes four meanings: **domestic sovereignty** (the organization and effectiveness of authority inside a state), **interdependence sovereignty** (control over flows across borders, such as goods, money, people and pollution), **international legal sovereignty** (recognition as a juridically independent equal) and **Westphalian sovereignty** (the exclusion of external actors from domestic authority structures). A state can have one without the others: a weak state may be fully recognized yet unable to control its territory.",
+      "Andreas Osiander’s “Sovereignty, International Relations, and the Westphalian Myth” (*International Organization*, 2001) is the classic critique of 1648 as the birth of sovereignty. Britannica’s account likewise presents the “foundation of the modern state system” as something some scholars credit the treaties with, rather than settled fact.",
+      "Since the 1990s, sovereignty has been reinterpreted as carrying responsibilities. The 2005 World Summit endorsed the Responsibility to Protect: states must protect their populations from genocide, war crimes, ethnic cleansing and crimes against humanity, and the international community may act through the Security Council when a state manifestly fails ({{responsibility-to-protect}}).",
+      "For most of the world, sovereignty arrived through decolonization. Robert Jackson, in *Quasi-States* (1990), argued that many new states gained legal independence without strong internal control; critics, including postcolonial scholars, reply that the label overlooks how colonial rule and the world economy produced those weaknesses. Others note that many new states valued non-interference especially highly, as protection against former colonial powers, which is one reason the principle remains strongly defended in the Global South."
+     ]
+    },
+    related:["the-state","anarchy-ir","modern-international-system","responsibility-to-protect","international-law"],
+    read:[{book:"ospol", where:"Chapter 14, section 14.3 “Sovereignty and Anarchy”"},{book:"eir", where:"Chapter 1 “The Making of the Modern World”"}],
+    sources:[{t:"United Nations Charter, full text", url:"https://www.un.org/en/about-us/un-charter/full-text"},{t:"Britannica: Peace of Westphalia", url:"https://www.britannica.com/event/Peace-of-Westphalia"},{t:"Osiander, “Sovereignty, International Relations, and the Westphalian Myth”, International Organization 55(2), 2001 (DOI)", url:"https://doi.org/10.1162/00208180151140577"}],
+    checked:"2026-11"},
+
+   {id:"anarchy-ir", title:"Anarchy in IR", aka:["international anarchy","anarchy","no world government"], tags:["international relations","concepts"],
+    summary:"The absence of any central authority above states. It describes the structure of the system, not chaos.",
+    levels:{
+     starter:[
+      "In everyday speech “anarchy” means chaos. In IR it has a narrower meaning: **there is no government above states**. No world government makes laws for all countries, no world police arrests a state that breaks a treaty, and no court can force every state to appear.",
+      "Picture a street with no police or mayor. Most neighbors still keep their promises, make agreements and get along, because they’ll live side by side for years. But each family also has to look after its own safety, and the biggest households have the most say.",
+      "Inside a country there is **hierarchy**: a government above everyone. Between countries there is anarchy. Yet planes land safely in foreign airports and letters cross borders every day, because states make rules together and mostly keep them.",
+      {key:"Anarchy = no ruler above states. It doesn’t mean no rules or no order."}
+     ],
+     builder:[
+      "Because no one stands above them, states must in the end rely on themselves for security, a condition realists call **self-help**. This can produce a **security dilemma**: one state’s defensive build-up looks threatening to its neighbor, which builds up too, leaving both less safe ({{realism}}).",
+      "But anarchy coexists with a lot of order. Order comes from:",
+      {list:["**diplomacy**, protected by the Vienna Convention on Diplomatic Relations (1961);","**treaties and international law**, which, in Louis Henkin’s words, almost all nations observe almost all of the time;","**organizations** such as the UN and regional bodies;","**reciprocity and reputation**, since cheaters lose partners;","**norms and habits**, such as the inviolability of embassies."]},
+      "Different theories read anarchy differently. Realists stress danger and competition; liberals stress how institutions reduce uncertainty; constructivists, following Alexander Wendt’s 1992 article, argue that “anarchy is what states make of it”: the same structure can hold enemies, rivals or friends ({{constructivism}}). The English School speaks of an “anarchical society” with shared rules ({{english-school}}).",
+      "The neighborhood analogy has limits. There are only about two hundred states, not millions of people; they differ in size far more than households do; and they can rarely be wiped out entirely. Those differences are one reason scholars argue about how dangerous international anarchy really is."
+     ],
+     pro:[
+      "The term comes from the Greek *anarchia*, “without a ruler”. Its use as the defining feature of the international system was sharpened by Kenneth Waltz: in *Theory of International Politics* (1979) he contrasted the **hierarchic** ordering of domestic politics with the **anarchic** ordering of international politics, and argued that anarchy pushes states to balance power and look to their relative position.",
+      "Definitions in textbooks vary. OpenStax’s *Introduction to Political Science* (section 14.3) describes anarchy as a lack of “a general sense of order” as well as of overarching authority; most IR scholarship separates the two, treating anarchy as the absence of a central authority and leaving the amount of order as an open question.",
+      "Critics question how “anarchic” the system really is. Some point to hierarchies within anarchy: empires and spheres of influence, alliance leaders, and the special powers of the Security Council’s permanent members. Others, from postcolonial perspectives, note that for much of history European states treated each other as equals under anarchy while ruling colonies through hierarchy, so the image of a world of equal sovereign units fits only part of the past.",
+      "A useful habit: when someone argues “because of anarchy, X must happen”, ask which other factors (power, institutions, identities, domestic politics) the argument relies on without saying so."
+     ]
+    },
+    related:["sovereignty","realism","constructivism","english-school","international-law","non-state-actors"],
+    read:[{book:"ospol", where:"Chapter 14, section 14.3 “Sovereignty and Anarchy”"}],
+    sources:[{t:"OpenStax, Introduction to Political Science, 14.3 Sovereignty and Anarchy", url:"https://openstax.org/books/introduction-political-science/pages/14-3-sovereignty-and-anarchy"},{t:"United Nations Charter, full text", url:"https://www.un.org/en/about-us/un-charter/full-text"}],
+    checked:"2026-11"},
+
+   {id:"non-state-actors", title:"Non-state actors", aka:["IGOs","NGOs","multinational corporations","armed groups","city diplomacy","transnational actors"], tags:["international relations","actors"],
+    summary:"The actors besides states that shape world politics: intergovernmental organizations, NGOs, companies, armed groups, cities and individuals.",
+    levels:{
+     starter:[
+      "States are the main players in IR, but they aren’t alone on the stage.",
+      {list:[
+        "**Intergovernmental organizations (IGOs)** are made of states: the UN, the African Union, ASEAN, the World Health Organization.",
+        "**Non-governmental organizations (NGOs)** are private, not-for-profit groups: the Red Cross, Amnesty International, Médecins Sans Frontières.",
+        "**Multinational corporations** are companies operating in several countries.",
+        "**Non-state armed groups** fight outside state armies: rebels, militias, some criminal and terrorist groups.",
+        "**Cities and individuals** act across borders too: mayors on climate, campaigners, leaders, ordinary people online."
+      ]},
+      "Strictly, IGOs are made of states rather than being “non-state”; textbooks group them with the others because they are actors besides individual states.",
+      {key:"One world, many actors: states remain central, but many others shape the rules and the news."}
+     ],
+     builder:[
+      {table:[["Actor","Members or owners","What it can do"],["IGO","States","Set standards, host talks, gather data, deploy missions"],["NGO","Private people and groups","Deliver aid, monitor rights, campaign for treaties"],["Multinational corporation","Shareholders","Invest, employ, lobby, move money and goods"],["Non-state armed group","Fighters","Control territory, fight, negotiate peace"],["Cities","Local governments","City diplomacy, climate networks such as C40"]]},
+      "IGOs are older than many people think: the Central Commission for Navigation on the Rhine (1815), the International Telegraph Union (1865, today’s ITU) and the Universal Postal Union (1874).",
+      "NGOs can change law. The International Campaign to Ban Landmines, launched by six NGOs in 1992, worked with supportive governments to produce the Mine Ban Treaty, signed in Ottawa in 1997 and in force from March 1, 1999; the campaign and Jody Williams won the 1997 Nobel Peace Prize.",
+      "Companies have long shaped world politics; the English East India Company, chartered in 1600, came to rule much of South Asia with its own army.",
+      "To analyze any actor, ask four questions: Who are its members or owners? What resources does it have (money, expertise, legitimacy, numbers, the capacity for violence)? To whom is it accountable? And in which arenas does it act: the UN, markets, the media, the battlefield?"
+     ],
+     pro:[
+      "Scholars debate how much non-state actors matter relative to states. Realists argue they mostly operate within limits set by powerful states; liberal and constructivist scholars show NGOs and transnational networks changing norms, framing issues and supplying information that states rely on. Carmen Gebhard’s E-IR chapter describes a shift from an “inter-national” to a “trans-national” view of the world.",
+      "IGOs have a double nature: they are instruments of their members, especially the powerful ones that fund them and shape their rules, and they are also bureaucracies with their own expertise and some autonomy.",
+      "Non-state armed groups raise hard questions for international law. International humanitarian law binds parties to armed conflicts, including such groups, and the ICRC engages with them to reach civilians and detainees, which doesn’t imply approval or recognition. Peace processes often depend on them, as with the 2016 agreement between Colombia’s government and the FARC.",
+      "Watch definitions: “NGO” sometimes covers business associations and religious bodies; some groups called NGOs are in fact created or funded by governments (sometimes nicknamed GONGOs). When assessing an organization’s influence, ask who funds it, whom it represents and to whom it is accountable.",
+      "Data on actors change quickly: the number of IGOs and NGOs, or companies’ size relative to states’ economies, depends heavily on definitions. Quote such figures only with a named source and year."
+     ]
+    },
+    related:["anarchy-ir","the-state","international-relations-field","united-nations","regional-organizations"],
+    read:[{book:"eir", where:"Chapter 3 “One World, Many Actors”"},{book:"eir", where:"Chapter 7 “Global Civil Society”"}],
+    sources:[{t:"E-International Relations: “Introducing International Relations: One World, Many Actors” (Carmen Gebhard)", url:"https://www.e-ir.org/p/one-world-many-actors"},{t:"OpenStax, Introduction to Political Science, 14.2 Understanding the Different Types of Actors in the International System", url:"https://openstax.org/books/introduction-political-science/pages/14-2-understanding-the-different-types-of-actors-in-the-international-system"}],
+    checked:"2026-11"},
+
+   {id:"levels-of-analysis", title:"Levels of analysis", aka:["individual, state and system levels","Waltz’s three images","level-of-analysis problem"], tags:["international relations","method"],
+    summary:"Explaining an event at different scales: the individual, the state and the international system (sometimes also the group).",
+    levels:{
+     starter:[
+      "A satellite photo, a street photo and a close-up of a face can all show the same city. **Levels of analysis** do the same for world events: they let you explain one event at different scales.",
+      {list:["**Individual:** the leaders and decision-makers: their beliefs, personalities and mistakes.","**State:** what happens inside the country: its type of government, elections, economy, identity and agencies.","**System:** the relations between states: how power is spread, alliances, the lack of a world government."]},
+      "People often argue past each other because they are looking at different levels. One blames a reckless leader; another blames a dictatorship; a third says rising powers always clash. Each may be partly right.",
+      {key:"Ask: which level is this explanation using, and what would another level add?"}
+     ],
+     builder:[
+      "Kenneth Waltz, in *Man, the State, and War* (1959), sorted explanations of war into three **images**: human nature and individuals (first), the internal structure of states (second) and international anarchy (third). He argued the first two help explain particular wars, while the third explains why war is always possible ({{kenneth-waltz}}).",
+      "J. David Singer’s article “The Level-of-Analysis Problem in International Relations” (*World Politics*, 1961) compared the **international system** and the **national state** as levels. The system view is comprehensive but tends to treat states as alike; the state view is detailed but tends to exaggerate their differences. Analysts should choose a level for the question and be explicit when they shift.",
+      {table:[["Event","Individual","State","System"],["1914","Leaders’ misjudgments; Germany’s “blank check”","Austria-Hungary’s fear of nationalism; rigid war plans","Two alliance blocs; rising German power"],["Cuba 1962","Kennedy’s and Khrushchev’s choices","Domestic pressure; agencies’ routines","Bipolar rivalry; nuclear deterrence"],["Montreal Protocol 1987","Scientists’ warnings; Tolba’s push at UNEP","US industry accepts limits; public worry","Leading power pushes; few producer states; a fund for poorer states"]]},
+      "A practical method: write the event at the top of a page, draw three columns, and put each proposed cause in the column for its level. Gaps show where you need more evidence; a crowded column may show that one level dominates, or that your sources only look at one level. Then ask how the levels interact: leaders act within the constraints of their states, and states within the system."
+     ],
+     pro:[
+      "Textbooks vary in how many levels they use. OpenStax (section 14.4) uses three; Carmen Gebhard’s E-IR chapter uses four (system, state, group, individual), illustrated with the 2008 financial crisis. Foreign policy analysis adds bureaucratic and small-group levels; Graham Allison’s *Essence of Decision* (1971) read the Cuban Missile Crisis through rational-actor, organizational-process and governmental-politics models.",
+      "Levels are not theories. Theories make claims about which level carries most causal weight: Waltz’s neorealism is systemic; democratic peace arguments work largely at the state level; studies of misperception (for example Robert Jervis’s *Perception and Misperception in International Politics*, 1976) work at the individual level.",
+      "Critics argue that the levels picture, with its neat nested rings, can hide connections that cross scales. Feminist scholars such as Cynthia Enloe show how the personal and everyday sustain international politics; postcolonial scholars show how a focus on great-power systems leaves out colonized peoples. Gebhard also notes the contrast between seeing IR as an *arena* of levels and as a web of *processes*.",
+      "Historians’ debates map onto the levels: Fritz Fischer stressed German leaders’ aims in 1914, while Christopher Clark’s *The Sleepwalkers* (2012) spread responsibility across the powers. The levels organize such debates rather than settle them.",
+      "Finally, beware “level slippage” in your own writing: an argument that starts by explaining one leader’s decision and ends by claiming a law of the whole system has changed its question halfway through."
+     ]
+    },
+    related:["kenneth-waltz","realism","neorealism","causes-of-war","international-relations-field","cold-war"],
+    read:[{book:"ospol", where:"Chapter 14, section 14.4 “Using Levels of Analysis to Understand Conflict”"},{book:"eir", where:"Chapter 3 “One World, Many Actors”"}],
+    sources:[{t:"Singer, “The Level-of-Analysis Problem in International Relations”, World Politics 14(1), 1961 (DOI)", url:"https://doi.org/10.2307/2009557"},{t:"OpenStax, Introduction to Political Science, 14.4 Using Levels of Analysis to Understand Conflict", url:"https://openstax.org/books/introduction-political-science/pages/14-4-using-levels-of-analysis-to-understand-conflict"},{t:"Office of the Historian (US Department of State): The Cuban Missile Crisis, October 1962", url:"https://history.state.gov/milestones/1961-1968/cuban-missile-crisis"}],
+    checked:"2026-12"},
+
+   {id:"modern-international-system", title:"The modern international system", aka:["state system","Westphalian system","Concert of Europe","polarity"], tags:["international relations","history"],
+    summary:"How a world of empires became a world of nearly 200 sovereign states, and how power has been spread among them: multipolar, bipolar, unipolar.",
+    levels:{
+     starter:[
+      "For most of history the world was a patchwork of empires, kingdoms, city-states and peoples outside any state. Empires such as the Ottoman, the Mughal, the successive Chinese dynasties, Mali and the Inca ruled many peoples unequally.",
+      "Europe’s system of sovereign states grew gradually and then spread across the world, first through conquest and colonial rule and then through decolonization, as colonized peoples used the idea of sovereignty to win independence.",
+      "The UN started in 1945 with 51 members. It had 193 as of December 2026; the latest, South Sudan, joined in 2011.",
+      "**Polarity** describes how many leading powers there are: several (**multipolar**, Europe before 1914), two (**bipolar**, the Cold War) or one (**unipolar**, as many described the 1990s).",
+      {key:"From empires to nearly 200 states in a few centuries, with most of the growth after 1945."}
+     ],
+     builder:[
+      {table:[["Period","Key features"],["Before 1800s","Empires and regional orders, such as the East Asian tributary system and Indian Ocean trade"],["1815–1914","Concert of Europe; European empires expand (Berlin Conference 1884–1885); independence in the Americas (Haiti 1804, Spanish America 1810s–20s)"],["1914–1945","Two world wars; four empires collapse; League of Nations (1920); UN Charter (1945)"],["1945–1991","Decolonization; Bandung (1955); Cold War bipolarity"],["1991–","Unipolar moment; globalization; debates about multipolarity"]]},
+      "UN membership tells the story in numbers (UN figures): 51 in 1945, 76 in 1955, 99 in 1960, 127 in 1970, 154 in 1980, 159 in 1990, 179 in 1992, 189 in 2000 and 193 in 2011.",
+      "The **Concert of Europe** (after the Congress of Vienna, 1814–1815) was an early experiment in great powers managing crises together. The League of Nations and then the UN tried to make such management global and lasting.",
+      "Empires fell in clusters. The First World War ended the German, Austro-Hungarian, Russian and Ottoman empires (the Ottoman sultanate was abolished in 1922), and China’s Qing dynasty had fallen in 1912. After the Second World War, the British, French, Dutch, Belgian and Portuguese empires largely ended over the following three decades, mostly through decolonization (a few small territories stayed under their rule longer)."
+     ],
+     pro:[
+      "Accounts of the system’s expansion differ. The English School story (Hedley Bull and Adam Watson, *The Expansion of International Society*, 1984) describes European international society widening to include others. Critics argue this underplays coercion, colonial violence and the agency of non-Europeans, who reshaped the rules: Japan proposed racial equality at the 1919 peace conference; Bandung (1955) and the Non-Aligned Movement asserted new principles; newly independent states used the UN General Assembly against colonialism.",
+      "Polarity is a central variable in neorealism. Waltz argued bipolar systems are more stable than multipolar ones because responsibility and threats are clearer. The long absence of direct war between the superpowers (1947–1991), often called the “Long Peace” after John Lewis Gaddis, is cited for this view; critics note the many “hot” proxy wars in the Global South and the role of nuclear weapons.",
+      "Measuring polarity today is contested: it depends on what counts as power (military, economic, technological, alliances, soft power) and how gaps are judged. Positions range from continued US unipolarity to US–China bipolarity to multipolarity; Amitav Acharya’s “multiplex world” rejects the single-axis picture. Treat confident claims about today’s polarity as arguments to be weighed.",
+      "After 1919 the League of Nations’ **mandate system** placed former German colonies and Ottoman territories under the rule of victorious powers, supervised by the League, and graded by how soon they were thought ready for self-government. Critics then and now saw it as colonialism under a new name; supporters saw the first international oversight of colonial rule."
+     ]
+    },
+    related:["decolonization","cold-war","sovereignty","the-state","english-school","united-nations"],
+    read:[{book:"eir", where:"Chapter 1 “The Making of the Modern World”"}],
+    sources:[{t:"United Nations: Growth in United Nations membership", url:"https://www.un.org/en/about-us/growth-in-un-membership"},{t:"Britannica: Peace of Westphalia", url:"https://www.britannica.com/event/Peace-of-Westphalia"}],
+    checked:"2026-12"},
+
+   {id:"decolonization", title:"Decolonization", aka:["decolonization","independence movements","Bandung Conference","Non-Aligned Movement"], tags:["international relations","history"],
+    summary:"The process by which colonies became independent states, mostly from the 1940s to the 1970s, reshaping the UN and world politics.",
+    levels:{
+     starter:[
+      "**Decolonization** is how colonies became independent states. Colonialism meant rule by a foreign power, usually with economic exploitation and claims that the colonized were inferior.",
+      "It came in waves. In the Americas, independence came from 1776 (the United States), 1804 (Haiti) and the 1810s–1820s (most of Spanish America and Brazil). In Asia, a wave came in the late 1940s; in Africa, mainly from the late 1950s, with 1960 called “the Year of Africa”; in the Caribbean and the Pacific, mostly from the 1960s to the 1980s.",
+      "The UN says more than 80 former colonies have gained independence since 1945. It still lists 17 Non-Self-Governing Territories.",
+      {key:"Decolonization turned a world of empires into a world of many sovereign states, mostly within one lifetime."}
+     ],
+     builder:[
+      {table:[["Region","Examples"],["South and Southeast Asia","Philippines 1946; India and Pakistan 1947; Burma, Sri Lanka 1948; Indonesia declared 1945, accepted by the Dutch 1949"],["Africa","Ghana 1957; 16 African states joined the UN in 1960; Algeria 1962; Angola, Mozambique 1975; Zimbabwe 1980; Namibia 1990"],["Caribbean","Jamaica, Trinidad and Tobago 1962"],["Pacific","Samoa 1962; Fiji 1970; Papua New Guinea 1975; Vanuatu 1980"]]},
+      "Paths differed: negotiation in some places, long wars of independence in others (Indonesia, Algeria, Angola, Mozambique), and violent partition in South Asia in 1947. Methods ranged from Gandhi’s non-violent resistance to armed liberation struggles, and many leaders knew each other through student networks, pan-African congresses and the UN itself.",
+      "In 1960 the UN General Assembly adopted the Declaration on the Granting of Independence to Colonial Countries and Peoples (resolution 1514), affirming the right of all peoples to self-determination.",
+      "At Bandung, Indonesia, in April 1955, 29 Asian and African governments called for cooperation, human rights and self-determination, an end to racial discrimination and peaceful coexistence. The Non-Aligned Movement followed in 1961 (first summit in Belgrade).",
+      "The UN also supervised **trust territories**, mostly former League of Nations mandates, through its Trusteeship Council. The last of them, Palau, became independent in 1994, and the Council then suspended its operations."
+     ],
+     pro:[
+      "Most new states kept colonial borders. The Organisation of African Unity’s 1964 Cairo resolution committed members to respect the borders existing at independence, a version of the legal principle *uti possidetis*. Supporters saw it as preventing endless wars; critics argue it locked in borders that divided peoples and grouped rivals.",
+      "Historians debate why empires ended when they did: the strength of nationalist movements, the costs of war, the weakening of European powers after 1945, Cold War pressures and the changing norms expressed at the UN all played parts, in proportions that varied by case.",
+      "Formal independence did not end all inequality. Dependency and world-systems scholars argue that economic patterns set under colonialism persisted ({{theories-global-inequality}}); postcolonial scholars study how colonial ideas continued in knowledge and culture ({{postcolonialism-ir}}). Others stress the agency of new states, which used their numbers in the General Assembly to put racism, apartheid, development and trade on the agenda, for example through the Group of 77 (1964).",
+      "Decolonization is unfinished in the UN’s formal sense, with 17 territories on its list. Whether particular territories should become independent, integrate with another state or keep an association is decided case by case and is often politically contested.",
+      "Language note: British and most Commonwealth spelling is “decolonisation”; US spelling is “decolonization”. Both mean the same thing, and UN documents use the “z” form."
+     ]
+    },
+    related:["modern-international-system","cold-war","sovereignty","postcolonialism-ir","theories-global-inequality","global-ir"],
+    read:[{book:"eir", where:"Chapter 1 “The Making of the Modern World”, section “The Europeans and the rest of the world”"}],
+    sources:[{t:"United Nations: Decolonization (global issues)", url:"https://www.un.org/en/global-issues/decolonization"},{t:"Office of the Historian (US Department of State): Bandung Conference (Asian-African Conference), 1955", url:"https://history.state.gov/milestones/1953-1960/bandung-conf"},{t:"United Nations: Growth in United Nations membership", url:"https://www.un.org/en/about-us/growth-in-un-membership"}],
+    checked:"2026-11"},
+
+   {id:"cold-war", title:"The Cold War", aka:["Cold War","bipolarity","superpower rivalry","East–West conflict"], tags:["international relations","history"],
+    summary:"The rivalry between the United States and the Soviet Union and their allies, roughly 1947–1991: a bipolar system with nuclear deterrence and many proxy wars.",
+    levels:{
+     starter:[
+      "The **Cold War** was the rivalry between the United States and the Soviet Union, and their allies, from the late 1940s to 1991. It was a contest of political systems (liberal capitalism and communism), fought with alliances, money, propaganda, spies and huge nuclear arsenals.",
+      "It was “cold” because the two superpowers never fought each other directly. But it was hot in many places: Korea, Vietnam, Angola, Afghanistan, Central America and elsewhere, where each side backed opposing forces.",
+      "It ended peacefully and fast: communist governments in Eastern Europe fell in 1989, the Berlin Wall was opened on November 9, 1989, Germany reunified in 1990 and the Soviet Union dissolved into 15 states at the end of 1991.",
+      {key:"Two superpowers, two blocs, nuclear fear, and many wars fought by others."}
+     ],
+     builder:[
+      {table:[["Year","Event"],["1947","US aid to Western Europe and containment of Soviet influence take shape"],["1949","NATO founded"],["1950–1953","Korean War"],["1955","Warsaw Pact founded"],["1962","Cuban Missile Crisis"],["1979–1989","Soviet war in Afghanistan"],["1989","Berlin Wall opened; Eastern European revolutions"],["1991","Soviet Union dissolves"]]},
+      "The Cuban Missile Crisis (October 1962) was the closest the superpowers came to nuclear war. A US spy plane photographed missile sites on October 14; Kennedy announced a naval “quarantine” on October 22; on October 28 Khrushchev announced the missiles would be removed. The US pledged not to invade Cuba and secretly agreed to remove its Jupiter missiles from Turkey (done in April 1963).",
+      "The system was **bipolar**. Many states joined a bloc; others, through the Non-Aligned Movement (1961), tried to stay out.",
+      "The rivalry also produced arms control: the Partial Test Ban Treaty (1963), the Nuclear Non-Proliferation Treaty (signed 1968, in force 1970), the first Strategic Arms Limitation agreements (1972) and the Intermediate-Range Nuclear Forces Treaty (1987). In the 1970s a period of relaxed tensions, **détente**, included the Helsinki Final Act (1975), whose human rights commitments were later used by dissidents in Eastern Europe."
+     ],
+     pro:[
+      "Historians debate the Cold War’s origins: traditional accounts blamed Soviet expansion; revisionists stressed US economic and strategic ambitions; post-revisionists and later archive-based work emphasize mutual misperception and the security dilemma. Odd Arne Westad’s *The Global Cold War* (2005) shifted attention to the Third World, arguing the rivalry’s deadliest effects were felt there.",
+      "Why it ended peacefully is also debated: Soviet economic stagnation, Gorbachev’s choices (individual level), Western pressure and arms racing, popular movements in Eastern Europe, and changing ideas among Soviet elites (a constructivist emphasis) are all cited.",
+      "For IR theory the Cold War was both laboratory and puzzle. Neorealists such as Waltz saw bipolarity and nuclear deterrence as sources of stability; the system’s sudden peaceful end, which few predicted, encouraged constructivist and liberal arguments about ideas, institutions and domestic change.",
+      "Graham Allison’s *Essence of Decision* (1971) made the Cuban Missile Crisis the classic case for comparing levels of analysis and decision models.",
+      "Terms differ between sources. The Cold War’s start is dated anywhere from 1945 to 1947 (some historians trace tensions back to 1917), and its end to 1989 (the opening of the Berlin Wall), 1990 (German reunification) or December 1991 (the Soviet Union’s dissolution). The labels “First”, “Second” and “Third World” also come from this period; many writers now prefer “Global South” for the third."
+     ]
+    },
+    related:["modern-international-system","decolonization","levels-of-analysis","nuclear-weapons","realism","constructivism"],
+    read:[{book:"eir", where:"Chapter 2 “Diplomacy”"},{book:"ospol", where:"Chapter 14, section 14.4 “Using Levels of Analysis to Understand Conflict”"}],
+    sources:[{t:"Britannica: Cold War", url:"https://www.britannica.com/event/Cold-War"},{t:"Office of the Historian (US Department of State): The Cuban Missile Crisis, October 1962", url:"https://history.state.gov/milestones/1961-1968/cuban-missile-crisis"}],
+    checked:"2026-11"}
   ],
   terms:[
-    {id:"geography", term:"Geography", def:"The study of the Earth’s surface and the people who use it, asking where things are, why they are there, and how places are connected.", codex:"what-is-geography"},
-    {id:"physical-geography", term:"Physical geography", def:"The branch of geography that studies the natural world: climate, landforms, rivers, soils, plants and animals.", codex:"what-is-geography"},
-    {id:"human-geography", term:"Human geography", def:"The branch of geography that studies people and their activities across space: population, cities, movement, farming, trade, culture and politics.", codex:"what-is-geography"},
-    {id:"human-environment-interaction", term:"Human–environment interaction", def:"The two-way relationship between people and their surroundings: the environment shapes what people do, and people change the environment.", codex:"what-is-geography"},
-    {id:"absolute-location", term:"Absolute location", def:"The exact position of a place on the Earth, usually given as latitude and longitude.", codex:"latitude-longitude"},
-    {id:"latitude", term:"Latitude", def:"How far north or south of the equator a place is, from 0° at the equator to 90° N or 90° S at the poles. Lines of latitude are called parallels.", codex:"latitude-longitude"},
-    {id:"longitude", term:"Longitude", def:"How far east or west of the prime meridian a place is, from 0° to 180° E or 180° W. Lines of longitude are called meridians.", codex:"latitude-longitude"},
-    {id:"equator", term:"Equator", def:"The imaginary circle around the middle of the Earth, halfway between the poles, at 0° latitude.", codex:"latitude-longitude"},
-    {id:"prime-meridian", term:"Prime meridian", def:"The line of 0° longitude, through Greenwich in London, chosen by an international conference in 1884.", codex:"latitude-longitude"},
-    {id:"relative-location", term:"Relative location", def:"Where a place is in relation to other places, described by direction, distance or travel time.", codex:"place-and-region"},
-    {id:"geographic-site", term:"Site (of a place)", def:"The physical features of the land where a place is: its height, slope, soil, water and shelter.", codex:"place-and-region"},
-    {id:"geographic-situation", term:"Situation (of a place)", def:"A place’s position in relation to other places, routes and resources, used to explain why it grew or declined.", codex:"place-and-region"},
-    {id:"place-geography", term:"Place", def:"A location with meaning: its physical and human characteristics and what it means to the people who know it.", codex:"place-and-region"},
-    {id:"sense-of-place", term:"Sense of place", def:"The feelings, memories and meanings that people attach to a place.", codex:"place-and-region"},
-    {id:"region-geography", term:"Region", def:"An area grouped together because it shares a feature, a connection to a center or a shared image. People choose the feature and draw the line.", codex:"place-and-region"},
-    {id:"formal-region", term:"Formal region", def:"A region where a chosen feature, such as climate, language or government, is the same or nearly the same throughout. Also called a uniform region.", codex:"place-and-region"},
-    {id:"functional-region", term:"Functional region", def:"A region organized around a center (a node) by an activity such as commuting, delivery or broadcasting. Also called a nodal region.", codex:"place-and-region"},
-    {id:"perceptual-region", term:"Perceptual region", def:"A region that exists because people share a name and an image of it, with edges that differ from person to person. Also called a vernacular region.", codex:"place-and-region"},
-    {id:"cartographic-generalization", term:"Generalization (in maps)", def:"The mapmaker’s choices to select, simplify, classify and symbolize features so that a map is readable for its purpose.", codex:"map-elements-and-scale"},
-    {id:"reference-map", term:"Reference map", def:"A map that shows where things are, such as coasts, rivers, roads, towns and borders.", codex:"map-elements-and-scale"},
-    {id:"thematic-map", term:"Thematic map", def:"A map that shows one topic across an area, such as rainfall, income or the spread of a disease.", codex:"thematic-maps"},
-    {id:"map-legend", term:"Legend (map key)", def:"The part of a map that explains what its colors, lines and symbols mean.", codex:"map-elements-and-scale"},
-    {id:"map-scale", term:"Map scale", def:"The relationship between a distance on a map and the same distance on the ground, shown as a ratio, in words or as a bar.", codex:"map-elements-and-scale"},
-    {id:"representative-fraction", term:"Representative fraction", def:"A map scale written as a ratio or fraction with no units, such as 1:50,000: one unit on the map equals 50,000 of the same units on the ground.", codex:"map-elements-and-scale"},
-    {id:"scale-bar", term:"Scale bar", def:"A line on a map marked with real distances. It stays correct when the map is enlarged or shrunk.", codex:"map-elements-and-scale"},
-    {id:"large-scale-map", term:"Large-scale map", def:"A map with a large representative fraction, such as 1:5,000, that shows a small area in great detail.", codex:"map-elements-and-scale"},
-    {id:"small-scale-map", term:"Small-scale map", def:"A map with a small representative fraction, such as 1:10,000,000, that shows a large area with little detail.", codex:"map-elements-and-scale"},
-    {id:"geographic-scale", term:"Geographic scale", def:"The size of the area being studied, such as local, national or global. Also called the scale of analysis.", codex:"map-elements-and-scale"},
-    {id:"map-projection", term:"Map projection", def:"A method for showing the curved surface of the Earth on a flat map. Every projection distorts area, shape, distance or direction.", codex:"map-projections"},
-    {id:"conformal-projection", term:"Conformal projection", def:"A projection that keeps angles and the shapes of small areas true, but distorts sizes. Mercator is the best-known example.", codex:"map-projections"},
-    {id:"equal-area-projection", term:"Equal-area projection", def:"A projection that keeps the sizes of regions in the right proportion, but distorts shapes. Examples are Gall–Peters and Equal Earth.", codex:"map-projections"},
-    {id:"compromise-projection", term:"Compromise projection", def:"A projection that keeps no property exactly but keeps all distortions moderate, such as Robinson or Winkel tripel.", codex:"map-projections"},
-    {id:"mercator-projection", term:"Mercator projection", def:"A conformal projection published by Gerardus Mercator in 1569 for navigation. Compass bearings are straight lines, but areas grow larger toward the poles.", codex:"map-projections"},
-    {id:"choropleth-map", term:"Choropleth map", def:"A thematic map that shades areas by a value. It works best with rates or percentages, not raw counts.", codex:"thematic-maps"},
-    {id:"dot-density-map", term:"Dot density map", def:"A thematic map with one dot for a set number of things, showing where they are clustered or spread out.", codex:"thematic-maps"},
-    {id:"proportional-symbol-map", term:"Proportional symbol map", def:"A thematic map that draws symbols, usually circles, sized by a value at each place. It suits counts at points.", codex:"thematic-maps"},
-    {id:"isoline-map", term:"Isoline map", def:"A map with lines joining places of equal value, such as contour lines for height or isotherms for temperature.", codex:"thematic-maps"},
-    {id:"remote-sensing", term:"Remote sensing", def:"Collecting information about the Earth’s surface from a distance, usually by satellites, airplanes or drones.", codex:"remote-sensing-gps-gis"},
-    {id:"gnss", term:"GNSS (satellite positioning)", def:"A global navigation satellite system: satellites that send timed signals so a receiver can calculate its own position. GPS, Galileo, GLONASS and BeiDou are examples.", codex:"remote-sensing-gps-gis"},
-    {id:"gis", term:"GIS (geographic information system)", def:"Software that stores, analyzes and displays data tied to locations, usually as layers that can be combined.", codex:"remote-sensing-gps-gis"},
-    {id:"map-layer", term:"Layer (in GIS)", def:"One set of data for an area in a GIS, such as roads or rivers. Layers line up because they share the same coordinates.", codex:"remote-sensing-gps-gis"},
-    {id:"toponym", term:"Toponym", def:"A place name.", codex:"place-names-and-borders"},
-    {id:"endonym", term:"Endonym", def:"The name of a place in an official or well-established language of that area, such as Warszawa or Mumbai.", codex:"place-names-and-borders"},
-    {id:"exonym", term:"Exonym", def:"A name used in one language for a place outside the area where that language is spoken, such as Warsaw (English) for Warszawa.", codex:"place-names-and-borders"},
-    {id:"international-date-line", term:"International Date Line", def:"The line, roughly along 180° longitude in the Pacific, where the calendar date changes by one day. It bends around countries, and no treaty fixes it.", codex:"date-line-and-world-time"}
+   {id:"international-relations", term:"International Relations (IR)", def:"The academic field that studies relations across borders between states and other actors: conflict and cooperation, power, wealth, rules and rights. In small letters, “international relations” means the relations themselves.", codex:"international-relations-field"},
+   {id:"foreign-policy", term:"Foreign policy", def:"The goals a government pursues toward the outside world, and the actions it takes to reach them.", codex:"levels-of-analysis"},
+   {id:"state", term:"State", def:"A political organization with a permanent population, a defined territory, a government and the capacity to deal with other states; in IR, the same as a country.", codex:"the-state"},
+   {id:"nation", term:"Nation", def:"A large group of people who see themselves as one community. They usually share some mix of language, history, culture or homeland, and often want to govern themselves.", codex:"the-state"},
+   {id:"nation-state", term:"Nation-state", def:"The ideal of a state whose borders match one nation. Few states fit it exactly: most contain several peoples, and some nations live across several states.", codex:"the-state"},
+   {id:"stateless-nation", term:"Stateless nation", def:"A nation that doesn’t have a state of its own, whose members live as citizens or residents of one or more other states.", codex:"the-state"},
+   {id:"sovereignty", term:"Sovereignty", def:"Final authority over a territory (internal sovereignty) and independence from any higher authority outside it (external sovereignty).", codex:"sovereignty"},
+   {id:"westphalian-sovereignty", term:"Westphalian sovereignty", def:"The principle that outside powers should not interfere in a state’s internal affairs. Named after the Peace of Westphalia (1648), though historians debate how much the treaties really created it.", codex:"sovereignty"},
+   {id:"recognition-of-states", term:"Recognition (of states)", def:"One state’s formal acceptance of another as a state. The declaratory view says recognition only acknowledges statehood; the constitutive view says it creates it.", codex:"the-state"},
+   {id:"montevideo-criteria", term:"Montevideo criteria", def:"The four qualifications for statehood in the 1933 Montevideo Convention: a permanent population, a defined territory, a government and the capacity to enter into relations with other states.", codex:"the-state"},
+   {id:"anarchy", term:"Anarchy (in IR)", def:"The absence of any central authority, such as a world government, above states. It describes the structure of the system, not chaos.", codex:"anarchy-ir"},
+   {id:"international-system", term:"International system", def:"The whole set of states and other actors, and the patterns of interaction between them, from trade and diplomacy to war.", codex:"modern-international-system"},
+   {id:"great-power", term:"Great power", def:"A state with enough military, economic and political strength to shape events well beyond its own region. The strongest of all are sometimes called superpowers.", codex:"modern-international-system"},
+   {id:"intergovernmental-organization", term:"Intergovernmental organization (IGO)", def:"An organization whose members are states, set up by agreement between them, such as the UN, the African Union or ASEAN.", codex:"non-state-actors"},
+   {id:"ngo", term:"Non-governmental organization (NGO)", def:"A private, not-for-profit group independent of governments that works on a cause, such as the Red Cross, Amnesty International or Médecins Sans Frontières.", codex:"non-state-actors"},
+   {id:"multinational-corporation", term:"Multinational corporation (MNC)", def:"A company that owns or controls operations, such as factories, mines or offices, in more than one country.", codex:"non-state-actors"},
+   {id:"non-state-armed-group", term:"Non-state armed group", def:"A group that uses or threatens armed violence but is not part of a state’s forces, such as a rebel movement or militia.", codex:"non-state-actors"},
+   {id:"levels-of-analysis", term:"Levels of analysis", def:"The scale at which an event is explained: usually the individual (leaders), the state (what happens inside countries) and the system (relations between states).", codex:"levels-of-analysis"},
+   {id:"diplomacy", term:"Diplomacy", def:"Managing relations between states by negotiation, through official representatives such as ambassadors.", codex:"anarchy-ir"},
+   {id:"empire", term:"Empire", def:"A large political unit in which one center rules over many different peoples and territories, usually unequally.", codex:"modern-international-system"},
+   {id:"colonialism", term:"Colonialism", def:"Rule over a people’s territory by a foreign power, usually with economic exploitation and claims that the colonized are inferior; often with settlement.", codex:"decolonization"},
+   {id:"decolonization", term:"Decolonization", def:"The process by which colonies became independent states, especially from the 1940s to the 1970s.", codex:"decolonization"},
+   {id:"self-determination", term:"Self-determination", def:"The principle that a people has the right to choose its own political status, named in the UN Charter and central to decolonization.", codex:"decolonization"},
+   {id:"nationalism", term:"Nationalism", def:"The belief that a nation should have its own state, or more broadly strong loyalty to one’s nation. It has powered both independence movements and wars.", codex:"the-state"},
+   {id:"cold-war", term:"Cold War", def:"The rivalry between the United States and the Soviet Union and their allies, roughly 1947–1991, fought mainly without direct war between the two superpowers.", codex:"cold-war"},
+   {id:"polarity", term:"Polarity", def:"How power is spread among the leading states (the “poles”) of the international system: one, two or several.", codex:"modern-international-system"},
+   {id:"bipolarity", term:"Bipolarity", def:"A system with two dominant powers, as in the Cold War.", codex:"cold-war"},
+   {id:"unipolarity", term:"Unipolarity", def:"A system with one power far ahead of all others, as many scholars described the United States in the 1990s.", codex:"modern-international-system"},
+   {id:"multipolarity", term:"Multipolarity", def:"A system with several great powers of roughly similar strength, as in Europe before 1914.", codex:"modern-international-system"},
+   {id:"non-aligned-movement", term:"Non-Aligned Movement", def:"A group of states, founded at a summit in Belgrade in 1961, that aimed to stay out of the Cold War blocs.", codex:"decolonization"},
+   {id:"global-south", term:"Global South", def:"A political and economic term for countries of Africa, Latin America and the Caribbean, much of Asia and the Pacific. Many have colonial histories and lie outside the richest economies. It is not a strict geographic line.", codex:"decolonization"},
+   {id:"comparative-politics", term:"Comparative politics", def:"The part of political science that compares what happens inside different countries, such as elections, parties, constitutions and courts. IR looks mostly at what happens between countries.", codex:"international-relations-field"},
+   {id:"city-diplomacy", term:"City diplomacy", def:"Cities acting abroad: signing partnerships, joining networks such as C40 and speaking at international meetings on matters they control, such as transport and buildings.", codex:"non-state-actors"},
+   {id:"tributary-system", term:"Tributary system", def:"The long-lasting East Asian order in which neighboring kingdoms sent missions and gifts to the Chinese court and received recognition and trade in return. Historians debate how much of it was real hierarchy and how much ritual.", codex:"modern-international-system"},
+   {id:"concert-of-europe", term:"Concert of Europe", def:"The practice, after the Congress of Vienna (1814–1815), of Europe’s great powers meeting in conferences to manage crises and keep a balance among themselves.", codex:"modern-international-system"}
   ],
   bank:[
-   /* ---- Lesson 1 (e2u21-l1) ---- */
-   {id:"e2u21-q01", lesson:"e2u21-l1", level:1, q:"Which question sums up what geography studies, according to the companion textbook?", options:[
-     {t:"What is where, and why?", ok:true, why:"Right. Geography asks where things are and why they are there."},
-     {t:"What happened, and when did it happen?", why:"That is closer to history’s central question. Geography’s question is about place."},
-     {t:"How do people make choices with scarce resources?", why:"That is how economics is usually defined."},
-     {t:"How are shared decisions made and accepted?", why:"That is closer to political science."}]},
-   {id:"e2u21-q02", lesson:"e2u21-l1", level:1, q:"Which topic belongs mainly to **physical** geography?", options:[
-     {t:"Why some neighborhoods have no shops selling fresh food", why:"Shops and access are human geography topics."},
-     {t:"Why people move from villages to growing cities", why:"Migration is a human geography topic."},
-     {t:"Where languages are spoken across a region", why:"Language is a human geography topic."},
-     {t:"How rivers wear away rock and shape valleys over time", ok:true, why:"Right. Rivers and landforms are physical geography."}]},
-   {id:"e2u21-q03", lesson:"e2u21-l1", level:2, q:"Kenji says: “Geography is just memorizing capitals.” Which reply fits the lesson best?", options:[
-     {t:"He is right: names are the main content of geography.", why:"Names help, but geography explains patterns: why things are where they are."},
-     {t:"Geography is only about rocks and weather, so capitals don’t matter.", why:"Human geography studies people, cities and politics too."},
-     {t:"Geography explains why things are where they are, like why a market grew at a crossroads.", ok:true, why:"Right. The why-there question is the heart of geography."},
-     {t:"Geography is mostly the study of the past, so it is about old capitals and the empires that built them.", why:"Geography can use history, but its focus is space and place."}]},
-   {id:"e2u21-q04", lesson:"e2u21-l1", level:2, q:"Which example shows **people changing the environment**?", options:[
-     {t:"Farmers plant drought-tolerant crops because the region is dry", why:"Here the environment shapes what people do."},
-     {t:"River water taken for irrigation makes a large lake shrink", ok:true, why:"Right. Human decisions about water changed the lake, as in the Aral Sea case."},
-     {t:"A town grows at a sheltered natural harbor", why:"Here the environment offers a good place to build."},
-     {t:"Houses in a hot region are built with thick walls", why:"Here the climate shapes how people build."}]},
-   {id:"e2u21-q05", lesson:"e2u21-l1", level:3, q:"Lucía maps heat illness in her city and sees that cases cluster in neighborhoods with few trees. What should she do next, as a geographer?", options:[
-     {t:"Treat it as a clue, and test it against income, housing and age there", ok:true, why:"Right. A spatial pattern suggests causes, which must be tested with other evidence."},
-     {t:"Conclude that trees prevent heat illness and stop there", why:"A pattern is a clue, not proof. Other differences between neighborhoods may matter."},
-     {t:"Ignore the pattern, because maps can’t help explain health", why:"Patterns on maps are often the first clue to a cause."},
-     {t:"Study the whole country instead, because one city is too small a scale to show any pattern that means something", why:"The pattern is local, so the local scale is the right place to start."}]},
-   {id:"e2u21-q06", lesson:"e2u21-l1", level:3, q:"A report on the shrinking Aral Sea says that Soviet planners from the 1960s took river water for cotton, and fishing towns lost their livelihoods. Which statement best follows the primer’s approach?", options:[
-     {t:"Blame the people of the region for using too much water", why:"The record points to planning decisions by the government, not to the character of local people."},
-     {t:"Say that nobody was responsible, because lakes in dry regions always shrink and grow by themselves over time", why:"The record shows that human decisions caused the change, so naming them is accurate."},
-     {t:"Avoid the topic, because it is political", why:"Geographers do study cases like this. They report the evidence with care."},
-     {t:"Name who decided, describe the effects, and cite sources", ok:true, why:"Right. Geographers name who decided, with evidence, and describe who was affected."}]},
-   /* ---- Lesson 2 (e2u21-l2) ---- */
-   {id:"e2u21-q07", lesson:"e2u21-l2", level:1, q:"What is the latitude of the equator?", options:[
-     {t:"90°", why:"90° is the latitude of the North or South Pole."},
-     {t:"180°", why:"180° is a longitude, near the International Date Line."},
-     {t:"0°", ok:true, why:"Right. Latitude is measured from the equator, which is 0°."},
-     {t:"It has no latitude", why:"The equator is the starting line for latitude: 0°."}]},
-   {id:"e2u21-q08", lesson:"e2u21-l2", level:1, q:"Why is 0° longitude at Greenwich?", options:[
-     {t:"The Earth’s magnetic field passes through Greenwich", why:"Magnetism has nothing to do with it. It was a human choice."},
-     {t:"Countries chose it at a conference in 1884", ok:true, why:"Right. The International Meridian Conference adopted the Greenwich meridian."},
-     {t:"Greenwich is exactly halfway between the poles", why:"Every point on a meridian runs pole to pole; this doesn’t pick Greenwich."},
-     {t:"The United Nations chose it after 1945", why:"Greenwich was chosen in 1884, long before the UN existed."}]},
-   {id:"e2u21-q09", lesson:"e2u21-l2", level:2, q:"Two weather stations are on the same meridian, at **8° S** and **12° N**. About how far apart are they, north to south?", options:[
-     {t:"About 2,220 km", ok:true, why:"Right. 8 + 12 = 20 degrees, and 20 × 111 km ≈ 2,220 km."},
-     {t:"About 444 km", why:"This subtracts (12 − 8 = 4°). The stations are on opposite sides of the equator, so add."},
-     {t:"About 20 km", why:"20 is the number of degrees. Each degree of latitude is about 111 km."},
-     {t:"It can’t be worked out without longitude", why:"On the same meridian, latitude alone gives the north–south distance."}]},
-   {id:"e2u21-q10", lesson:"e2u21-l2", level:2, q:"Which coordinate pair is written in the usual order and is possible?", options:[
-     {t:"151.2, −33.9", why:"151.2 can’t be a latitude, which never goes above 90. The numbers are swapped."},
-     {t:"−95.0, 20.0", why:"A latitude of 95° is impossible."},
-     {t:"33.9 S, 191.2 E", why:"Longitude goes only up to 180°."},
-     {t:"−33.9, 151.2", ok:true, why:"Right. Latitude first (33.9° S), then longitude (151.2° E). This is near Sydney."}]},
-   {id:"e2u21-q11", lesson:"e2u21-l2", level:3, q:"Priya plans a hike from a spring at 27°30′ N to a pass at 27°45′ N on almost the same meridian. About how far north is the pass from the spring?", options:[
-     {t:"About 1.7 km", why:"This treats 15 minutes as 0.015°. A minute is a sixtieth of a degree, so 15′ is 0.25°."},
-     {t:"About 1,665 km", why:"This treats 15 minutes as 15 degrees."},
-     {t:"About 28 km", ok:true, why:"Right. 15′ = 15 ÷ 60 = 0.25°, and 0.25 × 111 km ≈ 28 km."},
-     {t:"About 111 km", why:"That is one whole degree. The difference is only a quarter of a degree."}]},
-   {id:"e2u21-q12", lesson:"e2u21-l2", level:3, q:"Amara says: “Two towns 1° of longitude apart are always 111 km apart.” Which response is correct?", options:[
-     {t:"She is right, because every degree is 111 km.", why:"That is true for latitude, not longitude."},
-     {t:"Only near the equator. Meridians meet at the poles, so 1° shrinks.", ok:true, why:"Right. At 60° latitude, 1° of longitude is about 56 km."},
-     {t:"Longitude degrees get longer toward the poles.", why:"They get shorter, because meridians meet at the poles."},
-     {t:"Longitude can’t be used to measure distance at all, because it is only a label for time zones.", why:"It can, if you account for the latitude."}]},
-   /* ---- Lesson 3 (e2u21-l3) ---- */
-   {id:"e2u21-q13", lesson:"e2u21-l3", level:1, q:"What is a place’s **site**?", options:[
-     {t:"The land it is built on", ok:true, why:"Right. Height, slope, water, soil and shelter make up the site."},
-     {t:"Its position among other places and routes", why:"That is its situation."},
-     {t:"Its latitude and longitude", why:"That is its absolute location."},
-     {t:"The feelings people have about it", why:"That is a sense of place."}]},
-   {id:"e2u21-q14", lesson:"e2u21-l3", level:1, q:"Which is a **relative location**?", options:[
-     {t:"14.69° N, 17.44° W", why:"Coordinates give an absolute location."},
-     {t:"Built on volcanic soil", why:"That describes the site."},
-     {t:"A place with a strong sense of community among the people", why:"That describes the place’s meaning, not its location."},
-     {t:"Next to the bus station", ok:true, why:"Right. It describes the place in relation to other places."}]},
-   {id:"e2u21-q15", lesson:"e2u21-l3", level:2, q:"A new tunnel cuts the drive between two towns from 3 hours to 1 hour. What has changed?", options:[
-     {t:"Their absolute locations", why:"The towns did not move, so their coordinates are the same."},
-     {t:"Their sites", why:"The land each town stands on is unchanged."},
-     {t:"Their situation", ok:true, why:"Right. Connections and travel time changed, so they are “closer”."},
-     {t:"Nothing that geographers would study or measure", why:"Changes in connection are central to geography."}]},
-   {id:"e2u21-q16", lesson:"e2u21-l3", level:2, q:"Which description is mainly about a city’s **situation**?", options:[
-     {t:"It is built on seven low hills with good drainage and rich, dark soil", why:"Hills and drainage describe the site."},
-     {t:"It is at a river crossing between two capitals", ok:true, why:"Right. Its connections to routes and other cities are its situation."},
-     {t:"It has a warm, wet climate and fertile soil", why:"Climate and soil describe the site."},
-     {t:"Its old town has narrow, winding streets", why:"That describes its human characteristics, not its connections."}]},
-   {id:"e2u21-q17", lesson:"e2u21-l3", level:3, q:"A port town grew rich for centuries. Then a canal opened elsewhere, and ships stopped passing it. Its harbor and land are unchanged. What best explains its decline?", options:[
-     {t:"Its situation weakened", ok:true, why:"Right. Situation depends on routes, and the route changed, as in Timbuktu’s case."},
-     {t:"Its site became poorer", why:"The text says the harbor and land are unchanged."},
-     {t:"Its absolute location moved", why:"Coordinates don’t change when trade routes do."},
-     {t:"People there lost their sense of place", why:"Feelings may have changed, but the cause described is a change in routes."}]},
-   {id:"e2u21-q18", lesson:"e2u21-l3", level:3, q:"Sione wants to know which of two markets villagers find “closer”: one 40 km away by highway, or one 20 km away by a rough track. What should he compare?", options:[
-     {t:"Only the kilometers, because distance decides closeness", why:"Kilometers alone can mislead when road quality differs."},
-     {t:"The coordinates of the two markets", why:"Coordinates show position, not how easy a trip is."},
-     {t:"The size of each market’s buildings", why:"Building size doesn’t tell you how easy it is to get there."},
-     {t:"The travel time and cost of each trip", ok:true, why:"Right. For people who travel, time and cost often matter more than distance."}]},
-   /* ---- Lesson 4 (e2u21-l4) ---- */
-   {id:"e2u21-q19", lesson:"e2u21-l4", level:1, q:"Which is a **functional** region?", options:[
-     {t:"An area where most people speak the same language", why:"A shared feature makes it a formal region."},
-     {t:"An area that people call “the north” without agreeing on its edges", why:"That is a perceptual region."},
-     {t:"The area served by one hospital’s ambulances", ok:true, why:"Right. It is organized around a node, the hospital."},
-     {t:"An area with less than 300 mm of rain a year", why:"A shared climate makes it a formal region."}]},
-   {id:"e2u21-q20", lesson:"e2u21-l4", level:1, q:"What makes a **perceptual** region different from the other two kinds?", options:[
-     {t:"It always has an official border", why:"Perceptual regions have no agreed border."},
-     {t:"People share its name but not its edges", ok:true, why:"Right. It exists in people’s minds and everyday speech."},
-     {t:"It is organized around a central city", why:"That describes a functional region."},
-     {t:"It is defined by one measured feature, like rainfall", why:"That describes a formal region."}]},
-   {id:"e2u21-q21", lesson:"e2u21-l4", level:2, q:"Two studies map the “wheat belt” of a country. One uses farms with more than half their land in wheat; the other uses more than a quarter. What will happen?", options:[
-     {t:"The second study’s region will probably be larger", ok:true, why:"Right. A lower threshold includes more farms, so the formal region grows."},
-     {t:"The maps will be identical", why:"Different thresholds draw different borders."},
-     {t:"The first study’s region will be larger", why:"A stricter rule (more than half) includes fewer farms."},
-     {t:"Neither can be a region, because wheat changes every year", why:"Regions can be defined for a chosen year or average."}]},
-   {id:"e2u21-q22", lesson:"e2u21-l4", level:2, q:"Why do some writers object to the name “Far East”?", options:[
-     {t:"Because the region is actually in the west", why:"The objection is about viewpoint, not direction itself."},
-     {t:"Because the UN has a law against it", why:"There is no such law."},
-     {t:"Because the region has an exact legal border that the name ignores", why:"The region has no single legal border."},
-     {t:"Because it describes the region by its distance from Europe", ok:true, why:"Right. The name reflects a European viewpoint."}]},
-   {id:"e2u21-q23", lesson:"e2u21-l4", level:3, q:"Mei finds that towns 20 km from a city send 60% of their workers there, towns 50 km away send 25%, and towns 100 km away send 5%. What does this show about the city’s functional region?", options:[
-     {t:"Functional regions have sharp, fixed borders", why:"The shares fall gradually, so there is no sharp line."},
-     {t:"The towns form a formal region because they are all near the city", why:"They are grouped by their links to the city, not by a shared feature."},
-     {t:"The region’s pull gets weaker with distance from the node", ok:true, why:"Right. Links to the node fade with distance, so where to draw the border is a choice."},
-     {t:"Commuting data can’t define a region", why:"Commuting data are a common way to define functional regions."}]},
-   {id:"e2u21-q24", lesson:"e2u21-l4", level:3, q:"A town in Kenya is in a semi-arid climate zone, inside a county, in the market area of a nearby city, and in what people call “the coast”. What does this show?", options:[
-     {t:"The town must be counted in only one region to avoid confusion", why:"Places belong to many regions at once; the question decides which one matters."},
-     {t:"One place belongs to many kinds of region at once", ok:true, why:"Right. Each region answers a different question."},
-     {t:"Regions are mistakes, because one place can’t be in four", why:"Regions are tools; overlapping is normal."},
-     {t:"Only the county is a real region", why:"Political regions are one kind among several."}]},
-   /* ---- Lesson 5 (e2u21-l5) ---- */
-   {id:"e2u21-q25", lesson:"e2u21-l5", level:1, q:"Which map element tells you what the colors and symbols mean?", options:[
-     {t:"The legend", ok:true, why:"Right. The legend, or key, explains the symbols."},
-     {t:"The scale", why:"The scale converts map distances to real distances."},
-     {t:"The north arrow", why:"The north arrow shows orientation."},
-     {t:"The title", why:"The title says what the map is about, not what each symbol means."}]},
-   {id:"e2u21-q26", lesson:"e2u21-l5", level:1, q:"What is a **reference map**?", options:[
-     {t:"A map that shows one topic, such as rainfall", why:"That is a thematic map."},
-     {t:"A map drawn from memory", why:"That is a sketch map or mental map."},
-     {t:"A map that is kept in libraries and used only for looking up facts", why:"“Reference” here means for finding where things are."},
-     {t:"A map that shows where roads, rivers and towns are", ok:true, why:"Right. Atlases and road maps are reference maps."}]},
-   {id:"e2u21-q27", lesson:"e2u21-l5", level:2, q:"A city map shows each district as one color and leaves out individual houses. What is the mapmaker doing?", options:[
-     {t:"Hiding information on purpose", why:"Leaving out detail is normal and makes maps readable."},
-     {t:"Making a mistake that should be corrected before the map is printed", why:"It is a deliberate, useful choice, not an error."},
-     {t:"Generalizing the map to fit its purpose", ok:true, why:"Right. Generalization is part of every map."},
-     {t:"Changing the projection", why:"Projection is about flattening the Earth, not about how much detail is shown."}]},
-   {id:"e2u21-q28", lesson:"e2u21-l5", level:2, q:"A world map from a museum has south at the top and a note saying so. Is it wrong?", options:[
-     {t:"Yes, maps must have north at the top", why:"North-up is a custom, not a rule."},
-     {t:"No, any orientation is fine if the map shows it", ok:true, why:"Right. Al-Idrisi’s famous twelfth-century world map had south at the top."},
-     {t:"Yes, because south-up maps distort areas", why:"Turning a map doesn’t change its areas."},
-     {t:"No, but only because museums are allowed to break rules", why:"Any mapmaker can choose an orientation, as long as it is shown."}]},
-   {id:"e2u21-q29", lesson:"e2u21-l5", level:3, q:"Dmitri sees a map online titled “Pollution hot spots” with no source, no date and no scale. What should he do?", options:[
-     {t:"Treat it as a claim to check against named data", ok:true, why:"Right. Without a source and date, the map can’t be used as evidence yet."},
-     {t:"Share it, because the colors and symbols look scientific and careful", why:"Looking scientific is not the same as being checkable."},
-     {t:"Assume it is false, because all maps lie", why:"Maps without sources may still be right; they need checking, not rejecting."},
-     {t:"Measure distances on it to test it", why:"Without a scale, distances can’t be measured, and that wouldn’t test the pollution data."}]},
-   {id:"e2u21-q30", lesson:"e2u21-l5", level:3, q:"A mining company and a farmers’ association each publish a map of the same valley. They look very different. What is the best explanation?", options:[
-     {t:"One of them must be fake", why:"Both can be accurate. They show different features for different purposes."},
-     {t:"The valley changed a great deal in the time between the two maps", why:"Possible, but the main reason for very different maps is different purposes."},
-     {t:"They used different north arrows", why:"Orientation doesn’t explain different content."},
-     {t:"Each maker chose features to fit its purpose", ok:true, why:"Right. Purpose shapes what a map shows and leaves out."}]},
-   /* ---- Lesson 6 (e2u21-l6) ---- */
-   {id:"e2u21-q31", lesson:"e2u21-l6", level:1, q:"On a map at **1:100,000**, how much ground distance is 1 cm?", options:[
-     {t:"100 m", why:"1 cm × 100,000 = 100,000 cm, which is 1,000 m, not 100 m."},
-     {t:"10 km", why:"That would be a 1:1,000,000 map."},
-     {t:"1 km", ok:true, why:"Right. 100,000 cm = 1 km."},
-     {t:"100 km", why:"That would be a 1:10,000,000 map."}]},
-   {id:"e2u21-q32", lesson:"e2u21-l6", level:1, q:"Which map has the **largest** scale?", options:[
-     {t:"1:50,000", why:"1/50,000 is smaller than 1/5,000."},
-     {t:"1:5,000", ok:true, why:"Right. 1/5,000 is the largest fraction, so things are drawn largest."},
-     {t:"1:500,000", why:"This is smaller scale still."},
-     {t:"1:5,000,000", why:"This is the smallest scale here: a large area with little detail."}]},
-   {id:"e2u21-q33", lesson:"e2u21-l6", level:2, q:"On a 1:25,000 map, two wells are **7 cm** apart. How far apart are they on the ground?", options:[
-     {t:"1.75 km", ok:true, why:"Right. 7 × 25,000 = 175,000 cm = 1.75 km."},
-     {t:"175 m", why:"Check the conversion: 175,000 cm is 1,750 m."},
-     {t:"17.5 km", why:"This divides by 10,000 instead of 100,000."},
-     {t:"175 km", why:"This is 100 times too large."}]},
-   {id:"e2u21-q34", lesson:"e2u21-l6", level:2, q:"A verbal scale says “1 cm to 10 km”. Which ratio matches it?", options:[
-     {t:"1:10 (the same number as the kilometers)", why:"The units must match: 10 km is 1,000,000 cm."},
-     {t:"1:10,000", why:"This turns 10 km into 10,000 m but leaves the map side in centimeters."},
-     {t:"1:100,000", why:"That would be 1 cm to 1 km."},
-     {t:"1:1,000,000", ok:true, why:"Right. 10 km = 10 × 100,000 cm = 1,000,000 cm."}]},
-   {id:"e2u21-q35", lesson:"e2u21-l6", level:3, q:"Oluwaseun’s report says: “We need a large-scale map to study rainfall across the whole continent.” What is wrong?", options:[
-     {t:"Nothing; a continent is a large area, so the map should also be large scale to fit it", why:"This mixes everyday “large-scale” with map scale. A continent needs a small-scale map."},
-     {t:"Rainfall can’t be mapped at any scale", why:"Rainfall is often mapped with isolines."},
-     {t:"A continent needs a small-scale map, not a large-scale one", ok:true, why:"Right. Large scale means a small area in large detail."},
-     {t:"The map must be 1:1 to be accurate", why:"A 1:1 map would be as big as the continent."}]},
-   {id:"e2u21-q36", lesson:"e2u21-l6", level:3, q:"A city map printed at 1:10,000 is shown on a large screen at three times its printed size. Which part can still be trusted for measuring?", options:[
-     {t:"The printed ratio 1:10,000", why:"After enlarging, the true ratio is about 1:3,333, so the printed number is wrong."},
-     {t:"The scale bar", ok:true, why:"Right. The bar was enlarged with the map, so it still matches."},
-     {t:"Neither, so distances can’t be measured", why:"The scale bar still works."},
-     {t:"Both, because enlarging doesn’t change scale", why:"Enlarging changes the ratio of map distance to ground distance."}]},
-   /* ---- Lesson 7 (e2u21-l7) ---- */
-   {id:"e2u21-q37", lesson:"e2u21-l7", level:1, q:"What is a map projection?", options:[
-     {t:"A way to draw the round Earth flat", ok:true, why:"Right. Every projection moves points from the globe to a flat map."},
-     {t:"A forecast of how a map will change in the future", why:"“Projection” here is about geometry, not forecasting."},
-     {t:"A way of showing a map on a wall with a projector", why:"That is a different meaning of the word."},
-     {t:"The scale printed on a map", why:"Scale and projection are different things."}]},
-   {id:"e2u21-q38", lesson:"e2u21-l7", level:1, q:"What did Mercator’s projection (1569) make easier?", options:[
-     {t:"Comparing the true sizes of countries", why:"Mercator distorts sizes badly far from the equator."},
-     {t:"Showing the North and South Poles", why:"The poles can’t be shown on a Mercator map."},
-     {t:"Measuring the shortest air routes between cities on different continents", why:"Straight lines on Mercator are usually not the shortest routes."},
-     {t:"Steering a ship by compass", ok:true, why:"Right. It was designed for sea navigation."}]},
-   {id:"e2u21-q39", lesson:"e2u21-l7", level:2, q:"A teacher wants a world map to compare the forest area of each country. Which projection type should she choose?", options:[
-     {t:"Mercator, because it is the most familiar", why:"Familiar, but it enlarges northern forests and shrinks tropical ones."},
-     {t:"Any projection, because they all show areas correctly", why:"Only equal-area projections keep areas in proportion."},
-     {t:"An equal-area projection, such as Equal Earth", ok:true, why:"Right. Comparing areas needs true areas."},
-     {t:"A conformal projection, because it keeps shapes", why:"Conformal projections keep shapes of small areas but distort sizes."}]},
-   {id:"e2u21-q40", lesson:"e2u21-l7", level:2, q:"Why is Web Mercator used for most online street maps?", options:[
-     {t:"Because it shows every country at its true size", why:"It doesn’t; it enlarges areas far from the equator."},
-     {t:"Zoomed in, streets keep true angles", ok:true, why:"Right. Within a city, size distortion is tiny, and true angles help."},
-     {t:"Because it is the only projection that computers and phone screens are able to draw", why:"Computers can draw any projection."},
-     {t:"Because it was chosen by the 1884 conference", why:"The conference chose the prime meridian, not a projection."}]},
-   {id:"e2u21-q41", lesson:"e2u21-l7", level:3, q:"Hana reads two claims. A: “Mercator was designed to make Europe look powerful.” B: “Mercator world maps make high-latitude areas look larger than they are.” Which is accurate?", options:[
-     {t:"Only B is accurate", ok:true, why:"Right. The size distortion follows from the geometry, whatever people later used the maps for."},
-     {t:"Both are accurate", why:"A is not supported: Mercator designed the projection for navigation. B is accurate."},
-     {t:"Only A is accurate", why:"A is not supported by the evidence about its purpose."},
-     {t:"Neither is accurate", why:"B is accurate: areas grow toward the poles."}]},
-   {id:"e2u21-q42", lesson:"e2u21-l7", level:3, q:"Which summary of the debate about world maps is the most balanced?", options:[
-     {t:"Mercator is a plot, and anyone who uses it is biased.", why:"This takes a side and ignores Mercator’s real uses."},
-     {t:"There is nothing to debate, because all projections are equally good for every job.", why:"Different jobs need different projections."},
-     {t:"Equal-area maps are perfect, so the debate is over.", why:"Equal-area maps distort shapes, and the debate continues."},
-     {t:"Critics say Mercator shrinks the tropics; defenders say it suits navigation.", ok:true, why:"Right. It gives each side’s strongest point."}]},
-   /* ---- Lesson 8 (e2u21-l8) ---- */
-   {id:"e2u21-q43", lesson:"e2u21-l8", level:1, q:"Which map type joins places of equal value with lines?", options:[
-     {t:"Choropleth", why:"A choropleth shades areas."},
-     {t:"Dot density", why:"A dot density map uses dots."},
-     {t:"Isoline", ok:true, why:"Right. Contour lines and isotherms are isolines."},
-     {t:"Proportional symbol", why:"These use sized symbols."}]},
-   {id:"e2u21-q44", lesson:"e2u21-l8", level:1, q:"Which kind of data suits a choropleth map best?", options:[
-     {t:"Exact location of every well in a valley, shown one by one", why:"Points suit a dot map."},
-     {t:"Share of homes with clean water", ok:true, why:"Right. Rates and percentages for areas suit choropleths."},
-     {t:"Height of the land across a mountain range", why:"Smoothly changing values suit isolines."},
-     {t:"Number of passengers at each airport", why:"Counts at points suit proportional symbols."}]},
-   {id:"e2u21-q45", lesson:"e2u21-l8", level:2, q:"District P has 200,000 people and 600 cases; District Q has 20,000 people and 100 cases. Which has the higher rate per 1,000?", options:[
-     {t:"Q: 5 per 1,000, against 3 for P", ok:true, why:"Right. 100 ÷ 20,000 × 1,000 = 5; 600 ÷ 200,000 × 1,000 = 3."},
-     {t:"P, because it has more cases", why:"More cases can just mean more people. P’s rate is 3 per 1,000."},
-     {t:"They are the same", why:"Work out each rate: 3 and 5 per 1,000."},
-     {t:"It can’t be compared without first drawing a map of both districts", why:"Rates can be compared directly from the numbers."}]},
-   {id:"e2u21-q46", lesson:"e2u21-l8", level:2, q:"Why can an election choropleth by district give the wrong impression of how a country voted?", options:[
-     {t:"Because choropleths can’t use colors", why:"They do use colors; the problem is area versus people."},
-     {t:"Because election results are secret", why:"Results are usually published by district."},
-     {t:"Because isolines would always be more accurate than shading for elections", why:"Votes don’t change smoothly across space, so isolines don’t suit them."},
-     {t:"Empty districts look as big as crowded ones", ok:true, why:"Right. Land area is not the same as number of voters."}]},
-   {id:"e2u21-q47", lesson:"e2u21-l8", level:3, q:"Ana makes two maps of the same income data. With one set of class breaks the country looks even; with another it looks sharply divided. What should she do?", options:[
-     {t:"Choose whichever map supports her argument", why:"That would mislead readers."},
-     {t:"Stop using classes and use rainbow colors so that every value is different", why:"Rainbow colors create their own distortions."},
-     {t:"Report the breaks and test other reasonable breaks", ok:true, why:"Right. Showing the method lets readers judge, and testing other breaks checks the pattern."},
-     {t:"Switch to a count map", why:"Counts would add another problem rather than solving this one."}]},
-   {id:"e2u21-q48", lesson:"e2u21-l8", level:3, q:"What is the most accurate description of John Snow’s 1854 cholera map?", options:[
-     {t:"It was a choropleth of London’s death rates", why:"He marked individual deaths on streets, like a dot map."},
-     {t:"It showed a cluster; another comparison tested the cause", ok:true, why:"Right. The map showed the pattern; the comparison tested the cause."},
-     {t:"It proved by itself, without other evidence, that cholera spreads through water", why:"Historians note that his comparison of two water companies was the stronger test."},
-     {t:"It showed that cholera spread through bad air", why:"Snow argued that cholera spread through water."}]},
-   /* ---- Lesson 9 (e2u21-l9) ---- */
-   {id:"e2u21-q49", lesson:"e2u21-l9", level:1, q:"What does a GPS satellite send?", options:[
-     {t:"Timed signals with its position", ok:true, why:"Right. The receiver uses these to calculate its own position."},
-     {t:"Photos of people on the ground", why:"GPS satellites don’t take photos."},
-     {t:"The location of every phone that is switched on", why:"Satellites don’t know where phones are; phones work it out."},
-     {t:"Weather forecasts", why:"That is the job of other satellites."}]},
-   {id:"e2u21-q50", lesson:"e2u21-l9", level:1, q:"In a GIS, what is a **layer**?", options:[
-     {t:"A thick printed map", why:"A layer is a set of data, not paper."},
-     {t:"A projection", why:"Projection is how the Earth is flattened, not a data set."},
-     {t:"A satellite in orbit that collects the map data", why:"Satellites can provide data, but a layer is the data set itself."},
-     {t:"One kind of data for an area", ok:true, why:"Right. Layers line up because they share coordinates."}]},
-   {id:"e2u21-q51", lesson:"e2u21-l9", level:2, q:"Why can’t a 30 m resolution satellite image show individual houses?", options:[
-     {t:"Because houses are covered by clouds", why:"Clouds can hide the ground, but the main reason here is pixel size."},
-     {t:"Because satellites can’t see buildings at all from that height", why:"Higher-resolution images do show buildings."},
-     {t:"Each 30 m pixel is bigger than most houses", ok:true, why:"Right. Objects smaller than a pixel blur into it."},
-     {t:"Because houses don’t reflect light", why:"Roofs reflect light; they are just smaller than the pixels."}]},
-   {id:"e2u21-q52", lesson:"e2u21-l9", level:2, q:"Why does a receiver need signals from at least four satellites?", options:[
-     {t:"Because each satellite sends only one digit of the position", why:"Each satellite sends its time and position; the receiver combines distances."},
-     {t:"To find position, height and the clock error", ok:true, why:"Right. Four distances solve for position in three dimensions plus a clock error."},
-     {t:"Because the law requires four", why:"It is a matter of geometry, not law."},
-     {t:"To take a photo from four angles", why:"Positioning doesn’t use photos."}]},
-   {id:"e2u21-q53", lesson:"e2u21-l9", level:3, q:"A ministry plans a school using a GIS overlay. The data leave out an informal settlement with no official addresses. What is the risk?", options:[
-     {t:"Its children may be left out; fill the gap with fieldwork", ok:true, why:"Right. Missing data can leave people out; fieldwork and open mapping can fill the gap."},
-     {t:"None, because the GIS adds missing places by itself from satellite images", why:"GIS results are only as complete as the data."},
-     {t:"The overlay will crash", why:"Missing data won’t stop the software; it will give an incomplete answer."},
-     {t:"The settlement will appear twice", why:"It won’t appear at all, which is the problem."}]},
-   {id:"e2u21-q54", lesson:"e2u21-l9", level:3, q:"An app company sells its users’ phone location histories without clear consent. Who is responsible for this use of the data?", options:[
-     {t:"The GPS satellites and the government agencies that run them, because they produced the data", why:"Satellites only send signals; the phone calculated the position, and the company chose to store and sell it."},
-     {t:"The users, because they carried phones", why:"Carrying a phone isn’t consent to sale of location histories."},
-     {t:"Nobody, because location data are public", why:"Personal location histories are not public, and many laws limit their use."},
-     {t:"The company that collected and sold it", ok:true, why:"Right. Responsibility lies with the organizations that decide how location data are kept and used."}]},
-   /* ---- Lesson 10 (e2u21-l10) ---- */
-   {id:"e2u21-q55", lesson:"e2u21-l10", level:1, q:"What is an **endonym**?", options:[
-     {t:"A name for a place in another language, like Warsaw for Warszawa", why:"That is an exonym."},
-     {t:"Any name that was changed after independence", why:"A renamed place has a new endonym, but not every endonym is a new name."},
-     {t:"The local name, in a language of that area", ok:true, why:"Right. Warszawa and Mumbai are endonyms."},
-     {t:"A name that appears only on old maps", why:"Endonyms are the current local names."}]},
-   {id:"e2u21-q56", lesson:"e2u21-l10", level:1, q:"What is a **mental map**?", options:[
-     {t:"A map printed in a psychology book to show how the brain is organized", why:"A mental map is in a person’s head, not on paper."},
-     {t:"A person’s inner picture of places", ok:true, why:"Right. Mental maps show what people know, use and feel."},
-     {t:"A map made by a GIS", why:"A GIS map is digital data, not an inner picture."},
-     {t:"A map with no scale", why:"Many sketch maps lack scale, but that isn’t the definition."}]},
-   {id:"e2u21-q57", lesson:"e2u21-l10", level:2, q:"Which renaming brought a place name closer to a local language?", options:[
-     {t:"Bombay to Mumbai in 1995", ok:true, why:"Right. Mumbai comes from a local name."},
-     {t:"Warszawa to Warsaw on English maps", why:"That is an exonym, not a renaming by the city."},
-     {t:"Greenwich becoming 0° longitude in 1884", why:"That was the choice of a prime meridian, not a renaming."},
-     {t:"Lisboa called Lisbonne in French", why:"That is an exonym used in French."}]},
-   {id:"e2u21-q58", lesson:"e2u21-l10", level:2, q:"Who drew most of Africa’s present borders?", options:[
-     {t:"African rulers at the Berlin Conference", why:"No African rulers were invited to the conference."},
-     {t:"The United Nations in 1945", why:"Most borders were drawn decades before the UN existed."},
-     {t:"Nobody: they all follow rivers, mountains and the edges of old kingdoms", why:"Many follow straight lines, not natural features."},
-     {t:"Colonial governments, in treaties among themselves", ok:true, why:"Right. The evidence points to colonial governments."}]},
-   {id:"e2u21-q59", lesson:"e2u21-l10", level:3, q:"Kenji compares two atlases from different countries. One shows a border as a solid line; the other shows it as a dashed line with a note. How should he describe this?", options:[
-     {t:"The atlas with the solid line is correct, because it is clearer", why:"Clarity doesn’t settle a dispute. This takes a side."},
-     {t:"The atlas with the dashed line is wrong, because borders should be solid", why:"Dashed lines are a normal way to show disputed boundaries."},
-     {t:"The atlases differ; one marks the border as disputed", ok:true, why:"Right. A neutral description reports who shows what."},
-     {t:"Both atlases are useless", why:"Both are useful evidence about how different countries see the area."}]},
-   {id:"e2u21-q60", lesson:"e2u21-l10", level:3, q:"Fatima and her brother draw sketch maps of their city. Hers shows many bus stops; his shows roads and parking. What is the best conclusion?", options:[
-     {t:"His map is more accurate, because roads are bigger and appear on every official map", why:"Neither map measures accuracy; each shows how its maker uses the city."},
-     {t:"Each map reflects how that person travels", ok:true, why:"Right. Different routines produce different mental maps."},
-     {t:"Her map is wrong, because bus stops are small", why:"Small features can be very important in someone’s mental map."},
-     {t:"Sketch maps can’t be compared", why:"Comparing them is how researchers learn about different experiences."}]},
-   /* ---- Lesson 11 (e2u21-l11) ---- */
-   {id:"e2u21-q61", lesson:"e2u21-l11", level:1, q:"How many degrees of longitude does the Earth turn in one hour?", options:[
-     {t:"15°", ok:true, why:"Right. 360 ÷ 24 = 15."},
-     {t:"1°", why:"360° in 24 hours is 15° per hour."},
-     {t:"24°", why:"24 is the number of hours in a day."},
-     {t:"360°", why:"That is a full turn, which takes about 24 hours."}]},
-   {id:"e2u21-q62", lesson:"e2u21-l11", level:1, q:"Crossing the International Date Line going **east**, what happens to the date?", options:[
-     {t:"It goes forward one day", why:"That happens going west."},
-     {t:"It stays the same", why:"Crossing the line always changes the date."},
-     {t:"It changes by one hour", why:"The date line changes the date, not just the hour."},
-     {t:"It goes back one day", ok:true, why:"Right. Going east across the line, subtract a day."}]},
-   {id:"e2u21-q63", lesson:"e2u21-l11", level:2, q:"It is **20:00 in Seoul** (UTC+9). What time is it in **Nairobi** (UTC+3)?", options:[
-     {t:"02:00", why:"This adds the 6-hour difference. Nairobi is west of Seoul, so it is behind."},
-     {t:"08:00", why:"This subtracts both offsets (9 + 3). The difference is 6 hours."},
-     {t:"14:00", ok:true, why:"Right. 20:00 − 9 = 11:00 UTC; 11:00 + 3 = 14:00."},
-     {t:"17:00", why:"This subtracts only 3 hours."}]},
-   {id:"e2u21-q64", lesson:"e2u21-l11", level:2, q:"Why does India use UTC+5:30 rather than a whole-hour offset?", options:[
-     {t:"Because the 1884 conference required countries in Asia to use half-hour zones", why:"The conference didn’t set national time zones."},
-     {t:"It chose one zone between its east and west", ok:true, why:"Right. Governments choose their time; half-hour offsets are allowed."},
-     {t:"Because India is exactly on the prime meridian", why:"India is far east of the prime meridian."},
-     {t:"Because of daylight saving time", why:"India doesn’t use daylight saving time."}]},
-   {id:"e2u21-q65", lesson:"e2u21-l11", level:3, q:"A boat leaves Fiji (west of the date line) on Saturday and sails east across the line. One hour later, what day is it on board, by local reckoning?", options:[
-     {t:"Friday", ok:true, why:"Right. Crossing east, they subtract a day: Saturday becomes Friday."},
-     {t:"Sunday", why:"Going east, the date goes back, not forward."},
-     {t:"Still Saturday, without change", why:"Crossing the line changes the date."},
-     {t:"Monday", why:"That would be two days forward."}]},
-   {id:"e2u21-q66", lesson:"e2u21-l11", level:3, q:"Why did Samoa move to the west side of the date line at the end of 2011?", options:[
-     {t:"Because a treaty required all Pacific countries to move to the same side of the line", why:"No treaty fixes the date line; countries choose."},
-     {t:"Because the Earth’s spin changed", why:"Nothing physical changed; it was a government decision."},
-     {t:"To be on the same date as American Samoa", why:"It moved away from American Samoa’s date."},
-     {t:"To share working days with its main trade partners", ok:true, why:"Right. Being a day behind them meant fewer shared business days."}]},
-   /* ---- Lesson 12 (e2u21-l12) ---- */
-   {id:"e2u21-q67", lesson:"e2u21-l12", level:1, q:"Which is one of the five map-reading questions in Lesson 12?", options:[
-     {t:"Is the map beautiful?", why:"Beauty is not one of the five questions."},
-     {t:"Has the map been shared many times?", why:"Popularity tells you nothing about accuracy."},
-     {t:"Where do the data come from, and when?", ok:true, why:"Right. Source and date are question 4."},
-     {t:"Does the map use bright colors?", why:"Colors matter only as part of reading the symbols."}]},
-   {id:"e2u21-q68", lesson:"e2u21-l12", level:1, q:"Which unit of this primer turns to climate, landforms and natural hazards?", options:[
-     {t:"Unit 17", why:"Unit 17 is this unit: maps, scale and place."},
-     {t:"Unit 18", ok:true, why:"Right. Unit 18 covers climate, landforms and natural hazards."},
-     {t:"Unit 19", why:"Unit 19 covers population, cities and movement."},
-     {t:"Unit 20", why:"Unit 20 covers resources, land use and the environment."}]},
-   {id:"e2u21-q69", lesson:"e2u21-l12", level:2, q:"A world map of “phone users” shades countries by number of users on a Mercator projection. Which pair of changes would make it fairest for comparing countries?", options:[
-     {t:"Map rates on an equal-area projection", ok:true, why:"Right. Rates fix the population problem; equal-area fixes sizes."},
-     {t:"Brighter colors and a bigger title", why:"These don’t fix the counts or the size distortion."},
-     {t:"Show the counts on a larger-scale map so the small countries are easier to see", why:"Counts still mainly show population, and a world map can’t be large scale."},
-     {t:"Turn the map so south is at the top", why:"Orientation doesn’t change counts or areas."}]},
-   {id:"e2u21-q70", lesson:"e2u21-l12", level:2, q:"A flood map at 1:50,000 shows a clinic 3 cm from the river. How far is that on the ground?", options:[
-     {t:"150 m", why:"150,000 cm is 1,500 m, not 150 m."},
-     {t:"15 km", why:"This divides by 10,000 instead of 100,000."},
-     {t:"150 km", why:"This is 100 times too large."},
-     {t:"1.5 km", ok:true, why:"Right. 3 × 50,000 = 150,000 cm = 1.5 km."}]},
-   {id:"e2u21-q71", lesson:"e2u21-l12", level:3, q:"An official agency’s map of school access is from 2009. What should a planner in 2026 do?", options:[
-     {t:"Trust it fully, because it is official", why:"Official maps are usually reliable, but old data can miss new roads, schools and homes."},
-     {t:"Throw it away, because maps more than ten years old are always wrong about everything", why:"Old maps can still be useful, especially for showing change."},
-     {t:"Use it as a start, and check for newer data", ok:true, why:"Right. The date is a reason to check, not to throw the map away."},
-     {t:"Change its projection to update it", why:"Projection doesn’t update the data."}]},
-   {id:"e2u21-q72", lesson:"e2u21-l12", level:3, q:"Which reading of a map uses the most ideas from this unit?", options:[
-     {t:"“The map is colorful and easy to read.”", why:"This looks only at style."},
-     {t:"“Counts, Mercator, no date, a campaign group: I’ll check it against official rates.”", ok:true, why:"Right. It checks map type, projection, date, maker and purpose."},
-     {t:"“It is on a famous website, so it is right.”", why:"The website’s fame doesn’t check the map."},
-     {t:"“The legend is at the bottom, the title is at the top, and the colors look professional, so it is reliable.”", why:"Position of the legend is not a key question."}]}
+   /* ---- Lesson 1 · What IR studies ---- */
+   {id:"e2u21-q01", lesson:"e2u21-l1", level:1, q:"What is the difference between “international relations” and “International Relations” in textbooks?", options:[
+     {t:"Lower case means the activity; capitals mean the academic field.", ok:true, why:"The small-letter version means the relations themselves. The capitalized version means the field that studies them. The E-IR textbook explains this convention: IR, the field, studies international relations, the activity."},
+     {t:"There is no difference; it’s a matter of style.", why:"Textbooks use the capitals deliberately to separate the field from what it studies."},
+     {t:"The capitalized version means only relations between great powers.", why:"Capitals mark the academic field, not a subset of states."},
+     {t:"The small-letter version means relations inside one country.", why:"Both versions are about relations across borders."}]},
+   {id:"e2u21-q02", lesson:"e2u21-l1", level:2, q:"Mei notices that cleaning products sold in many different countries carry the same warning symbols in red-bordered diamonds. What best explains this?", options:[
+     {t:"Governments agreed a shared labeling system through the United Nations.", ok:true, why:"Right. States worked out a common system for labeling dangerous chemicals through the UN, and many have put it into their own laws. It is an everyday example of international cooperation."},
+     {t:"One company prints every label in the world.", why:"Many companies make the labels. The shared design comes from an agreement between states."},
+     {t:"It is a coincidence of design.", why:"The match is deliberate: a shared system means a warning can be understood wherever the product is sold."},
+     {t:"A world government requires it.", why:"There is no world government. The system comes from cooperation between states."}]},
+   {id:"e2u21-q07", lesson:"e2u21-l1", level:2, q:"Lucía’s essay question is: “Should rich countries accept more refugees?” What will a good answer need?", options:[
+     {t:"Evidence about effects, and an open statement of the values used to judge them.", ok:true, why:"Right. “Should” makes it a judging question. Evidence helps, but the answer also rests on values such as fairness, safety or duty, so a good essay states them."},
+     {t:"Only numbers, because every question in IR has one factual answer.", why:"Numbers help, but they can’t settle what ought to happen on their own."},
+     {t:"Only the author’s own feelings, because evidence is useless for answering judging questions.", why:"Evidence still matters: it shows what different choices would actually lead to."},
+     {t:"Nothing: judging questions don’t belong in IR.", why:"Judging (normative) questions are part of IR. Good work just labels them as such."}]},
+   {id:"e2u21-q08", lesson:"e2u21-l1", level:3, q:"Oluwaseun reads that fuel prices in his city rose after fighting closed a shipping route on another continent. Which idea does this best illustrate?", options:[
+     {t:"Events in one place can change daily life far away, through trade and markets.", ok:true, why:"Right. Countries depend on each other through trade, so a distant conflict can reach local prices. This is one reason IR studies the world economy."},
+     {t:"Prices are set by a world government.", why:"There is no world government. Prices move through markets."},
+     {t:"It has nothing to do with international relations, because fuel prices are a purely local matter.", why:"Trade between countries, and the conflicts that disrupt it, are core IR topics."},
+     {t:"It proves that every country produces all its own fuel.", why:"It shows the opposite: many countries depend on imports."}]},
+   {id:"e2u21-q46", lesson:"e2u21-l1", level:2, q:"Which of these is mainly a **foreign policy** decision?", options:[
+     {t:"A government decides to open an embassy in a neighboring country.", ok:true, why:"Right. Foreign policy is what a government does toward the outside world, and opening an embassy is a step in relations with another state."},
+     {t:"A government raises the national minimum wage.", why:"That is a domestic decision about the country’s own economy."},
+     {t:"A city council builds a new library.", why:"That is a local decision with no other country involved."},
+     {t:"A court rules on a tax case between two citizens.", why:"That is domestic law, inside one country."}]},
+   {id:"e2u21-q47", lesson:"e2u21-l1", level:3, q:"Ana says: “IR is just opinions about foreign policy.” Which reply is best?", options:[
+     {t:"IR tests claims with evidence, and it says openly when it is making a judgment.", ok:true, why:"Right. IR uses evidence such as archives, data and interviews. IR has both explaining and judging questions. Good work tests explanations with evidence and says openly when it is making a value judgment."},
+     {t:"She’s right: IR has no way of checking claims, so every answer is just a personal view.", why:"IR checks claims against documents, data, interviews and careful comparison."},
+     {t:"IR uses only mathematics, so opinions play no part.", why:"IR uses many methods, and it also has judging debates about what should happen."},
+     {t:"IR avoids judging questions completely.", why:"Judging questions are part of IR. The point is to keep them apart from explaining questions."}]},
+   /* ---- Lesson 2 · Where the field came from ---- */
+   {id:"e2u21-q03", lesson:"e2u21-l6", level:1, q:"Where and when was the first university Department of International Politics founded, according to the standard story?", options:[
+     {t:"Aberystwyth, Wales, in 1919", ok:true, why:"Correct. The University College of Wales founded it in 1919, with the Woodrow Wilson Chair funded by the Davies family."},
+     {t:"Geneva, in 1945", why:"Geneva hosted the League of Nations from 1920, but the first department was in Wales, in 1919."},
+     {t:"Paris, in 1648", why:"1648 is the date of the Peace of Westphalia, signed in Münster and Osnabrück, not the founding of a university department."},
+     {t:"New York, in 1961", why:"Far too late, and the wrong place."}]},
+   {id:"e2u21-q04", lesson:"e2u21-l6", level:2, q:"Why was the early field of IR so hopeful about preventing war?", options:[
+     {t:"It began just after the First World War, when many hoped the League could prevent war.", ok:true, why:"Right. Many founders hoped law and the League of Nations could make war less likely. The Aberystwyth gift was made in memory of students killed in the war, to study the problems raised by the new League. That hope is what E. H. Carr later attacked."},
+     {t:"It was founded after the Second World War, when nuclear weapons seemed to make war impossible.", why:"The first department was founded in 1919, after the First World War."},
+     {t:"Its founders believed that power did not exist between states.", why:"That overstates it. Carr accused them of underrating power, not of denying it."},
+     {t:"Its founders had never seen a major war.", why:"The opposite: the field was born from the shock of the First World War."}]},
+   {id:"e2u21-q05", lesson:"e2u21-l6", level:2, q:"Which of these is the best evidence that thinking about relations between political communities is older than 1919?", options:[
+     {t:"The Amarna letters between Egypt and other kingdoms", ok:true, why:"Right. These diplomatic letters date from the 14th century BCE. They show organized diplomacy, with alliances, gifts and status, thousands of years before 1919."},
+     {t:"The founding of the United Nations in San Francisco in 1945", why:"That comes after 1919, so it can’t show earlier thinking."},
+     {t:"The Cold War", why:"The Cold War began after 1945."},
+     {t:"The invention of the internet", why:"That is much later and isn’t about thinking on world politics."}]},
+   {id:"e2u21-q06", lesson:"e2u21-l6", level:3, q:"A student says: “The 1919 founding story is false, so it doesn’t matter.” Which response best reflects the scholarly critique?", options:[
+     {t:"Its facts are right, but it leaves out older, non-Western thought.", ok:true, why:"Right. The story is accurate about the first university department, but it hides older and non-Western thought and the early field’s concern with empire and race. Critics such as Carvalho, Leira and Hobson, and Vitalis, call it a myth because of what it leaves out, not because nothing happened in 1919."},
+     {t:"The student is right: nothing important happened in Wales in 1919.", why:"The department and chair were real, and the field did take shape as a university subject after 1919."},
+     {t:"The critique says IR was actually founded in 1945.", why:"No. The critique is that origins are older and wider, not that a different date is correct."},
+     {t:"The critique says only European thinkers matter.", why:"The opposite: the critique asks the field to include thinkers and histories from outside Europe and North America."}]},
+   {id:"e2u21-q09", lesson:"e2u21-l6", level:1, q:"Who coined the word “international”?", options:[
+     {t:"Jeremy Bentham, in a book written in 1780 and published in 1789", ok:true, why:"Correct. He needed a word for law between nations."},
+     {t:"Woodrow Wilson, in 1919", why:"The word was already over a century old by then."},
+     {t:"Thucydides, in ancient Greece", why:"Thucydides wrote in Greek about the war between Athens and Sparta; the English word came much later."},
+     {t:"The UN, in 1945", why:"The word predates the UN by over 150 years."}]},
+   {id:"e2u21-q48", lesson:"e2u21-l6", level:2, q:"Why do historians of the field now stress scholars such as Ralph Bunche and Merze Tate of Howard University?", options:[
+     {t:"They challenged racial thinking in early American IR, yet were long left out of its history.", ok:true, why:"Right. Robert Vitalis shows how the Howard scholars questioned ideas of “race development” and how the field’s story of itself later left them out."},
+     {t:"They founded the Aberystwyth department in 1919.", why:"That department was founded in Wales, with Alfred Zimmern as its first professor."},
+     {t:"They coined the word “international”.", why:"Jeremy Bentham coined it, in a book written in 1780."},
+     {t:"They argued that European empires should last forever and that IR should study only Europe.", why:"The opposite: their work challenged empire and racial hierarchy."}]},
+   /* ---- Lesson 3 · What makes a state ---- */
+   {id:"e2u21-q10", lesson:"e2u21-l2", level:1, q:"Which list gives the four Montevideo criteria for statehood?", options:[
+     {t:"Population, territory, government, capacity for foreign relations", ok:true, why:"Correct: a permanent population, a defined territory, a government, and the capacity to enter into relations with other states (Article 1 of the 1933 Montevideo Convention)."},
+     {t:"Population, territory, democracy, membership of the United Nations", why:"Democracy and UN membership aren’t criteria."},
+     {t:"Army, currency, flag, national anthem", why:"These are common features of states, but they aren’t the legal criteria."},
+     {t:"Recognition by most states, territory, wealth, a capital city", why:"Montevideo says a state’s existence does not depend on recognition. Wealth is not a criterion."}]},
+   {id:"e2u21-q11", lesson:"e2u21-l2", level:2, q:"After an election, a country gets a new president and cabinet. A treaty the country signed 30 years ago still binds it. Why?", options:[
+     {t:"Treaties bind the state, which continues when governments change.", ok:true, why:"Right. The government is the group in charge now; the state, with its obligations, carries on."},
+     {t:"The new government must sign every old treaty again.", why:"No. Treaty obligations stay with the state unless it withdraws according to the treaty’s rules."},
+     {t:"Treaties bind only the people who signed them.", why:"Treaties are made by states, not by the individuals who sign them on the state’s behalf."},
+     {t:"Because the UN re-signs all treaties after each election.", why:"There is no such procedure."}]},
+   {id:"e2u21-q12", lesson:"e2u21-l2", level:2, q:"Which statement matches the **constitutive** view of recognition?", options:[
+     {t:"An entity becomes a state, in the eyes of other states, when they recognize it.", ok:true, why:"Right. On this view, recognition creates (constitutes) statehood."},
+     {t:"An entity is a state as soon as it meets the four criteria, whatever other states say.", why:"That is the declaratory view, which Montevideo’s Article 3 takes."},
+     {t:"Recognition is impossible under international law.", why:"States recognize each other all the time."},
+     {t:"Only the UN Secretary-General can recognize states.", why:"Recognition is done by individual states. The UN admits members, a separate step."}]},
+   {id:"e2u21-q49", lesson:"e2u21-l2", level:2, q:"An island state of about 10,000 people has its own government and makes its own treaties. A commentator says it is “too small to be a real state”. What does the Montevideo Convention imply?", options:[
+     {t:"It can be a state: there is no minimum size, and it meets the criteria.", ok:true, why:"Right. The criteria ask for a permanent population, not a large one. Several UN members have only tens of thousands of people or fewer."},
+     {t:"A state needs at least one million people.", why:"No such rule exists in the convention."},
+     {t:"Small places can only be regions of larger states.", why:"Many small places are independent states with UN seats."},
+     {t:"It is a state only if a great power recognizes it.", why:"Montevideo’s Article 3 says a state’s existence doesn’t depend on recognition."}]},
+   {id:"e2u21-q50", lesson:"e2u21-l2", level:1, q:"What did the League of Nations ask its members to do about Manchukuo in 1933?", options:[
+     {t:"Not to recognize it", ok:true, why:"Correct. A League report found it did not come from a genuine independence movement, and the League called for non-recognition."},
+     {t:"Recognize it as a new state", why:"The League asked for the opposite."},
+     {t:"Send troops to defend it", why:"The League called for non-recognition, not military support."},
+     {t:"Admit it as a League member", why:"Manchukuo was never admitted. Japan itself announced it was leaving the League."}]},
+   {id:"e2u21-q51", lesson:"e2u21-l2", level:3, q:"After a coup in Country Z, most other countries keep treating Z as a state but refuse to accept the new rulers as its government. What are they doing?", options:[
+     {t:"Recognizing the state while withholding recognition of the new government", ok:true, why:"Right. Recognition of a state and recognition of a government are different. The state continues; the question is who may speak for it."},
+     {t:"Withdrawing recognition of Z as a state", why:"They still treat Z as a state. Only the new rulers are in question."},
+     {t:"Applying the constitutive view, so Z stops being a state until it is recognized", why:"That view is about whether a state exists at all. Here no one doubts that Z is a state."},
+     {t:"Expelling Z from the UN", why:"Nothing here removes Z from the UN. Other states are only deciding who represents it."}]},
+   /* ---- Lesson 4 · Sovereignty ---- */
+   {id:"e2u21-q13", lesson:"e2u21-l7", level:1, q:"What does Article 2(1) of the UN Charter say the UN is based on?", options:[
+     {t:"The principle of the sovereign equality of all its Members", ok:true, why:"Correct. It is the Charter’s first principle."},
+     {t:"The leadership of the five permanent members", why:"They have special powers in the Security Council. But Article 2(1) states sovereign equality."},
+     {t:"A world government over all states", why:"The UN isn’t a world government; it is built on sovereign states."},
+     {t:"Democratic elections in every member state", why:"The Charter doesn’t require members to be democracies."}]},
+   {id:"e2u21-q14", lesson:"e2u21-l7", level:3, q:"A textbook says: “The Peace of Westphalia in 1648 created the system of sovereign states we have today.” How would historians who speak of the “Westphalian myth” respond?", options:[
+     {t:"The treaties didn’t create it; the system grew gradually.", ok:true, why:"Right. The treaties didn’t set out modern sovereignty: the Holy Roman Empire continued until 1806, outside powers gained guarantor rights, and the state system spread through empire and decolonization. This is the core of Osiander’s critique and of later historians’ work."},
+     {t:"The treaties were never signed.", why:"They were signed in Münster and Osnabrück in 1648; the debate is about what they did."},
+     {t:"Sovereign states were actually created by the UN in 1945.", why:"The critique doesn’t replace 1648 with 1945; it says the system grew over centuries."},
+     {t:"The treaties abolished all empires.", why:"They didn’t; empires dominated much of the world for centuries afterward."}]},
+   {id:"e2u21-q17", lesson:"e2u21-l7", level:3, q:"Stephen Krasner called sovereignty “organized hypocrisy”. Which situation best shows his point?", options:[
+     {t:"A strong state demands non-interference but meddles abroad.", ok:true, why:"Right. For example, it insists on non-interference for itself while funding opposition groups in a weaker neighbor. The rule is proclaimed by all and broken by some when it suits them."},
+     {t:"Two equal states respect each other’s borders for centuries.", why:"That shows sovereignty working as intended, not hypocrisy."},
+     {t:"A state holds an election.", why:"Elections are domestic politics. They say nothing about breaking the sovereignty rule."},
+     {t:"A small state joins the UN.", why:"Joining the UN is a voluntary act consistent with sovereignty."}]},
+   {id:"e2u21-q52", lesson:"e2u21-l7", level:1, q:"What is **internal** sovereignty?", options:[
+     {t:"A state’s final authority over its own territory and people", ok:true, why:"Correct. Its laws apply there and its courts decide."},
+     {t:"A state’s independence from any outside authority", why:"That is external sovereignty."},
+     {t:"A people’s right to choose its political status", why:"That is self-determination."},
+     {t:"Membership of the United Nations", why:"UN membership is a separate matter. Sovereignty comes first."}]},
+   {id:"e2u21-q53", lesson:"e2u21-l7", level:2, q:"Members of a regional union let a shared court settle their trade disputes, and any member may leave the union. How do many international lawyers describe this?", options:[
+     {t:"As an exercise of sovereignty, because the states chose it and can leave", ok:true, why:"Right. The states chose it and can, in principle, leave. Many lawyers see joining as a sovereign act. Critics reply that leaving may be too costly to be a real choice."},
+     {t:"As the end of the members’ statehood", why:"The members remain states with populations, territory, governments and independence."},
+     {t:"As organized hypocrisy", why:"Krasner’s phrase is about claiming a rule while breaking it. Here the states openly agreed."},
+     {t:"As a breach of Article 2(7) of the UN Charter, which protects domestic jurisdiction", why:"Article 2(7) limits the UN. It doesn’t stop states from agreeing to shared courts."}]},
+   {id:"e2u21-q54", lesson:"e2u21-l7", level:3, q:"Why does the Peace of Augsburg (1555) matter to the “Westphalian myth” debate?", options:[
+     {t:"The rule that a ruler chose his territory’s religion dates from 1555, not 1648.", ok:true, why:"Right. This is one of the pieces of evidence Osiander and others use to show that 1648 did not invent the ideas it is credited with."},
+     {t:"It abolished the Holy Roman Empire.", why:"The Empire lasted until 1806."},
+     {t:"It founded the United Nations.", why:"The UN was founded in 1945."},
+     {t:"It created the first sovereign states outside Europe, almost a century before Westphalia.", why:"Augsburg was a settlement inside the Holy Roman Empire."}]},
+   /* ---- Lesson 5 · Nations ---- */
+   {id:"e2u21-q15", lesson:"e2u21-l8", level:1, q:"What did Benedict Anderson mean by calling nations “imagined communities”?", options:[
+     {t:"Members never meet most others, yet feel bound together.", ok:true, why:"Right. They feel bound together through shared stories, symbols and media. “Imagined” doesn’t mean fake: the bond is real in its effects."},
+     {t:"Nations don’t really exist and have no effects on anyone.", why:"Anderson’s point is the opposite: imagined bonds are powerful."},
+     {t:"Nations are invented by novelists.", why:"He studied how print and media helped people imagine the nation, not fiction writers inventing them."},
+     {t:"Only small villages count as communities.", why:"His point is precisely about large groups that can’t all meet."}]},
+   {id:"e2u21-q16", lesson:"e2u21-l8", level:2, q:"Which example best shows one nation living across several states?", options:[
+     {t:"Somali communities in Somalia, Ethiopia, Kenya and Djibouti", ok:true, why:"Right. One people with a shared identity spread across several states."},
+     {t:"A country with one dominant language and very few minorities", why:"That is closer to the nation-state ideal."},
+     {t:"A state whose constitution calls it plurinational", why:"That is several nations in one state, the reverse pattern."},
+     {t:"A city with residents from many countries", why:"That is diversity inside one place, not a nation spread across states."}]},
+   {id:"e2u21-q18", lesson:"e2u21-l8", level:2, q:"Lucía reads that a movement wants its people to decide by vote whether to become independent. Which principle is the movement appealing to?", options:[
+     {t:"Self-determination", ok:true, why:"Right. Self-determination is the principle that a people chooses its own political status."},
+     {t:"Sovereign equality", why:"Sovereign equality is about relations between existing states. It is not about a people choosing its status."},
+     {t:"Non-interference", why:"Non-interference protects existing states from outsiders. It isn’t a claim to independence."},
+     {t:"Recognition", why:"Recognition is what other states may do afterward. The movement’s claim rests on self-determination."}]},
+   {id:"e2u21-q55", lesson:"e2u21-l8", level:1, q:"What is a **stateless nation**?", options:[
+     {t:"A nation without a state of its own, whose members live in other states", ok:true, why:"Correct. Its members are citizens or residents of one or more other states. The Kurds are often given as an example."},
+     {t:"A state with no nation inside it", why:"Every state has people. A stateless nation is the reverse: a nation without a state."},
+     {t:"A person who has no citizenship of any state, also called a stateless person", why:"That is a stateless person, a different idea. A stateless nation is a whole people without its own state."},
+     {t:"A nation that refuses to join the UN", why:"Only states can join the UN. A stateless nation has no state to join with."}]},
+   {id:"e2u21-q56", lesson:"e2u21-l8", level:2, q:"A party says only people whose ancestors were born in the country can ever be “real” members of the nation. Which idea does this lean on?", options:[
+     {t:"Ethnic nationalism", ok:true, why:"Right. It bases belonging on descent, so newcomers can never fully join."},
+     {t:"Civic nationalism", why:"Civic nationalism bases belonging on shared citizenship and law, so newcomers can join."},
+     {t:"Self-determination", why:"Self-determination is a people’s right to choose its political status, not a rule about who belongs."},
+     {t:"Sovereign equality", why:"Sovereign equality is about states being equal in law, not about who belongs to a nation."}]},
+   {id:"e2u21-q57", lesson:"e2u21-l8", level:3, q:"A language group in one province asks for its own parliament and schools in its language, but not for independence. Is this a claim to self-determination?", options:[
+     {t:"Yes: self-determination can mean self-government inside an existing state.", ok:true, why:"Right. Self-determination does not always mean a new state. It can also mean powers to govern local matters within the state."},
+     {t:"No: self-determination always means a new state.", why:"Independence is one form. Self-government inside a state is another."},
+     {t:"No: only colonies can claim self-determination.", why:"It was central to decolonization, but the idea is used much more widely."},
+     {t:"Yes, and the state must therefore give the province independence.", why:"The group isn’t asking for independence, and self-determination doesn’t force any one outcome."}]},
+   /* ---- Lesson 6 · Anarchy ---- */
+   {id:"e2u21-q19", lesson:"e2u21-l3", level:1, q:"In IR, what does “anarchy” mean?", options:[
+     {t:"There is no central authority, such as a world government, above states.", ok:true, why:"Correct. It describes the structure of the system."},
+     {t:"Constant chaos and war", why:"That is the everyday meaning, not the IR one. There is much order inside anarchy."},
+     {t:"Rule by anarchist parties", why:"The IR term has nothing to do with anarchist movements."},
+     {t:"The collapse of a country’s government", why:"That is state failure, a different idea."}]},
+   {id:"e2u21-q20", lesson:"e2u21-l3", level:2, q:"Pilots from dozens of countries use the same procedures to land at foreign airports, though no world police enforces them. What does this best show?", options:[
+     {t:"Order can exist inside anarchy when states agree on rules.", ok:true, why:"Right. States agree on rules and follow them for mutual benefit. Aviation rules, set through the 1944 Chicago Convention and ICAO, are kept because everyone gains."},
+     {t:"The world has a single government in charge of aviation.", why:"ICAO is an IGO of states, not a government above them."},
+     {t:"Anarchy means chaos in the skies.", why:"The example shows the opposite."},
+     {t:"Only great powers fly planes.", why:"Airlines from many countries use the shared rules."}]},
+   {id:"e2u21-q23", lesson:"e2u21-l3", level:1, q:"What does the 1961 Vienna Convention on Diplomatic Relations do?", options:[
+     {t:"Protects embassies and gives diplomats immunity", ok:true, why:"Correct. This lets states keep talking even when relations are bad. It is one of the most widely respected treaties."},
+     {t:"Creates a world government", why:"It sets rules for diplomacy between sovereign states; it creates no government."},
+     {t:"Bans all spying", why:"It deals with diplomatic missions and immunity, not a spying ban."},
+     {t:"Founded the United Nations and its Security Council", why:"The UN was founded by its Charter in 1945."}]},
+   {id:"e2u21-q24", lesson:"e2u21-l3", level:3, q:"A commentator argues: “Because there is no world government, cooperation between states is impossible.” Which is the strongest counter-example?", options:[
+     {t:"The Universal Postal Union, in place since 1874", ok:true, why:"Right. Almost every country belongs to it, and post has crossed borders under its shared rules ever since. Long-lasting, near-universal cooperation inside anarchy refutes the claim."},
+     {t:"Some wars have happened between neighboring states.", why:"Wars don’t refute the claim; they are consistent with it. A counter-example must show cooperation."},
+     {t:"Some states are larger than others.", why:"Size differences don’t address whether cooperation happens."},
+     {t:"The UN is a world government.", why:"That is false, so it can’t be a counter-example."}]},
+   {id:"e2u21-q27", lesson:"e2u21-l3", level:2, q:"What is a great power?", options:[
+     {t:"A state that can shape events far beyond its region", ok:true, why:"Correct. It is strong militarily, economically and politically. Great powers have reach as well as strength; the very strongest are sometimes called superpowers."},
+     {t:"Any state that is a member of the UN", why:"Almost every state is a UN member; few are great powers."},
+     {t:"A state with a very large population and a big territory", why:"Population alone doesn’t make a great power; reach and capability do."},
+     {t:"A state with the oldest government", why:"Age of government has nothing to do with it."}]},
+   {id:"e2u21-q58", lesson:"e2u21-l3", level:2, q:"With no authority above it, State K builds up its own army because it can’t count on anyone else to protect it. What do some scholars call this?", options:[
+     {t:"Self-help", ok:true, why:"Right. In an anarchy each state must in the end look after its own safety."},
+     {t:"Reciprocity", why:"Reciprocity is returning another state’s treatment. Here K acts alone for its own safety."},
+     {t:"Sovereign equality", why:"Sovereign equality is about legal status, not about providing for one’s own defense."},
+     {t:"Hierarchy", why:"Hierarchy means an authority above everyone. K acts as it does because there isn’t one."}]},
+   /* ---- Lesson 7 · Many actors ---- */
+   {id:"e2u21-q21", lesson:"e2u21-l9", level:1, q:"Which is an intergovernmental organization (IGO)?", options:[
+     {t:"The African Union", ok:true, why:"Correct. Its members are African states."},
+     {t:"Amnesty International", why:"Amnesty is an NGO: private and independent of governments."},
+     {t:"A car company with factories in five countries", why:"That is a multinational corporation."},
+     {t:"A rebel movement", why:"That is a non-state armed group."}]},
+   {id:"e2u21-q22", lesson:"e2u21-l9", level:2, q:"Clean Water Now, a charity funded by private donors, drills wells in several countries and lobbies governments for safe water laws. What kind of actor is it?", options:[
+     {t:"An NGO", ok:true, why:"Right. It is private, not-for-profit and independent of governments, and it works on a cause across borders."},
+     {t:"An IGO", why:"IGOs have states as members. This charity is run by private people."},
+     {t:"A multinational corporation", why:"It works in several countries, but it isn’t a for-profit company."},
+     {t:"A government agency", why:"It is funded by private donors and independent of governments."}]},
+   {id:"e2u21-q25", lesson:"e2u21-l9", level:2, q:"Which case best shows NGOs helping to create international law?", options:[
+     {t:"The International Campaign to Ban Landmines", ok:true, why:"Right. It worked with governments to produce the 1997 Mine Ban Treaty. NGOs pushed for the treaty; states then negotiated, signed and ratified it."},
+     {t:"The Congress of Vienna in 1815, after Napoleon’s defeat", why:"That was a meeting of great-power governments."},
+     {t:"The founding of NATO in 1949", why:"NATO was created by states as a military alliance."},
+     {t:"The Berlin Conference of 1884–1885", why:"That was a conference of governments, almost all European, that set rules for claiming Africa. No NGOs were involved."}]},
+   {id:"e2u21-q26", lesson:"e2u21-l9", level:3, q:"Several big-city mayors from different continents agree to cut emissions from buses and buildings, through a network such as C40. How should an IR student classify this?", options:[
+     {t:"City diplomacy: sub-state actors working across borders on issues they control", ok:true, why:"Right. Cities can’t sign treaties as states do, but they act internationally in their own areas of responsibility."},
+     {t:"A treaty between states", why:"Mayors aren’t making a treaty on behalf of their states."},
+     {t:"The work of an IGO of states", why:"The members are cities, not states."},
+     {t:"It isn’t international at all, because cities are local.", why:"Local governments cooperating across borders is international activity."}]},
+   {id:"e2u21-q59", lesson:"e2u21-l9", level:2, q:"A city network, a company and an IGO all join the same climate campaign. Which of the four questions best tells the IGO apart from the other two?", options:[
+     {t:"Who are its members or owners?", ok:true, why:"Right. An IGO’s members are states. The network’s members are cities, and the company is owned by shareholders."},
+     {t:"Where does it act?", why:"All three act in the same campaign, so this doesn’t separate them."},
+     {t:"Does it care about the climate?", why:"All three joined the campaign. Caring isn’t what defines an IGO."},
+     {t:"Is it older than ten years?", why:"Age doesn’t decide what kind of actor something is."}]},
+   {id:"e2u21-q60", lesson:"e2u21-l9", level:3, q:"The Red Cross (ICRC) meets the leaders of an armed group so that it can visit detainees. A critic says the Red Cross is “supporting rebels”. What is the best response?", options:[
+     {t:"Talking with armed groups to reach detainees does not mean approving of them.", ok:true, why:"Right. Humanitarian law binds all parties to a conflict, and the ICRC engages with them to protect people, without approving their aims."},
+     {t:"The critic is right: any contact with an armed group means supporting its aims.", why:"Contact for humanitarian reasons is not the same as support, and it often saves lives."},
+     {t:"Armed groups are IGOs, so meeting them is normal diplomacy.", why:"Armed groups are not IGOs; IGOs are made up of states."},
+     {t:"The Red Cross is a government agency, so it must meet everyone.", why:"The ICRC is a private, independent organization, not a government agency."}]},
+   /* ---- Lesson 8 · Levels of analysis ---- */
+   {id:"e2u21-q28", lesson:"e2u21-l4", level:1, q:"What are the three most common levels of analysis in IR?", options:[
+     {t:"Individual, state and system", ok:true, why:"Correct. Some textbooks add a group level."},
+     {t:"Local, regional and national", why:"Those are levels of government inside a country."},
+     {t:"Past, present and future", why:"Those are time periods, not levels of analysis."},
+     {t:"Economic, military and cultural", why:"Those are kinds of power or issue areas."}]},
+   {id:"e2u21-q29", lesson:"e2u21-l4", level:1, q:"In Waltz’s *Man, the State, and War* (1959), what is the “second image”?", options:[
+     {t:"The internal structure of states, such as their type of government", ok:true, why:"Correct. The first image is individuals; the third is the international system."},
+     {t:"Human nature", why:"That is the first image."},
+     {t:"International anarchy", why:"That is the third image."},
+     {t:"The weather and geography", why:"Waltz’s images don’t include these."}]},
+   {id:"e2u21-q30", lesson:"e2u21-l4", level:2, q:"“During the crisis the president was ill and exhausted, and he made a rushed choice.” At which level is this explanation?", options:[
+     {t:"Individual", ok:true, why:"Right. A leader’s health and state of mind are individual-level causes."},
+     {t:"State", why:"Nothing about the country’s institutions or domestic politics is mentioned."},
+     {t:"System", why:"The explanation is about one person, not the relations between states."},
+     {t:"None: a leader’s health can’t affect world events", why:"Leaders’ health, stress and judgment are classic individual-level causes."}]},
+   {id:"e2u21-q31", lesson:"e2u21-l4", level:3, q:"Kenji explains a trade war by pointing to the steel industry’s lobbying at home. Mei explains it by pointing to a new rival power offering cheap loans to the region. What is happening?", options:[
+     {t:"They are working at different levels, and both could be partly true.", ok:true, why:"Right. Kenji works at the state level, Mei at the system level. Seeing the levels shows the two aren’t necessarily rivals."},
+     {t:"One of them must be wrong, because only one level can explain an event.", why:"Most big events have causes at several levels."},
+     {t:"Both are using the individual level.", why:"Industry lobbying is state-level politics; a rival power’s moves are system-level."},
+     {t:"Neither is using a level of analysis.", why:"Both are, without naming them."}]},
+   {id:"e2u21-q32", lesson:"e2u21-l4", level:3, q:"An essay starts by explaining one country’s decision through its election campaign. It ends: “This proves that all states balance against rising powers.” What is the main problem?", options:[
+     {t:"It slides from the state level to the system level without noticing.", ok:true, why:"Right. This is Singer’s level-of-analysis problem. Evidence about one country’s election can’t prove a law about the whole system. Singer warned analysts to choose a level and be clear when they switch."},
+     {t:"Elections can never affect foreign policy.", why:"They often do. The problem is the jump to a claim about all states."},
+     {t:"It uses too many levels of analysis at once, which IR scholars never allow.", why:"Using several levels is fine if each is named. The problem is switching without noticing."},
+     {t:"There is no problem: one case proves a general law.", why:"One case can’t prove a pattern across all states."}]},
+   {id:"e2u21-q33", lesson:"e2u21-l4", level:2, q:"Which explanation of the end of the Cold War is pitched at the **system** level?", options:[
+     {t:"The arms race with the United States made it too costly for the Soviet Union to keep up.", ok:true, why:"Right. Competition between the two superpowers is about relations between states: the system level."},
+     {t:"Gorbachev came to believe that Western Europe was not a real military threat to the Soviet Union.", why:"A leader’s beliefs point to the individual level."},
+     {t:"The Soviet economy had grown slowly for years.", why:"A country’s own economy is a state-level cause."},
+     {t:"Gorbachev chose not to send troops into Eastern Europe in 1989.", why:"One leader’s choice points to the individual level."}]},
+   {id:"e2u21-q34", lesson:"e2u21-l4", level:1, q:"What did the Montreal Protocol (1987) set out to do?", options:[
+     {t:"Cut, and later end, the production of chemicals that destroy the ozone layer", ok:true, why:"Correct. Later changes turned the cuts into a phase-out, and in 2009 every UN member state had ratified it."},
+     {t:"Ban nuclear weapons tests", why:"That was the subject of other treaties. The Montreal Protocol is about chemicals that harm the ozone layer."},
+     {t:"Set up the United Nations", why:"The UN was set up in 1945."},
+     {t:"Ban landmines", why:"That was the 1997 Mine Ban Treaty."}]},
+   {id:"e2u21-q35", lesson:"e2u21-l4", level:3, q:"Priya’s essay says: “Wars happen because of human nature: people are aggressive.” What is the main weakness?", options:[
+     {t:"Human nature is roughly constant, so it can’t explain why wars start and stop.", ok:true, why:"Right. A constant can’t explain why wars happen at some times and not others. Waltz made exactly this point about first-image explanations: a constant can’t explain variation. State and system factors are needed too."},
+     {t:"Human nature is a system-level explanation.", why:"It is a first-image, individual-level explanation."},
+     {t:"Scholars already agree completely on the causes of war, so no new essay is needed.", why:"The causes of war are still debated."},
+     {t:"Human nature has nothing to do with IR.", why:"It is one level IR considers; the problem is relying on it alone."}]},
+   {id:"e2u21-q36", lesson:"e2u21-l4", level:2, q:"Which statement about levels and theories is accurate?", options:[
+     {t:"Levels are places to look for causes; theories say which level matters most.", ok:true, why:"Correct. Neorealism, for example, stresses the system level."},
+     {t:"Levels and theories are the same thing.", why:"A level is a scale of analysis; a theory makes a causal argument."},
+     {t:"Each theory must use all three levels equally, or it doesn’t count as a theory.", why:"Theories usually emphasize one level."},
+     {t:"Only the individual level has theories.", why:"There are theories at every level."}]},
+   /* ---- Lesson 9 · Empires ---- */
+   {id:"e2u21-q38", lesson:"e2u21-l5", level:1, q:"What was the Concert of Europe?", options:[
+     {t:"Great powers meeting after 1815 to manage crises", ok:true, why:"Correct. After the Congress of Vienna (1814–1815), Europe’s great powers met to manage crises and keep a balance. Austria, Prussia, Russia and Britain, later joined by France, met in conferences for several decades."},
+     {t:"A music festival celebrating the end of the Napoleonic Wars", why:"It was a diplomatic practice, not a musical event."},
+     {t:"The European Union’s first name", why:"The EU and its predecessors came after 1950."},
+     {t:"A treaty dividing Africa", why:"No. The closest match is the Berlin Conference of 1884–1885, which set rules for outside powers claiming African territory."}]},
+   {id:"e2u21-q43", lesson:"e2u21-l5", level:3, q:"Which piece of evidence best challenges the claim that non-European states were treated as equals in the 19th century?", options:[
+     {t:"China was forced to sign the Treaty of Nanjing, which gave foreigners special rights on its soil.", ok:true, why:"Right. Unequal treaties placed foreigners above local law and fixed low tariffs, so these states were not treated as legal equals."},
+     {t:"Europe’s great powers met at the Congress of Vienna.", why:"That shows how European powers managed crises among themselves. It says nothing about how others were treated."},
+     {t:"Haiti became independent in 1804.", why:"That shows successful resistance, not how other states were treated in law."},
+     {t:"The UN Charter promises sovereign equality.", why:"The Charter dates from 1945, long after the 19th century."}]},
+   {id:"e2u21-q61", lesson:"e2u21-l5", level:1, q:"What is an **empire**?", options:[
+     {t:"A large unit in which one center rules many peoples and territories, usually unequally", ok:true, why:"Correct. Examples range from Rome and Mali to the Ottoman and Mughal empires."},
+     {t:"Any state with a king or queen", why:"Many monarchies are not empires. An empire rules over many different peoples."},
+     {t:"A group of equal states that meet regularly to manage crises and keep a balance of power", why:"That describes something like the Concert of Europe, not an empire."},
+     {t:"A state whose borders match one nation", why:"That is the nation-state ideal, almost the opposite of an empire."}]},
+   {id:"e2u21-q62", lesson:"e2u21-l5", level:2, q:"What did the “standard of civilization” do in 19th-century international law?", options:[
+     {t:"It let European states decide who counted as full members of the “family of nations”.", ok:true, why:"Right. States judged not to meet the standard were often forced into unequal treaties."},
+     {t:"It gave every state an equal vote in a world assembly, whatever its size, wealth or religion.", why:"No such assembly existed then, and the standard did the opposite of creating equality."},
+     {t:"It required all states to become democracies.", why:"The standard was set by European states and was about being accepted by them, not about democracy."},
+     {t:"It ended colonial rule in Africa.", why:"Colonial rule in Africa spread in the late 19th century."}]},
+   {id:"e2u21-q63", lesson:"e2u21-l5", level:2, q:"Which country avoided colonial rule and later built an empire of its own, taking Taiwan in 1895 and Korea in 1910?", options:[
+     {t:"Japan", ok:true, why:"Correct. After the Meiji Restoration of 1868 it modernized rapidly and became a great power."},
+     {t:"Haiti", why:"Haiti won independence from French colonial rule in 1804, and it did not build an empire."},
+     {t:"Algeria", why:"Algeria was ruled by France until 1962."},
+     {t:"India", why:"Much of India was under British rule until 1947."}]},
+   {id:"e2u21-q64", lesson:"e2u21-l5", level:1, q:"Why is Haiti’s independence in 1804 important in world history?", options:[
+     {t:"It was the first independent state founded after a successful revolt of enslaved people.", ok:true, why:"Correct. It was also one of the first independence victories in the Americas."},
+     {t:"It was the first state to join the United Nations.", why:"The UN was founded in 1945."},
+     {t:"It ended the Atlantic slave trade everywhere at once.", why:"The trade and slavery continued elsewhere for decades."},
+     {t:"It was agreed at the Berlin Conference.", why:"The Berlin Conference was in 1884–1885 and dealt with Africa."}]},
+   /* ---- Lesson 10 · World wars to decolonization ---- */
+   {id:"e2u21-q37", lesson:"e2u21-l10", level:1, q:"How many members did the UN have when it began in 1945, and how many does it have now?", options:[
+     {t:"51 then; 193 now", ok:true, why:"Correct, according to the UN’s own membership records. South Sudan joined in 2011."},
+     {t:"193 then; 251 now", why:"193 is today’s figure; the UN began with 51."},
+     {t:"25 then; 150 now", why:"Both figures are wrong."},
+     {t:"51 then; 99 now", why:"The UN reached 99 members in 1960; it is 193 today."}]},
+   {id:"e2u21-q39", lesson:"e2u21-l10", level:2, q:"Why did UN membership jump between 1955 and 1970?", options:[
+     {t:"Decolonization: dozens of former colonies became independent and joined.", ok:true, why:"Right. They were in Africa, Asia and the Caribbean. Membership rose from 76 to 127; 17 states joined in 1960 alone."},
+     {t:"The Soviet Union broke up.", why:"That happened in 1991, raising membership in the early 1990s."},
+     {t:"Many small states merged into larger ones and then joined again under new names.", why:"Mergers would reduce the number of members."},
+     {t:"The UN started admitting cities.", why:"Only states can be UN members."}]},
+   {id:"e2u21-q40", lesson:"e2u21-l10", level:1, q:"What happened at the Bandung Conference in April 1955?", options:[
+     {t:"Asian and African leaders called for cooperation.", ok:true, why:"Correct. Leaders of 29 Asian and African governments called for cooperation, self-determination, an end to racial discrimination and peaceful coexistence. It laid the base for the Non-Aligned Movement."},
+     {t:"The superpowers divided Asia between them.", why:"Bandung was a meeting of Asian and African states, many aiming to avoid superpower blocs."},
+     {t:"The UN Charter was signed.", why:"That was in San Francisco on June 26, 1945."},
+     {t:"European powers agreed on rules for colonizing Africa.", why:"That was the Berlin Conference of 1884–1885."}]},
+   {id:"e2u21-q44", lesson:"e2u21-l10", level:3, q:"Which is a fair criticism of the term “Global South”?", options:[
+     {t:"It groups together countries that differ hugely, from very large economies to small island states.", ok:true, why:"Right. The label points to shared histories and positions, but its members differ a great deal, so it is a starting point, not a description of any one country."},
+     {t:"It is wrong because some of its countries lie north of the equator.", why:"That isn’t a flaw: the term was never meant as a line on the map."},
+     {t:"It only includes countries in South America.", why:"It covers much of Africa, Asia, Latin America, the Caribbean and the Pacific."},
+     {t:"It means the same as the Cold War’s Soviet bloc.", why:"That bloc was sometimes called the Second World. Global South is a different idea."}]},
+   {id:"e2u21-q65", lesson:"e2u21-l10", level:2, q:"Which statement about the League of Nations is accurate?", options:[
+     {t:"It began work in 1920, the United States never joined, and it failed to stop aggression in the 1930s.", ok:true, why:"Correct. It could not stop Japan in Manchuria (1931) or Italy in Ethiopia (1935)."},
+     {t:"It was founded in 1945 in San Francisco.", why:"That was the United Nations."},
+     {t:"Its five permanent members had a veto in a Security Council.", why:"That is a feature of the UN, designed partly to fix the League’s weaknesses."},
+     {t:"It ended colonial rule through its mandate system.", why:"The mandates placed territories under the rule of victorious powers. Critics saw it as colonialism under a new name."}]},
+   {id:"e2u21-q66", lesson:"e2u21-l10", level:1, q:"In 1919 Japan proposed adding a statement of racial equality to the League of Nations’ founding document. What happened?", options:[
+     {t:"The proposal was blocked.", ok:true, why:"Correct. Its rejection, together with the limited use of self-determination, showed how unequal the postwar order still was."},
+     {t:"It was adopted and ended colonial rule.", why:"It was not adopted, and colonial rule continued for decades."},
+     {t:"It became Article 2(1) of the UN Charter.", why:"The UN Charter was written in 1945. Article 2(1) is about sovereign equality of members."},
+     {t:"The United States joined the League because of it.", why:"The United States never joined the League."}]},
+   /* ---- Lesson 11 · The Cold War and after ---- */
+   {id:"e2u21-q41", lesson:"e2u21-l11", level:2, q:"Why does the historian Odd Arne Westad speak of a “global” Cold War?", options:[
+     {t:"He argues its deadliest effects were felt in Asia, Africa and Latin America.", ok:true, why:"Right. Wars and coups tied to the rivalry killed millions outside Europe and North America, even though the superpowers never fought each other directly."},
+     {t:"He argues the superpowers fought a direct world war in every region of the globe.", why:"They never fought each other directly. Westad’s point is about wars elsewhere."},
+     {t:"He argues the Cold War was mainly about the weather.", why:"“Cold” refers to the absence of direct war between the superpowers."},
+     {t:"He argues the Cold War ended in 1962.", why:"It ended between 1989 and 1991."}]},
+   {id:"e2u21-q42", lesson:"e2u21-l11", level:2, q:"In an invented system, five states each hold about one fifth of all military and economic power. Which term describes this system?", options:[
+     {t:"Multipolarity", ok:true, why:"Correct: several poles of similar strength."},
+     {t:"Bipolarity", why:"Bipolarity has two dominant powers far ahead of the rest."},
+     {t:"Unipolarity", why:"Unipolarity has one power far ahead of all others."},
+     {t:"Non-alignment", why:"Non-alignment was a policy of staying out of blocs, not a distribution of power."}]},
+   {id:"e2u21-q45", lesson:"e2u21-l11", level:3, q:"Two articles disagree: one calls today’s world unipolar, the other multipolar. What is the most useful first question for an IR student?", options:[
+     {t:"What does each author count as power, and what evidence do they give?", ok:true, why:"Right. Polarity judgments depend on how power is measured: military, economic, technological or alliances."},
+     {t:"Which author is from a more powerful country?", why:"An author’s nationality doesn’t settle an argument. Their evidence and definitions do."},
+     {t:"Which article is longer?", why:"Length says nothing about accuracy."},
+     {t:"Which answer the student would prefer to be true?", why:"Preference isn’t evidence. Weigh the definitions and data."}]},
+   {id:"e2u21-q67", lesson:"e2u21-l11", level:2, q:"Which statement best describes **deterrence** during the Cold War?", options:[
+     {t:"Each superpower threatened unacceptable retaliation, so attacking the other became too costly.", ok:true, why:"Right. The threat of nuclear retaliation was central to both sides’ strategies."},
+     {t:"Each superpower promised never to build nuclear weapons.", why:"Both built huge nuclear arsenals."},
+     {t:"The UN forced both sides to disarm.", why:"The UN had no such power, and both sides kept large arsenals."},
+     {t:"The superpowers fought each other directly every few years.", why:"They never fought each other directly."}]},
+   {id:"e2u21-q68", lesson:"e2u21-l11", level:2, q:"How did the end of the Cold War change UN membership?", options:[
+     {t:"It rose from 159 in 1990 to 179 by 1992, as new states emerged.", ok:true, why:"Correct. Many came from the former Soviet Union and Yugoslavia, according to the UN’s membership figures."},
+     {t:"It fell sharply, as many states merged.", why:"Membership rose. The break-ups created new states."},
+     {t:"It stayed the same, because only states that existed in 1945 could join.", why:"Many new states joined in the early 1990s."},
+     {t:"It doubled within a year.", why:"It rose by about 20 members in two years, not by double."}]},
+   {id:"e2u21-q69", lesson:"e2u21-l11", level:3, q:"A commentator says: “The Cold War proves that bipolar systems are peaceful.” What is the strongest objection?", options:[
+     {t:"Proxy wars raged elsewhere, and nuclear weapons may better explain the superpowers’ caution.", ok:true, why:"Right. Many proxy wars were fought in Asia, Africa and Latin America. Peace between the two superpowers existed alongside war elsewhere, and other causes, such as nuclear deterrence, may explain it."},
+     {t:"The two superpowers fought each other directly many times.", why:"They didn’t. The objection is about wars elsewhere and about other causes."},
+     {t:"The Cold War system was multipolar, not bipolar.", why:"With two dominant powers, the Cold War is the standard example of bipolarity."},
+     {t:"Polarity has nothing to do with war or peace, so the commentator’s claim can’t even be tested.", why:"Many theorists, such as Waltz, link polarity to stability. The claim is debated, not irrelevant."}]}
   ]
 });
