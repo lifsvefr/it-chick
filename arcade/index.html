@@ -21,8 +21,8 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=1">
 <link rel="stylesheet" href="../shared/style.css?v=v254">
-<script src="../shared/catalog.js?v=v271"></script>
-<script src="../shared/engine.js?v=v271"></script>
+<script src="../shared/catalog.js?v=v272"></script>
+<script src="../shared/engine.js?v=v272"></script>
 <script src="../shared/kanjilab.js?v=v255"></script>
 <script src="../shared/jpgames.js"></script>
 <script src="../shared/theme.js?v=2"></script>
@@ -1394,7 +1394,7 @@ function howSeen(g){ var a = ICA.load().arcade; return !!(a.howSeen && a.howSeen
 function howDlg(g, atStart, go){
   var body = '<div class="howart '+ACC[g]+' gc" style="pointer-events:none;box-shadow:none"><span class="art" style="height:84px">'+art(g)+'</span></div>'+
     '<ul class="howlist">'+HOW[g].map(function(x){ return '<li>'+x+'</li>'; }).join("")+'</ul>'+
-    (GAMES[g] || g !== "cards" ? '<p class="small muted">On a keyboard, keys 1–4 choose an answer.</p>' : '');
+    (["sprint", "match", "listen", "rain", "pop", "today"].indexOf(g) >= 0 ? '<p class="small muted">On a keyboard, keys 1–4 choose an answer.</p>' : '');   /* only the games whose answers use bindChoices (keys 1–4) */
   var foot = '<label class="chk"><input type="checkbox" id="hownot"'+(howSeen(g) ? " checked" : "")+'> Don’t show this again</label><button class="btn primary" data-r="go" autofocus>'+(atStart ? "Let’s play" : "Back to the game")+'</button>';
   var d = dlg(atStart ? backBtn()+'<h2 id="dlgt">How to play '+esc(LNAME[g])+'</h2>' : '<h2 id="dlgt">How to play '+esc(LNAME[g])+'</h2><button class="iconbtn" data-r="go" aria-label="Close">✕</button>', body, foot, {onClose:function(r){
     var a = ICA.load().arcade; a.howSeen = a.howSeen || {}; if (cb.checked) a.howSeen[g] = true; else delete a.howSeen[g]; ICA.save();

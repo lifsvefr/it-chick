@@ -24,8 +24,8 @@
 <link rel="stylesheet" href="../shared/fonts.css?v=1">
 <link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&family=Zen+Kurenaido&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../shared/style.css?v=v254">
-<script src="../shared/catalog.js?v=v271"></script>
-<script src="../shared/engine.js?v=v271"></script>
+<script src="../shared/catalog.js?v=v272"></script>
+<script src="../shared/engine.js?v=v272"></script>
 <script src="../shared/theme.js?v=2"></script>
 <script src="../shared/prizes.js?v=7"></script>
 <script src="props.js?v=145"></script>
@@ -95,7 +95,7 @@ function home(){
     var t = ICA.tracks[id], units = ICA.units.filter(function(u){ return u.track === id; });
     var done = 0, total = 0; units.forEach(function(u){ var p = ICA.unitProgress(u.id); done += p.done; total += p.total; });
     var pct = total ? Math.round(done/total*100) : 0;
-    return '<a class="tile" href="#'+id+'"><span class="ic" aria-hidden="true">'+t.icon+'</span><span class="tx"><span class="tt">'+esc(t.name)+'</span><span class="st">'+(units.length && compact ? done+" of "+total+" lessons done" : units.length ? units.length+" unit"+(units.length>1?"s":"")+" ready · "+done+"/"+total+" lessons done" : esc(t.soon))+'</span></span>'+(total ? '<span class="ring" style="--p:'+pct+'"><span>'+pct+'%</span></span>' : '<span class="chip">Soon</span>')+'</a>';
+    return '<a class="tile" href="#'+id+'"><span class="ic" aria-hidden="true">'+t.icon+'</span><span class="tx"><span class="tt">'+esc(t.name)+'</span><span class="st">'+(units.length && compact ? done+" of "+total+" lessons done" : units.length ? units.length+" unit"+(units.length>1?"s":"")+" ready · "+done+"/"+total+" lessons done" : esc(t.blurb))+'</span></span>'+(total ? '<span class="ring" style="--p:'+pct+'"><span>'+pct+'%</span></span>' : '<span class="chip">Soon</span>')+'</a>';
   }
   if (mine.length) h += '<h2>Your tracks</h2>'+contCard(st, mine)+'<div class="stack mytracks">'+myTracks(st, mine)+'</div>';
   /* the other tracks, by subject group (data/tracks.js, the same groups as setup on the desk) */
@@ -165,7 +165,7 @@ function track(id){
   var cap = ICA.capstones[id];
   if (cap){ var cs = ICA.load().lessons[cap.id] || {}, cdone = Object.keys(cs.apply || {}).filter(function(k){ return cs.apply[k]; }).length;
     h += '<h2>Capstone project</h2><a class="tile" href="#'+cap.id+'"><span class="ic" aria-hidden="true">'+(cs.done ? "🏆" : cap.icon || "🎓")+'</span><span class="tx"><span class="tt">'+esc(cap.title)+'</span><span class="st">'+esc(cap.blurb)+'</span><span class="st">'+(cs.done ? "finished" : cdone ? cdone+" of "+cap.stages.length+" stages done" : "best after "+capAfter(cap))+'</span></span>'+(cs.done ? '<span class="chip done">✓ Done</span>' : '')+'</a>'; }
-  h += '<div class="card small muted">'+esc(t.soon)+'</div></div>';
+  h += '</div>';
   app.innerHTML = h;
 }
 /* ---------- placement tests (Pass 28): start where you are ----------

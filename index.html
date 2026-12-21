@@ -26,8 +26,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="shared/fonts.css?v=1">
 <link rel="stylesheet" href="shared/style.css?v=v254">
-<script src="shared/catalog.js?v=v271"></script>
-<script src="shared/engine.js?v=v271"></script>
+<script src="shared/catalog.js?v=v272"></script>
+<script src="shared/engine.js?v=v272"></script>
 <script src="shared/studyroom.js?v=v212"></script>
 <script src="shared/theme.js?v=4"></script>
 <link rel="stylesheet" href="shared/device.css?v=2">
@@ -419,7 +419,7 @@ function setupWithIntro(){
 }
 function trackPicker(){
   var st = ICA.load();
-  return '<div class="trackpick">'+ICA.trackOrder().map(function(id){ var t = ICA.tracks[id], ready = hasUnits(id); return '<label><input type="checkbox" data-track="'+id+'"'+(st.tracks.indexOf(id) > -1 ? " checked" : "")+(ready ? "" : " disabled")+'><span><b>'+t.icon+' '+esc(t.name)+'</b>'+(groupOf(id) ? ' <span class="chip">'+esc(groupOf(id))+'</span>' : '')+'<br><span class="small muted">'+esc(ready ? t.blurb : t.soon)+'</span></span></label>'; }).join("")+'</div>';
+  return '<div class="trackpick">'+ICA.trackOrder().map(function(id){ var t = ICA.tracks[id], ready = hasUnits(id); return '<label><input type="checkbox" data-track="'+id+'"'+(st.tracks.indexOf(id) > -1 ? " checked" : "")+(ready ? "" : " disabled")+'><span><b>'+t.icon+' '+esc(t.name)+'</b>'+(groupOf(id) ? ' <span class="chip">'+esc(groupOf(id))+'</span>' : '')+'<br><span class="small muted">'+esc(t.blurb)+'</span></span></label>'; }).join("")+'</div>';
 }
 function saveTracks(sh){
   var st = ICA.load(); st.tracks = ICA.$$("[data-track]", sh).filter(function(i){ return i.checked; }).map(function(i){ return i.getAttribute("data-track"); }); ICA.save();
